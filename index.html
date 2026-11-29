@@ -6,10 +6,10 @@
   <title>PLACE &amp; ERA · Atlas &amp; Gazette</title>
 
   <!-- Balises PWA Mobile & Domaine Principal -->
-  <meta name="theme-color" content="#f5efe2" />
+  <meta name="theme-color" content="#16120e" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="PLACE & ERA Atlas" />
+  <meta name="apple-mobile-web-app-title" content="PLACE & ERA" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -18,23 +18,24 @@
   <script src="https://d3js.org/d3.v7.min.js"></script>
   <script src="https://unpkg.com/topojson-client@3"></script>
 
-  <!-- Polices éditoriales nobles -->
+  <!-- Polices de manuscrit ancien & typographie gravée -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --paper-bg: #f5efe2;
-      --paper-card: #ebe2ce;
-      --paper-deep: #dfd3b8;
-      --ink-primary: #1c1917;
-      --ink-secondary: #443c32;
-      --ink-muted: #736859;
-      --accent-crimson: #7c241b;
-      --accent-gold: #8c6222;
-      --ocean-slate: #c6d0cb;
-      --border-ink: #1c1917;
+      --walnut-desk: #1c1612;
+      --walnut-deep: #130e0b;
+      --vellum-base: #f4ebd9;
+      --vellum-aged: #eadcc3;
+      --vellum-deep: #dfcca8;
+      --vellum-soft: #f9f3e6;
+      --ink-iron: #261d17;
+      --ink-muted: #5c4e41;
+      --crimson-seal: #8b2e24;
+      --brass-antique: #9e7330;
+      --brass-bright: #cfa458;
     }
 
     * {
@@ -42,180 +43,171 @@
       box-sizing: border-box;
     }
 
+    html { scroll-behavior: smooth; }
+
+    /* Table de travail en noyer sombre encadrant les feuillets de parchemin */
     body {
-      background-color: var(--paper-bg);
-      color: var(--ink-primary);
-      font-family: 'Libre Baskerville', Georgia, serif;
+      background-color: var(--walnut-desk);
       background-image:
-        radial-gradient(rgba(28, 25, 23, 0.032) 1px, transparent 0),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.35), rgba(210, 196, 170, 0.25));
-      background-size: 22px 22px, 100% 100%;
+        radial-gradient(circle at 50% 15%, rgba(158, 115, 48, 0.14), transparent 65%),
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.012) 0px, rgba(255,255,255,0.012) 2px, transparent 2px, transparent 9px);
+      color: var(--ink-iron);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       min-height: 100vh;
     }
 
+    .font-engraved { font-family: 'Cinzel', 'Playfair Display', Georgia, serif; }
     .font-display { font-family: 'Playfair Display', Georgia, serif; }
-    .font-body { font-family: 'Libre Baskerville', Georgia, serif; }
-    .font-mono-press { font-family: 'Courier Prime', 'Courier New', monospace; }
-
-    /* Filets typographiques d'imprimerie ancienne */
-    .double-rule-y {
-      border-top: 3px double var(--border-ink);
-      border-bottom: 3px double var(--border-ink);
-    }
-    .double-rule-top { border-top: 3px double var(--border-ink); }
-    .double-rule-bottom { border-bottom: 3px double var(--border-ink); }
-    .single-rule-bottom { border-bottom: 1px solid rgba(28, 25, 23, 0.32); }
-    .dotted-rule-bottom { border-bottom: 1px dotted rgba(28, 25, 23, 0.45); }
+    .font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
 
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
-    /* Lettrine éditoriale */
+    /* Feuillet de manuscrit ancien avec grain de fibres et vignette */
+    .manuscript-folio {
+      position: relative;
+      background-color: var(--vellum-base);
+      background-image:
+        radial-gradient(ellipse at center, rgba(249, 243, 230, 0.65) 0%, rgba(223, 204, 168, 0.45) 100%),
+        url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperGrain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0  0 0.96 0 0 0  0 0 0.88 0 0  0 0 0 0.055 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperGrain)'/%3E%3C/svg%3E");
+      box-shadow:
+        0 28px 65px -12px rgba(10, 7, 5, 0.72),
+        inset 0 0 60px rgba(138, 107, 62, 0.16);
+    }
+
+    /* Bords déchirés de carte ancienne (deckle / torn parchment edges) */
+    .torn-parchment-edge {
+      clip-path: polygon(
+        0% 1.2%, 3.5% 0.3%, 8% 1.4%, 13% 0.2%, 18.5% 1.1%, 24% 0.1%, 30% 1.3%, 36% 0.4%,
+        42% 1.2%, 48% 0.1%, 54% 1.4%, 60% 0.3%, 66% 1.1%, 72% 0.2%, 78% 1.3%, 84% 0.3%,
+        90% 1.2%, 95.5% 0.2%, 100% 1%,
+        99.3% 8%, 100% 16%, 99.1% 25%, 100% 34%, 99.4% 43%, 100% 52%, 99.2% 61%,
+        100% 70%, 99.3% 79%, 100% 88%, 99.4% 98.8%,
+        95% 99.7%, 89% 98.6%, 83% 99.8%, 77% 98.7%, 71% 99.7%, 65% 98.6%, 59% 99.8%,
+        53% 98.8%, 47% 99.7%, 41% 98.6%, 35% 99.8%, 29% 98.7%, 23% 99.7%, 17% 98.6%,
+        11% 99.8%, 5% 98.8%, 0% 99.5%,
+        0.6% 90%, 0% 81%, 0.8% 72%, 0% 63%, 0.5% 54%, 0% 45%, 0.7% 36%, 0% 27%, 0.5% 18%, 0% 9%
+      );
+    }
+
+    .torn-bottom-divider {
+      height: 14px;
+      background-color: var(--vellum-aged);
+      clip-path: polygon(
+        0% 0%, 100% 0%, 100% 35%, 96% 85%, 91% 25%, 86% 90%, 81% 30%, 75% 88%,
+        69% 22%, 63% 92%, 57% 28%, 51% 85%, 45% 20%, 39% 90%, 33% 26%, 27% 88%,
+        21% 24%, 15% 92%, 9% 30%, 4% 85%, 0% 32%
+      );
+    }
+
+    /* Lettrine enluminée */
     .drop-cap::first-letter {
       float: left;
-      font-family: 'Playfair Display', Georgia, serif;
-      font-size: 3.4rem;
-      line-height: 0.84;
-      padding-top: 4px;
-      padding-right: 11px;
-      padding-bottom: 2px;
-      font-weight: 900;
-      color: var(--accent-crimson);
+      font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+      font-size: 3.65rem;
+      line-height: 0.8;
+      padding: 6px 12px 2px 2px;
+      font-weight: 800;
+      color: var(--crimson-seal);
+      text-shadow: 1px 1px 0 rgba(158, 115, 48, 0.35);
     }
 
-    /* ========================================================================
-       ACTE I : OUVERTURE ANIMÉE DU CODEX 3D
-       ======================================================================== */
-    .codex-overlay {
-      perspective: 1800px;
-      background: radial-gradient(circle at center, rgba(28, 25, 23, 0.86) 0%, rgba(16, 14, 12, 0.96) 100%);
-      transition: opacity 0.65s ease, visibility 0.65s ease;
-    }
-    .codex-overlay.codex-hidden {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-    }
-    .codex-book {
-      position: relative;
-      transform-style: preserve-3d;
-      transition: transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .codex-cover {
-      transform-origin: left center;
-      transform-style: preserve-3d;
-      transition: transform 1.25s cubic-bezier(0.25, 1, 0.32, 1);
-      backface-visibility: hidden;
+    /* En-tête héroïque sur parchemin vieilli et halo de bougie */
+    .hero-vellum-stage {
       background:
-        radial-gradient(circle at 30% 25%, rgba(140, 98, 34, 0.25), transparent 60%),
-        linear-gradient(135deg, #2b1d16 0%, #1c130e 100%);
-      box-shadow: 12px 18px 42px rgba(0, 0, 0, 0.65), inset 0 0 0 2px #8c6222;
-    }
-    .codex-book.is-open .codex-cover {
-      transform: rotateY(-155deg);
+        radial-gradient(circle at 22% 28%, rgba(207, 164, 88, 0.24) 0%, transparent 52%),
+        radial-gradient(circle at 82% 72%, rgba(139, 46, 36, 0.14) 0%, transparent 55%),
+        linear-gradient(180deg, #efe2c6 0%, #f4ebd9 65%, #eadcc3 100%);
+      border-bottom: 1px solid rgba(38, 29, 23, 0.18);
     }
 
-    /* ========================================================================
-       CARTE HYBRIDE : GLOBE 3D ORTHOGRAPHIQUE & CARTE RÉGIONALE 2D
-       ======================================================================== */
-    .atlas-viewport {
+    /* Globe Terrestre Ancien (gravure cuivre Mercator / Ortelius) */
+    .antique-globe-stage {
       background:
-        radial-gradient(circle at 38% 35%, #dbe3df 0%, #bec9c3 62%, #a6b4ad 100%);
-      border: 2px solid var(--border-ink);
-      box-shadow: inset 0 0 42px rgba(28, 25, 23, 0.14);
+        radial-gradient(circle at 50% 48%, #e9dec5 0%, #d4c29e 68%, #b9a37b 100%);
+      box-shadow:
+        inset 0 0 42px rgba(56, 41, 24, 0.34),
+        0 18px 36px -12px rgba(20, 15, 10, 0.32);
       touch-action: none;
       user-select: none;
       cursor: grab;
     }
-    .atlas-viewport:active { cursor: grabbing; }
+    .antique-globe-stage:active { cursor: grabbing; }
 
-    .pin-pulse {
-      animation: pinRing 2.4s infinite ease-out;
+    .pin-halo {
+      animation: pulseHalo 2.6s infinite ease-out;
       transform-origin: center;
       transform-box: fill-box;
     }
-    @keyframes pinRing {
-      0% { transform: scale(0.9); opacity: 0.9; }
-      80% { transform: scale(2.2); opacity: 0; }
-      100% { transform: scale(2.2); opacity: 0; }
+    @keyframes pulseHalo {
+      0% { transform: scale(0.85); opacity: 0.9; }
+      85% { transform: scale(2.4); opacity: 0; }
+      100% { transform: scale(2.4); opacity: 0; }
     }
 
-    /* ========================================================================
-       MODE AMBIANCE / CINÉMA (KEN BURNS + PARTICULES VIVANTES TYPE GIF)
-       ======================================================================== */
-    .cinema-stage {
+    /* Scène cinéma & mouvement lent */
+    .cinema-viewport {
       position: relative;
       overflow: hidden;
-      background-color: #1c1917;
+      background-color: #1c1612;
     }
-    .ken-burns-active {
-      animation: kenBurnsMotion 18s ease-in-out infinite alternate;
+    .ken-burns-motion {
+      animation: cinemaPanZoom 22s ease-in-out infinite alternate;
       transform-origin: center center;
     }
-    @keyframes kenBurnsMotion {
+    @keyframes cinemaPanZoom {
       0% { transform: scale(1.0) translate(0%, 0%); }
-      50% { transform: scale(1.08) translate(-1.5%, -1%); }
-      100% { transform: scale(1.13) translate(1.2%, -1.8%); }
+      50% { transform: scale(1.06) translate(-1.2%, -0.7%); }
+      100% { transform: scale(1.11) translate(1.1%, -1.3%); }
     }
 
-    /* ========================================================================
-       PUZZLE 2D & VRAI PLATEAU 3D RELIEF INCLINABLE
-       ======================================================================== */
-    .puzzle-3d-wrapper {
-      perspective: 1100px;
-      padding: 18px 8px;
+    /* Atelier Puzzle : Fragment de carte déchiré (2D) vs Relief sculpté (3D) */
+    .puzzle-perspective-stage {
+      perspective: 1200px;
+      padding: 20px 8px;
     }
-    .puzzle-board-base {
+    .puzzle-grid-surface {
       position: relative;
       display: grid;
-      border: 2px solid #1c1917;
-      border-radius: 6px;
-      background-color: #cfc1a5;
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+      background: #2b2119;
+      transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.42s ease;
     }
-    .puzzle-board-flat {
+    .puzzle-surface-2d {
       transform: rotateX(0deg) rotateZ(0deg);
-      box-shadow: 0 8px 22px rgba(28, 25, 23, 0.16);
+      box-shadow: 0 20px 40px -12px rgba(28, 22, 18, 0.38);
     }
-    .puzzle-board-relief {
+    .puzzle-surface-3d {
       transform-style: preserve-3d;
-      box-shadow: -16px 26px 38px rgba(28, 25, 23, 0.36);
+      border-radius: 14px;
+      box-shadow: -18px 30px 46px rgba(15, 12, 9, 0.52);
     }
-    .puzzle-cell {
+    .puzzle-tile {
       position: relative;
       cursor: pointer;
       user-select: none;
-      transition: transform 0.22s ease, box-shadow 0.22s ease, outline 0.15s ease;
       background-repeat: no-repeat;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
     }
-    /* Effet bloc 3D sculpté avec tranche latérale et ombre portée */
-    .puzzle-board-relief .puzzle-cell {
+    .puzzle-surface-3d .puzzle-tile {
       transform-style: preserve-3d;
-      transform: translateZ(8px);
+      transform: translateZ(12px);
       box-shadow:
-        -3px 4px 0px #7a6b55,
-        -5px 7px 0px #574b3a,
-        -7px 11px 12px rgba(28, 25, 23, 0.32);
+        -3px 4px 0px #8f7b5e,
+        -6px 8px 0px #5e4f3b,
+        -8px 13px 16px rgba(14, 11, 8, 0.48);
     }
-    .puzzle-board-relief .puzzle-cell:hover {
-      transform: translateZ(20px) translateY(-2px);
+    .puzzle-surface-3d .puzzle-tile:hover {
+      transform: translateZ(26px) translateY(-2px);
       box-shadow:
-        -4px 6px 0px #7c241b,
-        -7px 10px 0px #4f1610,
-        -10px 18px 18px rgba(28, 25, 23, 0.42);
+        -4px 6px 0px #cfa458,
+        -8px 11px 0px #785b2b,
+        -12px 20px 22px rgba(14, 11, 8, 0.58);
       z-index: 20;
     }
-    .puzzle-cell-selected {
-      outline: 3px solid #7c241b !important;
+    .puzzle-tile-active {
+      outline: 3px solid #cfa458 !important;
       z-index: 30 !important;
-      transform: translateZ(28px) scale(1.04) !important;
-    }
-
-    /* Cadre planche d'archive */
-    .engraving-frame {
-      background-color: #ebe2ce;
-      border: 1px solid rgba(28, 25, 23, 0.35);
-      box-shadow: inset 0 0 24px rgba(28, 25, 23, 0.06);
+      transform: translateZ(34px) scale(1.04) !important;
     }
 
     /* Gabarit d'impression PDF 1 page */
@@ -227,12 +219,12 @@
         padding: 0 !important;
         margin: 0 !important;
       }
-      #appShell, #codexOverlay, #secretPinModal { display: none !important; }
+      #appShell, #secretPinModal { display: none !important; }
       #printableWorksheetArea {
         display: block !important;
         width: 100%;
         padding: 0.4cm 0.6cm;
-        font-family: 'Libre Baskerville', Georgia, serif;
+        font-family: 'Cormorant Garamond', Georgia, serif;
         color: #111111;
       }
       @page {
@@ -242,404 +234,515 @@
     }
   </style>
 </head>
-<body class="antialiased selection:bg-[#7c241b] selection:text-[#f5efe2]">
+<body class="antialiased selection:bg-[#8b2e24] selection:text-[#f4ebd9] sm:p-4 lg:p-7">
 
   <!-- ========================================================================
-       ACTE I : OUVERTURE DU CODEX HISTORIQUE (ANIMATION LIVRE QUI S'OUVRE)
+       FEUILLET PRINCIPAL POSÉ SUR LA TABLE D'ARCHIVES (OUVERTURE DIRECTE)
        ======================================================================== -->
-  <div id="codexOverlay" class="codex-overlay fixed inset-0 z-50 flex items-center justify-center p-4">
-    <div id="codexBook" class="codex-book w-full max-w-lg">
-      <!-- Page intérieure révélée à l'ouverture -->
-      <div class="bg-[#f5efe2] border-4 border-[#1c1917] rounded-r-xl p-6 sm:p-8 shadow-2xl text-center space-y-4">
-        <p class="font-mono-press text-[10px] uppercase tracking-[0.28em] text-[#7c241b] font-bold">
-          Cahier I · Édition Illustrée
-        </p>
-        <h2 class="font-display text-2xl sm:text-3xl font-black text-[#1c1917]">
-          Le Monde est un Livre Ouvert
-        </h2>
-        <p id="codexInsideDesc" class="font-body text-xs sm:text-sm leading-relaxed text-[#443c32]">
-          Faites tourner le globe terrestre, plongez dans l'atmosphère de six lieux extraordinaires, résolvez leurs énigmes et assemblez leurs planches d'archives.
-        </p>
-        <div class="pt-2">
-          <button onclick="dismissCodexOverlay()" id="codexEnterBtn"
-            class="px-5 py-2.5 bg-[#7c241b] text-[#f5efe2] font-mono-press text-xs font-bold uppercase tracking-wider rounded shadow hover:bg-[#1c1917] transition-colors">
-            Entrer dans l'Atlas →
-          </button>
-        </div>
-      </div>
+  <div id="appShell" class="manuscript-folio max-w-7xl mx-auto sm:rounded-3xl overflow-hidden border border-[#9e7330]/40 pb-20">
 
-      <!-- Couverture reliée cuir & or qui pivote -->
-      <div id="codexCover" onclick="openCodexAnimation()"
-        class="codex-cover absolute inset-0 rounded-r-xl p-6 sm:p-8 flex flex-col items-center justify-between text-center cursor-pointer border-2 border-[#8c6222]">
-        <div class="w-full flex items-center justify-between font-mono-press text-[10px] uppercase tracking-widest text-[#d4b475]">
-          <span>Tabula Mundi</span>
-          <span>Anno · 1581</span>
-        </div>
+    <!-- ======================================================================
+         ACTE I : EN-TÊTE DE MANUSCRIT ANCIEN & BARRE DE RECHERCHE CONCISE
+         ====================================================================== -->
+    <header class="hero-vellum-stage relative overflow-hidden">
+      <img id="heroAmbientBg" alt=""
+        class="absolute inset-0 w-full h-full object-cover opacity-[0.11] sepia pointer-events-none transition-opacity duration-700" />
 
-        <div class="my-auto space-y-3 py-4">
-          <div class="w-16 h-16 mx-auto rounded-full border-2 border-[#d4b475] flex items-center justify-center text-2xl text-[#d4b475]">
-            🧭
+      <div class="relative px-4 sm:px-9 pt-5 pb-7 sm:pb-9">
+        <!-- Barre supérieure discrète -->
+        <nav class="flex items-center justify-between gap-4 pb-4 border-b border-[#261d17]/15">
+          <div class="flex items-center gap-3">
+            <!-- Sceau de cire carmin -->
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#8b2e24] text-[#f9f3e6] font-engraved font-bold text-xs shadow-md ring-2 ring-[#9e7330]/50">
+              P&amp;E
+            </span>
+            <div>
+              <span class="font-engraved font-bold tracking-[0.2em] text-xs sm:text-sm uppercase text-[#261d17] block">
+                PLACE &amp; ERA
+              </span>
+              <span id="uiHeaderSubtitle" class="hidden sm:block text-[11px] text-[#5c4e41] italic font-editorial">
+                Un lieu · Une époque · Une trace
+              </span>
+            </div>
           </div>
-          <p class="font-mono-press text-[10px] uppercase tracking-[0.32em] text-[#d4b475]">
-            Codex Geographicus
-          </p>
-          <h1 class="font-display text-3xl sm:text-4xl font-black tracking-wide text-[#f5efe2] uppercase">
-            PLACE &amp; ERA
-          </h1>
-          <p class="font-display italic text-sm sm:text-base text-[#e6d5b3]">
-            Lieux · Époques · Génie Humain
-          </p>
+
+          <div class="flex items-center gap-2.5">
+            <a href="#atlasExpeditionSection"
+              class="hidden md:inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#261d17]/80 hover:text-[#8b2e24] hover:bg-[#261d17]/5 transition-colors">
+              <span id="uiNavAtlasText">Globe &amp; Chroniques</span>
+            </a>
+            <a href="#directorySection"
+              class="hidden md:inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#261d17]/80 hover:text-[#8b2e24] hover:bg-[#261d17]/5 transition-colors">
+              <span id="uiNavDirectoryText">Toutes les Escales</span>
+            </a>
+
+            <!-- Bascule de langue FR / EN -->
+            <div class="inline-flex rounded-full bg-[#dfcca8] p-0.5 border border-[#261d17]/20" role="group" aria-label="Language switch">
+              <button id="langBtnFr" onclick="setLanguage('fr')"
+                class="px-3 py-1 rounded-full text-xs font-bold bg-[#261d17] text-[#f9f3e6] transition-all">FR</button>
+              <button id="langBtnEn" onclick="setLanguage('en')"
+                class="px-3 py-1 rounded-full text-xs font-bold text-[#261d17] hover:text-[#8b2e24] transition-all">EN</button>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Titre Gravé + Moteur de recherche court -->
+        <div class="pt-6 sm:pt-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 space-y-2.5">
+            <p id="uiKicker" class="text-[11px] uppercase tracking-[0.28em] text-[#8b2e24] font-bold">
+              Atlas Ancien · Récits · Curiosité
+            </p>
+            <h1 class="font-engraved text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-[#261d17] leading-[1.06]">
+              PLACE &amp; ERA
+            </h1>
+            <p id="uiTagline" class="font-editorial italic text-xl sm:text-2xl text-[#4a3e33] leading-relaxed max-w-2xl">
+              Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.
+            </p>
+          </div>
+
+          <!-- Barre de recherche concise avec 3 amorces ultra-courtes (4-5 mots max) -->
+          <div class="lg:col-span-5 bg-[#f9f3e6]/90 border border-[#9e7330]/40 rounded-2xl p-4 sm:p-5 shadow-lg space-y-2.5">
+            <label for="questionSearchInput" id="uiHeroSearchLabel"
+              class="block text-[11px] uppercase tracking-[0.18em] text-[#8b2e24] font-bold">
+              Posez une question ou cherchez un lieu
+            </label>
+            <div class="flex items-center bg-[#f4ebd9] border border-[#261d17]/25 focus-within:border-[#8b2e24] rounded-xl p-1 transition-colors">
+              <input id="questionSearchInput" type="text"
+                oninput="handleQuestionSearch(this.value)"
+                onkeydown="if(event.key==='Enter') executeBestMatchSearch()"
+                placeholder="Posez une question ou cherchez un lieu…"
+                class="w-full bg-transparent px-3 py-2 text-xs sm:text-sm text-[#261d17] placeholder:text-[#786858] focus:outline-none" />
+              <button onclick="executeBestMatchSearch()" id="uiSearchBtn"
+                class="shrink-0 px-4 py-2 bg-[#8b2e24] hover:bg-[#261d17] text-[#f9f3e6] text-xs font-bold uppercase tracking-wider rounded-lg transition-colors">
+                Explorer
+              </button>
+            </div>
+            <div id="heroQuickPrompts" class="flex flex-wrap gap-1.5 pt-0.5"></div>
+          </div>
         </div>
 
-        <div class="space-y-2">
-          <span class="inline-block px-4 py-2 bg-[#8c6222] text-[#1c130e] font-mono-press text-xs font-bold uppercase tracking-widest rounded shadow-lg hover:bg-[#d4b475] transition-colors">
-            📖 Ouvrir le Codex
+        <!-- Collections issues de la Banque de sujets du studio -->
+        <div class="mt-6 pt-4 border-t border-[#261d17]/15 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+            <span id="uiCollectionsLabel" class="text-[11px] uppercase tracking-widest text-[#8b2e24] font-bold shrink-0">
+              Collections :
+            </span>
+            <div id="collectionPillsBar" class="flex items-center gap-2"></div>
+          </div>
+          <span id="uiFilteredCount" class="text-xs font-semibold text-[#5c4e41]">
+            6 Escales
           </span>
-          <p class="font-mono-press text-[10px] text-[#cbb68e]/80">
-            Touchez la couverture pour déployer la carte
-          </p>
         </div>
       </div>
-    </div>
-  </div>
+    </header>
 
-  <!-- ========================================================================
-       APPLICATION PRINCIPALE : PLACE & ERA · ATLAS & GAZETTE
-       ======================================================================== -->
-  <div id="appShell" class="pb-16">
+    <!-- Bordure de papier déchiré entre le bandeau et la table cartographique -->
+    <div class="torn-bottom-divider"></div>
 
-    <!-- EN-TÊTE GAZETTE (SANS AUCUN BOUTON "ATELIER" PUBLIC) -->
-    <header class="max-w-7xl mx-auto px-4 sm:px-6 pt-3 pb-2">
-      <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono-press uppercase tracking-wider text-[#443c32] pb-2 single-rule-bottom">
-        <div class="flex items-center gap-2.5">
-          <span class="font-bold text-[#7c241b]">placeandera.com</span>
-          <span class="hidden sm:inline">·</span>
-          <span id="uiHeaderSubtitle" class="hidden sm:inline">Cahier I · Atlas &amp; Gazette d'Exploration</span>
-        </div>
-
-        <div class="flex items-center gap-2">
-          <button onclick="replayCodex()" class="inline-flex items-center gap-1.5 px-2.5 py-1 bg-[#efe8d8] border border-[#1c1917]/35 rounded font-bold text-[#1c1917] hover:border-[#7c241b] hover:text-[#7c241b] transition-colors">
-            <span>📖</span>
-            <span id="uiCodexBtnLabel">Le Codex</span>
-          </button>
-
-          <a href="#directorySection" class="hidden md:inline-flex items-center gap-1 px-2.5 py-1 bg-[#efe8d8] border border-[#1c1917]/35 rounded font-bold text-[#1c1917] hover:border-[#7c241b] hover:text-[#7c241b] transition-colors">
-            <span>🧭</span>
-            <span id="uiJumpSearchLabel">Explorer les lieux</span>
-          </a>
-
-          <!-- Sélecteur bilingue FR / EN -->
-          <div class="inline-flex rounded border border-[#1c1917] overflow-hidden" role="group" aria-label="Language switch">
-            <button id="langBtnFr" onclick="setLanguage('fr')" class="px-2.5 py-1 font-bold bg-[#1c1917] text-[#f5efe2] transition-colors">FR</button>
-            <button id="langBtnEn" onclick="setLanguage('en')" class="px-2.5 py-1 font-bold bg-[#f5efe2] text-[#1c1917] hover:bg-[#efe8d8] transition-colors">EN</button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Bannière de titre noble -->
-      <div class="py-4 text-center space-y-1">
-        <p id="uiKicker" class="font-mono-press text-[10px] sm:text-[11px] uppercase tracking-[0.28em] text-[#7c241b] font-bold">
-          Exploration · Activités · Curiosité
-        </p>
-        <h1 class="font-display text-4xl sm:text-5xl font-black tracking-tight uppercase text-[#1c1917] leading-none">
-          PLACE &amp; ERA
-        </h1>
-        <p id="uiTagline" class="font-display italic text-sm sm:text-base text-[#443c32]">
-          Atlas Géographique &amp; Chroniques du Génie Humain
-        </p>
-      </div>
-
-      <!-- BANDEAU SECRET ATELIER CRÉATEUR (VISIBLE UNIQUEMENT SI DÉVERROUILLÉ VIA ?atelier=1 OU RACCOURCI) -->
-      <div id="secretCreatorBar" class="hidden mb-3 bg-[#1c1917] text-[#f5efe2] border-2 border-[#8c6222] rounded p-3.5 shadow-lg space-y-3">
-        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[#f5efe2]/20 pb-2">
-          <div class="flex items-center gap-2">
-            <span class="px-2 py-0.5 bg-[#7c241b] text-[#f5efe2] font-mono-press text-[10px] font-bold uppercase rounded">Mode Atelier Privé</span>
-            <span class="font-display font-bold text-sm">Pilote Studio &amp; Classement des Cœurs (♥)</span>
+    <!-- BANDEAU SECRET ATELIER CRÉATEUR (?atelier=1 / Ctrl+Shift+A / 3x clic sur 1581) -->
+    <div id="secretCreatorBar" class="hidden px-4 sm:px-9 mt-5">
+      <div class="bg-[#1c1612] text-[#f4ebd9] border border-[#cfa458] rounded-2xl p-5 shadow-2xl space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#cfa458]/25 pb-3">
+          <div class="flex items-center gap-2.5">
+            <span class="px-2.5 py-1 bg-[#8b2e24] text-[#f9f3e6] text-[10px] font-bold uppercase tracking-wider rounded-full">Atelier Privé</span>
+            <span class="font-engraved font-bold text-base text-[#cfa458]">Pilote Studio &amp; Classement des Cœurs (♥)</span>
           </div>
           <div class="flex items-center gap-2">
-            <button onclick="exportStudioOrderJSON()" class="px-2.5 py-1 bg-[#8c6222] text-[#1c1917] font-mono-press text-[10px] font-bold uppercase rounded hover:bg-[#d4b475]">
+            <button onclick="exportStudioOrderJSON()"
+              class="px-3.5 py-1.5 bg-[#cfa458] text-[#1c1612] text-xs font-bold uppercase tracking-wider rounded-full hover:bg-[#e5c17b] transition-colors">
               Exporter JSON Studio
             </button>
-            <button onclick="lockCreatorMode()" class="px-2.5 py-1 border border-[#f5efe2]/40 font-mono-press text-[10px] uppercase rounded hover:bg-[#7c241b]">
+            <button onclick="lockCreatorMode()"
+              class="px-3.5 py-1.5 border border-[#f4ebd9]/30 text-xs font-medium rounded-full hover:bg-[#8b2e24] transition-colors">
               Verrouiller
             </button>
           </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
-          <!-- Classement par cœurs -->
-          <div class="bg-[#292421] p-2.5 rounded border border-[#f5efe2]/15">
-            <p class="font-mono-press text-[10px] uppercase text-[#d4b475] font-bold mb-1.5">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <div class="bg-[#261d17] p-3.5 rounded-xl border border-[#cfa458]/20">
+            <p class="text-[11px] uppercase tracking-wider text-[#cfa458] font-semibold mb-2">
               Intérêt du public (Votes ♥ en direct) :
             </p>
-            <div id="studioHeartsRanking" class="space-y-1 font-mono-press text-[11px]"></div>
+            <div id="studioHeartsRanking" class="space-y-1.5 text-xs"></div>
           </div>
 
-          <!-- Import photo locale pour l'escale active -->
-          <div class="bg-[#292421] p-2.5 rounded border border-[#f5efe2]/15 space-y-2">
-            <p class="font-mono-press text-[10px] uppercase text-[#d4b475] font-bold">
-              Charger une photo HD locale pour l'escale active :
+          <div class="bg-[#261d17] p-3.5 rounded-xl border border-[#cfa458]/20 space-y-2">
+            <p class="text-[11px] uppercase tracking-wider text-[#cfa458] font-semibold">
+              Importer un visuel HD local pour l'escale active :
             </p>
             <input type="file" accept="image/*" onchange="handleLocalStudioImageUpload(event)"
-              class="w-full text-[11px] font-mono-press text-[#f5efe2] file:mr-2 file:py-1 file:px-2.5 file:rounded file:border-0 file:bg-[#7c241b] file:text-[#f5efe2] file:font-bold" />
-            <p class="font-body text-[11px] text-[#cbb68e]">
-              Remplace instantanément la planche dans le récit, le mode cinéma et le puzzle 2D/3D.
+              class="w-full text-xs text-[#f4ebd9] file:mr-3 file:py-1.5 file:px-3.5 file:rounded-full file:border-0 file:bg-[#cfa458] file:text-[#1c1612] file:font-semibold" />
+            <p class="text-[11px] text-[#cbbca4]">
+              Met à jour la scène cinéma, le fond d'en-tête et le puzzle 3D.
             </p>
           </div>
         </div>
       </div>
+    </div>
 
-      <!-- Barre de filtres thématiques -->
-      <div class="double-rule-y py-2 px-3 bg-[#efe8d8]/80 flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
-          <span id="uiCollectionsLabel" class="font-mono-press text-[10px] uppercase font-bold text-[#7c241b] shrink-0">
-            Collections :
-          </span>
-          <div id="collectionPillsBar" class="flex items-center gap-1.5"></div>
-        </div>
-        <span id="uiFilteredCount" class="font-mono-press text-[10px] uppercase text-[#443c32] font-bold">
-          6 Escales
-        </span>
-      </div>
-    </header>
-
-    <!-- Notification flottante discrète -->
-    <div id="globalToast" class="hidden max-w-7xl mx-auto px-4 sm:px-6 my-2">
-      <div id="globalToastText" class="bg-[#1c1917] text-[#f5efe2] font-mono-press text-xs px-4 py-2 rounded text-center shadow"></div>
+    <!-- Notification flottante -->
+    <div id="globalToast" class="hidden fixed bottom-5 right-5 z-50 max-w-sm">
+      <div id="globalToastText" class="bg-[#1c1612] text-[#f9f3e6] border border-[#cfa458]/60 text-xs font-medium px-4 py-3 rounded-xl shadow-2xl"></div>
     </div>
 
     <!-- ======================================================================
-         ACTE II : CARTE HYBRIDE (GLOBE 3D ORTHOGRAPHIQUE <-> CARTE RÉGIONALE 2D)
-         + DOSSIER D'ESCALE IMMERSIF
+         ACTE II : GLOBE TERRESTRE ANCIEN 3D -> CARTE DÉCHIRÉE 2D
+         + CHRONIQUE DU LIEU & PUZZLES
          ====================================================================== -->
-    <main class="max-w-7xl mx-auto px-4 sm:px-6 pt-3 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+    <main id="atlasExpeditionSection" class="px-4 sm:px-9 pt-6 grid grid-cols-1 lg:grid-cols-12 gap-7 items-start">
 
-      <!-- COLONNE GAUCHE (5/12) : GLOBE 3D INTERACTIF & CARTE RÉGIONALE 2D -->
-      <section class="lg:col-span-5 space-y-3 lg:sticky lg:top-3">
+      <!-- COLONNE GAUCHE (5/12) : GLOBE ANCIEN GRAVÉ 3D -> FEUILLET RÉGIONAL 2D -->
+      <section class="lg:col-span-5 space-y-4 lg:sticky lg:top-5">
         <div class="flex items-center justify-between gap-2">
           <div>
             <div class="flex items-center gap-2">
-              <h2 id="uiMapTitle" class="font-display font-bold text-lg text-[#1c1917] leading-tight">
-                Globe Terrestre d'Expédition
+              <h2 id="uiMapTitle" class="font-engraved font-bold text-lg sm:text-xl text-[#261d17]">
+                Sphère Terrestre Ancienne
               </h2>
-              <span id="mapModeBadge" class="px-2 py-0.5 bg-[#7c241b] text-[#f5efe2] font-mono-press text-[9px] uppercase font-bold rounded">
+              <span id="mapModeBadge" class="px-2.5 py-0.5 bg-[#8b2e24] text-[#f9f3e6] text-[10px] uppercase tracking-wider font-bold rounded-full">
                 Globe 3D
               </span>
             </div>
-            <p id="uiMapHint" class="font-mono-press text-[10px] text-[#736859] mt-0.5">
-              Faites pivoter le globe ou molette pour plonger sur une région
+            <p id="uiMapHint" class="text-xs text-[#5c4e41] mt-0.5">
+              Faites pivoter la sphère ou zoomez pour plonger sur une contrée
             </p>
           </div>
 
-          <div class="flex items-center gap-1 shrink-0">
-            <button id="backToGlobeBtn" onclick="switchToGlobeMode()" class="hidden px-2.5 h-7 bg-[#7c241b] text-[#f5efe2] rounded font-mono-press text-[10px] uppercase font-bold hover:bg-[#1c1917] transition-colors">
+          <div class="flex items-center gap-1.5 shrink-0">
+            <button id="backToGlobeBtn" onclick="switchToGlobeMode()"
+              class="hidden px-3 h-8 bg-[#8b2e24] text-[#f9f3e6] rounded-full text-xs font-semibold hover:bg-[#261d17] transition-colors shadow-sm">
               🌐 Globe 3D
             </button>
-            <button onclick="adjustAtlasZoom(1.28)" aria-label="Zoomer" class="w-7 h-7 bg-[#efe8d8] border border-[#1c1917] rounded font-mono-press font-bold text-sm hover:bg-[#1c1917] hover:text-[#f5efe2]">+</button>
-            <button onclick="adjustAtlasZoom(0.78)" aria-label="Dézoomer" class="w-7 h-7 bg-[#efe8d8] border border-[#1c1917] rounded font-mono-press font-bold text-sm hover:bg-[#1c1917] hover:text-[#f5efe2]">−</button>
+            <button onclick="adjustAtlasZoom(1.28)" aria-label="Zoomer"
+              class="w-8 h-8 bg-[#f9f3e6] border border-[#261d17]/20 rounded-full font-bold text-sm text-[#261d17] hover:bg-[#261d17] hover:text-[#f9f3e6] transition-colors">+</button>
+            <button onclick="adjustAtlasZoom(0.78)" aria-label="Dézoomer"
+              class="w-8 h-8 bg-[#f9f3e6] border border-[#261d17]/20 rounded-full font-bold text-sm text-[#261d17] hover:bg-[#261d17] hover:text-[#f9f3e6] transition-colors">−</button>
           </div>
         </div>
 
-        <!-- Canevas D3 + TopoJSON (Globe 3D Orthographique / Carte Régionale 2D) -->
-        <div id="atlasViewport" class="atlas-viewport relative w-full h-[310px] sm:h-[360px] rounded overflow-hidden">
+        <!-- Canevas D3 + TopoJSON (Gravure cuivre Ortelius / Mercator) -->
+        <div id="atlasViewport" class="antique-globe-stage torn-parchment-edge relative w-full h-[340px] sm:h-[390px] overflow-hidden border border-[#9e7330]/50">
           <svg id="atlasSvg" viewBox="0 0 600 420" class="w-full h-full block"></svg>
 
-          <!-- Cartouche de coordonnées & bouton de bascule 2D/3D -->
-          <div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between gap-2 pointer-events-none">
-            <span id="mapActiveBadge" class="bg-[#f5efe2]/95 border border-[#1c1917] px-2.5 py-1 rounded font-mono-press text-[10px] sm:text-[11px] font-bold text-[#1c1917] shadow-sm truncate">
+          <!-- Cartouche bas de carte -->
+          <div class="absolute bottom-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2 pointer-events-none">
+            <span id="mapActiveBadge"
+              class="bg-[#261d17]/90 backdrop-blur-xs border border-[#cfa458]/50 px-3 py-1.5 rounded-full text-[11px] font-medium text-[#f9f3e6] shadow-md truncate">
               📍 Villa d'Este · 41° 57′ 47″ N, 12° 47′ 46″ E
             </span>
             <button id="toggleRegionalBtn" onclick="toggleRegional2DView()"
-              class="pointer-events-auto shrink-0 bg-[#f5efe2]/95 hover:bg-[#1c1917] hover:text-[#f5efe2] border border-[#1c1917] px-2.5 py-1 rounded font-mono-press text-[10px] font-bold uppercase text-[#1c1917] shadow-sm transition-colors">
+              class="pointer-events-auto shrink-0 bg-[#f9f3e6]/95 hover:bg-[#cfa458] text-[#261d17] border border-[#261d17]/25 px-3 py-1.5 rounded-full text-[11px] font-bold shadow-md transition-colors">
               🗺️ Carte 2D
             </button>
           </div>
         </div>
 
-        <!-- Sélecteur rapide des 6 escales sous le globe -->
-        <div class="bg-[#efe8d8]/85 border border-[#1c1917]/30 p-3 rounded">
-          <div class="flex items-center justify-between mb-2">
-            <span id="uiStopsLabel" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold">
+        <!-- Sélecteur des 6 escales -->
+        <div class="bg-[#f9f3e6]/85 border border-[#9e7330]/30 p-4 rounded-2xl shadow-sm space-y-3">
+          <div class="flex items-center justify-between">
+            <span id="uiStopsLabel" class="text-[11px] uppercase tracking-[0.18em] text-[#8b2e24] font-bold">
               Escales du Cahier I
             </span>
-            <span id="uiClickStopHint" class="font-mono-press text-[10px] text-[#736859]">
-              Touchez pour voyager
+            <span id="uiClickStopHint" class="text-[11px] text-[#5c4e41]">
+              Sélectionnez un lieu
             </span>
           </div>
-          <div id="quickPlaceCards" class="grid grid-cols-2 gap-1.5"></div>
+          <div id="quickPlaceCards" class="grid grid-cols-2 gap-2"></div>
         </div>
       </section>
 
-      <!-- COLONNE DROITE (7/12) : DOSSIER D'ESCALE (RÉCIT & AMBIANCE, QUIZ, PUZZLES 2D/3D, FICHE PDF) -->
-      <section class="lg:col-span-7 bg-[#f5efe2] border-2 border-[#1c1917] rounded shadow-md overflow-hidden">
+      <!-- COLONNE DROITE (7/12) : FEUILLET DE CHRONIQUE & ATELIER -->
+      <section class="lg:col-span-7 bg-[#f9f3e6] border border-[#9e7330]/35 rounded-3xl shadow-xl overflow-hidden">
 
-        <!-- En-tête de l'escale avec vote par cœur (♥) -->
-        <div class="p-4 sm:p-6 bg-[#efe8d8]/90 single-rule-bottom">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="font-mono-press text-[11px] uppercase tracking-wider text-[#7c241b] font-bold">
+        <!-- En-tête de l'escale -->
+        <div class="p-5 sm:p-7 bg-gradient-to-b from-[#eadcc3] to-[#f9f3e6] border-b border-[#261d17]/12">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2 text-xs uppercase tracking-[0.15em] text-[#8b2e24] font-bold">
               <span id="dossierCode">N°1</span>
-              <span>·</span>
-              <span id="dossierCollection">Ingénierie &amp; Eau</span>
-              <span class="text-[#736859] font-normal ml-1.5" id="dossierUnesco">UNESCO 1025</span>
+              <span class="text-[#9e7330]">•</span>
+              <span id="dossierCollection">Grandes prouesses humaines</span>
+              <span class="px-2 py-0.5 rounded-full bg-[#261d17]/8 text-[#5c4e41] text-[10px] font-semibold ml-1" id="dossierUnesco">UNESCO 1025</span>
             </div>
 
-            <!-- Bouton public d'intérêt par Cœur (♥) -->
+            <!-- Vote public par cœur (♥) -->
             <button id="dossierHeartBtn" onclick="toggleHeartVote(selectedPlaceId)"
-              class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#7c241b] font-mono-press text-xs font-bold transition-all bg-[#f5efe2] text-[#7c241b] hover:bg-[#7c241b] hover:text-[#f5efe2]">
-              <span id="dossierHeartIcon">♡</span>
-              <span id="dossierHeartCount">42</span>
-              <span id="uiHeartLabel" class="hidden sm:inline text-[10px] uppercase">Soutenir</span>
+              class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-[#8b2e24]/35 text-xs font-bold transition-all bg-[#f9f3e6] text-[#8b2e24] hover:bg-[#8b2e24] hover:text-[#f9f3e6] shadow-xs">
+              <span id="dossierHeartIcon" class="text-sm leading-none">♡</span>
+              <span id="dossierHeartCount">64</span>
+              <span id="uiHeartLabel" class="hidden sm:inline text-[11px]">Soutenir</span>
             </button>
           </div>
 
-          <h2 id="dossierTitle" class="font-display text-2xl sm:text-4xl font-black text-[#1c1917] leading-tight mt-1.5">
+          <h2 id="dossierTitle" class="font-engraved text-3xl sm:text-4xl font-extrabold text-[#261d17] leading-tight mt-2">
             Villa d'Este
           </h2>
 
-          <div class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 font-body text-xs text-[#443c32]">
-            <span>📍 <strong id="dossierLocation">Tivoli, Latium · Italie</strong></span>
-            <span>⏳ <strong id="dossierEra">Renaissance · v. 1550–1572</strong></span>
-            <span class="font-mono-press text-[11px] text-[#736859]" id="dossierCoords">41° 57′ 47″ N, 12° 47′ 46″ E</span>
+          <div class="mt-2.5 flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-[#5c4e41] font-medium">
+            <span>📍 <strong id="dossierLocation" class="text-[#261d17] font-semibold">Tivoli, Latium · Italie</strong></span>
+            <span>⏳ <strong id="dossierEra" class="text-[#261d17] font-semibold">Renaissance · v. 1550–1572</strong></span>
+            <span class="text-[#786858]" id="dossierCoords">41° 57′ 47″ N, 12° 47′ 46″ E</span>
           </div>
         </div>
 
-        <!-- Barre des 4 onglets -->
-        <div class="grid grid-cols-4 bg-[#efe8d8] border-b-2 border-[#1c1917] text-center" role="tablist">
+        <!-- Onglets de navigation -->
+        <div class="px-4 sm:px-7 pt-3 bg-[#f9f3e6] border-b border-[#261d17]/12 flex gap-1.5 overflow-x-auto no-scrollbar" role="tablist">
           <button id="tabBtnStory" onclick="switchDossierTab('story')" role="tab"
-            class="py-2.5 px-1 font-display font-bold text-xs sm:text-sm border-r border-[#1c1917]/25 bg-[#f5efe2] text-[#7c241b] border-b-2 border-b-[#7c241b] transition-colors">
-            <span id="uiTabStory">📜 Récit &amp; Lieu</span>
-          </button>
-          <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab"
-            class="py-2.5 px-1 font-display font-bold text-xs sm:text-sm border-r border-[#1c1917]/25 text-[#443c32] hover:bg-[#f5efe2]/60 transition-colors">
-            <span id="uiTabQuiz">🧠 Défi Quiz</span>
+            class="px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold bg-[#261d17] text-[#f9f3e6] transition-all shrink-0">
+            <span id="uiTabStory">La Chronique</span>
           </button>
           <button id="tabBtnGames" onclick="switchDossierTab('games')" role="tab"
-            class="py-2.5 px-1 font-display font-bold text-xs sm:text-sm border-r border-[#1c1917]/25 text-[#443c32] hover:bg-[#f5efe2]/60 transition-colors">
-            <span id="uiTabGames">🧩 Puzzles 2D/3D</span>
+            class="px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold text-[#5c4e41] hover:text-[#261d17] hover:bg-[#eadcc3]/60 transition-all shrink-0">
+            <span id="uiTabGames">Puzzles 2D &amp; 3D</span>
+          </button>
+          <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab"
+            class="px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold text-[#5c4e41] hover:text-[#261d17] hover:bg-[#eadcc3]/60 transition-all shrink-0">
+            <span id="uiTabQuiz">Quiz</span>
           </button>
           <button id="tabBtnSheet" onclick="switchDossierTab('sheet')" role="tab"
-            class="py-2.5 px-1 font-display font-bold text-xs sm:text-sm text-[#443c32] hover:bg-[#f5efe2]/60 transition-colors">
-            <span id="uiTabSheet">🖨️ Activités</span>
+            class="px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold text-[#5c4e41] hover:text-[#261d17] hover:bg-[#eadcc3]/60 transition-all shrink-0">
+            <span id="uiTabSheet">Activités &amp; Fiche</span>
           </button>
         </div>
 
         <!-- ==================================================================
-             ONGLET 1 : RÉCIT SENSORIEL, GALERIE FLOW / DRIVE & AMBIANCE CINÉMA
+             ONGLET 1 : LA CHRONIQUE (SCÈNE CINÉMA, GALERIE DRIVE & RÉCIT)
              ================================================================== -->
-        <div id="panelStory" class="p-4 sm:p-6 space-y-5">
-          <!-- Question centrale -->
-          <div class="bg-[#efe8d8] border-l-4 border-[#7c241b] p-4 rounded-r">
-            <p id="uiInquiryLabel" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold mb-1">
+        <div id="panelStory" class="p-5 sm:p-7 space-y-6">
+          <div class="bg-[#eadcc3]/75 border-l-4 border-[#8b2e24] p-4 sm:p-5 rounded-r-2xl">
+            <p id="uiInquiryLabel" class="text-[11px] uppercase tracking-[0.18em] text-[#8b2e24] font-bold mb-1">
               L'Énigme du Lieu
             </p>
-            <p id="storyQuestion" class="font-display italic font-bold text-base sm:text-lg text-[#1c1917] leading-snug"></p>
+            <p id="storyQuestion" class="font-editorial italic font-semibold text-xl sm:text-2xl text-[#261d17] leading-snug"></p>
           </div>
 
-          <!-- SCÈNE VISUELLE PRINCIPALE + AMBIANCE ANIMÉE (EFFET CINÉMA / PARTICULES) -->
-          <figure class="engraving-frame rounded overflow-hidden">
-            <div class="cinema-stage aspect-[16/9] w-full">
-              <!-- Image HD Drive / Flow ou Canvas atmosphérique généré -->
+          <!-- Scène visuelle & Séquence animée -->
+          <figure class="rounded-2xl overflow-hidden border border-[#9e7330]/40 shadow-lg bg-[#1c1612]">
+            <div class="cinema-viewport aspect-[16/9] w-full">
               <img id="storyMainPhoto" alt="Illustration du site"
-                class="w-full h-full object-cover block ken-burns-active" />
+                class="w-full h-full object-cover block ken-burns-motion" />
 
-              <!-- Canevas de particules atmosphériques vivantes (eau, braises, poussière dorée) -->
+              <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#1c1612]/90 via-[#1c1612]/40 to-transparent pointer-events-none"></div>
               <canvas id="atmosphereCanvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
 
-              <!-- Bandeau supérieur discret sur l'image -->
-              <div class="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between gap-2">
-                <span id="storyShotBadge" class="bg-[#1c1917]/80 backdrop-blur-xs text-[#f5efe2] px-2.5 py-1 rounded font-mono-press text-[10px] uppercase tracking-wider">
-                  Planche I · Vue d'atmosphère
+              <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
+                <span id="storyShotBadge"
+                  class="bg-[#1c1612]/80 backdrop-blur-xs border border-[#cfa458]/40 text-[#f9f3e6] px-3 py-1 rounded-full text-[11px] font-medium">
+                  Planche I
                 </span>
-                <button onclick="toggleCinemaMotion()" id="cinemaMotionBtn"
-                  class="bg-[#f5efe2]/90 hover:bg-[#7c241b] hover:text-[#f5efe2] text-[#1c1917] px-2.5 py-1 rounded font-mono-press text-[10px] font-bold uppercase transition-colors">
-                  ✨ Ambiance : Active
+                <div class="flex items-center gap-1.5">
+                  <button onclick="toggleSlideshowAuto()" id="slideshowBtn"
+                    class="hidden bg-[#1c1612]/80 hover:bg-[#cfa458] hover:text-[#1c1612] text-[#f9f3e6] border border-[#cfa458]/40 px-3 py-1 rounded-full text-[11px] font-bold transition-colors">
+                    ▶ Séquence
+                  </button>
+                  <button onclick="toggleCinemaMotion()" id="cinemaMotionBtn"
+                    class="bg-[#f9f3e6]/95 hover:bg-[#cfa458] text-[#1c1612] px-3 py-1 rounded-full text-[11px] font-bold transition-colors shadow">
+                    ✨ Ambiance
+                  </button>
+                </div>
+              </div>
+
+              <div class="absolute bottom-3 left-4 right-4 flex flex-wrap items-end justify-between gap-2 text-[#f9f3e6]">
+                <div>
+                  <span id="storyPlateTitle" class="font-display font-bold text-sm sm:text-base block"></span>
+                  <span id="storyPlateSource" class="text-[11px] text-[#e5c17b]/90 block"></span>
+                </div>
+                <button onclick="switchDossierTab('games')" id="uiPlayWithPlateBtn"
+                  class="shrink-0 px-3.5 py-1.5 bg-[#cfa458] hover:bg-[#e5c17b] text-[#1c1612] text-xs font-bold rounded-full shadow transition-colors">
+                  🧩 Reconstituer la carte →
                 </button>
               </div>
             </div>
 
-            <!-- Galerie de vignettes des plans Flow / Drive du lieu -->
-            <div id="storyThumbnailsStrip" class="p-2.5 bg-[#e5dac3] border-t border-[#1c1917]/20 flex gap-2 overflow-x-auto no-scrollbar">
-              <!-- Vignettes générées dynamiquement -->
-            </div>
-
-            <figcaption class="p-3 bg-[#efe8d8] border-t border-[#1c1917]/25 flex flex-wrap items-center justify-between gap-2">
-              <div class="space-y-0.5">
-                <span id="storyPlateTitle" class="font-display font-bold text-xs sm:text-sm text-[#1c1917] block"></span>
-                <span id="storyPlateSource" class="font-mono-press text-[10px] text-[#736859] block"></span>
-              </div>
-              <button onclick="switchDossierTab('games')" id="uiPlayWithPlateBtn"
-                class="shrink-0 px-3 py-1.5 bg-[#1c1917] text-[#f5efe2] font-mono-press text-[10px] uppercase font-bold rounded hover:bg-[#7c241b] transition-colors">
-                🧩 Assembler en puzzle →
-              </button>
-            </figcaption>
+            <!-- Galerie de vignettes Google Drive -->
+            <div id="storyThumbnailsStrip" class="p-3 bg-[#261d17] flex gap-2.5 overflow-x-auto no-scrollbar"></div>
           </figure>
 
-          <!-- Récit immersif et sensoriel -->
-          <div class="space-y-4 font-body text-sm sm:text-[15px] leading-[1.82] text-[#1c1917]">
-            <p id="storyNarrative" class="drop-cap"></p>
+          <!-- Récit littéraire -->
+          <div class="space-y-5 text-[#261d17]">
+            <p id="storyNarrative" class="font-editorial text-xl sm:text-[22px] leading-[1.72] drop-cap"></p>
 
-            <!-- Encadré d'ambiance sensorielle sur place -->
-            <div class="bg-[#efe8d8]/75 border border-[#1c1917]/25 p-4 rounded space-y-1.5">
-              <h3 id="uiAtmosphereTitle" class="font-display font-bold text-base sm:text-lg text-[#7c241b]">
-                Atmosphère &amp; vie sur place
+            <div class="bg-[#eadcc3]/65 border border-[#9e7330]/30 p-5 rounded-2xl space-y-2">
+              <h3 id="uiAtmosphereTitle" class="font-engraved font-bold text-base text-[#8b2e24]">
+                Atmosphère &amp; trace vivante
               </h3>
-              <p id="storyAtmosphere" class="text-sm leading-relaxed text-[#1c1917]"></p>
+              <p id="storyAtmosphere" class="font-editorial text-lg sm:text-xl leading-relaxed text-[#2e241d]"></p>
             </div>
 
-            <!-- Citation historique sourcée -->
-            <blockquote class="p-4 bg-[#efe8d8]/90 border-y-2 border-[#1c1917]/50">
-              <div class="flex items-center justify-between mb-1">
-                <span id="uiQuoteBadge" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold">
+            <!-- Citation d'époque -->
+            <blockquote class="p-5 bg-[#261d17] text-[#f4ebd9] rounded-2xl border border-[#cfa458]/35 shadow-md space-y-2">
+              <div class="flex items-center justify-between">
+                <span id="uiQuoteBadge" class="text-[10px] uppercase tracking-[0.2em] text-[#cfa458] font-bold">
                   ❝ Témoignage d'Époque
                 </span>
-                <span id="storyQuoteYear" class="font-mono-press text-[10px] text-[#736859]"></span>
+                <span id="storyQuoteYear" class="text-xs text-[#e5c17b] font-semibold"></span>
               </div>
-              <p id="storyQuoteText" class="font-display italic text-sm sm:text-base leading-relaxed text-[#1c1917]"></p>
-              <footer class="mt-2 pt-1.5 border-t border-[#1c1917]/15 font-mono-press text-[11px] text-[#443c32]">
-                — <strong id="storyQuoteAuthor" class="text-[#1c1917]"></strong>, <em id="storyQuoteSource"></em>
+              <p id="storyQuoteText" class="font-editorial italic text-lg sm:text-xl leading-relaxed text-[#f9f3e6]"></p>
+              <footer class="pt-2 border-t border-[#cfa458]/20 text-xs text-[#d6c9b4]">
+                — <strong id="storyQuoteAuthor" class="text-[#e5c17b]"></strong>, <em id="storyQuoteSource"></em>
               </footer>
             </blockquote>
 
-            <div>
-              <h3 id="uiSecretTitle" class="font-display font-bold text-lg text-[#1c1917] pb-1 mb-1.5 single-rule-bottom">
-                Le secret des bâtisseurs
+            <div class="pt-1">
+              <h3 id="uiSecretTitle" class="font-engraved font-bold text-base text-[#261d17] mb-1.5">
+                L'empreinte du génie humain
               </h3>
-              <p id="storyContext" class="text-sm leading-relaxed"></p>
+              <p id="storyContext" class="text-sm sm:text-[15px] leading-relaxed text-[#3d3229]"></p>
             </div>
           </div>
 
-          <!-- Barre d'actions bas de récit -->
-          <div class="pt-3 double-rule-top flex flex-wrap items-center justify-between gap-2">
+          <div class="pt-4 border-t border-[#261d17]/12 flex flex-wrap items-center justify-between gap-3">
             <button onclick="switchDossierTab('games')" id="uiGoGamesBtn"
-              class="px-3.5 py-2 bg-[#efe8d8] border border-[#1c1917] rounded font-mono-press text-xs font-bold uppercase text-[#1c1917] hover:bg-[#1c1917] hover:text-[#f5efe2] transition-colors">
-              🧩 Casse-tête 2D / 3D →
+              class="px-4 py-2.5 bg-[#eadcc3] hover:bg-[#dfcca8] text-[#261d17] rounded-full text-xs font-bold transition-colors">
+              🧩 Carte déchirée 2D &amp; Relief 3D →
             </button>
             <button onclick="switchDossierTab('quiz')" id="uiStartQuizBtn"
-              class="px-3.5 py-2 bg-[#7c241b] text-[#f5efe2] rounded font-mono-press text-xs font-bold uppercase hover:bg-[#1c1917] transition-colors">
+              class="px-5 py-2.5 bg-[#8b2e24] hover:bg-[#261d17] text-[#f9f3e6] rounded-full text-xs font-bold shadow transition-colors">
               🧠 Relever le défi Quiz →
             </button>
           </div>
         </div>
 
         <!-- ==================================================================
-             ONGLET 2 : DÉFI QUIZ D'EXPLORATION
+             ONGLET 2 : PUZZLES (2D = CARTE ANCIENNE DÉCHIRÉE | 3D = MONUMENT EN RELIEF)
              ================================================================== -->
-        <div id="panelQuiz" class="hidden p-4 sm:p-6 space-y-5">
-          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 dotted-rule-bottom">
+        <div id="panelGames" class="hidden p-5 sm:p-7 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#261d17]/12">
             <div>
-              <p id="uiQuizKicker" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold">
-                Validation des Découvertes · Famille &amp; Curieux
+              <p id="uiGamesKicker" class="text-[11px] uppercase tracking-[0.18em] text-[#8b2e24] font-bold">
+                Fragments d'Archives &amp; Relief Spatial
               </p>
-              <h3 id="uiQuizHeading" class="font-display text-xl font-black text-[#1c1917]">
+              <h3 id="uiGamesHeading" class="font-engraved text-xl sm:text-2xl font-bold text-[#261d17]">
+                Reconstitution 2D &amp; 3D
+              </h3>
+            </div>
+
+            <!-- Bascule 2D (Carte ancienne déchirée) vs 3D (Chute / Monument en relief) -->
+            <div class="inline-flex rounded-full bg-[#eadcc3] p-1 border border-[#261d17]/15">
+              <button id="mode2dBtn" onclick="setPuzzle3DMode(false)"
+                class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#261d17] text-[#f9f3e6] transition-all">
+                <span id="uiMode2dLabel">📜 2D · Carte ancienne</span>
+              </button>
+              <button id="mode3dBtn" onclick="setPuzzle3DMode(true)"
+                class="px-3.5 py-1.5 rounded-full text-xs font-bold text-[#5c4e41] hover:text-[#261d17] transition-all">
+                <span id="uiMode3dLabel">🧊 3D · Monument en relief</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Légende du mode actif (explique que 2D = carte ancienne et 3D = monument/cascade) -->
+          <div class="bg-[#eadcc3]/70 border border-[#9e7330]/35 px-4 py-3 rounded-2xl flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span id="puzzleSubjectCaption" class="font-editorial italic text-base sm:text-lg text-[#261d17] font-semibold">
+              Fragment cartographique ancien (1579) à réassembler
+            </span>
+            <span id="puzzleSubjectBadge" class="px-2.5 py-0.5 bg-[#8b2e24] text-[#f9f3e6] rounded-full text-[10px] font-bold uppercase">
+              Parchemin Déchiré
+            </span>
+          </div>
+
+          <!-- Panneau de difficulté & contrôles -->
+          <div class="bg-[#eadcc3]/55 border border-[#261d17]/12 p-4 rounded-2xl space-y-3.5">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <span id="uiDifficultyLabel" class="text-xs font-bold text-[#5c4e41]">
+                Nombre de fragments :
+              </span>
+              <div class="flex flex-wrap gap-1.5">
+                <button onclick="setPuzzleDifficulty(3)" id="diffBtn3"
+                  class="px-3 py-1.5 rounded-full text-xs font-bold bg-[#261d17] text-[#f9f3e6] transition-all">
+                  Apprenti · 3×3 (9)
+                </button>
+                <button onclick="setPuzzleDifficulty(4)" id="diffBtn4"
+                  class="px-3 py-1.5 rounded-full text-xs font-bold bg-[#f9f3e6] text-[#261d17] border border-[#261d17]/15 transition-all">
+                  Explorateur · 4×4 (16)
+                </button>
+                <button onclick="setPuzzleDifficulty(5)" id="diffBtn5"
+                  class="px-3 py-1.5 rounded-full text-xs font-bold bg-[#f9f3e6] text-[#261d17] border border-[#261d17]/15 transition-all">
+                  Maître · 5×5 (25)
+                </button>
+              </div>
+            </div>
+
+            <!-- Inclinaison 3D -->
+            <div id="puzzle3dTiltControls" class="hidden pt-2.5 border-t border-[#261d17]/10 flex flex-wrap items-center justify-between gap-3">
+              <label for="tiltSliderX" class="text-xs font-bold text-[#8b2e24]">
+                Inclinaison 3D :
+              </label>
+              <input id="tiltSliderX" type="range" min="15" max="48" value="32" oninput="update3DTiltAngle()"
+                class="w-32 sm:w-44 accent-[#8b2e24]" />
+              <label for="tiltSliderZ" class="text-xs font-bold text-[#5c4e41]">
+                Rotation :
+              </label>
+              <input id="tiltSliderZ" type="range" min="-22" max="22" value="-8" oninput="update3DTiltAngle()"
+                class="w-28 sm:w-36 accent-[#261d17]" />
+            </div>
+
+            <!-- Statut & actions -->
+            <div class="pt-2.5 border-t border-[#261d17]/10 flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-4 text-xs font-bold">
+                <span id="puzzleMovesBadge" class="text-[#8b2e24]">Coups : 0</span>
+                <span id="puzzleTimerBadge" class="text-[#5c4e41]">⏱️ 00:00</span>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                <label class="cursor-pointer px-3 py-1.5 bg-[#f9f3e6] border border-[#261d17]/20 rounded-full text-xs font-semibold hover:border-[#8b2e24] transition-colors">
+                  📷 Ma photo
+                  <input type="file" accept="image/*" onchange="loadCustomPuzzlePhoto(event)" class="hidden" />
+                </label>
+                <button onclick="togglePuzzleHint()" id="uiHintBtn"
+                  class="px-3 py-1.5 bg-[#f9f3e6] border border-[#261d17]/20 rounded-full text-xs font-semibold hover:border-[#8b2e24] transition-colors">
+                  👁️ Modèle
+                </button>
+                <button onclick="shuffleAndStartPuzzle()" id="uiShuffleBtn"
+                  class="px-3.5 py-1.5 bg-[#8b2e24] hover:bg-[#261d17] text-[#f9f3e6] rounded-full text-xs font-bold transition-colors">
+                  Mélanger
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <p id="uiPuzzleInstructions" class="text-xs text-[#5c4e41]">
+            Touchez un premier fragment puis un second pour les permuter et reconstituer le document complet.
+          </p>
+
+          <!-- Modèle de référence -->
+          <div id="puzzleHintBox" class="hidden max-w-xs mx-auto rounded-2xl overflow-hidden border border-[#9e7330]/40 shadow-md p-2 bg-[#eadcc3]">
+            <img id="puzzleHintImg" alt="Modèle du puzzle" class="w-full h-auto rounded-xl block" />
+          </div>
+
+          <!-- Bannière de victoire -->
+          <div id="puzzleWinBanner" class="hidden p-5 bg-[#261d17] text-[#f9f3e6] border border-[#cfa458] rounded-2xl text-center space-y-2.5 shadow-xl">
+            <p id="puzzleWinText" class="font-engraved font-bold text-base sm:text-lg text-[#e5c17b]"></p>
+            <button onclick="sharePuzzleWin()" id="uiSharePuzzleBtn"
+              class="px-4 py-2 bg-[#cfa458] text-[#1c1612] text-xs font-bold rounded-full">
+              📤 Partager ce score
+            </button>
+          </div>
+
+          <!-- Plateau de jeu 2D (bordure de carte déchirée) / 3D (relief sculpté) -->
+          <div class="puzzle-perspective-stage flex justify-center">
+            <div id="puzzleBoard" class="puzzle-grid-surface puzzle-surface-2d torn-parchment-edge w-full max-w-[520px] aspect-[16/10] overflow-hidden"></div>
+          </div>
+        </div>
+
+        <!-- ==================================================================
+             ONGLET 3 : QUIZ INTERACTIF
+             ================================================================== -->
+        <div id="panelQuiz" class="hidden p-5 sm:p-7 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#261d17]/12">
+            <div>
+              <p id="uiQuizKicker" class="text-[11px] uppercase tracking-[0.18em] text-[#8b2e24] font-bold">
+                Validation des Découvertes · Curiosité
+              </p>
+              <h3 id="uiQuizHeading" class="font-engraved text-xl sm:text-2xl font-bold text-[#261d17]">
                 Défi d'Exploration
               </h3>
             </div>
             <div class="flex items-center gap-2">
-              <span id="quizScoreBadge" class="px-3 py-1 bg-[#efe8d8] border border-[#1c1917] rounded font-mono-press text-xs font-bold text-[#1c1917]">
+              <span id="quizScoreBadge" class="px-3.5 py-1.5 bg-[#261d17] text-[#e5c17b] rounded-full text-xs font-bold">
                 Score : 0 / 3
               </span>
               <button onclick="resetCurrentQuiz()" id="uiQuizResetBtn"
-                class="px-2.5 py-1 border border-[#1c1917]/40 rounded font-mono-press text-[11px] uppercase hover:bg-[#efe8d8]">
+                class="px-3 py-1.5 bg-[#eadcc3] hover:bg-[#dfcca8] rounded-full text-xs font-bold text-[#261d17] transition-colors">
                 Recommencer
               </button>
             </div>
@@ -647,189 +750,75 @@
 
           <div id="quizQuestionsContainer" class="space-y-4"></div>
 
-          <div class="bg-[#efe8d8] border border-[#1c1917]/40 p-4 rounded flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="bg-[#eadcc3]/75 border border-[#9e7330]/30 p-4 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
-              <p id="uiShareQuizTitle" class="font-display font-bold text-sm text-[#1c1917]">
+              <p id="uiShareQuizTitle" class="font-display font-bold text-base text-[#261d17]">
                 Partager ce défi avec d'autres explorateurs
               </p>
-              <p id="uiShareQuizDesc" class="font-body text-xs text-[#443c32]">
-                Copiez votre score et le lien de cette escale.
+              <p id="uiShareQuizDesc" class="text-xs text-[#5c4e41]">
+                Copiez votre score et le lien direct vers cette escale.
               </p>
             </div>
             <button onclick="shareQuizResult()" id="uiShareQuizBtn"
-              class="shrink-0 px-3.5 py-2 bg-[#1c1917] text-[#f5efe2] font-mono-press text-xs font-bold uppercase rounded hover:bg-[#7c241b] transition-colors">
+              class="shrink-0 px-4 py-2.5 bg-[#261d17] hover:bg-[#8b2e24] text-[#f9f3e6] text-xs font-bold rounded-full transition-colors">
               📤 Copier le résultat
             </button>
           </div>
         </div>
 
         <!-- ==================================================================
-             ONGLET 3 : PUZZLES 2D & 3D RELIEF AVEC VRAIES PHOTOS + DIFFICULTÉ
+             ONGLET 4 : ACTIVITÉS & FICHE IMPRIMABLE (PDF 1 PAGE)
              ================================================================== -->
-        <div id="panelGames" class="hidden p-4 sm:p-6 space-y-5">
-          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 dotted-rule-bottom">
-            <div>
-              <p id="uiGamesKicker" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold">
-                Observation Visuelle &amp; Relief Spatial
-              </p>
-              <h3 id="uiGamesHeading" class="font-display text-xl font-black text-[#1c1917]">
-                Atelier Casse-Tête 2D &amp; 3D
-              </h3>
-            </div>
-
-            <!-- Bascule Mode 2D Classique vs Mode 3D Relief -->
-            <div class="inline-flex rounded border-2 border-[#1c1917] overflow-hidden">
-              <button id="mode2dBtn" onclick="setPuzzle3DMode(false)"
-                class="px-3 py-1.5 font-mono-press text-xs font-bold bg-[#1c1917] text-[#f5efe2] transition-colors">
-                <span id="uiMode2dLabel">🖼️ Mode 2D</span>
-              </button>
-              <button id="mode3dBtn" onclick="setPuzzle3DMode(true)"
-                class="px-3 py-1.5 font-mono-press text-xs font-bold bg-[#f5efe2] text-[#1c1917] hover:bg-[#efe8d8] transition-colors">
-                <span id="uiMode3dLabel">🧊 Relief 3D</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Sélecteur de difficulté (3 niveaux) + Contrôles -->
-          <div class="bg-[#efe8d8] border border-[#1c1917]/35 p-3.5 rounded space-y-3">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <span id="uiDifficultyLabel" class="font-mono-press text-[11px] uppercase font-bold text-[#443c32]">
-                Niveau de difficulté :
-              </span>
-              <div class="flex flex-wrap gap-1.5">
-                <button onclick="setPuzzleDifficulty(3)" id="diffBtn3"
-                  class="px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#1c1917] text-[#f5efe2]">
-                  Apprenti · 3×3 (9)
-                </button>
-                <button onclick="setPuzzleDifficulty(4)" id="diffBtn4"
-                  class="px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#f5efe2] text-[#1c1917] border border-[#1c1917]/30">
-                  Explorateur · 4×4 (16)
-                </button>
-                <button onclick="setPuzzleDifficulty(5)" id="diffBtn5"
-                  class="px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#f5efe2] text-[#1c1917] border border-[#1c1917]/30">
-                  Maître · 5×5 (25)
-                </button>
-              </div>
-            </div>
-
-            <!-- Contrôle d'inclinaison 3D (visible en mode Relief 3D) -->
-            <div id="puzzle3dTiltControls" class="hidden pt-2 border-t border-[#1c1917]/15 flex flex-wrap items-center justify-between gap-3">
-              <label for="tiltSliderX" class="font-mono-press text-[10px] uppercase font-bold text-[#7c241b]">
-                Inclinaison du plateau 3D :
-              </label>
-              <input id="tiltSliderX" type="range" min="15" max="48" value="32" oninput="update3DTiltAngle()"
-                class="w-32 sm:w-44 accent-[#7c241b]" />
-              <label for="tiltSliderZ" class="font-mono-press text-[10px] uppercase font-bold text-[#443c32]">
-                Rotation :
-              </label>
-              <input id="tiltSliderZ" type="range" min="-22" max="22" value="-8" oninput="update3DTiltAngle()"
-                class="w-28 sm:w-36 accent-[#1c1917]" />
-            </div>
-
-            <!-- Barre de statut & actions -->
-            <div class="pt-2 border-t border-[#1c1917]/15 flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-3 font-mono-press text-xs font-bold">
-                <span id="puzzleMovesBadge" class="text-[#7c241b]">Coups : 0</span>
-                <span id="puzzleTimerBadge" class="text-[#443c32]">⏱️ 00:00</span>
-              </div>
-
-              <div class="flex flex-wrap items-center gap-1.5">
-                <label class="cursor-pointer px-2.5 py-1 bg-[#f5efe2] border border-[#1c1917]/40 rounded font-mono-press text-[11px] font-bold hover:border-[#7c241b]">
-                  📷 Ma photo
-                  <input type="file" accept="image/*" onchange="loadCustomPuzzlePhoto(event)" class="hidden" />
-                </label>
-                <button onclick="togglePuzzleHint()" id="uiHintBtn"
-                  class="px-2.5 py-1 bg-[#f5efe2] border border-[#1c1917]/40 rounded font-mono-press text-[11px] font-bold hover:border-[#7c241b]">
-                  👁️ Modèle
-                </button>
-                <button onclick="shuffleAndStartPuzzle()" id="uiShuffleBtn"
-                  class="px-3 py-1 bg-[#7c241b] text-[#f5efe2] rounded font-mono-press text-[11px] font-bold uppercase hover:bg-[#1c1917]">
-                  Mélanger
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <p id="uiPuzzleInstructions" class="font-body text-xs text-[#443c32]">
-            Touchez une première tuile puis une seconde pour les permuter et reconstituer la scène du lieu.
-          </p>
-
-          <!-- Modèle de référence (affiché sur clic) -->
-          <div id="puzzleHintBox" class="hidden max-w-xs mx-auto engraving-frame rounded p-2">
-            <img id="puzzleHintImg" alt="Modèle du puzzle" class="w-full h-auto rounded block" />
-          </div>
-
-          <!-- Bannière de victoire -->
-          <div id="puzzleWinBanner" class="hidden p-4 bg-[#7c241b] text-[#f5efe2] rounded text-center space-y-2 shadow-md">
-            <p id="puzzleWinText" class="font-display font-bold text-base"></p>
-            <button onclick="sharePuzzleWin()" id="uiSharePuzzleBtn"
-              class="px-3.5 py-1.5 bg-[#f5efe2] text-[#1c1917] font-mono-press text-xs font-bold uppercase rounded">
-              📤 Partager ce score
-            </button>
-          </div>
-
-          <!-- Plateau de jeu 2D / 3D -->
-          <div class="puzzle-3d-wrapper flex justify-center">
-            <div id="puzzleBoard" class="puzzle-board-base puzzle-board-flat w-full max-w-[500px] aspect-[16/10] overflow-hidden">
-              <!-- Tuiles générées dynamiquement à partir du Canvas haute résolution -->
-            </div>
-          </div>
-        </div>
-
-        <!-- ==================================================================
-             ONGLET 4 : ACTIVITÉS IMPRIMABLES (PDF 1 PAGE) & BIBLIOTHÈQUE
-             ================================================================== -->
-        <div id="panelSheet" class="hidden p-4 sm:p-6 space-y-5">
-          <div class="bg-[#efe8d8] border-2 border-[#1c1917] p-4 rounded space-y-3">
+        <div id="panelSheet" class="hidden p-5 sm:p-7 space-y-6">
+          <div class="bg-[#eadcc3]/75 border border-[#9e7330]/35 p-5 rounded-2xl space-y-4">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div>
-                <span id="uiWorksheetKicker" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold">
+                <span id="uiWorksheetKicker" class="text-[11px] uppercase tracking-[0.18em] text-[#8b2e24] font-bold">
                   Carnet d'Exploration Hors-Écran
                 </span>
-                <h3 id="uiWorksheetTitle" class="font-display text-xl font-black text-[#1c1917]">
+                <h3 id="uiWorksheetTitle" class="font-engraved text-xl sm:text-2xl font-bold text-[#261d17]">
                   Fiche d'Activité Imprimable (1 Page)
                 </h3>
-                <p id="uiWorksheetDesc" class="font-body text-xs text-[#443c32] mt-0.5">
-                  Comprend l'illustration du site, un repérage géographique et des pistes de discussion.
+                <p id="uiWorksheetDesc" class="text-xs text-[#5c4e41] mt-0.5">
+                  Comprend la planche du lieu, un repérage cartographique et des pistes de discussion.
                 </p>
               </div>
               <button onclick="window.print()" id="uiPrintWorksheetBtn"
-                class="shrink-0 px-4 py-3 bg-[#7c241b] text-[#f5efe2] font-mono-press text-xs font-bold uppercase tracking-wider rounded shadow hover:bg-[#1c1917] transition-colors">
+                class="shrink-0 px-4 py-3 bg-[#8b2e24] hover:bg-[#261d17] text-[#f9f3e6] text-xs font-bold rounded-full shadow transition-colors">
                 🖨️ Imprimer / PDF 1 page
               </button>
             </div>
 
-            <div class="bg-[#f5efe2] border border-[#1c1917]/30 p-3.5 rounded space-y-3 text-xs">
+            <div class="bg-[#f9f3e6] border border-[#261d17]/12 p-4 rounded-xl space-y-3 text-xs">
               <div>
-                <p id="uiBlankLabelsTitle" class="font-mono-press text-[10px] uppercase font-bold text-[#7c241b] mb-1">
+                <p id="uiBlankLabelsTitle" class="text-[11px] uppercase tracking-wider font-bold text-[#8b2e24] mb-1.5">
                   1. Indices d'observation à compléter :
                 </p>
-                <ol id="worksheetPreviewLabels" class="list-decimal list-inside font-body text-[#1c1917] space-y-1"></ol>
+                <ol id="worksheetPreviewLabels" class="list-decimal list-inside text-[#261d17] space-y-1.5"></ol>
               </div>
-              <div class="pt-2 border-t border-[#1c1917]/15">
-                <p id="uiDiscussionPreviewTitle" class="font-mono-press text-[10px] uppercase font-bold text-[#7c241b] mb-1">
+              <div class="pt-3 border-t border-[#261d17]/12">
+                <p id="uiDiscussionPreviewTitle" class="text-[11px] uppercase tracking-wider font-bold text-[#8b2e24] mb-1.5">
                   2. Pistes de curiosité &amp; discussion :
                 </p>
-                <ul id="worksheetPreviewPrompts" class="list-disc list-inside font-body text-[#1c1917] space-y-1"></ul>
+                <ul id="worksheetPreviewPrompts" class="list-disc list-inside text-[#261d17] space-y-1.5"></ul>
               </div>
             </div>
           </div>
 
-          <!-- Bibliothèque curatée -->
           <div class="space-y-3">
-            <div class="flex items-center justify-between single-rule-bottom pb-1.5">
+            <div class="flex items-center justify-between pb-2 border-b border-[#261d17]/12">
               <div>
-                <span id="uiLibraryKicker" class="font-mono-press text-[10px] uppercase tracking-widest text-[#8c6222] font-bold">
+                <span id="uiLibraryKicker" class="text-[11px] uppercase tracking-[0.18em] text-[#9e7330] font-bold">
                   Sélection Éditoriale · Livres, Atlas &amp; Maquettes
                 </span>
-                <h3 id="uiLibraryTitle" class="font-display text-lg font-black text-[#1c1917]">
+                <h3 id="uiLibraryTitle" class="font-engraved text-lg sm:text-xl font-bold text-[#261d17]">
                   Pour prolonger le voyage
                 </h3>
               </div>
-              <span id="uiAffiliateNote" class="font-mono-press text-[10px] text-[#736859]">Sélection curatée</span>
+              <span id="uiAffiliateNote" class="text-xs text-[#5c4e41]">Sélection curatée</span>
             </div>
 
-            <div id="curatedResourcesList" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+            <div id="curatedResourcesList" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
           </div>
         </div>
 
@@ -837,74 +826,55 @@
     </main>
 
     <!-- ======================================================================
-         ACTE III (PLUS BAS SUR LA PAGE) : RECHERCHE PAR QUESTION & RÉPERTOIRE
+         ACTE III : RÉPERTOIRE DES ÉPISODES & VOTES PAR COEURS (♥)
          ====================================================================== -->
-    <section id="directorySection" class="max-w-7xl mx-auto px-4 sm:px-6 mt-12 pt-8 double-rule-top space-y-6">
+    <section id="directorySection" class="px-4 sm:px-9 mt-14 pt-10 border-t border-[#261d17]/15 space-y-7">
       <div class="max-w-2xl mx-auto text-center space-y-2">
-        <p id="uiDirKicker" class="font-mono-press text-[10px] uppercase tracking-[0.26em] text-[#7c241b] font-bold">
-          Moteur d'Enquête &amp; Répertoire des Épisodes
+        <p id="uiDirKicker" class="text-xs uppercase tracking-[0.24em] text-[#8b2e24] font-bold">
+          Répertoire des Chroniques &amp; Votes du Public
         </p>
-        <h2 id="uiDirTitle" class="font-display text-2xl sm:text-3xl font-black text-[#1c1917]">
-          Posez une Question, Choisissez une Escale
+        <h2 id="uiDirTitle" class="font-engraved text-3xl sm:text-4xl font-extrabold text-[#261d17]">
+          Choisissez votre Prochaine Escale
         </h2>
-        <p id="uiDirDesc" class="font-body text-xs sm:text-sm text-[#443c32]">
-          Saisissez un mot-clé ou votez avec un cœur (♥) pour les lieux que vous aimeriez voir adaptés en film prochainement.
+        <p id="uiDirDesc" class="text-xs sm:text-sm text-[#5c4e41]">
+          Soutenez avec un cœur (♥) les lieux qui vous fascinent le plus : vos votes guident nos prochaines productions documentaires.
         </p>
-
-        <!-- Barre de recherche par question placée plus bas comme demandé -->
-        <div class="pt-2">
-          <div class="relative flex items-center">
-            <input id="questionSearchInput" type="text"
-              oninput="handleQuestionSearch(this.value)"
-              onkeydown="if(event.key==='Enter') executeBestMatchSearch()"
-              placeholder="Ex: Comment faire jaillir l'eau sans pompe ?"
-              class="w-full bg-[#f5efe2] border-2 border-[#1c1917] rounded-l px-3.5 py-2.5 font-body text-xs sm:text-sm text-[#1c1917] placeholder:text-[#736859] focus:outline-none focus:border-[#7c241b]" />
-            <button onclick="executeBestMatchSearch()" id="uiSearchBtn"
-              class="px-4 py-2.5 bg-[#1c1917] text-[#f5efe2] font-mono-press text-xs font-bold uppercase tracking-wider border-2 border-[#1c1917] rounded-r hover:bg-[#7c241b] hover:border-[#7c241b] transition-colors shrink-0">
-              Explorer
-            </button>
-          </div>
-        </div>
-
-        <!-- Questions rapides -->
-        <div id="sampleQuestionsBar" class="flex flex-wrap justify-center gap-1.5 pt-2"></div>
       </div>
 
-      <!-- Grille éditoriale des 6 épisodes avec vote par cœur -->
-      <div id="editorialDirectoryGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div id="editorialDirectoryGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </section>
 
     <!-- PIED DE PAGE ÉDITORIAL (TRIPLE-CLIC SUR "1581" OUVRE L'ATELIER SECRET) -->
-    <footer class="max-w-7xl mx-auto px-4 sm:px-6 mt-12 pt-5 double-rule-top text-center space-y-1.5">
-      <p class="font-display italic text-base text-[#1c1917]">
-        PLACE &amp; ERA · Atlas &amp; Gazette
+    <footer class="px-4 sm:px-9 mt-16 pt-6 border-t border-[#261d17]/15 text-center space-y-1.5">
+      <p class="font-engraved font-bold text-base text-[#261d17]">
+        PLACE &amp; ERA · Atlas &amp; Chroniques
       </p>
-      <p class="font-mono-press text-[11px] text-[#736859]">
+      <p class="text-xs text-[#5c4e41]">
         Cahier I · <span id="secretYearTrigger" onclick="handleSecretYearTap()" class="cursor-default select-none">1581</span> · placeandera.com
       </p>
     </footer>
   </div>
 
   <!-- ========================================================================
-       MODALE SECRÈTE CODE PIN ATELIER (ACCÈS VIA ?atelier=1 OU RACCOURCI)
+       MODALE SECRÈTE CODE PIN ATELIER (ACCÈS VIA ?atelier=1 / Ctrl+Shift+A / 3x 1581)
        ======================================================================== -->
-  <div id="secretPinModal" class="hidden fixed inset-0 z-50 bg-[#1c1917]/75 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-[#f5efe2] border-2 border-[#1c1917] rounded-lg max-w-sm w-full p-5 shadow-2xl space-y-4">
-      <div class="flex items-center justify-between single-rule-bottom pb-2">
-        <span class="font-mono-press text-xs uppercase font-bold text-[#7c241b]">Accès Atelier Créateur</span>
-        <button onclick="closePinModal()" class="font-mono-press text-xs font-bold px-2 py-0.5 border border-[#1c1917] rounded">✕</button>
+  <div id="secretPinModal" class="hidden fixed inset-0 z-50 bg-[#1c1612]/80 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-[#f9f3e6] border border-[#9e7330]/60 rounded-2xl max-w-sm w-full p-6 shadow-2xl space-y-4">
+      <div class="flex items-center justify-between pb-2 border-b border-[#261d17]/12">
+        <span class="text-xs uppercase tracking-widest font-bold text-[#8b2e24]">Accès Atelier Créateur</span>
+        <button onclick="closePinModal()" class="w-7 h-7 rounded-full bg-[#eadcc3] text-xs font-bold">✕</button>
       </div>
-      <p class="font-body text-xs text-[#443c32]">
-        Entrez le code d'accès privé du studio pour gérer les envois et importer des visuels HD :
+      <p class="text-xs text-[#5c4e41]">
+        Entrez le code d'accès privé du studio pour consulter le classement des cœurs et importer des visuels HD :
       </p>
       <input id="secretPinInput" type="password" inputmode="numeric" maxlength="8" placeholder="••••"
         onkeydown="if(event.key==='Enter') verifyCreatorPin()"
-        class="w-full text-center tracking-[0.4em] font-mono-press text-lg bg-[#efe8d8] border-2 border-[#1c1917] rounded py-2 focus:outline-none focus:border-[#7c241b]" />
-      <p id="secretPinError" class="hidden font-mono-press text-[11px] text-[#7c241b] text-center font-bold">
+        class="w-full text-center tracking-[0.4em] text-lg font-bold bg-[#eadcc3] border border-[#261d17]/20 rounded-xl py-2.5 focus:outline-none focus:border-[#8b2e24]" />
+      <p id="secretPinError" class="hidden text-xs text-[#8b2e24] text-center font-semibold">
         Code incorrect.
       </p>
       <button onclick="verifyCreatorPin()"
-        class="w-full py-2.5 bg-[#1c1917] text-[#f5efe2] font-mono-press text-xs font-bold uppercase tracking-wider rounded hover:bg-[#7c241b]">
+        class="w-full py-2.5 bg-[#261d17] hover:bg-[#8b2e24] text-[#f9f3e6] text-xs font-bold uppercase tracking-wider rounded-full transition-colors">
         Déverrouiller l'Atelier
       </button>
     </div>
@@ -914,46 +884,46 @@
        GABARIT D'IMPRESSION PROPRE (PDF 1 PAGE)
        ======================================================================== -->
   <section id="printableWorksheetArea" aria-hidden="true">
-    <div style="border-bottom: 3px double #1c1917; padding-bottom: 8px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: flex-end;">
+    <div style="border-bottom: 2px solid #261d17; padding-bottom: 8px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: flex-end;">
       <div>
-        <div style="font-family: 'Courier Prime', monospace; font-size: 9pt; letter-spacing: 2px; text-transform: uppercase; color: #7c241b; font-weight: bold;">
+        <div style="font-size: 9pt; letter-spacing: 2px; text-transform: uppercase; color: #8b2e24; font-weight: bold;">
           PLACE &amp; ERA · CARNET D'EXPLORATION
         </div>
-        <h1 id="printTitle" style="font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; font-weight: 900; margin: 2px 0;"></h1>
-        <div id="printMeta" style="font-family: 'Courier Prime', monospace; font-size: 9pt; color: #333;"></div>
+        <h1 id="printTitle" style="font-family: 'Cinzel', Georgia, serif; font-size: 19pt; font-weight: 800; margin: 2px 0;"></h1>
+        <div id="printMeta" style="font-size: 9.5pt; color: #333;"></div>
       </div>
-      <div style="text-align: right; font-family: 'Courier Prime', monospace; font-size: 9pt; line-height: 1.8;">
+      <div style="text-align: right; font-size: 9.5pt; line-height: 1.8;">
         <div>Explorateur / Explorer : ___________________</div>
         <div>Date : ___________________________________</div>
       </div>
     </div>
 
-    <div style="background: #f4f1ea; border-left: 4px solid #7c241b; padding: 8px 12px; margin-bottom: 12px;">
-      <div id="printInquiryLabel" style="font-family: 'Courier Prime', monospace; font-size: 8pt; text-transform: uppercase; font-weight: bold; color: #7c241b;">
+    <div style="background: #f4ebd9; border-left: 4px solid #8b2e24; padding: 8px 12px; margin-bottom: 12px;">
+      <div style="font-size: 8.5pt; text-transform: uppercase; font-weight: bold; color: #8b2e24;">
         L'énigme du lieu
       </div>
-      <div id="printQuestion" style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-weight: bold; font-size: 11pt;"></div>
+      <div id="printQuestion" style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-weight: bold; font-size: 11.5pt;"></div>
     </div>
 
-    <div style="border: 1px solid #1c1917; padding: 8px; margin-bottom: 12px;">
-      <div id="printDiagramHeader" style="font-family: 'Courier Prime', monospace; font-size: 8.5pt; text-transform: uppercase; font-weight: bold; margin-bottom: 6px;">
+    <div style="border: 1px solid #261d17; padding: 8px; margin-bottom: 12px;">
+      <div style="font-size: 9pt; text-transform: uppercase; font-weight: bold; margin-bottom: 6px;">
         Partie 1 · Observation de la scène — Complète les indices :
       </div>
       <div style="text-align: center;">
-        <img id="printImageSlot" alt="" style="max-height: 210px; width: auto; margin: 0 auto; border: 1px solid #443c32;" />
+        <img id="printImageSlot" alt="" style="max-height: 210px; width: auto; margin: 0 auto; border-radius: 6px;" />
       </div>
-      <div id="printCalloutLines" style="margin-top: 8px; font-family: 'Courier Prime', monospace; font-size: 9.5pt; line-height: 1.9;"></div>
+      <div id="printCalloutLines" style="margin-top: 8px; font-size: 10pt; line-height: 1.9;"></div>
     </div>
 
-    <div style="border: 1px solid #1c1917; padding: 8px; margin-bottom: 12px; font-size: 9.5pt;">
-      <div id="printGeoHeader" style="font-family: 'Courier Prime', monospace; font-size: 8.5pt; text-transform: uppercase; font-weight: bold; margin-bottom: 4px;">
+    <div style="border: 1px solid #261d17; padding: 8px; margin-bottom: 12px; font-size: 10pt;">
+      <div style="font-size: 9pt; text-transform: uppercase; font-weight: bold; margin-bottom: 4px;">
         Partie 2 · Repérage géographique
       </div>
       <div id="printGeoPrompt" style="line-height: 1.7;"></div>
     </div>
 
-    <div style="border: 1px solid #1c1917; padding: 8px; font-size: 9.5pt;">
-      <div id="printDiscussionHeader" style="font-family: 'Courier Prime', monospace; font-size: 8.5pt; text-transform: uppercase; font-weight: bold; margin-bottom: 6px;">
+    <div style="border: 1px solid #261d17; padding: 8px; font-size: 10pt;">
+      <div style="font-size: 9pt; text-transform: uppercase; font-weight: bold; margin-bottom: 6px;">
         Partie 3 · Curiosité &amp; discussion
       </div>
       <div id="printPromptsSlot" style="line-height: 1.8;"></div>
@@ -962,7 +932,7 @@
 
   <script>
     /* ==========================================================================
-       1. BASE DE DONNÉES : 6 LIEUX, VISUELS GOOGLE DRIVE / FLOW, AMBIANCES & QUIZ
+       1. BASE DE DONNÉES : COLLECTIONS EXACTES DU SHEET, PHOTOS DRIVE & DOUBLE PUZZLE
        ========================================================================== */
     const PLACES = [
       {
@@ -971,58 +941,63 @@
         lat: 41.9639,
         lon: 12.7962,
         unesco: 'UNESCO 1025',
-        themeKey: 'water',
+        themeKey: 'prowess',
         particleType: 'water',
         baseHearts: 64,
         keywords: 'eau fontaine pompe gravite tivoli italie renaissance orgue hydraulique pression tunnel aniene water fountain pump gravity organ',
+        // Puzzle 2D = Carte ancienne d'Italie (1579) ; Puzzle 3D = Chute & jets de Tivoli
+        map2dDriveId: '1OStmoyfb-zRgNYf65K-UXylzP5XNY_0C',
+        relief3dDriveId: '1QS380mk6TGnlp1hpu92IMHsolpuA4XGF',
         shots: [
           {
-            driveId: '11rTmfvwSltZjFrV7SwJRAFFf6o7jBv-7',
-            code: 'Intro-Villa-d-Este',
+            driveId: '1a4IKvMgJ3MJFB_A53nHPggeQIaXuyEAP',
+            code: 'Tivoli · Panorama',
             labelFr: 'Les terrasses & cyprès de Tivoli',
             labelEn: 'Terraces & Cypresses of Tivoli'
           },
           {
-            driveId: '1a4IKvMgJ3MJFB_A53nHPggeQIaXuyEAP',
-            code: 'r36-tivoli-vue-haute',
-            labelFr: 'Vue plongeante sur la colline',
-            labelEn: 'High Vista Over the Hillside'
-          },
-          {
             driveId: '1fQodU0x6Au9z1mPdf87VVYoE44AVG_xE',
-            code: 'r36-allee-fontaines',
+            code: 'Cento Fontane',
             labelFr: "L'Allée des Cent Fontaines",
             labelEn: 'Alley of a Hundred Fountains'
           },
           {
             driveId: '11OcAeJ28zvZ2QiJfXyltRn2gxS5YOdBQ',
-            code: 'r34-cardinal-falaise',
+            code: 'Le Cardinal',
             labelFr: 'Le Cardinal face au relief abrupt',
             labelEn: 'The Cardinal Facing the Steep Slope'
           },
           {
             driveId: '1QS380mk6TGnlp1hpu92IMHsolpuA4XGF',
-            code: 'v18-jets',
+            code: 'Les Jets',
             labelFr: 'Jaillissement & brume fraîche',
             labelEn: 'Rising Jets & Cool Mist'
           },
           {
             driveId: '1iCKHrSthLOOrWoPl8KngNooFIBOYsW25',
-            code: 'r37-promenade-jardin',
+            code: 'Les Jardins',
             labelFr: 'Promenade sous les frondaisons',
             labelEn: 'Stroll Beneath the Canopy'
+          },
+          {
+            driveId: '1OStmoyfb-zRgNYf65K-UXylzP5XNY_0C',
+            code: 'Carte · 1579',
+            labelFr: "Carte ancienne d'Italie (1579)",
+            labelEn: 'Antique Map of Italy (1579)'
           }
         ],
         fr: {
-          collection: 'Ingénierie & Eau',
+          collection: 'Grandes prouesses humaines',
           title: "Villa d'Este",
           location: 'Tivoli, Latium · Italie',
           era: 'Renaissance · v. 1550–1572',
           coordsText: '41° 57′ 47″ N, 12° 47′ 46″ E',
-          sampleQuestion: "Comment faire chanter des centaines de fontaines sans pompe ?",
+          sampleQuestion: "Fontaines sans pompe ?",
           centralQuestion: "Comment faire jaillir, chanter et tonner des centaines de fontaines monumentales sur une colline escarpée sans aucune pompe mécanique ?",
-          plateTitle: "Les jardins suspendus de Tivoli · Récit visuel du studio",
+          plateTitle: "Les jardins suspendus de Tivoli · Récit visuel",
           plateSource: "Archives visuelles PLACE & ERA · Tivoli, Italie",
+          puzzle2dCaption: "Fragment cartographique ancien d'Italie (1579) à reconstituer",
+          puzzle3dCaption: "Les jets & cascades de Tivoli sculptés en relief 3D",
           narrative: "À la tombée du jour sur les hauteurs de Tivoli, l'air brûlant de la campagne romaine cède soudain place à une fraîcheur saisissante. Sous l'ombre dense des grands cyprès, le murmure de cinq cents filets d'eau se mêle au grondement sourd d'une cascade qui fait vibrer la pierre sous les pas. En 1550, le cardinal Hippolyte II d'Este rêvait d'un palais où l'eau ne serait pas un simple décor, mais une présence vivante, musicale et presque magique.",
           atmosphere: "Imaginez les promeneurs du XVIe siècle gravissant ces escaliers de travertin humides : à chaque palier, une brume fine rafraîchit le visage, la lumière dorée traverse les arcs liquides et, soudain, un orgue de pierre se met à jouer seul au milieu du jardin, porté par le souffle invisible de l'eau.",
           quote: {
@@ -1071,15 +1046,17 @@
           ]
         },
         en: {
-          collection: 'Water & Wonder',
+          collection: 'Great Human Feats',
           title: "Villa d'Este",
           location: 'Tivoli, Lazio · Italy',
           era: 'Renaissance · c. 1550–1572',
           coordsText: '41° 57′ 47″ N, 12° 47′ 46″ E',
-          sampleQuestion: "How to make hundreds of fountains sing without pumps?",
+          sampleQuestion: "Fountains without pumps?",
           centralQuestion: "How can hundreds of monumental fountains shoot, sing, and thunder across a steep hillside without a single mechanical pump?",
-          plateTitle: "Hanging Water Gardens of Tivoli · Studio Visual Plate",
+          plateTitle: "Hanging Water Gardens of Tivoli · Visual Story",
           plateSource: "PLACE & ERA Visual Archives · Tivoli, Italy",
+          puzzle2dCaption: "Torn 1579 Antique Map of Italy to reassemble",
+          puzzle3dCaption: "Cascading fountains of Tivoli sculpted in 3D relief",
           narrative: "As dusk settles over the hills of Tivoli, the dry heat of the Roman countryside gives way to a sudden, enveloping coolness. Beneath tall, dark cypresses, the whisper of five hundred water jets blends with the deep thunder of a cascade vibrating beneath your feet. In 1550, Cardinal Ippolito II d'Este envisioned a villa where water would be a living, musical presence.",
           atmosphere: "Picture 16th-century visitors climbing damp travertine stairs: at every terrace, cool mist brushes their faces, golden light pierces liquid arches, and suddenly a stone organ begins playing on its own, driven by the invisible breath of falling water.",
           quote: {
@@ -1134,28 +1111,32 @@
         lat: 59.0486,
         lon: -3.3417,
         unesco: 'UNESCO 514',
-        themeKey: 'habitat',
+        themeKey: 'daily',
         particleType: 'embers',
         baseHearts: 58,
         keywords: 'skara brae ecosse orcades neolithique maison pierre sans bois mobilier tempete foyer stone house fire neolithic',
+        map2dDriveId: null,
+        relief3dDriveId: '1YIS0YSuADrLxMEvOsHAOOnqPpnCQwzpI',
         shots: [
           {
             driveId: '1YIS0YSuADrLxMEvOsHAOOnqPpnCQwzpI',
-            code: 'Intro-Skara-Brae',
+            code: 'Baie de Skaill',
             labelFr: 'Le village de pierre face aux vents des Orcades',
             labelEn: 'Stone Village Facing the Orkney Gales'
           }
         ],
         fr: {
-          collection: 'Habitat & Quotidien',
+          collection: 'Vie quotidienne à travers les siècles',
           title: "Skara Brae",
           location: 'Archipel des Orcades · Écosse',
           era: 'Néolithique · v. 3180–2500 av. J.-C.',
           coordsText: '59° 02′ 55″ N, 3° 20′ 35″ O',
-          sampleQuestion: "Comment vivre au chaud il y a 5 000 ans sur une île sans arbres ?",
+          sampleQuestion: "Village sous les dunes ?",
           centralQuestion: "À quoi ressemblait l'intimité d'un foyer humain il y a cinq mille ans, lorsque les tempêtes de l'Atlantique balayaient une île sans arbres ?",
           plateTitle: "Les demeures semi-enterrées de la baie de Skaill · Orcades",
           plateSource: "Archives visuelles PLACE & ERA · Écosse",
+          puzzle2dCaption: "Carte marine déchirée des îles Orcades & baie de Skaill",
+          puzzle3dCaption: "Intérieur en pierre & foyer de Skara Brae en relief 3D",
           narrative: "Au-dehors, les vagues glacées de l'Atlantique Nord frappent la baie de Skaill et le vent siffle sans relâche sur la lande rase. Mais dès que l'on franchit le couloir bas et couvert menant au cœur de la maison, le tumulte s'éteint : une lueur orangée danse au centre de la pièce, l'odeur chaude de la tourbe qui se consume emplit l'air, et les parois de pierre gardent précieusement la chaleur du foyer.",
           atmosphere: "Pendant près de cinq millénaires, une épaisse dune de sable a protégé ce village comme une capsule temporelle. En poussant la porte, on découvre une vie étonnamment organisée : un dressoir de pierre dressé face à l'entrée pour exposer les objets précieux, deux lits douillets bordés de dalles et des bassins étanches creusés à même le sol.",
           quote: {
@@ -1204,15 +1185,17 @@
           ]
         },
         en: {
-          collection: 'Daily Life & Habitat',
+          collection: 'Daily Life Across the Centuries',
           title: "Skara Brae",
           location: 'Orkney Archipelago · Scotland',
           era: 'Neolithic · c. 3180–2500 BCE',
           coordsText: '59° 02′ 55″ N, 3° 20′ 35″ W',
-          sampleQuestion: "How to stay warm 5,000 years ago on a treeless island?",
+          sampleQuestion: "Village buried under dunes?",
           centralQuestion: "What did the warmth and intimacy of home feel like five thousand years ago when North Atlantic gales swept across a treeless island?",
           plateTitle: "Earth-Sheltered Dwellings of the Bay of Skaill · Orkney",
           plateSource: "PLACE & ERA Visual Archives · Scotland",
+          puzzle2dCaption: "Torn antique chart of the Orkney Islands & Bay of Skaill",
+          puzzle3dCaption: "Stone hearth & chamber of Skara Brae in 3D relief",
           narrative: "Outside, icy North Atlantic rollers crash onto the Bay of Skaill while wind howls across bare moorland. Yet the moment you duck through the low, roofed stone passage into the heart of the house, the roar fades: an amber glow dances at the center of the room, the warm scent of burning peat fills the air, and thick stone walls hold the hearth's heat.",
           atmosphere: "For nearly five millennia, a deep sand dune sealed this village like a time capsule. Stepping inside reveals an astonishingly thoughtful home: a tiered stone dresser facing the doorway, two cozy stone-framed beds, and watertight floor tanks.",
           quote: {
@@ -1267,21 +1250,25 @@
         lat: 23.8589,
         lon: 72.1017,
         unesco: 'UNESCO 922',
-        themeKey: 'water',
+        themeKey: 'prowess',
         particleType: 'water',
         baseHearts: 51,
         keywords: 'puits souterrain mousson inde gujarat patan escalier sculpture rani ki vav stepwell underground water',
+        map2dDriveId: null,
+        relief3dDriveId: null,
         shots: [],
         fr: {
-          collection: 'Ingénierie & Eau',
+          collection: 'Grandes prouesses humaines',
           title: "Rani-ki-Vav (Le Puits de la Reine)",
           location: 'Patan, Gujarat · Inde',
           era: 'Dynastie Solanki · XIe siècle',
           coordsText: '23° 51′ 32″ N, 72° 06′ 06″ E',
-          sampleQuestion: "Pourquoi descendre sept étages sous terre pour trouver un temple ?",
+          sampleQuestion: "Temple souterrain en Inde ?",
           centralQuestion: "Pourquoi creuser et sculpter un sanctuaire inversé sur sept niveaux sous la terre plutôt que d'ériger une tour vers le ciel ?",
           plateTitle: "Les galeries souterraines sculptées de Patan · Gujarat",
           plateSource: "Archives architecturales PLACE & ERA · Patan, Inde",
+          puzzle2dCaption: "Carte ancienne déchirée du Gujarat & fleuve Sarasvati",
+          puzzle3dCaption: "Les sept paliers souterrains de Patan en relief 3D",
           narrative: "Sous le soleil éclatant des plaines du Gujarat, la chaleur semble faire trembler l'horizon. Mais dès que l'on franchit les premières marches de Rani-ki-Vav, la lumière se fait douce, bleutée, et l'air baisse de plusieurs degrés. À chaque palier descendu vers les profondeurs, le silence s'épaissit et des centaines de visages sculptés dans le grès ocre émergent de la pénombre.",
           atmosphere: "Au XIe siècle, ce puits à degrés n'était pas seulement une réserve vitale d'eau de mousson : c'était un lieu de rencontre frais, paisible et sacré où l'écho des pas et le tintement des cruches accompagnaient la descente vers le miroir d'eau calme tout au fond du puits.",
           quote: {
@@ -1330,15 +1317,17 @@
           ]
         },
         en: {
-          collection: 'Water & Wonder',
+          collection: 'Great Human Feats',
           title: "Rani-ki-Vav (The Queen's Stepwell)",
           location: 'Patan, Gujarat · India',
           era: 'Solanki Dynasty · 11th Century',
           coordsText: '23° 51′ 32″ N, 72° 06′ 06″ E',
-          sampleQuestion: "Why descend seven stories underground to find a temple?",
+          sampleQuestion: "Underground temple in India?",
           centralQuestion: "Why excavate and sculpt an inverted sanctuary seven levels beneath the earth instead of raising a tower toward the sky?",
           plateTitle: "Subterranean Sculpted Galleries of Patan · Gujarat",
           plateSource: "PLACE & ERA Visual Archives · Patan, India",
+          puzzle2dCaption: "Torn antique map fragment of Gujarat & Sarasvati River",
+          puzzle3dCaption: "Seven subterranean gallery tiers in 3D relief",
           narrative: "Under the blazing sun of the Gujarat plains, heat shimmers across the horizon. Yet the moment you step down into Rani-ki-Vav, daylight softens to a cool twilight and the air drops by several degrees. With every descending terrace, silence deepens and hundreds of figures carved in warm sandstone emerge from the shadows.",
           atmosphere: "In the 11th century, this stepwell was far more than a vital monsoon reservoir: it was a tranquil, shaded gathering place where echoing footsteps and the chime of water jars accompanied visitors down to the still mirror of water below.",
           quote: {
@@ -1393,21 +1382,25 @@
         lat: 6.8444,
         lon: 158.3356,
         unesco: 'UNESCO 1503',
-        themeKey: 'megalithic',
+        themeKey: 'prowess',
         particleType: 'water',
         baseHearts: 49,
         keywords: 'nan madol pacifique micronesie pohnpei basalte ilots venise lagons pierre megalithe pacific basalt islands',
+        map2dDriveId: null,
+        relief3dDriveId: null,
         shots: [],
         fr: {
-          collection: 'Mégalithes & Lagons',
+          collection: 'Grandes prouesses humaines',
           title: "Nan Madol",
           location: 'Île de Pohnpei · Micronésie',
           era: 'Dynastie Saudeleur · v. 1200–1500',
           coordsText: '6° 50′ 41″ N, 158° 20′ 06″ E',
-          sampleQuestion: "Comment une cité de basalte noir a-t-elle surgi au milieu d'un lagon ?",
+          sampleQuestion: "Cité de basalte sur lagon ?",
           centralQuestion: "Comment une société insulaire isolée au milieu du Pacifique a-t-elle érigé 92 îlots artificiels avec des colonnes de basalte pesant des dizaines de tonnes ?",
           plateTitle: "Les enceintes de basalte noir sur le récif de Pohnpei",
           plateSource: "Archives visuelles PLACE & ERA · Micronésie",
+          puzzle2dCaption: "Carte marine ancienne du récif de Pohnpei & canaux",
+          puzzle3dCaption: "Les murailles de basalte de Nan Douwas en relief 3D",
           narrative: "À marée haute, les pirogues glissent silencieusement entre d'immenses murailles de pierre sombre qui semblent surgir directement des eaux turquoise du lagon. Le clapotis régulier des vagues contre le récif corallien et le bruissement de la mangrove accompagnent la découverte de Nan Madol, cité cérémonielle posée entre terre et océan.",
           atmosphere: "Nul mortier ne lie ces immenses prismes de basalte empilés comme des troncs d'arbres géants : seule la gravité, l'équilibre parfait des pierres et la patience de générations entières ont permis de dresser cette « Venise du Pacifique » au bout du monde.",
           quote: {
@@ -1456,15 +1449,17 @@
           ]
         },
         en: {
-          collection: 'Megaliths & Lagoons',
+          collection: 'Great Human Feats',
           title: "Nan Madol",
           location: 'Pohnpei Island · Micronesia',
           era: 'Saudeleur Dynasty · c. 1200–1500',
           coordsText: '6° 50′ 41″ N, 158° 20′ 06″ E',
-          sampleQuestion: "How did a black basalt city rise straight out of a coral lagoon?",
+          sampleQuestion: "Basalt city on a lagoon?",
           centralQuestion: "How did an isolated Pacific island society raise 92 artificial islets using columnar basalt logs weighing tens of tons?",
           plateTitle: "Black Basalt Enclosures on the Reef of Pohnpei",
           plateSource: "PLACE & ERA Visual Archives · Micronesia",
+          puzzle2dCaption: "Torn nautical chart of Pohnpei's reef & canals",
+          puzzle3dCaption: "Black basalt enclosures of Nan Douwas in 3D relief",
           narrative: "At high tide, canoes glide silently between towering walls of dark stone rising straight from turquoise lagoon waters. The gentle lap of waves against the coral reef and the rustle of coastal mangroves set the rhythm of Nan Madol, a ceremonial city suspended between land and ocean.",
           atmosphere: "Not a drop of mortar binds these massive basalt prisms stacked like giant timber logs—only gravity, careful balance, and the patient teamwork of generations raised this 'Venice of the Pacific.'",
           quote: {
@@ -1523,6 +1518,8 @@
         particleType: 'dust',
         baseHearts: 45,
         keywords: 'ani turquie armenie route de la soie cathedrale arcs brises gothique trdat tuf silk road pointed arches',
+        map2dDriveId: null,
+        relief3dDriveId: null,
         shots: [],
         fr: {
           collection: 'Civilisations',
@@ -1530,10 +1527,12 @@
           location: 'Province de Kars · Turquie',
           era: 'Apogée Bagratide · Xe–XIe siècles',
           coordsText: '40° 30′ 27″ N, 43° 34′ 22″ E',
-          sampleQuestion: "Comment une capitale de 100 000 habitants est-elle devenue une cité silencieuse ?",
+          sampleQuestion: "Cité silencieuse de la Soie ?",
           centralQuestion: "Comment une métropole de plus de cent mille habitants sur la Route de la Soie a-t-elle pu devenir une cité silencieuse au bord d'une gorge ?",
           plateTitle: "Les remparts de tuf rouge et la cathédrale sur le plateau d'Ani",
           plateSource: "Archives visuelles PLACE & ERA · Hauts plateaux d'Anatolie",
+          puzzle2dCaption: "Carte ancienne déchirée des caravanes d'Anatolie & Caucase",
+          puzzle3dCaption: "Les arcs brisés de la cathédrale d'Ani en relief 3D",
           narrative: "Sur ce vaste plateau balayé par le vent des hautes terres, seules les hautes herbes dorées ondulent désormais entre les coupoles de pierre rose et ocre. Pourtant, autour de l'an mil, les rues d'Ani résonnaient des langues des marchands venus de Byzance, de Perse et d'Asie centrale, chargés de soieries, d'épices et de manuscrits enluminés.",
           atmosphere: "En pénétrant dans la grande cathédrale achevée en 1001, le regard est aussitôt aspiré vers le haut par l'élancement vertigineux de ses arcs brisés : l'architecte Trdat venait d'inventer, avec un siècle d'avance, la grâce lumineuse de l'art gothique.",
           quote: {
@@ -1587,10 +1586,12 @@
           location: 'Kars Province · Turkey',
           era: 'Bagratid Golden Age · 10th–11th C.',
           coordsText: '40° 30′ 27″ N, 43° 34′ 22″ E',
-          sampleQuestion: "How did a Silk Road capital of 100,000 people become a silent city?",
+          sampleQuestion: "Silent Silk Road city?",
           centralQuestion: "How did a Silk Road metropolis of over a hundred thousand people become a silent city perched beside a highland gorge?",
           plateTitle: "Red Tuff Ramparts & Cathedral on the Plateau of Ani",
           plateSource: "PLACE & ERA Visual Archives · Anatolian Highlands",
+          puzzle2dCaption: "Torn caravan map of Anatolia & the Akhourian Gorge",
+          puzzle3dCaption: "Pointed arches of Ani Cathedral in 3D relief",
           narrative: "Across this wide highland plateau swept by mountain winds, tall golden grasses now ripple between domes of rose and ochre stone. Yet around the year 1000, Ani's streets buzzed with merchants from Byzantium, Persia, and Central Asia trading silks, spices, and illuminated manuscripts.",
           atmosphere: "Stepping inside the great cathedral completed in 1001, your eyes are drawn upward by soaring pointed arches: master architect Trdat had anticipated the airy grace of European Gothic architecture by more than a century.",
           quote: {
@@ -1649,6 +1650,8 @@
         particleType: 'embers',
         baseHearts: 47,
         keywords: 'cahokia amerique mississippi pyramide terre tertre monks mound illinois paniers soleil earth pyramid',
+        map2dDriveId: null,
+        relief3dDriveId: null,
         shots: [],
         fr: {
           collection: 'Civilisations',
@@ -1656,10 +1659,12 @@
           location: 'Illinois · États-Unis',
           era: 'Civilisation du Mississippi · v. 1050–1350',
           coordsText: '38° 39′ 14″ N, 90° 03′ 43″ O',
-          sampleQuestion: "Une pyramide de terre plus vaste que Khéops bâtie à la force des bras ?",
+          sampleQuestion: "Pyramide de terre géante ?",
           centralQuestion: "Comment une cité nord-américaine sans roue ni bêtes de somme a-t-elle érigé une pyramide de terre plus vaste à sa base que celle de Khéops ?",
           plateTitle: "Le Tertre des Moines (Monks Mound) & la grande esplanade du Mississippi",
           plateSource: "Archives visuelles PLACE & ERA · Vallée du Mississippi",
+          puzzle2dCaption: "Carte ancienne déchirée de la vallée du Mississippi",
+          puzzle3dCaption: "Les quatre terrasses de Monks Mound en relief 3D",
           narrative: "Au lever du soleil sur la grande plaine du Mississippi, les premiers rayons frappent le sommet d'une colline monumentale à quatre terrasses d'où s'élève la fumée des feux cérémoniels. Au XIIe siècle, Cahokia rassemblait près de vingt mille habitants autour de places vibrantes, de marchés fluviaux et d'un grand cercle de poteaux de cèdre alignés sur les saisons.",
           atmosphere: "Sans aucune roue ni animal de trait, des milliers de femmes et d'hommes ont façonné cette montagne sacrée panier après panier, tissant dans la terre même une mémoire collective tournée vers le soleil et le fleuve.",
           quote: {
@@ -1713,10 +1718,12 @@
           location: 'Illinois · United States',
           era: 'Mississippian Culture · c. 1050–1350',
           coordsText: '38° 39′ 14″ N, 90° 03′ 43″ W',
-          sampleQuestion: "An earthen pyramid wider than Giza built entirely by hand?",
+          sampleQuestion: "Giant earthen pyramid?",
           centralQuestion: "How did a North American city without wheels or draft animals build an earthen pyramid with a larger base than the Great Pyramid of Giza?",
           plateTitle: "Monks Mound & the Grand Plaza of the Mississippi",
           plateSource: "PLACE & ERA Visual Archives · Mississippi Valley",
+          puzzle2dCaption: "Torn antique map of the Mississippi River valley",
+          puzzle3dCaption: "Four terraces of Monks Mound in 3D relief",
           narrative: "At sunrise over the wide Mississippi floodplain, first light strikes the summit of a four-terraced monumental hill where ceremonial hearth smoke rises into the morning air. In the 12th century, Cahokia was home to nearly twenty thousand people gathered around lively plazas, river markets, and a great circle of cedar posts aligned with the sun.",
           atmosphere: "Without wheels or draft animals, thousands of people shaped this sacred earthen mountain basket by basket, weaving a shared monument between river and sky.",
           quote: {
@@ -1768,152 +1775,270 @@
     ];
 
     /* ==========================================================================
-       2. TRADUCTIONS DE L'INTERFACE (SANS "ÉCOLE À LA MAISON" / "HOMESCHOOL")
+       2. TRADUCTIONS DE L'INTERFACE (COLLECTIONS EXACTES DE LA BANQUE DE SUJETS)
        ========================================================================== */
     const UI_STRINGS = {
       fr: {
-        headerSubtitle: "Cahier I · Atlas & Gazette d'Exploration",
-        codexBtn: "Le Codex",
-        jumpSearch: "Explorer les lieux",
-        kicker: "Exploration · Activités · Curiosité",
-        tagline: "Atlas Géographique & Chroniques du Génie Humain",
-        codexInsideDesc: "Faites tourner le globe terrestre, plongez dans l'atmosphère de six lieux extraordinaires, résolvez leurs énigmes et assemblez leurs planches d'archives.",
-        codexEnterBtn: "Entrer dans l'Atlas →",
+        headerSubtitle: "Un lieu · Une époque · Une trace",
+        navAtlasText: "Globe & Chroniques",
+        navDirectoryText: "Toutes les Escales",
+        kicker: "Atlas Ancien · Récits · Curiosité",
+        tagline: "Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.",
+        heroSearchLabel: "Posez une question ou cherchez un lieu",
+        searchPlaceholder: "Posez une question ou cherchez un lieu…",
+        searchBtn: "Explorer",
         collectionsLabel: "Collections :",
         themes: {
           all: "Toutes (6)",
-          water: "Ingénierie & Eau",
-          megalithic: "Mégalithes & Lagons",
-          habitat: "Habitat & Quotidien",
+          prowess: "Grandes prouesses humaines",
+          daily: "Vie quotidienne à travers les siècles",
           civilizations: "Civilisations"
         },
-        mapTitleGlobe: "Globe Terrestre d'Expédition",
-        mapTitle2D: "Carte Régionale Détaillée",
-        mapHintGlobe: "Faites pivoter le globe ou molette pour plonger sur une région",
-        mapHint2D: "Glissez pour explorer la région · Cliquez « Globe 3D » pour dézoomer",
-        backToGlobe: "🌐 Globe 3D",
+        mapTitleGlobe: "Sphère Terrestre Ancienne",
+        mapTitle2D: "Feuillet Régional Déchiré",
+        mapHintGlobe: "Faites pivoter la sphère ou zoomez pour plonger sur une contrée",
+        mapHint2D: "Explorez la contrée · Cliquez « Globe 3D » pour revenir à la sphère",
         toggle2D: "🗺️ Carte 2D",
         toggle3D: "🌐 Globe 3D",
         stopsLabel: "Escales du Cahier I",
-        clickStopHint: "Touchez pour voyager",
+        clickStopHint: "Sélectionnez un lieu",
         heartLabel: "Soutenir",
-        tabStory: "📜 Récit & Lieu",
-        tabQuiz: "🧠 Défi Quiz",
-        tabGames: "🧩 Puzzles 2D/3D",
-        tabSheet: "🖨️ Activités",
+        tabStory: "La Chronique",
+        tabGames: "Puzzles 2D & 3D",
+        tabQuiz: "Quiz",
+        tabSheet: "Activités & Fiche",
         inquiryLabel: "L'Énigme du Lieu",
-        playWithPlate: "🧩 Assembler en puzzle →",
-        atmosphereTitle: "Atmosphère & vie sur place",
+        playWithPlate: "🧩 Reconstituer la carte →",
+        atmosphereTitle: "Atmosphère & trace vivante",
         quoteBadge: "❝ Témoignage d'Époque",
-        secretTitle: "Le secret des bâtisseurs",
-        goGamesBtn: "🧩 Casse-tête 2D / 3D →",
+        secretTitle: "L'empreinte du génie humain",
+        goGamesBtn: "🧩 Carte déchirée 2D & Relief 3D →",
         startQuizBtn: "🧠 Relever le défi Quiz →",
-        quizKicker: "Validation des Découvertes · Famille & Curieux",
+        quizKicker: "Validation des Découvertes · Curiosité",
         quizHeading: "Défi d'Exploration",
         quizReset: "Recommencer",
         shareQuizTitle: "Partager ce défi avec d'autres explorateurs",
-        shareQuizDesc: "Copiez votre score et le lien de cette escale.",
+        shareQuizDesc: "Copiez votre score et le lien direct vers cette escale.",
         shareQuizBtn: "📤 Copier le résultat",
-        gamesKicker: "Observation Visuelle & Relief Spatial",
-        gamesHeading: "Atelier Casse-Tête 2D & 3D",
-        mode2dLabel: "🖼️ Mode 2D",
-        mode3dLabel: "🧊 Relief 3D",
-        difficultyLabel: "Niveau de difficulté :",
+        gamesKicker: "Fragments d'Archives & Relief Spatial",
+        gamesHeading: "Reconstitution 2D & 3D",
+        mode2dLabel: "📜 2D · Carte ancienne",
+        mode3dLabel: "🧊 3D · Monument en relief",
+        difficultyLabel: "Nombre de fragments :",
         hintBtn: "👁️ Modèle",
         shuffleBtn: "Mélanger",
-        puzzleInstructions: "Touchez une première tuile puis une seconde pour les permuter et reconstituer la scène du lieu.",
+        puzzleInstructions: "Touchez un premier fragment puis un second pour les permuter et reconstituer le document complet.",
         sharePuzzleBtn: "📤 Partager ce score",
         worksheetKicker: "Carnet d'Exploration Hors-Écran",
         worksheetTitle: "Fiche d'Activité Imprimable (1 Page)",
-        worksheetDesc: "Comprend l'illustration du site, un repérage géographique et des pistes de discussion.",
+        worksheetDesc: "Comprend la planche du lieu, un repérage cartographique et des pistes de discussion.",
         printBtn: "🖨️ Imprimer / PDF 1 page",
         blankLabelsTitle: "1. Indices d'observation à compléter :",
         discussionPreviewTitle: "2. Pistes de curiosité & discussion :",
         libraryKicker: "Sélection Éditoriale · Livres, Atlas & Maquettes",
         libraryTitle: "Pour prolonger le voyage",
         affiliateNote: "Sélection curatée",
-        dirKicker: "Moteur d'Enquête & Répertoire des Épisodes",
-        dirTitle: "Posez une Question, Choisissez une Escale",
-        dirDesc: "Saisissez un mot-clé ou votez avec un cœur (♥) pour les lieux que vous aimeriez voir adaptés en film prochainement.",
-        searchPlaceholder: "Ex: Comment faire chanter des fontaines sans pompe ?",
-        searchBtn: "Explorer"
+        dirKicker: "Répertoire des Chroniques & Votes du Public",
+        dirTitle: "Choisissez votre Prochaine Escale",
+        dirDesc: "Soutenez avec un cœur (♥) les lieux qui vous fascinent le plus : vos votes guident nos prochaines productions documentaires."
       },
       en: {
-        headerSubtitle: "Volume I · World Atlas & Explorer Gazette",
-        codexBtn: "The Codex",
-        jumpSearch: "Explore Places",
-        kicker: "Exploration · Activities · Curiosity",
-        tagline: "Geographic Atlas & Chronicles of Human Ingenuity",
-        codexInsideDesc: "Spin the terrestrial globe, step into the atmosphere of six extraordinary places, solve their mysteries, and rebuild their archival plates.",
-        codexEnterBtn: "Enter the Atlas →",
+        headerSubtitle: "One Place · One Era · One Trace",
+        navAtlasText: "Globe & Chronicles",
+        navDirectoryText: "All Expeditions",
+        kicker: "Antique Atlas · Stories · Curiosity",
+        tagline: "Turn the weathered pages of time and explore the places where human ingenuity shaped the world.",
+        heroSearchLabel: "Ask a question or search a place",
+        searchPlaceholder: "Ask a question or search a place…",
+        searchBtn: "Explore",
         collectionsLabel: "Collections:",
         themes: {
           all: "All (6)",
-          water: "Water & Wonder",
-          megalithic: "Megaliths & Lagoons",
-          habitat: "Daily Life & Habitat",
+          prowess: "Great Human Feats",
+          daily: "Daily Life Across the Centuries",
           civilizations: "Civilizations"
         },
-        mapTitleGlobe: "Expedition Terrestrial Globe",
-        mapTitle2D: "Detailed Regional Map",
-        mapHintGlobe: "Drag to spin the globe or scroll to dive into a region",
-        mapHint2D: "Drag to pan region · Click '3D Globe' to zoom back out",
-        backToGlobe: "🌐 3D Globe",
-        toggle2D: "🗺️ 2D Region",
+        mapTitleGlobe: "Antique Terrestrial Sphere",
+        mapTitle2D: "Torn Regional Map Leaf",
+        mapHintGlobe: "Spin the sphere or zoom in to dive into a region",
+        mapHint2D: "Explore the region · Click '3D Globe' to return to the sphere",
+        toggle2D: "🗺️ 2D Map",
         toggle3D: "🌐 3D Globe",
         stopsLabel: "Volume I Stops",
-        clickStopHint: "Tap to travel",
+        clickStopHint: "Select a place",
         heartLabel: "Support",
-        tabStory: "📜 Story & Place",
-        tabQuiz: "🧠 Quiz Challenge",
-        tabGames: "🧩 2D/3D Puzzles",
-        tabSheet: "🖨️ Activities",
+        tabStory: "The Chronicle",
+        tabGames: "2D & 3D Puzzles",
+        tabQuiz: "Quiz",
+        tabSheet: "Activities & Sheet",
         inquiryLabel: "Central Mystery",
-        playWithPlate: "🧩 Play as puzzle →",
-        atmosphereTitle: "Atmosphere & Life On Site",
+        playWithPlate: "🧩 Reassemble map →",
+        atmosphereTitle: "Atmosphere & Living Trace",
         quoteBadge: "❝ Primary Source Testimony",
-        secretTitle: "The Builders' Secret",
-        goGamesBtn: "🧩 2D / 3D Puzzle →",
+        secretTitle: "The Mark of Human Ingenuity",
+        goGamesBtn: "🧩 Torn 2D Map & 3D Relief →",
         startQuizBtn: "🧠 Take the Quiz Challenge →",
-        quizKicker: "Discovery Check · Curious Minds & Families",
+        quizKicker: "Discovery Check · Curiosity",
         quizHeading: "Explorer Challenge",
         quizReset: "Reset",
         shareQuizTitle: "Share this challenge with fellow explorers",
         shareQuizDesc: "Copy your score and a direct link to this stop.",
         shareQuizBtn: "📤 Copy Result",
-        gamesKicker: "Visual Observation & Spatial Relief",
-        gamesHeading: "2D & 3D Puzzle Studio",
-        mode2dLabel: "🖼️ 2D Mode",
-        mode3dLabel: "🧊 3D Relief",
-        difficultyLabel: "Difficulty level:",
+        gamesKicker: "Archival Fragments & Spatial Relief",
+        gamesHeading: "2D & 3D Reconstruction",
+        mode2dLabel: "📜 2D · Antique Map",
+        mode3dLabel: "🧊 3D · Monument Relief",
+        difficultyLabel: "Number of fragments:",
         hintBtn: "👁️ Guide",
         shuffleBtn: "Shuffle",
-        puzzleInstructions: "Tap a first tile then a second tile to swap them and rebuild the scene.",
+        puzzleInstructions: "Tap a first fragment then a second to swap them and restore the complete document.",
         sharePuzzleBtn: "📤 Share Score",
         worksheetKicker: "Screen-Free Explorer Sheet",
         worksheetTitle: "Printable 1-Page Activity Sheet",
-        worksheetDesc: "Includes the site illustration, geographic locator, and curiosity discussion prompts.",
+        worksheetDesc: "Includes the site plate, geographic locator, and curiosity discussion prompts.",
         printBtn: "🖨️ Print / Save 1-Page PDF",
         blankLabelsTitle: "1. Observation clues to complete:",
         discussionPreviewTitle: "2. Curiosity & discussion prompts:",
         libraryKicker: "Curated Editorial Picks · Books, Atlases & Models",
         libraryTitle: "Extend the Journey",
         affiliateNote: "Curated picks",
-        dirKicker: "Inquiry Engine & Episode Directory",
-        dirTitle: "Ask a Question, Choose an Expedition",
-        dirDesc: "Type a keyword or vote with a heart (♥) for the places you would love to see filmed next.",
-        searchPlaceholder: "Ex: How to make fountains sing without pumps?",
-        searchBtn: "Explore"
+        dirKicker: "Chronicle Directory & Audience Votes",
+        dirTitle: "Choose Your Next Expedition",
+        dirDesc: "Support your favorite places with a heart (♥): your votes help shape our upcoming documentary episodes."
       }
     };
 
     /* ==========================================================================
-       3. GÉNÉRATEUR DE RENDUS HAUTE RÉSOLUTION (FALLBACK GARANTI SANS CORS)
+       3. GÉNÉRATEURS DE PLANCHES ANCIENNES (CARTE 2D DÉCHIRÉE vs MONUMENT 3D)
        ========================================================================== */
-    const generatedPlaceArtCache = {};
+    const generatedReliefCache = {};
+    const generatedAntiqueMapCache = {};
 
+    /* A. Génère une carte cartographique ancienne gravée sur parchemin (pour le Puzzle 2D) */
+    function getAntiqueMapPlateDataUrl(placeId) {
+      if (generatedAntiqueMapCache[placeId]) return generatedAntiqueMapCache[placeId];
+
+      const canvas = document.createElement('canvas');
+      canvas.width = 1000;
+      canvas.height = 625;
+      const ctx = canvas.getContext('2d');
+
+      // Fond parchemin vieilli sépia
+      const vellum = ctx.createRadialGradient(500, 312, 60, 500, 312, 580);
+      vellum.addColorStop(0, '#f4e7cb');
+      vellum.addColorStop(0.65, '#e2cfa8');
+      vellum.addColorStop(1, '#c5ad80');
+      ctx.fillStyle = vellum;
+      ctx.fillRect(0, 0, 1000, 625);
+
+      // Lignes de rhumbs (loxodromes de navigation ancienne)
+      ctx.strokeStyle = 'rgba(139, 46, 36, 0.16)';
+      ctx.lineWidth = 1;
+      for (let a = 0; a < 16; a++) {
+        const ang = (a * Math.PI) / 8;
+        ctx.beginPath();
+        ctx.moveTo(220, 440);
+        ctx.lineTo(220 + Math.cos(ang) * 900, 440 + Math.sin(ang) * 900);
+        ctx.stroke();
+      }
+
+      // Grille méridiens & parallèles gravée
+      ctx.strokeStyle = 'rgba(38, 29, 23, 0.18)';
+      for (let x = 80; x < 960; x += 90) {
+        ctx.beginPath(); ctx.moveTo(x, 32); ctx.lineTo(x, 593); ctx.stroke();
+      }
+      for (let y = 70; y < 580; y += 80) {
+        ctx.beginPath(); ctx.moveTo(32, y); ctx.lineTo(968, y); ctx.stroke();
+      }
+
+      // Tracé géographique ancien selon le lieu
+      ctx.fillStyle = '#d4bd92';
+      ctx.strokeStyle = '#3b2c1e';
+      ctx.lineWidth = 2.5;
+
+      if (placeId === 'villa-deste') {
+        // Péninsule italienne & Latium (1579)
+        ctx.beginPath();
+        ctx.moveTo(180, 90);
+        ctx.lineTo(440, 110);
+        ctx.lineTo(540, 220);
+        ctx.lineTo(740, 390);
+        ctx.lineTo(840, 460);
+        ctx.lineTo(790, 510);
+        ctx.lineTo(680, 450);
+        ctx.lineTo(650, 560);
+        ctx.lineTo(580, 550);
+        ctx.lineTo(550, 430);
+        ctx.lineTo(390, 310);
+        ctx.lineTo(240, 180);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+      } else if (placeId === 'skara-brae') {
+        // Archipel des Orcades & Écosse du Nord
+        ctx.beginPath();
+        ctx.moveTo(260, 560); ctx.lineTo(330, 380); ctx.lineTo(540, 360); ctx.lineTo(490, 560); ctx.closePath();
+        ctx.fill(); ctx.stroke();
+        ctx.beginPath();
+        ctx.ellipse(470, 210, 68, 45, -0.3, 0, Math.PI * 2);
+        ctx.fill(); ctx.stroke();
+        ctx.beginPath();
+        ctx.ellipse(535, 145, 42, 26, 0.2, 0, Math.PI * 2);
+        ctx.fill(); ctx.stroke();
+      } else {
+        // Relief cartographique général du bassin
+        ctx.beginPath();
+        ctx.moveTo(140, 140);
+        ctx.quadraticCurveTo(480, 80, 840, 170);
+        ctx.quadraticCurveTo(890, 360, 780, 510);
+        ctx.quadraticCurveTo(460, 560, 170, 470);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+      }
+
+      // Rose des vents enluminée
+      const rx = 220, ry = 440;
+      ctx.strokeStyle = '#8b2e24';
+      ctx.lineWidth = 1.6;
+      ctx.beginPath(); ctx.arc(rx, ry, 42, 0, Math.PI * 2); ctx.stroke();
+      ctx.beginPath(); ctx.arc(rx, ry, 34, 0, Math.PI * 2); ctx.stroke();
+      ctx.fillStyle = '#8b2e24';
+      ctx.beginPath();
+      ctx.moveTo(rx, ry - 52); ctx.lineTo(rx + 10, ry); ctx.lineTo(rx, ry + 52); ctx.lineTo(rx - 10, ry);
+      ctx.closePath(); ctx.fill();
+
+      // Cartouche titré ancien
+      const place = PLACES.find(p => p.id === placeId) || PLACES[0];
+      ctx.fillStyle = '#f8eed9';
+      ctx.strokeStyle = '#261d17';
+      ctx.lineWidth = 2;
+      ctx.fillRect(590, 58, 355, 92);
+      ctx.strokeRect(590, 58, 355, 92);
+      ctx.strokeRect(596, 64, 343, 80);
+
+      ctx.fillStyle = '#8b2e24';
+      ctx.font = 'bold 14px Georgia, serif';
+      ctx.fillText('TABULA ANTIQUA · ANNO MDLXXIX', 615, 92);
+      ctx.fillStyle = '#261d17';
+      ctx.font = 'bold 20px Georgia, serif';
+      ctx.fillText(place.fr.title.toUpperCase(), 615, 124);
+
+      // Cadre double gravé
+      ctx.strokeStyle = '#261d17';
+      ctx.lineWidth = 4;
+      ctx.strokeRect(24, 24, 952, 577);
+      ctx.lineWidth = 1.2;
+      ctx.strokeRect(32, 32, 936, 561);
+
+      const url = canvas.toDataURL('image/png');
+      generatedAntiqueMapCache[placeId] = url;
+      return url;
+    }
+
+    /* B. Génère la scène monumentale / cascade (pour la Chronique et le Puzzle 3D Relief) */
     function getArtisticSceneDataUrl(placeId) {
-      if (generatedPlaceArtCache[placeId]) return generatedPlaceArtCache[placeId];
+      if (generatedReliefCache[placeId]) return generatedReliefCache[placeId];
 
       const canvas = document.createElement('canvas');
       canvas.width = 1000;
@@ -1921,16 +2046,14 @@
       const ctx = canvas.getContext('2d');
 
       if (placeId === 'villa-deste') {
-        // Ciel crépusculaire doré et bleu-gris romain
         const sky = ctx.createLinearGradient(0, 0, 0, 360);
-        sky.addColorStop(0, '#2a3d45');
-        sky.addColorStop(0.55, '#8c6d46');
-        sky.addColorStop(1, '#e8c996');
+        sky.addColorStop(0, '#1f3038');
+        sky.addColorStop(0.55, '#8c693e');
+        sky.addColorStop(1, '#ebd09e');
         ctx.fillStyle = sky;
         ctx.fillRect(0, 0, 1000, 625);
 
-        // Collines tiburtines en arrière-plan
-        ctx.fillStyle = '#3b4a3e';
+        ctx.fillStyle = '#324236';
         ctx.beginPath();
         ctx.moveTo(0, 290);
         ctx.quadraticCurveTo(260, 200, 540, 260);
@@ -1939,35 +2062,30 @@
         ctx.lineTo(0, 625);
         ctx.fill();
 
-        // Palais d'Este sur la crête
-        ctx.fillStyle = '#d9c5a0';
+        ctx.fillStyle = '#dfd0b2';
         ctx.fillRect(360, 175, 280, 68);
-        ctx.fillStyle = '#7c241b';
+        ctx.fillStyle = '#8b2e24';
         ctx.fillRect(352, 165, 296, 12);
-        // Fenêtres du palais
-        ctx.fillStyle = '#2b241d';
+        ctx.fillStyle = '#261d17';
         for (let i = 0; i < 9; i++) {
           ctx.fillRect(380 + i * 28, 192, 12, 22);
         }
 
-        // Terrasses en travertin & escaliers
-        ctx.fillStyle = '#c8b288';
+        ctx.fillStyle = '#cbb68d';
         ctx.fillRect(140, 243, 720, 48);
         ctx.fillStyle = '#b59d72';
         ctx.fillRect(100, 320, 800, 56);
         ctx.fillStyle = '#9e865c';
         ctx.fillRect(60, 410, 880, 75);
 
-        // Bassin miroir au premier plan
         const water = ctx.createLinearGradient(0, 485, 0, 625);
-        water.addColorStop(0, '#355c59');
-        water.addColorStop(1, '#1c3331');
+        water.addColorStop(0, '#2c5350');
+        water.addColorStop(1, '#162928');
         ctx.fillStyle = water;
         ctx.fillRect(0, 485, 1000, 140);
 
-        // Grands cyprès italiens
         const drawCypress = (cx, baseY, h) => {
-          ctx.fillStyle = '#1d2e22';
+          ctx.fillStyle = '#19291e';
           ctx.beginPath();
           ctx.moveTo(cx - 18, baseY);
           ctx.quadraticCurveTo(cx - 22, baseY - h * 0.6, cx, baseY - h);
@@ -1979,34 +2097,30 @@
         drawCypress(770, 355, 155);
         drawCypress(835, 340, 175);
 
-        // Jets d'eau jaillissants lumineux
-        ctx.strokeStyle = 'rgba(245, 248, 250, 0.85)';
-        ctx.lineWidth = 3;
+        ctx.strokeStyle = 'rgba(249, 243, 230, 0.9)';
+        ctx.lineWidth = 3.2;
         for (let j = 0; j < 7; j++) {
           const jx = 260 + j * 80;
           ctx.beginPath();
           ctx.moveTo(jx, 485);
           ctx.quadraticCurveTo(jx - 18, 355, jx - 36, 440);
           ctx.moveTo(jx, 485);
-          ctx.lineTo(jx, 335);
+          ctx.lineTo(jx, 330);
           ctx.quadraticCurveTo(jx + 18, 355, jx + 36, 440);
           ctx.stroke();
         }
       } else if (placeId === 'skara-brae') {
-        // Ciel d'orage sur les Orcades
         const sky = ctx.createLinearGradient(0, 0, 0, 340);
-        sky.addColorStop(0, '#27323a');
-        sky.addColorStop(0.7, '#586973');
-        sky.addColorStop(1, '#9fb0b8');
+        sky.addColorStop(0, '#1e2830');
+        sky.addColorStop(0.7, '#4e606b');
+        sky.addColorStop(1, '#98abb3');
         ctx.fillStyle = sky;
         ctx.fillRect(0, 0, 1000, 340);
 
-        // Mer Atlantique Nord
-        ctx.fillStyle = '#334c57';
+        ctx.fillStyle = '#2d4652';
         ctx.fillRect(0, 260, 1000, 90);
 
-        // Butte herbeuse et murs de grès de Skara Brae
-        ctx.fillStyle = '#4e5938';
+        ctx.fillStyle = '#475232';
         ctx.beginPath();
         ctx.moveTo(0, 330);
         ctx.quadraticCurveTo(500, 270, 1000, 340);
@@ -2014,16 +2128,14 @@
         ctx.lineTo(0, 625);
         ctx.fill();
 
-        // Chambre intérieure en pierre ouverte
-        ctx.fillStyle = '#6e6559';
+        ctx.fillStyle = '#685f53';
         ctx.beginPath();
         ctx.roundRect(210, 330, 580, 255, 45);
         ctx.fill();
-        ctx.strokeStyle = '#2b2620';
+        ctx.strokeStyle = '#241f1a';
         ctx.lineWidth = 8;
         ctx.stroke();
 
-        // Dressoir en dalles de grès au fond
         ctx.fillStyle = '#9c907e';
         ctx.fillRect(410, 350, 180, 55);
         ctx.strokeRect(410, 350, 180, 55);
@@ -2032,7 +2144,6 @@
         ctx.lineTo(590, 378);
         ctx.stroke();
 
-        // Foyer central incandescent
         const fireGlow = ctx.createRadialGradient(500, 475, 8, 500, 475, 130);
         fireGlow.addColorStop(0, 'rgba(255, 175, 64, 0.95)');
         fireGlow.addColorStop(0.5, 'rgba(217, 78, 31, 0.45)');
@@ -2047,68 +2158,79 @@
         ctx.moveTo(482, 488);
         ctx.quadraticCurveTo(500, 430, 518, 488);
         ctx.fill();
-      } else {
-        // Esthétique gravure ancienne riche pour les autres sites
+      } else if (placeId === 'rani-ki-vav') {
         const bg = ctx.createLinearGradient(0, 0, 0, 625);
-        bg.addColorStop(0, '#dfd1b5');
-        bg.addColorStop(1, '#c4b08b');
+        bg.addColorStop(0, '#c99e63');
+        bg.addColorStop(1, '#5c4123');
         ctx.fillStyle = bg;
         ctx.fillRect(0, 0, 1000, 625);
 
-        ctx.strokeStyle = '#1c1917';
-        ctx.lineWidth = 4;
-        ctx.strokeRect(24, 24, 952, 577);
-
-        if (placeId === 'rani-ki-vav') {
-          for (let lvl = 0; lvl < 6; lvl++) {
-            const inset = lvl * 58;
-            ctx.fillStyle = lvl % 2 === 0 ? '#a88758' : '#8c6b3f';
-            ctx.fillRect(120 + inset, 90 + lvl * 55, 760 - inset * 2, 440 - lvl * 55);
-            ctx.strokeRect(120 + inset, 90 + lvl * 55, 760 - inset * 2, 440 - lvl * 55);
-          }
-          ctx.fillStyle = '#255957';
-          ctx.beginPath();
-          ctx.arc(500, 460, 85, 0, Math.PI * 2);
-          ctx.fill();
-        } else if (placeId === 'nan-madol') {
-          ctx.fillStyle = '#2a6f6b';
-          ctx.fillRect(28, 28, 944, 569);
-          ctx.fillStyle = '#332e2a';
-          ctx.fillRect(140, 140, 320, 180);
-          ctx.fillRect(540, 160, 320, 190);
-          ctx.fillRect(220, 370, 560, 170);
-        } else if (placeId === 'ani') {
-          ctx.fillStyle = '#8c3b2b';
-          ctx.beginPath();
-          ctx.moveTo(280, 540);
-          ctx.lineTo(280, 260);
-          ctx.quadraticCurveTo(340, 120, 500, 95);
-          ctx.quadraticCurveTo(660, 120, 720, 260);
-          ctx.lineTo(720, 540);
-          ctx.stroke();
-        } else {
-          // Cahokia Monks Mound
-          ctx.fillStyle = '#5c6e46';
-          ctx.beginPath();
-          ctx.moveTo(90, 520);
-          ctx.lineTo(230, 350);
-          ctx.lineTo(360, 350);
-          ctx.lineTo(440, 220);
-          ctx.lineTo(660, 220);
-          ctx.lineTo(890, 520);
-          ctx.closePath();
-          ctx.fill();
-          ctx.stroke();
+        for (let lvl = 0; lvl < 6; lvl++) {
+          const inset = lvl * 58;
+          ctx.fillStyle = lvl % 2 === 0 ? '#b38950' : '#8f6938';
+          ctx.fillRect(110 + inset, 80 + lvl * 55, 780 - inset * 2, 460 - lvl * 55);
+          ctx.strokeStyle = '#2c1f11';
+          ctx.lineWidth = 2;
+          ctx.strokeRect(110 + inset, 80 + lvl * 55, 780 - inset * 2, 460 - lvl * 55);
         }
+        ctx.fillStyle = '#20524f';
+        ctx.beginPath();
+        ctx.arc(500, 465, 88, 0, Math.PI * 2);
+        ctx.fill();
+      } else if (placeId === 'nan-madol') {
+        const sea = ctx.createLinearGradient(0, 0, 0, 625);
+        sea.addColorStop(0, '#1e5e5b');
+        sea.addColorStop(1, '#123836');
+        ctx.fillStyle = sea;
+        ctx.fillRect(0, 0, 1000, 625);
+
+        ctx.fillStyle = '#2b2623';
+        ctx.fillRect(130, 125, 330, 190);
+        ctx.fillRect(540, 150, 330, 200);
+        ctx.fillRect(210, 375, 580, 180);
+        ctx.strokeStyle = '#cfa458';
+        ctx.lineWidth = 2;
+        ctx.strokeRect(130, 125, 330, 190);
+        ctx.strokeRect(540, 150, 330, 200);
+        ctx.strokeRect(210, 375, 580, 180);
+      } else if (placeId === 'ani') {
+        const sky = ctx.createLinearGradient(0, 0, 0, 625);
+        sky.addColorStop(0, '#c9966b');
+        sky.addColorStop(1, '#5e3d2b');
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, 1000, 625);
+
+        ctx.strokeStyle = '#3b1c14';
+        ctx.lineWidth = 14;
+        ctx.beginPath();
+        ctx.moveTo(270, 560);
+        ctx.lineTo(270, 260);
+        ctx.quadraticCurveTo(335, 110, 500, 85);
+        ctx.quadraticCurveTo(665, 110, 730, 260);
+        ctx.lineTo(730, 560);
+        ctx.stroke();
+      } else {
+        const sky = ctx.createLinearGradient(0, 0, 0, 625);
+        sky.addColorStop(0, '#d9a45b');
+        sky.addColorStop(0.55, '#8a9c6e');
+        sky.addColorStop(1, '#445433');
+        ctx.fillStyle = sky;
+        ctx.fillRect(0, 0, 1000, 625);
+
+        ctx.fillStyle = '#4e6138';
+        ctx.beginPath();
+        ctx.moveTo(80, 530);
+        ctx.lineTo(220, 355);
+        ctx.lineTo(360, 355);
+        ctx.lineTo(440, 215);
+        ctx.lineTo(660, 215);
+        ctx.lineTo(900, 530);
+        ctx.closePath();
+        ctx.fill();
       }
 
-      // Cadre d'imprimerie et cartouche
-      ctx.strokeStyle = 'rgba(28, 25, 23, 0.55)';
-      ctx.lineWidth = 3;
-      ctx.strokeRect(16, 16, 968, 593);
-
       const url = canvas.toDataURL('image/png');
-      generatedPlaceArtCache[placeId] = url;
+      generatedReliefCache[placeId] = url;
       return url;
     }
 
@@ -2129,19 +2251,16 @@
     let activeTheme = 'all';
     let activeDossierTab = 'story';
     let cinemaMotionEnabled = true;
+    let slideshowTimer = null;
 
-    // Images locales importées par l'utilisateur ou le créateur : { placeId: dataUrl }
     let customPlaceImages = {};
-
-    // Votes publics par cœurs : { placeId: { count, voted } }
     let heartVotes = {};
 
-    // État Atelier Créateur secret
     const CREATOR_PIN = '1581';
     let isCreatorUnlocked = false;
     let secretYearClicks = 0;
 
-    // État Carte Hybride (Globe 3D Orthographique <-> Carte Régionale 2D)
+    // État Globe Ancien 3D & Feuillet Régional 2D
     let isRegional2D = false;
     let worldCountriesGeo = null;
     let globeRotation = [-12.8, -32, 0];
@@ -2151,10 +2270,9 @@
     let isPointerDownOnAtlas = false;
     let pointerLastPos = [0, 0];
 
-    // État Quiz
     let quizAnswers = {};
 
-    // État Casse-tête 2D & 3D Relief
+    // État Casse-tête 2D (Carte ancienne déchirée) & 3D (Monument en relief)
     let puzzleGridSize = 3;
     let puzzleIs3D = false;
     let puzzleOrder = [];
@@ -2163,6 +2281,7 @@
     let puzzleSeconds = 0;
     let puzzleTimerInterval = null;
     let customPuzzlePhotoUrl = null;
+    let activePuzzleImageSrc = '';
 
     function getCurrentPlace() {
       return PLACES.find(p => p.id === selectedPlaceId) || PLACES[0];
@@ -2183,40 +2302,13 @@
       ta.value = text;
       document.body.appendChild(ta);
       ta.select();
-      try {
-        document.execCommand('copy');
-      } catch (e) {}
+      try { document.execCommand('copy'); } catch (e) {}
       document.body.removeChild(ta);
       showToast(confirmMsg);
     }
 
     /* ==========================================================================
-       5. OUVERTURE ANIMÉE DU CODEX (ACTE I)
-       ========================================================================== */
-    function openCodexAnimation() {
-      const book = document.getElementById('codexBook');
-      if (book) book.classList.add('is-open');
-    }
-
-    function dismissCodexOverlay() {
-      const overlay = document.getElementById('codexOverlay');
-      if (overlay) overlay.classList.add('codex-hidden');
-      try {
-        sessionStorage.setItem('place_era_codex_seen', '1');
-      } catch (e) {}
-    }
-
-    function replayCodex() {
-      const overlay = document.getElementById('codexOverlay');
-      const book = document.getElementById('codexBook');
-      if (!overlay || !book) return;
-      book.classList.remove('is-open');
-      overlay.classList.remove('codex-hidden');
-      setTimeout(() => book.classList.add('is-open'), 450);
-    }
-
-    /* ==========================================================================
-       6. ACCÈS SECRET À L'ATELIER CRÉATEUR (?atelier=1 / Ctrl+Shift+A / 3x clic 1581)
+       5. ACCÈS SECRET À L'ATELIER CRÉATEUR (?atelier=1 / Ctrl+Shift+A / 3x 1581)
        ========================================================================== */
     function checkSecretAtelierTriggers() {
       const params = new URLSearchParams(window.location.search);
@@ -2286,7 +2378,7 @@
         customPlaceImages[selectedPlaceId] = e.target.result;
         customPuzzlePhotoUrl = e.target.result;
         renderStoryMedia(getCurrentPlace());
-        renderPuzzleBoard();
+        preparePuzzleImageAndStart();
         showToast(`Visuel HD chargé pour ${getCurrentPlace()[lang].title} !`);
       };
       reader.readAsDataURL(file);
@@ -2297,6 +2389,7 @@
         id: p.id,
         code: p.code,
         titre: p.fr.title,
+        collection: p.fr.collection,
         coeurs_public: (heartVotes[p.id] && heartVotes[p.id].count) || p.baseHearts
       })).sort((a, b) => b.coeurs_public - a.coeurs_public);
 
@@ -2318,11 +2411,11 @@
     }
 
     /* ==========================================================================
-       7. VOTES PUBLICS PAR CŒURS (♥)
+       6. VOTES PUBLICS PAR CŒURS (♥)
        ========================================================================== */
     function initHeartVotes() {
       try {
-        const saved = localStorage.getItem('place_era_hearts_v2');
+        const saved = localStorage.getItem('place_era_hearts_v4');
         if (saved) heartVotes = JSON.parse(saved);
       } catch (e) {}
 
@@ -2343,7 +2436,7 @@
       entry.count += entry.voted ? 1 : -1;
 
       try {
-        localStorage.setItem('place_era_hearts_v2', JSON.stringify(heartVotes));
+        localStorage.setItem('place_era_hearts_v4', JSON.stringify(heartVotes));
       } catch (e) {}
 
       updateDossierHeartUI();
@@ -2361,8 +2454,8 @@
       icon.textContent = entry.voted ? '♥' : '♡';
       count.textContent = entry.count;
       btn.className = entry.voted
-        ? 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#7c241b] font-mono-press text-xs font-bold transition-all bg-[#7c241b] text-[#f5efe2] shadow-sm'
-        : 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#7c241b] font-mono-press text-xs font-bold transition-all bg-[#f5efe2] text-[#7c241b] hover:bg-[#7c241b] hover:text-[#f5efe2]';
+        ? 'inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-[#8b2e24] text-xs font-bold transition-all bg-[#8b2e24] text-[#f9f3e6] shadow-sm'
+        : 'inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-[#8b2e24]/35 text-xs font-bold transition-all bg-[#f9f3e6] text-[#8b2e24] hover:bg-[#8b2e24] hover:text-[#f9f3e6] shadow-xs';
     }
 
     function renderStudioHeartsRanking() {
@@ -2374,12 +2467,12 @@
       );
       box.innerHTML = sorted.map((p, idx) => {
         const c = (heartVotes[p.id] && heartVotes[p.id].count) || p.baseHearts;
-        return `<div class="flex justify-between"><span>${idx + 1}. ${p.fr.title}</span><span class="text-[#e68a7e]">♥ ${c}</span></div>`;
+        return `<div class="flex justify-between text-[#f4ebd9]"><span>${idx + 1}. ${p.fr.title}</span><span class="text-[#e5c17b] font-bold">♥ ${c}</span></div>`;
       }).join('');
     }
 
     /* ==========================================================================
-       8. CARTE HYBRIDE : GLOBE 3D ORTHOGRAPHIQUE <-> CARTE RÉGIONALE 2D (D3 + TOPOJSON)
+       7. GLOBE TERRESTRE ANCIEN (MERCATOR / ORTELIUS) -> CARTE DÉCHIRÉE 2D
        ========================================================================== */
     async function loadWorldAtlasData() {
       try {
@@ -2402,60 +2495,85 @@
       const visiblePlaces = PLACES.filter(p => activeTheme === 'all' || p.themeKey === activeTheme);
       const currentPlace = getCurrentPlace();
 
-      // Définitions de dégradés et ombres gravées
       const defs = svg.append('defs');
+
+      // Patine parchemin sépia de sphère ancienne XVIe siècle
       const sphereGrad = defs.append('radialGradient')
-        .attr('id', 'globeShading')
-        .attr('cx', '38%').attr('cy', '34%').attr('r', '65%');
-      sphereGrad.append('stop').attr('offset', '0%').attr('stop-color', '#edf3f0');
-      sphereGrad.append('stop').attr('offset', '65%').attr('stop-color', '#c6d1cc');
-      sphereGrad.append('stop').attr('offset', '100%').attr('stop-color', '#94a59e');
+        .attr('id', 'antiqueSphereVellum')
+        .attr('cx', '38%').attr('cy', '32%').attr('r', '68%');
+      sphereGrad.append('stop').attr('offset', '0%').attr('stop-color', '#f4e7cb');
+      sphereGrad.append('stop').attr('offset', '60%').attr('stop-color', '#dec99f');
+      sphereGrad.append('stop').attr('offset', '100%').attr('stop-color', '#b3986b');
+
+      // Ombre portée du globe sur la feuille d'archive
+      const dropShadow = defs.append('filter')
+        .attr('id', 'globeShadow')
+        .attr('x', '-15%').attr('y', '-15%').attr('width', '130%').attr('height', '130%');
+      dropShadow.append('feDropShadow')
+        .attr('dx', '0').attr('dy', '8').attr('stdDeviation', '9')
+        .attr('flood-color', '#261d17').attr('flood-opacity', '0.35');
 
       let projection;
       if (!isRegional2D) {
-        // MODE 1 : GLOBE 3D ORTHOGRAPHIQUE
         projection = d3.geoOrthographic()
           .scale(globeBaseScale * globeZoomFactor)
           .translate([width / 2, height / 2])
           .clipAngle(90)
           .rotate(globeRotation);
       } else {
-        // MODE 2 : CARTE RÉGIONALE 2D CENTRÉE SUR LA RÉGION DE L'ESCALE
         projection = d3.geoNaturalEarth1()
           .center([currentPlace.lon, currentPlace.lat])
-          .scale(680 * globeZoomFactor)
+          .scale(720 * globeZoomFactor)
           .translate([width / 2, height / 2]);
       }
 
       const pathGenerator = d3.geoPath().projection(projection);
       const graticule = d3.geoGraticule().step(isRegional2D ? [10, 10] : [20, 20]);
 
+      // Loxodromes (lignes de navigation ancienne en arrière-plan)
+      const rhumbG = svg.append('g').attr('stroke', '#8b2e24').attr('stroke-opacity', 0.14).attr('stroke-width', 0.7);
+      for (let i = 0; i < 16; i++) {
+        const a = (i * Math.PI) / 8;
+        rhumbG.append('line')
+          .attr('x1', 90).attr('y1', 330)
+          .attr('x2', 90 + Math.cos(a) * 700).attr('y2', 330 + Math.sin(a) * 700);
+      }
+
       if (!isRegional2D) {
-        // Sphère océanique 3D
+        const r = globeBaseScale * globeZoomFactor;
+        // Cercle méridien extérieur en laiton gravé
+        svg.append('circle')
+          .attr('cx', width / 2).attr('cy', height / 2)
+          .attr('r', r + 7)
+          .attr('fill', 'none')
+          .attr('stroke', '#7a5824')
+          .attr('stroke-width', 2)
+          .attr('stroke-dasharray', '4,2');
+
+        // Sphère parcheminée 3D
         svg.append('path')
           .datum({ type: 'Sphere' })
           .attr('d', pathGenerator)
-          .attr('fill', 'url(#globeShading)')
-          .attr('stroke', '#1c1917')
-          .attr('stroke-width', 2);
+          .attr('fill', 'url(#antiqueSphereVellum)')
+          .attr('stroke', '#261d17')
+          .attr('stroke-width', 2)
+          .attr('filter', 'url(#globeShadow)');
       } else {
-        // Fond carte régionale 2D
         svg.append('rect')
-          .attr('width', width)
-          .attr('height', height)
-          .attr('fill', '#d2dcd7');
+          .attr('width', width).attr('height', height)
+          .attr('fill', '#e5d5b3');
       }
 
-      // Méridiens & Parallèles
+      // Méridiens & Parallèles gravés à l'encre brune
       svg.append('path')
         .datum(graticule())
         .attr('d', pathGenerator)
         .attr('fill', 'none')
-        .attr('stroke', '#1c1917')
-        .attr('stroke-opacity', isRegional2D ? 0.18 : 0.14)
-        .attr('stroke-width', 0.7);
+        .attr('stroke', '#3b2c1e')
+        .attr('stroke-opacity', isRegional2D ? 0.24 : 0.2)
+        .attr('stroke-width', 0.65);
 
-      // Équateur
+      // Ligne équinoxiale (Équateur) double
       svg.append('path')
         .datum({
           type: 'LineString',
@@ -2463,39 +2581,48 @@
         })
         .attr('d', pathGenerator)
         .attr('fill', 'none')
-        .attr('stroke', '#7c241b')
-        .attr('stroke-opacity', 0.35)
-        .attr('stroke-width', 1)
-        .attr('stroke-dasharray', '5,4');
+        .attr('stroke', '#8b2e24')
+        .attr('stroke-opacity', 0.55)
+        .attr('stroke-width', 1.1)
+        .attr('stroke-dasharray', '5,3');
 
-      // Pays & Côtes Natural Earth
+      // Continents teintés à la main (ocre chaud + contour double)
       if (worldCountriesGeo) {
         svg.append('g')
           .selectAll('path')
           .data(worldCountriesGeo.features)
           .join('path')
           .attr('d', pathGenerator)
-          .attr('fill', '#e3d5b8')
-          .attr('stroke', '#443c32')
-          .attr('stroke-width', isRegional2D ? 0.9 : 0.65)
+          .attr('fill', '#c8af82')
+          .attr('stroke', '#261d17')
+          .attr('stroke-width', isRegional2D ? 0.95 : 0.65)
           .attr('stroke-linejoin', 'round');
       }
 
-      // Rose des vents gravée dans un coin
-      const compass = svg.append('g')
-        .attr('transform', 'translate(54, 54)')
-        .attr('opacity', 0.85);
-      compass.append('circle').attr('r', 22).attr('fill', '#f5efe2').attr('fill-opacity', 0.85).attr('stroke', '#1c1917').attr('stroke-width', 1);
-      compass.append('path').attr('d', 'M 0 -18 L 4 0 L 0 18 L -4 0 Z').attr('fill', '#7c241b');
-      compass.append('path').attr('d', 'M -18 0 L 0 -4 L 18 0 L 0 4 Z').attr('fill', '#1c1917');
-      compass.append('text').attr('y', -25).attr('text-anchor', 'middle').attr('font-family', 'Courier Prime, monospace').attr('font-size', '9').attr('font-weight', 'bold').attr('fill', '#1c1917').text('N');
+      // Rose des vents ancienne dans le coin inférieur gauche
+      const rose = svg.append('g').attr('transform', 'translate(64, 344)');
+      rose.append('circle').attr('r', 26).attr('fill', '#f4e7cb').attr('fill-opacity', 0.78).attr('stroke', '#261d17').attr('stroke-width', 1);
+      rose.append('circle').attr('r', 21).attr('fill', 'none').attr('stroke', '#8b2e24').attr('stroke-width', 0.7);
+      rose.append('polygon').attr('points', '0,-29 5,0 0,29 -5,0').attr('fill', '#8b2e24');
+      rose.append('polygon').attr('points', '-29,0 0,-5 29,0 0,5').attr('fill', '#261d17');
+      rose.append('text').attr('y', -32).attr('text-anchor', 'middle').attr('font-family', 'Cinzel, serif').attr('font-size', '8.5').attr('font-weight', 'bold').attr('fill', '#261d17').text('N');
 
-      // Repères interactifs des lieux (filtrés par horizon visible en mode Globe 3D)
+      // Mentions calligraphiques anciennes
+      svg.append('text')
+        .attr('x', 540).attr('y', 44)
+        .attr('text-anchor', 'end')
+        .attr('font-family', 'Cormorant Garamond, serif')
+        .attr('font-style', 'italic')
+        .attr('font-size', '12')
+        .attr('fill', '#4a3a28')
+        .text(isRegional2D ? 'Charta Regionalis · Anno MDLXXIX' : 'Orbis Terrarum · Mare Oceanum');
+
+      // Sceaux carmins des escales
       const pinsLayer = svg.append('g');
       visiblePlaces.forEach(p => {
         if (!isRegional2D) {
           const angularDist = d3.geoDistance([p.lon, p.lat], [-globeRotation[0], -globeRotation[1]]);
-          if (angularDist > Math.PI / 2 - 0.04) return; // Masqué derrière l'horizon du globe
+          if (angularDist > Math.PI / 2 - 0.04) return;
         }
 
         const coords = projection([p.lon, p.lat]);
@@ -2509,36 +2636,37 @@
           .attr('transform', `translate(${px.toFixed(1)}, ${py.toFixed(1)})`)
           .on('click', (event) => {
             event.stopPropagation();
-            handleMapPinClick(p.id);
+            selectPlace(p.id, true);
           });
 
         if (isSel) {
-          g.append('circle').attr('r', 14).attr('fill', '#7c241b').attr('class', 'pin-pulse');
+          g.append('circle').attr('r', 15).attr('fill', '#8b2e24').attr('class', 'pin-halo');
         }
         g.append('circle')
           .attr('r', isSel ? 8.5 : 6)
-          .attr('fill', isSel ? '#7c241b' : '#1c1917')
-          .attr('stroke', '#f5efe2')
+          .attr('fill', isSel ? '#8b2e24' : '#261d17')
+          .attr('stroke', '#f9f3e6')
           .attr('stroke-width', 2);
 
-        g.append('circle').attr('r', 2.2).attr('fill', '#f5efe2');
+        g.append('circle').attr('r', 2.2).attr('fill', '#cfa458');
 
-        const tagW = Math.min(130, Math.max(78, label.length * 6.2 + 16));
-        const tag = g.append('g').attr('transform', `translate(0, ${isSel ? -15 : -12})`);
+        const tagW = Math.min(138, Math.max(82, label.length * 6.4 + 18));
+        const tag = g.append('g').attr('transform', `translate(0, ${isSel ? -16 : -13})`);
         tag.append('rect')
-          .attr('x', -tagW / 2).attr('y', -13)
-          .attr('width', tagW).attr('height', 15)
-          .attr('rx', 3)
-          .attr('fill', isSel ? '#7c241b' : '#f5efe2')
-          .attr('stroke', '#1c1917')
-          .attr('stroke-width', 0.9);
+          .attr('x', -tagW / 2).attr('y', -14)
+          .attr('width', tagW).attr('height', 16)
+          .attr('rx', 7)
+          .attr('fill', isSel ? '#8b2e24' : '#f9f3e6')
+          .attr('fill-opacity', 0.95)
+          .attr('stroke', '#261d17')
+          .attr('stroke-width', 0.95);
         tag.append('text')
-          .attr('y', -3)
+          .attr('y', -3.5)
           .attr('text-anchor', 'middle')
-          .attr('font-family', 'Courier Prime, monospace')
+          .attr('font-family', 'Plus Jakarta Sans, sans-serif')
           .attr('font-size', '8.5')
-          .attr('font-weight', 'bold')
-          .attr('fill', isSel ? '#f5efe2' : '#1c1917')
+          .attr('font-weight', '700')
+          .attr('fill', isSel ? '#f9f3e6' : '#261d17')
           .text(label.length > 20 ? label.slice(0, 19) + '…' : label);
       });
     }
@@ -2552,7 +2680,7 @@
       const toggleBtn = document.getElementById('toggleRegionalBtn');
 
       if (isRegional2D) {
-        if (badge) badge.textContent = lang === 'fr' ? 'Région 2D' : '2D Region';
+        if (badge) badge.textContent = lang === 'fr' ? 'Feuillet 2D' : '2D Leaf';
         if (title) title.textContent = t.mapTitle2D;
         if (hint) hint.textContent = t.mapHint2D;
         if (backBtn) backBtn.classList.remove('hidden');
@@ -2591,10 +2719,6 @@
       requestAnimationFrame(step);
     }
 
-    function handleMapPinClick(placeId) {
-      selectPlace(placeId, true);
-    }
-
     function switchToGlobeMode() {
       isRegional2D = false;
       globeZoomFactor = 1.0;
@@ -2615,8 +2739,7 @@
 
     function adjustAtlasZoom(factor) {
       globeZoomFactor = Math.max(0.75, Math.min(4.2, globeZoomFactor * factor));
-      if (!isRegional2D && globeZoomFactor >= 2.2) {
-        // Plongée automatique du Globe 3D vers la Carte Régionale 2D au zoom fort
+      if (!isRegional2D && globeZoomFactor >= 2.15) {
         isRegional2D = true;
         globeZoomFactor = 1.0;
         updateMapModeChrome();
@@ -2652,7 +2775,6 @@
         isPointerDownOnAtlas = false;
       });
 
-      // Scroll molette pour tourner / plonger dans la région
       viewport.addEventListener('wheel', (e) => {
         e.preventDefault();
         globeAutoSpin = false;
@@ -2667,17 +2789,16 @@
         }
       }, { passive: false });
 
-      // Rotation douce automatique du globe tant que l'utilisateur n'a pas interagi
       setInterval(() => {
         if (globeAutoSpin && !isRegional2D && !isPointerDownOnAtlas) {
-          globeRotation[0] = (globeRotation[0] + 0.18) % 360;
+          globeRotation[0] = (globeRotation[0] + 0.16) % 360;
           renderAtlasMap();
         }
       }, 45);
     }
 
     /* ==========================================================================
-       9. MÉDIAS FLOW / DRIVE & PARTICULES ATMOSPHÉRIQUES VIVANTES
+       8. SCÈNE CINÉMA, AMBIANCE ANIMÉE & GALERIE GOOGLE DRIVE
        ========================================================================== */
     let atmosphereParticles = [];
     let atmosphereAnimId = null;
@@ -2711,20 +2832,17 @@
 
           atmosphereParticles.forEach(pt => {
             if (pType === 'water') {
-              // Fines gouttelettes de brume scintillante
               pt.y += pt.vy * 0.7;
               pt.x += Math.sin(pt.y * 0.03) * 0.4;
               ctx.fillStyle = `rgba(235, 248, 255, ${pt.alpha})`;
             } else if (pType === 'embers') {
-              // Braises chaudes montantes du foyer
               pt.y += pt.vy * 1.15;
               pt.x += Math.sin(pt.y * 0.04) * 0.6;
               ctx.fillStyle = `rgba(255, 178, 72, ${pt.alpha})`;
             } else {
-              // Poussière dorée flottant dans la lumière
               pt.x += pt.vx;
               pt.y += pt.vy * 0.35;
-              ctx.fillStyle = `rgba(246, 224, 168, ${pt.alpha})`;
+              ctx.fillStyle = `rgba(229, 193, 123, ${pt.alpha})`;
             }
 
             if (pt.y < -10) { pt.y = canvas.height + 10; pt.x = Math.random() * canvas.width; }
@@ -2746,11 +2864,29 @@
       cinemaMotionEnabled = !cinemaMotionEnabled;
       const img = document.getElementById('storyMainPhoto');
       const btn = document.getElementById('cinemaMotionBtn');
-      if (img) img.classList.toggle('ken-burns-active', cinemaMotionEnabled);
+      if (img) img.classList.toggle('ken-burns-motion', cinemaMotionEnabled);
       if (btn) {
         btn.textContent = cinemaMotionEnabled
-          ? (lang === 'fr' ? '✨ Ambiance : Active' : '✨ Atmosphere: On')
-          : (lang === 'fr' ? '⏸️ Ambiance : Pause' : '⏸️ Atmosphere: Off');
+          ? (lang === 'fr' ? '✨ Ambiance' : '✨ Atmosphere')
+          : (lang === 'fr' ? '⏸️ Pause' : '⏸️ Paused');
+      }
+    }
+
+    function toggleSlideshowAuto() {
+      const btn = document.getElementById('slideshowBtn');
+      const place = getCurrentPlace();
+      if (!place.shots || place.shots.length <= 1) return;
+
+      if (slideshowTimer) {
+        clearInterval(slideshowTimer);
+        slideshowTimer = null;
+        if (btn) btn.textContent = lang === 'fr' ? '▶ Séquence' : '▶ Sequence';
+      } else {
+        slideshowTimer = setInterval(() => {
+          activeShotIndex = (activeShotIndex + 1) % place.shots.length;
+          renderStoryMedia(place);
+        }, 4200);
+        if (btn) btn.textContent = lang === 'fr' ? '⏹ Stop' : '⏹ Stop';
       }
     }
 
@@ -2774,16 +2910,19 @@
 
     function renderStoryMedia(place) {
       const mainImg = document.getElementById('storyMainPhoto');
+      const heroBg = document.getElementById('heroAmbientBg');
       const thumbStrip = document.getElementById('storyThumbnailsStrip');
       const shotBadge = document.getElementById('storyShotBadge');
+      const slideBtn = document.getElementById('slideshowBtn');
       const fallbackUrl = getArtisticSceneDataUrl(place.id);
 
-      // Si le créateur a chargé une image locale HD pour ce lieu
       if (customPlaceImages[place.id]) {
         mainImg.onerror = null;
         mainImg.src = customPlaceImages[place.id];
+        if (heroBg) heroBg.src = customPlaceImages[place.id];
         if (shotBadge) shotBadge.textContent = 'Visuel Studio HD';
         if (thumbStrip) thumbStrip.classList.add('hidden');
+        if (slideBtn) slideBtn.classList.add('hidden');
         return;
       }
 
@@ -2791,38 +2930,44 @@
       if (shots.length === 0) {
         mainImg.onerror = null;
         mainImg.src = fallbackUrl;
+        if (heroBg) heroBg.src = fallbackUrl;
         if (shotBadge) shotBadge.textContent = `${place.code} · Illustration d'archive`;
         if (thumbStrip) thumbStrip.classList.add('hidden');
+        if (slideBtn) slideBtn.classList.add('hidden');
         return;
       }
 
       const safeIdx = Math.min(activeShotIndex, shots.length - 1);
       const currentShot = shots[safeIdx];
       setImgWithDriveFallback(mainImg, currentShot, fallbackUrl);
+      if (heroBg) setImgWithDriveFallback(heroBg, currentShot, fallbackUrl);
+
       if (shotBadge) {
         shotBadge.textContent = `${currentShot.code} · ${lang === 'fr' ? currentShot.labelFr : currentShot.labelEn}`;
       }
 
       if (shots.length > 1 && thumbStrip) {
         thumbStrip.classList.remove('hidden');
+        if (slideBtn) slideBtn.classList.remove('hidden');
         thumbStrip.innerHTML = shots.map((s, idx) => {
           const active = idx === safeIdx;
           return `
             <button onclick="selectStoryShot(${idx})"
-              class="shrink-0 w-24 rounded overflow-hidden border-2 transition-all text-left bg-[#f5efe2] ${
-                active ? 'border-[#7c241b] scale-[1.02] shadow' : 'border-[#1c1917]/30 opacity-80 hover:opacity-100'
+              class="shrink-0 w-28 rounded-xl overflow-hidden border-2 transition-all text-left bg-[#1c1612] ${
+                active ? 'border-[#cfa458] scale-[1.02] shadow-md' : 'border-transparent opacity-70 hover:opacity-100'
               }">
-              <img src="${getDriveThumbUrl(s.driveId, 320)}" alt="${s.code}"
+              <img src="${getDriveThumbUrl(s.driveId, 360)}" alt="${s.code}"
                 onerror="this.src='${fallbackUrl}'"
-                class="w-full h-12 object-cover block" />
-              <span class="block px-1.5 py-0.5 font-mono-press text-[9px] truncate text-[#1c1917] font-bold">
+                class="w-full h-14 object-cover block" />
+              <span class="block px-2 py-1 text-[10px] truncate text-[#f9f3e6] font-medium">
                 ${s.code}
               </span>
             </button>
           `;
         }).join('');
-      } else if (thumbStrip) {
-        thumbStrip.classList.add('hidden');
+      } else {
+        if (thumbStrip) thumbStrip.classList.add('hidden');
+        if (slideBtn) slideBtn.classList.add('hidden');
       }
     }
 
@@ -2832,12 +2977,16 @@
     }
 
     /* ==========================================================================
-       10. SÉLECTION D'UNE ESCALE & RENDU DU DOSSIER
+       9. SÉLECTION D'UNE ESCALE & RENDU DU DOSSIER
        ========================================================================== */
     function selectPlace(placeId, triggerFlyTo = true) {
+      if (slideshowTimer) {
+        clearInterval(slideshowTimer);
+        slideshowTimer = null;
+      }
       selectedPlaceId = placeId;
       activeShotIndex = 0;
-      customPuzzlePhotoUrl = customPlaceImages[placeId] || null;
+      customPuzzlePhotoUrl = null;
       const place = getCurrentPlace();
 
       if (triggerFlyTo) {
@@ -2853,16 +3002,16 @@
 
     function switchDossierTab(tab) {
       activeDossierTab = tab;
-      ['story', 'quiz', 'games', 'sheet'].forEach(t => {
+      ['story', 'games', 'quiz', 'sheet'].forEach(t => {
         const panel = document.getElementById('panel' + t.charAt(0).toUpperCase() + t.slice(1));
         const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
         if (!panel || !btn) return;
         if (t === tab) {
           panel.classList.remove('hidden');
-          btn.className = 'py-2.5 px-1 font-display font-bold text-xs sm:text-sm border-r border-[#1c1917]/25 bg-[#f5efe2] text-[#7c241b] border-b-2 border-b-[#7c241b] transition-colors';
+          btn.className = 'px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold bg-[#261d17] text-[#f9f3e6] transition-all shrink-0';
         } else {
           panel.classList.add('hidden');
-          btn.className = 'py-2.5 px-1 font-display font-bold text-xs sm:text-sm border-r border-[#1c1917]/25 text-[#443c32] hover:bg-[#f5efe2]/60 transition-colors';
+          btn.className = 'px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold text-[#5c4e41] hover:text-[#261d17] hover:bg-[#eadcc3]/60 transition-all shrink-0';
         }
       });
     }
@@ -2884,7 +3033,6 @@
 
       updateDossierHeartUI();
 
-      // Onglet 1 : Récit & Ambiance
       document.getElementById('storyQuestion').textContent = data.centralQuestion;
       document.getElementById('storyPlateTitle').textContent = data.plateTitle;
       document.getElementById('storyPlateSource').textContent = data.plateSource;
@@ -2903,17 +3051,48 @@
     }
 
     /* ==========================================================================
-       11. PUZZLES 2D & VRAI RELIEF 3D AVEC PHOTOS RÉELLES + DIFFICULTÉ
+       10. PUZZLES : 2D = CARTE ANCIENNE DÉCHIRÉE | 3D = MONUMENT / CHUTE EN RELIEF
        ========================================================================== */
-    let activePuzzleImageSrc = '';
+    function updatePuzzleSubjectCaptions() {
+      const place = getCurrentPlace();
+      const data = place[lang];
+      const cap = document.getElementById('puzzleSubjectCaption');
+      const badge = document.getElementById('puzzleSubjectBadge');
+      if (!cap || !badge) return;
+
+      if (puzzleIs3D) {
+        cap.textContent = data.puzzle3dCaption;
+        badge.textContent = lang === 'fr' ? 'Sculpture 3D' : '3D Relief';
+      } else {
+        cap.textContent = data.puzzle2dCaption;
+        badge.textContent = lang === 'fr' ? 'Parchemin Déchiré' : 'Torn Parchment';
+      }
+    }
 
     function preparePuzzleImageAndStart() {
       const place = getCurrentPlace();
-      const fallbackUrl = customPuzzlePhotoUrl || customPlaceImages[place.id] || getArtisticSceneDataUrl(place.id);
+      updatePuzzleSubjectCaptions();
+
       const hintImg = document.getElementById('puzzleHintImg');
 
-      // On charge la vraie photo Drive via crossOrigin="anonymous" si disponible, sinon fallback instantané
-      if (!customPuzzlePhotoUrl && !customPlaceImages[place.id] && place.shots && place.shots.length > 0) {
+      // Si l'utilisateur a chargé sa propre photo dans le jeu, on l'utilise
+      if (customPuzzlePhotoUrl) {
+        activePuzzleImageSrc = customPuzzlePhotoUrl;
+        if (hintImg) hintImg.src = activePuzzleImageSrc;
+        shuffleAndStartPuzzle();
+        return;
+      }
+
+      // Choix distinct selon 2D (carte ancienne) vs 3D (cascade / monument)
+      const targetDriveId = puzzleIs3D
+        ? (customPlaceImages[place.id] ? null : place.relief3dDriveId)
+        : place.map2dDriveId;
+
+      const fallbackUrl = puzzleIs3D
+        ? (customPlaceImages[place.id] || getArtisticSceneDataUrl(place.id))
+        : getAntiqueMapPlateDataUrl(place.id);
+
+      if (targetDriveId) {
         const testImg = new Image();
         testImg.crossOrigin = 'anonymous';
         testImg.onload = () => {
@@ -2934,7 +3113,7 @@
           if (hintImg) hintImg.src = activePuzzleImageSrc;
           shuffleAndStartPuzzle();
         };
-        testImg.src = getDriveDirectUrl(place.shots[0].driveId, 1000);
+        testImg.src = getDriveDirectUrl(targetDriveId, 1000);
       } else {
         activePuzzleImageSrc = fallbackUrl;
         if (hintImg) hintImg.src = activePuzzleImageSrc;
@@ -2952,7 +3131,7 @@
         const hintImg = document.getElementById('puzzleHintImg');
         if (hintImg) hintImg.src = activePuzzleImageSrc;
         shuffleAndStartPuzzle();
-        showToast(lang === 'fr' ? 'Votre photo a été découpée en puzzle !' : 'Your photo has been cut into a puzzle!');
+        showToast(lang === 'fr' ? 'Votre photo a été découpée en fragments !' : 'Your photo has been cut into fragments!');
       };
       reader.readAsDataURL(file);
     }
@@ -2963,8 +3142,8 @@
         const btn = document.getElementById('diffBtn' + sz);
         if (!btn) return;
         btn.className = sz === n
-          ? 'px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#1c1917] text-[#f5efe2]'
-          : 'px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#f5efe2] text-[#1c1917] border border-[#1c1917]/30';
+          ? 'px-3 py-1.5 rounded-full text-xs font-bold bg-[#261d17] text-[#f9f3e6] transition-all'
+          : 'px-3 py-1.5 rounded-full text-xs font-bold bg-[#f9f3e6] text-[#261d17] border border-[#261d17]/15 transition-all';
       });
       shuffleAndStartPuzzle();
     }
@@ -2977,8 +3156,9 @@
       const b3 = document.getElementById('mode3dBtn');
 
       if (board) {
-        board.classList.toggle('puzzle-board-relief', puzzleIs3D);
-        board.classList.toggle('puzzle-board-flat', !puzzleIs3D);
+        board.classList.toggle('puzzle-surface-3d', puzzleIs3D);
+        board.classList.toggle('puzzle-surface-2d', !puzzleIs3D);
+        board.classList.toggle('torn-parchment-edge', !puzzleIs3D);
         if (puzzleIs3D) {
           update3DTiltAngle();
         } else {
@@ -2989,13 +3169,15 @@
 
       if (b2 && b3) {
         b2.className = !puzzleIs3D
-          ? 'px-3 py-1.5 font-mono-press text-xs font-bold bg-[#1c1917] text-[#f5efe2] transition-colors'
-          : 'px-3 py-1.5 font-mono-press text-xs font-bold bg-[#f5efe2] text-[#1c1917] hover:bg-[#efe8d8] transition-colors';
+          ? 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#261d17] text-[#f9f3e6] transition-all'
+          : 'px-3.5 py-1.5 rounded-full text-xs font-bold text-[#5c4e41] hover:text-[#261d17] transition-all';
         b3.className = puzzleIs3D
-          ? 'px-3 py-1.5 font-mono-press text-xs font-bold bg-[#1c1917] text-[#f5efe2] transition-colors'
-          : 'px-3 py-1.5 font-mono-press text-xs font-bold bg-[#f5efe2] text-[#1c1917] hover:bg-[#efe8d8] transition-colors';
+          ? 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#261d17] text-[#f9f3e6] transition-all'
+          : 'px-3.5 py-1.5 rounded-full text-xs font-bold text-[#5c4e41] hover:text-[#261d17] transition-all';
       }
-      renderPuzzleBoard();
+
+      // Recharge automatiquement la carte ancienne en 2D ou la chute/monument en 3D
+      preparePuzzleImageAndStart();
     }
 
     function update3DTiltAngle() {
@@ -3053,8 +3235,8 @@
       const n = puzzleGridSize;
       board.style.gridTemplateColumns = `repeat(${n}, 1fr)`;
       board.style.gridTemplateRows = `repeat(${n}, 1fr)`;
-      board.style.gap = puzzleIs3D ? '4px' : '1px';
-      board.style.padding = puzzleIs3D ? '6px' : '0px';
+      board.style.gap = puzzleIs3D ? '5px' : '2px';
+      board.style.padding = puzzleIs3D ? '8px' : '4px';
 
       board.innerHTML = puzzleOrder.map((pieceId, slotIdx) => {
         const origRow = Math.floor(pieceId / n);
@@ -3065,13 +3247,13 @@
 
         return `
           <div onclick="handlePuzzleTileTap(${slotIdx})"
-            class="puzzle-cell ${puzzleIs3D ? 'rounded-sm' : ''} ${isSel ? 'puzzle-cell-selected' : ''}"
+            class="puzzle-tile ${puzzleIs3D ? 'rounded-md' : 'rounded-xs'} ${isSel ? 'puzzle-tile-active' : ''}"
             style="
               background-image: url('${activePuzzleImageSrc}');
               background-size: ${n * 100}% ${n * 100}%;
               background-position: ${posX}% ${posY}%;
             ">
-            <span class="absolute bottom-0.5 right-1 font-mono-press text-[9px] bg-[#f5efe2]/80 px-1 rounded text-[#1c1917]/80 pointer-events-none">
+            <span class="absolute bottom-1 right-1 text-[10px] font-bold bg-[#261d17]/80 text-[#f9f3e6] px-1.5 py-0.2 rounded-full pointer-events-none">
               ${pieceId + 1}
             </span>
           </div>
@@ -3103,8 +3285,8 @@
         const winBanner = document.getElementById('puzzleWinBanner');
         const winText = document.getElementById('puzzleWinText');
         winText.textContent = lang === 'fr'
-          ? `Magnifique ! ${place.fr.title} (${total} pièces · ${puzzleIs3D ? 'Relief 3D' : 'Mode 2D'}) reconstitué en ${puzzleMoves} coups !`
-          : `Splendid! ${place.en.title} (${total} pieces · ${puzzleIs3D ? '3D Relief' : '2D Mode'}) solved in ${puzzleMoves} moves!`;
+          ? `Magnifique ! ${place.fr.title} (${total} fragments · ${puzzleIs3D ? 'Relief 3D' : 'Carte 2D'}) reconstitué en ${puzzleMoves} coups !`
+          : `Splendid! ${place.en.title} (${total} fragments · ${puzzleIs3D ? '3D Relief' : '2D Map'}) restored in ${puzzleMoves} moves!`;
         winBanner.classList.remove('hidden');
       }
     }
@@ -3113,13 +3295,13 @@
       const place = getCurrentPlace();
       const total = puzzleGridSize * puzzleGridSize;
       const msg = lang === 'fr'
-        ? `🧩 Casse-tête PLACE & ERA résolu : ${place.fr.title} (${total} pièces, ${puzzleIs3D ? 'Relief 3D' : 'Mode 2D'}) en ${puzzleMoves} coups !\nExplorer l'atlas : https://placeandera.com`
-        : `🧩 PLACE & ERA Puzzle Solved: ${place.en.title} (${total} pieces, ${puzzleIs3D ? '3D Relief' : '2D Mode'}) in ${puzzleMoves} moves!\nExplore at https://placeandera.com`;
+        ? `🧩 Reconstitution PLACE & ERA : ${place.fr.title} (${total} fragments, ${puzzleIs3D ? 'Relief 3D' : 'Carte 2D'}) en ${puzzleMoves} coups !\nExplorer l'atlas : https://placeandera.com`
+        : `🧩 PLACE & ERA Restored: ${place.en.title} (${total} fragments, ${puzzleIs3D ? '3D Relief' : '2D Map'}) in ${puzzleMoves} moves!\nExplore at https://placeandera.com`;
       copyTextToClipboard(msg, lang === 'fr' ? 'Score copié dans le presse-papiers !' : 'Score copied to clipboard!');
     }
 
     /* ==========================================================================
-       12. QUIZ, FICHE IMPRIMABLE & RÉPERTOIRE DE RECHERCHE EN BAS DE PAGE
+       11. QUIZ, FICHE IMPRIMABLE & RÉPERTOIRE
        ========================================================================== */
     function renderQuizPanel(place) {
       const data = place[lang];
@@ -3141,33 +3323,33 @@
         const answered = chosen !== undefined;
 
         return `
-          <div class="bg-[#efe8d8]/65 border border-[#1c1917]/30 p-4 rounded space-y-2.5">
-            <p class="font-display font-bold text-sm sm:text-base text-[#1c1917]">
+          <div class="bg-[#eadcc3]/65 border border-[#9e7330]/25 p-5 rounded-2xl space-y-3">
+            <p class="font-display font-bold text-base sm:text-lg text-[#261d17]">
               ${qIdx + 1}. ${item.q}
             </p>
-            <div class="space-y-1.5">
+            <div class="space-y-2">
               ${item.options.map((opt, optIdx) => {
-                let cls = 'bg-[#f5efe2] border-[#1c1917]/30 text-[#1c1917] hover:border-[#7c241b]';
+                let cls = 'bg-[#f9f3e6] border-[#261d17]/15 text-[#261d17] hover:border-[#8b2e24]';
                 if (answered) {
                   if (optIdx === item.answer) {
-                    cls = 'bg-[#1c1917] text-[#f5efe2] border-[#1c1917] font-bold';
+                    cls = 'bg-[#261d17] text-[#f9f3e6] border-[#261d17] font-semibold';
                   } else if (optIdx === chosen) {
-                    cls = 'bg-[#7c241b] text-[#f5efe2] border-[#7c241b]';
+                    cls = 'bg-[#8b2e24] text-[#f9f3e6] border-[#8b2e24]';
                   } else {
-                    cls = 'bg-[#f5efe2]/60 text-[#736859] border-[#1c1917]/15';
+                    cls = 'bg-[#f9f3e6]/60 text-[#786858] border-[#261d17]/10';
                   }
                 }
                 return `
                   <button onclick="answerQuizQuestion('${place.id}', ${qIdx}, ${optIdx})"
-                    class="w-full text-left px-3 py-2 rounded border font-body text-xs sm:text-sm transition-colors ${cls}">
-                    ${String.fromCharCode(65 + optIdx)}. ${opt}
+                    class="w-full text-left px-4 py-2.5 rounded-xl border text-xs sm:text-sm transition-all ${cls}">
+                    <span class="font-bold mr-1.5">${String.fromCharCode(65 + optIdx)}.</span> ${opt}
                   </button>
                 `;
               }).join('')}
             </div>
             ${answered ? `
-              <div class="pt-2 border-t border-[#1c1917]/15 font-body text-xs text-[#443c32]">
-                <strong class="${chosen === item.answer ? 'text-[#1c1917]' : 'text-[#7c241b]'}">
+              <div class="pt-2.5 border-t border-[#261d17]/12 text-xs text-[#3d3229]">
+                <strong class="${chosen === item.answer ? 'text-[#261d17]' : 'text-[#8b2e24]'}">
                   ${chosen === item.answer ? (lang === 'fr' ? '✓ Exact :' : '✓ Correct:') : (lang === 'fr' ? '✗ Réponse :' : '✗ Answer:')}
                 </strong>
                 ${item.explanation}
@@ -3213,21 +3395,20 @@
       const libContainer = document.getElementById('curatedResourcesList');
       if (libContainer) {
         libContainer.innerHTML = data.resources.map(res => `
-          <div class="bg-[#efe8d8]/75 border border-[#1c1917]/30 p-3.5 rounded flex flex-col justify-between gap-2">
+          <div class="bg-[#eadcc3]/70 border border-[#9e7330]/25 p-4 rounded-2xl flex flex-col justify-between gap-2">
             <div>
-              <span class="font-mono-press text-[10px] uppercase font-bold text-[#8c6222]">${res.type}</span>
-              <h4 class="font-display font-bold text-sm text-[#1c1917] mt-0.5">${res.title}</h4>
-              <p class="font-body text-xs text-[#443c32] mt-1 leading-relaxed">${res.note}</p>
+              <span class="text-[10px] uppercase tracking-wider font-bold text-[#9e7330]">${res.type}</span>
+              <h4 class="font-display font-bold text-base text-[#261d17] mt-0.5">${res.title}</h4>
+              <p class="text-xs text-[#5c4e41] mt-1 leading-relaxed">${res.note}</p>
             </div>
-            <div class="pt-1.5 border-t border-[#1c1917]/15 flex items-center justify-between font-mono-press text-[10px] text-[#736859]">
+            <div class="pt-2 border-t border-[#261d17]/10 flex items-center justify-between text-[11px] text-[#786858]">
               <span>PLACE &amp; ERA · ${place.code}</span>
-              <span class="font-bold text-[#7c241b]">${lang === 'fr' ? 'Suggestion' : 'Curated'}</span>
+              <span class="font-bold text-[#8b2e24]">${lang === 'fr' ? 'Suggestion' : 'Curated'}</span>
             </div>
           </div>
         `).join('');
       }
 
-      // Mise à jour du gabarit d'impression 1 page
       document.getElementById('printTitle').textContent = `${place.code} · ${data.title}`;
       document.getElementById('printMeta').textContent = `${data.location} · ${data.era} · ${data.coordsText}`;
       document.getElementById('printQuestion').textContent = `« ${data.centralQuestion} »`;
@@ -3261,15 +3442,15 @@
         const data = p[lang];
         return `
           <button onclick="selectPlace('${p.id}', true)"
-            class="text-left p-2 rounded border transition-colors ${
+            class="text-left p-2.5 rounded-xl border transition-all ${
               isSel
-                ? 'bg-[#1c1917] text-[#f5efe2] border-[#1c1917]'
-                : 'bg-[#f5efe2] text-[#1c1917] border-[#1c1917]/25 hover:border-[#7c241b]'
+                ? 'bg-[#261d17] text-[#f9f3e6] border-[#cfa458]/70 shadow-sm'
+                : 'bg-[#eadcc3]/65 text-[#261d17] border-transparent hover:bg-[#eadcc3]'
             }">
-            <div class="font-mono-press text-[9px] uppercase ${isSel ? 'text-[#d4b475]' : 'text-[#7c241b]'} font-bold">
+            <div class="text-[10px] uppercase tracking-wider ${isSel ? 'text-[#e5c17b]' : 'text-[#8b2e24]'} font-bold truncate">
               ${p.code} · ${data.collection}
             </div>
-            <div class="font-display font-bold text-xs truncate mt-0.5">${data.title}</div>
+            <div class="font-display font-bold text-xs sm:text-sm truncate mt-0.5">${data.title}</div>
           </button>
         `;
       }).join('');
@@ -3285,37 +3466,40 @@
         const fallbackUrl = customPlaceImages[p.id] || getArtisticSceneDataUrl(p.id);
         const thumbSrc = customPlaceImages[p.id]
           ? customPlaceImages[p.id]
-          : (p.shots && p.shots[0] ? getDriveThumbUrl(p.shots[0].driveId, 600) : fallbackUrl);
+          : (p.shots && p.shots[0] ? getDriveThumbUrl(p.shots[0].driveId, 700) : fallbackUrl);
 
         return `
-          <article class="bg-[#f5efe2] border border-[#1c1917]/35 hover:border-[#7c241b] rounded overflow-hidden shadow-sm flex flex-col justify-between transition-colors">
+          <article class="bg-[#f9f3e6] border border-[#9e7330]/35 hover:border-[#8b2e24] rounded-2xl overflow-hidden shadow-md hover:shadow-xl flex flex-col justify-between transition-all">
             <div>
-              <div onclick="selectPlaceAndScrollTop('${p.id}')" class="cursor-pointer relative h-36 bg-[#dfd3b8] overflow-hidden">
+              <div onclick="selectPlaceAndScrollTop('${p.id}')" class="cursor-pointer relative h-44 bg-[#1c1612] overflow-hidden">
                 <img src="${thumbSrc}" alt="${data.title}" onerror="this.src='${fallbackUrl}'"
-                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
-                <span class="absolute top-2 left-2 bg-[#1c1917]/85 text-[#f5efe2] px-2 py-0.5 rounded font-mono-press text-[10px] font-bold">
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#1c1612]/85 via-transparent to-transparent"></div>
+                <span class="absolute top-3 left-3 bg-[#1c1612]/85 backdrop-blur-xs border border-[#cfa458]/40 text-[#e5c17b] px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider max-w-[85%] truncate">
                   ${p.code} · ${data.collection}
                 </span>
+                <div class="absolute bottom-3 left-3.5 right-3.5 text-[#f9f3e6]">
+                  <h3 class="font-engraved font-bold text-lg sm:text-xl leading-tight">${data.title}</h3>
+                  <p class="text-[11px] text-[#e6dac6]/90">${data.location}</p>
+                </div>
               </div>
 
-              <div onclick="selectPlaceAndScrollTop('${p.id}')" class="cursor-pointer p-4 space-y-1.5">
-                <h3 class="font-display font-black text-lg text-[#1c1917] hover:text-[#7c241b]">${data.title}</h3>
-                <p class="font-mono-press text-[11px] text-[#736859]">${data.location} · ${data.era}</p>
-                <p class="font-display italic text-xs text-[#443c32] line-clamp-2 pt-1">
+              <div onclick="selectPlaceAndScrollTop('${p.id}')" class="cursor-pointer p-4 space-y-2">
+                <p class="font-editorial italic text-base text-[#2e241d] line-clamp-2 leading-snug">
                   « ${data.centralQuestion} »
                 </p>
               </div>
             </div>
 
-            <div class="px-4 py-2.5 bg-[#efe8d8]/75 border-t border-[#1c1917]/15 flex items-center justify-between">
+            <div class="px-4 py-3 bg-[#eadcc3]/65 border-t border-[#261d17]/10 flex items-center justify-between">
               <button onclick="selectPlaceAndScrollTop('${p.id}')"
-                class="font-mono-press text-[11px] font-bold uppercase text-[#7c241b] hover:underline">
-                ${lang === 'fr' ? 'Ouvrir l\'escale →' : 'Open Stop →'}
+                class="text-xs font-bold text-[#8b2e24] hover:text-[#261d17] transition-colors">
+                ${lang === 'fr' ? 'Ouvrir cette chronique →' : 'Open Chronicle →'}
               </button>
 
               <button onclick="toggleHeartVote('${p.id}')"
-                class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full border border-[#7c241b] font-mono-press text-xs font-bold ${
-                  hv.voted ? 'bg-[#7c241b] text-[#f5efe2]' : 'bg-[#f5efe2] text-[#7c241b]'
+                class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#8b2e24]/35 text-xs font-bold transition-all ${
+                  hv.voted ? 'bg-[#8b2e24] text-[#f9f3e6]' : 'bg-[#f9f3e6] text-[#8b2e24] hover:bg-[#8b2e24] hover:text-[#f9f3e6]'
                 }">
                 <span>${hv.voted ? '♥' : '♡'}</span>
                 <span>${hv.count}</span>
@@ -3329,21 +3513,22 @@
     function selectPlaceAndScrollTop(placeId) {
       selectPlace(placeId, true);
       switchDossierTab('story');
-      window.scrollTo({ top: 120, behavior: 'smooth' });
+      const target = document.getElementById('atlasExpeditionSection');
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
     }
 
     function renderCollectionPills() {
       const bar = document.getElementById('collectionPillsBar');
       if (!bar) return;
       const themes = UI_STRINGS[lang].themes;
-      bar.innerHTML = ['all', 'water', 'megalithic', 'habitat', 'civilizations'].map(k => {
+      bar.innerHTML = ['all', 'prowess', 'daily', 'civilizations'].map(k => {
         const active = activeTheme === k;
         return `
           <button onclick="filterByTheme('${k}')"
-            class="shrink-0 px-2.5 py-1 rounded font-mono-press text-[10px] uppercase tracking-wider border transition-colors ${
+            class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
               active
-                ? 'bg-[#1c1917] text-[#f5efe2] border-[#1c1917] font-bold'
-                : 'bg-[#f5efe2] text-[#443c32] border-[#1c1917]/30 hover:border-[#1c1917]'
+                ? 'bg-[#261d17] text-[#f9f3e6] shadow-xs'
+                : 'bg-[#f9f3e6]/85 text-[#261d17] border border-[#261d17]/20 hover:border-[#8b2e24]'
             }">
             ${themes[k]}
           </button>
@@ -3358,15 +3543,20 @@
       renderAtlasMap();
     }
 
-    function renderSampleQuestions() {
-      const bar = document.getElementById('sampleQuestionsBar');
+    function renderHeroQuickPrompts() {
+      const bar = document.getElementById('heroQuickPrompts');
       if (!bar) return;
-      bar.innerHTML = PLACES.map(p => `
-        <button onclick="triggerSampleQuestion('${p.id}')"
-          class="px-2.5 py-1 bg-[#efe8d8] border border-[#1c1917]/30 hover:border-[#7c241b] hover:text-[#7c241b] rounded font-body italic text-[11px] text-[#1c1917] transition-colors">
-          « ${p[lang].sampleQuestion} »
-        </button>
-      `).join('');
+      // 3 exemples ultra-courts (3 à 4 mots max)
+      const promptIds = ['villa-deste', 'rani-ki-vav', 'skara-brae'];
+      bar.innerHTML = promptIds.map(pid => {
+        const p = PLACES.find(x => x.id === pid);
+        return `
+          <button onclick="triggerSampleQuestion('${p.id}')"
+            class="px-2.5 py-1 rounded-full bg-[#eadcc3]/80 hover:bg-[#8b2e24] hover:text-[#f9f3e6] border border-[#261d17]/15 text-[11px] font-medium text-[#261d17] transition-colors">
+            ${p[lang].sampleQuestion}
+          </button>
+        `;
+      }).join('');
     }
 
     function triggerSampleQuestion(placeId) {
@@ -3402,7 +3592,8 @@
       const val = document.getElementById('questionSearchInput').value.trim();
       if (!val) return;
       handleQuestionSearch(val);
-      window.scrollTo({ top: 120, behavior: 'smooth' });
+      const target = document.getElementById('atlasExpeditionSection');
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
     }
 
     function setLanguage(newLang) {
@@ -3412,27 +3603,28 @@
       const btnFr = document.getElementById('langBtnFr');
       const btnEn = document.getElementById('langBtnEn');
       btnFr.className = lang === 'fr'
-        ? 'px-2.5 py-1 font-bold bg-[#1c1917] text-[#f5efe2] transition-colors'
-        : 'px-2.5 py-1 font-bold bg-[#f5efe2] text-[#1c1917] hover:bg-[#efe8d8] transition-colors';
+        ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#261d17] text-[#f9f3e6] transition-all'
+        : 'px-3 py-1 rounded-full text-xs font-bold text-[#261d17] hover:text-[#8b2e24] transition-all';
       btnEn.className = lang === 'en'
-        ? 'px-2.5 py-1 font-bold bg-[#1c1917] text-[#f5efe2] transition-colors'
-        : 'px-2.5 py-1 font-bold bg-[#f5efe2] text-[#1c1917] hover:bg-[#efe8d8] transition-colors';
+        ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#261d17] text-[#f9f3e6] transition-all'
+        : 'px-3 py-1 rounded-full text-xs font-bold text-[#261d17] hover:text-[#8b2e24] transition-all';
 
       const t = UI_STRINGS[lang];
       document.getElementById('uiHeaderSubtitle').textContent = t.headerSubtitle;
-      document.getElementById('uiCodexBtnLabel').textContent = t.codexBtn;
-      document.getElementById('uiJumpSearchLabel').textContent = t.jumpSearch;
+      document.getElementById('uiNavAtlasText').textContent = t.navAtlasText;
+      document.getElementById('uiNavDirectoryText').textContent = t.navDirectoryText;
       document.getElementById('uiKicker').textContent = t.kicker;
       document.getElementById('uiTagline').textContent = t.tagline;
-      document.getElementById('codexInsideDesc').textContent = t.codexInsideDesc;
-      document.getElementById('codexEnterBtn').textContent = t.codexEnterBtn;
+      document.getElementById('uiHeroSearchLabel').textContent = t.heroSearchLabel;
+      document.getElementById('questionSearchInput').placeholder = t.searchPlaceholder;
+      document.getElementById('uiSearchBtn').textContent = t.searchBtn;
       document.getElementById('uiCollectionsLabel').textContent = t.collectionsLabel;
       document.getElementById('uiStopsLabel').textContent = t.stopsLabel;
       document.getElementById('uiClickStopHint').textContent = t.clickStopHint;
       document.getElementById('uiHeartLabel').textContent = t.heartLabel;
       document.getElementById('uiTabStory').textContent = t.tabStory;
-      document.getElementById('uiTabQuiz').textContent = t.tabQuiz;
       document.getElementById('uiTabGames').textContent = t.tabGames;
+      document.getElementById('uiTabQuiz').textContent = t.tabQuiz;
       document.getElementById('uiTabSheet').textContent = t.tabSheet;
       document.getElementById('uiInquiryLabel').textContent = t.inquiryLabel;
       document.getElementById('uiPlayWithPlateBtn').textContent = t.playWithPlate;
@@ -3468,12 +3660,10 @@
       document.getElementById('uiDirKicker').textContent = t.dirKicker;
       document.getElementById('uiDirTitle').textContent = t.dirTitle;
       document.getElementById('uiDirDesc').textContent = t.dirDesc;
-      document.getElementById('questionSearchInput').placeholder = t.searchPlaceholder;
-      document.getElementById('uiSearchBtn').textContent = t.searchBtn;
 
       updateMapModeChrome();
       renderCollectionPills();
-      renderSampleQuestions();
+      renderHeroQuickPrompts();
       renderQuickPlaceCards();
       renderEditorialDirectory();
       renderAtlasMap();
@@ -3481,7 +3671,7 @@
     }
 
     /* ==========================================================================
-       13. INITIALISATION AU CHARGEMENT
+       12. INITIALISATION AU CHARGEMENT (OUVERTURE DIRECTE SANS POPUP)
        ========================================================================== */
     window.addEventListener('DOMContentLoaded', () => {
       initHeartVotes();
@@ -3491,17 +3681,6 @@
       setLanguage('fr');
       selectPlace('villa-deste', false);
       loadWorldAtlasData();
-
-      // Animation automatique d'ouverture du Codex au premier chargement
-      try {
-        if (sessionStorage.getItem('place_era_codex_seen') === '1') {
-          dismissCodexOverlay();
-        } else {
-          setTimeout(() => openCodexAnimation(), 650);
-        }
-      } catch (e) {
-        setTimeout(() => openCodexAnimation(), 650);
-      }
     });
   </script>
 </body>
