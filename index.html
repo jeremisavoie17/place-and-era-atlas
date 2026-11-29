@@ -1,0 +1,2732 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>PLACE &amp; ERA · Atlas &amp; École</title>
+
+  <!-- Balises PWA Mobile & Domaine Principal -->
+  <meta name="theme-color" content="#f6f1e7" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="PLACE & ERA Atlas" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Polices éditoriales classiques -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --paper-bg: #f6f1e7;
+      --paper-card: #efe8d8;
+      --ink-primary: #1c1917;
+      --ink-secondary: #443c32;
+      --ink-muted: #736859;
+      --accent-crimson: #7c241b;
+      --accent-gold: #8c6222;
+      --border-ink: #1c1917;
+    }
+
+    * {
+      -webkit-tap-highlight-color: transparent;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--paper-bg);
+      color: var(--ink-primary);
+      font-family: 'Libre Baskerville', Georgia, serif;
+      background-image:
+        radial-gradient(rgba(28, 25, 23, 0.035) 1px, transparent 0),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.35), rgba(214, 202, 179, 0.25));
+      background-size: 20px 20px, 100% 100%;
+      min-height: 100vh;
+    }
+
+    .font-display { font-family: 'Playfair Display', Georgia, serif; }
+    .font-body { font-family: 'Libre Baskerville', Georgia, serif; }
+    .font-mono-press { font-family: 'Courier Prime', 'Courier New', monospace; }
+
+    /* Filets typographiques d'imprimerie */
+    .double-rule-y {
+      border-top: 3px double var(--border-ink);
+      border-bottom: 3px double var(--border-ink);
+    }
+    .double-rule-top { border-top: 3px double var(--border-ink); }
+    .double-rule-bottom { border-bottom: 3px double var(--border-ink); }
+    .single-rule-bottom { border-bottom: 1px solid rgba(28, 25, 23, 0.35); }
+    .dotted-rule-bottom { border-bottom: 1px dotted rgba(28, 25, 23, 0.45); }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Carte vectorielle interactive */
+    .atlas-viewport {
+      background: radial-gradient(circle at 50% 45%, #f4ede0 0%, #e4d8c1 100%);
+      border: 2px solid var(--border-ink);
+      box-shadow: inset 0 0 36px rgba(28, 25, 23, 0.08);
+      touch-action: none;
+      user-select: none;
+      cursor: grab;
+    }
+    .atlas-viewport:active { cursor: grabbing; }
+
+    .pin-pulse {
+      animation: pinRing 2.4s infinite ease-out;
+      transform-origin: center;
+      transform-box: fill-box;
+    }
+    @keyframes pinRing {
+      0% { transform: scale(0.9); opacity: 0.85; }
+      75% { transform: scale(2.1); opacity: 0; }
+      100% { transform: scale(2.1); opacity: 0; }
+    }
+
+    /* Casse-tête 2D vs 3D isométrique */
+    .puzzle-stage {
+      perspective: 950px;
+      transition: all 0.35s ease;
+    }
+    .puzzle-board-2d {
+      transform: rotateX(0deg) rotateZ(0deg);
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+      box-shadow: 0 6px 18px rgba(28, 25, 23, 0.14);
+    }
+    .puzzle-board-3d {
+      transform: rotateX(28deg) rotateZ(-8deg) scale(0.92);
+      transform-style: preserve-3d;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.45s ease;
+      box-shadow: -14px 24px 32px rgba(28, 25, 23, 0.32);
+    }
+    .puzzle-tile {
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.2s ease;
+      cursor: pointer;
+    }
+    .puzzle-board-3d .puzzle-tile {
+      box-shadow: -3px 5px 0px #8c7b65, -5px 8px 10px rgba(28, 25, 23, 0.28);
+    }
+    .puzzle-board-3d .puzzle-tile:hover {
+      transform: translateZ(14px) translateY(-3px);
+      box-shadow: -6px 12px 0px #7c241b, -10px 18px 16px rgba(28, 25, 23, 0.35);
+      z-index: 10;
+    }
+    .puzzle-tile-selected {
+      outline: 3px solid #7c241b !important;
+      z-index: 15;
+      transform: scale(1.03);
+    }
+
+    /* Cadre gravure */
+    .engraving-frame {
+      background-color: #ebe2ce;
+      border: 1px solid rgba(28, 25, 23, 0.35);
+      box-shadow: inset 0 0 24px rgba(28, 25, 23, 0.06);
+    }
+
+    /* Feuille d'activité imprimable 1 page (@media print) */
+    #printableWorksheetArea {
+      display: none;
+    }
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      #appShell {
+        display: none !important;
+      }
+      #printableWorksheetArea {
+        display: block !important;
+        width: 100%;
+        max-width: 100%;
+        padding: 0.4cm 0.6cm;
+        font-family: 'Libre Baskerville', Georgia, serif;
+        color: #111111;
+      }
+      @page {
+        size: letter portrait;
+        margin: 0.7cm;
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#7c241b] selection:text-[#f6f1e7]">
+
+  <!-- ========================================================================
+       INTERFACE PRINCIPALE DE L'ATLAS (MASQUÉE À L'IMPRESSION)
+       ======================================================================== -->
+  <div id="appShell" class="pb-12">
+
+    <!-- EN-TÊTE ÉDITORIAL BILINGUE -->
+    <header class="max-w-7xl mx-auto px-4 sm:px-6 pt-3 pb-2">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono-press uppercase tracking-wider text-[#443c32] pb-2 single-rule-bottom">
+        <div class="flex items-center gap-3">
+          <span class="font-bold text-[#7c241b]">placeandera.com</span>
+          <span class="hidden sm:inline">·</span>
+          <span id="uiHeaderSubtitle" class="hidden sm:inline">Atlas Interactif &amp; École à la Maison</span>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <a href="https://journal.placeandera.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 py-1 bg-[#efe8d8] border border-[#1c1917]/35 rounded font-bold text-[#1c1917] hover:border-[#7c241b] hover:text-[#7c241b] transition-colors">
+            <span>📰</span>
+            <span id="uiJournalLinkLabel">Le Journal</span>
+          </a>
+
+          <!-- Sélecteur de langue FR / EN -->
+          <div class="inline-flex rounded border border-[#1c1917] overflow-hidden" role="group" aria-label="Language switch">
+            <button id="langBtnFr" onclick="setLanguage('fr')" class="px-2.5 py-1 font-bold bg-[#1c1917] text-[#f6f1e7] transition-colors">FR</button>
+            <button id="langBtnEn" onclick="setLanguage('en')" class="px-2.5 py-1 font-bold bg-[#f6f1e7] text-[#1c1917] hover:bg-[#efe8d8] transition-colors">EN</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Titre principal -->
+      <div class="py-3 flex flex-col md:flex-row md:items-end md:justify-between gap-3">
+        <div>
+          <p id="uiKicker" class="font-mono-press text-[10px] uppercase tracking-[0.26em] text-[#7c241b] font-bold">
+            Exploration · Géographie · Génie Ancien
+          </p>
+          <h1 class="font-display text-3xl sm:text-4xl font-black tracking-tight uppercase text-[#1c1917] leading-none mt-1">
+            PLACE &amp; ERA <span class="italic font-normal text-xl sm:text-2xl text-[#7c241b] normal-case" id="uiTitleTag">· Atlas &amp; École</span>
+          </h1>
+        </div>
+
+        <!-- MOTEUR DE RECHERCHE PAR QUESTION ("Une question, un lieu, une fiche") -->
+        <div class="w-full md:w-[460px]">
+          <label for="questionSearchInput" id="uiSearchLabel" class="block font-mono-press text-[10px] uppercase tracking-wider text-[#443c32] font-bold mb-1">
+            🔍 Une question ? Trouvez le lieu correspondant :
+          </label>
+          <div class="relative flex items-center">
+            <input id="questionSearchInput" type="text"
+              oninput="handleQuestionSearch(this.value)"
+              onkeydown="if(event.key==='Enter') executeBestMatchSearch()"
+              placeholder="Ex: Comment faire jaillir l'eau sans pompe ?"
+              class="w-full bg-[#f6f1e7] border-2 border-[#1c1917] rounded-l px-3 py-2 font-body text-xs sm:text-sm text-[#1c1917] placeholder:text-[#736859] focus:outline-none focus:border-[#7c241b]" />
+            <button onclick="executeBestMatchSearch()" id="uiSearchBtn"
+              class="px-3.5 py-2 bg-[#1c1917] text-[#f6f1e7] font-mono-press text-xs font-bold uppercase tracking-wider border-2 border-[#1c1917] rounded-r hover:bg-[#7c241b] hover:border-[#7c241b] transition-colors shrink-0">
+              Explorer
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Questions rapides cliquables + Filtres par collection -->
+      <div class="double-rule-y py-2 px-2.5 bg-[#efe8d8]/75 space-y-2">
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
+          <span id="uiPromptsLabel" class="font-mono-press text-[10px] uppercase font-bold text-[#7c241b] shrink-0">
+            Questions :
+          </span>
+          <div id="sampleQuestionsBar" class="flex items-center gap-1.5">
+            <!-- Généré dynamiquement -->
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pt-1 border-t border-[#1c1917]/15">
+          <span id="uiCollectionsLabel" class="font-mono-press text-[10px] uppercase font-bold text-[#443c32] shrink-0">
+            Thèmes :
+          </span>
+          <div id="collectionPillsBar" class="flex items-center gap-1.5">
+            <!-- Généré dynamiquement -->
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Notification de recherche / partage -->
+    <div id="globalToast" class="hidden max-w-7xl mx-auto px-4 sm:px-6 mb-2">
+      <div id="globalToastText" class="bg-[#1c1917] text-[#f6f1e7] font-mono-press text-xs px-4 py-2 rounded text-center shadow"></div>
+    </div>
+
+    <!-- CORPS PRINCIPAL : CARTE MONDIALE INTERACTIVE (GAUCHE) + DOSSIER EXPLORATEUR (DROITE) -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 pt-2 grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+
+      <!-- COLONNE GAUCHE (5/12 sur desktop) : CARTE VECTORIELLE DU MONDE & INDEX RAPIDE -->
+      <section class="lg:col-span-5 space-y-3 lg:sticky lg:top-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 id="uiMapTitle" class="font-display font-bold text-lg text-[#1c1917] leading-tight">
+              Planisphère des Expéditions
+            </h2>
+            <p id="uiMapHint" class="font-mono-press text-[10px] text-[#736859]">
+              Glissez pour déplacer · Touchez un repère rouge pour ouvrir la fiche
+            </p>
+          </div>
+          <div class="flex items-center gap-1">
+            <button onclick="zoomMap(1.3)" aria-label="Zoomer" class="w-7 h-7 bg-[#efe8d8] border border-[#1c1917] rounded font-mono-press font-bold text-sm hover:bg-[#1c1917] hover:text-[#f6f1e7]">+</button>
+            <button onclick="zoomMap(0.77)" aria-label="Dézoomer" class="w-7 h-7 bg-[#efe8d8] border border-[#1c1917] rounded font-mono-press font-bold text-sm hover:bg-[#1c1917] hover:text-[#f6f1e7]">−</button>
+            <button onclick="resetMapView()" id="uiResetMapBtn" class="px-2 h-7 bg-[#efe8d8] border border-[#1c1917] rounded font-mono-press text-[10px] uppercase font-bold hover:bg-[#1c1917] hover:text-[#f6f1e7]">Monde</button>
+          </div>
+        </div>
+
+        <!-- Canevas SVG de la Carte du Monde -->
+        <div id="atlasViewport" class="atlas-viewport relative w-full h-[270px] sm:h-[330px] rounded overflow-hidden">
+          <svg id="worldMapSvg" viewBox="0 0 1000 500" class="w-full h-full block">
+            <defs>
+              <pattern id="oceanHatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="12" stroke="#1c1917" stroke-opacity="0.03" stroke-width="1" />
+              </pattern>
+            </defs>
+
+            <g id="mapTransformGroup">
+              <!-- Fond marin + graticule méridiens/parallèles -->
+              <rect x="-200" y="-100" width="1400" height="700" fill="url(#oceanHatch)" />
+              <g id="mapGraticule" stroke="#1c1917" stroke-opacity="0.14" stroke-width="0.7" fill="none"></g>
+
+              <!-- Équateur & Tropiques -->
+              <line x1="0" y1="250" x2="1000" y2="250" stroke="#7c241b" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="6,4" />
+              <line x1="0" y1="185" x2="1000" y2="185" stroke="#8c6222" stroke-opacity="0.25" stroke-width="0.7" stroke-dasharray="3,3" />
+              <line x1="0" y1="315" x2="1000" y2="315" stroke="#8c6222" stroke-opacity="0.25" stroke-width="0.7" stroke-dasharray="3,3" />
+
+              <!-- Masses continentales stylisées (projection équirectangulaire calibrée 1000x500) -->
+              <g id="worldContinents" fill="#dfd2b8" stroke="#443c32" stroke-width="1.2" stroke-linejoin="round">
+                <!-- Amérique du Nord & Groenland -->
+                <path d="M 75 72 L 130 58 L 215 62 L 265 88 L 295 112 L 265 148 L 242 178 L 222 205 L 245 232 L 262 246 L 236 244 L 210 220 L 185 190 L 165 152 L 135 125 L 92 108 Z" />
+                <path d="M 325 32 L 385 26 L 408 48 L 378 82 L 342 78 Z" />
+                <!-- Amérique du Sud -->
+                <path d="M 268 248 L 315 245 L 358 278 L 372 318 L 345 375 L 312 432 L 292 448 L 284 415 L 288 355 L 266 302 Z" />
+                <!-- Europe & Îles Britanniques -->
+                <path d="M 468 122 L 484 114 L 492 132 L 474 136 Z" />
+                <path d="M 476 146 L 502 128 L 535 92 L 575 84 L 605 102 L 602 142 L 575 156 L 548 158 L 532 168 L 515 162 L 492 168 L 475 158 Z" />
+                <!-- Afrique -->
+                <path d="M 472 176 L 525 172 L 568 186 L 592 222 L 615 235 L 596 278 L 575 335 L 548 372 L 526 368 L 516 312 L 498 268 L 462 252 L 454 214 Z" />
+                <!-- Madagascar -->
+                <path d="M 616 314 L 628 310 L 624 344 L 612 342 Z" />
+                <!-- Asie, Moyen-Orient, Inde & Asie du Sud-Est -->
+                <path d="M 572 158 L 618 154 L 635 182 L 615 206 L 584 202 Z" />
+                <path d="M 605 82 L 695 66 L 815 72 L 915 88 L 938 112 L 885 135 L 845 162 L 822 195 L 788 212 L 765 238 L 748 228 L 732 198 L 702 226 L 685 202 L 655 182 L 625 162 L 602 142 Z" />
+                <!-- Japon & Archipel Indonésien -->
+                <path d="M 868 142 L 882 136 L 886 164 L 872 168 Z" />
+                <path d="M 755 252 L 805 258 L 855 268 L 848 282 L 788 274 L 748 264 Z" />
+                <!-- Australie & Nouvelle-Zélande -->
+                <path d="M 812 315 L 878 308 L 912 338 L 902 384 L 852 392 L 814 372 Z" />
+                <path d="M 944 398 L 958 392 L 952 422 L 938 418 Z" />
+                <!-- Îles du Pacifique (repère Micronésie / Pohnpei) -->
+                <circle cx="940" cy="231" r="3" />
+              </g>
+
+              <!-- Calque des repères interactifs des 6 lieux -->
+              <g id="mapPinsLayer"></g>
+            </g>
+          </svg>
+
+          <!-- Cartouche de coordonnées en bas de la carte -->
+          <div class="absolute bottom-2 left-2 right-2 flex items-center justify-between pointer-events-none">
+            <span id="mapActiveBadge" class="bg-[#f6f1e7]/95 border border-[#1c1917] px-2.5 py-1 rounded font-mono-press text-[11px] font-bold text-[#1c1917] shadow-sm">
+              📍 Villa d'Este · 41.96° N, 12.80° E
+            </span>
+            <span class="hidden sm:inline bg-[#f6f1e7]/90 border border-[#1c1917]/40 px-2 py-0.5 rounded font-mono-press text-[10px] text-[#443c32]">
+              Natural Earth · WGS84
+            </span>
+          </div>
+        </div>
+
+        <!-- Grille rapide des 6 escales sous la carte -->
+        <div class="bg-[#efe8d8]/80 border border-[#1c1917]/30 p-3 rounded">
+          <div class="flex items-center justify-between mb-2">
+            <span id="uiStopsLabel" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold">
+              Les 6 Escales du Cahier I
+            </span>
+            <span id="uiFilteredCount" class="font-mono-press text-[10px] text-[#443c32]">6 / 6</span>
+          </div>
+          <div id="quickPlaceCards" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 gap-1.5">
+            <!-- Généré dynamiquement -->
+          </div>
+        </div>
+      </section>
+
+      <!-- COLONNE DROITE (7/12 sur desktop) : DOSSIER EXPLORATEUR COMPLET (4 ONGLETS) -->
+      <section class="lg:col-span-7 bg-[#f6f1e7] border-2 border-[#1c1917] rounded shadow-md overflow-hidden">
+
+        <!-- En-tête du lieu sélectionné -->
+        <div class="p-4 sm:p-5 bg-[#efe8d8]/85 single-rule-bottom">
+          <div class="flex flex-wrap items-center justify-between gap-2 font-mono-press text-[11px] uppercase tracking-wider text-[#7c241b] font-bold">
+            <div>
+              <span id="dossierCode">N°1</span>
+              <span>·</span>
+              <span id="dossierCollection">Architecture Hydraulique</span>
+            </div>
+            <span id="dossierUnesco" class="px-2 py-0.5 bg-[#f6f1e7] border border-[#1c1917]/40 text-[#1c1917] rounded text-[10px]">
+              UNESCO 1025
+            </span>
+          </div>
+
+          <h2 id="dossierTitle" class="font-display text-2xl sm:text-3xl font-black text-[#1c1917] leading-tight mt-1">
+            Villa d'Este
+          </h2>
+
+          <div class="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 font-body text-xs text-[#443c32]">
+            <span>📍 <strong id="dossierLocation">Tivoli, Latium · Italie</strong></span>
+            <span>⏳ <strong id="dossierEra">Renaissance · v. 1550–1572</strong></span>
+            <span class="font-mono-press text-[11px] text-[#736859]" id="dossierCoords">41° 57′ 47″ N, 12° 47′ 46″ E</span>
+          </div>
+        </div>
+
+        <!-- Barre des 4 onglets pédagogiques & ludiques -->
+        <div class="grid grid-cols-4 bg-[#efe8d8] border-b-2 border-[#1c1917] text-center" role="tablist">
+          <button id="tabBtnStory" onclick="switchDossierTab('story')" role="tab"
+            class="py-2.5 px-1 font-display font-bold text-xs sm:text-sm border-r border-[#1c1917]/25 bg-[#f6f1e7] text-[#7c241b] border-b-2 border-b-[#7c241b] transition-colors">
+            <span id="uiTabStory">📜 Histoire</span>
+          </button>
+          <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab"
+            class="py-2.5 px-1 font-display font-bold text-xs sm:text-sm border-r border-[#1c1917]/25 text-[#443c32] hover:bg-[#f6f1e7]/60 transition-colors">
+            <span id="uiTabQuiz">🧠 Quiz</span>
+          </button>
+          <button id="tabBtnGames" onclick="switchDossierTab('games')" role="tab"
+            class="py-2.5 px-1 font-display font-bold text-xs sm:text-sm border-r border-[#1c1917]/25 text-[#443c32] hover:bg-[#f6f1e7]/60 transition-colors">
+            <span id="uiTabGames">🧩 Jeux 2D/3D</span>
+          </button>
+          <button id="tabBtnSheet" onclick="switchDossierTab('sheet')" role="tab"
+            class="py-2.5 px-1 font-display font-bold text-xs sm:text-sm text-[#443c32] hover:bg-[#f6f1e7]/60 transition-colors">
+            <span id="uiTabSheet">🖨️ Fiche PDF</span>
+          </button>
+        </div>
+
+        <!-- ==================================================================
+             ONGLET 1 : HISTOIRE, GRAVURE TECHNIQUE & CITATION D'ÉPOQUE
+             ================================================================== -->
+        <div id="panelStory" class="p-4 sm:p-6 space-y-5">
+          <!-- Question centrale -->
+          <div class="bg-[#efe8d8] border-l-4 border-[#7c241b] p-3.5 rounded-r">
+            <p id="uiInquiryLabel" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold mb-1">
+              L'Énigme du Lieu
+            </p>
+            <p id="storyQuestion" class="font-display italic font-bold text-base sm:text-lg text-[#1c1917] leading-snug"></p>
+          </div>
+
+          <!-- Planche d'archive SVG -->
+          <figure class="engraving-frame rounded overflow-hidden">
+            <div id="storyEngravingContainer"></div>
+            <figcaption class="p-3 bg-[#efe8d8] border-t border-[#1c1917]/25 space-y-1">
+              <div class="flex items-center justify-between gap-2">
+                <span id="storyPlateTitle" class="font-display font-bold text-xs sm:text-sm text-[#1c1917]"></span>
+                <button onclick="switchDossierTab('games')" id="uiPlayWithPlateBtn"
+                  class="shrink-0 px-2.5 py-1 bg-[#1c1917] text-[#f6f1e7] font-mono-press text-[10px] uppercase font-bold rounded hover:bg-[#7c241b] transition-colors">
+                  🧩 Jouer en puzzle →
+                </button>
+              </div>
+              <p id="storyPlateSource" class="font-mono-press text-[10px] text-[#736859]"></p>
+            </figcaption>
+          </figure>
+
+          <!-- Récit principal -->
+          <div class="space-y-4 font-body text-sm sm:text-[15px] leading-[1.78] text-[#1c1917]">
+            <p id="storyNarrative"></p>
+
+            <!-- Citation historique sourcée -->
+            <blockquote class="p-4 bg-[#efe8d8]/90 border-y-2 border-[#1c1917]/50">
+              <div class="flex items-center justify-between mb-1">
+                <span id="uiQuoteBadge" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold">
+                  ❝ Témoignage d'Époque
+                </span>
+                <span id="storyQuoteYear" class="font-mono-press text-[10px] text-[#736859]"></span>
+              </div>
+              <p id="storyQuoteText" class="font-display italic text-sm sm:text-base leading-relaxed text-[#1c1917]"></p>
+              <footer class="mt-2 pt-1.5 border-t border-[#1c1917]/15 font-mono-press text-[11px] text-[#443c32]">
+                — <strong id="storyQuoteAuthor" class="text-[#1c1917]"></strong>, <em id="storyQuoteSource"></em>
+              </footer>
+            </blockquote>
+
+            <div>
+              <h3 id="uiEyeTitle" class="font-display font-bold text-lg text-[#1c1917] pb-1 mb-1.5 single-rule-bottom">
+                Ce que l'œil révèle sur place
+              </h3>
+              <p id="storyVisibleDetail" class="text-sm leading-relaxed"></p>
+            </div>
+
+            <div>
+              <h3 id="uiContextTitle" class="font-display font-bold text-lg text-[#1c1917] pb-1 mb-1.5 single-rule-bottom">
+                Contexte historique &amp; ingénierie
+              </h3>
+              <p id="storyContext" class="text-sm leading-relaxed"></p>
+            </div>
+          </div>
+
+          <!-- Barre d'actions bas d'article -->
+          <div class="pt-3 double-rule-top flex flex-wrap items-center justify-between gap-2">
+            <a href="https://journal.placeandera.com" target="_blank" rel="noopener" id="uiReadInJournalBtn"
+              class="px-3.5 py-2 bg-[#efe8d8] border border-[#1c1917] rounded font-mono-press text-xs font-bold uppercase text-[#1c1917] hover:bg-[#1c1917] hover:text-[#f6f1e7] transition-colors">
+              📰 Lire dans Le Journal →
+            </a>
+            <button onclick="switchDossierTab('quiz')" id="uiStartQuizBtn"
+              class="px-3.5 py-2 bg-[#7c241b] text-[#f6f1e7] rounded font-mono-press text-xs font-bold uppercase hover:bg-[#1c1917] transition-colors">
+              🧠 Tester ses connaissances →
+            </button>
+          </div>
+        </div>
+
+        <!-- ==================================================================
+             ONGLET 2 : MINI-QUIZ INTERACTIF HOMESCHOOL
+             ================================================================== -->
+        <div id="panelQuiz" class="hidden p-4 sm:p-6 space-y-5">
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 dotted-rule-bottom">
+            <div>
+              <p id="uiQuizKicker" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold">
+                Validation des Acquis · Famille &amp; École
+              </p>
+              <h3 id="uiQuizHeading" class="font-display text-xl font-black text-[#1c1917]">
+                Mini-Quiz d'Exploration
+              </h3>
+            </div>
+            <div class="flex items-center gap-2">
+              <span id="quizScoreBadge" class="px-3 py-1 bg-[#efe8d8] border border-[#1c1917] rounded font-mono-press text-xs font-bold text-[#1c1917]">
+                Score : 0 / 4
+              </span>
+              <button onclick="resetCurrentQuiz()" id="uiQuizResetBtn"
+                class="px-2.5 py-1 border border-[#1c1917]/40 rounded font-mono-press text-[11px] uppercase hover:bg-[#efe8d8]">
+                Recommencer
+              </button>
+            </div>
+          </div>
+
+          <!-- Questions du quiz -->
+          <div id="quizQuestionsContainer" class="space-y-4">
+            <!-- Généré dynamiquement -->
+          </div>
+
+          <!-- Carte de partage des résultats pour les familles -->
+          <div class="bg-[#efe8d8] border border-[#1c1917]/40 p-4 rounded flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <p id="uiShareQuizTitle" class="font-display font-bold text-sm text-[#1c1917]">
+                Partager ce défi avec une autre famille
+              </p>
+              <p id="uiShareQuizDesc" class="font-body text-xs text-[#443c32]">
+                Copiez un résumé prêt à envoyer par message ou courriel.
+              </p>
+            </div>
+            <button onclick="shareQuizResult()" id="uiShareQuizBtn"
+              class="shrink-0 px-3.5 py-2 bg-[#1c1917] text-[#f6f1e7] font-mono-press text-xs font-bold uppercase rounded hover:bg-[#7c241b] transition-colors">
+              📤 Copier le résultat
+            </button>
+          </div>
+        </div>
+
+        <!-- ==================================================================
+             ONGLET 3 : ATELIER JEUX (CASSE-TÊTE 2D/3D + MOSAÏQUE HISTORIQUE)
+             ================================================================== -->
+        <div id="panelGames" class="hidden p-4 sm:p-6 space-y-5">
+          <!-- Sélecteur d'activité ludique -->
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-3 dotted-rule-bottom">
+            <div>
+              <p id="uiGamesKicker" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold">
+                Apprentissage par l'Observation Visuelle
+              </p>
+              <h3 id="uiGamesHeading" class="font-display text-xl font-black text-[#1c1917]">
+                Atelier Casse-Tête &amp; Mosaïque
+              </h3>
+            </div>
+
+            <div class="inline-flex rounded border border-[#1c1917] overflow-hidden">
+              <button id="subGamePuzzleBtn" onclick="switchMiniGame('puzzle')"
+                class="px-3 py-1.5 font-mono-press text-xs font-bold bg-[#1c1917] text-[#f6f1e7]">
+                <span id="uiSubPuzzle">🧩 Casse-tête</span>
+              </button>
+              <button id="subGameMosaicBtn" onclick="switchMiniGame('mosaic')"
+                class="px-3 py-1.5 font-mono-press text-xs font-bold bg-[#f6f1e7] text-[#1c1917] hover:bg-[#efe8d8]">
+                <span id="uiSubMosaic">🎨 Mosaïque</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- SOUS-JEU A : CASSE-TÊTE DE LA PLANCHE DU LIEU (CHOIX PIÈCES + MODE 2D / 3D) -->
+          <div id="miniGamePuzzleArea" class="space-y-4">
+            <!-- Barre de réglages : Nombre de pièces + Mode 2D/3D + Aperçu -->
+            <div class="bg-[#efe8d8] border border-[#1c1917]/30 p-3 rounded flex flex-wrap items-center justify-between gap-2.5">
+              <!-- Nombre de pièces -->
+              <div class="flex items-center gap-1.5">
+                <span id="uiPiecesLabel" class="font-mono-press text-[11px] uppercase font-bold text-[#443c32]">Pièces :</span>
+                <button onclick="setPuzzleGrid(3)" id="gridBtn3" class="px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#1c1917] text-[#f6f1e7]">3×3 (9)</button>
+                <button onclick="setPuzzleGrid(4)" id="gridBtn4" class="px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#f6f1e7] text-[#1c1917] border border-[#1c1917]/30">4×4 (16)</button>
+                <button onclick="setPuzzleGrid(5)" id="gridBtn5" class="px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#f6f1e7] text-[#1c1917] border border-[#1c1917]/30">5×5 (25)</button>
+              </div>
+
+              <!-- Bascule Mode 2D vs 3D -->
+              <div class="flex items-center gap-1.5">
+                <span id="uiViewModeLabel" class="font-mono-press text-[11px] uppercase font-bold text-[#443c32]">Vue :</span>
+                <button onclick="setPuzzle3D(false)" id="mode2dBtn" class="px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#1c1917] text-[#f6f1e7]">2D</button>
+                <button onclick="setPuzzle3D(true)" id="mode3dBtn" class="px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#f6f1e7] text-[#1c1917] border border-[#1c1917]/30">3D Relief</button>
+              </div>
+
+              <!-- Compteur & Mélanger -->
+              <div class="flex items-center gap-2">
+                <span id="puzzleMovesBadge" class="font-mono-press text-xs font-bold text-[#7c241b]">Coups : 0</span>
+                <button onclick="togglePuzzleHint()" id="uiHintBtn" class="px-2 py-1 bg-[#f6f1e7] border border-[#1c1917]/40 rounded font-mono-press text-[11px] font-bold hover:border-[#7c241b]">
+                  👁️ Modèle
+                </button>
+                <button onclick="initPuzzle(true)" id="uiShuffleBtn" class="px-2.5 py-1 bg-[#7c241b] text-[#f6f1e7] rounded font-mono-press text-[11px] font-bold uppercase hover:bg-[#1c1917]">
+                  Mélanger
+                </button>
+              </div>
+            </div>
+
+            <p id="uiPuzzleInstructions" class="font-body text-xs text-[#443c32]">
+              Touchez une première pièce puis une seconde pour les permuter et reconstituer la planche architecturale.
+            </p>
+
+            <!-- Aperçu modèle (affiché sur demande) -->
+            <div id="puzzleHintBox" class="hidden engraving-frame rounded p-2 max-w-xs mx-auto">
+              <div id="puzzleHintSvg"></div>
+            </div>
+
+            <!-- Message de victoire puzzle -->
+            <div id="puzzleWinBanner" class="hidden p-3.5 bg-[#7c241b] text-[#f6f1e7] rounded text-center space-y-2">
+              <p id="puzzleWinText" class="font-display font-bold text-base"></p>
+              <button onclick="sharePuzzleWin()" id="uiSharePuzzleBtn" class="px-3 py-1 bg-[#f6f1e7] text-[#1c1917] font-mono-press text-xs font-bold uppercase rounded">
+                📤 Partager l'exploit
+              </button>
+            </div>
+
+            <!-- Plateau interactif 2D / 3D -->
+            <div class="puzzle-stage py-3 flex justify-center">
+              <div id="puzzleBoard" class="puzzle-board-2d w-full max-w-[460px] aspect-[2/1] bg-[#dfd3ba] border-2 border-[#1c1917] rounded overflow-hidden grid">
+                <!-- Tuiles générées dynamiquement -->
+              </div>
+            </div>
+          </div>
+
+          <!-- SOUS-JEU B : MOSAÏQUE HISTORIQUE À RECONSTITUER (ALTERNATIVE ÉDUCATIVE AU DIAMOND PAINTING) -->
+          <div id="miniGameMosaicArea" class="hidden space-y-4">
+            <div class="bg-[#efe8d8] border border-[#1c1917]/30 p-3.5 rounded space-y-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span id="uiMosaicTitle" class="font-display font-bold text-sm text-[#1c1917]">
+                  Mosaïque Archéologique · Reconstituez l'emblème du site
+                </span>
+                <span id="mosaicProgressBadge" class="font-mono-press text-xs font-bold text-[#7c241b]">0%</span>
+              </div>
+              <p id="uiMosaicDesc" class="font-body text-xs text-[#443c32]">
+                Choisissez un pigment minéral ci-dessous et touchez les tesselles numérotées pour révéler le motif géométrique du monument.
+              </p>
+
+              <!-- Palette de pigments historiques -->
+              <div id="mosaicPaletteBar" class="flex flex-wrap items-center gap-2 pt-1">
+                <!-- Généré dynamiquement -->
+              </div>
+            </div>
+
+            <div class="flex justify-center">
+              <div id="mosaicGrid" class="grid grid-cols-8 gap-1 p-2.5 bg-[#1c1917] rounded shadow-inner max-w-[340px] w-full aspect-square">
+                <!-- Tesselles générées dynamiquement -->
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between">
+              <button onclick="initMosaic()" id="uiResetMosaicBtn" class="px-3 py-1.5 border border-[#1c1917]/40 rounded font-mono-press text-xs uppercase font-bold hover:bg-[#efe8d8]">
+                Effacer la mosaïque
+              </button>
+              <button onclick="shareMosaicWin()" id="uiShareMosaicBtn" class="px-3 py-1.5 bg-[#1c1917] text-[#f6f1e7] rounded font-mono-press text-xs uppercase font-bold hover:bg-[#7c241b]">
+                📤 Partager la mosaïque
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================================================================
+             ONGLET 4 : FICHE D'ACTIVITÉ IMPRIMABLE (PDF 1 PAGE) & BIBLIOTHÈQUE
+             ================================================================== -->
+        <div id="panelSheet" class="hidden p-4 sm:p-6 space-y-5">
+          <!-- Encart impression PDF 1 page -->
+          <div class="bg-[#efe8d8] border-2 border-[#1c1917] p-4 rounded space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <span id="uiWorksheetKicker" class="font-mono-press text-[10px] uppercase tracking-widest text-[#7c241b] font-bold">
+                  Support Hors-Écran · École à la Maison
+                </span>
+                <h3 id="uiWorksheetTitle" class="font-display text-xl font-black text-[#1c1917]">
+                  Fiche d'Activité Imprimable (1 Page)
+                </h3>
+                <p id="uiWorksheetDesc" class="font-body text-xs text-[#443c32] mt-0.5">
+                  Comprend le schéma technique muet à légender, le repérage géographique et 3 pistes de discussion en famille.
+                </p>
+              </div>
+              <button onclick="window.print()" id="uiPrintWorksheetBtn"
+                class="shrink-0 px-4 py-3 bg-[#7c241b] text-[#f6f1e7] font-mono-press text-xs font-bold uppercase tracking-wider rounded shadow hover:bg-[#1c1917] transition-colors">
+                🖨️ Imprimer / PDF 1 page
+              </button>
+            </div>
+
+            <!-- Aperçu du contenu de la fiche élève -->
+            <div class="bg-[#f6f1e7] border border-[#1c1917]/30 p-3.5 rounded space-y-3 text-xs">
+              <div>
+                <p id="uiBlankLabelsTitle" class="font-mono-press text-[10px] uppercase font-bold text-[#7c241b] mb-1">
+                  1. Légendes muettes à compléter sur le schéma :
+                </p>
+                <ol id="worksheetPreviewLabels" class="list-decimal list-inside font-body text-[#1c1917] space-y-1"></ol>
+              </div>
+              <div class="pt-2 border-t border-[#1c1917]/15">
+                <p id="uiDiscussionPreviewTitle" class="font-mono-press text-[10px] uppercase font-bold text-[#7c241b] mb-1">
+                  2. Questions de recherche &amp; discussion en famille :
+                </p>
+                <ul id="worksheetPreviewPrompts" class="list-disc list-inside font-body text-[#1c1917] space-y-1"></ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Section : Bibliothèque & Ressources recommandées (Affiliation ciblée) -->
+          <div class="space-y-3">
+            <div class="flex items-center justify-between single-rule-bottom pb-1.5">
+              <div>
+                <span id="uiLibraryKicker" class="font-mono-press text-[10px] uppercase tracking-widest text-[#8c6222] font-bold">
+                  Sélection Éditoriale · Livres, Atlas &amp; Maquettes
+                </span>
+                <h3 id="uiLibraryTitle" class="font-display text-lg font-black text-[#1c1917]">
+                  Pour aller plus loin en famille
+                </h3>
+              </div>
+              <span id="uiAffiliateNote" class="font-mono-press text-[10px] text-[#736859]">Sélection curatée</span>
+            </div>
+
+            <div id="curatedResourcesList" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <!-- Généré dynamiquement -->
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </main>
+  </div>
+
+  <!-- ========================================================================
+       GABARIT D'IMPRESSION PROPRE (PDF 1 PAGE ÉLÈVE / HOMESCHOOL)
+       ======================================================================== -->
+  <section id="printableWorksheetArea" aria-hidden="true">
+    <div style="border-bottom: 3px double #1c1917; padding-bottom: 8px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: flex-end;">
+      <div>
+        <div style="font-family: 'Courier Prime', monospace; font-size: 9pt; letter-spacing: 2px; text-transform: uppercase; color: #7c241b; font-weight: bold;">
+          PLACE &amp; ERA · CAHIER D'EXPLORATION HOMESCHOOL
+        </div>
+        <h1 id="printTitle" style="font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; font-weight: 900; margin: 2px 0;">
+          Villa d'Este
+        </h1>
+        <div id="printMeta" style="font-family: 'Courier Prime', monospace; font-size: 9pt; color: #333;">
+          Tivoli, Italie · Renaissance · 41° 57′ 47″ N, 12° 47′ 46″ E
+        </div>
+      </div>
+      <div style="text-align: right; font-family: 'Courier Prime', monospace; font-size: 9pt; line-height: 1.8;">
+        <div>Nom / Name : ______________________</div>
+        <div>Date : ____________________________</div>
+      </div>
+    </div>
+
+    <!-- Question centrale -->
+    <div style="background: #f4f1ea; border-left: 4px solid #7c241b; padding: 8px 12px; margin-bottom: 12px;">
+      <div id="printInquiryLabel" style="font-family: 'Courier Prime', monospace; font-size: 8pt; text-transform: uppercase; font-weight: bold; color: #7c241b;">
+        Question d'enquête
+      </div>
+      <div id="printQuestion" style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-weight: bold; font-size: 11pt;"></div>
+    </div>
+
+    <!-- Schéma technique à légender -->
+    <div style="border: 1px solid #1c1917; padding: 8px; margin-bottom: 12px;">
+      <div id="printDiagramHeader" style="font-family: 'Courier Prime', monospace; font-size: 8.5pt; text-transform: uppercase; font-weight: bold; margin-bottom: 6px;">
+        Partie 1 · Observation du schéma technique — Complète les repères [1], [2] et [3] :
+      </div>
+      <div id="printSvgSlot" style="max-height: 220px; overflow: hidden;"></div>
+      <div id="printCalloutLines" style="margin-top: 8px; font-family: 'Courier Prime', monospace; font-size: 9.5pt; line-height: 1.9;"></div>
+    </div>
+
+    <!-- Repérage géographique -->
+    <div style="border: 1px solid #1c1917; padding: 8px; margin-bottom: 12px; font-size: 9.5pt;">
+      <div id="printGeoHeader" style="font-family: 'Courier Prime', monospace; font-size: 8.5pt; text-transform: uppercase; font-weight: bold; margin-bottom: 4px;">
+        Partie 2 · Repérage géographique
+      </div>
+      <div id="printGeoPrompt" style="line-height: 1.7;"></div>
+    </div>
+
+    <!-- Questions de compréhension et discussion -->
+    <div style="border: 1px solid #1c1917; padding: 8px; font-size: 9.5pt;">
+      <div id="printDiscussionHeader" style="font-family: 'Courier Prime', monospace; font-size: 8.5pt; text-transform: uppercase; font-weight: bold; margin-bottom: 6px;">
+        Partie 3 · Réflexion &amp; discussion en famille
+      </div>
+      <div id="printPromptsSlot" style="line-height: 1.8;"></div>
+    </div>
+
+    <div style="margin-top: 10px; text-align: center; font-family: 'Courier Prime', monospace; font-size: 8pt; color: #555;">
+      PLACE &amp; ERA · placeandera.com · journal.placeandera.com
+    </div>
+  </section>
+
+  <script>
+    /* ==========================================================================
+       1. PLANCHES D'ARCHIVE SVG HAUTE LISIBILITÉ (6 MONUMENTS)
+       ========================================================================== */
+    const ARCHIVE_SVGS = {
+      'villa-deste': `
+        <svg viewBox="0 0 600 250" class="w-full h-auto block" role="img" aria-label="Villa d'Este hydraulic diagram">
+          <rect width="600" height="250" fill="#ebe2ce"/>
+          <g stroke="#1c1917" fill="none">
+            <rect x="8" y="8" width="584" height="234" stroke-width="1.5"/>
+            <path d="M 30 62 L 150 62 L 150 106 L 290 106 L 290 155 L 430 155 L 430 208 L 570 208" stroke-width="2" fill="#dfd3ba"/>
+            <path d="M 30 48 L 135 48 L 135 62" stroke="#7c241b" stroke-width="3" stroke-dasharray="6,3"/>
+            <circle cx="135" cy="55" r="7" fill="#7c241b"/>
+            <path d="M 135 62 L 135 192 L 510 192" stroke="#7c241b" stroke-width="2"/>
+            <path d="M 215 106 Q 215 68 203 82 M 215 106 Q 215 68 227 82 M 215 106 L 215 64" stroke="#7c241b" stroke-width="1.5"/>
+            <path d="M 355 155 Q 355 108 340 124 M 355 155 Q 355 108 370 124 M 355 155 L 355 102" stroke="#7c241b" stroke-width="1.7"/>
+            <path d="M 495 208 Q 495 142 476 164 M 495 208 Q 495 142 514 164 M 495 208 L 495 134" stroke="#7c241b" stroke-width="1.9"/>
+            <line x1="548" y1="55" x2="548" y2="208" stroke="#443c32" stroke-width="1" stroke-dasharray="3,3"/>
+          </g>
+          <g font-family="Courier Prime, monospace" font-size="10" fill="#1c1917">
+            <text x="35" y="38" font-weight="bold" fill="#7c241b">[1] TUNNEL ANIENE (600m)</text>
+            <text x="165" y="98">[2] CENTO FONTANE</text>
+            <text x="302" y="148">[3] ORGANO IDRAULICO</text>
+            <text x="442" y="200">BASSINS INFÉRIEURS</text>
+            <text x="542" y="135" text-anchor="end" fill="#443c32">ΔH ≈ 50m</text>
+          </g>
+        </svg>
+      `,
+      'rani-ki-vav': `
+        <svg viewBox="0 0 600 250" class="w-full h-auto block" role="img" aria-label="Rani-ki-Vav cross section">
+          <rect width="600" height="250" fill="#ebe2ce"/>
+          <g stroke="#1c1917" fill="none">
+            <rect x="8" y="8" width="584" height="234" stroke-width="1.5"/>
+            <line x1="25" y1="52" x2="575" y2="52" stroke-width="2"/>
+            <path d="M 55 52 L 125 52 L 125 82 L 195 82 L 195 112 L 265 112 L 265 142 L 335 142 L 335 172 L 405 172 L 405 220 L 515 220 L 515 52" stroke-width="2" fill="#dfd3ba"/>
+            <rect x="135" y="52" width="45" height="30" stroke-width="1.1"/>
+            <rect x="205" y="52" width="45" height="60" stroke-width="1.1"/>
+            <rect x="275" y="52" width="45" height="90" stroke-width="1.1"/>
+            <rect x="345" y="52" width="45" height="120" stroke-width="1.1"/>
+            <rect x="407" y="180" width="106" height="38" fill="#7c241b" fill-opacity="0.22" stroke="#7c241b" stroke-width="1.5"/>
+          </g>
+          <g font-family="Courier Prime, monospace" font-size="10" fill="#1c1917">
+            <text x="35" y="38" font-weight="bold">[1] LONGUEUR : 64m · PROFONDEUR : 27m</text>
+            <text x="135" y="152" fill="#443c32">[2] 7 NIVEAUX DE GALERIES</text>
+            <text x="135" y="166" fill="#443c32">(CONTRE-POUSSÉE DES TERRES)</text>
+            <text x="460" y="203" text-anchor="middle" font-weight="bold" fill="#7c241b">[3] NAPPE D'EAU</text>
+          </g>
+        </svg>
+      `,
+      'nan-madol': `
+        <svg viewBox="0 0 600 250" class="w-full h-auto block" role="img" aria-label="Nan Madol basalt logs plan">
+          <rect width="600" height="250" fill="#ebe2ce"/>
+          <g stroke="#1c1917" fill="none">
+            <rect x="8" y="8" width="584" height="234" stroke-width="1.5"/>
+            <rect x="35" y="55" width="110" height="65" fill="#dfd3ba" stroke-width="1.5"/>
+            <rect x="165" y="55" width="125" height="65" fill="#dfd3ba" stroke-width="1.5"/>
+            <rect x="35" y="140" width="110" height="75" fill="#dfd3ba" stroke-width="1.5"/>
+            <rect x="165" y="140" width="125" height="75" fill="#dfd3ba" stroke-width="1.5"/>
+            <g transform="translate(335, 65)">
+              <rect x="0" y="0" width="220" height="22" fill="#d8cbb0" stroke-width="1.3"/>
+              <rect x="0" y="22" width="44" height="22" fill="#ebe2ce" stroke-width="1.3"/>
+              <rect x="44" y="22" width="44" height="22" fill="#ebe2ce" stroke-width="1.3"/>
+              <rect x="88" y="22" width="44" height="22" fill="#ebe2ce" stroke-width="1.3"/>
+              <rect x="132" y="22" width="44" height="22" fill="#ebe2ce" stroke-width="1.3"/>
+              <rect x="176" y="22" width="44" height="22" fill="#ebe2ce" stroke-width="1.3"/>
+              <rect x="0" y="44" width="220" height="22" fill="#d8cbb0" stroke-width="1.3"/>
+              <rect x="0" y="66" width="44" height="22" fill="#ebe2ce" stroke-width="1.3"/>
+              <rect x="44" y="66" width="44" height="22" fill="#ebe2ce" stroke-width="1.3"/>
+              <rect x="88" y="66" width="44" height="22" fill="#ebe2ce" stroke-width="1.3"/>
+              <rect x="132" y="66" width="44" height="22" fill="#ebe2ce" stroke-width="1.3"/>
+              <rect x="176" y="66" width="44" height="22" fill="#ebe2ce" stroke-width="1.3"/>
+            </g>
+          </g>
+          <g font-family="Courier Prime, monospace" font-size="10" fill="#1c1917">
+            <text x="35" y="40" font-weight="bold">[1] 92 ÎLOTS ARTIFICIELS</text>
+            <text x="335" y="40" font-weight="bold" fill="#7c241b">[3] PRISMES DE BASALTE</text>
+            <text x="90" y="92" text-anchor="middle">NAN DOUWAS</text>
+            <text x="160" y="133" text-anchor="middle" fill="#7c241b">[2] CANAUX MARINS</text>
+            <text x="335" y="178" fill="#443c32">EMPILEMENT CROISÉ SANS MORTIER</text>
+            <text x="335" y="193" fill="#443c32">JUSQU'À 50 TONNES PAR COLONNE</text>
+          </g>
+        </svg>
+      `,
+      'skara-brae': `
+        <svg viewBox="0 0 600 250" class="w-full h-auto block" role="img" aria-label="Skara Brae House 7 plan">
+          <rect width="600" height="250" fill="#ebe2ce"/>
+          <g stroke="#1c1917" fill="none">
+            <rect x="8" y="8" width="584" height="234" stroke-width="1.5"/>
+            <ellipse cx="220" cy="135" rx="165" ry="92" fill="#dfd3ba" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <rect x="115" y="75" width="210" height="120" rx="26" fill="#ebe2ce" stroke-width="2.5"/>
+            <rect x="198" y="118" width="44" height="36" stroke="#7c241b" stroke-width="2" fill="#7c241b" fill-opacity="0.15"/>
+            <rect x="125" y="102" width="42" height="66" stroke-width="1.5"/>
+            <rect x="273" y="102" width="42" height="66" stroke-width="1.5"/>
+            <rect x="188" y="80" width="64" height="14" stroke-width="1.8" fill="#d8cbb0"/>
+          </g>
+          <g font-family="Courier Prime, monospace" font-size="10" fill="#1c1917">
+            <text x="35" y="34" font-weight="bold">MAISON N°7 · v. 3000 AV. J.-C.</text>
+            <text x="405" y="85" font-weight="bold" fill="#7c241b">MOBILIER EN GRÈS :</text>
+            <text x="405" y="105">[1] DRESSOIR EN PIERRE</text>
+            <text x="405" y="123">[2] FOYER CENTRAL</text>
+            <text x="405" y="141">[3] LITS ENCASTRÉS</text>
+            <text x="405" y="159">BUTTE ISOLANTE (TOURBE)</text>
+            <text x="220" y="140" text-anchor="middle" font-weight="bold" fill="#7c241b">[2]</text>
+          </g>
+        </svg>
+      `,
+      'ani': `
+        <svg viewBox="0 0 600 250" class="w-full h-auto block" role="img" aria-label="Cathedral of Ani pointed arches">
+          <rect width="600" height="250" fill="#ebe2ce"/>
+          <g stroke="#1c1917" fill="none">
+            <rect x="8" y="8" width="584" height="234" stroke-width="1.5"/>
+            <line x1="60" y1="215" x2="360" y2="215" stroke-width="2"/>
+            <rect x="85" y="95" width="16" height="120" fill="#dfd3ba" stroke-width="1.4"/>
+            <rect x="319" y="95" width="16" height="120" fill="#dfd3ba" stroke-width="1.4"/>
+            <rect x="152" y="75" width="16" height="140" fill="#d8cbb0" stroke-width="1.6"/>
+            <rect x="252" y="75" width="16" height="140" fill="#d8cbb0" stroke-width="1.6"/>
+            <path d="M 160 95 Q 175 48 210 38 Q 245 48 260 95" stroke="#7c241b" stroke-width="2.4"/>
+            <path d="M 101 125 Q 125 98 152 95" stroke="#1c1917" stroke-width="1.5"/>
+            <path d="M 319 125 Q 295 98 268 95" stroke="#1c1917" stroke-width="1.5"/>
+            <path d="M 75 98 L 150 68 L 210 26 L 270 68 L 345 98" stroke-width="1.8"/>
+          </g>
+          <g font-family="Courier Prime, monospace" font-size="10" fill="#1c1917">
+            <text x="35" y="34" font-weight="bold">CATHÉDRALE D'ANI · TRDAT (989–1001)</text>
+            <text x="372" y="80" font-weight="bold" fill="#7c241b">REPÈRES STRUCTURELS :</text>
+            <text x="372" y="100">[1] ARCS BRISÉS (OGIVES)</text>
+            <text x="372" y="118">[2] PILIERS FASCICULÉS</text>
+            <text x="372" y="136">[3] MURS EN TUF VOLCANIQUE</text>
+            <text x="372" y="160" fill="#443c32">100 ANS AVANT LE GOTHIQUE</text>
+          </g>
+        </svg>
+      `,
+      'cahokia': `
+        <svg viewBox="0 0 600 250" class="w-full h-auto block" role="img" aria-label="Cahokia Monks Mound stratigraphy">
+          <rect width="600" height="250" fill="#ebe2ce"/>
+          <g stroke="#1c1917" fill="none">
+            <rect x="8" y="8" width="584" height="234" stroke-width="1.5"/>
+            <line x1="25" y1="205" x2="575" y2="205" stroke-width="2"/>
+            <path d="M 45 205 L 95 160 L 165 160 L 205 115 L 285 115 L 325 78 L 435 78 L 515 205 Z" fill="#dfd3ba" stroke-width="2"/>
+            <line x1="72" y1="182" x2="500" y2="182" stroke="#7c241b" stroke-width="1.4" stroke-dasharray="6,3"/>
+            <line x1="185" y1="138" x2="472" y2="138" stroke="#7c241b" stroke-width="1.4" stroke-dasharray="6,3"/>
+            <line x1="305" y1="98" x2="448" y2="98" stroke="#7c241b" stroke-width="1.4" stroke-dasharray="6,3"/>
+            <rect x="355" y="54" width="55" height="24" fill="#ebe2ce" stroke-width="1.4"/>
+            <path d="M 350 54 L 382 38 L 415 54" stroke-width="1.5"/>
+          </g>
+          <g font-family="Courier Prime, monospace" font-size="10" fill="#1c1917">
+            <text x="35" y="34" font-weight="bold">MONKS MOUND · BASE 291m × 236m · HAUTEUR 30m</text>
+            <text x="382" y="31" text-anchor="middle" fill="#443c32">[1] 4e TERRASSE</text>
+            <text x="285" y="175" text-anchor="middle" font-weight="bold" fill="#7c241b">[2] STRATES ARGILE &amp; SABLE</text>
+            <text x="285" y="198" text-anchor="middle" fill="#443c32">[3] 600 000 m³ TRANSPORTÉS EN PANIERS</text>
+          </g>
+        </svg>
+      `
+    };
+
+    /* ==========================================================================
+       2. BASE DE DONNÉES BILINGUE (FR / EN) : 6 LIEUX, QUIZ, MOSAÏQUES, FICHES
+       ========================================================================== */
+    const PLACES = [
+      {
+        id: 'villa-deste',
+        code: 'N°1',
+        lat: 41.9639,
+        lon: 12.7962,
+        unesco: 'UNESCO 1025',
+        themeKey: 'water',
+        keywords: 'eau fontaine pompe gravite tivoli italie renaissance orgue hydraulique pression tunnel aniene water fountain pump gravity organ',
+        fr: {
+          collection: 'Ingénierie & Eau',
+          title: "Villa d'Este",
+          location: 'Tivoli, Latium · Italie',
+          era: 'Renaissance · v. 1550–1572',
+          coordsText: '41° 57′ 47″ N, 12° 47′ 46″ E',
+          sampleQuestion: "Comment faire jaillir l'eau sans pompe ?",
+          centralQuestion: "Comment faire jaillir, chanter et tonner des centaines de fontaines monumentales sur une colline escarpée sans aucune pompe mécanique ?",
+          plateTitle: "Coupe hydraulique des terrasses & tunnel de l'Aniene (ΔH 50 m)",
+          plateSource: "D'après Pirro Ligorio & Tommaso Chiruchi (1560)",
+          narrative: "Lorsqu'il est nommé gouverneur de Tivoli en 1550, le cardinal Hippolyte II d'Este transforme un ancien couvent bénédictin austère en un théâtre liquide sans équivalent en Europe. Conçu par l'architecte Pirro Ligorio et l'ingénieur hydraulicien Tommaso Chiruchi, le jardin de la Villa d'Este dompte le relief abrupt des monts Tiburtins pour transformer la gravité en musique.",
+          quote: {
+            text: "Je n'avais pas vu ailleurs cela : un grand réservoir où l'eau tombe avec un tel bruit qu'on croit entendre des coups de canon, et tout auprès un orgue qui joue de lui-même par la seule force de l'eau et du vent qu'elle chasse.",
+            author: "Michel de Montaigne",
+            source: "Journal de voyage en Italie",
+            year: "Avril 1581"
+          },
+          visibleDetail: "Observez la Fontana dell'Organo et l'Allée des Cent Fontaines : l'eau actionne un mécanisme à air comprimé produisant de véritables accords d'orgue hydraulique tandis que des jets croisés dessinent des voûtes liquides.",
+          context: "Pour alimenter ces 500 jets sans moteur, les ingénieurs creusèrent un tunnel souterrain de 600 mètres déviant la rivière Aniene. Le dénivelé naturel de près de 50 mètres génère une pression hydrostatique constante.",
+          quiz: [
+            {
+              q: "Quelle force naturelle alimente les 500 fontaines de la Villa d'Este ?",
+              options: ["Des pompes à vapeur cachées", "La gravité et la pression hydrostatique", "Des moulins à vent sur les toits"],
+              answer: 1,
+              explanation: "Le dénivelé naturel de 50 mètres entre le réservoir supérieur et les terrasses basses crée la pression nécessaire sans moteur."
+            },
+            {
+              q: "Comment l'eau est-elle amenée jusqu'au sommet du jardin ?",
+              options: ["Par un tunnel souterrain de 600 m déviant l'Aniene", "Par des camions-citernes", "Par la fonte des neiges uniquement"],
+              answer: 0,
+              explanation: "Un canal souterrain percé dans la roche dévie une partie de la rivière Aniene directement vers le bassin supérieur."
+            },
+            {
+              q: "Quel instrument de musique fonctionne grâce à l'eau et à l'air comprimé ?",
+              options: ["Un clavecin en marbre", "La Fontaine de l'Orgue (Fontana dell'Organo)", "Une harpe éolienne"],
+              answer: 1,
+              explanation: "Michel de Montaigne lui-même a décrit en 1581 cet orgue hydraulique jouant tout seul grâce à la chute d'eau."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] Le tunnel souterrain de 600 m qui capte l'eau de la rivière ________.",
+              "[2] L'Allée des ________________ Fontaines sur la terrasse médiane.",
+              "[3] La Fontaine de l'____________ qui joue de la musique par air comprimé."
+            ],
+            geoPrompt: "Situe l'Italie sur la carte d'Europe. Près de quelle grande capitale antique se trouve Tivoli ?",
+            prompts: [
+              "Explique avec tes mots pourquoi l'eau jaillit plus haut tout en bas du jardin qu'en haut.",
+              "Imagine que tu visites ce jardin en 1581 avec Montaigne : quel bruit t'aurait le plus surpris ?",
+              "Connais-tu aujourd'hui un système moderne qui utilise la hauteur de l'eau pour produire de l'énergie ?"
+            ]
+          },
+          resources: [
+            { type: "Livre Jeunesse", title: "Léonard de Vinci et les machines à eau", note: "Comprendre les siphons, vis d'Archimède et fontaines de la Renaissance." },
+            { type: "Kit Expérience", title: "Coffret Physique des Fluides & Pression Hydrostatique", note: "Expériences simples à la maison avec vases communicants et jets gravitaires." }
+          ]
+        },
+        en: {
+          collection: 'Water Engineering',
+          title: "Villa d'Este",
+          location: 'Tivoli, Lazio · Italy',
+          era: 'Renaissance · c. 1550–1572',
+          coordsText: '41° 57′ 47″ N, 12° 47′ 46″ E',
+          sampleQuestion: "How to shoot fountains uphill without pumps?",
+          centralQuestion: "How can hundreds of monumental fountains shoot, sing, and thunder on a steep hillside without a single mechanical pump?",
+          plateTitle: "Hydraulic Cross-Section of the Terraces & Aniene Tunnel (ΔH 50 m)",
+          plateSource: "After Pirro Ligorio & Tommaso Chiruchi (1560)",
+          narrative: "Appointed governor of Tivoli in 1550, Cardinal Ippolito II d'Este transformed an austere Benedictine convent into Europe's greatest water theater. Designed by architect Pirro Ligorio and hydraulic engineer Tommaso Chiruchi, the garden harnesses the steep Tiburtine slope to turn gravity into music.",
+          quote: {
+            text: "I had never seen the like elsewhere: a great reservoir where water falls with such a roar one thinks of cannon fire, and beside it an organ that plays by itself through the sheer force of water and displaced air.",
+            author: "Michel de Montaigne",
+            source: "Travel Journal in Italy",
+            year: "April 1581"
+          },
+          visibleDetail: "Look closely at the Fontana dell'Organo and the Alley of a Hundred Fountains: falling water compresses air to play real organ chords while intersecting jets weave liquid vaults.",
+          context: "To power 500 jets without engines, engineers bored a 600-meter underground tunnel diverting the Aniene River. The 50-meter elevation drop creates constant hydrostatic pressure still working today.",
+          quiz: [
+            {
+              q: "What natural force powers the 500 fountains of Villa d'Este?",
+              options: ["Hidden steam engines", "Gravity and hydrostatic pressure", "Rooftop windmills"],
+              answer: 1,
+              explanation: "The 50-meter elevation drop between the upper reservoir and lower terraces creates natural water pressure."
+            },
+            {
+              q: "How does water reach the top of the garden?",
+              options: ["Through a 600m tunnel diverting the Aniene River", "By horse-drawn water carts", "From rainwater barrels only"],
+              answer: 0,
+              explanation: "Engineers carved a 600-meter subterranean conduit through rock from the Aniene River."
+            },
+            {
+              q: "Which musical instrument plays automatically using falling water?",
+              options: ["A marble harpsichord", "The Water Organ (Fontana dell'Organo)", "A bronze gong"],
+              answer: 1,
+              explanation: "Michel de Montaigne documented this hydraulic organ in 1581 during his visit to Tivoli."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] The 600m underground tunnel diverting water from the ________ River.",
+              "[2] The Alley of a ________________ Fountains along the middle terrace.",
+              "[3] The Water ____________ that plays music using compressed air."
+            ],
+            geoPrompt: "Locate Italy on the European map. Which ancient capital city lies just west of Tivoli?",
+            prompts: [
+              "Explain in your own words why water jets shoot higher at the bottom of the hill than at the top.",
+              "Imagine visiting in 1581 with Montaigne: what sounds would surprise you most?",
+              "What modern clean-energy installations use elevated water just like Villa d'Este?"
+            ]
+          },
+          resources: [
+            { type: "Illustrated Book", title: "Renaissance Machines & Water Wonders", note: "Exploring gravity, siphons, and 16th-century garden engineering." },
+            { type: "Hands-On Kit", title: "Hydrostatic Pressure & Siphon Lab Set", note: "Build tabletop fountains using gravity and communicating vessels." }
+          ]
+        },
+        mosaicPattern: [
+          [0,0,0,1,1,0,0,0],
+          [0,0,1,2,2,1,0,0],
+          [0,1,2,1,1,2,1,0],
+          [1,2,1,0,0,1,2,1],
+          [0,0,1,2,2,1,0,0],
+          [0,1,2,1,1,2,1,0],
+          [2,2,2,2,2,2,2,2],
+          [1,1,1,1,1,1,1,1]
+        ]
+      },
+      {
+        id: 'rani-ki-vav',
+        code: 'N°2',
+        lat: 23.8589,
+        lon: 72.1017,
+        unesco: 'UNESCO 922',
+        themeKey: 'water',
+        keywords: 'puits souterrain mousson inde gujarat patan escalier sculpture rani ki vav stepwell underground water',
+        fr: {
+          collection: 'Ingénierie & Eau',
+          title: "Rani-ki-Vav (Le Puits de la Reine)",
+          location: 'Patan, Gujarat · Inde',
+          era: 'Dynastie Solanki · XIe siècle',
+          coordsText: '23° 51′ 32″ N, 72° 06′ 06″ E',
+          sampleQuestion: "Pourquoi creuser un temple souterrain ?",
+          centralQuestion: "Pourquoi creuser et sculpter un temple souterrain inversé sur sept niveaux plutôt que d'ériger un sanctuaire vers le ciel ?",
+          plateTitle: "Coupe longitudinale des sept paliers souterrains (Prof. 27 m)",
+          plateSource: "Archaeological Survey of India (ASI) · Patan",
+          narrative: "Dans les plaines semi-arides du Gujarat, l'eau de la mousson est une richesse éphémère qu'il faut retenir sous terre pour limiter l'évaporation. Commandé vers 1063 par la reine Udayamati en mémoire du roi Bhima Ier, Rani-ki-Vav sublime une infrastructure vitale en une cathédrale enfouie de 64 mètres de long.",
+          quote: {
+            text: "À Patan, la reine Udayamati fit bâtir un puits à degrés qui surpasse en splendeur le Sahasralinga : les eaux y sont fraîches comme le nectar et ses galeries peuplées de dieux semblent soutenir la terre elle-même.",
+            author: "Merutunga Acharya",
+            source: "Prabandha-Chintamani",
+            year: "1304"
+          },
+          visibleDetail: "En descendant vers le puits circulaire profond de 27 mètres, les parois se couvrent de plus de 500 sculptures majeures en grès fin qui demeurent fraîches dans l'ombre humide du sous-sol.",
+          context: "L'architecture à sept paliers permet d'atteindre la nappe phréatique quelle que soit la saison tout en exerçant une poussée latérale qui empêche les parois de terre de s'effondrer.",
+          quiz: [
+            {
+              q: "Pourquoi Rani-ki-Vav est-il construit sous le niveau du sol ?",
+              options: ["Pour se cacher des pirates", "Pour atteindre la nappe phréatique et éviter l'évaporation", "Pour extraire du charbon"],
+              answer: 1,
+              explanation: "Dans le climat semi-aride du Gujarat, l'ombre souterraine conserve la fraîcheur de l'eau de mousson."
+            },
+            {
+              q: "Quel rôle mécanique jouent les galeries à colonnes sur 7 niveaux ?",
+              options: ["Elles soutiennent les parois contre la poussée de la terre", "Elles servent de pistes d'atterrissage", "Elles font tourner une roue"],
+              answer: 0,
+              explanation: "Les pavillons à piliers agissent comme des entretoises qui empêchent le sol gorgé d'eau d'écraser le puits."
+            },
+            {
+              q: "Qui a commandé ce monument au XIe siècle ?",
+              options: ["L'empereur Auguste", "La reine Udayamati", "Marco Polo"],
+              answer: 1,
+              explanation: "La reine Udayamati l'a fait édifier vers 1063 en mémoire de son époux le roi Bhima Ier."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] Dimensions totales : ______ m de long et ______ m de profondeur.",
+              "[2] Les ____ niveaux de galeries sculptées qui retiennent la poussée de la terre.",
+              "[3] La __________ phréatique atteinte au fond du puits circulaire."
+            ],
+            geoPrompt: "Repère l'État du Gujarat à l'ouest de l'Inde, près du tropique du Cancer.",
+            prompts: [
+              "Pourquoi les escaliers descendent-ils en paliers au lieu d'une seule échelle verticale ?",
+              "Comment les limons de la rivière ont-ils aidé à protéger les 500 sculptures pendant des siècles ?",
+              "Compare Rani-ki-Vav (creusé vers le bas) à une cathédrale (bâtie vers le haut)."
+            ]
+          },
+          resources: [
+            { type: "Atlas Illustré", title: "Merveilles d'architecture de l'Inde ancienne", note: "Découvrir les puits à degrés (baolis) et l'ingénierie de la mousson." },
+            { type: "Activité Dessin", title: "Géométrie sacrée et motifs du Gujarat", note: "Reproduire au compas les frises géométriques de Patan." }
+          ]
+        },
+        en: {
+          collection: 'Water Engineering',
+          title: "Rani-ki-Vav (The Queen's Stepwell)",
+          location: 'Patan, Gujarat · India',
+          era: 'Solanki Dynasty · 11th Century',
+          coordsText: '23° 51′ 32″ N, 72° 06′ 06″ E',
+          sampleQuestion: "Why carve an inverted temple underground?",
+          centralQuestion: "Why excavate and sculpt an inverted underground temple across seven levels instead of building a sanctuary toward the sky?",
+          plateTitle: "Longitudinal Cross-Section of the Seven Subterranean Levels (27 m Deep)",
+          plateSource: "Archaeological Survey of India (ASI) · Patan",
+          narrative: "In the semi-arid plains of Gujarat, monsoon rainwater is a fleeting treasure that must be stored underground to prevent evaporation. Commissioned around 1063 by Queen Udayamati in memory of King Bhima I, Rani-ki-Vav elevates a vital water reservoir into a 64-meter-long subterranean cathedral.",
+          quote: {
+            text: "At Patan, Queen Udayamati built a stepwell surpassing the Sahasralinga in splendor: its waters are cool as nectar, and its galleries crowded with deities seem to hold up the earth itself.",
+            author: "Merutunga Acharya",
+            source: "Prabandha-Chintamani",
+            year: "1304"
+          },
+          visibleDetail: "Descending toward the 27-meter-deep circular well shaft, the walls display over 500 major sandstone sculptures kept cool in the shaded underground microclimate.",
+          context: "The seven-tiered stepped design gives easy access to the water table at any season while bracing the earthen walls against inward soil pressure.",
+          quiz: [
+            {
+              q: "Why was Rani-ki-Vav built deep below ground level?",
+              options: ["To hide from coastal pirates", "To reach groundwater and reduce evaporation", "To mine coal"],
+              answer: 1,
+              explanation: "In semi-arid Gujarat, shaded subterranean chambers keep monsoon water cool and prevent evaporation."
+            },
+            {
+              q: "What structural role do the 7 levels of pillared pavilions play?",
+              options: ["They brace the walls against inward earth pressure", "They hold giant windmills", "They store grain"],
+              answer: 0,
+              explanation: "The stone colonnades act as horizontal struts preventing saturated soil from collapsing inward."
+            },
+            {
+              q: "Who commissioned this stepwell in the 11th century?",
+              options: ["Emperor Augustus", "Queen Udayamati", "Marco Polo"],
+              answer: 1,
+              explanation: "Queen Udayamati commissioned it around 1063 in honor of King Bhima I."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] Overall scale: ______ m long and ______ m deep.",
+              "[2] The ____ sculpted gallery levels bracing the surrounding earth.",
+              "[3] The groundwater __________ reached at the circular well shaft."
+            ],
+            geoPrompt: "Find Gujarat in western India, right along the Tropic of Cancer.",
+            prompts: [
+              "Why are stepped landings better than a single vertical ladder when water levels change?",
+              "How did river silt accidentally protect the 500 sculptures for centuries?",
+              "Compare an inverted underground monument like Rani-ki-Vav with a tall spire."
+            ]
+          },
+          resources: [
+            { type: "Illustrated Book", title: "Stepwells & Ancient Water Architecture of India", note: "How communities harvested monsoon rains with artistry." },
+            { type: "Geometry Activity", title: "Compass Patterns of Maru-Gurjara Art", note: "Draw repeating stone motifs using a ruler and compass." }
+          ]
+        },
+        mosaicPattern: [
+          [1,1,1,1,1,1,1,1],
+          [1,2,2,2,2,2,2,1],
+          [1,2,0,0,0,0,2,1],
+          [1,2,0,3,3,0,2,1],
+          [1,2,0,3,3,0,2,1],
+          [1,2,0,0,0,0,2,1],
+          [1,2,2,2,2,2,2,1],
+          [1,1,1,1,1,1,1,1]
+        ]
+      },
+      {
+        id: 'nan-madol',
+        code: 'N°3',
+        lat: 6.8444,
+        lon: 158.3356,
+        unesco: 'UNESCO 1503',
+        themeKey: 'megalithic',
+        keywords: 'nan madol pacifique micronesie pohnpei basalte ilots venise lagons pierre megalithe pacific basalt islands',
+        fr: {
+          collection: 'Architecture & Mégalithes',
+          title: "Nan Madol",
+          location: 'Île de Pohnpei · Micronésie',
+          era: 'Dynastie Saudeleur · v. 1200–1500',
+          coordsText: '6° 50′ 41″ N, 158° 20′ 06″ E',
+          sampleQuestion: "Comment bâtir une cité de basalte sur un lagon ?",
+          centralQuestion: "Comment une société insulaire isolée au milieu du Pacifique a-t-elle bâti 92 îlots artificiels avec des colonnes de basalte pesant jusqu'à 50 tonnes ?",
+          plateTitle: "Plan des îlots & détail de l'appareil en rondins de basalte",
+          plateSource: "Dossier Patrimoine Mondial UNESCO n°1503 · Pohnpei",
+          narrative: "Surnommée la « Venise du Pacifique », Nan Madol s'étend sur un récif corallien peu profond au large de Pohnpei. Cet ensemble cérémoniel et politique rassemble 92 îlots géométriques séparés par un réseau de canaux navigables à marée haute.",
+          quote: {
+            text: "Ces murailles cyclopéennes dressées au milieu des flots sont faites de prismes de basalte empilés comme des bûches de bois géantes ; aucune tradition locale ne mentionne de machines, seulement la patience de générations entières.",
+            author: "Johann Stanislaus Kubary",
+            source: "Die Ruinen von Nanmatal auf der Insel Ponape",
+            year: "1874"
+          },
+          visibleDetail: "Les enceintes comme Nan Douwas sont assemblées « en rondins » : d'immenses prismes naturels de basalte colonnaire empilés alternativement en longueur et en largeur sans aucun mortier.",
+          context: "Les pierres ont été extraites de carrières volcaniques à plus de 25 km sur l'île, transportées sur des radeaux le long du récif puis hissées par leviers et plans inclinés.",
+          quiz: [
+            {
+              q: "Pourquoi appelle-t-on Nan Madol la « Venise du Pacifique » ?",
+              options: ["Elle se trouve en Italie", "Ses 92 îlots artificiels sont reliés par des canaux marins", "On y fabrique du verre de Murano"],
+              answer: 1,
+              explanation: "Les 92 plateformes de pierre sont séparées par des canaux navigables en pirogue à marée haute."
+            },
+            {
+              q: "Comment les colonnes de basalte sont-elles assemblées ?",
+              options: ["Collées avec du ciment moderne", "Empilées en rondins croisés sans aucun mortier", "Attachées avec des câbles d'acier"],
+              answer: 1,
+              explanation: "Les prismes hexagonaux naturels de basalte s'emboîtent par leur propre poids en couches croisées."
+            },
+            {
+              q: "Comment ces pierres de plusieurs tonnes ont-elles voyagé jusqu'au récif ?",
+              options: ["Par hélicoptère", "Sur des radeaux le long du lagon depuis les carrières", "Par train"],
+              answer: 1,
+              explanation: "Les bâtisseurs utilisaient la flottabilité des radeaux à marée haute pour déplacer les blocs."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] Nombre total d'îlots artificiels sur le récif : ____ îlots.",
+              "[2] Les ____________ navigables qui séparent les enceintes royales.",
+              "[3] Les prismes naturels de ____________ empilés sans mortier."
+            ],
+            geoPrompt: "Trouve l'île de Pohnpei dans l'océan Pacifique (Micronésie), juste au nord de l'Équateur.",
+            prompts: [
+              "Pourquoi la forme hexagonale naturelle du basalte facilite-t-elle l'empilement sans mortier ?",
+              "Comment la marée haute aidait-elle les bâtisseurs à décharger les pierres ?",
+              "Imagine la vie quotidienne dans une cité où toutes les rues sont des canaux d'eau salée."
+            ]
+          },
+          resources: [
+            { type: "Documentaire & Atlas", title: "Les grands navigateurs et bâtisseurs du Pacifique", note: "Comprendre les civilisations océaniennes et leurs techniques maritimes." },
+            { type: "Défi Construction", title: "Bâtir un mur en rondins croisés (Kapla / Blocs)", note: "Tester la stabilité d'un empilement sans colle ni mortier." }
+          ]
+        },
+        en: {
+          collection: 'Megalithic Architecture',
+          title: "Nan Madol",
+          location: 'Pohnpei Island · Micronesia',
+          era: 'Saudeleur Dynasty · c. 1200–1500',
+          coordsText: '6° 50′ 41″ N, 158° 20′ 06″ E',
+          sampleQuestion: "How to build a basalt city over a coral lagoon?",
+          centralQuestion: "How did an isolated Pacific island society construct 92 artificial islets using columnar basalt logs weighing up to 50 tons?",
+          plateTitle: "Islet Grid Plan & Cross-Stacked Basalt Log Masonry Detail",
+          plateSource: "UNESCO World Heritage Dossier No. 1503 · Pohnpei",
+          narrative: "Known as the 'Venice of the Pacific,' Nan Madol spans a shallow coral reef off Pohnpei. This ceremonial and political capital unites 92 geometric islets separated by tidal canals navigable by canoe.",
+          quote: {
+            text: "These cyclopean walls rising amid the waves are built of basalt prisms stacked like giant wooden logs; local tradition speaks of no engines, only the patience of whole generations.",
+            author: "Johann Stanislaus Kubary",
+            source: "Die Ruinen von Nanmatal auf der Insel Ponape",
+            year: "1874"
+          },
+          visibleDetail: "Enclosures like Nan Douwas use 'header-and-stretcher' log masonry: naturally hexagonal basalt columns stacked in alternating courses without a drop of mortar.",
+          context: "Quarried from volcanic plugs over 25 km away across the island, the massive stones were floated along the reef on rafts and levered into place using inclined ramps.",
+          quiz: [
+            {
+              q: "Why is Nan Madol nicknamed the 'Venice of the Pacific'?",
+              options: ["It is located in Italy", "Its 92 artificial islets are linked by tidal canals", "It is famous for glassblowing"],
+              answer: 1,
+              explanation: "Canals separate the 92 stone platforms, allowing canoes to navigate between enclosures."
+            },
+            {
+              q: "How are the basalt columns held together?",
+              options: ["Modern Portland cement", "Cross-stacked log masonry with zero mortar", "Iron rivets"],
+              answer: 1,
+              explanation: "Alternating layers of hexagonal basalt prisms lock together through sheer weight and friction."
+            },
+            {
+              q: "How did builders transport multi-ton stones across the lagoon?",
+              options: ["On rafts using high tide", "By steam locomotive", "Through underground pipes"],
+              answer: 0,
+              explanation: "Builders used rafts and tidal buoyancy to move heavy basalt logs along the shallow reef."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] Total number of artificial islets on the reef: ____ islets.",
+              "[2] Tidal ____________ separating the royal stone enclosures.",
+              "[3] Hexagonal ____________ columns stacked without mortar."
+            ],
+            geoPrompt: "Locate Pohnpei Island in the western Pacific Ocean (Micronesia), just north of the Equator.",
+            prompts: [
+              "Why do naturally flat-sided basalt prisms stack better than round river boulders?",
+              "How could high and low tides help workers unload heavy stones from rafts?",
+              "What would daily life feel like in a city where every street is a saltwater canal?"
+            ]
+          },
+          resources: [
+            { type: "Illustrated Atlas", title: "Master Builders & Navigators of Oceania", note: "Discovering Pacific architecture and canoe navigation." },
+            { type: "STEM Challenge", title: "Mortar-Free Log Wall Engineering Challenge", note: "Test how alternating headers and stretchers resist tipping." }
+          ]
+        },
+        mosaicPattern: [
+          [1,1,1,0,1,1,1,0],
+          [2,2,2,0,2,2,2,0],
+          [1,1,1,0,1,1,1,0],
+          [0,0,0,0,0,0,0,0],
+          [0,1,1,1,0,1,1,1],
+          [0,2,2,2,0,2,2,2],
+          [0,1,1,1,0,1,1,1],
+          [0,0,0,0,0,0,0,0]
+        ]
+      },
+      {
+        id: 'skara-brae',
+        code: 'N°4',
+        lat: 59.0486,
+        lon: -3.3417,
+        unesco: 'UNESCO 514',
+        themeKey: 'habitat',
+        keywords: 'skara brae ecosse orcades neolithique maison pierre sans bois mobilier stone house furniture neolithic',
+        fr: {
+          collection: 'Habitat & Quotidien',
+          title: "Skara Brae",
+          location: 'Archipel des Orcades · Écosse',
+          era: 'Néolithique · v. 3180–2500 av. J.-C.',
+          coordsText: '59° 02′ 55″ N, 3° 20′ 35″ O',
+          sampleQuestion: "Vivre il y a 5000 ans dans une maison tout en pierre ?",
+          centralQuestion: "À quoi ressemblait l'intérieur d'une maison européenne il y a cinq mille ans lorsque le bois manquait et que la pierre remplaçait tout ?",
+          plateTitle: "Relevé archéologique de la Maison n°7 (Mobilier en dalles de grès)",
+          plateSource: "Historic Environment Scotland · Relevés V. Gordon Childe",
+          narrative: "Plus ancien que Stonehenge et les pyramides de Gizeh, le village néolithique de Skara Brae est demeuré intact sous une dune de sable jusqu'à ce qu'une violente tempête hivernale de 1850 ne mette au jour ses murs. Sur ces îles battues par les vents, les bâtisseurs ont inventé un urbanisme semi-enterré d'une remarquable cohérence.",
+          quote: {
+            text: "Lorsque la grande tempête de 1850 arracha le gazon de la dune de Skerrabra, nous découvrîmes des chambres intactes où les lits, les étagères et les foyers de pierre semblaient attendre le retour de leurs habitants.",
+            author: "William Watt of Skaill",
+            source: "Carnets de fouilles de la baie de Skaill, Orcades",
+            year: "1850–1868"
+          },
+          visibleDetail: "À l'intérieur de chaque habitation reliée par des couloirs couverts, le mobilier est intégralement façonné en dalles de grès : foyer central, deux lits encadrés de pierre et un dressoir à étagères face à l'entrée.",
+          context: "En l'absence de forêts sur les Orcades, les habitants ont débité le grès local en plaques régulières et isolé les murs externes par des buttes compactes de tourbe et de terre.",
+          quiz: [
+            {
+              q: "Comment le village de Skara Brae a-t-il été redécouvert en 1850 ?",
+              options: ["Par un satellite", "Une violente tempête a arraché la dune de sable qui le recouvrait", "En creusant un métro"],
+              answer: 1,
+              explanation: "La tempête hivernale de 1850 a dégagé les murs intacts préservés sous le sable depuis 5 000 ans."
+            },
+            {
+              q: "Pourquoi tous les meubles (lits, dressoirs, boîtes) sont-ils en pierre ?",
+              options: ["Il n'y avait presque pas d'arbres sur les îles Orcades", "La pierre était plus légère que le bois", "Pour éviter les termites"],
+              answer: 0,
+              explanation: "Les habitants ont remplacé le bois par le grès local qui se fend naturellement en dalles plates."
+            },
+            {
+              q: "Comment les maisons étaient-elles protégées du vent glacial de l'Atlantique ?",
+              options: ["Par des radiateurs électriques", "En étant semi-enterrées sous une butte isolante", "Par des vitres doubles"],
+              answer: 1,
+              explanation: "Les maisons étaient blotties dans un monticule isolant et reliées par des passages couverts."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] Le ______________ à étagères en pierre placé face à la porte d'entrée.",
+              "[2] Le __________ central en dalles où brûlait le feu de tourbe.",
+              "[3] Les deux ________ encadrés de pierre de chaque côté de la pièce."
+            ],
+            geoPrompt: "Repère l'archipel des Orcades tout au nord de l'Écosse, entre l'océan Atlantique et la mer du Nord.",
+            prompts: [
+              "Compare le plan de la Maison n°7 avec ta propre chambre : quels meubles reconnais-tu ?",
+              "Pourquoi est-ce une chance rare pour les archéologues que les meubles aient été en pierre plutôt qu'en bois ?",
+              "Comment les habitants se déplaçaient-ils d'une maison à l'autre pendant les tempêtes d'hiver ?"
+            ]
+          },
+          resources: [
+            { type: "Album Jeunesse", title: "La vie au Néolithique : des premiers villages aux mégalithes", note: "Comprendre l'habitat préhistorique en Europe." },
+            { type: "Atelier Maquette", title: "Construire une maison néolithique en argile et ardoise", note: "Reproduire le plan de la Maison n°7 en miniature." }
+          ]
+        },
+        en: {
+          collection: 'Daily Life & Habitat',
+          title: "Skara Brae",
+          location: 'Orkney Archipelago · Scotland',
+          era: 'Neolithic · c. 3180–2500 BCE',
+          coordsText: '59° 02′ 55″ N, 3° 20′ 35″ W',
+          sampleQuestion: "Living 5,000 years ago inside a house made entirely of stone?",
+          centralQuestion: "What did the inside of a European home look like five thousand years ago when timber was scarce and stone replaced everything?",
+          plateTitle: "Archaeological Plan of House 7 (Fitted Sandstone Furniture)",
+          plateSource: "Historic Environment Scotland · V. Gordon Childe Surveys",
+          narrative: "Older than Stonehenge and the Great Pyramids of Giza, the Neolithic village of Skara Brae lay preserved beneath a sand dune until a fierce winter storm in 1850 uncovered its walls. On these windswept northern islands, builders created a remarkably cozy earth-sheltered settlement.",
+          quote: {
+            text: "When the great storm of 1850 stripped the turf from the sandhill of Skerrabra, we uncovered intact chambers where stone beds, dressers, and hearths seemed to await their owners' return.",
+            author: "William Watt of Skaill",
+            source: "Excavation Notebooks of the Bay of Skaill, Orkney",
+            year: "1850–1868"
+          },
+          visibleDetail: "Inside each dwelling linked by roofed stone passages, all furniture is crafted from split sandstone slabs: a central hearth, two stone-framed beds, and a tiered dresser facing the doorway.",
+          context: "With few trees growing on Orkney, builders split local flagstone into neat planks and banked insulating mounds of turf and earth around the outer walls to trap warmth.",
+          quiz: [
+            {
+              q: "How was Skara Brae rediscovered in 1850?",
+              options: ["By satellite radar", "A winter storm stripped away the sand dune covering it", "While digging a subway"],
+              answer: 1,
+              explanation: "The 1850 storm exposed stone rooms that had been sealed under sand for nearly 5,000 years."
+            },
+            {
+              q: "Why are the beds, shelves, and boxes made of stone?",
+              options: ["Timber was scarce on the windswept Orkney islands", "Stone floated on water", "To prevent rust"],
+              answer: 0,
+              explanation: "Local sandstone splits naturally into flat slabs, providing durable furniture without wood."
+            },
+            {
+              q: "How did villagers stay warm during North Atlantic gales?",
+              options: ["Earth-sheltered walls insulated with turf mounds", "Cast-iron stoves", "Double-glazed windows"],
+              answer: 0,
+              explanation: "Houses were nestled into insulating mounds and connected by covered stone passageways."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] The stone ______________ with shelves facing the doorway.",
+              "[2] The central square __________ for burning peat and driftwood.",
+              "[3] The two stone-framed ________ built against the side walls."
+            ],
+            geoPrompt: "Find the Orkney Islands off the northern tip of Scotland, where the Atlantic meets the North Sea.",
+            prompts: [
+              "Compare House 7's layout to your own home: which pieces of furniture look familiar?",
+              "Why is stone furniture such a gift to archaeologists compared to wooden furniture?",
+              "How did neighbors visit each other during winter storms without stepping outside?"
+            ]
+          },
+          resources: [
+            { type: "Children's History", title: "Life in the Neolithic: Inside the First Stone Villages", note: "How families lived, cooked, and built 5,000 years ago." },
+            { type: "Craft Project", title: "Clay & Slate Neolithic House Diorama", note: "Model House 7's hearth, beds, and dresser at home." }
+          ]
+        },
+        mosaicPattern: [
+          [0,1,1,1,1,1,1,0],
+          [1,0,0,2,2,0,0,1],
+          [1,3,0,0,0,0,3,1],
+          [1,3,0,2,2,0,3,1],
+          [1,3,0,2,2,0,3,1],
+          [1,3,0,0,0,0,3,1],
+          [1,0,0,0,0,0,0,1],
+          [0,1,1,0,0,1,1,0]
+        ]
+      },
+      {
+        id: 'ani',
+        code: 'N°5',
+        lat: 40.5075,
+        lon: 43.5728,
+        unesco: 'UNESCO 1518',
+        themeKey: 'civilizations',
+        keywords: 'ani turquie armenie route de la soie cathedrale arcs brises gothique trdat tuf silk road pointed arches',
+        fr: {
+          collection: 'Civilisations',
+          title: "Les Ruines d'Ani",
+          location: 'Province de Kars · Turquie',
+          era: 'Apogée Bagratide · Xe–XIe siècles',
+          coordsText: '40° 30′ 27″ N, 43° 34′ 22″ E',
+          sampleQuestion: "Des arcs brisés gothiques bâtis un siècle en avance ?",
+          centralQuestion: "Comment une métropole de plus de cent mille habitants sur la Route de la Soie a-t-elle pu devenir une cité silencieuse au bord d'une gorge frontalière ?",
+          plateTitle: "Coupe transversale de la cathédrale d'Ani (Architecte Trdat, 1001)",
+          plateSource: "Relevés architecturaux de Toros Toramanian",
+          narrative: "Surnommée la « ville aux mille et une églises », Ani fut la capitale florissante du royaume arménien des Bagratides au tournant de l'an mil. Dressée sur un plateau triangulaire défendu par des falaises abruptes et des remparts doubles en tuf volcanique, elle rivalisait avec Constantinople et Bagdad.",
+          quote: {
+            text: "L'architecte Trdat, homme sage et habile entre tous, éleva à Ani une cathédrale d'une hauteur prodigieuse, aux voûtes audacieuses et aux piliers élancés, qui fit l'admiration de tous les peuples.",
+            author: "Stépanos Taronetsi (Asoghik)",
+            source: "Histoire universelle, Livre III",
+            year: "v. 1004"
+          },
+          visibleDetail: "La cathédrale d'Ani, achevée en 1001 par l'architecte Trdat, révèle des arcs brisés et des piliers fasciculés qui annoncent, plus d'un siècle à l'avance, l'architecture gothique européenne.",
+          context: "Carrefour commercial majeur sur la Route de la Soie, Ani a décliné après les invasions, le déplacement des routes caravanières et le séisme de 1319.",
+          quiz: [
+            {
+              q: "Pourquoi l'architecture de la cathédrale d'Ani (1001) fascine-t-elle les historiens ?",
+              options: ["Elle est construite en verre", "Elle utilise des arcs brisés et piliers fasciculés un siècle avant le gothique", "Elle flotte sur un lac"],
+              answer: 1,
+              explanation: "L'architecte Trdat a maîtrisé dès 1001 des formes structurelles qui apparaîtront en Europe occidentale au XIIe siècle."
+            },
+            {
+              q: "Sur quelle grande route commerciale Ani s'est-elle enrichie ?",
+              options: ["La Route de la Soie", "La Route de l'Étain de Cornouailles", "Le canal de Panama"],
+              answer: 0,
+              explanation: "Ani était un carrefour majeur reliant Byzance, la Perse et l'Asie centrale."
+            },
+            {
+              q: "Quelle pierre locale donne à Ani ses teintes rouges, ocres et noires ?",
+              options: ["Le marbre blanc de Carrare", "Le tuf volcanique", "Le granit bleu"],
+              answer: 1,
+              explanation: "Le tuf volcanique des hauts plateaux se taille avec précision et offre des couleurs variées."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] Les ________ brisés qui concentrent le poids des voûtes vers les piliers.",
+              "[2] Les ______________ fasciculés élancés conçus par l'architecte Trdat.",
+              "[3] Les murs bâtis en ______ volcanique rouge et noir."
+            ],
+            geoPrompt: "Localise Ani à l'extrême est de la Turquie, juste au bord de la gorge marquant la frontière avec l'Arménie.",
+            prompts: [
+              "Pourquoi un plateau entouré de falaises abruptes est-il un emplacement idéal pour une capitale médiévale ?",
+              "Dessine la différence entre un arc en plein cintre (demi-cercle) et un arc brisé (pointu).",
+              "Comment les marchands voyageaient-ils sur la Route de la Soie il y a mille ans ?"
+            ]
+          },
+          resources: [
+            { type: "Atlas Historique", title: "Sur les traces des caravanes de la Route de la Soie", note: "Cartes et récits des cités marchandes entre Orient et Occident." },
+            { type: "Activité Architecture", title: "Comprendre la poussée des arcs et des voûtes", note: "Expérience pratique avec des blocs pour tester l'arc brisé." }
+          ]
+        },
+        en: {
+          collection: 'Civilizations',
+          title: "The Ruins of Ani",
+          location: 'Kars Province · Turkey',
+          era: 'Bagratid Golden Age · 10th–11th C.',
+          coordsText: '40° 30′ 27″ N, 43° 34′ 22″ E',
+          sampleQuestion: "Pointed Gothic arches built a century ahead of Europe?",
+          centralQuestion: "How did a Silk Road metropolis of over a hundred thousand people become a silent city perched beside a border gorge?",
+          plateTitle: "Transverse Section of Ani Cathedral (Architect Trdat, 1001 CE)",
+          plateSource: "Architectural Surveys by Toros Toramanian",
+          narrative: "Nicknamed the 'City of a Thousand and One Churches,' Ani was the thriving capital of the Bagratid Armenian kingdom around the year 1000. Rising on a triangular plateau guarded by sheer gorges and double volcanic tuff walls, it rivaled Constantinople and Baghdad.",
+          quote: {
+            text: "The architect Trdat, wise and skillful above all men, raised in Ani a cathedral of prodigious height, with daring vaults and slender piers that drew the admiration of all peoples.",
+            author: "Stepanos Taronetsi (Asoghik)",
+            source: "Universal History, Book III",
+            year: "c. 1004"
+          },
+          visibleDetail: "Completed in 1001 by master architect Trdat, Ani Cathedral features pointed arches and clustered piers that anticipate European Gothic architecture by more than a century.",
+          context: "A vital crossroads on the Silk Road, Ani gradually declined following invasions, shifting trade routes, and the devastating earthquake of 1319.",
+          quiz: [
+            {
+              q: "Why does Ani Cathedral (1001 CE) fascinate architectural historians?",
+              options: ["It was built of glass", "It uses pointed arches and clustered piers a century before Gothic Europe", "It floats on a lake"],
+              answer: 1,
+              explanation: "Master architect Trdat engineered structural features in 1001 that later defined 12th-century Gothic cathedrals."
+            },
+            {
+              q: "Which famous trade network brought wealth to Ani?",
+              options: ["The Silk Road", "The Panama Canal", "The Trans-Siberian Railway"],
+              answer: 0,
+              explanation: "Ani stood at a bustling Silk Road junction linking Byzantium, Persia, and Central Asia."
+            },
+            {
+              q: "What local stone gives Ani's walls their red, ochre, and black hues?",
+              options: ["Volcanic tuff", "White Carrara marble", "Limestone chalk"],
+              answer: 0,
+              explanation: "Volcanic tuff from the highlands is easy to carve and naturally rich in warm colors."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] Pointed ____________ that channel roof weight downward.",
+              "[2] Slender clustered __________ designed by architect Trdat in 1001.",
+              "[3] Masonry carved from red and black volcanic ________."
+            ],
+            geoPrompt: "Find Ani in eastern Turkey, perched right above the Akhurian River gorge bordering Armenia.",
+            prompts: [
+              "Why is a triangular plateau bordered by steep cliffs a strong site for a medieval capital?",
+              "Sketch the difference between a round Roman arch and a pointed arch.",
+              "What goods and ideas traveled along the Silk Road a thousand years ago?"
+            ]
+          },
+          resources: [
+            { type: "Historical Atlas", title: "Caravans & Cities of the Silk Road", note: "Exploring crossroads between Byzantium, Persia, and Central Asia." },
+            { type: "Engineering Lab", title: "Testing Round vs. Pointed Arches", note: "Hands-on arch-building activity with wooden blocks." }
+          ]
+        },
+        mosaicPattern: [
+          [0,0,0,3,3,0,0,0],
+          [0,0,3,1,1,3,0,0],
+          [0,3,1,0,0,1,3,0],
+          [3,1,0,2,2,0,1,3],
+          [1,0,0,2,2,0,0,1],
+          [1,0,0,0,0,0,0,1],
+          [1,1,0,0,0,0,1,1],
+          [2,2,2,2,2,2,2,2]
+        ]
+      },
+      {
+        id: 'cahokia',
+        code: 'N°6',
+        lat: 38.6551,
+        lon: -90.0618,
+        unesco: 'UNESCO 198',
+        themeKey: 'civilizations',
+        keywords: 'cahokia amerique mississippi pyramide terre tertre monks mound illinois paniers strata earth pyramid',
+        fr: {
+          collection: 'Civilisations',
+          title: "Les Tertres de Cahokia",
+          location: 'Illinois · États-Unis',
+          era: 'Civilisation du Mississippi · v. 1050–1350',
+          coordsText: '38° 39′ 14″ N, 90° 03′ 43″ O',
+          sampleQuestion: "Une pyramide de terre plus large que Khéops ?",
+          centralQuestion: "Comment une cité nord-américaine sans roue ni bêtes de somme a-t-elle érigé une pyramide de terre plus vaste à sa base que celle de Khéops ?",
+          plateTitle: "Profil stratigraphique du Tertre des Moines (Monks Mound, H. 30 m)",
+          plateSource: "Cahokia Mounds State Historic Site · Stratigraphie",
+          narrative: "Au XIIe siècle, sur la plaine alluviale fertile située face à l'actuelle Saint-Louis, Cahokia était la plus grande agglomération d'Amérique du Nord au nord du Mexique, abritant jusqu'à 20 000 habitants autour de places cérémonielles.",
+          quote: {
+            text: "À la vue de cette stupéfiante pyramide de terre s'élevant au-dessus de la plaine du Mississippi, je fus frappé d'étonnement : aucune main-d'œuvre ordinaire n'aurait pu ériger un tel monument sans une cité populeuse et ordonnée.",
+            author: "Henry Marie Brackenridge",
+            source: "Views of Louisiana (Lettre à Thomas Jefferson)",
+            year: "1814"
+          },
+          visibleDetail: "Au cœur du site se dresse Monks Mound : une colline artificielle à quatre terrasses haute de 30 mètres et couvrant plus de 5 hectares, alignée sur les axes solaires.",
+          context: "Plus de 600 000 mètres cubes de terre ont été transportés panier après panier à dos d'homme, en alternant couches drainantes de sable et strates d'argile imperméable pour stabiliser l'édifice.",
+          quiz: [
+            {
+              q: "Comment les 600 000 m³ de terre de Monks Mound ont-ils été transportés ?",
+              options: ["Dans des paniers tressés portés à dos d'homme", "Par des camions-bennes", "Par des éléphants"],
+              answer: 0,
+              explanation: "Sans roue ni animaux de trait, des milliers de bâtisseurs ont porté la terre panier après panier."
+            },
+            {
+              q: "Pourquoi les ingénieurs ont-ils alterné couches d'argile et couches de sable ?",
+              options: ["Pour décorer l'intérieur", "Pour drainer l'eau de pluie et empêcher le tertre de glisser", "Pour planter des fleurs"],
+              answer: 1,
+              explanation: "Cette stratigraphie savante évite que l'argile gorgée d'eau ne s'effondre dans la plaine humide du Mississippi."
+            },
+            {
+              q: "Quelle particularité possède la base de Monks Mound ?",
+              options: ["Elle est plus vaste que la base de la grande pyramide de Khéops", "Elle est en glace", "Elle mesure 2 mètres de large"],
+              answer: 0,
+              explanation: "Avec 291 m sur 236 m (plus de 5 hectares), son emprise au sol dépasse celle de Khéops."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] La ____e terrasse sommitale où s'élevait le grand édifice en bois.",
+              "[2] L'alternance interne de strates d'__________ imperméable et de __________ drainant.",
+              "[3] Volume total transporté en paniers : ______________ m³ de terre."
+            ],
+            geoPrompt: "Repère la vallée du fleuve Mississippi en Illinois, juste en face de la ville de Saint-Louis (Missouri).",
+            prompts: [
+              "Pourquoi est-il important d'empêcher l'eau de pluie de stagner à l'intérieur d'une colline de terre ?",
+              "Calcule : si un panier contient 20 litres de terre, combien de paniers faut-il pour 1 mètre cube (1 000 litres) ?",
+              "Comment les alignements solaires (Woodhenge) aidaient-ils les habitants de Cahokia à suivre les saisons ?"
+            ]
+          },
+          resources: [
+            { type: "Livre Documentaire", title: "Cahokia et les grandes cités des bâtisseurs de tertres", note: "Découvrir l'urbanisme précolombien de la vallée du Mississippi." },
+            { type: "Expérience Sols", title: "Tester la perméabilité du sable et de l'argile", note: "Expérience simple en bocal transparent avec eau, sable et argile." }
+          ]
+        },
+        en: {
+          collection: 'Civilizations',
+          title: "Cahokia Mounds",
+          location: 'Illinois · United States',
+          era: 'Mississippian Culture · c. 1050–1350',
+          coordsText: '38° 39′ 14″ N, 90° 03′ 43″ W',
+          sampleQuestion: "An earthen pyramid wider at its base than Giza?",
+          centralQuestion: "How did a North American city without wheels or draft animals build an earthen pyramid with a larger base than the Great Pyramid of Giza?",
+          plateTitle: "Stratigraphic Profile of Monks Mound (Height 30 m / 100 ft)",
+          plateSource: "Cahokia Mounds State Historic Site · Stratigraphy",
+          narrative: "In the 12th century, on the fertile floodplain across from modern-day St. Louis, Cahokia was the largest city north of Mexico, home to up to 20,000 people gathered around ceremonial plazas.",
+          quote: {
+            text: "When I reached the foot of the principal mound, I was struck with a degree of astonishment not unlike that which is experienced in contemplating the Egyptian pyramids.",
+            author: "Henry Marie Brackenridge",
+            source: "Views of Louisiana (Letter to Thomas Jefferson)",
+            year: "1814"
+          },
+          visibleDetail: "At the heart of the city stands Monks Mound: a four-terraced earthen hill rising 30 meters high and covering over 14 acres, aligned with solar equinoxes.",
+          context: "More than 600,000 cubic meters of earth were carried basket by basket by hand, carefully alternating sandy drainage layers with impermeable clay caps to prevent slumping.",
+          quiz: [
+            {
+              q: "How were the 600,000 cubic meters of earth for Monks Mound moved?",
+              options: ["In woven baskets carried by hand", "By dump trucks", "By pack elephants"],
+              answer: 0,
+              explanation: "Without wheels or draft animals, workers carried basketloads of earth from nearby borrow pits."
+            },
+            {
+              q: "Why did Cahokia engineers alternate clay layers with sandy layers?",
+              options: ["For indoor decoration", "To drain rainwater and prevent soil slumping", "To grow cactus"],
+              answer: 1,
+              explanation: "Layered clay and sand engineered proper drainage so the massive earthen mound stayed stable."
+            },
+            {
+              q: "How does Monks Mound's base compare to the Great Pyramid of Giza?",
+              options: ["Its base footprint is even wider than Giza's", "It is made of solid marble", "It is 10 feet wide"],
+              answer: 0,
+              explanation: "Measuring 291m by 236m (over 14 acres), Monks Mound covers a larger footprint than Giza."
+            }
+          ],
+          worksheet: {
+            labels: [
+              "[1] The ____th summit terrace where the ceremonial wooden building stood.",
+              "[2] Alternating internal strata of impermeable ________ and draining ________.",
+              "[3] Total earth moved by basket: ______________ cubic meters."
+            ],
+            geoPrompt: "Locate the Mississippi River valley in southwestern Illinois, directly across from St. Louis, Missouri.",
+            prompts: [
+              "Why must engineers control rainwater drainage inside a giant earthen hill?",
+              "Math check: if one woven basket holds 20 liters of soil, how many baskets fill 1 cubic meter (1,000 liters)?",
+              "How did solar post circles (Woodhenge) help Cahokia farmers track planting and harvest seasons?"
+            ]
+          },
+          resources: [
+            { type: "Illustrated History", title: "Cahokia & the Mound Builders of North America", note: "Exploring Mississippian cities, astronomy, and earth engineering." },
+            { type: "Soil Science Lab", title: "Clay vs. Sand Drainage Jar Experiment", note: "See firsthand how layered soils filter and hold water." }
+          ]
+        },
+        mosaicPattern: [
+          [0,0,0,3,3,0,0,0],
+          [0,0,1,1,1,1,0,0],
+          [0,2,2,2,2,2,2,0],
+          [0,1,1,1,1,1,1,0],
+          [2,2,2,2,2,2,2,2],
+          [1,1,1,1,1,1,1,1],
+          [2,2,2,2,2,2,2,2],
+          [1,1,1,1,1,1,1,1]
+        ]
+      }
+    ];
+
+    /* ==========================================================================
+       3. DICTIONNAIRE UI BILINGUE (FR / EN)
+       ========================================================================== */
+    const UI_STRINGS = {
+      fr: {
+        headerSubtitle: "Atlas Interactif & École à la Maison",
+        journalLink: "Le Journal",
+        kicker: "Exploration · Géographie · Génie Ancien",
+        titleTag: "· Atlas & École",
+        searchLabel: "🔍 Une question ? Trouvez le lieu correspondant :",
+        searchPlaceholder: "Ex: Comment faire jaillir l'eau sans pompe ?",
+        searchBtn: "Explorer",
+        promptsLabel: "Questions :",
+        collectionsLabel: "Thèmes :",
+        themes: {
+          all: "Toutes (6)",
+          water: "Ingénierie & Eau",
+          megalithic: "Architecture & Mégalithes",
+          habitat: "Habitat & Quotidien",
+          civilizations: "Civilisations"
+        },
+        mapTitle: "Planisphère des Expéditions",
+        mapHint: "Glissez pour déplacer · Touchez un repère rouge pour ouvrir la fiche",
+        resetMapBtn: "Monde",
+        stopsLabel: "Les 6 Escales du Cahier I",
+        tabStory: "📜 Histoire",
+        tabQuiz: "🧠 Quiz",
+        tabGames: "🧩 Jeux 2D/3D",
+        tabSheet: "🖨️ Fiche PDF",
+        inquiryLabel: "L'Énigme du Lieu",
+        playWithPlate: "🧩 Jouer en puzzle →",
+        quoteBadge: "❝ Témoignage d'Époque",
+        eyeTitle: "Ce que l'œil révèle sur place",
+        contextTitle: "Contexte historique & ingénierie",
+        readInJournal: "📰 Lire dans Le Journal →",
+        startQuiz: "🧠 Tester ses connaissances →",
+        quizKicker: "Validation des Acquis · Famille & École",
+        quizHeading: "Mini-Quiz d'Exploration",
+        quizReset: "Recommencer",
+        shareQuizTitle: "Partager ce défi avec une autre famille",
+        shareQuizDesc: "Copiez un résumé prêt à envoyer par message ou courriel.",
+        shareQuizBtn: "📤 Copier le résultat",
+        gamesKicker: "Apprentissage par l'Observation Visuelle",
+        gamesHeading: "Atelier Casse-Tête & Mosaïque",
+        subPuzzle: "🧩 Casse-tête",
+        subMosaic: "🎨 Mosaïque",
+        piecesLabel: "Pièces :",
+        viewModeLabel: "Vue :",
+        hintBtn: "👁️ Modèle",
+        shuffleBtn: "Mélanger",
+        puzzleInstructions: "Touchez une première pièce puis une seconde pour les permuter et reconstituer la planche architecturale.",
+        sharePuzzleBtn: "📤 Partager l'exploit",
+        mosaicTitle: "Mosaïque Archéologique · Reconstituez l'emblème du site",
+        mosaicDesc: "Choisissez un pigment minéral ci-dessous et touchez les tesselles numérotées pour révéler le motif du monument.",
+        resetMosaicBtn: "Effacer la mosaïque",
+        shareMosaicBtn: "📤 Partager la mosaïque",
+        worksheetKicker: "Support Hors-Écran · École à la Maison",
+        worksheetTitle: "Fiche d'Activité Imprimable (1 Page)",
+        worksheetDesc: "Comprend le schéma technique muet à légender, le repérage géographique et 3 pistes de discussion en famille.",
+        printBtn: "🖨️ Imprimer / PDF 1 page",
+        blankLabelsTitle: "1. Légendes muettes à compléter sur le schéma :",
+        discussionPreviewTitle: "2. Questions de recherche & discussion en famille :",
+        libraryKicker: "Sélection Éditoriale · Livres, Atlas & Maquettes",
+        libraryTitle: "Pour aller plus loin en famille",
+        affiliateNote: "Sélection curatée",
+        printInquiry: "Question d'enquête",
+        printDiagramHeader: "Partie 1 · Observation du schéma technique — Complète les repères [1], [2] et [3] :",
+        printGeoHeader: "Partie 2 · Repérage géographique",
+        printDiscussionHeader: "Partie 3 · Réflexion & discussion en famille"
+      },
+      en: {
+        headerSubtitle: "Interactive World Atlas & Homeschool Companion",
+        journalLink: "The Journal",
+        kicker: "Exploration · Geography · Ancient Engineering",
+        titleTag: "· Atlas & School",
+        searchLabel: "🔍 Have a question? Find the matching expedition site:",
+        searchPlaceholder: "Ex: How to shoot fountains uphill without pumps?",
+        searchBtn: "Explore",
+        promptsLabel: "Questions:",
+        collectionsLabel: "Themes:",
+        themes: {
+          all: "All (6)",
+          water: "Water Engineering",
+          megalithic: "Megalithic Architecture",
+          habitat: "Daily Life & Habitat",
+          civilizations: "Civilizations"
+        },
+        mapTitle: "Expedition World Map",
+        mapHint: "Drag to pan · Tap any crimson marker to open its explorer dossier",
+        resetMapBtn: "World",
+        stopsLabel: "6 Stops in Volume I",
+        tabStory: "📜 Story",
+        tabQuiz: "🧠 Quiz",
+        tabGames: "🧩 2D/3D Games",
+        tabSheet: "🖨️ PDF Sheet",
+        inquiryLabel: "Central Inquiry",
+        playWithPlate: "🧩 Play as puzzle →",
+        quoteBadge: "❝ Primary Source Quote",
+        eyeTitle: "What the Eye Reveals On Site",
+        contextTitle: "Historical Context & Engineering",
+        readInJournal: "📰 Read in The Journal →",
+        startQuiz: "🧠 Take the Mini-Quiz →",
+        quizKicker: "Knowledge Check · Family & Homeschool",
+        quizHeading: "Explorer Mini-Quiz",
+        quizReset: "Reset Quiz",
+        shareQuizTitle: "Share this challenge with another family",
+        shareQuizDesc: "Copy a clean summary ready to send via text or email.",
+        shareQuizBtn: "📤 Copy Result",
+        gamesKicker: "Visual Observation & Spatial Play",
+        gamesHeading: "2D/3D Puzzle & Mosaic Studio",
+        subPuzzle: "🧩 Tile Puzzle",
+        subMosaic: "🎨 Mosaic",
+        piecesLabel: "Pieces:",
+        viewModeLabel: "View:",
+        hintBtn: "👁️ Guide",
+        shuffleBtn: "Shuffle",
+        puzzleInstructions: "Tap a first tile then a second tile to swap them and rebuild the architectural plate.",
+        sharePuzzleBtn: "📤 Share Achievement",
+        mosaicTitle: "Archaeological Mosaic · Rebuild the Site Emblem",
+        mosaicDesc: "Pick a mineral pigment below and tap matching numbered tiles to reveal the monument's geometric emblem.",
+        resetMosaicBtn: "Clear Mosaic",
+        shareMosaicBtn: "📤 Share Mosaic",
+        worksheetKicker: "Screen-Free Printable · Homeschool",
+        worksheetTitle: "Printable 1-Page Activity Worksheet",
+        worksheetDesc: "Includes an unlabelled technical diagram, geography prompt, and 3 family discussion questions.",
+        printBtn: "🖨️ Print / Save 1-Page PDF",
+        blankLabelsTitle: "1. Fill-in-the-blank diagram callouts:",
+        discussionPreviewTitle: "2. Family inquiry & discussion questions:",
+        libraryKicker: "Curated Family Library · Books, Atlases & Kits",
+        libraryTitle: "Further Exploration at Home",
+        affiliateNote: "Curated picks",
+        printInquiry: "Inquiry Question",
+        printDiagramHeader: "Part 1 · Technical Diagram Observation — Complete callouts [1], [2], and [3]:",
+        printGeoHeader: "Part 2 · Geographic Location",
+        printDiscussionHeader: "Part 3 · Family Reflection & Discussion"
+      }
+    };
+
+    /* ==========================================================================
+       4. ÉTAT GLOBAL DE L'APPLICATION
+       ========================================================================== */
+    let lang = 'fr';
+    let selectedPlaceId = 'villa-deste';
+    let activeTheme = 'all';
+    let activeDossierTab = 'story';
+
+    // État carte interactive (pan & zoom)
+    let mapScale = 1;
+    let mapTx = 0;
+    let mapTy = 0;
+    let isDraggingMap = false;
+    let dragStartX = 0;
+    let dragStartY = 0;
+
+    // État Quiz par lieu : { placeId: { qIndex: selectedOptionIndex } }
+    let quizAnswers = {};
+
+    // État Casse-tête 2D/3D
+    let puzzleGridSize = 3; // 3x3, 4x4, 5x5
+    let puzzleIs3D = false;
+    let puzzleOrder = [];
+    let selectedTileIdx = null;
+    let puzzleMoves = 0;
+
+    // État Mosaïque
+    let activePigment = 1;
+    let mosaicCells = [];
+    const MOSAIC_PIGMENTS = [
+      { id: 0, color: '#efe8d8', labelFr: '0 · Calcaire', labelEn: '0 · Limestone' },
+      { id: 1, color: '#1c1917', labelFr: '1 · Basalte', labelEn: '1 · Basalt' },
+      { id: 2, color: '#7c241b', labelFr: '2 · Ocre Rouge', labelEn: '2 · Red Ochre' },
+      { id: 3, color: '#8c6222', labelFr: '3 · Or / Grès', labelEn: '3 · Gold / Sandstone' }
+    ];
+
+    function getCurrentPlace() {
+      return PLACES.find(p => p.id === selectedPlaceId) || PLACES[0];
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('globalToast');
+      const txt = document.getElementById('globalToastText');
+      if (!box || !txt) return;
+      txt.textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(box._t);
+      box._t = setTimeout(() => box.classList.add('hidden'), 3200);
+    }
+
+    function copyTextToClipboard(text, confirmMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(confirmMsg);
+      } catch (e) {
+        showToast(confirmMsg);
+      }
+      document.body.removeChild(ta);
+    }
+
+    /* ==========================================================================
+       5. BASCULE BILINGUE FR / EN
+       ========================================================================== */
+    function setLanguage(newLang) {
+      lang = newLang;
+      document.documentElement.lang = lang;
+
+      const btnFr = document.getElementById('langBtnFr');
+      const btnEn = document.getElementById('langBtnEn');
+      if (lang === 'fr') {
+        btnFr.className = 'px-2.5 py-1 font-bold bg-[#1c1917] text-[#f6f1e7] transition-colors';
+        btnEn.className = 'px-2.5 py-1 font-bold bg-[#f6f1e7] text-[#1c1917] hover:bg-[#efe8d8] transition-colors';
+      } else {
+        btnEn.className = 'px-2.5 py-1 font-bold bg-[#1c1917] text-[#f6f1e7] transition-colors';
+        btnFr.className = 'px-2.5 py-1 font-bold bg-[#f6f1e7] text-[#1c1917] hover:bg-[#efe8d8] transition-colors';
+      }
+
+      const t = UI_STRINGS[lang];
+      document.getElementById('uiHeaderSubtitle').textContent = t.headerSubtitle;
+      document.getElementById('uiJournalLinkLabel').textContent = t.journalLink;
+      document.getElementById('uiKicker').textContent = t.kicker;
+      document.getElementById('uiTitleTag').textContent = t.titleTag;
+      document.getElementById('uiSearchLabel').textContent = t.searchLabel;
+      document.getElementById('questionSearchInput').placeholder = t.searchPlaceholder;
+      document.getElementById('uiSearchBtn').textContent = t.searchBtn;
+      document.getElementById('uiPromptsLabel').textContent = t.promptsLabel;
+      document.getElementById('uiCollectionsLabel').textContent = t.collectionsLabel;
+      document.getElementById('uiMapTitle').textContent = t.mapTitle;
+      document.getElementById('uiMapHint').textContent = t.mapHint;
+      document.getElementById('uiResetMapBtn').textContent = t.resetMapBtn;
+      document.getElementById('uiStopsLabel').textContent = t.stopsLabel;
+      document.getElementById('uiTabStory').textContent = t.tabStory;
+      document.getElementById('uiTabQuiz').textContent = t.tabQuiz;
+      document.getElementById('uiTabGames').textContent = t.tabGames;
+      document.getElementById('uiTabSheet').textContent = t.tabSheet;
+      document.getElementById('uiInquiryLabel').textContent = t.inquiryLabel;
+      document.getElementById('uiPlayWithPlateBtn').textContent = t.playWithPlate;
+      document.getElementById('uiQuoteBadge').textContent = t.quoteBadge;
+      document.getElementById('uiEyeTitle').textContent = t.eyeTitle;
+      document.getElementById('uiContextTitle').textContent = t.contextTitle;
+      document.getElementById('uiReadInJournalBtn').textContent = t.readInJournal;
+      document.getElementById('uiStartQuizBtn').textContent = t.startQuiz;
+      document.getElementById('uiQuizKicker').textContent = t.quizKicker;
+      document.getElementById('uiQuizHeading').textContent = t.quizHeading;
+      document.getElementById('uiQuizResetBtn').textContent = t.quizReset;
+      document.getElementById('uiShareQuizTitle').textContent = t.shareQuizTitle;
+      document.getElementById('uiShareQuizDesc').textContent = t.shareQuizDesc;
+      document.getElementById('uiShareQuizBtn').textContent = t.shareQuizBtn;
+      document.getElementById('uiGamesKicker').textContent = t.gamesKicker;
+      document.getElementById('uiGamesHeading').textContent = t.gamesHeading;
+      document.getElementById('uiSubPuzzle').textContent = t.subPuzzle;
+      document.getElementById('uiSubMosaic').textContent = t.subMosaic;
+      document.getElementById('uiPiecesLabel').textContent = t.piecesLabel;
+      document.getElementById('uiViewModeLabel').textContent = t.viewModeLabel;
+      document.getElementById('uiHintBtn').textContent = t.hintBtn;
+      document.getElementById('uiShuffleBtn').textContent = t.shuffleBtn;
+      document.getElementById('uiPuzzleInstructions').textContent = t.puzzleInstructions;
+      document.getElementById('uiSharePuzzleBtn').textContent = t.sharePuzzleBtn;
+      document.getElementById('uiMosaicTitle').textContent = t.mosaicTitle;
+      document.getElementById('uiMosaicDesc').textContent = t.mosaicDesc;
+      document.getElementById('uiResetMosaicBtn').textContent = t.resetMosaicBtn;
+      document.getElementById('uiShareMosaicBtn').textContent = t.shareMosaicBtn;
+      document.getElementById('uiWorksheetKicker').textContent = t.worksheetKicker;
+      document.getElementById('uiWorksheetTitle').textContent = t.worksheetTitle;
+      document.getElementById('uiWorksheetDesc').textContent = t.worksheetDesc;
+      document.getElementById('uiPrintWorksheetBtn').textContent = t.printBtn;
+      document.getElementById('uiBlankLabelsTitle').textContent = t.blankLabelsTitle;
+      document.getElementById('uiDiscussionPreviewTitle').textContent = t.discussionPreviewTitle;
+      document.getElementById('uiLibraryKicker').textContent = t.libraryKicker;
+      document.getElementById('uiLibraryTitle').textContent = t.libraryTitle;
+      document.getElementById('uiAffiliateNote').textContent = t.affiliateNote;
+
+      renderSampleQuestions();
+      renderCollectionPills();
+      renderQuickPlaceCards();
+      renderMapPins();
+      renderActivePlaceDossier();
+    }
+
+    /* ==========================================================================
+       6. MOTEUR DE RECHERCHE PAR QUESTION ("Une question, un lieu, une fiche")
+       ========================================================================== */
+    function renderSampleQuestions() {
+      const bar = document.getElementById('sampleQuestionsBar');
+      if (!bar) return;
+      bar.innerHTML = PLACES.map(p => {
+        const q = p[lang].sampleQuestion;
+        return `
+          <button onclick="triggerSampleQuestion('${p.id}')"
+            class="shrink-0 px-2.5 py-1 bg-[#f6f1e7] border border-[#1c1917]/35 hover:border-[#7c241b] hover:text-[#7c241b] rounded font-body italic text-[11px] text-[#1c1917] transition-colors">
+            « ${q} »
+          </button>
+        `;
+      }).join('');
+    }
+
+    function triggerSampleQuestion(placeId) {
+      const place = PLACES.find(p => p.id === placeId);
+      if (!place) return;
+      document.getElementById('questionSearchInput').value = place[lang].sampleQuestion;
+      selectPlace(placeId, true);
+      switchDossierTab('story');
+    }
+
+    function normalizeStr(s) {
+      return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    }
+
+    function scorePlaceQuery(place, rawQuery) {
+      const tokens = normalizeStr(rawQuery).split(/[^a-z0-9]+/).filter(w => w.length >= 3);
+      if (tokens.length === 0) return 0;
+
+      const haystack = normalizeStr([
+        place.keywords,
+        place.fr.title, place.fr.location, place.fr.centralQuestion, place.fr.narrative, place.fr.context,
+        place.en.title, place.en.location, place.en.centralQuestion, place.en.narrative, place.en.context
+      ].join(' '));
+
+      let score = 0;
+      tokens.forEach(tok => {
+        if (haystack.includes(tok)) score += 2;
+        if (normalizeStr(place[lang].title).includes(tok)) score += 4;
+      });
+      return score;
+    }
+
+    function handleQuestionSearch(val) {
+      if (!val || val.trim().length < 3) return;
+      let bestPlace = null;
+      let bestScore = 0;
+      PLACES.forEach(p => {
+        const sc = scorePlaceQuery(p, val);
+        if (sc > bestScore) {
+          bestScore = sc;
+          bestPlace = p;
+        }
+      });
+      if (bestPlace && bestScore >= 2 && bestPlace.id !== selectedPlaceId) {
+        selectPlace(bestPlace.id, true);
+      }
+    }
+
+    function executeBestMatchSearch() {
+      const val = document.getElementById('questionSearchInput').value.trim();
+      if (!val) return;
+      let bestPlace = null;
+      let bestScore = 0;
+      PLACES.forEach(p => {
+        const sc = scorePlaceQuery(p, val);
+        if (sc > bestScore) {
+          bestScore = sc;
+          bestPlace = p;
+        }
+      });
+
+      if (bestPlace && bestScore > 0) {
+        activeTheme = 'all';
+        renderCollectionPills();
+        selectPlace(bestPlace.id, true);
+        switchDossierTab('story');
+        showToast(lang === 'fr'
+          ? `📍 Correspondance trouvée : ${bestPlace.fr.title} (${bestPlace.fr.location})`
+          : `📍 Match found: ${bestPlace.en.title} (${bestPlace.en.location})`
+        );
+      } else {
+        showToast(lang === 'fr'
+          ? "Essayez un mot-clé comme : eau, pompe, souterrain, basalte, pierre, gothique ou pyramide."
+          : "Try a keyword such as: water, pump, underground, basalt, stone, Gothic, or pyramid."
+        );
+      }
+    }
+
+    /* ==========================================================================
+       7. CARTE VECTORIELLE DU MONDE (PROJECTION, PAN, ZOOM & REPÈRES)
+       ========================================================================== */
+    function projectLonLat(lon, lat) {
+      // Projection équirectangulaire calibrée sur viewBox 1000x500
+      const x = ((lon + 180) / 360) * 1000;
+      const y = ((90 - lat) / 180) * 500;
+      return { x, y };
+    }
+
+    function drawGraticule() {
+      const g = document.getElementById('mapGraticule');
+      if (!g) return;
+      let lines = '';
+      for (let x = 0; x <= 1000; x += 50) {
+        lines += `<line x1="${x}" y1="0" x2="${x}" y2="500" />`;
+      }
+      for (let y = 0; y <= 500; y += 50) {
+        lines += `<line x1="0" y1="${y}" x2="1000" y2="${y}" />`;
+      }
+      g.innerHTML = lines;
+    }
+
+    function applyMapTransform() {
+      const group = document.getElementById('mapTransformGroup');
+      if (!group) return;
+      group.setAttribute('transform', `translate(${mapTx.toFixed(1)}, ${mapTy.toFixed(1)}) scale(${mapScale.toFixed(2)})`);
+    }
+
+    function zoomMap(factor) {
+      const nextScale = Math.max(1, Math.min(4.5, mapScale * factor));
+      const ratio = nextScale / mapScale;
+      mapTx = 500 - (500 - mapTx) * ratio;
+      mapTy = 250 - (250 - mapTy) * ratio;
+      mapScale = nextScale;
+      if (mapScale === 1) {
+        mapTx = 0;
+        mapTy = 0;
+      }
+      applyMapTransform();
+    }
+
+    function focusMapOnPlace(place) {
+      const { x, y } = projectLonLat(place.lon, place.lat);
+      mapScale = 2.35;
+      mapTx = 500 - x * mapScale;
+      mapTy = 250 - y * mapScale;
+      applyMapTransform();
+    }
+
+    function resetMapView() {
+      mapScale = 1;
+      mapTx = 0;
+      mapTy = 0;
+      applyMapTransform();
+    }
+
+    function setupMapPanEvents() {
+      const viewport = document.getElementById('atlasViewport');
+      if (!viewport) return;
+
+      viewport.addEventListener('pointerdown', (e) => {
+        if (e.target.closest('.map-pin-node')) return;
+        isDraggingMap = true;
+        dragStartX = e.clientX;
+        dragStartY = e.clientY;
+      });
+
+      window.addEventListener('pointermove', (e) => {
+        if (!isDraggingMap) return;
+        const rect = viewport.getBoundingClientRect();
+        const dx = ((e.clientX - dragStartX) / rect.width) * 1000;
+        const dy = ((e.clientY - dragStartY) / rect.height) * 500;
+        dragStartX = e.clientX;
+        dragStartY = e.clientY;
+        mapTx += dx;
+        mapTy += dy;
+        applyMapTransform();
+      });
+
+      window.addEventListener('pointerup', () => {
+        isDraggingMap = false;
+      });
+    }
+
+    function renderCollectionPills() {
+      const bar = document.getElementById('collectionPillsBar');
+      if (!bar) return;
+      const themes = UI_STRINGS[lang].themes;
+      const keys = ['all', 'water', 'megalithic', 'habitat', 'civilizations'];
+
+      bar.innerHTML = keys.map(k => {
+        const active = activeTheme === k;
+        return `
+          <button onclick="filterByTheme('${k}')"
+            class="shrink-0 px-2.5 py-1 rounded font-mono-press text-[10px] uppercase tracking-wider border transition-colors ${
+              active
+                ? 'bg-[#1c1917] text-[#f6f1e7] border-[#1c1917] font-bold'
+                : 'bg-[#f6f1e7] text-[#443c32] border-[#1c1917]/30 hover:border-[#1c1917]'
+            }">
+            ${themes[k]}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function filterByTheme(themeKey) {
+      activeTheme = themeKey;
+      renderCollectionPills();
+      renderQuickPlaceCards();
+      renderMapPins();
+
+      const visible = PLACES.filter(p => activeTheme === 'all' || p.themeKey === activeTheme);
+      if (visible.length > 0 && !visible.some(p => p.id === selectedPlaceId)) {
+        selectPlace(visible[0].id, true);
+      }
+    }
+
+    function renderMapPins() {
+      const layer = document.getElementById('mapPinsLayer');
+      if (!layer) return;
+
+      const visible = PLACES.filter(p => activeTheme === 'all' || p.themeKey === activeTheme);
+      layer.innerHTML = visible.map(p => {
+        const { x, y } = projectLonLat(p.lon, p.lat);
+        const isSelected = p.id === selectedPlaceId;
+        const label = p[lang].title;
+
+        return `
+          <g class="map-pin-node cursor-pointer" transform="translate(${x.toFixed(1)}, ${y.toFixed(1)})" onclick="selectPlace('${p.id}', false)">
+            ${isSelected ? `<circle r="13" fill="#7c241b" class="pin-pulse" />` : ''}
+            <circle r="${isSelected ? 8.5 : 6}" fill="${isSelected ? '#7c241b' : '#1c1917'}" stroke="#f6f1e7" stroke-width="2" />
+            <circle r="2.2" fill="#f6f1e7" />
+            <g transform="translate(0, ${isSelected ? -14 : -11})">
+              <rect x="-54" y="-12" width="108" height="14" rx="3" fill="${isSelected ? '#7c241b' : '#f6f1e7'}" stroke="#1c1917" stroke-width="0.9" />
+              <text y="-2.5" text-anchor="middle" font-family="Courier Prime, monospace" font-size="8.5" font-weight="bold" fill="${isSelected ? '#f6f1e7' : '#1c1917'}">
+                ${label.length > 18 ? label.slice(0, 17) + '…' : label}
+              </text>
+            </g>
+          </g>
+        `;
+      }).join('');
+    }
+
+    function renderQuickPlaceCards() {
+      const grid = document.getElementById('quickPlaceCards');
+      const countBadge = document.getElementById('uiFilteredCount');
+      if (!grid) return;
+
+      const visible = PLACES.filter(p => activeTheme === 'all' || p.themeKey === activeTheme);
+      if (countBadge) countBadge.textContent = `${visible.length} / ${PLACES.length}`;
+
+      grid.innerHTML = visible.map(p => {
+        const isSelected = p.id === selectedPlaceId;
+        const data = p[lang];
+        return `
+          <button onclick="selectPlace('${p.id}', true)"
+            class="text-left p-2 rounded border transition-colors ${
+              isSelected
+                ? 'bg-[#1c1917] text-[#f6f1e7] border-[#1c1917]'
+                : 'bg-[#f6f1e7] text-[#1c1917] border-[#1c1917]/25 hover:border-[#7c241b]'
+            }">
+            <div class="font-mono-press text-[9px] uppercase ${isSelected ? 'text-[#e6c48a]' : 'text-[#7c241b]'} font-bold">
+              ${p.code} · ${data.collection}
+            </div>
+            <div class="font-display font-bold text-xs truncate mt-0.5">${data.title}</div>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectPlace(placeId, shouldZoom) {
+      selectedPlaceId = placeId;
+      const place = getCurrentPlace();
+
+      if (shouldZoom) {
+        focusMapOnPlace(place);
+      }
+
+      renderMapPins();
+      renderQuickPlaceCards();
+      renderActivePlaceDossier();
+    }
+
+    /* ==========================================================================
+       8. RENDU DU DOSSIER EXPLORATEUR (HISTOIRE, QUIZ, JEUX, FICHE PDF)
+       ========================================================================== */
+    function switchDossierTab(tab) {
+      activeDossierTab = tab;
+      const tabs = ['story', 'quiz', 'games', 'sheet'];
+      tabs.forEach(t => {
+        const panel = document.getElementById('panel' + t.charAt(0).toUpperCase() + t.slice(1));
+        const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
+        if (!panel || !btn) return;
+        if (t === tab) {
+          panel.classList.remove('hidden');
+          btn.className = 'py-2.5 px-1 font-display font-bold text-xs sm:text-sm border-r border-[#1c1917]/25 bg-[#f6f1e7] text-[#7c241b] border-b-2 border-b-[#7c241b] transition-colors';
+        } else {
+          panel.classList.add('hidden');
+          btn.className = 'py-2.5 px-1 font-display font-bold text-xs sm:text-sm border-r border-[#1c1917]/25 text-[#443c32] hover:bg-[#f6f1e7]/60 transition-colors';
+        }
+      });
+    }
+
+    function renderActivePlaceDossier() {
+      const place = getCurrentPlace();
+      const data = place[lang];
+      const svgMarkup = ARCHIVE_SVGS[place.id];
+
+      // Cartouche carte
+      const badge = document.getElementById('mapActiveBadge');
+      if (badge) badge.textContent = `📍 ${data.title} · ${data.coordsText}`;
+
+      // En-tête dossier
+      document.getElementById('dossierCode').textContent = place.code;
+      document.getElementById('dossierCollection').textContent = data.collection;
+      document.getElementById('dossierUnesco').textContent = place.unesco;
+      document.getElementById('dossierTitle').textContent = data.title;
+      document.getElementById('dossierLocation').textContent = data.location;
+      document.getElementById('dossierEra').textContent = data.era;
+      document.getElementById('dossierCoords').textContent = data.coordsText;
+
+      // Onglet 1 : Histoire & Sources
+      document.getElementById('storyQuestion').textContent = data.centralQuestion;
+      document.getElementById('storyEngravingContainer').innerHTML = svgMarkup;
+      document.getElementById('storyPlateTitle').textContent = data.plateTitle;
+      document.getElementById('storyPlateSource').textContent = data.plateSource;
+      document.getElementById('storyNarrative').textContent = data.narrative;
+      document.getElementById('storyQuoteText').textContent = `« ${data.quote.text} »`;
+      document.getElementById('storyQuoteAuthor').textContent = data.quote.author;
+      document.getElementById('storyQuoteSource').textContent = data.quote.source;
+      document.getElementById('storyQuoteYear').textContent = data.quote.year;
+      document.getElementById('storyVisibleDetail').textContent = data.visibleDetail;
+      document.getElementById('storyContext').textContent = data.context;
+
+      // Onglet 2 : Quiz
+      renderQuizPanel(place);
+
+      // Onglet 3 : Jeux (Puzzle + Mosaïque)
+      document.getElementById('puzzleHintSvg').innerHTML = svgMarkup;
+      initPuzzle(false);
+      initMosaic();
+
+      // Onglet 4 : Fiche imprimable & Ressources curatées
+      renderWorksheetAndLibrary(place, svgMarkup);
+    }
+
+    /* ==========================================================================
+       9. MINI-QUIZ INTERACTIF & PARTAGE
+       ========================================================================== */
+    function renderQuizPanel(place) {
+      const data = place[lang];
+      const container = document.getElementById('quizQuestionsContainer');
+      const scoreBadge = document.getElementById('quizScoreBadge');
+      if (!container) return;
+
+      if (!quizAnswers[place.id]) quizAnswers[place.id] = {};
+      const userAns = quizAnswers[place.id];
+
+      let score = 0;
+      data.quiz.forEach((item, idx) => {
+        if (userAns[idx] === item.answer) score++;
+      });
+      if (scoreBadge) {
+        scoreBadge.textContent = `Score : ${score} / ${data.quiz.length}`;
+      }
+
+      container.innerHTML = data.quiz.map((item, qIdx) => {
+        const chosen = userAns[qIdx];
+        const answered = chosen !== undefined;
+
+        return `
+          <div class="bg-[#efe8d8]/65 border border-[#1c1917]/30 p-4 rounded space-y-2.5">
+            <p class="font-display font-bold text-sm sm:text-base text-[#1c1917]">
+              ${qIdx + 1}. ${item.q}
+            </p>
+            <div class="space-y-1.5">
+              ${item.options.map((opt, optIdx) => {
+                let cls = 'bg-[#f6f1e7] border-[#1c1917]/30 text-[#1c1917] hover:border-[#7c241b]';
+                if (answered) {
+                  if (optIdx === item.answer) {
+                    cls = 'bg-[#1c1917] text-[#f6f1e7] border-[#1c1917] font-bold';
+                  } else if (optIdx === chosen) {
+                    cls = 'bg-[#7c241b] text-[#f6f1e7] border-[#7c241b]';
+                  } else {
+                    cls = 'bg-[#f6f1e7]/60 text-[#736859] border-[#1c1917]/15';
+                  }
+                }
+                return `
+                  <button onclick="answerQuizQuestion('${place.id}', ${qIdx}, ${optIdx})"
+                    class="w-full text-left px-3 py-2 rounded border font-body text-xs sm:text-sm transition-colors ${cls}">
+                    ${String.fromCharCode(65 + optIdx)}. ${opt}
+                  </button>
+                `;
+              }).join('')}
+            </div>
+            ${answered ? `
+              <div class="pt-2 border-t border-[#1c1917]/15 font-body text-xs text-[#443c32]">
+                <strong class="${chosen === item.answer ? 'text-[#1c1917]' : 'text-[#7c241b]'}">
+                  ${chosen === item.answer ? (lang === 'fr' ? '✓ Exact :' : '✓ Correct:') : (lang === 'fr' ? '✗ Explication :' : '✗ Explanation:')}
+                </strong>
+                ${item.explanation}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function answerQuizQuestion(placeId, qIdx, optIdx) {
+      if (!quizAnswers[placeId]) quizAnswers[placeId] = {};
+      quizAnswers[placeId][qIdx] = optIdx;
+      renderQuizPanel(getCurrentPlace());
+    }
+
+    function resetCurrentQuiz() {
+      const place = getCurrentPlace();
+      quizAnswers[place.id] = {};
+      renderQuizPanel(place);
+    }
+
+    function shareQuizResult() {
+      const place = getCurrentPlace();
+      const data = place[lang];
+      const userAns = quizAnswers[place.id] || {};
+      let score = 0;
+      data.quiz.forEach((item, idx) => {
+        if (userAns[idx] === item.answer) score++;
+      });
+
+      const msg = lang === 'fr'
+        ? `🧭 Défi PLACE & ERA · ${data.title} (${data.location})\nScore au quiz d'exploration : ${score}/${data.quiz.length} !\nDécouvrir la carte & la fiche homeschool : https://placeandera.com`
+        : `🧭 PLACE & ERA Challenge · ${data.title} (${data.location})\nExplorer Quiz Score: ${score}/${data.quiz.length}!\nExplore the map & homeschool worksheet: https://placeandera.com`;
+
+      copyTextToClipboard(msg, lang === 'fr'
+        ? 'Résultat du quiz copié ! Prêt à partager.'
+        : 'Quiz result copied! Ready to share.'
+      );
+    }
+
+    /* ==========================================================================
+       10. ATELIER JEUX : CASSE-TÊTE 2D/3D + MOSAÏQUE HISTORIQUE
+       ========================================================================== */
+    function switchMiniGame(mode) {
+      const puzzleArea = document.getElementById('miniGamePuzzleArea');
+      const mosaicArea = document.getElementById('miniGameMosaicArea');
+      const btnP = document.getElementById('subGamePuzzleBtn');
+      const btnM = document.getElementById('subGameMosaicBtn');
+
+      if (mode === 'puzzle') {
+        puzzleArea.classList.remove('hidden');
+        mosaicArea.classList.add('hidden');
+        btnP.className = 'px-3 py-1.5 font-mono-press text-xs font-bold bg-[#1c1917] text-[#f6f1e7]';
+        btnM.className = 'px-3 py-1.5 font-mono-press text-xs font-bold bg-[#f6f1e7] text-[#1c1917] hover:bg-[#efe8d8]';
+      } else {
+        puzzleArea.classList.add('hidden');
+        mosaicArea.classList.remove('hidden');
+        btnM.className = 'px-3 py-1.5 font-mono-press text-xs font-bold bg-[#1c1917] text-[#f6f1e7]';
+        btnP.className = 'px-3 py-1.5 font-mono-press text-xs font-bold bg-[#f6f1e7] text-[#1c1917] hover:bg-[#efe8d8]';
+      }
+    }
+
+    function setPuzzleGrid(n) {
+      puzzleGridSize = n;
+      [3, 4, 5].forEach(sz => {
+        const b = document.getElementById('gridBtn' + sz);
+        if (!b) return;
+        b.className = sz === n
+          ? 'px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#1c1917] text-[#f6f1e7]'
+          : 'px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#f6f1e7] text-[#1c1917] border border-[#1c1917]/30';
+      });
+      initPuzzle(true);
+    }
+
+    function setPuzzle3D(enable3D) {
+      puzzleIs3D = enable3D;
+      const board = document.getElementById('puzzleBoard');
+      const b2 = document.getElementById('mode2dBtn');
+      const b3 = document.getElementById('mode3dBtn');
+      if (board) {
+        board.classList.toggle('puzzle-board-3d', puzzleIs3D);
+        board.classList.toggle('puzzle-board-2d', !puzzleIs3D);
+      }
+      if (b2 && b3) {
+        b2.className = !puzzleIs3D
+          ? 'px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#1c1917] text-[#f6f1e7]'
+          : 'px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#f6f1e7] text-[#1c1917] border border-[#1c1917]/30';
+        b3.className = puzzleIs3D
+          ? 'px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#1c1917] text-[#f6f1e7]'
+          : 'px-2.5 py-1 rounded font-mono-press text-xs font-bold bg-[#f6f1e7] text-[#1c1917] border border-[#1c1917]/30';
+      }
+    }
+
+    function togglePuzzleHint() {
+      const box = document.getElementById('puzzleHintBox');
+      if (box) box.classList.toggle('hidden');
+    }
+
+    function initPuzzle(forceShuffle) {
+      const total = puzzleGridSize * puzzleGridSize;
+      puzzleOrder = Array.from({ length: total }, (_, i) => i);
+      // Mélange garanti non-résolu
+      for (let i = total - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [puzzleOrder[i], puzzleOrder[j]] = [puzzleOrder[j], puzzleOrder[i]];
+      }
+      if (puzzleOrder.every((v, idx) => v === idx)) {
+        [puzzleOrder[0], puzzleOrder[1]] = [puzzleOrder[1], puzzleOrder[0]];
+      }
+      selectedTileIdx = null;
+      puzzleMoves = 0;
+      document.getElementById('puzzleWinBanner').classList.add('hidden');
+      renderPuzzleBoard();
+    }
+
+    function renderPuzzleBoard() {
+      const board = document.getElementById('puzzleBoard');
+      const movesBadge = document.getElementById('puzzleMovesBadge');
+      if (!board) return;
+
+      if (movesBadge) {
+        movesBadge.textContent = lang === 'fr' ? `Coups : ${puzzleMoves}` : `Moves: ${puzzleMoves}`;
+      }
+
+      const place = getCurrentPlace();
+      const svgRaw = ARCHIVE_SVGS[place.id].trim();
+      const svgDataUri = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgRaw);
+      const n = puzzleGridSize;
+
+      board.style.gridTemplateColumns = `repeat(${n}, 1fr)`;
+      board.style.gridTemplateRows = `repeat(${n}, 1fr)`;
+
+      board.innerHTML = puzzleOrder.map((pieceId, slotIdx) => {
+        const origRow = Math.floor(pieceId / n);
+        const origCol = pieceId % n;
+        const posX = n > 1 ? (origCol / (n - 1)) * 100 : 0;
+        const posY = n > 1 ? (origRow / (n - 1)) * 100 : 0;
+        const isSelected = selectedTileIdx === slotIdx;
+
+        return `
+          <div onclick="handleTileClick(${slotIdx})"
+            class="puzzle-tile relative border border-[#1c1917]/35 ${isSelected ? 'puzzle-tile-selected' : ''}"
+            style="
+              background-image: url('${svgDataUri}');
+              background-size: ${n * 100}% ${n * 100}%;
+              background-position: ${posX}% ${posY}%;
+            ">
+            <span class="absolute bottom-0.5 right-1 font-mono-press text-[9px] bg-[#f6f1e7]/80 px-1 rounded text-[#1c1917]/70 pointer-events-none">
+              ${pieceId + 1}
+            </span>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function handleTileClick(slotIdx) {
+      if (selectedTileIdx === null) {
+        selectedTileIdx = slotIdx;
+        renderPuzzleBoard();
+        return;
+      }
+      if (selectedTileIdx === slotIdx) {
+        selectedTileIdx = null;
+        renderPuzzleBoard();
+        return;
+      }
+
+      // Échange des deux tuiles
+      [puzzleOrder[selectedTileIdx], puzzleOrder[slotIdx]] = [puzzleOrder[slotIdx], puzzleOrder[selectedTileIdx]];
+      selectedTileIdx = null;
+      puzzleMoves++;
+      renderPuzzleBoard();
+
+      // Vérifier la victoire
+      const isSolved = puzzleOrder.every((val, idx) => val === idx);
+      if (isSolved) {
+        const place = getCurrentPlace();
+        const winBanner = document.getElementById('puzzleWinBanner');
+        const winText = document.getElementById('puzzleWinText');
+        const total = puzzleGridSize * puzzleGridSize;
+        winText.textContent = lang === 'fr'
+          ? `Bravo ! Planche de ${place.fr.title} (${total} pièces, mode ${puzzleIs3D ? '3D' : '2D'}) reconstituée en ${puzzleMoves} coups !`
+          : `Well done! ${place.en.title} plate (${total} pieces, ${puzzleIs3D ? '3D' : '2D'} mode) solved in ${puzzleMoves} moves!`;
+        winBanner.classList.remove('hidden');
+      }
+    }
+
+    function sharePuzzleWin() {
+      const place = getCurrentPlace();
+      const total = puzzleGridSize * puzzleGridSize;
+      const msg = lang === 'fr'
+        ? `🧩 Casse-tête PLACE & ERA résolu !\nMonument : ${place.fr.title} (${total} pièces · Mode ${puzzleIs3D ? '3D Relief' : '2D'}) en ${puzzleMoves} coups.\nÀ ton tour sur https://placeandera.com`
+        : `🧩 PLACE & ERA Puzzle Solved!\nMonument: ${place.en.title} (${total} pieces · ${puzzleIs3D ? '3D Relief' : '2D'} mode) in ${puzzleMoves} moves.\nTry it at https://placeandera.com`;
+      copyTextToClipboard(msg, lang === 'fr' ? 'Exploit copié !' : 'Achievement copied!');
+    }
+
+    /* Mosaïque archéologique 8x8 */
+    function initMosaic() {
+      const place = getCurrentPlace();
+      const target = place.mosaicPattern;
+      mosaicCells = target.map(row => row.map(() => null));
+      activePigment = 1;
+      renderMosaicPalette();
+      renderMosaicGrid();
+    }
+
+    function renderMosaicPalette() {
+      const bar = document.getElementById('mosaicPaletteBar');
+      if (!bar) return;
+      bar.innerHTML = MOSAIC_PIGMENTS.map(p => {
+        const active = activePigment === p.id;
+        return `
+          <button onclick="selectPigment(${p.id})"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded font-mono-press text-[11px] font-bold border transition-transform ${
+              active ? 'border-[#7c241b] ring-2 ring-[#7c241b]/40 scale-105 bg-[#f6f1e7]' : 'border-[#1c1917]/30 bg-[#f6f1e7]/80'
+            }">
+            <span class="w-3.5 h-3.5 rounded-sm border border-[#1c1917]/50 inline-block" style="background-color: ${p.color};"></span>
+            <span>${lang === 'fr' ? p.labelFr : p.labelEn}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function selectPigment(id) {
+      activePigment = id;
+      renderMosaicPalette();
+    }
+
+    function renderMosaicGrid() {
+      const grid = document.getElementById('mosaicGrid');
+      const progBadge = document.getElementById('mosaicProgressBadge');
+      if (!grid) return;
+
+      const place = getCurrentPlace();
+      const target = place.mosaicPattern;
+      let correctCount = 0;
+      const totalCells = 64;
+
+      let html = '';
+      for (let r = 0; r < 8; r++) {
+        for (let c = 0; c < 8; c++) {
+          const expected = target[r][c];
+          const filled = mosaicCells[r][c];
+          const isCorrect = filled === expected;
+          if (isCorrect) correctCount++;
+
+          const pigmentObj = MOSAIC_PIGMENTS.find(p => p.id === filled);
+          const bg = pigmentObj ? pigmentObj.color : '#dfd3ba';
+
+          html += `
+            <button onclick="paintMosaicCell(${r}, ${c})"
+              class="rounded-sm flex items-center justify-center font-mono-press text-[10px] font-bold transition-colors border ${
+                isCorrect ? 'border-transparent' : 'border-[#1c1917]/25'
+              }"
+              style="background-color: ${bg}; color: ${filled === 1 || filled === 2 ? '#f6f1e7' : '#1c1917'};">
+              ${isCorrect ? '' : expected}
+            </button>
+          `;
+        }
+      }
+      grid.innerHTML = html;
+
+      const pct = Math.round((correctCount / totalCells) * 100);
+      if (progBadge) progBadge.textContent = `${pct}%`;
+    }
+
+    function paintMosaicCell(r, c) {
+      mosaicCells[r][c] = activePigment;
+      renderMosaicGrid();
+    }
+
+    function shareMosaicWin() {
+      const place = getCurrentPlace();
+      const msg = lang === 'fr'
+        ? `🎨 Mosaïque archéologique reconstituée sur PLACE & ERA (${place.fr.title}) !\nExplorez l'atlas homeschool : https://placeandera.com`
+        : `🎨 Rebuilt the archaeological mosaic on PLACE & ERA (${place.en.title})!\nExplore the homeschool atlas: https://placeandera.com`;
+      copyTextToClipboard(msg, lang === 'fr' ? 'Message mosaïque copié !' : 'Mosaic message copied!');
+    }
+
+    /* ==========================================================================
+       11. FICHE D'ACTIVITÉ IMPRIMABLE 1 PAGE & RESSOURCES FAMILLE
+       ========================================================================== */
+    function renderWorksheetAndLibrary(place, svgMarkup) {
+      const data = place[lang];
+      const t = UI_STRINGS[lang];
+
+      // Aperçu dans l'onglet 4
+      const labelsList = document.getElementById('worksheetPreviewLabels');
+      const promptsList = document.getElementById('worksheetPreviewPrompts');
+      if (labelsList) {
+        labelsList.innerHTML = data.worksheet.labels.map(l => `<li>${l}</li>`).join('');
+      }
+      if (promptsList) {
+        promptsList.innerHTML = data.worksheet.prompts.map(p => `<li>${p}</li>`).join('');
+      }
+
+      // Bibliothèque curatée
+      const libContainer = document.getElementById('curatedResourcesList');
+      if (libContainer) {
+        libContainer.innerHTML = data.resources.map(res => `
+          <div class="bg-[#efe8d8]/75 border border-[#1c1917]/30 p-3.5 rounded flex flex-col justify-between gap-2">
+            <div>
+              <span class="font-mono-press text-[10px] uppercase font-bold text-[#8c6222]">${res.type}</span>
+              <h4 class="font-display font-bold text-sm text-[#1c1917] mt-0.5">${res.title}</h4>
+              <p class="font-body text-xs text-[#443c32] mt-1 leading-relaxed">${res.note}</p>
+            </div>
+            <div class="pt-1.5 border-t border-[#1c1917]/15 flex items-center justify-between font-mono-press text-[10px] text-[#736859]">
+              <span>PLACE &amp; ERA · ${place.code}</span>
+              <span class="font-bold text-[#7c241b]">${lang === 'fr' ? 'Réf. Atelier' : 'Studio Ref.'}</span>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Remplissage du gabarit @media print (1 page propre)
+      document.getElementById('printTitle').textContent = `${place.code} · ${data.title}`;
+      document.getElementById('printMeta').textContent = `${data.location} · ${data.era} · ${data.coordsText}`;
+      document.getElementById('printInquiryLabel').textContent = t.printInquiry;
+      document.getElementById('printQuestion').textContent = `« ${data.centralQuestion} »`;
+      document.getElementById('printDiagramHeader').textContent = t.printDiagramHeader;
+      document.getElementById('printSvgSlot').innerHTML = svgMarkup;
+      document.getElementById('printCalloutLines').innerHTML = data.worksheet.labels.map(l => `<div>${l}</div>`).join('');
+      document.getElementById('printGeoHeader').textContent = t.printGeoHeader;
+      document.getElementById('printGeoPrompt').innerHTML = `
+        <div><strong>•</strong> ${data.worksheet.geoPrompt}</div>
+        <div style="margin-top: 4px;">__________________________________________________________________________</div>
+      `;
+      document.getElementById('printDiscussionHeader').textContent = t.printDiscussionHeader;
+      document.getElementById('printPromptsSlot').innerHTML = data.worksheet.prompts.map((pr, idx) => `
+        <div style="margin-bottom: 6px;">
+          <strong>${idx + 1}.</strong> ${pr}<br/>
+          <span style="color:#666;">__________________________________________________________________________</span>
+        </div>
+      `).join('');
+    }
+
+    /* ==========================================================================
+       12. INITIALISATION AU CHARGEMENT
+       ========================================================================== */
+    window.addEventListener('DOMContentLoaded', () => {
+      drawGraticule();
+      setupMapPanEvents();
+      setLanguage('fr');
+      selectPlace('villa-deste', false);
+    });
+  </script>
+</body>
+</html>
