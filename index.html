@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <title>PLACE &amp; ERA · Atlas &amp; Gazette</title>
+  <title>PLACE & ERA · Atlas & Gazette</title>
 
   <!-- Balises PWA Mobile & Domaine Principal -->
   <meta name="theme-color" content="#16120e" />
@@ -244,25 +244,36 @@
   <div id="appShell" class="manuscript-folio max-w-7xl mx-auto sm:rounded-3xl overflow-hidden border border-[#9e7330]/40 pb-20">
 
     <!-- ======================================================================
-         ACTE I : EN-TÊTE DE MANUSCRIT ANCIEN & BARRE DE RECHERCHE CONCISE
+         ACTE I : EN-TÊTE VIDÉO DU LIVRE ANCIEN & BARRE DE RECHERCHE CONCISE
          ====================================================================== -->
-    <header class="hero-vellum-stage relative overflow-hidden">
-      <img id="heroAmbientBg" alt=""
-        class="absolute inset-0 w-full h-full object-cover opacity-[0.11] sepia pointer-events-none transition-opacity duration-700" />
+    <header class="hero-video-stage relative overflow-hidden text-[#f9f3e6]">
+      <!-- Vidéo du livre ancien à la bougie hébergée sur Cloudflare R2 -->
+      <video
+        id="heroBookVideo"
+        class="absolute inset-0 w-full h-full object-cover z-0"
+        autoplay
+        muted
+        playsinline>
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/hero-book.webm" type="video/webm" />
+      </video>
 
-      <div class="relative px-4 sm:px-9 pt-5 pb-7 sm:pb-9">
+      <!-- Voile sombre chaleureux pour garder le texte parfaitement lisible -->
+      <div class="hero-video-overlay absolute inset-0 z-10 pointer-events-none"></div>
+
+      <!-- Contenu du Header au-dessus de la vidéo -->
+      <div class="relative z-20 px-4 sm:px-9 pt-5 pb-7 sm:pb-9">
         <!-- Barre supérieure discrète -->
-        <nav class="flex items-center justify-between gap-4 pb-4 border-b border-[#261d17]/15">
+        <nav class="flex items-center justify-between gap-4 pb-4 border-b border-[#cfa458]/25">
           <div class="flex items-center gap-3">
             <!-- Sceau de cire carmin -->
-            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#8b2e24] text-[#f9f3e6] font-engraved font-bold text-xs shadow-md ring-2 ring-[#9e7330]/50">
-              P&amp;E
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#8b2e24] text-[#f9f3e6] font-engraved font-bold text-xs shadow-md ring-2 ring-[#cfa458]/60">
+              P&E
             </span>
             <div>
-              <span class="font-engraved font-bold tracking-[0.2em] text-xs sm:text-sm uppercase text-[#261d17] block">
-                PLACE &amp; ERA
+              <span class="font-engraved font-bold tracking-[0.2em] text-xs sm:text-sm uppercase text-[#f9f3e6] block">
+                PLACE & ERA
               </span>
-              <span id="uiHeaderSubtitle" class="hidden sm:block text-[11px] text-[#5c4e41] italic font-editorial">
+              <span id="uiHeaderSubtitle" class="hidden sm:block text-[11px] text-[#e6dac6]/85 italic font-editorial">
                 Un lieu · Une époque · Une trace
               </span>
             </div>
@@ -270,20 +281,20 @@
 
           <div class="flex items-center gap-2.5">
             <a href="#atlasExpeditionSection"
-              class="hidden md:inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#261d17]/80 hover:text-[#8b2e24] hover:bg-[#261d17]/5 transition-colors">
-              <span id="uiNavAtlasText">Globe &amp; Chroniques</span>
+              class="hidden md:inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#f9f3e6]/90 hover:text-[#cfa458] hover:bg-white/10 transition-colors">
+              <span id="uiNavAtlasText">Globe & Chroniques</span>
             </a>
             <a href="#directorySection"
-              class="hidden md:inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#261d17]/80 hover:text-[#8b2e24] hover:bg-[#261d17]/5 transition-colors">
+              class="hidden md:inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#f9f3e6]/90 hover:text-[#cfa458] hover:bg-white/10 transition-colors">
               <span id="uiNavDirectoryText">Toutes les Escales</span>
             </a>
 
             <!-- Bascule de langue FR / EN -->
-            <div class="inline-flex rounded-full bg-[#dfcca8] p-0.5 border border-[#261d17]/20" role="group" aria-label="Language switch">
+            <div class="inline-flex rounded-full bg-[#1c1612]/80 p-0.5 border border-[#cfa458]/35" role="group" aria-label="Language switch">
               <button id="langBtnFr" onclick="setLanguage('fr')"
-                class="px-3 py-1 rounded-full text-xs font-bold bg-[#261d17] text-[#f9f3e6] transition-all">FR</button>
+                class="px-3 py-1 rounded-full text-xs font-bold bg-[#cfa458] text-[#1c1612] transition-all">FR</button>
               <button id="langBtnEn" onclick="setLanguage('en')"
-                class="px-3 py-1 rounded-full text-xs font-bold text-[#261d17] hover:text-[#8b2e24] transition-all">EN</button>
+                class="px-3 py-1 rounded-full text-xs font-bold text-[#f9f3e6] hover:text-[#cfa458] transition-all">EN</button>
             </div>
           </div>
         </nav>
@@ -291,19 +302,19 @@
         <!-- Titre Gravé + Moteur de recherche court -->
         <div class="pt-6 sm:pt-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div class="lg:col-span-7 space-y-2.5">
-            <p id="uiKicker" class="text-[11px] uppercase tracking-[0.28em] text-[#8b2e24] font-bold">
+            <p id="uiKicker" class="text-[11px] uppercase tracking-[0.28em] text-[#e5c17b] font-bold drop-shadow">
               Atlas Ancien · Récits · Curiosité
             </p>
-            <h1 class="font-engraved text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-[#261d17] leading-[1.06]">
-              PLACE &amp; ERA
+            <h1 class="font-engraved text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight text-[#f9f3e6] leading-[1.06] drop-shadow-md">
+              PLACE & ERA
             </h1>
-            <p id="uiTagline" class="font-editorial italic text-xl sm:text-2xl text-[#4a3e33] leading-relaxed max-w-2xl">
+            <p id="uiTagline" class="font-editorial italic text-xl sm:text-2xl text-[#f4ebd9]/95 leading-relaxed max-w-2xl drop-shadow">
               Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.
             </p>
           </div>
 
-          <!-- Barre de recherche concise avec 3 amorces ultra-courtes (4-5 mots max) -->
-          <div class="lg:col-span-5 bg-[#f9f3e6]/90 border border-[#9e7330]/40 rounded-2xl p-4 sm:p-5 shadow-lg space-y-2.5">
+          <!-- Barre de recherche concise -->
+          <div class="lg:col-span-5 bg-[#f9f3e6]/95 backdrop-blur-xs border border-[#cfa458]/60 rounded-2xl p-4 sm:p-5 shadow-2xl space-y-2.5 text-[#261d17]">
             <label for="questionSearchInput" id="uiHeroSearchLabel"
               class="block text-[11px] uppercase tracking-[0.18em] text-[#8b2e24] font-bold">
               Posez une question ou cherchez un lieu
@@ -324,14 +335,14 @@
         </div>
 
         <!-- Collections issues de la Banque de sujets du studio -->
-        <div class="mt-6 pt-4 border-t border-[#261d17]/15 flex flex-wrap items-center justify-between gap-3">
+        <div class="mt-6 pt-4 border-t border-[#cfa458]/25 flex flex-wrap items-center justify-between gap-3">
           <div class="flex items-center gap-2 overflow-x-auto no-scrollbar">
-            <span id="uiCollectionsLabel" class="text-[11px] uppercase tracking-widest text-[#8b2e24] font-bold shrink-0">
+            <span id="uiCollectionsLabel" class="text-[11px] uppercase tracking-widest text-[#e5c17b] font-bold shrink-0">
               Collections :
             </span>
             <div id="collectionPillsBar" class="flex items-center gap-2"></div>
           </div>
-          <span id="uiFilteredCount" class="text-xs font-semibold text-[#5c4e41]">
+          <span id="uiFilteredCount" class="text-xs font-semibold text-[#e6dac6]">
             6 Escales
           </span>
         </div>
@@ -347,7 +358,7 @@
         <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#cfa458]/25 pb-3">
           <div class="flex items-center gap-2.5">
             <span class="px-2.5 py-1 bg-[#8b2e24] text-[#f9f3e6] text-[10px] font-bold uppercase tracking-wider rounded-full">Atelier Privé</span>
-            <span class="font-engraved font-bold text-base text-[#cfa458]">Pilote Studio &amp; Classement des Cœurs (♥)</span>
+            <span class="font-engraved font-bold text-base text-[#cfa458]">Pilote Studio & Classement des Cœurs (♥)</span>
           </div>
           <div class="flex items-center gap-2">
             <button onclick="exportStudioOrderJSON()"
@@ -376,7 +387,7 @@
             <input type="file" accept="image/*" onchange="handleLocalStudioImageUpload(event)"
               class="w-full text-xs text-[#f4ebd9] file:mr-3 file:py-1.5 file:px-3.5 file:rounded-full file:border-0 file:bg-[#cfa458] file:text-[#1c1612] file:font-semibold" />
             <p class="text-[11px] text-[#cbbca4]">
-              Met à jour la scène cinéma, le fond d'en-tête et le puzzle 3D.
+              Met à jour la scène cinéma et le puzzle 3D.
             </p>
           </div>
         </div>
@@ -495,7 +506,7 @@
           </button>
           <button id="tabBtnGames" onclick="switchDossierTab('games')" role="tab"
             class="px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold text-[#5c4e41] hover:text-[#261d17] hover:bg-[#eadcc3]/60 transition-all shrink-0">
-            <span id="uiTabGames">Puzzles 2D &amp; 3D</span>
+            <span id="uiTabGames">Puzzles 2D & 3D</span>
           </button>
           <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab"
             class="px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold text-[#5c4e41] hover:text-[#261d17] hover:bg-[#eadcc3]/60 transition-all shrink-0">
@@ -503,7 +514,7 @@
           </button>
           <button id="tabBtnSheet" onclick="switchDossierTab('sheet')" role="tab"
             class="px-4 py-2.5 rounded-t-xl text-xs sm:text-sm font-bold text-[#5c4e41] hover:text-[#261d17] hover:bg-[#eadcc3]/60 transition-all shrink-0">
-            <span id="uiTabSheet">Activités &amp; Fiche</span>
+            <span id="uiTabSheet">Activités & Fiche</span>
           </button>
         </div>
 
@@ -566,7 +577,7 @@
 
             <div class="bg-[#eadcc3]/65 border border-[#9e7330]/30 p-5 rounded-2xl space-y-2">
               <h3 id="uiAtmosphereTitle" class="font-engraved font-bold text-base text-[#8b2e24]">
-                Atmosphère &amp; trace vivante
+                Atmosphère & trace vivante
               </h3>
               <p id="storyAtmosphere" class="font-editorial text-lg sm:text-xl leading-relaxed text-[#2e241d]"></p>
             </div>
@@ -596,7 +607,7 @@
           <div class="pt-4 border-t border-[#261d17]/12 flex flex-wrap items-center justify-between gap-3">
             <button onclick="switchDossierTab('games')" id="uiGoGamesBtn"
               class="px-4 py-2.5 bg-[#eadcc3] hover:bg-[#dfcca8] text-[#261d17] rounded-full text-xs font-bold transition-colors">
-              🧩 Carte déchirée 2D &amp; Relief 3D →
+              🧩 Carte déchirée 2D & Relief 3D →
             </button>
             <button onclick="switchDossierTab('quiz')" id="uiStartQuizBtn"
               class="px-5 py-2.5 bg-[#8b2e24] hover:bg-[#261d17] text-[#f9f3e6] rounded-full text-xs font-bold shadow transition-colors">
@@ -612,10 +623,10 @@
           <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#261d17]/12">
             <div>
               <p id="uiGamesKicker" class="text-[11px] uppercase tracking-[0.18em] text-[#8b2e24] font-bold">
-                Fragments d'Archives &amp; Relief Spatial
+                Fragments d'Archives & Relief Spatial
               </p>
               <h3 id="uiGamesHeading" class="font-engraved text-xl sm:text-2xl font-bold text-[#261d17]">
-                Reconstitution 2D &amp; 3D
+                Reconstitution 2D & 3D
               </h3>
             </div>
 
@@ -794,13 +805,13 @@
             <div class="bg-[#f9f3e6] border border-[#261d17]/12 p-4 rounded-xl space-y-3 text-xs">
               <div>
                 <p id="uiBlankLabelsTitle" class="text-[11px] uppercase tracking-wider font-bold text-[#8b2e24] mb-1.5">
-                  1. Indices d'observation à compléter :
+1. Indices d'observation à compléter :
                 </p>
                 <ol id="worksheetPreviewLabels" class="list-decimal list-inside text-[#261d17] space-y-1.5"></ol>
               </div>
               <div class="pt-3 border-t border-[#261d17]/12">
                 <p id="uiDiscussionPreviewTitle" class="text-[11px] uppercase tracking-wider font-bold text-[#8b2e24] mb-1.5">
-                  2. Pistes de curiosité &amp; discussion :
+2. Pistes de curiosité & discussion :
                 </p>
                 <ul id="worksheetPreviewPrompts" class="list-disc list-inside text-[#261d17] space-y-1.5"></ul>
               </div>
@@ -811,7 +822,7 @@
             <div class="flex items-center justify-between pb-2 border-b border-[#261d17]/12">
               <div>
                 <span id="uiLibraryKicker" class="text-[11px] uppercase tracking-[0.18em] text-[#9e7330] font-bold">
-                  Sélection Éditoriale · Livres, Atlas &amp; Maquettes
+                  Sélection Éditoriale · Livres, Atlas & Maquettes
                 </span>
                 <h3 id="uiLibraryTitle" class="font-engraved text-lg sm:text-xl font-bold text-[#261d17]">
                   Pour prolonger le voyage
@@ -833,7 +844,7 @@
     <section id="directorySection" class="px-4 sm:px-9 mt-14 pt-10 border-t border-[#261d17]/15 space-y-7">
       <div class="max-w-2xl mx-auto text-center space-y-2">
         <p id="uiDirKicker" class="text-xs uppercase tracking-[0.24em] text-[#8b2e24] font-bold">
-          Répertoire des Chroniques &amp; Votes du Public
+          Répertoire des Chroniques & Votes du Public
         </p>
         <h2 id="uiDirTitle" class="font-engraved text-3xl sm:text-4xl font-extrabold text-[#261d17]">
           Choisissez votre Prochaine Escale
@@ -849,7 +860,7 @@
     <!-- PIED DE PAGE ÉDITORIAL (TRIPLE-CLIC SUR "1581" OUVRE L'ATELIER SECRET) -->
     <footer class="px-4 sm:px-9 mt-16 pt-6 border-t border-[#261d17]/15 text-center space-y-1.5">
       <p class="font-engraved font-bold text-base text-[#261d17]">
-        PLACE &amp; ERA · Atlas &amp; Chroniques
+        PLACE & ERA · Atlas & Chroniques
       </p>
       <p class="text-xs text-[#5c4e41]">
         Cahier I · <span id="secretYearTrigger" onclick="handleSecretYearTap()" class="cursor-default select-none">1581</span> · placeandera.com
@@ -889,7 +900,7 @@
     <div style="border-bottom: 2px solid #261d17; padding-bottom: 8px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: flex-end;">
       <div>
         <div style="font-size: 9pt; letter-spacing: 2px; text-transform: uppercase; color: #8b2e24; font-weight: bold;">
-          PLACE &amp; ERA · CARNET D'EXPLORATION
+          PLACE & ERA · CARNET D'EXPLORATION
         </div>
         <h1 id="printTitle" style="font-family: 'Cinzel', Georgia, serif; font-size: 19pt; font-weight: 800; margin: 2px 0;"></h1>
         <div id="printMeta" style="font-size: 9.5pt; color: #333;"></div>
@@ -926,7 +937,7 @@
 
     <div style="border: 1px solid #261d17; padding: 8px; font-size: 10pt;">
       <div style="font-size: 9pt; text-transform: uppercase; font-weight: bold; margin-bottom: 6px;">
-        Partie 3 · Curiosité &amp; discussion
+        Partie 3 · Curiosité & discussion
       </div>
       <div id="printPromptsSlot" style="line-height: 1.8;"></div>
     </div>
@@ -934,7 +945,7 @@
 
   <script>
     /* ==========================================================================
-       1. BASE DE DONNÉES : COLLECTIONS EXACTES DU SHEET, PHOTOS DRIVE & DOUBLE PUZZLE
+1. BASE DE DONNÉES : COLLECTIONS EXACTES DU SHEET, PHOTOS DRIVE & DOUBLE PUZZLE
        ========================================================================== */
     const PLACES = [
       {
@@ -947,7 +958,6 @@
         particleType: 'water',
         baseHearts: 64,
         keywords: 'eau fontaine pompe gravite tivoli italie renaissance orgue hydraulique pression tunnel aniene water fountain pump gravity organ',
-        // Puzzle 2D = Carte ancienne d'Italie (1579) ; Puzzle 3D = Chute & jets de Tivoli
         map2dDriveId: '1OStmoyfb-zRgNYf65K-UXylzP5XNY_0C',
         relief3dDriveId: '1QS380mk6TGnlp1hpu92IMHsolpuA4XGF',
         shots: [
@@ -1777,7 +1787,7 @@
     ];
 
     /* ==========================================================================
-       2. TRADUCTIONS DE L'INTERFACE (COLLECTIONS EXACTES DE LA BANQUE DE SUJETS)
+2. TRADUCTIONS DE L'INTERFACE (COLLECTIONS EXACTES DE LA BANQUE DE SUJETS)
        ========================================================================== */
     const UI_STRINGS = {
       fr: {
@@ -1911,7 +1921,7 @@
     };
 
     /* ==========================================================================
-       3. GÉNÉRATEURS DE PLANCHES ANCIENNES (CARTE 2D DÉCHIRÉE vs MONUMENT 3D)
+3. GÉNÉRATEURS DE PLANCHES ANCIENNES (CARTE 2D DÉCHIRÉE vs MONUMENT 3D)
        ========================================================================== */
     const generatedReliefCache = {};
     const generatedAntiqueMapCache = {};
@@ -1925,7 +1935,6 @@
       canvas.height = 625;
       const ctx = canvas.getContext('2d');
 
-      // Fond parchemin vieilli sépia
       const vellum = ctx.createRadialGradient(500, 312, 60, 500, 312, 580);
       vellum.addColorStop(0, '#f4e7cb');
       vellum.addColorStop(0.65, '#e2cfa8');
@@ -1933,7 +1942,6 @@
       ctx.fillStyle = vellum;
       ctx.fillRect(0, 0, 1000, 625);
 
-      // Lignes de rhumbs (loxodromes de navigation ancienne)
       ctx.strokeStyle = 'rgba(139, 46, 36, 0.16)';
       ctx.lineWidth = 1;
       for (let a = 0; a < 16; a++) {
@@ -1944,7 +1952,6 @@
         ctx.stroke();
       }
 
-      // Grille méridiens & parallèles gravée
       ctx.strokeStyle = 'rgba(38, 29, 23, 0.18)';
       for (let x = 80; x < 960; x += 90) {
         ctx.beginPath(); ctx.moveTo(x, 32); ctx.lineTo(x, 593); ctx.stroke();
@@ -1953,13 +1960,11 @@
         ctx.beginPath(); ctx.moveTo(32, y); ctx.lineTo(968, y); ctx.stroke();
       }
 
-      // Tracé géographique ancien selon le lieu
       ctx.fillStyle = '#d4bd92';
       ctx.strokeStyle = '#3b2c1e';
       ctx.lineWidth = 2.5;
 
       if (placeId === 'villa-deste') {
-        // Péninsule italienne & Latium (1579)
         ctx.beginPath();
         ctx.moveTo(180, 90);
         ctx.lineTo(440, 110);
@@ -1977,7 +1982,6 @@
         ctx.fill();
         ctx.stroke();
       } else if (placeId === 'skara-brae') {
-        // Archipel des Orcades & Écosse du Nord
         ctx.beginPath();
         ctx.moveTo(260, 560); ctx.lineTo(330, 380); ctx.lineTo(540, 360); ctx.lineTo(490, 560); ctx.closePath();
         ctx.fill(); ctx.stroke();
@@ -1988,7 +1992,6 @@
         ctx.ellipse(535, 145, 42, 26, 0.2, 0, Math.PI * 2);
         ctx.fill(); ctx.stroke();
       } else {
-        // Relief cartographique général du bassin
         ctx.beginPath();
         ctx.moveTo(140, 140);
         ctx.quadraticCurveTo(480, 80, 840, 170);
@@ -1999,7 +2002,6 @@
         ctx.stroke();
       }
 
-      // Rose des vents enluminée
       const rx = 220, ry = 440;
       ctx.strokeStyle = '#8b2e24';
       ctx.lineWidth = 1.6;
@@ -2010,7 +2012,6 @@
       ctx.moveTo(rx, ry - 52); ctx.lineTo(rx + 10, ry); ctx.lineTo(rx, ry + 52); ctx.lineTo(rx - 10, ry);
       ctx.closePath(); ctx.fill();
 
-      // Cartouche titré ancien
       const place = PLACES.find(p => p.id === placeId) || PLACES[0];
       ctx.fillStyle = '#f8eed9';
       ctx.strokeStyle = '#261d17';
@@ -2026,7 +2027,6 @@
       ctx.font = 'bold 20px Georgia, serif';
       ctx.fillText(place.fr.title.toUpperCase(), 615, 124);
 
-      // Cadre double gravé
       ctx.strokeStyle = '#261d17';
       ctx.lineWidth = 4;
       ctx.strokeRect(24, 24, 952, 577);
@@ -2245,7 +2245,7 @@
     }
 
     /* ==========================================================================
-       4. ÉTAT GLOBAL DE L'APPLICATION
+4. ÉTAT GLOBAL DE L'APPLICATION
        ========================================================================== */
     let lang = 'fr';
     let selectedPlaceId = 'villa-deste';
@@ -2262,7 +2262,6 @@
     let isCreatorUnlocked = false;
     let secretYearClicks = 0;
 
-    // État Globe Ancien 3D & Feuillet Régional 2D
     let isRegional2D = false;
     let worldCountriesGeo = null;
     let globeRotation = [-12.8, -32, 0];
@@ -2274,7 +2273,6 @@
 
     let quizAnswers = {};
 
-    // État Casse-tête 2D (Carte ancienne déchirée) & 3D (Monument en relief)
     let puzzleGridSize = 3;
     let puzzleIs3D = false;
     let puzzleOrder = [];
@@ -2310,7 +2308,7 @@
     }
 
     /* ==========================================================================
-       5. ACCÈS SECRET À L'ATELIER CRÉATEUR (?atelier=1 / Ctrl+Shift+A / 3x 1581)
+5. ACCÈS SECRET À L'ATELIER CRÉATEUR (?atelier=1 / Ctrl+Shift+A / 3x 1581)
        ========================================================================== */
     function checkSecretAtelierTriggers() {
       const params = new URLSearchParams(window.location.search);
@@ -2413,7 +2411,7 @@
     }
 
     /* ==========================================================================
-       6. VOTES PUBLICS PAR CŒURS (♥)
+6. VOTES PUBLICS PAR CŒURS (♥)
        ========================================================================== */
     function initHeartVotes() {
       try {
@@ -2474,7 +2472,7 @@
     }
 
     /* ==========================================================================
-       7. GLOBE TERRESTRE ANCIEN (MERCATOR / ORTELIUS) -> CARTE DÉCHIRÉE 2D
+7. GLOBE TERRESTRE ANCIEN (MERCATOR / ORTELIUS) -> CARTE DÉCHIRÉE 2D
        ========================================================================== */
     async function loadWorldAtlasData() {
       try {
@@ -2499,7 +2497,6 @@
 
       const defs = svg.append('defs');
 
-      // Patine parchemin sépia de sphère ancienne XVIe siècle
       const sphereGrad = defs.append('radialGradient')
         .attr('id', 'antiqueSphereVellum')
         .attr('cx', '38%').attr('cy', '32%').attr('r', '68%');
@@ -2507,7 +2504,6 @@
       sphereGrad.append('stop').attr('offset', '60%').attr('stop-color', '#dec99f');
       sphereGrad.append('stop').attr('offset', '100%').attr('stop-color', '#b3986b');
 
-      // Ombre portée du globe sur la feuille d'archive
       const dropShadow = defs.append('filter')
         .attr('id', 'globeShadow')
         .attr('x', '-15%').attr('y', '-15%').attr('width', '130%').attr('height', '130%');
@@ -2532,7 +2528,6 @@
       const pathGenerator = d3.geoPath().projection(projection);
       const graticule = d3.geoGraticule().step(isRegional2D ? [10, 10] : [20, 20]);
 
-      // Loxodromes (lignes de navigation ancienne en arrière-plan)
       const rhumbG = svg.append('g').attr('stroke', '#8b2e24').attr('stroke-opacity', 0.14).attr('stroke-width', 0.7);
       for (let i = 0; i < 16; i++) {
         const a = (i * Math.PI) / 8;
@@ -2543,7 +2538,6 @@
 
       if (!isRegional2D) {
         const r = globeBaseScale * globeZoomFactor;
-        // Cercle méridien extérieur en laiton gravé
         svg.append('circle')
           .attr('cx', width / 2).attr('cy', height / 2)
           .attr('r', r + 7)
@@ -2552,7 +2546,6 @@
           .attr('stroke-width', 2)
           .attr('stroke-dasharray', '4,2');
 
-        // Sphère parcheminée 3D
         svg.append('path')
           .datum({ type: 'Sphere' })
           .attr('d', pathGenerator)
@@ -2566,7 +2559,6 @@
           .attr('fill', '#e5d5b3');
       }
 
-      // Méridiens & Parallèles gravés à l'encre brune
       svg.append('path')
         .datum(graticule())
         .attr('d', pathGenerator)
@@ -2575,7 +2567,6 @@
         .attr('stroke-opacity', isRegional2D ? 0.24 : 0.2)
         .attr('stroke-width', 0.65);
 
-      // Ligne équinoxiale (Équateur) double
       svg.append('path')
         .datum({
           type: 'LineString',
@@ -2588,7 +2579,6 @@
         .attr('stroke-width', 1.1)
         .attr('stroke-dasharray', '5,3');
 
-      // Continents teintés à la main (ocre chaud + contour double)
       if (worldCountriesGeo) {
         svg.append('g')
           .selectAll('path')
@@ -2601,7 +2591,6 @@
           .attr('stroke-linejoin', 'round');
       }
 
-      // Rose des vents ancienne dans le coin inférieur gauche
       const rose = svg.append('g').attr('transform', 'translate(64, 344)');
       rose.append('circle').attr('r', 26).attr('fill', '#f4e7cb').attr('fill-opacity', 0.78).attr('stroke', '#261d17').attr('stroke-width', 1);
       rose.append('circle').attr('r', 21).attr('fill', 'none').attr('stroke', '#8b2e24').attr('stroke-width', 0.7);
@@ -2609,7 +2598,6 @@
       rose.append('polygon').attr('points', '-29,0 0,-5 29,0 0,5').attr('fill', '#261d17');
       rose.append('text').attr('y', -32).attr('text-anchor', 'middle').attr('font-family', 'Cinzel, serif').attr('font-size', '8.5').attr('font-weight', 'bold').attr('fill', '#261d17').text('N');
 
-      // Mentions calligraphiques anciennes
       svg.append('text')
         .attr('x', 540).attr('y', 44)
         .attr('text-anchor', 'end')
@@ -2619,7 +2607,6 @@
         .attr('fill', '#4a3a28')
         .text(isRegional2D ? 'Charta Regionalis · Anno MDLXXIX' : 'Orbis Terrarum · Mare Oceanum');
 
-      // Sceaux carmins des escales
       const pinsLayer = svg.append('g');
       visiblePlaces.forEach(p => {
         if (!isRegional2D) {
@@ -2800,7 +2787,7 @@
     }
 
     /* ==========================================================================
-       8. SCÈNE CINÉMA, AMBIANCE ANIMÉE & GALERIE GOOGLE DRIVE
+8. SCÈNE CINÉMA, AMBIANCE ANIMÉE & GALERIE GOOGLE DRIVE
        ========================================================================== */
     let atmosphereParticles = [];
     let atmosphereAnimId = null;
@@ -2912,7 +2899,6 @@
 
     function renderStoryMedia(place) {
       const mainImg = document.getElementById('storyMainPhoto');
-      const heroBg = document.getElementById('heroAmbientBg');
       const thumbStrip = document.getElementById('storyThumbnailsStrip');
       const shotBadge = document.getElementById('storyShotBadge');
       const slideBtn = document.getElementById('slideshowBtn');
@@ -2921,7 +2907,6 @@
       if (customPlaceImages[place.id]) {
         mainImg.onerror = null;
         mainImg.src = customPlaceImages[place.id];
-        if (heroBg) heroBg.src = customPlaceImages[place.id];
         if (shotBadge) shotBadge.textContent = 'Visuel Studio HD';
         if (thumbStrip) thumbStrip.classList.add('hidden');
         if (slideBtn) slideBtn.classList.add('hidden');
@@ -2932,7 +2917,6 @@
       if (shots.length === 0) {
         mainImg.onerror = null;
         mainImg.src = fallbackUrl;
-        if (heroBg) heroBg.src = fallbackUrl;
         if (shotBadge) shotBadge.textContent = `${place.code} · Illustration d'archive`;
         if (thumbStrip) thumbStrip.classList.add('hidden');
         if (slideBtn) slideBtn.classList.add('hidden');
@@ -2942,7 +2926,6 @@
       const safeIdx = Math.min(activeShotIndex, shots.length - 1);
       const currentShot = shots[safeIdx];
       setImgWithDriveFallback(mainImg, currentShot, fallbackUrl);
-      if (heroBg) setImgWithDriveFallback(heroBg, currentShot, fallbackUrl);
 
       if (shotBadge) {
         shotBadge.textContent = `${currentShot.code} · ${lang === 'fr' ? currentShot.labelFr : currentShot.labelEn}`;
@@ -2979,7 +2962,7 @@
     }
 
     /* ==========================================================================
-       9. SÉLECTION D'UNE ESCALE & RENDU DU DOSSIER
+9. SÉLECTION D'UNE ESCALE & RENDU DU DOSSIER
        ========================================================================== */
     function selectPlace(placeId, triggerFlyTo = true) {
       if (slideshowTimer) {
@@ -3053,7 +3036,7 @@
     }
 
     /* ==========================================================================
-       10. PUZZLES : 2D = CARTE ANCIENNE DÉCHIRÉE | 3D = MONUMENT / CHUTE EN RELIEF
+10. PUZZLES : 2D = CARTE ANCIENNE DÉCHIRÉE | 3D = MONUMENT / CHUTE EN RELIEF
        ========================================================================== */
     function updatePuzzleSubjectCaptions() {
       const place = getCurrentPlace();
@@ -3077,7 +3060,6 @@
 
       const hintImg = document.getElementById('puzzleHintImg');
 
-      // Si l'utilisateur a chargé sa propre photo dans le jeu, on l'utilise
       if (customPuzzlePhotoUrl) {
         activePuzzleImageSrc = customPuzzlePhotoUrl;
         if (hintImg) hintImg.src = activePuzzleImageSrc;
@@ -3085,7 +3067,6 @@
         return;
       }
 
-      // Choix distinct selon 2D (carte ancienne) vs 3D (cascade / monument)
       const targetDriveId = puzzleIs3D
         ? (customPlaceImages[place.id] ? null : place.relief3dDriveId)
         : place.map2dDriveId;
@@ -3178,7 +3159,6 @@
           : 'px-3.5 py-1.5 rounded-full text-xs font-bold text-[#5c4e41] hover:text-[#261d17] transition-all';
       }
 
-      // Recharge automatiquement la carte ancienne en 2D ou la chute/monument en 3D
       preparePuzzleImageAndStart();
     }
 
@@ -3303,7 +3283,7 @@
     }
 
     /* ==========================================================================
-       11. QUIZ, FICHE IMPRIMABLE & RÉPERTOIRE
+11. QUIZ, FICHE IMPRIMABLE & RÉPERTOIRE
        ========================================================================== */
     function renderQuizPanel(place) {
       const data = place[lang];
@@ -3404,7 +3384,7 @@
               <p class="text-xs text-[#5c4e41] mt-1 leading-relaxed">${res.note}</p>
             </div>
             <div class="pt-2 border-t border-[#261d17]/10 flex items-center justify-between text-[11px] text-[#786858]">
-              <span>PLACE &amp; ERA · ${place.code}</span>
+              <span>PLACE & ERA · ${place.code}</span>
               <span class="font-bold text-[#8b2e24]">${lang === 'fr' ? 'Suggestion' : 'Curated'}</span>
             </div>
           </div>
@@ -3529,8 +3509,8 @@
           <button onclick="filterByTheme('${k}')"
             class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
               active
-                ? 'bg-[#261d17] text-[#f9f3e6] shadow-xs'
-                : 'bg-[#f9f3e6]/85 text-[#261d17] border border-[#261d17]/20 hover:border-[#8b2e24]'
+                ? 'bg-[#cfa458] text-[#1c1612] shadow-xs'
+                : 'bg-[#1c1612]/75 text-[#f9f3e6] border border-[#cfa458]/35 hover:border-[#cfa458]'
             }">
             ${themes[k]}
           </button>
@@ -3548,7 +3528,6 @@
     function renderHeroQuickPrompts() {
       const bar = document.getElementById('heroQuickPrompts');
       if (!bar) return;
-      // 3 exemples ultra-courts (3 à 4 mots max)
       const promptIds = ['villa-deste', 'rani-ki-vav', 'skara-brae'];
       bar.innerHTML = promptIds.map(pid => {
         const p = PLACES.find(x => x.id === pid);
@@ -3605,11 +3584,11 @@
       const btnFr = document.getElementById('langBtnFr');
       const btnEn = document.getElementById('langBtnEn');
       btnFr.className = lang === 'fr'
-        ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#261d17] text-[#f9f3e6] transition-all'
-        : 'px-3 py-1 rounded-full text-xs font-bold text-[#261d17] hover:text-[#8b2e24] transition-all';
+        ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#cfa458] text-[#1c1612] transition-all'
+        : 'px-3 py-1 rounded-full text-xs font-bold text-[#f9f3e6] hover:text-[#cfa458] transition-all';
       btnEn.className = lang === 'en'
-        ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#261d17] text-[#f9f3e6] transition-all'
-        : 'px-3 py-1 rounded-full text-xs font-bold text-[#261d17] hover:text-[#8b2e24] transition-all';
+        ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#cfa458] text-[#1c1612] transition-all'
+        : 'px-3 py-1 rounded-full text-xs font-bold text-[#f9f3e6] hover:text-[#cfa458] transition-all';
 
       const t = UI_STRINGS[lang];
       document.getElementById('uiHeaderSubtitle').textContent = t.headerSubtitle;
@@ -3673,7 +3652,7 @@
     }
 
     /* ==========================================================================
-       12. INITIALISATION AU CHARGEMENT (OUVERTURE DIRECTE SANS POPUP)
+12. INITIALISATION AU CHARGEMENT (OUVERTURE DIRECTE SANS POPUP)
        ========================================================================== */
     window.addEventListener('DOMContentLoaded', () => {
       initHeartVotes();
