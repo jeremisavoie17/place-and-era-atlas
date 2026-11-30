@@ -712,4 +712,917 @@ function setupAtlasGestures() {
   const viewport = document.getElementById('atlasViewport');
   if (!viewport) return;
 
-  viewport.addEventListener('pointerdown', (e)
+  viewport.addEventListener('pointerdown', (e) => {
+    globeAutoSpin = false;
+    isPointerDownOnAtlas = true;
+    pointerLastPos = [e.clientX, e.clientY];
+  });
+
+  window.addEventListener('pointermove', (e) => {
+    if (!isPointerDownOnAtlas) return;
+    const dx = e.clientX - pointerLastPos[0];
+    const dy = e.clientY - pointerLastPos[1];
+    pointerLastPos = [e.clientX, e.clientY];
+
+    if (!isRegional2D) {
+      const sens = 0.35 / globeZoomFactor;
+      globeRotation[0] = (globeRotation[0] + dx * sens) % 360;
+      globeRotation[1] = Math.max(-75, Math.min(75, globeRotation[1] - dy * sens));
+      renderAtlasMap();
+    }
+  });
+
+  window.addEventListener('pointerup', () => {
+    isPointerDownOnAtlas = false;
+  });
+
+  viewport.addEventListener('wheel', (e) => {
+    e.preventDefault();
+    globeAutoSpin = false;
+    if (e.deltaY < 0) {
+      adjustAtlasZoom(1.16);
+    } else {
+      if (isRegional2D && globeZoomFactor <= 0.85) {
+        switchToGlobeMode();
+      } else {
+        adjustAtlasZoom(0.86);
+      }
+    }
+  }, { passive: false });
+
+  setInterval(() => {
+    if (globeAutoSpin && !isRegional2D && !isPointerDownOnAtlas) {
+      globeRotation[0] = (globeRotation[0] + 0.15) % 360;
+      renderAtlasMap();
+    }
+  }, 45);
+}
+
+/* ==========================================================================
+   6. SCÈNE VISUELLE NETTE (SANS PARTICULES) & GALERIE GOOGLE DRIVE
+   ========================================================================== */
+function toggleCinemaMotion() {
+  cinemaMotionEnabled = !cinemaMotionEnabled;
+  const img = document.getElementById('storyMainPhoto');
+  const btn = document.getElementById('cinemaMotionBtn');
+  if (img) img.classList.toggle('ken-burns-motion', cinemaMotionEnabled);
+  if (btn) {
+    btn.textContent = cinemaMotionEnabled
+      ? (lang === 'fr' ? '🎬 Mouvement doux' : '🎬 Gentle Motion')
+      : (lang === 'fr' ? '⏸️ Image fixe' : '⏸️ Still Frame');
+  }
+}
+
+function toggleSlideshowAuto() {
+  const btn = document.getElementById('slideshowBtn');
+  const place = getCurrentPlace();
+  if (!place.shots || place.shots.length <= 1) return;
+
+  if (slideshowTimer) {
+    clearInterval(slideshowTimer);
+    slideshowTimer = null;
+    if (btn) btn.textContent = lang === 'fr' ? '▶ Séquence' : '▶ Sequence';
+  } else {
+    slideshowTimer = setInterval(() => {
+      activeShotIndex = (activeShotIndex + 1) % place.shots.length;
+      renderStoryMedia(place);
+    }, 4200);
+    if (btn) btn.textContent = lang === 'fr' ? '⏹ Stop' : '⏹ Stop';
+  }
+}
+
+function setImgWithDriveFallback(imgEl, shotObj, fallbackDataUrl) {
+  if (!shotObj) {
+    imgEl.src = fallbackDataUrl;
+    return;
+  }
+  imgEl.dataset.fallbackStage = '0';
+  imgEl.onerror = function () {
+    if (this.dataset.fallbackStage === '0') {
+      this.dataset.fallbackStage = '1';
+      this.src = getDriveThumbUrl(shotObj.driveId, 1400);
+    } else {
+      this.onerror = null;
+      this.src = fallbackDataUrl;
+    }
+  };
+  imgEl.src = getDriveDirectUrl(shotObj.driveId, 1400);
+}
+
+function renderStoryMedia(place) {
+  const mainImg = document.getElementById('storyMainPhoto');
+  const thumbStrip = document.getElementById('storyThumbnailsStrip');
+  const shotBadge = document.getElementById('storyShotBadge');
+  const slideBtn = document.getElementById('slideshowBtn');
+  const fallbackUrl = getArtisticSceneDataUrl(place.id);
+
+  if (customPlaceImages[place.id]) {
+    mainImg.onerror = null;
+    mainImg.src = customPlaceImages[place.id];
+    if (shotBadge) shotBadge.textContent = 'Visuel Studio HD';
+    if (thumbStrip) thumbStrip.classList.add('hidden');
+    if (slideBtn) slideBtn.classList.add('hidden');
+    return;
+  }
+
+  const shots = place.shots || [];
+  if (shots.length === 0) {
+    mainImg.onerror = null;
+    mainImg.src = fallbackUrl;
+    if (shotBadge) shotBadge.textContent = `${place.code} · Reconstitution d'archive`;
+    if (thumbStrip) thumbStrip.classList.add('hidden');
+    if (slideBtn) slideBtn.classList.add('hidden');
+    return;
+  }
+
+  const safeIdx = Math.min(activeShotIndex, shots.length - 1);
+  const currentShot = shots[safeIdx];
+  setImgWithDriveFallback(mainImg, currentShot, fallbackUrl);
+
+  if (shotBadge) {
+    shotBadge.textContent = `${currentShot.code} · ${lang === 'fr' ? currentShot.labelFr : currentShot.labelEn}`;
+  }
+
+  if (shots.length > 1 && thumbStrip) {
+    thumbStrip.classList.remove('hidden');
+    if (slideBtn) slideBtn.classList.remove('hidden');
+    thumbStrip.innerHTML = shots.map((s, idx) => {
+      const active = idx === safeIdx;
+      return `
+        <button onclick="selectStoryShot(${idx})"
+          class="shrink-0 w-32 rounded-xl overflow-hidden border-2 transition-all text-left bg-[#16110d] ${
+            active ? 'border-[#cfa458] scale-[1.02] shadow-md' : 'border-transparent opacity-75 hover:opacity-100'
+          }">
+          <img src="${getDriveThumbUrl(s.driveId, 360)}" alt="${s.code}"
+            onerror="this.src='${fallbackUrl}'"
+            class="w-full h-16 object-cover block" />
+          <span class="block px-2 py-1 text-[10px] truncate text-[#f9f3e6] font-medium">
+            ${s.code}
+          </span>
+        </button>
+      `;
+    }).join('');
+  } else {
+    if (thumbStrip) thumbStrip.classList.add('hidden');
+    if (slideBtn) slideBtn.classList.add('hidden');
+  }
+}
+
+function selectStoryShot(idx) {
+  activeShotIndex = idx;
+  renderStoryMedia(getCurrentPlace());
+}
+
+/* ==========================================================================
+   7. SÉLECTION D'UNE ESCALE & RENDU DU MANUSCRIT
+   ========================================================================== */
+function selectPlace(placeId, triggerFlyTo = true) {
+  if (slideshowTimer) {
+    clearInterval(slideshowTimer);
+    slideshowTimer = null;
+  }
+  selectedPlaceId = placeId;
+  activeShotIndex = 0;
+  customPuzzlePhotoUrl = null;
+  const place = getCurrentPlace();
+
+  if (triggerFlyTo) {
+    flyGlobeToPlace(place, true);
+  } else {
+    renderAtlasMap();
+  }
+
+  renderQuickPlaceCards();
+  renderEditorialDirectory();
+  renderActivePlaceDossier();
+}
+
+function selectPlaceAndOpenManuscript(placeId) {
+  selectPlace(placeId, true);
+  switchDossierTab('story');
+  const target = document.getElementById('manuscriptSection');
+  if (target) target.scrollIntoView({ behavior: 'smooth' });
+}
+
+function switchDossierTab(tab) {
+  activeDossierTab = tab;
+  ['story', 'games', 'quiz', 'sheet'].forEach(t => {
+    const panel = document.getElementById('panel' + t.charAt(0).toUpperCase() + t.slice(1));
+    const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
+    if (!panel || !btn) return;
+    if (t === tab) {
+      panel.classList.remove('hidden');
+      btn.className = 'px-5 py-3 rounded-t-xl text-xs sm:text-sm font-bold bg-[#241b15] text-[#fbf7ef] transition-all shrink-0';
+    } else {
+      panel.classList.add('hidden');
+      btn.className = 'px-5 py-3 rounded-t-xl text-xs sm:text-sm font-bold text-[#5c4e41] hover:text-[#241b15] hover:bg-[#eadec8]/70 transition-all shrink-0';
+    }
+  });
+}
+
+function renderActivePlaceDossier() {
+  const place = getCurrentPlace();
+  const data = place[lang];
+
+  const mapBadge = document.getElementById('mapActiveBadge');
+  if (mapBadge) mapBadge.textContent = `📍 ${data.title} · ${data.coordsText}`;
+
+  const interludeTitle = document.getElementById('interludeActiveTitle');
+  if (interludeTitle) {
+    interludeTitle.textContent = lang === 'fr'
+      ? `Manuscrit ouvert : ${place.code} · ${data.title} (${data.eraBadge})`
+      : `Open Manuscript: ${place.code} · ${data.title} (${data.eraBadge})`;
+  }
+
+  document.getElementById('dossierCode').textContent = place.code;
+  document.getElementById('dossierEraBadge').textContent = data.eraBadge;
+  document.getElementById('dossierCollection').textContent = data.collection;
+  document.getElementById('dossierUnesco').textContent = place.unesco;
+  document.getElementById('dossierTitle').textContent = data.title;
+  document.getElementById('dossierLocation').textContent = data.location;
+  document.getElementById('dossierEra').textContent = data.era;
+  document.getElementById('dossierCoords').textContent = data.coordsText;
+
+  updateDossierHeartUI();
+
+  document.getElementById('storyQuestion').textContent = data.centralQuestion;
+  document.getElementById('storyPlateTitle').textContent = data.plateTitle;
+  document.getElementById('storyPlateSource').textContent = data.plateSource;
+  document.getElementById('storyNarrative').textContent = data.narrative;
+  document.getElementById('storyAtmosphere').textContent = data.atmosphere;
+  document.getElementById('storyQuoteText').textContent = `« ${data.quote.text} »`;
+  document.getElementById('storyQuoteAuthor').textContent = data.quote.author;
+  document.getElementById('storyQuoteSource').textContent = data.quote.source;
+  document.getElementById('storyQuoteYear').textContent = data.quote.year;
+  document.getElementById('storyContext').textContent = data.context;
+
+  renderStoryMedia(place);
+  renderQuizPanel(place);
+  preparePuzzleImageAndStart();
+  renderWorksheetAndLibrary(place);
+}
+
+/* ==========================================================================
+   8. PUZZLES 2D & 3D
+   ========================================================================== */
+function updatePuzzleSubjectCaptions() {
+  const place = getCurrentPlace();
+  const data = place[lang];
+  const cap = document.getElementById('puzzleSubjectCaption');
+  const badge = document.getElementById('puzzleSubjectBadge');
+  if (!cap || !badge) return;
+
+  if (puzzleIs3D) {
+    cap.textContent = data.puzzle3dCaption;
+    badge.textContent = lang === 'fr' ? 'Sculpture 3D' : '3D Relief';
+  } else {
+    cap.textContent = data.puzzle2dCaption;
+    badge.textContent = lang === 'fr' ? 'Carte d’Origine' : 'Original Map';
+  }
+}
+
+function preparePuzzleImageAndStart() {
+  const place = getCurrentPlace();
+  updatePuzzleSubjectCaptions();
+  const hintImg = document.getElementById('puzzleHintImg');
+
+  if (customPuzzlePhotoUrl) {
+    activePuzzleImageSrc = customPuzzlePhotoUrl;
+    if (hintImg) hintImg.src = activePuzzleImageSrc;
+    shuffleAndStartPuzzle();
+    return;
+  }
+
+  const targetDriveId = puzzleIs3D
+    ? (customPlaceImages[place.id] ? null : place.relief3dDriveId)
+    : place.map2dDriveId;
+
+  const fallbackUrl = puzzleIs3D
+    ? (customPlaceImages[place.id] || getArtisticSceneDataUrl(place.id))
+    : getAntiqueMapPlateDataUrl(place.id);
+
+  if (targetDriveId) {
+    const testImg = new Image();
+    testImg.crossOrigin = 'anonymous';
+    testImg.onload = () => {
+      try {
+        const c = document.createElement('canvas');
+        c.width = 960;
+        c.height = 600;
+        c.getContext('2d').drawImage(testImg, 0, 0, 960, 600);
+        activePuzzleImageSrc = c.toDataURL('image/jpeg', 0.92);
+      } catch (err) {
+        activePuzzleImageSrc = fallbackUrl;
+      }
+      if (hintImg) hintImg.src = activePuzzleImageSrc;
+      shuffleAndStartPuzzle();
+    };
+    testImg.onerror = () => {
+      activePuzzleImageSrc = fallbackUrl;
+      if (hintImg) hintImg.src = activePuzzleImageSrc;
+      shuffleAndStartPuzzle();
+    };
+    testImg.src = getDriveDirectUrl(targetDriveId, 1000);
+  } else {
+    activePuzzleImageSrc = fallbackUrl;
+    if (hintImg) hintImg.src = activePuzzleImageSrc;
+    shuffleAndStartPuzzle();
+  }
+}
+
+function loadCustomPuzzlePhoto(event) {
+  const file = event.target.files && event.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = (e) => {
+    customPuzzlePhotoUrl = e.target.result;
+    activePuzzleImageSrc = customPuzzlePhotoUrl;
+    const hintImg = document.getElementById('puzzleHintImg');
+    if (hintImg) hintImg.src = activePuzzleImageSrc;
+    shuffleAndStartPuzzle();
+    showToast(lang === 'fr' ? 'Votre photo a été découpée en fragments !' : 'Your photo has been cut into fragments!');
+  };
+  reader.readAsDataURL(file);
+}
+
+function setPuzzleDifficulty(n) {
+  puzzleGridSize = n;
+  [3, 4, 5].forEach(sz => {
+    const btn = document.getElementById('diffBtn' + sz);
+    if (!btn) return;
+    btn.className = sz === n
+      ? 'px-3 py-1.5 rounded-full text-xs font-bold bg-[#241b15] text-[#fbf7ef] transition-all'
+      : 'px-3 py-1.5 rounded-full text-xs font-bold bg-[#fbf7ef] text-[#241b15] border border-[#241b15]/15 transition-all';
+  });
+  shuffleAndStartPuzzle();
+}
+
+function setPuzzle3DMode(enable3D) {
+  puzzleIs3D = enable3D;
+  const board = document.getElementById('puzzleBoard');
+  const tiltBox = document.getElementById('puzzle3dTiltControls');
+  const b2 = document.getElementById('mode2dBtn');
+  const b3 = document.getElementById('mode3dBtn');
+
+  if (board) {
+    board.classList.toggle('puzzle-surface-3d', puzzleIs3D);
+    board.classList.toggle('puzzle-surface-2d', !puzzleIs3D);
+    board.classList.toggle('torn-parchment-edge', !puzzleIs3D);
+    if (puzzleIs3D) {
+      update3DTiltAngle();
+    } else {
+      board.style.transform = '';
+    }
+  }
+  if (tiltBox) tiltBox.classList.toggle('hidden', !puzzleIs3D);
+
+  if (b2 && b3) {
+    b2.className = !puzzleIs3D
+      ? 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#241b15] text-[#fbf7ef] transition-all'
+      : 'px-3.5 py-1.5 rounded-full text-xs font-bold text-[#5c4e41] hover:text-[#241b15] transition-all';
+    b3.className = puzzleIs3D
+      ? 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#241b15] text-[#fbf7ef] transition-all'
+      : 'px-3.5 py-1.5 rounded-full text-xs font-bold text-[#5c4e41] hover:text-[#241b15] transition-all';
+  }
+  preparePuzzleImageAndStart();
+}
+
+function update3DTiltAngle() {
+  if (!puzzleIs3D) return;
+  const board = document.getElementById('puzzleBoard');
+  const rx = document.getElementById('tiltSliderX').value;
+  const rz = document.getElementById('tiltSliderZ').value;
+  if (board) {
+    board.style.transform = `rotateX(${rx}deg) rotateZ(${rz}deg) scale(0.92)`;
+  }
+}
+
+function togglePuzzleHint() {
+  const box = document.getElementById('puzzleHintBox');
+  if (box) box.classList.toggle('hidden');
+}
+
+function shuffleAndStartPuzzle() {
+  const total = puzzleGridSize * puzzleGridSize;
+  puzzleOrder = Array.from({ length: total }, (_, i) => i);
+  for (let i = total - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [puzzleOrder[i], puzzleOrder[j]] = [puzzleOrder[j], puzzleOrder[i]];
+  }
+  if (puzzleOrder.every((val, idx) => val === idx)) {
+    [puzzleOrder[0], puzzleOrder[1]] = [puzzleOrder[1], puzzleOrder[0]];
+  }
+
+  selectedTileIdx = null;
+  puzzleMoves = 0;
+  puzzleSeconds = 0;
+  document.getElementById('puzzleWinBanner').classList.add('hidden');
+
+  clearInterval(puzzleTimerInterval);
+  puzzleTimerInterval = setInterval(() => {
+    puzzleSeconds++;
+    const mins = String(Math.floor(puzzleSeconds / 60)).padStart(2, '0');
+    const secs = String(puzzleSeconds % 60).padStart(2, '0');
+    const badge = document.getElementById('puzzleTimerBadge');
+    if (badge) badge.textContent = `⏱️ ${mins}:${secs}`;
+  }, 1000);
+
+  renderPuzzleBoard();
+}
+
+function renderPuzzleBoard() {
+  const board = document.getElementById('puzzleBoard');
+  const movesBadge = document.getElementById('puzzleMovesBadge');
+  if (!board) return;
+
+  if (movesBadge) {
+    movesBadge.textContent = lang === 'fr' ? `Coups : ${puzzleMoves}` : `Moves: ${puzzleMoves}`;
+  }
+
+  const n = puzzleGridSize;
+  board.style.gridTemplateColumns = `repeat(${n}, 1fr)`;
+  board.style.gridTemplateRows = `repeat(${n}, 1fr)`;
+  board.style.gap = puzzleIs3D ? '5px' : '2px';
+  board.style.padding = puzzleIs3D ? '8px' : '4px';
+
+  board.innerHTML = puzzleOrder.map((pieceId, slotIdx) => {
+    const origRow = Math.floor(pieceId / n);
+    const origCol = pieceId % n;
+    const posX = n > 1 ? (origCol / (n - 1)) * 100 : 0;
+    const posY = n > 1 ? (origRow / (n - 1)) * 100 : 0;
+    const isSel = selectedTileIdx === slotIdx;
+
+    return `
+      <div onclick="handlePuzzleTileTap(${slotIdx})"
+        class="puzzle-tile ${puzzleIs3D ? 'rounded-md' : 'rounded-xs'} ${isSel ? 'puzzle-tile-active' : ''}"
+        style="
+          background-image: url('${activePuzzleImageSrc}');
+          background-size: ${n * 100}% ${n * 100}%;
+          background-position: ${posX}% ${posY}%;
+        ">
+        <span class="absolute bottom-1 right-1 text-[10px] font-bold bg-[#241b15]/80 text-[#fbf7ef] px-1.5 py-0.2 rounded-full pointer-events-none">
+          ${pieceId + 1}
+        </span>
+      </div>
+    `;
+  }).join('');
+}
+
+function handlePuzzleTileTap(slotIdx) {
+  if (selectedTileIdx === null) {
+    selectedTileIdx = slotIdx;
+    renderPuzzleBoard();
+    return;
+  }
+  if (selectedTileIdx === slotIdx) {
+    selectedTileIdx = null;
+    renderPuzzleBoard();
+    return;
+  }
+
+  [puzzleOrder[selectedTileIdx], puzzleOrder[slotIdx]] = [puzzleOrder[slotIdx], puzzleOrder[selectedTileIdx]];
+  selectedTileIdx = null;
+  puzzleMoves++;
+  renderPuzzleBoard();
+
+  if (puzzleOrder.every((val, idx) => val === idx)) {
+    clearInterval(puzzleTimerInterval);
+    const place = getCurrentPlace();
+    const total = puzzleGridSize * puzzleGridSize;
+    const winBanner = document.getElementById('puzzleWinBanner');
+    const winText = document.getElementById('puzzleWinText');
+    winText.textContent = lang === 'fr'
+      ? `Magnifique ! ${place.fr.title} (${total} fragments · ${puzzleIs3D ? 'Relief 3D' : 'Carte 2D'}) reconstitué en ${puzzleMoves} coups !`
+      : `Splendid! ${place.en.title} (${total} fragments · ${puzzleIs3D ? '3D Relief' : '2D Map'}) restored in ${puzzleMoves} moves!`;
+    winBanner.classList.remove('hidden');
+  }
+}
+
+function sharePuzzleWin() {
+  const place = getCurrentPlace();
+  const total = puzzleGridSize * puzzleGridSize;
+  const msg = lang === 'fr'
+    ? `🧩 Reconstitution PLACE & ERA : ${place.fr.title} (${total} fragments) en ${puzzleMoves} coups !\nExplorer l'atlas : https://placeandera.com`
+    : `🧩 PLACE & ERA Restored: ${place.en.title} (${total} fragments) in ${puzzleMoves} moves!\nExplore at https://placeandera.com`;
+  copyTextToClipboard(msg, lang === 'fr' ? 'Score copié dans le presse-papiers !' : 'Score copied to clipboard!');
+}
+
+/* ==========================================================================
+   9. QUIZ, FICHE IMPRIMABLE, FILTRES ÉPOQUES & RÉPERTOIRE
+   ========================================================================== */
+function renderQuizPanel(place) {
+  const data = place[lang];
+  const container = document.getElementById('quizQuestionsContainer');
+  const scoreBadge = document.getElementById('quizScoreBadge');
+  if (!container) return;
+
+  if (!quizAnswers[place.id]) quizAnswers[place.id] = {};
+  const userAns = quizAnswers[place.id];
+
+  let score = 0;
+  data.quiz.forEach((item, idx) => {
+    if (userAns[idx] === item.answer) score++;
+  });
+  if (scoreBadge) scoreBadge.textContent = `Score : ${score} / ${data.quiz.length}`;
+
+  container.innerHTML = data.quiz.map((item, qIdx) => {
+    const chosen = userAns[qIdx];
+    const answered = chosen !== undefined;
+
+    return `
+      <div class="bg-[#eadec8]/70 border border-[#9e7330]/25 p-5 rounded-2xl space-y-3">
+        <p class="font-display font-bold text-base sm:text-lg text-[#241b15]">
+          ${qIdx + 1}. ${item.q}
+        </p>
+        <div class="space-y-2">
+          ${item.options.map((opt, optIdx) => {
+            let cls = 'bg-[#fbf7ef] border-[#241b15]/15 text-[#241b15] hover:border-[#8b2e24]';
+            if (answered) {
+              if (optIdx === item.answer) {
+                cls = 'bg-[#241b15] text-[#fbf7ef] border-[#241b15] font-semibold';
+              } else if (optIdx === chosen) {
+                cls = 'bg-[#8b2e24] text-[#fbf7ef] border-[#8b2e24]';
+              } else {
+                cls = 'bg-[#fbf7ef]/60 text-[#786858] border-[#241b15]/10';
+              }
+            }
+            return `
+              <button onclick="answerQuizQuestion('${place.id}', ${qIdx}, ${optIdx})"
+                class="w-full text-left px-4 py-2.5 rounded-xl border text-xs sm:text-sm transition-all ${cls}">
+                <span class="font-bold mr-1.5">${String.fromCharCode(65 + optIdx)}.</span> ${opt}
+              </button>
+            `;
+          }).join('')}
+        </div>
+        ${answered ? `
+          <div class="pt-2.5 border-t border-[#241b15]/12 text-xs text-[#3d3229]">
+            <strong class="${chosen === item.answer ? 'text-[#241b15]' : 'text-[#8b2e24]'}">
+              ${chosen === item.answer ? (lang === 'fr' ? '✓ Exact :' : '✓ Correct:') : (lang === 'fr' ? '✗ Réponse :' : '✗ Answer:')}
+            </strong>
+            ${item.explanation}
+          </div>
+        ` : ''}
+      </div>
+    `;
+  }).join('');
+}
+
+function answerQuizQuestion(placeId, qIdx, optIdx) {
+  if (!quizAnswers[placeId]) quizAnswers[placeId] = {};
+  quizAnswers[placeId][qIdx] = optIdx;
+  renderQuizPanel(getCurrentPlace());
+}
+
+function resetCurrentQuiz() {
+  quizAnswers[getCurrentPlace().id] = {};
+  renderQuizPanel(getCurrentPlace());
+}
+
+function shareQuizResult() {
+  const place = getCurrentPlace();
+  const data = place[lang];
+  const userAns = quizAnswers[place.id] || {};
+  let score = 0;
+  data.quiz.forEach((item, idx) => {
+    if (userAns[idx] === item.answer) score++;
+  });
+  const msg = lang === 'fr'
+    ? `🧭 Défi PLACE & ERA · ${data.title} : ${score}/${data.quiz.length} !\nExplorer l'atlas : https://placeandera.com`
+    : `🧭 PLACE & ERA Challenge · ${data.title}: ${score}/${data.quiz.length}!\nExplore at https://placeandera.com`;
+  copyTextToClipboard(msg, lang === 'fr' ? 'Résultat copié !' : 'Result copied!');
+}
+
+function renderWorksheetAndLibrary(place) {
+  const data = place[lang];
+  const labelsList = document.getElementById('worksheetPreviewLabels');
+  const promptsList = document.getElementById('worksheetPreviewPrompts');
+  if (labelsList) labelsList.innerHTML = data.worksheet.labels.map(l => `<li>${l}</li>`).join('');
+  if (promptsList) promptsList.innerHTML = data.worksheet.prompts.map(p => `<li>${p}</li>`).join('');
+
+  const libContainer = document.getElementById('curatedResourcesList');
+  if (libContainer) {
+    libContainer.innerHTML = data.resources.map(res => `
+      <div class="bg-[#eadec8]/70 border border-[#9e7330]/25 p-4 rounded-2xl flex flex-col justify-between gap-2">
+        <div>
+          <span class="text-[10px] uppercase tracking-wider font-bold text-[#9e7330]">${res.type}</span>
+          <h4 class="font-display font-bold text-base text-[#241b15] mt-0.5">${res.title}</h4>
+          <p class="text-xs text-[#5c4e41] mt-1 leading-relaxed">${res.note}</p>
+        </div>
+        <div class="pt-2 border-t border-[#241b15]/10 flex items-center justify-between text-[11px] text-[#786858]">
+          <span>PLACE & ERA · ${place.code}</span>
+          <span class="font-bold text-[#8b2e24]">${lang === 'fr' ? 'Suggestion' : 'Curated'}</span>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  document.getElementById('printTitle').textContent = `${place.code} · ${data.title}`;
+  document.getElementById('printMeta').textContent = `${data.location} · ${data.era} · ${data.coordsText}`;
+  document.getElementById('printQuestion').textContent = `« ${data.centralQuestion} »`;
+  const printImg = document.getElementById('printImageSlot');
+  if (printImg) printImg.src = customPlaceImages[place.id] || getArtisticSceneDataUrl(place.id);
+  document.getElementById('printCalloutLines').innerHTML = data.worksheet.labels.map(l => `<div>${l}</div>`).join('');
+  document.getElementById('printGeoPrompt').innerHTML = `
+    <div><strong>•</strong> ${data.worksheet.geoPrompt}</div>
+    <div style="margin-top: 4px;">__________________________________________________________________________</div>
+  `;
+  document.getElementById('printPromptsSlot').innerHTML = data.worksheet.prompts.map((pr, idx) => `
+    <div style="margin-bottom: 6px;">
+      <strong>${idx + 1}.</strong> ${pr}<br/>
+      <span style="color:#666;">__________________________________________________________________________</span>
+    </div>
+  `).join('');
+}
+
+function renderQuickPlaceCards() {
+  const grid = document.getElementById('quickPlaceCards');
+  const countBadge = document.getElementById('uiFilteredCount');
+  if (!grid) return;
+
+  const visible = getFilteredPlaces();
+  if (countBadge) {
+    countBadge.textContent = lang === 'fr' ? `${visible.length} Escales` : `${visible.length} Stops`;
+  }
+
+  if (visible.length === 0) {
+    grid.innerHTML = `<p class="col-span-full text-center text-xs text-[#5c4e41] py-4">${
+      lang === 'fr' ? 'Aucune escale ne combine cette époque et cette collection.' : 'No stops match both this era and collection.'
+    }</p>`;
+    return;
+  }
+
+  grid.innerHTML = visible.map(p => {
+    const isSel = p.id === selectedPlaceId;
+    const data = p[lang];
+    return `
+      <button onclick="selectPlaceAndOpenManuscript('${p.id}')"
+        class="text-left p-3 rounded-2xl border transition-all ${
+          isSel
+            ? 'bg-[#241b15] text-[#fbf7ef] border-[#cfa458] shadow-md'
+            : 'bg-[#fbf7ef] text-[#241b15] border-[#9e7330]/30 hover:border-[#8b2e24]'
+        }">
+        <div class="flex items-center justify-between gap-1 text-[10px] uppercase tracking-wider ${isSel ? 'text-[#e5c17b]' : 'text-[#8b2e24]'} font-bold">
+          <span>${p.code}</span>
+          <span class="truncate">${data.eraBadge}</span>
+        </div>
+        <div class="font-display font-bold text-sm truncate mt-1">${data.title}</div>
+        <div class="text-[11px] truncate mt-0.5 ${isSel ? 'text-[#e6dac6]/80' : 'text-[#5c4e41]'}">${data.location}</div>
+      </button>
+    `;
+  }).join('');
+}
+
+function renderEditorialDirectory() {
+  const grid = document.getElementById('editorialDirectoryGrid');
+  if (!grid) return;
+
+  grid.innerHTML = PLACES.map(p => {
+    const data = p[lang];
+    const hv = heartVotes[p.id] || { count: p.baseHearts, voted: false };
+    const fallbackUrl = customPlaceImages[p.id] || getArtisticSceneDataUrl(p.id);
+    const thumbSrc = customPlaceImages[p.id]
+      ? customPlaceImages[p.id]
+      : (p.shots && p.shots[0] ? getDriveThumbUrl(p.shots[0].driveId, 700) : fallbackUrl);
+
+    return `
+      <article class="bg-[#fbf7ef] border border-[#9e7330]/35 hover:border-[#8b2e24] rounded-2xl overflow-hidden shadow-sm hover:shadow-xl flex flex-col justify-between transition-all">
+        <div>
+          <div onclick="selectPlaceAndOpenManuscript('${p.id}')" class="cursor-pointer relative h-48 bg-[#16110d] overflow-hidden">
+            <img src="${thumbSrc}" alt="${data.title}" onerror="this.src='${fallbackUrl}'"
+              class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#16110d]/85 via-transparent to-transparent"></div>
+            <span class="absolute top-3 left-3 bg-[#16110d]/85 backdrop-blur-xs border border-[#cfa458]/45 text-[#e5c17b] px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">
+              ${p.code} · ${data.eraBadge}
+            </span>
+            <div class="absolute bottom-3 left-3.5 right-3.5 text-[#fbf7ef]">
+              <h3 class="font-engraved font-bold text-lg sm:text-xl leading-tight">${data.title}</h3>
+              <p class="text-[11px] text-[#e6dac6]/90">${data.location}</p>
+            </div>
+          </div>
+
+          <div onclick="selectPlaceAndOpenManuscript('${p.id}')" class="cursor-pointer p-4 space-y-1.5">
+            <span class="text-[10px] uppercase tracking-wider font-bold text-[#8b2e24]">${data.collection}</span>
+            <p class="font-editorial italic text-base text-[#2e241d] line-clamp-2 leading-snug">
+              « ${data.centralQuestion} »
+            </p>
+          </div>
+        </div>
+
+        <div class="px-4 py-3 bg-[#eadec8]/65 border-t border-[#241b15]/10 flex items-center justify-between">
+          <button onclick="selectPlaceAndOpenManuscript('${p.id}')"
+            class="text-xs font-bold text-[#8b2e24] hover:text-[#241b15] transition-colors">
+            ${lang === 'fr' ? 'Ouvrir le manuscrit →' : 'Open Manuscript →'}
+          </button>
+
+          <button onclick="toggleHeartVote('${p.id}')"
+            class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#8b2e24]/35 text-xs font-bold transition-all ${
+              hv.voted ? 'bg-[#8b2e24] text-[#fbf7ef]' : 'bg-[#fbf7ef] text-[#8b2e24] hover:bg-[#8b2e24] hover:text-[#fbf7ef]'
+            }">
+            <span>${hv.voted ? '♥' : '♡'}</span>
+            <span>${hv.count}</span>
+          </button>
+        </div>
+      </article>
+    `;
+  }).join('');
+}
+
+function renderFilterPills() {
+  const eraBar = document.getElementById('eraPillsBar');
+  if (eraBar) {
+    const eras = UI_STRINGS[lang].eras;
+    eraBar.innerHTML = ['all', 'neolithic', 'medieval', 'renaissance'].map(k => {
+      const active = activeEra === k;
+      return `
+        <button onclick="filterByEra('${k}')"
+          class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
+            active
+              ? 'bg-[#cfa458] text-[#16110d] shadow-xs'
+              : 'bg-[#16110d]/75 text-[#fbf7ef] border border-[#cfa458]/35 hover:border-[#cfa458]'
+          }">
+          ${eras[k]}
+        </button>
+      `;
+    }).join('');
+  }
+
+  const colBar = document.getElementById('collectionPillsBar');
+  if (colBar) {
+    const themes = UI_STRINGS[lang].themes;
+    colBar.innerHTML = ['all', 'prowess', 'daily', 'civilizations'].map(k => {
+      const active = activeTheme === k;
+      return `
+        <button onclick="filterByTheme('${k}')"
+          class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
+            active
+              ? 'bg-[#8b2e24] text-[#fbf7ef] shadow-xs'
+              : 'bg-[#16110d]/75 text-[#fbf7ef] border border-[#cfa458]/35 hover:border-[#cfa458]'
+          }">
+          ${themes[k]}
+        </button>
+      `;
+    }).join('');
+  }
+}
+
+function filterByEra(eraKey) {
+  activeEra = eraKey;
+  renderFilterPills();
+  renderQuickPlaceCards();
+  renderAtlasMap();
+}
+
+function filterByTheme(themeKey) {
+  activeTheme = themeKey;
+  renderFilterPills();
+  renderQuickPlaceCards();
+  renderAtlasMap();
+}
+
+function renderHeroQuickPrompts() {
+  const bar = document.getElementById('heroQuickPrompts');
+  if (!bar) return;
+  const promptIds = ['villa-deste', 'rani-ki-vav', 'skara-brae'];
+  bar.innerHTML = promptIds.map(pid => {
+    const p = PLACES.find(x => x.id === pid);
+    return `
+      <button onclick="triggerSampleQuestion('${p.id}')"
+        class="px-2.5 py-1 rounded-full bg-[#eadec8]/85 hover:bg-[#8b2e24] hover:text-[#fbf7ef] border border-[#241b15]/15 text-[11px] font-medium text-[#241b15] transition-colors">
+        ${p[lang].sampleQuestion}
+      </button>
+    `;
+  }).join('');
+}
+
+function triggerSampleQuestion(placeId) {
+  const place = PLACES.find(p => p.id === placeId);
+  if (!place) return;
+  document.getElementById('questionSearchInput').value = place[lang].sampleQuestion;
+  selectPlaceAndOpenManuscript(placeId);
+}
+
+function normalizeStr(s) {
+  return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+
+function handleQuestionSearch(val) {
+  if (!val || val.trim().length < 3) return;
+  const tokens = normalizeStr(val).split(/[^a-z0-9]+/).filter(w => w.length >= 3);
+  if (tokens.length === 0) return;
+
+  let best = null;
+  let bestScore = 0;
+  PLACES.forEach(p => {
+    const hay = normalizeStr([p.keywords, p.fr.title, p.fr.narrative, p.en.title, p.en.narrative].join(' '));
+    let sc = 0;
+    tokens.forEach(t => { if (hay.includes(t)) sc += 2; });
+    if (sc > bestScore) { bestScore = sc; best = p; }
+  });
+  if (best && bestScore >= 2 && best.id !== selectedPlaceId) {
+    selectPlace(best.id, true);
+  }
+}
+
+function executeBestMatchSearch() {
+  const val = document.getElementById('questionSearchInput').value.trim();
+  if (!val) return;
+  handleQuestionSearch(val);
+  const target = document.getElementById('manuscriptSection');
+  if (target) target.scrollIntoView({ behavior: 'smooth' });
+}
+
+function setLanguage(newLang) {
+  lang = newLang;
+  document.documentElement.lang = lang;
+
+  const btnFr = document.getElementById('langBtnFr');
+  const btnEn = document.getElementById('langBtnEn');
+  btnFr.className = lang === 'fr'
+    ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#cfa458] text-[#16110d] transition-all'
+    : 'px-3 py-1 rounded-full text-xs font-bold text-[#fbf7ef] hover:text-[#cfa458] transition-all';
+  btnEn.className = lang === 'en'
+    ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#cfa458] text-[#16110d] transition-all'
+    : 'px-3 py-1 rounded-full text-xs font-bold text-[#fbf7ef] hover:text-[#cfa458] transition-all';
+
+  const t = UI_STRINGS[lang];
+  document.getElementById('uiHeaderSubtitle').textContent = t.headerSubtitle;
+  document.getElementById('uiNavGlobeText').textContent = t.navGlobeText;
+  document.getElementById('uiNavManuscriptText').textContent = t.navManuscriptText;
+  document.getElementById('uiNavGazetteText').textContent = t.navGazetteText;
+  document.getElementById('uiKicker').textContent = t.kicker;
+  document.getElementById('uiTagline').textContent = t.tagline;
+  document.getElementById('uiHeroSearchLabel').textContent = t.heroSearchLabel;
+  document.getElementById('questionSearchInput').placeholder = t.searchPlaceholder;
+  document.getElementById('uiSearchBtn').textContent = t.searchBtn;
+  document.getElementById('uiErasLabel').textContent = t.erasLabel;
+  document.getElementById('uiCollectionsLabel').textContent = t.collectionsLabel;
+  document.getElementById('uiMapKicker').textContent = t.mapKicker;
+  document.getElementById('uiStopsLabel').textContent = t.stopsLabel;
+  document.getElementById('uiClickStopHint').textContent = t.clickStopHint;
+  document.getElementById('uiInterludeKicker').textContent = t.interludeKicker;
+  document.getElementById('uiInterludeBtn').textContent = t.interludeBtn;
+  document.getElementById('uiHeartLabel').textContent = t.heartLabel;
+  document.getElementById('uiTabStory').textContent = t.tabStory;
+  document.getElementById('uiTabGames').textContent = t.tabGames;
+  document.getElementById('uiTabQuiz').textContent = t.tabQuiz;
+  document.getElementById('uiTabSheet').textContent = t.tabSheet;
+  document.getElementById('uiInquiryLabel').textContent = t.inquiryLabel;
+  document.getElementById('uiPlayWithPlateBtn').textContent = t.playWithPlate;
+  document.getElementById('uiAtmosphereTitle').textContent = t.atmosphereTitle;
+  document.getElementById('uiQuoteBadge').textContent = t.quoteBadge;
+  document.getElementById('uiSecretTitle').textContent = t.secretTitle;
+  document.getElementById('uiGoGamesBtn').textContent = t.goGamesBtn;
+  document.getElementById('uiStartQuizBtn').textContent = t.startQuizBtn;
+  document.getElementById('uiQuizKicker').textContent = t.quizKicker;
+  document.getElementById('uiQuizHeading').textContent = t.quizHeading;
+  document.getElementById('uiQuizResetBtn').textContent = t.quizReset;
+  document.getElementById('uiShareQuizTitle').textContent = t.shareQuizTitle;
+  document.getElementById('uiShareQuizDesc').textContent = t.shareQuizDesc;
+  document.getElementById('uiShareQuizBtn').textContent = t.shareQuizBtn;
+  document.getElementById('uiGamesKicker').textContent = t.gamesKicker;
+  document.getElementById('uiGamesHeading').textContent = t.gamesHeading;
+  document.getElementById('uiMode2dLabel').textContent = t.mode2dLabel;
+  document.getElementById('uiMode3dLabel').textContent = t.mode3dLabel;
+  document.getElementById('uiDifficultyLabel').textContent = t.difficultyLabel;
+  document.getElementById('uiHintBtn').textContent = t.hintBtn;
+  document.getElementById('uiShuffleBtn').textContent = t.shuffleBtn;
+  document.getElementById('uiPuzzleInstructions').textContent = t.puzzleInstructions;
+  document.getElementById('uiSharePuzzleBtn').textContent = t.sharePuzzleBtn;
+  document.getElementById('uiWorksheetKicker').textContent = t.worksheetKicker;
+  document.getElementById('uiWorksheetTitle').textContent = t.worksheetTitle;
+  document.getElementById('uiWorksheetDesc').textContent = t.worksheetDesc;
+  document.getElementById('uiPrintWorksheetBtn').textContent = t.printBtn;
+  document.getElementById('uiBlankLabelsTitle').textContent = t.blankLabelsTitle;
+  document.getElementById('uiDiscussionPreviewTitle').textContent = t.discussionPreviewTitle;
+  document.getElementById('uiLibraryKicker').textContent = t.libraryKicker;
+  document.getElementById('uiLibraryTitle').textContent = t.libraryTitle;
+  document.getElementById('uiAffiliateNote').textContent = t.affiliateNote;
+  document.getElementById('uiGazetteKicker').textContent = t.gazetteKicker;
+  document.getElementById('uiGazetteTitle').textContent = t.gazetteTitle;
+  document.getElementById('uiGazetteDesc').textContent = t.gazetteDesc;
+  document.getElementById('gazetteEmailInput').placeholder = t.gazettePlaceholder;
+  document.getElementById('uiGazetteBtn').textContent = t.gazetteBtn;
+  document.getElementById('uiDirKicker').textContent = t.dirKicker;
+  document.getElementById('uiDirTitle').textContent = t.dirTitle;
+  document.getElementById('uiDirDesc').textContent = t.dirDesc;
+
+  updateMapModeChrome();
+  renderFilterPills();
+  renderHeroQuickPrompts();
+  renderQuickPlaceCards();
+  renderEditorialDirectory();
+  renderAtlasMap();
+  renderActivePlaceDossier();
+}
+
+/* ==========================================================================
+   10. INITIALISATION AU CHARGEMENT
+   ========================================================================== */
+window.addEventListener('DOMContentLoaded', () => {
+  initHeartVotes();
+  checkSecretAtelierTriggers();
+  setupAtlasGestures();
+  setLanguage('fr');
+  selectPlace('villa-deste', false);
+  loadWorldAtlasData();
+});
