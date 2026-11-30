@@ -62,3 +62,296 @@ body {
 .title-engraved-bronze {
   background: linear-gradient(180deg, #fff3d1 0%, #dfc17b 45%, #a87932 85%, #f3d899 100%);
   -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.85)) drop-shadow(0 1px 0 rgba(0, 0, 0, 0.95));
+}
+
+/* Barre de recherche façon bande de parchemin posée sur le bois */
+.parchment-search-scroll {
+  background: linear-gradient(180deg, #f6ebd4 0%, #e4d0aa 100%);
+  border: 2px solid var(--brass-antique);
+  box-shadow:
+    0 14px 32px rgba(0, 0, 0, 0.68),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65),
+    inset 0 0 22px rgba(138, 102, 42, 0.22);
+}
+
+/* Rail métallique et médaillons biseautés (Époques & Collections) */
+.brass-rail-divider {
+  background: linear-gradient(90deg, rgba(166,124,55,0.1) 0%, rgba(223,193,123,0.65) 50%, rgba(166,124,55,0.1) 100%);
+  height: 1px;
+}
+
+.brass-label-plaque {
+  background: linear-gradient(180deg, #3a2a19 0%, #1f160d 100%);
+  border: 1.5px solid var(--brass-antique);
+  color: var(--brass-bright);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 232, 179, 0.28);
+}
+
+.ivory-pill {
+  background: linear-gradient(180deg, #f7efe0 0%, #dfd0b2 100%);
+  border: 1.5px solid #8c6a32;
+  color: #241911;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+.ivory-pill:hover {
+  border-color: var(--brass-bright);
+  transform: translateY(-1px);
+}
+
+.ivory-pill-active {
+  background: linear-gradient(180deg, #dfc17b 0%, #9e7129 100%);
+  border: 1.5px solid #fff0c2;
+  color: #160f09;
+  box-shadow: 0 0 18px rgba(223, 193, 123, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+/* ==========================================================================
+   ACTE I : SECTION PLEIN ÉCRAN DU GLOBE (ATMOSPHÈRE BLEU NUIT & CARTES)
+   ========================================================================== */
+.midnight-globe-section {
+  position: relative;
+  background:
+    radial-gradient(circle at 50% 52%, rgba(207, 164, 88, 0.16) 0%, rgba(14, 31, 48, 0.88) 46%, #071019 100%);
+  border-bottom: 2px solid rgba(166, 124, 55, 0.55);
+}
+
+.antique-globe-stage {
+  background:
+    radial-gradient(circle at 50% 50%, rgba(36, 62, 86, 0.55) 0%, rgba(9, 20, 32, 0.92) 72%, #060d15 100%);
+  border: 1.5px solid rgba(207, 164, 88, 0.45);
+  box-shadow:
+    0 28px 70px rgba(0, 0, 0, 0.78),
+    inset 0 0 65px rgba(207, 164, 88, 0.12);
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.antique-globe-stage:active { cursor: grabbing; }
+
+.pin-halo {
+  animation: pulseHalo 2.6s infinite ease-out;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+@keyframes pulseHalo {
+  0% { transform: scale(0.85); opacity: 0.95; }
+  85% { transform: scale(2.5); opacity: 0; }
+  100% { transform: scale(2.5); opacity: 0; }
+}
+
+/* ==========================================================================
+   SÉPARATEUR VIVANT : LE LIVRE OUVERT QUI TOURNE LES PAGES
+   ========================================================================== */
+.book-divider-stage {
+  position: relative;
+  background-color: #0e0906;
+  border-top: 2px solid var(--brass-antique);
+  border-bottom: 2px solid var(--brass-antique);
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.85);
+}
+
+.book-divider-vignette {
+  background:
+    linear-gradient(180deg, rgba(12, 8, 6, 0.78) 0%, rgba(12, 8, 6, 0.18) 35%, rgba(12, 8, 6, 0.22) 68%, rgba(12, 8, 6, 0.86) 100%),
+    radial-gradient(ellipse at center, transparent 45%, rgba(10, 7, 5, 0.78) 100%);
+}
+
+/* ==========================================================================
+   ACTE II : TABLE DE BOIS & GRAND LIVRE MANUSCRIT OUVERT (DOUBLE PAGE)
+   ========================================================================== */
+.desk-wood-section {
+  background-color: var(--walnut-desk);
+  background-image:
+    radial-gradient(circle at 50% 20%, rgba(166, 124, 55, 0.14), transparent 70%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.012) 0px, rgba(255,255,255,0.012) 2px, transparent 2px, transparent 11px);
+}
+
+/* Couverture de cuir relié entourant les doubles pages de parchemin */
+.leather-book-cover {
+  background: linear-gradient(180deg, #2b1d14 0%, #1b110b 100%);
+  border: 2px solid #7c5b28;
+  border-radius: 22px;
+  padding: 10px;
+  box-shadow:
+    0 35px 80px rgba(0, 0, 0, 0.85),
+    inset 0 0 18px rgba(0, 0, 0, 0.8);
+}
+
+.open-book-folio {
+  position: relative;
+  background-color: var(--vellum-base);
+  background-image:
+    radial-gradient(ellipse at center, rgba(249, 242, 226, 0.75) 0%, rgba(214, 191, 149, 0.55) 100%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperGrain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0  0 0.96 0 0 0  0 0 0.88 0 0  0 0 0 0.055 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperGrain)'/%3E%3C/svg%3E");
+  border-radius: 14px;
+  border: 1px solid rgba(138, 102, 42, 0.45);
+  box-shadow:
+    inset 0 0 55px rgba(120, 86, 38, 0.25),
+    0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* Pliure centrale réaliste du livre ouvert sur grand écran */
+@media (min-width: 1024px) {
+  .open-book-spread {
+    background-image: linear-gradient(
+      90deg,
+      transparent 0%,
+      transparent 48.2%,
+      rgba(45, 31, 18, 0.16) 49.5%,
+      rgba(28, 18, 10, 0.34) 50%,
+      rgba(45, 31, 18, 0.16) 50.5%,
+      transparent 51.8%,
+      transparent 100%
+    );
+  }
+}
+
+/* Lettrine médiévale enluminée rouge & or (comme dans la maquette) */
+.drop-cap::first-letter {
+  float: left;
+  font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+  font-size: 3.2rem;
+  line-height: 1;
+  padding: 8px 13px;
+  margin: 4px 14px 4px 0;
+  font-weight: 800;
+  color: #f9eed8;
+  background: linear-gradient(145deg, #9c2f23 0%, #681a12 100%);
+  border: 2px solid var(--brass-bright);
+  border-radius: 6px;
+  box-shadow: 0 6px 14px rgba(35, 25, 18, 0.35), inset 0 0 8px rgba(223, 193, 123, 0.35);
+}
+
+/* Plaque de cuir et laiton pour la citation d'époque (Montaigne) */
+.montaigne-plaque {
+  background: linear-gradient(180deg, #3b281a 0%, #24170f 100%);
+  border: 2px solid var(--brass-antique);
+  box-shadow:
+    0 12px 26px rgba(28, 18, 10, 0.38),
+    inset 0 1px 0 rgba(255, 230, 175, 0.25);
+}
+
+/* Plaques d'onglets façon laiton / parchemin gravé */
+.brass-tab {
+  background: linear-gradient(180deg, #e7d5b2 0%, #cfb687 100%);
+  border: 1.5px solid #8c6a32;
+  color: #241911;
+  box-shadow: 0 4px 10px rgba(35, 25, 18, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+.brass-tab:hover {
+  background: linear-gradient(180deg, #f3e5c8 0%, #dfc493 100%);
+}
+.brass-tab-active {
+  background: linear-gradient(180deg, #2d2016 0%, #17100b 100%);
+  border: 1.5px solid var(--brass-bright);
+  color: #f7efe0;
+  box-shadow: 0 6px 16px rgba(20, 14, 9, 0.45), inset 0 1px 0 rgba(223, 193, 123, 0.35);
+}
+
+/* Bords déchirés de carte ancienne */
+.torn-parchment-edge {
+  clip-path: polygon(
+    0% 1.2%, 3.5% 0.3%, 8% 1.4%, 13% 0.2%, 18.5% 1.1%, 24% 0.1%, 30% 1.3%, 36% 0.4%,
+    42% 1.2%, 48% 0.1%, 54% 1.4%, 60% 0.3%, 66% 1.1%, 72% 0.2%, 78% 1.3%, 84% 0.3%,
+    90% 1.2%, 95.5% 0.2%, 100% 1%,
+    99.3% 8%, 100% 16%, 99.1% 25%, 100% 34%, 99.4% 43%, 100% 52%, 99.2% 61%,
+    100% 70%, 99.3% 79%, 100% 88%, 99.4% 98.8%,
+    95% 99.7%, 89% 98.6%, 83% 99.8%, 77% 98.7%, 71% 99.7%, 65% 98.6%, 59% 99.8%,
+    53% 98.8%, 47% 99.7%, 41% 98.6%, 35% 99.8%, 29% 98.7%, 23% 99.7%, 17% 98.6%,
+    11% 99.8%, 5% 98.8%, 0% 99.5%,
+    0.6% 90%, 0% 81%, 0.8% 72%, 0% 63%, 0.5% 54%, 0% 45%, 0.7% 36%, 0% 27%, 0.5% 18%, 0% 9%
+  );
+}
+
+/* Scène photo encadrée comme une gravure collée dans l'album */
+.cinema-viewport {
+  position: relative;
+  overflow: hidden;
+  background-color: #16110d;
+  border: 4px solid #fbf5e8;
+  box-shadow: 0 12px 28px rgba(25, 17, 11, 0.38);
+}
+.ken-burns-motion {
+  animation: cinemaPanZoom 24s ease-in-out infinite alternate;
+  transform-origin: center center;
+}
+@keyframes cinemaPanZoom {
+  0% { transform: scale(1.0) translate(0%, 0%); }
+  50% { transform: scale(1.04) translate(-0.8%, -0.5%); }
+  100% { transform: scale(1.08) translate(0.8%, -0.9%); }
+}
+
+/* Atelier Puzzle 2D & 3D */
+.puzzle-perspective-stage {
+  perspective: 1200px;
+  padding: 16px 4px;
+}
+.puzzle-grid-surface {
+  position: relative;
+  display: grid;
+  background: #2b2119;
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.42s ease;
+}
+.puzzle-surface-2d {
+  transform: rotateX(0deg) rotateZ(0deg);
+  box-shadow: 0 18px 36px -12px rgba(28, 22, 18, 0.32);
+}
+.puzzle-surface-3d {
+  transform-style: preserve-3d;
+  border-radius: 14px;
+  box-shadow: -18px 30px 46px rgba(15, 12, 9, 0.5);
+}
+.puzzle-tile {
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+  background-repeat: no-repeat;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+}
+.puzzle-surface-3d .puzzle-tile {
+  transform-style: preserve-3d;
+  transform: translateZ(12px);
+  box-shadow:
+    -3px 4px 0px #8f7b5e,
+    -6px 8px 0px #5e4f3b,
+    -8px 13px 16px rgba(14, 11, 8, 0.45);
+}
+.puzzle-surface-3d .puzzle-tile:hover {
+  transform: translateZ(26px) translateY(-2px);
+  box-shadow:
+    -4px 6px 0px #cfa458,
+    -8px 11px 0px #785b2b,
+    -12px 20px 22px rgba(14, 11, 8, 0.55);
+  z-index: 20;
+}
+.puzzle-tile-active {
+  outline: 3px solid #cfa458 !important;
+  z-index: 30 !important;
+  transform: translateZ(34px) scale(1.04) !important;
+}
+
+/* Gabarit d'impression PDF 1 page */
+#printableWorksheetArea { display: none; }
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  #appShell, #secretPinModal { display: none !important; }
+  #printableWorksheetArea {
+    display: block !important;
+    width: 100%;
+    padding: 0.4cm 0.6cm;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    color: #111111;
+  }
+  @page {
+    size: letter portrait;
+    margin: 0.7cm;
+  }
+}
