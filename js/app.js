@@ -19,7 +19,7 @@ function getAntiqueMapPlateDataUrl(placeId) {
   ctx.fillStyle = vellum;
   ctx.fillRect(0, 0, 1000, 625);
 
-  ctx.strokeStyle = 'rgba(139, 38, 29, 0.16)';
+  ctx.strokeStyle = 'rgba(139, 46, 36, 0.16)';
   ctx.lineWidth = 1;
   for (let a = 0; a < 16; a++) {
     const ang = (a * Math.PI) / 8;
@@ -29,7 +29,7 @@ function getAntiqueMapPlateDataUrl(placeId) {
     ctx.stroke();
   }
 
-  ctx.strokeStyle = 'rgba(35, 25, 18, 0.18)';
+  ctx.strokeStyle = 'rgba(38, 29, 23, 0.18)';
   for (let x = 80; x < 960; x += 90) {
     ctx.beginPath(); ctx.moveTo(x, 32); ctx.lineTo(x, 593); ctx.stroke();
   }
@@ -64,31 +64,31 @@ function getAntiqueMapPlateDataUrl(placeId) {
   }
 
   const rx = 220, ry = 440;
-  ctx.strokeStyle = '#8b261d';
+  ctx.strokeStyle = '#8b2e24';
   ctx.lineWidth = 1.6;
   ctx.beginPath(); ctx.arc(rx, ry, 42, 0, Math.PI * 2); ctx.stroke();
   ctx.beginPath(); ctx.arc(rx, ry, 34, 0, Math.PI * 2); ctx.stroke();
-  ctx.fillStyle = '#8b261d';
+  ctx.fillStyle = '#8b2e24';
   ctx.beginPath();
   ctx.moveTo(rx, ry - 52); ctx.lineTo(rx + 10, ry); ctx.lineTo(rx, ry + 52); ctx.lineTo(rx - 10, ry);
   ctx.closePath(); ctx.fill();
 
   const place = PLACES.find(p => p.id === placeId) || PLACES[0];
   ctx.fillStyle = '#f8eed9';
-  ctx.strokeStyle = '#231912';
+  ctx.strokeStyle = '#261d17';
   ctx.lineWidth = 2;
   ctx.fillRect(590, 58, 355, 92);
   ctx.strokeRect(590, 58, 355, 92);
   ctx.strokeRect(596, 64, 343, 80);
 
-  ctx.fillStyle = '#8b261d';
+  ctx.fillStyle = '#8b2e24';
   ctx.font = 'bold 14px Georgia, serif';
   ctx.fillText('TABULA ANTIQUA · ANNO MDLXXIX', 615, 92);
-  ctx.fillStyle = '#231912';
+  ctx.fillStyle = '#261d17';
   ctx.font = 'bold 20px Georgia, serif';
   ctx.fillText(place.fr.title.toUpperCase(), 615, 124);
 
-  ctx.strokeStyle = '#231912';
+  ctx.strokeStyle = '#261d17';
   ctx.lineWidth = 4;
   ctx.strokeRect(24, 24, 952, 577);
   ctx.lineWidth = 1.2;
@@ -117,7 +117,7 @@ function getArtisticSceneDataUrl(placeId) {
     ctx.quadraticCurveTo(800, 310, 1000, 230); ctx.lineTo(1000, 625); ctx.lineTo(0, 625); ctx.fill();
 
     ctx.fillStyle = '#dfd0b2'; ctx.fillRect(360, 175, 280, 68);
-    ctx.fillStyle = '#8b261d'; ctx.fillRect(352, 165, 296, 12);
+    ctx.fillStyle = '#8b2e24'; ctx.fillRect(352, 165, 296, 12);
     ctx.fillStyle = '#cbb68d'; ctx.fillRect(140, 243, 720, 48);
     ctx.fillStyle = '#b59d72'; ctx.fillRect(100, 320, 800, 56);
     ctx.fillStyle = '#9e865c'; ctx.fillRect(60, 410, 880, 75);
@@ -212,7 +212,7 @@ let secretYearClicks = 0;
 let isRegional2D = false;
 let worldCountriesGeo = null;
 let globeRotation = [-12.8, -32, 0];
-let globeBaseScale = 198;
+let globeBaseScale = 195;
 let globeZoomFactor = 1.0;
 let globeAutoSpin = true;
 let isPointerDownOnAtlas = false;
@@ -410,8 +410,8 @@ function updateDossierHeartUI() {
   icon.textContent = entry.voted ? '♥' : '♡';
   count.textContent = entry.count;
   btn.className = entry.voted
-    ? 'inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-[#8b261d] text-xs font-bold transition-all bg-[#8b261d] text-[#f7efe0] shadow-sm'
-    : 'inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-[#8b261d]/40 text-xs font-bold transition-all bg-[#f7efe0] text-[#8b261d] hover:bg-[#8b261d] hover:text-[#f7efe0] shadow-xs';
+    ? 'inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-[#8b2e24] text-xs font-bold transition-all bg-[#8b2e24] text-[#f9f3e6] shadow-sm'
+    : 'inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-[#8b2e24]/35 text-xs font-bold transition-all bg-[#f9f3e6] text-[#8b2e24] hover:bg-[#8b2e24] hover:text-[#f9f3e6] shadow-xs';
 }
 
 function renderStudioHeartsRanking() {
@@ -423,7 +423,7 @@ function renderStudioHeartsRanking() {
   );
   box.innerHTML = sorted.map((p, idx) => {
     const c = (heartVotes[p.id] && heartVotes[p.id].count) || p.baseHearts;
-    return `<div class="flex justify-between text-[#f7efe0]"><span>${idx + 1}. ${p.fr.title}</span><span class="text-[#dfc17b] font-bold">♥ ${c}</span></div>`;
+    return `<div class="flex justify-between text-[#f4ebd9]"><span>${idx + 1}. ${p.fr.title}</span><span class="text-[#e5c17b] font-bold">♥ ${c}</span></div>`;
   }).join('');
 }
 
@@ -444,7 +444,7 @@ function handleGazetteSubscribe(event) {
 }
 
 /* ==========================================================================
-   5. GRAND GLOBE TERRESTRE NOCTURNE & AMBRÉ 3D -> FEUILLET RÉGIONAL 2D
+   5. GRAND GLOBE TERRESTRE ANCIEN 3D -> FEUILLET RÉGIONAL 2D
    ========================================================================== */
 async function loadWorldAtlasData() {
   try {
@@ -469,29 +469,19 @@ function renderAtlasMap() {
 
   const defs = svg.append('defs');
 
-  // Océan bleu saphir nocturne profond avec reflet chaud
-  const oceanGrad = defs.append('radialGradient')
-    .attr('id', 'midnightOceanSphere')
-    .attr('cx', '38%').attr('cy', '30%').attr('r', '70%');
-  oceanGrad.append('stop').attr('offset', '0%').attr('stop-color', '#1c4668');
-  oceanGrad.append('stop').attr('offset', '55%').attr('stop-color', '#0d263d');
-  oceanGrad.append('stop').attr('offset', '100%').attr('stop-color', '#05101c');
+  const sphereGrad = defs.append('radialGradient')
+    .attr('id', 'antiqueSphereVellum')
+    .attr('cx', '38%').attr('cy', '32%').attr('r', '68%');
+  sphereGrad.append('stop').attr('offset', '0%').attr('stop-color', '#f4e7cb');
+  sphereGrad.append('stop').attr('offset', '60%').attr('stop-color', '#dec99f');
+  sphereGrad.append('stop').attr('offset', '100%').attr('stop-color', '#b3986b');
 
-  // Continents ambrés & terre cuite illuminés à la bougie
-  const landGrad = defs.append('linearGradient')
-    .attr('id', 'amberContinents')
-    .attr('x1', '0%').attr('y1', '0%').attr('x2', '100%').attr('y2', '100%');
-  landGrad.append('stop').attr('offset', '0%').attr('stop-color', '#e5b973');
-  landGrad.append('stop').attr('offset', '55%').attr('stop-color', '#c98a42');
-  landGrad.append('stop').attr('offset', '100%').attr('stop-color', '#8c5624');
-
-  // Halo doré autour du globe
   const dropShadow = defs.append('filter')
-    .attr('id', 'globeHalo')
-    .attr('x', '-20%').attr('y', '-20%').attr('width', '140%').attr('height', '140%');
+    .attr('id', 'globeShadow')
+    .attr('x', '-15%').attr('y', '-15%').attr('width', '130%').attr('height', '130%');
   dropShadow.append('feDropShadow')
-    .attr('dx', '0').attr('dy', '12').attr('stdDeviation', '18')
-    .attr('flood-color', '#000000').attr('flood-opacity', '0.75');
+    .attr('dx', '0').attr('dy', '10').attr('stdDeviation', '11')
+    .attr('flood-color', '#261d17').attr('flood-opacity', '0.32');
 
   let projection;
   if (!isRegional2D) {
@@ -510,63 +500,45 @@ function renderAtlasMap() {
   const pathGenerator = d3.geoPath().projection(projection);
   const graticule = d3.geoGraticule().step(isRegional2D ? [10, 10] : [20, 20]);
 
-  // Lignes de rhumbs dorées subtiles dans l'arrière-plan céleste
-  const rhumbG = svg.append('g')
-    .attr('stroke', isRegional2D ? '#8b261d' : '#dfc17b')
-    .attr('stroke-opacity', isRegional2D ? 0.14 : 0.09)
-    .attr('stroke-width', 0.7);
+  const rhumbG = svg.append('g').attr('stroke', '#8b2e24').attr('stroke-opacity', 0.12).attr('stroke-width', 0.7);
   for (let i = 0; i < 16; i++) {
     const a = (i * Math.PI) / 8;
     rhumbG.append('line')
-      .attr('x1', width / 2).attr('y1', height / 2)
-      .attr('x2', width / 2 + Math.cos(a) * 650).attr('y2', height / 2 + Math.sin(a) * 650);
+      .attr('x1', 110).attr('y1', 360)
+      .attr('x2', 110 + Math.cos(a) * 850).attr('y2', 360 + Math.sin(a) * 850);
   }
 
   if (!isRegional2D) {
     const r = globeBaseScale * globeZoomFactor;
-
-    // Anneau méridien extérieur en laiton gravé
     svg.append('circle')
       .attr('cx', width / 2).attr('cy', height / 2)
-      .attr('r', r + 12)
+      .attr('r', r + 8)
       .attr('fill', 'none')
-      .attr('stroke', '#a67c37')
-      .attr('stroke-opacity', 0.65)
-      .attr('stroke-width', 1.6);
-
-    svg.append('circle')
-      .attr('cx', width / 2).attr('cy', height / 2)
-      .attr('r', r + 7)
-      .attr('fill', 'none')
-      .attr('stroke', '#dfc17b')
-      .attr('stroke-opacity', 0.55)
+      .attr('stroke', '#7a5824')
       .attr('stroke-width', 2)
-      .attr('stroke-dasharray', '3,4');
+      .attr('stroke-dasharray', '4,2');
 
-    // Sphère océanique 3D
     svg.append('path')
       .datum({ type: 'Sphere' })
       .attr('d', pathGenerator)
-      .attr('fill', 'url(#midnightOceanSphere)')
-      .attr('stroke', '#dfc17b')
-      .attr('stroke-width', 1.8)
-      .attr('filter', 'url(#globeHalo)');
+      .attr('fill', 'url(#antiqueSphereVellum)')
+      .attr('stroke', '#261d17')
+      .attr('stroke-width', 2)
+      .attr('filter', 'url(#globeShadow)');
   } else {
     svg.append('rect')
       .attr('width', width).attr('height', height)
-      .attr('fill', '#e5d3ae');
+      .attr('fill', '#e5d5b3');
   }
 
-  // Méridiens & Parallèles
   svg.append('path')
     .datum(graticule())
     .attr('d', pathGenerator)
     .attr('fill', 'none')
-    .attr('stroke', isRegional2D ? '#3b2c1e' : '#dfc17b')
-    .attr('stroke-opacity', isRegional2D ? 0.22 : 0.18)
+    .attr('stroke', '#3b2c1e')
+    .attr('stroke-opacity', isRegional2D ? 0.24 : 0.2)
     .attr('stroke-width', 0.65);
 
-  // Ligne équinoxiale
   svg.append('path')
     .datum({
       type: 'LineString',
@@ -574,43 +546,39 @@ function renderAtlasMap() {
     })
     .attr('d', pathGenerator)
     .attr('fill', 'none')
-    .attr('stroke', isRegional2D ? '#8b261d' : '#dfc17b')
+    .attr('stroke', '#8b2e24')
     .attr('stroke-opacity', 0.55)
     .attr('stroke-width', 1.1)
     .attr('stroke-dasharray', '5,3');
 
-  // Continents
   if (worldCountriesGeo) {
     svg.append('g')
       .selectAll('path')
       .data(worldCountriesGeo.features)
       .join('path')
       .attr('d', pathGenerator)
-      .attr('fill', isRegional2D ? '#cbb182' : 'url(#amberContinents)')
-      .attr('stroke', isRegional2D ? '#231912' : '#3a2210')
-      .attr('stroke-width', isRegional2D ? 0.9 : 0.6)
+      .attr('fill', '#c8af82')
+      .attr('stroke', '#261d17')
+      .attr('stroke-width', isRegional2D ? 0.95 : 0.65)
       .attr('stroke-linejoin', 'round');
   }
 
-  // Rose des vents en laiton et ivoire
-  const rose = svg.append('g').attr('transform', 'translate(68, 372)');
-  rose.append('circle').attr('r', 28).attr('fill', '#18110c').attr('fill-opacity', 0.88).attr('stroke', '#dfc17b').attr('stroke-width', 1.4);
-  rose.append('circle').attr('r', 22).attr('fill', 'none').attr('stroke', '#a67c37').attr('stroke-width', 0.8);
-  rose.append('polygon').attr('points', '0,-31 5,0 0,31 -5,0').attr('fill', '#8b261d');
-  rose.append('polygon').attr('points', '-31,0 0,-5 31,0 0,5').attr('fill', '#dfc17b');
-  rose.append('text').attr('y', -35).attr('text-anchor', 'middle').attr('font-family', 'Cinzel, serif').attr('font-size', '9.5').attr('font-weight', 'bold').attr('fill', isRegional2D ? '#231912' : '#dfc17b').text('N');
+  const rose = svg.append('g').attr('transform', 'translate(68, 380)');
+  rose.append('circle').attr('r', 28).attr('fill', '#f4e7cb').attr('fill-opacity', 0.8).attr('stroke', '#261d17').attr('stroke-width', 1);
+  rose.append('circle').attr('r', 22).attr('fill', 'none').attr('stroke', '#8b2e24').attr('stroke-width', 0.7);
+  rose.append('polygon').attr('points', '0,-31 5,0 0,31 -5,0').attr('fill', '#8b2e24');
+  rose.append('polygon').attr('points', '-31,0 0,-5 31,0 0,5').attr('fill', '#261d17');
+  rose.append('text').attr('y', -35).attr('text-anchor', 'middle').attr('font-family', 'Cinzel, serif').attr('font-size', '9').attr('font-weight', 'bold').attr('fill', '#261d17').text('N');
 
-  // Mention calligraphique
   svg.append('text')
-    .attr('x', 725).attr('y', 38)
+    .attr('x', 715).attr('y', 42)
     .attr('text-anchor', 'end')
     .attr('font-family', 'Cormorant Garamond, serif')
     .attr('font-style', 'italic')
-    .attr('font-size', '14')
-    .attr('fill', isRegional2D ? '#4a3a28' : '#dfc17b')
-    .text(isRegional2D ? 'Charta Regionalis · Anno MDLXXIX' : 'Orbis Terrarum · Mare Nocturnum');
+    .attr('font-size', '13')
+    .attr('fill', '#4a3a28')
+    .text(isRegional2D ? 'Charta Regionalis · Anno MDLXXIX' : 'Orbis Terrarum · Mare Oceanum');
 
-  // Sceaux de cire carmin & laiton des escales
   const pinsLayer = svg.append('g');
   visiblePlaces.forEach(p => {
     if (!isRegional2D) {
@@ -633,33 +601,33 @@ function renderAtlasMap() {
       });
 
     if (isSel) {
-      g.append('circle').attr('r', 17).attr('fill', '#dfc17b').attr('class', 'pin-halo');
+      g.append('circle').attr('r', 16).attr('fill', '#8b2e24').attr('class', 'pin-halo');
     }
     g.append('circle')
-      .attr('r', isSel ? 9.5 : 7)
-      .attr('fill', isSel ? '#8b261d' : '#18110c')
-      .attr('stroke', '#dfc17b')
+      .attr('r', isSel ? 9 : 6.5)
+      .attr('fill', isSel ? '#8b2e24' : '#261d17')
+      .attr('stroke', '#f9f3e6')
       .attr('stroke-width', 2);
 
-    g.append('circle').attr('r', 2.5).attr('fill', '#f7efe0');
+    g.append('circle').attr('r', 2.4).attr('fill', '#cfa458');
 
-    const tagW = Math.min(156, Math.max(90, label.length * 6.8 + 20));
-    const tag = g.append('g').attr('transform', `translate(0, ${isSel ? -18 : -15})`);
+    const tagW = Math.min(150, Math.max(88, label.length * 6.8 + 20));
+    const tag = g.append('g').attr('transform', `translate(0, ${isSel ? -17 : -14})`);
     tag.append('rect')
       .attr('x', -tagW / 2).attr('y', -15)
-      .attr('width', tagW).attr('height', 18)
-      .attr('rx', 9)
-      .attr('fill', isSel ? '#8b261d' : '#f7efe0')
+      .attr('width', tagW).attr('height', 17)
+      .attr('rx', 8)
+      .attr('fill', isSel ? '#8b2e24' : '#f9f3e6')
       .attr('fill-opacity', 0.96)
-      .attr('stroke', isSel ? '#dfc17b' : '#231912')
-      .attr('stroke-width', 1.1);
+      .attr('stroke', '#261d17')
+      .attr('stroke-width', 1);
     tag.append('text')
-      .attr('y', -3.5)
+      .attr('y', -4)
       .attr('text-anchor', 'middle')
       .attr('font-family', 'Plus Jakarta Sans, sans-serif')
       .attr('font-size', '9')
       .attr('font-weight', '700')
-      .attr('fill', isSel ? '#f7efe0' : '#231912')
+      .attr('fill', isSel ? '#f9f3e6' : '#261d17')
       .text(label.length > 22 ? label.slice(0, 21) + '…' : label);
   });
 }
@@ -882,13 +850,13 @@ function renderStoryMedia(place) {
       const active = idx === safeIdx;
       return `
         <button onclick="selectStoryShot(${idx})"
-          class="shrink-0 w-28 rounded-lg overflow-hidden border-2 transition-all text-left bg-[#18110c] ${
-            active ? 'border-[#dfc17b] scale-[1.02] shadow-md' : 'border-transparent opacity-75 hover:opacity-100'
+          class="shrink-0 w-32 rounded-xl overflow-hidden border-2 transition-all text-left bg-[#16110d] ${
+            active ? 'border-[#cfa458] scale-[1.02] shadow-md' : 'border-transparent opacity-75 hover:opacity-100'
           }">
           <img src="${getDriveThumbUrl(s.driveId, 360)}" alt="${s.code}"
             onerror="this.src='${fallbackUrl}'"
-            class="w-full h-14 object-cover block" />
-          <span class="block px-2 py-1 text-[10px] truncate text-[#f7efe0] font-medium">
+            class="w-full h-16 object-cover block" />
+          <span class="block px-2 py-1 text-[10px] truncate text-[#f9f3e6] font-medium">
             ${s.code}
           </span>
         </button>
@@ -906,7 +874,7 @@ function selectStoryShot(idx) {
 }
 
 /* ==========================================================================
-   7. SÉLECTION D'UNE ESCALE & RENDU DU MANUSCRIT DOUBLE PAGE
+   7. SÉLECTION D'UNE ESCALE & RENDU DU MANUSCRIT
    ========================================================================== */
 function selectPlace(placeId, triggerFlyTo = true) {
   if (slideshowTimer) {
@@ -919,7 +887,7 @@ function selectPlace(placeId, triggerFlyTo = true) {
   const place = getCurrentPlace();
 
   if (triggerFlyTo) {
-    flyGlobeToPlace(place, false);
+    flyGlobeToPlace(place, true);
   } else {
     renderAtlasMap();
   }
@@ -1083,8 +1051,8 @@ function setPuzzleDifficulty(n) {
     const btn = document.getElementById('diffBtn' + sz);
     if (!btn) return;
     btn.className = sz === n
-      ? 'px-3 py-1.5 rounded-full text-xs font-bold bg-[#231912] text-[#f7efe0] transition-all'
-      : 'px-3 py-1.5 rounded-full text-xs font-bold bg-[#f7efe0] text-[#231912] border border-[#231912]/15 transition-all';
+      ? 'px-3 py-1.5 rounded-full text-xs font-bold bg-[#241b15] text-[#fbf7ef] transition-all'
+      : 'px-3 py-1.5 rounded-full text-xs font-bold bg-[#fbf7ef] text-[#241b15] border border-[#241b15]/15 transition-all';
   });
   shuffleAndStartPuzzle();
 }
@@ -1110,11 +1078,11 @@ function setPuzzle3DMode(enable3D) {
 
   if (b2 && b3) {
     b2.className = !puzzleIs3D
-      ? 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#231912] text-[#f7efe0] transition-all'
-      : 'px-3.5 py-1.5 rounded-full text-xs font-bold text-[#574739] hover:text-[#231912] transition-all';
+      ? 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#241b15] text-[#fbf7ef] transition-all'
+      : 'px-3.5 py-1.5 rounded-full text-xs font-bold text-[#5c4e41] hover:text-[#241b15] transition-all';
     b3.className = puzzleIs3D
-      ? 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#231912] text-[#f7efe0] transition-all'
-      : 'px-3.5 py-1.5 rounded-full text-xs font-bold text-[#574739] hover:text-[#231912] transition-all';
+      ? 'px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#241b15] text-[#fbf7ef] transition-all'
+      : 'px-3.5 py-1.5 rounded-full text-xs font-bold text-[#5c4e41] hover:text-[#241b15] transition-all';
   }
   preparePuzzleImageAndStart();
 }
@@ -1192,7 +1160,7 @@ function renderPuzzleBoard() {
           background-size: ${n * 100}% ${n * 100}%;
           background-position: ${posX}% ${posY}%;
         ">
-        <span class="absolute bottom-1 right-1 text-[10px] font-bold bg-[#231912]/85 text-[#f7efe0] px-1.5 py-0.2 rounded-full pointer-events-none">
+        <span class="absolute bottom-1 right-1 text-[10px] font-bold bg-[#241b15]/80 text-[#fbf7ef] px-1.5 py-0.2 rounded-full pointer-events-none">
           ${pieceId + 1}
         </span>
       </div>
@@ -1240,7 +1208,7 @@ function sharePuzzleWin() {
 }
 
 /* ==========================================================================
-   9. QUIZ, FICHE IMPRIMABLE, MÉDAILLONS ÉPOQUES & RÉPERTOIRE
+   9. QUIZ, FICHE IMPRIMABLE, FILTRES ÉPOQUES & RÉPERTOIRE
    ========================================================================== */
 function renderQuizPanel(place) {
   const data = place[lang];
@@ -1262,20 +1230,20 @@ function renderQuizPanel(place) {
     const answered = chosen !== undefined;
 
     return `
-      <div class="bg-[#e2cfa9]/70 border border-[#a67c37]/30 p-5 rounded-2xl space-y-3">
-        <p class="font-display font-bold text-base sm:text-lg text-[#231912]">
+      <div class="bg-[#eadec8]/70 border border-[#9e7330]/25 p-5 rounded-2xl space-y-3">
+        <p class="font-display font-bold text-base sm:text-lg text-[#241b15]">
           ${qIdx + 1}. ${item.q}
         </p>
         <div class="space-y-2">
           ${item.options.map((opt, optIdx) => {
-            let cls = 'bg-[#f7efe0] border-[#231912]/15 text-[#231912] hover:border-[#8b261d]';
+            let cls = 'bg-[#fbf7ef] border-[#241b15]/15 text-[#241b15] hover:border-[#8b2e24]';
             if (answered) {
               if (optIdx === item.answer) {
-                cls = 'bg-[#231912] text-[#f7efe0] border-[#dfc17b] font-semibold';
+                cls = 'bg-[#241b15] text-[#fbf7ef] border-[#241b15] font-semibold';
               } else if (optIdx === chosen) {
-                cls = 'bg-[#8b261d] text-[#f7efe0] border-[#8b261d]';
+                cls = 'bg-[#8b2e24] text-[#fbf7ef] border-[#8b2e24]';
               } else {
-                cls = 'bg-[#f7efe0]/60 text-[#786858] border-[#231912]/10';
+                cls = 'bg-[#fbf7ef]/60 text-[#786858] border-[#241b15]/10';
               }
             }
             return `
@@ -1287,8 +1255,8 @@ function renderQuizPanel(place) {
           }).join('')}
         </div>
         ${answered ? `
-          <div class="pt-2.5 border-t border-[#231912]/12 text-xs text-[#3d3024]">
-            <strong class="${chosen === item.answer ? 'text-[#231912]' : 'text-[#8b261d]'}">
+          <div class="pt-2.5 border-t border-[#241b15]/12 text-xs text-[#3d3229]">
+            <strong class="${chosen === item.answer ? 'text-[#241b15]' : 'text-[#8b2e24]'}">
               ${chosen === item.answer ? (lang === 'fr' ? '✓ Exact :' : '✓ Correct:') : (lang === 'fr' ? '✗ Réponse :' : '✗ Answer:')}
             </strong>
             ${item.explanation}
@@ -1334,15 +1302,15 @@ function renderWorksheetAndLibrary(place) {
   const libContainer = document.getElementById('curatedResourcesList');
   if (libContainer) {
     libContainer.innerHTML = data.resources.map(res => `
-      <div class="bg-[#e2cfa9]/70 border border-[#a67c37]/30 p-4 rounded-2xl flex flex-col justify-between gap-2">
+      <div class="bg-[#eadec8]/70 border border-[#9e7330]/25 p-4 rounded-2xl flex flex-col justify-between gap-2">
         <div>
-          <span class="text-[10px] uppercase tracking-wider font-bold text-[#8b261d]">${res.type}</span>
-          <h4 class="font-display font-bold text-base text-[#231912] mt-0.5">${res.title}</h4>
-          <p class="text-xs text-[#574739] mt-1 leading-relaxed">${res.note}</p>
+          <span class="text-[10px] uppercase tracking-wider font-bold text-[#9e7330]">${res.type}</span>
+          <h4 class="font-display font-bold text-base text-[#241b15] mt-0.5">${res.title}</h4>
+          <p class="text-xs text-[#5c4e41] mt-1 leading-relaxed">${res.note}</p>
         </div>
-        <div class="pt-2 border-t border-[#231912]/10 flex items-center justify-between text-[11px] text-[#6e5d4f]">
+        <div class="pt-2 border-t border-[#241b15]/10 flex items-center justify-between text-[11px] text-[#786858]">
           <span>PLACE & ERA · ${place.code}</span>
-          <span class="font-bold text-[#8b261d]">${lang === 'fr' ? 'Suggestion' : 'Curated'}</span>
+          <span class="font-bold text-[#8b2e24]">${lang === 'fr' ? 'Suggestion' : 'Curated'}</span>
         </div>
       </div>
     `).join('');
@@ -1377,7 +1345,7 @@ function renderQuickPlaceCards() {
   }
 
   if (visible.length === 0) {
-    grid.innerHTML = `<p class="col-span-full text-center text-xs text-[#cbbca4] py-4">${
+    grid.innerHTML = `<p class="col-span-full text-center text-xs text-[#5c4e41] py-4">${
       lang === 'fr' ? 'Aucune escale ne combine cette époque et cette collection.' : 'No stops match both this era and collection.'
     }</p>`;
     return;
@@ -1388,17 +1356,17 @@ function renderQuickPlaceCards() {
     const data = p[lang];
     return `
       <button onclick="selectPlaceAndOpenManuscript('${p.id}')"
-        class="text-left p-3 rounded-2xl transition-all ${
+        class="text-left p-3 rounded-2xl border transition-all ${
           isSel
-            ? 'ivory-pill-active shadow-lg scale-[1.02]'
-            : 'brass-label-plaque hover:border-[#dfc17b]'
+            ? 'bg-[#241b15] text-[#fbf7ef] border-[#cfa458] shadow-md'
+            : 'bg-[#fbf7ef] text-[#241b15] border-[#9e7330]/30 hover:border-[#8b2e24]'
         }">
-        <div class="flex items-center justify-between gap-1 text-[10px] uppercase tracking-wider ${isSel ? 'text-[#681a12]' : 'text-[#dfc17b]'} font-bold">
+        <div class="flex items-center justify-between gap-1 text-[10px] uppercase tracking-wider ${isSel ? 'text-[#e5c17b]' : 'text-[#8b2e24]'} font-bold">
           <span>${p.code}</span>
           <span class="truncate">${data.eraBadge}</span>
         </div>
-        <div class="font-display font-bold text-sm truncate mt-1 ${isSel ? 'text-[#160f09]' : 'text-[#f7efe0]'}">${data.title}</div>
-        <div class="text-[11px] truncate mt-0.5 ${isSel ? 'text-[#2b1d14]' : 'text-[#cbbca4]'}">${data.location}</div>
+        <div class="font-display font-bold text-sm truncate mt-1">${data.title}</div>
+        <div class="text-[11px] truncate mt-0.5 ${isSel ? 'text-[#e6dac6]/80' : 'text-[#5c4e41]'}">${data.location}</div>
       </button>
     `;
   }).join('');
@@ -1417,38 +1385,38 @@ function renderEditorialDirectory() {
       : (p.shots && p.shots[0] ? getDriveThumbUrl(p.shots[0].driveId, 700) : fallbackUrl);
 
     return `
-      <article class="bg-[#f7efe0] text-[#231912] border-2 border-[#a67c37]/60 hover:border-[#dfc17b] rounded-2xl overflow-hidden shadow-xl flex flex-col justify-between transition-all">
+      <article class="bg-[#fbf7ef] border border-[#9e7330]/35 hover:border-[#8b2e24] rounded-2xl overflow-hidden shadow-sm hover:shadow-xl flex flex-col justify-between transition-all">
         <div>
-          <div onclick="selectPlaceAndOpenManuscript('${p.id}')" class="cursor-pointer relative h-48 bg-[#18110c] overflow-hidden">
+          <div onclick="selectPlaceAndOpenManuscript('${p.id}')" class="cursor-pointer relative h-48 bg-[#16110d] overflow-hidden">
             <img src="${thumbSrc}" alt="${data.title}" onerror="this.src='${fallbackUrl}'"
               class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-gradient-to-t from-[#18110c]/90 via-transparent to-transparent"></div>
-            <span class="absolute top-3 left-3 bg-[#18110c]/85 backdrop-blur-xs border border-[#dfc17b]/50 text-[#dfc17b] px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">
+            <div class="absolute inset-0 bg-gradient-to-t from-[#16110d]/85 via-transparent to-transparent"></div>
+            <span class="absolute top-3 left-3 bg-[#16110d]/85 backdrop-blur-xs border border-[#cfa458]/45 text-[#e5c17b] px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">
               ${p.code} · ${data.eraBadge}
             </span>
-            <div class="absolute bottom-3 left-3.5 right-3.5 text-[#f7efe0]">
+            <div class="absolute bottom-3 left-3.5 right-3.5 text-[#fbf7ef]">
               <h3 class="font-engraved font-bold text-lg sm:text-xl leading-tight">${data.title}</h3>
-              <p class="text-[11px] text-[#dfd0b2]">${data.location}</p>
+              <p class="text-[11px] text-[#e6dac6]/90">${data.location}</p>
             </div>
           </div>
 
           <div onclick="selectPlaceAndOpenManuscript('${p.id}')" class="cursor-pointer p-4 space-y-1.5">
-            <span class="text-[10px] uppercase tracking-wider font-bold text-[#8b261d]">${data.collection}</span>
-            <p class="font-editorial italic text-base text-[#2b2017] line-clamp-2 leading-snug">
+            <span class="text-[10px] uppercase tracking-wider font-bold text-[#8b2e24]">${data.collection}</span>
+            <p class="font-editorial italic text-base text-[#2e241d] line-clamp-2 leading-snug">
               « ${data.centralQuestion} »
             </p>
           </div>
         </div>
 
-        <div class="px-4 py-3 bg-[#e2cfa9]/75 border-t border-[#6e4e1e]/20 flex items-center justify-between">
+        <div class="px-4 py-3 bg-[#eadec8]/65 border-t border-[#241b15]/10 flex items-center justify-between">
           <button onclick="selectPlaceAndOpenManuscript('${p.id}')"
-            class="text-xs font-engraved font-bold text-[#8b261d] hover:text-[#231912] transition-colors">
+            class="text-xs font-bold text-[#8b2e24] hover:text-[#241b15] transition-colors">
             ${lang === 'fr' ? 'Ouvrir le manuscrit →' : 'Open Manuscript →'}
           </button>
 
           <button onclick="toggleHeartVote('${p.id}')"
-            class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#8b261d]/40 text-xs font-bold transition-all ${
-              hv.voted ? 'bg-[#8b261d] text-[#f7efe0]' : 'bg-[#f7efe0] text-[#8b261d] hover:bg-[#8b261d] hover:text-[#f7efe0]'
+            class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#8b2e24]/35 text-xs font-bold transition-all ${
+              hv.voted ? 'bg-[#8b2e24] text-[#fbf7ef]' : 'bg-[#fbf7ef] text-[#8b2e24] hover:bg-[#8b2e24] hover:text-[#fbf7ef]'
             }">
             <span>${hv.voted ? '♥' : '♡'}</span>
             <span>${hv.count}</span>
@@ -1468,7 +1436,9 @@ function renderFilterPills() {
       return `
         <button onclick="filterByEra('${k}')"
           class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
-            active ? 'ivory-pill-active' : 'ivory-pill'
+            active
+              ? 'ivory-pill-active'
+              : 'ivory-pill'
           }">
           ${eras[k]}
         </button>
@@ -1484,7 +1454,9 @@ function renderFilterPills() {
       return `
         <button onclick="filterByTheme('${k}')"
           class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
-            active ? 'ivory-pill-active' : 'ivory-pill'
+            active
+              ? 'ivory-pill-active'
+              : 'ivory-pill'
           }">
           ${themes[k]}
         </button>
@@ -1515,7 +1487,7 @@ function renderHeroQuickPrompts() {
     const p = PLACES.find(x => x.id === pid);
     return `
       <button onclick="triggerSampleQuestion('${p.id}')"
-        class="px-3 py-1 rounded-full bg-[#e2cfa9]/90 hover:bg-[#8b261d] hover:text-[#f7efe0] border border-[#6e4e1e]/35 text-[11px] font-semibold text-[#231912] transition-colors">
+        class="px-2.5 py-1 rounded-full bg-[#eadec8]/85 hover:bg-[#8b2e24] hover:text-[#fbf7ef] border border-[#241b15]/15 text-[11px] font-medium text-[#241b15] transition-colors">
         ${p[lang].sampleQuestion}
       </button>
     `;
@@ -1566,11 +1538,11 @@ function setLanguage(newLang) {
   const btnFr = document.getElementById('langBtnFr');
   const btnEn = document.getElementById('langBtnEn');
   btnFr.className = lang === 'fr'
-    ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#dfc17b] text-[#160f09] transition-all'
-    : 'px-3 py-1 rounded-full text-xs font-bold text-[#f7efe0] hover:text-[#dfc17b] transition-all';
+    ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#cfa458] text-[#16110d] transition-all'
+    : 'px-3 py-1 rounded-full text-xs font-bold text-[#fbf7ef] hover:text-[#cfa458] transition-all';
   btnEn.className = lang === 'en'
-    ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#dfc17b] text-[#160f09] transition-all'
-    : 'px-3 py-1 rounded-full text-xs font-bold text-[#f7efe0] hover:text-[#dfc17b] transition-all';
+    ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#cfa458] text-[#16110d] transition-all'
+    : 'px-3 py-1 rounded-full text-xs font-bold text-[#fbf7ef] hover:text-[#cfa458] transition-all';
 
   const t = UI_STRINGS[lang];
   document.getElementById('uiHeaderSubtitle').textContent = t.headerSubtitle;
@@ -1582,8 +1554,8 @@ function setLanguage(newLang) {
   document.getElementById('uiHeroSearchLabel').textContent = t.heroSearchLabel;
   document.getElementById('questionSearchInput').placeholder = t.searchPlaceholder;
   document.getElementById('uiSearchBtn').textContent = t.searchBtn;
-  document.getElementById('uiErasLabel').textContent = t.erasLabel.replace(/\s*:$/, '');
-  document.getElementById('uiCollectionsLabel').textContent = t.collectionsLabel.replace(/\s*:$/, '');
+  document.getElementById('uiErasLabel').textContent = t.erasLabel;
+  document.getElementById('uiCollectionsLabel').textContent = t.collectionsLabel;
   document.getElementById('uiMapKicker').textContent = t.mapKicker;
   document.getElementById('uiStopsLabel').textContent = t.stopsLabel;
   document.getElementById('uiClickStopHint').textContent = t.clickStopHint;
