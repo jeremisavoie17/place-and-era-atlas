@@ -1,1 +1,214 @@
+:root {
+  --walnut-desk: #16110d;
+  --walnut-soft: #221a14;
+  --vellum-base: #f5ede0;
+  --vellum-aged: #eadec8;
+  --vellum-deep: #dfd0b4;
+  --vellum-soft: #fbf7ef;
+  --ink-iron: #241b15;
+  --ink-muted: #5c4e41;
+  --crimson-seal: #8b2e24;
+  --brass-antique: #9e7330;
+  --brass-bright: #cfa458;
+}
 
+* {
+  -webkit-tap-highlight-color: transparent;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--vellum-base);
+  color: var(--ink-iron);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.font-engraved { font-family: 'Cinzel', 'Playfair Display', Georgia, serif; }
+.font-display { font-family: 'Playfair Display', Georgia, serif; }
+.font-editorial { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Texture parchemin subtile pleine largeur (sans bordures latérales) */
+.parchment-surface {
+  background-color: var(--vellum-base);
+  background-image:
+    radial-gradient(ellipse at top center, rgba(251, 247, 239, 0.75) 0%, rgba(234, 222, 200, 0.35) 100%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='paperGrain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='1 0 0 0 0  0 0.96 0 0 0  0 0 0.88 0 0  0 0 0 0.045 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paperGrain)'/%3E%3C/svg%3E");
+}
+
+/* Séparateurs déchirés fins */
+.torn-bottom-divider {
+  height: 12px;
+  background-color: var(--vellum-aged);
+  clip-path: polygon(
+    0% 0%, 100% 0%, 100% 35%, 96% 85%, 91% 25%, 86% 90%, 81% 30%, 75% 88%,
+    69% 22%, 63% 92%, 57% 28%, 51% 85%, 45% 20%, 39% 90%, 33% 26%, 27% 88%,
+    21% 24%, 15% 92%, 9% 30%, 4% 85%, 0% 32%
+  );
+}
+
+.torn-parchment-edge {
+  clip-path: polygon(
+    0% 1.2%, 3.5% 0.3%, 8% 1.4%, 13% 0.2%, 18.5% 1.1%, 24% 0.1%, 30% 1.3%, 36% 0.4%,
+    42% 1.2%, 48% 0.1%, 54% 1.4%, 60% 0.3%, 66% 1.1%, 72% 0.2%, 78% 1.3%, 84% 0.3%,
+    90% 1.2%, 95.5% 0.2%, 100% 1%,
+    99.3% 8%, 100% 16%, 99.1% 25%, 100% 34%, 99.4% 43%, 100% 52%, 99.2% 61%,
+    100% 70%, 99.3% 79%, 100% 88%, 99.4% 98.8%,
+    95% 99.7%, 89% 98.6%, 83% 99.8%, 77% 98.7%, 71% 99.7%, 65% 98.6%, 59% 99.8%,
+    53% 98.8%, 47% 99.7%, 41% 98.6%, 35% 99.8%, 29% 98.7%, 23% 99.7%, 17% 98.6%,
+    11% 99.8%, 5% 98.8%, 0% 99.5%,
+    0.6% 90%, 0% 81%, 0.8% 72%, 0% 63%, 0.5% 54%, 0% 45%, 0.7% 36%, 0% 27%, 0.5% 18%, 0% 9%
+  );
+}
+
+/* Lettrine enluminée */
+.drop-cap::first-letter {
+  float: left;
+  font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+  font-size: 3.7rem;
+  line-height: 0.82;
+  padding: 6px 14px 2px 0;
+  font-weight: 800;
+  color: var(--crimson-seal);
+  text-shadow: 1px 1px 0 rgba(158, 115, 48, 0.3);
+}
+
+/* En-tête vidéo & bandeau interlude du livre ouvert */
+.hero-video-stage {
+  background-color: #130e0b;
+  border-bottom: 1px solid rgba(207, 164, 88, 0.35);
+}
+
+.hero-video-overlay {
+  background:
+    radial-gradient(circle at 25% 45%, rgba(19, 14, 11, 0.38) 0%, rgba(19, 14, 11, 0.76) 100%),
+    linear-gradient(180deg, rgba(19, 14, 11, 0.58) 0%, rgba(19, 14, 11, 0.28) 50%, rgba(19, 14, 11, 0.84) 100%);
+}
+
+.book-interlude-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(19, 14, 11, 0.88) 0%,
+    rgba(19, 14, 11, 0.58) 50%,
+    rgba(19, 14, 11, 0.88) 100%
+  );
+}
+
+/* Grand Globe Terrestre Ancien 3D */
+.antique-globe-stage {
+  background: radial-gradient(circle at 50% 48%, #ede2ca 0%, #d8c6a3 68%, #bfa982 100%);
+  box-shadow:
+    inset 0 0 48px rgba(56, 41, 24, 0.28),
+    0 20px 42px -16px rgba(20, 15, 10, 0.25);
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.antique-globe-stage:active { cursor: grabbing; }
+
+.pin-halo {
+  animation: pulseHalo 2.6s infinite ease-out;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+@keyframes pulseHalo {
+  0% { transform: scale(0.85); opacity: 0.9; }
+  85% { transform: scale(2.4); opacity: 0; }
+  100% { transform: scale(2.4); opacity: 0; }
+}
+
+/* Scène photo nette et cinématographique (sans particules) */
+.cinema-viewport {
+  position: relative;
+  overflow: hidden;
+  background-color: #16110d;
+}
+.ken-burns-motion {
+  animation: cinemaPanZoom 24s ease-in-out infinite alternate;
+  transform-origin: center center;
+}
+@keyframes cinemaPanZoom {
+  0% { transform: scale(1.0) translate(0%, 0%); }
+  50% { transform: scale(1.04) translate(-0.8%, -0.5%); }
+  100% { transform: scale(1.08) translate(0.8%, -0.9%); }
+}
+
+/* Atelier Puzzle 2D & 3D */
+.puzzle-perspective-stage {
+  perspective: 1200px;
+  padding: 16px 4px;
+}
+.puzzle-grid-surface {
+  position: relative;
+  display: grid;
+  background: #2b2119;
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.42s ease;
+}
+.puzzle-surface-2d {
+  transform: rotateX(0deg) rotateZ(0deg);
+  box-shadow: 0 18px 36px -12px rgba(28, 22, 18, 0.32);
+}
+.puzzle-surface-3d {
+  transform-style: preserve-3d;
+  border-radius: 14px;
+  box-shadow: -18px 30px 46px rgba(15, 12, 9, 0.5);
+}
+.puzzle-tile {
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+  background-repeat: no-repeat;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+}
+.puzzle-surface-3d .puzzle-tile {
+  transform-style: preserve-3d;
+  transform: translateZ(12px);
+  box-shadow:
+    -3px 4px 0px #8f7b5e,
+    -6px 8px 0px #5e4f3b,
+    -8px 13px 16px rgba(14, 11, 8, 0.45);
+}
+.puzzle-surface-3d .puzzle-tile:hover {
+  transform: translateZ(26px) translateY(-2px);
+  box-shadow:
+    -4px 6px 0px #cfa458,
+    -8px 11px 0px #785b2b,
+    -12px 20px 22px rgba(14, 11, 8, 0.55);
+  z-index: 20;
+}
+.puzzle-tile-active {
+  outline: 3px solid #cfa458 !important;
+  z-index: 30 !important;
+  transform: translateZ(34px) scale(1.04) !important;
+}
+
+/* Gabarit d'impression PDF 1 page */
+#printableWorksheetArea { display: none; }
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  #appShell, #secretPinModal { display: none !important; }
+  #printableWorksheetArea {
+    display: block !important;
+    width: 100%;
+    padding: 0.4cm 0.6cm;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    color: #111111;
+  }
+  @page {
+    size: letter portrait;
+    margin: 0.7cm;
+  }
+}
