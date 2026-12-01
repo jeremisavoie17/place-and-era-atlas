@@ -593,3 +593,23 @@ body {
 .p3d-w { top: 0; bottom: 0; left: 0; width: var(--bh, 20px); transform-origin: left; transform: rotateY(90deg); background: linear-gradient(90deg, #43301c, #876b48); }
 .p3d-e { top: 0; bottom: 0; right: 0; width: var(--bh, 20px); transform-origin: right; transform: rotateY(-90deg); background: linear-gradient(90deg, #91744f, #3b2a18); }
 /* === PUZZLE-3D-INTERACTIVE-END === */
+
+/* === BOOK-MARGINS-FIX-START === */
+@media (min-width: 1024px) {
+  .real-book-stage {
+    max-width: 1560px !important;
+    min-height: 770px !important;
+    padding: 6.8% 0 7.4% 0 !important;
+  }
+  .book-five-col-grid {
+    grid-template-columns: 19.8% minmax(0, 1fr) 13.4% minmax(0, 1fr) 19.8% !important;
+  }
+}
+#manuscriptSection #storyNarrative { font-size: 17.5px !important; line-height: 1.6 !important; }
+#manuscriptSection #storyQuestion { font-size: 18.5px !important; line-height: 1.42 !important; }
+#manuscriptSection #storyContext,
+#manuscriptSection #storyAtmosphere { font-size: 16.5px !important; line-height: 1.55 !important; }
+#manuscriptSection #dossierTitle { font-size: 28px !important; }
+#manuscriptSection .montaigne-leather-plaque { padding: 13px 16px !important; }
+#manuscriptSection #storyQuoteText { font-size: 16px !important; line-height: 1.5 !important; }
+/* === BOOK-MARGINS-FIX-END === */
