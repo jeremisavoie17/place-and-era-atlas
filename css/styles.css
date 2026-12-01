@@ -567,9 +567,29 @@ body {
 /* === MATURE-HEADER-END === */
 
 /* === PUZZLE-3D-INTERACTIVE-START === */
-.puzzle-3d-shell { perspective: 1100px; }
-.puzzle-3d-cube-stage { transform-style: preserve-3d; transition: transform 180ms ease-out; }
-.puzzle-piece-3d { transform-style: preserve-3d; transition: transform 180ms ease, box-shadow 180ms ease; box-shadow: 0 8px 18px rgba(0,0,0,0.42); }
-.puzzle-piece-3d:hover { transform: translateZ(14px) scale(1.02); }
+.puzzle-3d-shell { perspective: 1200px; overflow: visible !important; padding: 20px 10px 26px 10px; }
+.puzzle-3d-cube-stage {
+  overflow: visible !important;
+  transform-style: preserve-3d !important;
+  transition: transform 150ms ease-out;
+  background: linear-gradient(145deg, #2b1b10 0%, #150c07 100%) !important;
+  border: 2px solid #c79a46 !important;
+  border-radius: 4px !important;
+  box-shadow: 0 28px 48px rgba(0,0,0,0.65);
+}
+.puzzle-piece-3d {
+  position: relative;
+  overflow: visible !important;
+  transform-style: preserve-3d !important;
+  transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1), filter 150ms ease;
+  border: 1px solid rgba(223, 193, 123, 0.45);
+}
+.puzzle-piece-3d:hover { filter: brightness(1.08); }
+.puzzle-piece-locked { box-shadow: inset 0 0 0 1.5px rgba(223, 193, 123, 0.85); }
 .puzzle-piece-drag-over { outline: 2px dashed #dfc17b; outline-offset: -3px; }
+.p3d-wall { position: absolute; pointer-events: none; }
+.p3d-n { top: 0; left: 0; right: 0; height: var(--bh, 20px); transform-origin: top; transform: rotateX(-90deg); background: linear-gradient(180deg, #6b5337, #332415); }
+.p3d-s { bottom: 0; left: 0; right: 0; height: var(--bh, 20px); transform-origin: bottom; transform: rotateX(90deg); background: linear-gradient(0deg, #a6875e 0%, #594228 65%, #2b1d10 100%); }
+.p3d-w { top: 0; bottom: 0; left: 0; width: var(--bh, 20px); transform-origin: left; transform: rotateY(90deg); background: linear-gradient(90deg, #43301c, #876b48); }
+.p3d-e { top: 0; bottom: 0; right: 0; width: var(--bh, 20px); transform-origin: right; transform: rotateY(-90deg); background: linear-gradient(90deg, #91744f, #3b2a18); }
 /* === PUZZLE-3D-INTERACTIVE-END === */
