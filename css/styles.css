@@ -355,3 +355,173 @@ body {
     margin: 0.7cm;
   }
 }
+
+/* === BOOK-SPREAD-START === */
+.desk-wood-section {
+  background-color: #120b07 !important;
+  background-image: radial-gradient(circle at 50% 45%, #24150c 0%, #120b07 78%) !important;
+}
+
+.real-book-stage {
+  position: relative;
+  width: 100%;
+  max-width: 1460px;
+  margin: 0 auto;
+  background-color: #dec89e;
+  border: 2px solid #5c3d1e;
+  border-radius: 10px;
+  padding: 24px 18px;
+  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.85);
+}
+
+@media (min-width: 1024px) {
+  .real-book-stage {
+    background-color: transparent;
+    background-image: url("https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/book-spread.jpg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: none;
+    border-radius: 0;
+    min-height: 760px;
+    padding: 5.8% 18.8% 7.6% 19.4%;
+    box-shadow:
+      inset 0 26px 38px #120b07,
+      inset 0 -26px 38px #120b07,
+      inset 26px 0 38px #120b07,
+      inset -26px 0 38px #120b07;
+  }
+}
+
+.book-two-pages {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .book-two-pages {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 7.8%;
+    align-items: start;
+  }
+}
+
+.mounted-archival-plate {
+  position: relative;
+  background: #f6ecd6;
+  padding: 6px;
+  border: 1px solid rgba(92, 64, 30, 0.48);
+  box-shadow: 0 12px 26px rgba(24, 15, 8, 0.42);
+  transform: rotate(-0.35deg);
+}
+
+.ink-rule-divider {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(92,64,30,0.45) 0%, rgba(92,64,30,0.18) 80%, transparent 100%);
+}
+
+.drop-cap::first-letter {
+  float: left;
+  font-family: 'Cinzel', 'Playfair Display', Georgia, serif;
+  font-size: 3.15rem !important;
+  line-height: 0.9 !important;
+  padding: 9px 13px !important;
+  margin: 3px 12px 4px 0 !important;
+  font-weight: 900 !important;
+  color: #f8e8c8 !important;
+  background: linear-gradient(145deg, #9b291e 0%, #5e150e 100%) !important;
+  border: 2px solid #cfa04c !important;
+  outline: 1px solid #5e150e;
+  outline-offset: 2px;
+  border-radius: 2px !important;
+  box-shadow: 2px 5px 12px rgba(32, 18, 9, 0.38), inset 0 0 0 2px rgba(248, 232, 200, 0.25) !important;
+}
+
+.montaigne-leather-plaque {
+  position: relative;
+  background: radial-gradient(ellipse at center, #4a301e 0%, #2a190f 100%);
+  border: 2px solid #1c1009;
+  border-radius: 5px;
+  padding: 15px 18px;
+  box-shadow: 0 10px 20px rgba(22, 13, 6, 0.48), inset 0 1px 0 rgba(255, 226, 170, 0.22);
+}
+
+.montaigne-leather-plaque::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1.5px dashed rgba(218, 180, 108, 0.52);
+  border-radius: 3px;
+  pointer-events: none;
+}
+
+.brass-rivet {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff2c6 0%, #c7953d 55%, #52350d 100%);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.85);
+  z-index: 2;
+}
+
+.book-tab-bar button.brass-tab,
+.book-tab-bar button.brass-tab-active {
+  border-radius: 3px !important;
+  padding: 8px 12px !important;
+  font-family: 'Cinzel', Georgia, serif !important;
+  font-size: 11.5px !important;
+  letter-spacing: 0.04em !important;
+  text-transform: none !important;
+}
+
+.book-tab-bar button.brass-tab {
+  background: linear-gradient(180deg, #dfcaa2 0%, #bfa16d 100%) !important;
+  border: 1.5px solid #6e4e22 !important;
+  color: #23170e !important;
+  box-shadow: 0 3px 7px rgba(28, 18, 9, 0.28), inset 0 1px 0 rgba(255, 248, 230, 0.55) !important;
+}
+
+.book-tab-bar button.brass-tab-active {
+  background: linear-gradient(180deg, #38281c 0%, #1d140d 100%) !important;
+  border: 1.5px solid #cfa04c !important;
+  color: #f7ebd2 !important;
+  box-shadow: 0 4px 10px rgba(18, 11, 5, 0.5), inset 0 1px 0 rgba(223, 193, 123, 0.35) !important;
+}
+
+#manuscriptSection #dossierHeartBtn {
+  border-radius: 3px !important;
+  padding: 4px 10px !important;
+  background: rgba(139, 38, 29, 0.12) !important;
+  border: 1px solid rgba(139, 38, 29, 0.45) !important;
+  color: #7d2018 !important;
+  box-shadow: none !important;
+}
+
+#manuscriptSection #storyThumbnailsStrip {
+  background: transparent !important;
+  padding: 6px 0 2px 0 !important;
+}
+
+#manuscriptSection #storyThumbnailsStrip button {
+  width: 5.4rem !important;
+  border-radius: 2px !important;
+  background: #f6ecd6 !important;
+  padding: 2px !important;
+  border: 1px solid rgba(92, 64, 30, 0.45) !important;
+  box-shadow: 0 3px 8px rgba(25, 16, 8, 0.28) !important;
+}
+
+#manuscriptSection #storyThumbnailsStrip button span {
+  color: #2b1d12 !important;
+  font-size: 9px !important;
+}
+
+#manuscriptSection #quizQuestionsContainer > div,
+#manuscriptSection #curatedResourcesList > div {
+  background: rgba(236, 219, 186, 0.38) !important;
+  border: 1px solid rgba(102, 72, 32, 0.35) !important;
+  border-radius: 3px !important;
+}
+/* === BOOK-SPREAD-END === */

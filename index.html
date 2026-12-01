@@ -288,372 +288,311 @@
     <!-- ======================================================================
          ACTE II : LE GRAND MANUSCRIT OUVERT EN DOUBLE PAGE (RELIURE CUIR)
          ====================================================================== -->
-    <main id="manuscriptSection" class="desk-wood-section min-h-screen py-14 sm:py-20 px-3 sm:px-8">
-      <div class="max-w-7xl mx-auto leather-book-cover">
-        <article class="open-book-folio open-book-spread overflow-hidden">
+        <main id="manuscriptSection" class="desk-wood-section py-8 sm:py-12 px-2 sm:px-4 overflow-hidden">
+      <div class="real-book-stage">
 
-          <!-- Bandeau supérieur du registre ouvert + Plaques d'onglets -->
-          <div class="px-5 sm:px-10 pt-7 pb-5 border-b border-[#6e4e1e]/25 flex flex-col lg:flex-row lg:items-end justify-between gap-5">
-            <div>
-              <div class="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.16em] text-[#8b261d] font-bold">
-                <span id="dossierCode">N°1</span>
-                <span class="text-[#a67c37]">•</span>
-                <span id="dossierEraBadge" class="px-2.5 py-0.5 rounded-full bg-[#8b261d]/12 text-[#8b261d]">Renaissance · XVIe s.</span>
-                <span class="text-[#a67c37]">•</span>
-                <span id="dossierCollection">Grandes prouesses humaines</span>
-                <span class="px-2.5 py-0.5 rounded-full bg-[#231912]/10 text-[#574739] text-[10px] font-semibold" id="dossierUnesco">UNESCO 1025</span>
-              </div>
+        <!-- ONGLET 1 : LE MANUSCRIT EN VRAIE DOUBLE-PAGE -->
+        <div id="panelStory">
+          <div class="book-two-pages">
 
-              <h2 id="dossierTitle" class="font-engraved text-3xl sm:text-5xl font-extrabold text-[#231912] leading-tight mt-2">
-                Villa d'Este
-              </h2>
-
-              <div class="mt-2 flex flex-wrap items-center gap-x-5 gap-y-1 text-xs sm:text-sm text-[#574739] font-medium">
-                <span>📍 <strong id="dossierLocation" class="text-[#231912] font-semibold">Tivoli, Latium · Italie</strong></span>
-                <span>⏳ <strong id="dossierEra" class="text-[#231912] font-semibold">Renaissance · v. 1550–1572</strong></span>
-                <span class="text-[#6e5d4f]" id="dossierCoords">41° 57′ 47″ N, 12° 47′ 46″ E</span>
-              </div>
-            </div>
-
-            <div class="flex flex-wrap items-center gap-2">
-              <button id="dossierHeartBtn" onclick="toggleHeartVote(selectedPlaceId)"
-                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-[#8b261d]/40 text-xs font-bold transition-all bg-[#f7efe0] text-[#8b261d] hover:bg-[#8b261d] hover:text-[#f7efe0] shadow-xs">
-                <span id="dossierHeartIcon" class="text-sm leading-none">♡</span>
-                <span id="dossierHeartCount">64</span>
-                <span id="uiHeartLabel" class="hidden sm:inline text-[11px]">Soutenir</span>
-              </button>
-            </div>
-          </div>
-
-          <!-- Barre d'onglets façon plaques gravées -->
-          <div class="px-5 sm:px-10 py-3.5 bg-[#e2cfa9]/55 border-b border-[#6e4e1e]/25 flex gap-2.5 overflow-x-auto no-scrollbar" role="tablist">
-            <button id="tabBtnStory" onclick="switchDossierTab('story')" role="tab"
-              class="brass-tab-active px-5 py-2.5 rounded-xl text-xs sm:text-sm font-engraved font-bold transition-all shrink-0">
-              <span id="uiTabStory">Le Manuscrit</span>
-            </button>
-            <button id="tabBtnGames" onclick="switchDossierTab('games')" role="tab"
-              class="brass-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-engraved font-bold transition-all shrink-0">
-              <span id="uiTabGames">Puzzles 2D & 3D</span>
-            </button>
-            <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab"
-              class="brass-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-engraved font-bold transition-all shrink-0">
-              <span id="uiTabQuiz">Quiz</span>
-            </button>
-            <button id="tabBtnSheet" onclick="switchDossierTab('sheet')" role="tab"
-              class="brass-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-engraved font-bold transition-all shrink-0">
-              <span id="uiTabSheet">Fiche PDF 1 Page</span>
-            </button>
-          </div>
-
-          <!-- ONGLET 1 : DOUBLE PAGE DU MANUSCRIT OUVERT (GAUCHE = VISUELS | DROITE = RÉCIT & MONTAIGNE) -->
-          <div id="panelStory" class="p-5 sm:p-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-
-              <!-- PAGE DE GAUCHE : PLANCHE PHOTOGRAPHIQUE, GALERIE & ÉNIGME -->
-              <div class="lg:col-span-6 space-y-6">
-                <figure class="rounded-xl overflow-hidden">
-                  <div class="cinema-viewport aspect-[16/10] w-full rounded-lg">
+            <!-- PAGE DE GAUCHE : PLANCHE MONTÉE SUR VÉLIN, MINIATURES & ÉNIGME À L'ENCRE -->
+            <div class="space-y-4 text-[#23170e]">
+              <figure>
+                <div class="mounted-archival-plate">
+                  <div class="relative aspect-[16/10] w-full overflow-hidden bg-[#1a120b]">
                     <img id="storyMainPhoto" alt="Illustration du site"
                       class="w-full h-full object-cover block ken-burns-motion" />
-
-                    <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#16110d]/90 via-[#16110d]/35 to-transparent pointer-events-none"></div>
-
-                    <div class="absolute top-3 left-3 right-3 flex items-center justify-between gap-2">
-                      <span id="storyShotBadge"
-                        class="bg-[#16110d]/85 backdrop-blur-xs border border-[#dfc17b]/45 text-[#f7efe0] px-3 py-1 rounded-full text-[11px] font-medium">
-                        Planche I
-                      </span>
-                      <div class="flex items-center gap-1.5">
-                        <button onclick="toggleSlideshowAuto()" id="slideshowBtn"
-                          class="hidden bg-[#16110d]/85 hover:bg-[#dfc17b] hover:text-[#16110d] text-[#f7efe0] border border-[#dfc17b]/45 px-3 py-1 rounded-full text-[11px] font-bold transition-colors">
-                          ▶ Séquence
-                        </button>
-                        <button onclick="toggleCinemaMotion()" id="cinemaMotionBtn"
-                          class="bg-[#f7efe0]/95 hover:bg-[#dfc17b] text-[#16110d] px-3 py-1 rounded-full text-[11px] font-bold transition-colors shadow">
-                          🎬 Mouvement doux
-                        </button>
-                      </div>
-                    </div>
-
-                    <div class="absolute bottom-3 left-3.5 right-3.5 flex flex-wrap items-end justify-between gap-2 text-[#f7efe0]">
-                      <div>
-                        <span id="storyPlateTitle" class="font-display font-bold text-sm sm:text-base block"></span>
-                        <span id="storyPlateSource" class="text-[11px] text-[#dfc17b]/95 block"></span>
-                      </div>
-                      <button onclick="switchDossierTab('games')" id="uiPlayWithPlateBtn"
-                        class="shrink-0 px-3.5 py-1.5 bg-[#dfc17b] hover:bg-[#f3d899] text-[#16110d] text-xs font-bold rounded-full shadow transition-colors">
-                        🧩 Reconstituer la carte →
-                      </button>
-                    </div>
                   </div>
-
-                  <div id="storyThumbnailsStrip" class="mt-2.5 p-2.5 bg-[#241912] rounded-xl flex gap-2.5 overflow-x-auto no-scrollbar"></div>
-                </figure>
-
-                <!-- L'Énigme du lieu sur feuillet encadré -->
-                <div class="bg-[#e2cfa9]/65 border-l-4 border-[#8b261d] p-5 rounded-r-xl shadow-xs">
-                  <p id="uiInquiryLabel" class="text-[11px] uppercase tracking-[0.2em] text-[#8b261d] font-bold mb-1">
-                    L'Énigme du Lieu
-                  </p>
-                  <p id="storyQuestion" class="font-editorial italic font-semibold text-xl sm:text-2xl text-[#231912] leading-snug"></p>
                 </div>
 
-                <!-- L'empreinte du génie humain -->
-                <div class="bg-[#f7efe0]/80 border border-[#a67c37]/35 p-5 rounded-xl">
-                  <h3 id="uiSecretTitle" class="font-engraved font-bold text-sm sm:text-base text-[#231912] mb-1.5">
-                    L'empreinte du génie humain
-                  </h3>
-                  <p id="storyContext" class="text-sm leading-relaxed text-[#3d3024]"></p>
+                <!-- Légende gravée sous la photo (zéro bouton par-dessus l'image) -->
+                <div class="mt-2 flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#4a3725]">
+                  <div>
+                    <strong id="storyPlateTitle" class="font-display text-xs sm:text-sm text-[#23170e]"></strong>
+                    <span class="mx-1">·</span>
+                    <span id="storyShotBadge" class="italic font-editorial text-xs">Planche I</span>
+                    <span id="storyPlateSource" class="hidden"></span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <button onclick="toggleSlideshowAuto()" id="slideshowBtn"
+                      class="hidden underline decoration-[#8b261d]/50 hover:text-[#8b261d] font-semibold">
+                      ▶ Séquence
+                    </button>
+                    <button onclick="toggleCinemaMotion()" id="cinemaMotionBtn"
+                      class="underline decoration-[#6e4e22]/50 hover:text-[#8b261d] font-semibold">
+                      Mouvement doux
+                    </button>
+                    <button onclick="switchDossierTab('games')" id="uiPlayWithPlateBtn"
+                      class="text-[#8b261d] font-bold hover:underline">
+                      Reconstituer la carte →
+                    </button>
+                  </div>
                 </div>
+
+                <div id="storyThumbnailsStrip" class="flex gap-2 overflow-x-auto no-scrollbar"></div>
+              </figure>
+
+              <div class="ink-rule-divider"></div>
+
+              <!-- L'Énigme & le Génie humain imprimés directement à l'encre sur le papier -->
+              <div class="space-y-1">
+                <p id="uiInquiryLabel" class="text-[10px] uppercase tracking-[0.22em] text-[#8b261d] font-engraved font-bold">
+                  L'Énigme du Lieu
+                </p>
+                <p id="storyQuestion" class="font-editorial italic font-semibold text-lg sm:text-[19px] text-[#23170e] leading-snug"></p>
               </div>
 
-              <!-- PAGE DE DROITE : LETTRINE ENLUMINÉE, PLAQUE MONTAIGNE & ACTIONS -->
-              <div class="lg:col-span-6 space-y-6 text-[#231912]">
-                <p id="storyNarrative" class="font-editorial text-xl sm:text-[22px] leading-[1.75] drop-cap"></p>
+              <div class="pt-1 space-y-1">
+                <h3 id="uiSecretTitle" class="font-engraved font-bold text-xs uppercase tracking-[0.14em] text-[#4a3725]">
+                  L'empreinte du génie humain
+                </h3>
+                <p id="storyContext" class="font-editorial text-[15.5px] leading-relaxed text-[#2c1e13]"></p>
+              </div>
+            </div>
 
-                <!-- Plaque cuir & laiton de citation primaire (Montaigne) -->
-                <blockquote class="montaigne-plaque p-6 rounded-2xl text-[#f7efe0] space-y-2.5">
-                  <div class="flex items-center justify-between">
-                    <span id="uiQuoteBadge" class="text-[10px] uppercase tracking-[0.22em] text-[#dfc17b] font-bold">
-                      ❝ Témoignage d'Époque
-                    </span>
-                    <span id="storyQuoteYear" class="text-xs text-[#dfc17b] font-semibold"></span>
+            <!-- PAGE DE DROITE : TITRE GRAVÉ, LETTRINE ENLUMINÉE & PLAQUE DE CUIR MONTAIGNE -->
+            <div class="space-y-4 text-[#23170e]">
+              <header class="border-b border-[#6e4e22]/35 pb-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex flex-wrap items-center gap-1.5 text-[10px] uppercase tracking-[0.16em] text-[#6e4e22] font-bold">
+                    <span id="dossierEraBadge" class="text-[#8b261d]">Renaissance · XVIe s.</span>
+                    <span>•</span>
+                    <span id="dossierCollection">Grandes prouesses humaines</span>
+                    <span>•</span>
+                    <span id="dossierUnesco">UNESCO 1025</span>
                   </div>
-                  <p id="storyQuoteText" class="font-editorial italic text-lg sm:text-xl leading-relaxed text-[#f7efe0]"></p>
-                  <footer class="pt-2 border-t border-[#dfc17b]/25 text-xs text-[#dfd0b2]">
+                  <button id="dossierHeartBtn" onclick="toggleHeartVote(selectedPlaceId)">
+                    <span id="dossierHeartIcon">♡</span>
+                    <span id="dossierHeartCount">64</span>
+                    <span id="uiHeartLabel" class="hidden">Soutenir</span>
+                  </button>
+                </div>
+
+                <h2 class="font-engraved text-2xl sm:text-[32px] font-extrabold tracking-wide leading-tight mt-1">
+                  <span id="dossierCode" class="text-[#8b261d]">N°1</span>
+                  <span class="text-[#8b261d] mx-0.5">·</span>
+                  <span id="dossierTitle" class="text-[#23170e]">Villa d'Este</span>
+                </h2>
+
+                <p class="font-editorial italic text-sm text-[#4a3725] mt-0.5">
+                  <span id="dossierLocation">Tivoli, Latium · Italie</span> —
+                  <span id="dossierEra">Renaissance · v. 1550–1572</span> ·
+                  <span id="dossierCoords" class="text-xs">41° 57′ 47″ N, 12° 47′ 46″ E</span>
+                </p>
+              </header>
+
+              <!-- Récit avec lettrine enluminée + Plaque de cuir rivée côte à côte sur grand écran -->
+              <div class="grid grid-cols-1 xl:grid-cols-12 gap-4 items-start">
+                <div class="xl:col-span-7">
+                  <p id="storyNarrative" class="font-editorial text-[17px] sm:text-[18px] leading-[1.6] text-[#21160e] drop-cap"></p>
+                </div>
+
+                <blockquote class="xl:col-span-5 montaigne-leather-plaque text-[#f5ead2] space-y-2">
+                  <span class="brass-rivet" style="top:8px;left:8px;"></span>
+                  <span class="brass-rivet" style="top:8px;right:8px;"></span>
+                  <span class="brass-rivet" style="bottom:8px;left:8px;"></span>
+                  <span class="brass-rivet" style="bottom:8px;right:8px;"></span>
+
+                  <div class="flex items-center justify-between text-[9.5px] uppercase tracking-[0.18em] text-[#dfc17b] font-bold pt-0.5">
+                    <span id="uiQuoteBadge">❝ Témoignage</span>
+                    <span id="storyQuoteYear"></span>
+                  </div>
+                  <p id="storyQuoteText" class="font-editorial italic text-[15px] leading-snug text-[#f8efe0]"></p>
+                  <footer class="pt-1.5 border-t border-[#dfc17b]/25 text-[11px] text-[#dfd0b2] text-right">
                     — <strong id="storyQuoteAuthor" class="text-[#dfc17b]"></strong>, <em id="storyQuoteSource"></em>
                   </footer>
                 </blockquote>
-
-                <div class="bg-[#e2cfa9]/60 border border-[#a67c37]/35 p-5 rounded-2xl space-y-1.5">
-                  <h3 id="uiAtmosphereTitle" class="font-engraved font-bold text-base text-[#8b261d]">
-                    Atmosphère & trace vivante
-                  </h3>
-                  <p id="storyAtmosphere" class="font-editorial text-lg sm:text-xl leading-relaxed text-[#2b2017]"></p>
-                </div>
-
-                <!-- Boutons d'accès direct aux activités du carnet -->
-                <div class="pt-4 border-t border-[#6e4e1e]/25 flex flex-wrap items-center justify-between gap-3">
-                  <button onclick="switchDossierTab('games')" id="uiGoGamesBtn"
-                    class="brass-tab px-5 py-2.5 rounded-xl text-xs font-engraved font-bold transition-all">
-                    🧩 Carte d'origine 2D & Relief 3D →
-                  </button>
-                  <button onclick="switchDossierTab('quiz')" id="uiStartQuizBtn"
-                    class="px-5 py-2.5 bg-[#8b261d] hover:bg-[#231912] text-[#f7efe0] rounded-xl text-xs font-engraved font-bold shadow-md transition-colors">
-                    🧠 Relever le défi Quiz →
-                  </button>
-                </div>
               </div>
 
-            </div>
-          </div>
+              <div class="ink-rule-divider"></div>
 
-          <!-- ONGLET 2 : PUZZLES 2D & 3D -->
-          <div id="panelGames" class="hidden p-6 sm:p-10 space-y-5">
-            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#6e4e1e]/20">
-              <div>
-                <p id="uiGamesKicker" class="text-[11px] uppercase tracking-[0.18em] text-[#8b261d] font-bold">
+              <div class="space-y-1">
+                <h3 id="uiAtmosphereTitle" class="font-engraved font-bold text-xs uppercase tracking-[0.14em] text-[#8b261d]">
+                  Atmosphère & trace vivante
+                </h3>
+                <p id="storyAtmosphere" class="font-editorial italic text-[16.5px] leading-relaxed text-[#2b1d12]"></p>
+              </div>
+
+              <div class="hidden">
+                <button id="uiGoGamesBtn" onclick="switchDossierTab('games')"></button>
+                <button id="uiStartQuizBtn" onclick="switchDossierTab('quiz')"></button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ONGLET 2 : PUZZLES 2D & 3D SUR LES DEUX PAGES DU LIVRE -->
+        <div id="panelGames" class="hidden">
+          <div class="book-two-pages text-[#23170e]">
+            <div class="space-y-4">
+              <div class="border-b border-[#6e4e22]/35 pb-2.5">
+                <p id="uiGamesKicker" class="text-[10px] uppercase tracking-[0.2em] text-[#8b261d] font-bold">
                   Fragments d'Archives & Relief Spatial
                 </p>
-                <h3 id="uiGamesHeading" class="font-engraved text-xl sm:text-2xl font-bold text-[#231912]">
+                <h3 id="uiGamesHeading" class="font-engraved text-2xl font-bold text-[#23170e]">
                   Reconstitution 2D & 3D
                 </h3>
               </div>
 
-              <div class="inline-flex rounded-full bg-[#e2cfa9] p-1 border border-[#6e4e1e]/30">
+              <div class="flex flex-wrap gap-2">
                 <button id="mode2dBtn" onclick="setPuzzle3DMode(false)"
-                  class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#231912] text-[#f7efe0] transition-all">
+                  class="px-3.5 py-1.5 rounded text-xs font-bold bg-[#231912] text-[#f7efe0]">
                   <span id="uiMode2dLabel">📜 2D · Carte d'origine</span>
                 </button>
                 <button id="mode3dBtn" onclick="setPuzzle3DMode(true)"
-                  class="px-3.5 py-1.5 rounded-full text-xs font-bold text-[#574739] hover:text-[#231912] transition-all">
+                  class="px-3.5 py-1.5 rounded text-xs font-bold text-[#574739] border border-[#6e4e22]/40">
                   <span id="uiMode3dLabel">🧊 3D · Monument en relief</span>
                 </button>
               </div>
-            </div>
 
-            <div class="bg-[#e2cfa9]/75 border border-[#a67c37]/40 px-4 py-3 rounded-2xl flex flex-wrap items-center justify-between gap-2 text-xs">
-              <span id="puzzleSubjectCaption" class="font-editorial italic text-base sm:text-lg text-[#231912] font-semibold">
-                Carte d'origine d'Italie (1579) à reconstituer
-              </span>
-              <span id="puzzleSubjectBadge" class="px-2.5 py-0.5 bg-[#8b261d] text-[#f7efe0] rounded-full text-[10px] font-bold uppercase">
-                Carte d'Origine
-              </span>
-            </div>
+              <div class="flex items-center justify-between gap-2 border-y border-[#6e4e22]/25 py-2">
+                <span id="puzzleSubjectCaption" class="font-editorial italic text-lg font-semibold"></span>
+                <span id="puzzleSubjectBadge" class="px-2 py-0.5 bg-[#8b261d] text-[#f7efe0] rounded-xs text-[10px] font-bold uppercase"></span>
+              </div>
 
-            <div class="bg-[#e2cfa9]/55 border border-[#6e4e1e]/20 p-4 rounded-2xl space-y-3.5">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span id="uiDifficultyLabel" class="text-xs font-bold text-[#574739]">
-                  Nombre de fragments :
-                </span>
-                <div class="flex flex-wrap gap-1.5">
-                  <button onclick="setPuzzleDifficulty(3)" id="diffBtn3"
-                    class="px-3 py-1.5 rounded-full text-xs font-bold bg-[#231912] text-[#f7efe0] transition-all">
-                    Apprenti · 3×3 (9)
-                  </button>
-                  <button onclick="setPuzzleDifficulty(4)" id="diffBtn4"
-                    class="px-3 py-1.5 rounded-full text-xs font-bold bg-[#f7efe0] text-[#231912] border border-[#231912]/15 transition-all">
-                    Explorateur · 4×4 (16)
-                  </button>
-                  <button onclick="setPuzzleDifficulty(5)" id="diffBtn5"
-                    class="px-3 py-1.5 rounded-full text-xs font-bold bg-[#f7efe0] text-[#231912] border border-[#231912]/15 transition-all">
-                    Maître · 5×5 (25)
-                  </button>
+              <div class="space-y-3 text-xs">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <span id="uiDifficultyLabel" class="font-bold text-[#4a3725]">Nombre de fragments :</span>
+                  <div class="flex flex-wrap gap-1.5">
+                    <button onclick="setPuzzleDifficulty(3)" id="diffBtn3" class="px-2.5 py-1 rounded-xs font-bold bg-[#231912] text-[#f7efe0]">3×3 (9)</button>
+                    <button onclick="setPuzzleDifficulty(4)" id="diffBtn4" class="px-2.5 py-1 rounded-xs font-bold bg-[#f7efe0] text-[#231912] border border-[#6e4e22]/35">4×4 (16)</button>
+                    <button onclick="setPuzzleDifficulty(5)" id="diffBtn5" class="px-2.5 py-1 rounded-xs font-bold bg-[#f7efe0] text-[#231912] border border-[#6e4e22]/35">5×5 (25)</button>
+                  </div>
+                </div>
+
+                <div id="puzzle3dTiltControls" class="hidden pt-2 border-t border-[#6e4e22]/20 flex flex-wrap items-center justify-between gap-2">
+                  <label for="tiltSliderX" class="font-bold text-[#8b261d]">Inclinaison 3D :</label>
+                  <input id="tiltSliderX" type="range" min="15" max="48" value="32" oninput="update3DTiltAngle()" class="w-28 accent-[#8b261d]" />
+                  <label for="tiltSliderZ" class="font-bold text-[#4a3725]">Rotation :</label>
+                  <input id="tiltSliderZ" type="range" min="-22" max="22" value="-8" oninput="update3DTiltAngle()" class="w-24 accent-[#231912]" />
+                </div>
+
+                <div class="pt-2 border-t border-[#6e4e22]/20 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-3 font-bold">
+                    <span id="puzzleMovesBadge" class="text-[#8b261d]">Coups : 0</span>
+                    <span id="puzzleTimerBadge" class="text-[#4a3725]">00:00</span>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <label class="cursor-pointer px-2.5 py-1 bg-[#f6ecd6] border border-[#6e4e22]/45 rounded-xs font-semibold">
+                      Ma photo
+                      <input type="file" accept="image/*" onchange="loadCustomPuzzlePhoto(event)" class="hidden" />
+                    </label>
+                    <button onclick="togglePuzzleHint()" id="uiHintBtn" class="px-2.5 py-1 bg-[#f6ecd6] border border-[#6e4e22]/45 rounded-xs font-semibold">Modèle</button>
+                    <button onclick="shuffleAndStartPuzzle()" id="uiShuffleBtn" class="px-3 py-1 bg-[#8b261d] text-[#f7efe0] rounded-xs font-bold">Mélanger</button>
+                  </div>
                 </div>
               </div>
 
-              <div id="puzzle3dTiltControls" class="hidden pt-2.5 border-t border-[#6e4e1e]/15 flex flex-wrap items-center justify-between gap-3">
-                <label for="tiltSliderX" class="text-xs font-bold text-[#8b261d]">
-                  Inclinaison 3D :
-                </label>
-                <input id="tiltSliderX" type="range" min="15" max="48" value="32" oninput="update3DTiltAngle()"
-                  class="w-32 sm:w-44 accent-[#8b261d]" />
-                <label for="tiltSliderZ" class="text-xs font-bold text-[#574739]">
-                  Rotation :
-                </label>
-                <input id="tiltSliderZ" type="range" min="-22" max="22" value="-8" oninput="update3DTiltAngle()"
-                  class="w-28 sm:w-36 accent-[#231912]" />
-              </div>
+              <p id="uiPuzzleInstructions" class="font-editorial italic text-base text-[#4a3725]"></p>
 
-              <div class="pt-2.5 border-t border-[#6e4e1e]/15 flex flex-wrap items-center justify-between gap-2">
-                <div class="flex items-center gap-4 text-xs font-bold">
-                  <span id="puzzleMovesBadge" class="text-[#8b261d]">Coups : 0</span>
-                  <span id="puzzleTimerBadge" class="text-[#574739]">⏱️ 00:00</span>
-                </div>
-
-                <div class="flex flex-wrap items-center gap-2">
-                  <label class="cursor-pointer px-3 py-1.5 bg-[#f7efe0] border border-[#231912]/20 rounded-full text-xs font-semibold hover:border-[#8b261d] transition-colors">
-                    📷 Ma photo
-                    <input type="file" accept="image/*" onchange="loadCustomPuzzlePhoto(event)" class="hidden" />
-                  </label>
-                  <button onclick="togglePuzzleHint()" id="uiHintBtn"
-                    class="px-3 py-1.5 bg-[#f7efe0] border border-[#231912]/20 rounded-full text-xs font-semibold hover:border-[#8b261d] transition-colors">
-                    👁️ Modèle
-                  </button>
-                  <button onclick="shuffleAndStartPuzzle()" id="uiShuffleBtn"
-                    class="px-3.5 py-1.5 bg-[#8b261d] hover:bg-[#231912] text-[#f7efe0] rounded-full text-xs font-bold transition-colors">
-                    Mélanger
-                  </button>
-                </div>
+              <div id="puzzleHintBox" class="hidden max-w-[240px] mounted-archival-plate">
+                <img id="puzzleHintImg" alt="Modèle du puzzle" class="w-full h-auto block" />
               </div>
             </div>
 
-            <p id="uiPuzzleInstructions" class="text-xs text-[#574739]">
-              Touchez un premier fragment puis un second pour les permuter et reconstituer le document complet.
-            </p>
+            <div class="space-y-4">
+              <div id="puzzleWinBanner" class="hidden montaigne-leather-plaque text-center space-y-2">
+                <p id="puzzleWinText" class="font-engraved font-bold text-sm text-[#dfc17b]"></p>
+                <button onclick="sharePuzzleWin()" id="uiSharePuzzleBtn" class="px-3.5 py-1.5 bg-[#dfc17b] text-[#18110c] text-xs font-bold rounded-xs">Partager ce score</button>
+              </div>
 
-            <div id="puzzleHintBox" class="hidden max-w-xs mx-auto rounded-2xl overflow-hidden border border-[#a67c37]/50 shadow-md p-2 bg-[#e2cfa9]">
-              <img id="puzzleHintImg" alt="Modèle du puzzle" class="w-full h-auto rounded-xl block" />
-            </div>
-
-            <div id="puzzleWinBanner" class="hidden p-5 bg-[#231912] text-[#f7efe0] border border-[#dfc17b] rounded-2xl text-center space-y-2.5 shadow-xl">
-              <p id="puzzleWinText" class="font-engraved font-bold text-base sm:text-lg text-[#dfc17b]"></p>
-              <button onclick="sharePuzzleWin()" id="uiSharePuzzleBtn"
-                class="px-4 py-2 bg-[#dfc17b] text-[#18110c] text-xs font-bold rounded-full">
-                📤 Partager ce score
-              </button>
-            </div>
-
-            <div class="puzzle-perspective-stage flex justify-center">
-              <div id="puzzleBoard" class="puzzle-grid-surface puzzle-surface-2d torn-parchment-edge w-full max-w-[580px] aspect-[16/10] overflow-hidden"></div>
+              <div class="puzzle-perspective-stage flex justify-center">
+                <div id="puzzleBoard" class="puzzle-grid-surface puzzle-surface-2d torn-parchment-edge w-full aspect-[16/10] overflow-hidden"></div>
+              </div>
             </div>
           </div>
+        </div>
 
-          <!-- ONGLET 3 : QUIZ -->
-          <div id="panelQuiz" class="hidden p-6 sm:p-10 space-y-5">
-            <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#6e4e1e]/20">
-              <div>
-                <p id="uiQuizKicker" class="text-[11px] uppercase tracking-[0.18em] text-[#8b261d] font-bold">
+        <!-- ONGLET 3 : QUIZ SUR LES DEUX PAGES DU LIVRE -->
+        <div id="panelQuiz" class="hidden">
+          <div class="book-two-pages text-[#23170e]">
+            <div class="space-y-4">
+              <div class="border-b border-[#6e4e22]/35 pb-2.5">
+                <p id="uiQuizKicker" class="text-[10px] uppercase tracking-[0.2em] text-[#8b261d] font-bold">
                   Validation des Découvertes · Curiosité
                 </p>
-                <h3 id="uiQuizHeading" class="font-engraved text-xl sm:text-2xl font-bold text-[#231912]">
+                <h3 id="uiQuizHeading" class="font-engraved text-2xl font-bold text-[#23170e]">
                   Défi d'Exploration
                 </h3>
               </div>
-              <div class="flex items-center gap-2">
-                <span id="quizScoreBadge" class="px-3.5 py-1.5 bg-[#231912] text-[#dfc17b] rounded-full text-xs font-bold">
-                  Score : 0 / 3
-                </span>
-                <button onclick="resetCurrentQuiz()" id="uiQuizResetBtn"
-                  class="px-3 py-1.5 bg-[#e2cfa9] hover:bg-[#cfb687] rounded-full text-xs font-bold text-[#231912] transition-colors">
-                  Recommencer
-                </button>
+
+              <div class="flex items-center gap-3">
+                <span id="quizScoreBadge" class="px-3.5 py-1.5 bg-[#23170e] text-[#dfc17b] rounded-xs text-xs font-bold">Score : 0 / 3</span>
+                <button onclick="resetCurrentQuiz()" id="uiQuizResetBtn" class="px-3 py-1.5 border border-[#6e4e22]/45 rounded-xs text-xs font-bold text-[#23170e]">Recommencer</button>
+              </div>
+
+              <div class="montaigne-leather-plaque text-[#f5ead2] space-y-2">
+                <p id="uiShareQuizTitle" class="font-engraved font-bold text-sm text-[#dfc17b]"></p>
+                <p id="uiShareQuizDesc" class="text-xs text-[#dfd0b2]"></p>
+                <button onclick="shareQuizResult()" id="uiShareQuizBtn" class="px-3.5 py-1.5 bg-[#dfc17b] text-[#18110c] text-xs font-bold rounded-xs">Copier le résultat</button>
               </div>
             </div>
 
-            <div id="quizQuestionsContainer" class="space-y-4"></div>
-
-            <div class="bg-[#e2cfa9]/75 border border-[#a67c37]/35 p-4 rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-              <div>
-                <p id="uiShareQuizTitle" class="font-display font-bold text-base text-[#231912]">
-                  Partager ce défi avec d'autres explorateurs
-                </p>
-                <p id="uiShareQuizDesc" class="text-xs text-[#574739]">
-                  Copiez votre score et le lien direct vers cette escale.
-                </p>
-              </div>
-              <button onclick="shareQuizResult()" id="uiShareQuizBtn"
-                class="shrink-0 px-4 py-2.5 bg-[#231912] hover:bg-[#8b261d] text-[#f7efe0] text-xs font-bold rounded-full transition-colors">
-                📤 Copier le résultat
-              </button>
-            </div>
+            <div id="quizQuestionsContainer" class="space-y-3"></div>
           </div>
+        </div>
 
-          <!-- ONGLET 4 : FICHE PDF 1 PAGE & RESSOURCES -->
-          <div id="panelSheet" class="hidden p-6 sm:p-10 space-y-6">
-            <div class="bg-[#e2cfa9]/75 border border-[#a67c37]/40 p-5 rounded-2xl space-y-4">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <!-- ONGLET 4 : FICHE PDF 1 PAGE & BIBLIOTHÈQUE SUR LES DEUX PAGES -->
+        <div id="panelSheet" class="hidden">
+          <div class="book-two-pages text-[#23170e]">
+            <div class="space-y-4">
+              <div class="border-b border-[#6e4e22]/35 pb-2.5 flex items-start justify-between gap-2">
                 <div>
-                  <span id="uiWorksheetKicker" class="text-[11px] uppercase tracking-[0.18em] text-[#8b261d] font-bold">
-                    Carnet d'Exploration Hors-Écran
-                  </span>
-                  <h3 id="uiWorksheetTitle" class="font-engraved text-xl sm:text-2xl font-bold text-[#231912]">
-                    Fiche d'Activité Imprimable (1 Page)
-                  </h3>
-                  <p id="uiWorksheetDesc" class="text-xs text-[#574739] mt-0.5">
-                    Comprend la planche du lieu, un repérage cartographique et des pistes de discussion.
-                  </p>
+                  <span id="uiWorksheetKicker" class="text-[10px] uppercase tracking-[0.2em] text-[#8b261d] font-bold">Carnet Hors-Écran</span>
+                  <h3 id="uiWorksheetTitle" class="font-engraved text-xl font-bold text-[#23170e]">Fiche Imprimable (1 Page)</h3>
+                  <p id="uiWorksheetDesc" class="text-xs text-[#4a3725] mt-0.5"></p>
                 </div>
-                <button onclick="window.print()" id="uiPrintWorksheetBtn"
-                  class="shrink-0 px-5 py-3 bg-[#8b261d] hover:bg-[#231912] text-[#f7efe0] text-xs font-bold rounded-full shadow transition-colors">
-                  🖨️ Imprimer / PDF 1 page
+                <button onclick="window.print()" id="uiPrintWorksheetBtn" class="shrink-0 px-3.5 py-2 bg-[#8b261d] text-[#f7efe0] text-xs font-bold rounded-xs shadow">
+                  Imprimer PDF
                 </button>
               </div>
 
-              <div class="bg-[#f7efe0] border border-[#6e4e1e]/20 p-4 rounded-xl space-y-3 text-xs">
+              <div class="space-y-3 text-xs">
                 <div>
-                  <p id="uiBlankLabelsTitle" class="text-[11px] uppercase tracking-wider font-bold text-[#8b261d] mb-1.5">
-                    1. Indices d'observation à compléter :
-                  </p>
-                  <ol id="worksheetPreviewLabels" class="list-decimal list-inside text-[#231912] space-y-1.5"></ol>
+                  <p id="uiBlankLabelsTitle" class="uppercase tracking-wider font-bold text-[#8b261d] mb-1"></p>
+                  <ol id="worksheetPreviewLabels" class="list-decimal list-inside space-y-1 font-editorial text-base"></ol>
                 </div>
-                <div class="pt-3 border-t border-[#6e4e1e]/15">
-                  <p id="uiDiscussionPreviewTitle" class="text-[11px] uppercase tracking-wider font-bold text-[#8b261d] mb-1.5">
-                    2. Pistes de curiosité & discussion :
-                  </p>
-                  <ul id="worksheetPreviewPrompts" class="list-disc list-inside text-[#231912] space-y-1.5"></ul>
+                <div class="ink-rule-divider"></div>
+                <div>
+                  <p id="uiDiscussionPreviewTitle" class="uppercase tracking-wider font-bold text-[#8b261d] mb-1"></p>
+                  <ul id="worksheetPreviewPrompts" class="list-disc list-inside space-y-1 font-editorial text-base"></ul>
                 </div>
               </div>
             </div>
 
             <div class="space-y-3">
-              <div class="flex items-center justify-between pb-2 border-b border-[#6e4e1e]/20">
+              <div class="border-b border-[#6e4e22]/35 pb-2 flex items-center justify-between">
                 <div>
-                  <span id="uiLibraryKicker" class="text-[11px] uppercase tracking-[0.18em] text-[#8b261d] font-bold">
-                    Sélection Éditoriale · Livres, Atlas & Maquettes
-                  </span>
-                  <h3 id="uiLibraryTitle" class="font-engraved text-lg sm:text-xl font-bold text-[#231912]">
-                    Pour prolonger le voyage
-                  </h3>
+                  <span id="uiLibraryKicker" class="text-[10px] uppercase tracking-[0.18em] text-[#8b261d] font-bold">Sélection Éditoriale</span>
+                  <h3 id="uiLibraryTitle" class="font-engraved text-lg font-bold text-[#23170e]">Pour prolonger le voyage</h3>
                 </div>
-                <span id="uiAffiliateNote" class="text-xs text-[#574739]">Sélection curatée</span>
+                <span id="uiAffiliateNote" class="text-xs italic font-editorial text-[#4a3725]">Sélection curatée</span>
               </div>
-
-              <div id="curatedResourcesList" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5"></div>
+              <div id="curatedResourcesList" class="space-y-2.5"></div>
             </div>
           </div>
+        </div>
 
-        </article>
+        <!-- BARRE DES 4 PLAQUES ANTIQUES EN BAS DE LA PAGE DE DROITE -->
+        <div class="book-two-pages mt-5 pt-3 border-t border-[#6e4e22]/25 lg:border-none lg:mt-4 lg:pt-2">
+          <div class="hidden lg:block"></div>
+          <div class="book-tab-bar flex flex-wrap gap-2 justify-start" role="tablist">
+            <button id="tabBtnStory" onclick="switchDossierTab('story')" role="tab" class="brass-tab-active">
+              <span id="uiTabStory">Le Manuscrit</span>
+            </button>
+            <button id="tabBtnGames" onclick="switchDossierTab('games')" role="tab" class="brass-tab">
+              <span id="uiTabGames">Puzzles 2D & 3D</span>
+            </button>
+            <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab" class="brass-tab">
+              <span id="uiTabQuiz">Quiz</span>
+            </button>
+            <button id="tabBtnSheet" onclick="switchDossierTab('sheet')" role="tab" class="brass-tab">
+              <span id="uiTabSheet">Fiche PDF</span>
+            </button>
+          </div>
+        </div>
+
       </div>
     </main>
 
