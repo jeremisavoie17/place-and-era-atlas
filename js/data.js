@@ -16,11 +16,11 @@ const PLACES = [
     relief3dDriveId: '1QS380mk6TGnlp1hpu92IMHsolpuA4XGF',
     shots: [
       { driveId: '1a4IKvMgJ3MJFB_A53nHPggeQIaXuyEAP', code: 'Tivoli · Panorama', labelFr: 'Les terrasses & cyprès de Tivoli', labelEn: 'Terraces & Cypresses of Tivoli' },
-      { driveId: '1fQodU0x6Au9z1mPdf87VVYoE44AVG_xE', code: 'Cento Fontane', labelFr: "L'Allée des Cent Fontaines", labelEn: 'Alley of a Hundred Fountains' },
+      { driveId: '1OStmoyfb-zRgNYf65K-UXylzP5XNY_0C', code: 'Carte · 1579', labelFr: "Carte ancienne d'Italie (1579)", labelEn: 'Antique Map of Italy (1579)' },
       { driveId: '11OcAeJ28zvZ2QiJfXyltRn2gxS5YOdBQ', code: 'Le Cardinal', labelFr: 'Le Cardinal face au relief abrupt', labelEn: 'The Cardinal Facing the Steep Slope' },
+      { driveId: '1fQodU0x6Au9z1mPdf87VVYoE44AVG_xE', code: 'Cento Fontane', labelFr: "L'Allée des Cent Fontaines", labelEn: 'Alley of a Hundred Fountains' },
       { driveId: '1QS380mk6TGnlp1hpu92IMHsolpuA4XGF', code: 'Les Jets', labelFr: 'Jaillissement & brume fraîche', labelEn: 'Rising Jets & Cool Mist' },
-      { driveId: '1iCKHrSthLOOrWoPl8KngNooFIBOYsW25', code: 'Les Jardins', labelFr: 'Promenade sous les frondaisons', labelEn: 'Stroll Beneath the Canopy' },
-      { driveId: '1OStmoyfb-zRgNYf65K-UXylzP5XNY_0C', code: 'Carte · 1579', labelFr: "Carte ancienne d'Italie (1579)", labelEn: 'Antique Map of Italy (1579)' }
+      { driveId: '1iCKHrSthLOOrWoPl8KngNooFIBOYsW25', code: 'Les Jardins', labelFr: 'Promenade sous les frondaisons', labelEn: 'Stroll Beneath the Canopy' }
     ],
     fr: {
       collection: 'Grandes prouesses humaines',

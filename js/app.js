@@ -781,6 +781,7 @@ function toggleSlideshowAuto() {
   if (slideshowTimer) {
     clearInterval(slideshowTimer);
     slideshowTimer = null;
+    const sb = document.getElementById('slideshowBtn'); if (sb) sb.textContent = lang === 'fr' ? '\u25b6 S\u00e9quence' : '\u25b6 Sequence';
     if (btn) btn.textContent = lang === 'fr' ? '▶ Séquence' : '▶ Sequence';
   } else {
     slideshowTimer = setInterval(() => {
@@ -880,6 +881,7 @@ function selectPlace(placeId, triggerFlyTo = true) {
   if (slideshowTimer) {
     clearInterval(slideshowTimer);
     slideshowTimer = null;
+    const sb = document.getElementById('slideshowBtn'); if (sb) sb.textContent = lang === 'fr' ? '\u25b6 S\u00e9quence' : '\u25b6 Sequence';
   }
   selectedPlaceId = placeId;
   activeShotIndex = 0;
@@ -948,12 +950,6 @@ function switchDossierTab(tab) {
     if (panel) panel.classList.toggle('hidden', t !== tab);
     if (btn) btn.className = (t === tab ? 'brass-tab-active' : 'brass-tab') + ' transition-all shrink-0';
   });
-  const activePanel = document.getElementById('panel' + tab.charAt(0).toUpperCase() + tab.slice(1));
-  const tabBar = document.getElementById('bookTabBar');
-  if (activePanel && tabBar) {
-    const leftCol = activePanel.querySelector('.book-page-column');
-    if (leftCol && tabBar.parentElement !== leftCol) leftCol.appendChild(tabBar);
-  }
 }
 
 function renderActivePlaceDossier() {

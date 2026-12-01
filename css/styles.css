@@ -594,36 +594,74 @@ body {
 .p3d-e { top: 0; bottom: 0; right: 0; width: var(--bh, 20px); transform-origin: right; transform: rotateY(-90deg); background: linear-gradient(90deg, #91744f, #3b2a18); }
 /* === PUZZLE-3D-INTERACTIVE-END === */
 
-/* === BOOK-MARGINS-FIX-START === */
+/* === BOOK-POLISH-V2-START === */
+.desk-wood-section {
+  background-color: #110a06 !important;
+  background-image:
+    radial-gradient(ellipse at 50% 50%, rgba(18, 11, 7, 0.55) 0%, rgba(10, 6, 4, 0.92) 100%),
+    url("https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/header-desk.jpg") !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+
+.external-book-tabs {
+  background: linear-gradient(180deg, rgba(28, 19, 12, 0.96) 0%, rgba(15, 10, 6, 0.98) 100%);
+  border: 1px solid rgba(199, 154, 70, 0.5);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 236, 190, 0.14);
+}
+
 @media (min-width: 1024px) {
   .real-book-stage {
-    max-width: 1560px !important;
-    min-height: 770px !important;
-    padding: 6.8% 0 7.4% 0 !important;
+    position: relative !important;
+    max-width: 1440px !important;
+    min-height: 0 !important;
+    background-image: none !important;
+    background-color: transparent !important;
+    padding: 8.8% 0 10.2% 0 !important;
+    box-shadow: none !important;
   }
-  .book-five-col-grid {
-    grid-template-columns: 19.8% minmax(0, 1fr) 13.4% minmax(0, 1fr) 19.8% !important;
-  }
-}
-#manuscriptSection #storyNarrative { font-size: 17.5px !important; line-height: 1.6 !important; }
-#manuscriptSection #storyQuestion { font-size: 18.5px !important; line-height: 1.42 !important; }
-#manuscriptSection #storyContext,
-#manuscriptSection #storyAtmosphere { font-size: 16.5px !important; line-height: 1.55 !important; }
-#manuscriptSection #dossierTitle { font-size: 28px !important; }
-#manuscriptSection .montaigne-leather-plaque { padding: 13px 16px !important; }
-#manuscriptSection #storyQuoteText { font-size: 16px !important; line-height: 1.5 !important; }
-/* === BOOK-MARGINS-FIX-END === */
 
-/* === BOOK-POLISH-V2-START === */
-@media (min-width: 1024px) {
-  .book-five-col-grid { align-items: stretch !important; }
-  .book-five-col-grid > .book-page-column:nth-child(2) { display: flex; flex-direction: column; }
+  .real-book-stage::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background-image: url("https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/book-spread.jpg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    -webkit-mask-image:
+      linear-gradient(90deg, transparent 0%, #000 8.5%, #000 91.5%, transparent 100%),
+      linear-gradient(180deg, transparent 0%, #000 3.5%, #000 96.5%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+      linear-gradient(90deg, transparent 0%, #000 8.5%, #000 91.5%, transparent 100%),
+      linear-gradient(180deg, transparent 0%, #000 3.5%, #000 96.5%, transparent 100%);
+    mask-composite: intersect;
+    filter: drop-shadow(0 28px 48px rgba(0, 0, 0, 0.85));
+  }
+
+  .real-book-stage > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .book-five-col-grid {
+    grid-template-columns: 19.8% minmax(0, 1fr) 13.6% minmax(0, 1fr) 19.8% !important;
+    align-items: start !important;
+  }
+
+  .book-right-page {
+    padding-top: 6px;
+  }
 }
-#bookTabBar { margin-top: auto !important; padding-top: 14px; }
-#bookTabBar button.brass-tab,
-#bookTabBar button.brass-tab-active {
-  padding: 7px 11px !important;
-  font-size: 10.5px !important;
-  letter-spacing: 0.04em !important;
-}
+
+#manuscriptSection #dossierTitle { font-size: 26px !important; }
+#manuscriptSection #storyNarrative { font-size: 16.2px !important; line-height: 1.54 !important; }
+#manuscriptSection #storyQuestion { font-size: 18px !important; line-height: 1.42 !important; }
+#manuscriptSection #storyContext { font-size: 16px !important; line-height: 1.52 !important; }
+#manuscriptSection #storyAtmosphere { font-size: 15.8px !important; line-height: 1.5 !important; }
+#manuscriptSection .montaigne-leather-plaque { padding: 11px 15px !important; }
+#manuscriptSection #storyQuoteText { font-size: 15.2px !important; line-height: 1.46 !important; }
 /* === BOOK-POLISH-V2-END === */

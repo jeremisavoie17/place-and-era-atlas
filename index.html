@@ -223,14 +223,29 @@
     <!-- ======================================================================
          ACTE II : LE GRAND MANUSCRIT OUVERT EN DOUBLE PAGE (RELIURE CUIR)
          ====================================================================== -->
-                <main id="manuscriptSection" class="desk-wood-section py-8 sm:py-12 px-1 sm:px-3 overflow-hidden">
+                    <main id="manuscriptSection" class="desk-wood-section py-10 sm:py-14 px-1 sm:px-3 overflow-hidden">
+
+      <div class="max-w-7xl mx-auto px-3 mb-3 flex justify-center">
+        <div id="bookTabBar" class="external-book-tabs book-tab-bar inline-flex flex-wrap items-center justify-center gap-2 px-3 py-2 rounded-xs" role="tablist">
+          <button id="tabBtnStory" onclick="switchDossierTab('story')" role="tab" class="brass-tab-active">
+            <span id="uiTabStory">L'Épisode & Récit</span>
+          </button>
+          <button id="tabBtnGames" onclick="switchDossierTab('games')" role="tab" class="brass-tab">
+            <span id="uiTabGames">Puzzle</span>
+          </button>
+          <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab" class="brass-tab">
+            <span id="uiTabQuiz">Quiz</span>
+          </button>
+        </div>
+      </div>
+
       <div class="real-book-stage">
 
         <div id="panelStory">
           <div class="book-five-col-grid">
             <div class="book-spacer-col"></div>
 
-            <div class="book-page-column space-y-4">
+            <div class="book-page-column space-y-3.5">
               <figure>
                 <div class="mounted-archival-plate">
                   <div onclick="openStoryLightbox()" class="relative aspect-[16/10] w-full overflow-hidden bg-[#1a120b] cursor-pointer group">
@@ -245,6 +260,9 @@
                     <span id="storyShotBadge" class="italic font-editorial text-xs sm:text-sm">Planche I</span>
                     <span id="storyPlateSource" class="hidden"></span>
                   </div>
+                  <button type="button" onclick="toggleSlideshowAuto()" id="slideshowBtn" class="hidden shrink-0 px-2.5 py-0.5 rounded-xs bg-[#8b261d]/12 hover:bg-[#8b261d] text-[#8b261d] hover:text-[#fbf4e4] border border-[#8b261d]/45 text-[10.5px] font-engraved font-bold transition-colors">
+                    ▶ Séquence
+                  </button>
                 </div>
                 <div id="storyThumbnailsStrip"></div>
               </figure>
@@ -260,31 +278,19 @@
                 <h3 id="uiSecretTitle" class="font-engraved font-bold text-[11px] uppercase tracking-[0.15em] text-[#523922]">L'empreinte du génie humain</h3>
                 <p id="storyContext" class="font-editorial font-medium text-[#22150b]"></p>
               </div>
-
-              <div id="bookTabBar" class="book-tab-bar flex flex-wrap gap-1.5 justify-start" role="tablist">
-                <button id="tabBtnStory" onclick="switchDossierTab('story')" role="tab" class="brass-tab-active">
-                  <span id="uiTabStory">L'Épisode & Récit</span>
-                </button>
-                <button id="tabBtnGames" onclick="switchDossierTab('games')" role="tab" class="brass-tab">
-                  <span id="uiTabGames">Puzzle</span>
-                </button>
-                <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab" class="brass-tab">
-                  <span id="uiTabQuiz">Quiz</span>
-                </button>
-              </div>
             </div>
 
             <div class="book-spacer-col"></div>
 
-            <div class="book-page-column space-y-4">
-              <header class="border-b border-[#6e4e22]/35 pb-2.5">
+            <div class="book-page-column book-right-page space-y-3">
+              <header class="border-b border-[#6e4e22]/35 pb-2">
                 <div class="flex items-center justify-between gap-2">
-                  <div class="flex flex-wrap items-center gap-1.5 text-[10px] uppercase tracking-[0.15em] text-[#593e25] font-bold">
-                    <span id="dossierEraBadge" class="text-[#8b261d]">Renaissance</span>
+                  <div class="flex items-center gap-1.5 text-[9.5px] uppercase tracking-[0.13em] text-[#593e25] font-bold min-w-0 truncate">
+                    <span id="dossierEraBadge" class="text-[#8b261d] shrink-0">Renaissance</span>
                     <span>•</span>
-                    <span id="dossierCollection">Collection</span>
-                    <span>•</span>
-                    <span id="dossierUnesco">UNESCO</span>
+                    <span id="dossierCollection" class="truncate">Collection</span>
+                    <span class="hidden xl:inline">•</span>
+                    <span id="dossierUnesco" class="hidden xl:inline shrink-0">UNESCO</span>
                   </div>
                   <button id="dossierHeartBtn" onclick="toggleHeartVote(selectedPlaceId)" class="shrink-0 text-xs font-bold">
                     <span id="dossierHeartIcon">♡</span>
@@ -297,7 +303,7 @@
                   <span class="text-[#8b261d] mx-0.5">·</span>
                   <span id="dossierTitle" class="text-[#1c1108]">Villa d'Este</span>
                 </h2>
-                <p class="font-editorial italic font-medium text-[15px] text-[#3d2b1b] mt-0.5">
+                <p class="font-editorial italic font-medium text-[14.5px] text-[#3d2b1b] mt-0.5 truncate">
                   <span id="dossierLocation"></span> — <span id="dossierEra"></span> · <span id="dossierCoords" class="text-xs"></span>
                 </p>
               </header>
@@ -305,22 +311,22 @@
               <p id="storyNarrative" class="font-editorial font-medium text-[#1c1108] drop-cap"></p>
 
               <blockquote class="montaigne-leather-plaque text-[#f5ead2] space-y-1.5">
-                <span class="brass-rivet" style="top:8px;left:8px;"></span>
-                <span class="brass-rivet" style="top:8px;right:8px;"></span>
-                <span class="brass-rivet" style="bottom:8px;left:8px;"></span>
-                <span class="brass-rivet" style="bottom:8px;right:8px;"></span>
-                <div class="flex items-center justify-between text-[9.5px] uppercase tracking-[0.2em] text-[#dfc17b] font-bold">
+                <span class="brass-rivet" style="top:7px;left:7px;"></span>
+                <span class="brass-rivet" style="top:7px;right:7px;"></span>
+                <span class="brass-rivet" style="bottom:7px;left:7px;"></span>
+                <span class="brass-rivet" style="bottom:7px;right:7px;"></span>
+                <div class="flex items-center justify-between text-[9.5px] uppercase tracking-[0.18em] text-[#dfc17b] font-bold">
                   <span id="uiQuoteBadge">❝ Témoignage d'Époque</span>
                   <span id="storyQuoteYear"></span>
                 </div>
                 <p id="storyQuoteText" class="font-editorial italic text-[#fbf3e4]"></p>
-                <footer class="pt-1 border-t border-[#dfc17b]/25 text-[11px] text-[#e2d3b5] text-right">
+                <footer class="pt-1 border-t border-[#dfc17b]/25 text-[10.5px] text-[#e2d3b5] text-right">
                   — <strong id="storyQuoteAuthor" class="text-[#dfc17b]"></strong>, <em id="storyQuoteSource"></em>
                 </footer>
               </blockquote>
 
-              <div class="space-y-1">
-                <h3 id="uiAtmosphereTitle" class="font-engraved font-bold text-[11px] uppercase tracking-[0.15em] text-[#8b261d]">Atmosphère & trace vivante</h3>
+              <div class="space-y-0.5">
+                <h3 id="uiAtmosphereTitle" class="font-engraved font-bold text-[10.5px] uppercase tracking-[0.15em] text-[#8b261d]">Atmosphère & trace vivante</h3>
                 <p id="storyAtmosphere" class="font-editorial italic font-medium text-[#22150b]"></p>
               </div>
             </div>
@@ -360,7 +366,7 @@
 
             <div class="book-spacer-col"></div>
 
-            <div class="book-page-column space-y-3.5">
+            <div class="book-page-column book-right-page space-y-3.5">
               <div class="border-b border-[#6e4e22]/35 pb-2 flex items-end justify-between">
                 <div>
                   <p class="text-[10px] uppercase tracking-[0.2em] text-[#523922] font-bold">Table d'Assemblage</p>
@@ -420,7 +426,7 @@
 
             <div class="book-spacer-col"></div>
 
-            <div class="book-page-column">
+            <div class="book-page-column book-right-page">
               <div id="quizQuestionsContainer" class="space-y-3"></div>
             </div>
 
@@ -430,17 +436,18 @@
 
         <div id="panelSheet" class="hidden"></div>
 
-        <div id="bookPhotoLightbox" onclick="closePhotoLightbox()" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-xs flex flex-col items-center justify-center p-4 sm:p-8">
-          <div class="w-full max-w-5xl flex justify-end mb-3">
-            <button type="button" onclick="closePhotoLightbox()" class="px-4 py-2 bg-[#1c1108] text-[#fbf4e4] border border-[#dfc17b] rounded-xs font-engraved text-xs uppercase tracking-widest hover:bg-[#8b261d] transition-colors">
-              ✕ Fermer
-            </button>
-          </div>
-          <img id="bookLightboxImg" onclick="event.stopPropagation()" alt="Vue plein ecran" class="max-w-[92vw] max-h-[80vh] object-contain border-2 border-[#dfc17b]/60 shadow-2xl bg-[#0c0806]" />
-          <p id="bookLightboxCaption" onclick="event.stopPropagation()" class="mt-3 font-editorial italic text-lg text-[#f5ecdc] text-center"></p>
-        </div>
-
       </div>
+
+      <div id="bookPhotoLightbox" onclick="closePhotoLightbox()" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-xs flex flex-col items-center justify-center p-4 sm:p-8">
+        <div class="w-full max-w-5xl flex justify-end mb-3">
+          <button type="button" onclick="closePhotoLightbox()" class="px-4 py-2 bg-[#1c1108] text-[#fbf4e4] border border-[#dfc17b] rounded-xs font-engraved text-xs uppercase tracking-widest hover:bg-[#8b261d] transition-colors">
+            ✕ Fermer
+          </button>
+        </div>
+        <img id="bookLightboxImg" onclick="event.stopPropagation()" alt="Vue plein ecran" class="max-w-[92vw] max-h-[80vh] object-contain border-2 border-[#dfc17b]/60 shadow-2xl bg-[#0c0806]" />
+        <p id="bookLightboxCaption" onclick="event.stopPropagation()" class="mt-3 font-editorial italic text-lg text-[#f5ecdc] text-center"></p>
+      </div>
+
     </main>
 
     <!-- ======================================================================
