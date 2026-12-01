@@ -1338,35 +1338,37 @@ function renderQuickPlaceCards() {
   const grid = document.getElementById('quickPlaceCards');
   const countBadge = document.getElementById('uiFilteredCount');
   if (!grid) return;
-
   const visible = getFilteredPlaces();
   if (countBadge) {
     countBadge.textContent = lang === 'fr' ? `${visible.length} Escales` : `${visible.length} Stops`;
   }
-
   if (visible.length === 0) {
-    grid.innerHTML = `<p class="col-span-full text-center text-xs text-[#5c4e41] py-4">${
-      lang === 'fr' ? 'Aucune escale ne combine cette époque et cette collection.' : 'No stops match both this era and collection.'
+    grid.innerHTML = `<p class="col-span-full text-center font-editorial italic text-lg text-[#cbbca4] py-6">${
+      lang === 'fr'
+        ? 'Aucune escale ne combine cette \u00e9poque et cette collection \u2014 cliquez sur \u00ab Toutes \u00bb pour \u00e9largir.'
+        : 'No stops match both this era and collection \u2014 click "All" to broaden your view.'
     }</p>`;
     return;
   }
-
   grid.innerHTML = visible.map(p => {
     const isSel = p.id === selectedPlaceId;
     const data = p[lang];
+    const fallbackUrl = customPlaceImages[p.id] || getArtisticSceneDataUrl(p.id);
+    const thumbSrc = customPlaceImages[p.id]
+      ? customPlaceImages[p.id]
+      : (p.shots && p.shots[0] ? getDriveThumbUrl(p.shots[0].driveId, 480) : fallbackUrl);
     return `
       <button onclick="selectPlaceAndOpenManuscript('${p.id}')"
-        class="text-left p-3 rounded-2xl border transition-all ${
-          isSel
-            ? 'bg-[#241b15] text-[#fbf7ef] border-[#cfa458] shadow-md'
-            : 'bg-[#fbf7ef] text-[#241b15] border-[#9e7330]/30 hover:border-[#8b2e24]'
-        }">
-        <div class="flex items-center justify-between gap-1 text-[10px] uppercase tracking-wider ${isSel ? 'text-[#e5c17b]' : 'text-[#8b2e24]'} font-bold">
-          <span>${p.code}</span>
-          <span class="truncate">${data.eraBadge}</span>
+        class="text-left p-3.5 flex items-center gap-4 ${isSel ? 'archival-card-active' : 'archival-card'}">
+        <img src="${thumbSrc}" alt="${data.title}" onerror="this.src='${fallbackUrl}'"
+          class="w-20 h-20 rounded-xs object-cover shrink-0 border border-[#dfc17b]/35 bg-[#0c0806]" />
+        <div class="min-w-0 flex-1 space-y-1">
+          <div class="text-[10px] uppercase tracking-[0.16em] text-[#dfc17b] font-engraved font-bold">
+            <span>${p.code} \u00b7 ${data.eraBadge}</span>
+          </div>
+          <div class="font-engraved font-bold text-base text-[#fbf4e4] truncate">${data.title}</div>
+          <div class="font-editorial italic text-sm text-[#cbbca4] truncate">${data.location}</div>
         </div>
-        <div class="font-display font-bold text-sm truncate mt-1">${data.title}</div>
-        <div class="text-[11px] truncate mt-0.5 ${isSel ? 'text-[#e6dac6]/80' : 'text-[#5c4e41]'}">${data.location}</div>
       </button>
     `;
   }).join('');
@@ -1428,37 +1430,105 @@ function renderEditorialDirectory() {
 }
 
 function renderFilterPills() {
+  const eraMeta = {
+    all: {
+      roman: 'I \u2013 III',
+      spanFr: '3180 av. J.-C. \u2013 XVIe s.',
+      spanEn: '3180 BCE \u2013 16th C.',
+      descFr: "Parcourir l'ensemble des manuscrits et rep\u00e8res g\u00e9ographiques de l'atlas.",
+      descEn: 'Browse all manuscripts and geographic landmarks across the atlas.'
+    },
+    neolithic: {
+      roman: lang === 'fr' ? '\u00c8RE I' : 'ERA I',
+      spanFr: 'v. 3200 \u2013 2500 av. J.-C.',
+      spanEn: 'c. 3200 \u2013 2500 BCE',
+      descFr: 'Premiers foyers de pierre, \u00eeles battues par les vents et m\u00e9moire sous les dunes.',
+      descEn: 'Early stone hearths, windswept islands, and memory sealed beneath the dunes.'
+    },
+    medieval: {
+      roman: lang === 'fr' ? '\u00c8RE II' : 'ERA II',
+      spanFr: 'Xe \u2013 XVe si\u00e8cle',
+      spanEn: '10th \u2013 15th Century',
+      descFr: 'Cit\u00e9s caravani\u00e8res, sanctuaires souterrains, lagons de basalte et tertres sacr\u00e9s.',
+      descEn: 'Caravan capitals, subterranean sanctuaries, basalt lagoons, and sacred mounds.'
+    },
+    renaissance: {
+      roman: lang === 'fr' ? '\u00c8RE III' : 'ERA III',
+      spanFr: 'XVIe si\u00e8cle',
+      spanEn: '16th Century',
+      descFr: 'G\u00e9nie hydraulique, jardins suspendus et renaissance des savoirs antiques.',
+      descEn: 'Hydraulic engineering, hanging gardens, and classical rebirth.'
+    }
+  };
   const eraBar = document.getElementById('eraPillsBar');
   if (eraBar) {
     const eras = UI_STRINGS[lang].eras;
     eraBar.innerHTML = ['all', 'neolithic', 'medieval', 'renaissance'].map(k => {
       const active = activeEra === k;
+      const m = eraMeta[k];
+      const count = k === 'all' ? PLACES.length : PLACES.filter(p => p.eraKey === k).length;
+      const countLabel = lang === 'fr' ? `${count} escale${count > 1 ? 's' : ''}` : `${count} stop${count > 1 ? 's' : ''}`;
       return `
         <button onclick="filterByEra('${k}')"
-          class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
-            active
-              ? 'ivory-pill-active'
-              : 'ivory-pill'
-          }">
-          ${eras[k]}
+          class="text-left p-5 flex flex-col justify-between gap-3 ${active ? 'archival-card-active' : 'archival-card'}">
+          <div class="space-y-1.5 w-full">
+            <div class="flex items-center justify-between text-[10px] font-engraved uppercase tracking-[0.2em]">
+              <span class="text-[#dfc17b] font-bold">${m.roman}</span>
+              <span class="px-2 py-0.5 rounded-xs ${active ? 'bg-[#8b261d] text-[#fbf4e4]' : 'bg-white/5 text-[#cbbca4]'}">${countLabel}</span>
+            </div>
+            <h3 class="font-engraved font-bold text-lg text-[#fbf4e4] leading-snug">${eras[k]}</h3>
+            <p class="font-editorial italic text-sm text-[#dfc17b]/90">${lang === 'fr' ? m.spanFr : m.spanEn}</p>
+          </div>
+          <p class="font-editorial text-[15px] leading-relaxed text-[#d2c3aa]">${lang === 'fr' ? m.descFr : m.descEn}</p>
         </button>
       `;
     }).join('');
   }
-
+  const colMeta = {
+    all: {
+      tagFr: 'CATALOGUE COMPLET',
+      tagEn: 'FULL CATALOGUE',
+      descFr: 'Toutes les collections r\u00e9unies pour explorer librement le globe.',
+      descEn: 'All curatorial collections combined for open exploration.'
+    },
+    prowess: {
+      tagFr: 'COLLECTION I',
+      tagEn: 'COLLECTION I',
+      descFr: "D\u00e9fier la gravit\u00e9, la roche ou l'oc\u00e9an sans aucun moteur moderne.",
+      descEn: 'Defying gravity, stone, and ocean tides without modern engines.'
+    },
+    daily: {
+      tagFr: 'COLLECTION II',
+      tagEn: 'COLLECTION II',
+      descFr: "Entrer dans l'intimit\u00e9 des demeures, des foyers et des vies d'autrefois.",
+      descEn: 'Stepping inside ancient dwellings, hearths, and daily lives.'
+    },
+    civilizations: {
+      tagFr: 'COLLECTION III',
+      tagEn: 'COLLECTION III',
+      descFr: 'M\u00e9tropoles disparues, carrefours marchands et grands centres c\u00e9r\u00e9moniels.',
+      descEn: 'Lost metropolises, trade crossroads, and monumental ceremonial centers.'
+    }
+  };
   const colBar = document.getElementById('collectionPillsBar');
   if (colBar) {
     const themes = UI_STRINGS[lang].themes;
     colBar.innerHTML = ['all', 'prowess', 'daily', 'civilizations'].map(k => {
       const active = activeTheme === k;
+      const m = colMeta[k];
+      const count = k === 'all' ? PLACES.length : PLACES.filter(p => p.themeKey === k).length;
+      const countLabel = lang === 'fr' ? `${count} escale${count > 1 ? 's' : ''}` : `${count} stop${count > 1 ? 's' : ''}`;
       return `
         <button onclick="filterByTheme('${k}')"
-          class="shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all ${
-            active
-              ? 'ivory-pill-active'
-              : 'ivory-pill'
-          }">
-          ${themes[k]}
+          class="text-left p-5 flex flex-col justify-between gap-3 ${active ? 'archival-card-active' : 'archival-card'}">
+          <div class="space-y-1.5 w-full">
+            <div class="flex items-center justify-between text-[10px] font-engraved uppercase tracking-[0.2em]">
+              <span class="text-[#dfc17b] font-bold">${lang === 'fr' ? m.tagFr : m.tagEn}</span>
+              <span class="px-2 py-0.5 rounded-xs ${active ? 'bg-[#8b261d] text-[#fbf4e4]' : 'bg-white/5 text-[#cbbca4]'}">${countLabel}</span>
+            </div>
+            <h3 class="font-engraved font-bold text-lg text-[#fbf4e4] leading-snug">${themes[k]}</h3>
+          </div>
+          <p class="font-editorial text-[15px] leading-relaxed text-[#d2c3aa]">${lang === 'fr' ? m.descFr : m.descEn}</p>
         </button>
       `;
     }).join('');
@@ -1483,15 +1553,12 @@ function renderHeroQuickPrompts() {
   const bar = document.getElementById('heroQuickPrompts');
   if (!bar) return;
   const promptIds = ['villa-deste', 'rani-ki-vav', 'skara-brae'];
-  bar.innerHTML = promptIds.map(pid => {
-    const p = PLACES.find(x => x.id === pid);
-    return `
-      <button onclick="triggerSampleQuestion('${p.id}')"
-        class="px-2.5 py-1 rounded-full bg-[#eadec8]/85 hover:bg-[#8b2e24] hover:text-[#fbf7ef] border border-[#241b15]/15 text-[11px] font-medium text-[#241b15] transition-colors">
-        ${p[lang].sampleQuestion}
-      </button>
-    `;
-  }).join('');
+  const prefix = lang === 'fr' ? 'Pistes :' : 'Try:';
+  bar.innerHTML = `<span class="font-engraved text-[10px] uppercase tracking-[0.2em] text-[#dfc17b]/85">${prefix}</span>` +
+    promptIds.map(pid => {
+      const p = PLACES.find(x => x.id === pid);
+      return `<button onclick="triggerSampleQuestion('${p.id}')" class="font-editorial italic text-base sm:text-lg text-[#efe3cc] hover:text-[#dfc17b] underline decoration-[#dfc17b]/40 underline-offset-4 transition-colors">${p[lang].sampleQuestion}</button>`;
+    }).join('<span class="text-[#dfc17b]/50">\u00b7</span>');
 }
 
 function triggerSampleQuestion(placeId) {
@@ -1534,78 +1601,94 @@ function executeBestMatchSearch() {
 function setLanguage(newLang) {
   lang = newLang;
   document.documentElement.lang = lang;
-
   const btnFr = document.getElementById('langBtnFr');
   const btnEn = document.getElementById('langBtnEn');
-  btnFr.className = lang === 'fr'
-    ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#cfa458] text-[#16110d] transition-all'
-    : 'px-3 py-1 rounded-full text-xs font-bold text-[#fbf7ef] hover:text-[#cfa458] transition-all';
-  btnEn.className = lang === 'en'
-    ? 'px-3 py-1 rounded-full text-xs font-bold bg-[#cfa458] text-[#16110d] transition-all'
-    : 'px-3 py-1 rounded-full text-xs font-bold text-[#fbf7ef] hover:text-[#cfa458] transition-all';
-
+  if (btnFr && btnEn) {
+    btnFr.className = lang === 'fr'
+      ? 'px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold bg-[#dfc17b] text-[#140d08] transition-all'
+      : 'px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold text-[#f5ecdc] hover:text-[#dfc17b] transition-all';
+    btnEn.className = lang === 'en'
+      ? 'px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold bg-[#dfc17b] text-[#140d08] transition-all'
+      : 'px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold text-[#f5ecdc] hover:text-[#dfc17b] transition-all';
+  }
+  const setTxt = (id, val) => {
+    const el = document.getElementById(id);
+    if (el && val !== undefined) el.textContent = val;
+  };
   const t = UI_STRINGS[lang];
-  document.getElementById('uiHeaderSubtitle').textContent = t.headerSubtitle;
-  document.getElementById('uiNavGlobeText').textContent = t.navGlobeText;
-  document.getElementById('uiNavManuscriptText').textContent = t.navManuscriptText;
-  document.getElementById('uiNavGazetteText').textContent = t.navGazetteText;
-  document.getElementById('uiKicker').textContent = t.kicker;
-  document.getElementById('uiTagline').textContent = t.tagline;
-  document.getElementById('uiHeroSearchLabel').textContent = t.heroSearchLabel;
-  document.getElementById('questionSearchInput').placeholder = t.searchPlaceholder;
-  document.getElementById('uiSearchBtn').textContent = t.searchBtn;
-  document.getElementById('uiErasLabel').textContent = t.erasLabel;
-  document.getElementById('uiCollectionsLabel').textContent = t.collectionsLabel;
-  document.getElementById('uiMapKicker').textContent = t.mapKicker;
-  document.getElementById('uiStopsLabel').textContent = t.stopsLabel;
-  document.getElementById('uiClickStopHint').textContent = t.clickStopHint;
-  document.getElementById('uiInterludeKicker').textContent = t.interludeKicker;
-  document.getElementById('uiInterludeBtn').textContent = t.interludeBtn;
-  document.getElementById('uiHeartLabel').textContent = t.heartLabel;
-  document.getElementById('uiTabStory').textContent = t.tabStory;
-  document.getElementById('uiTabGames').textContent = t.tabGames;
-  document.getElementById('uiTabQuiz').textContent = t.tabQuiz;
-  document.getElementById('uiTabSheet').textContent = t.tabSheet;
-  document.getElementById('uiInquiryLabel').textContent = t.inquiryLabel;
-  document.getElementById('uiPlayWithPlateBtn').textContent = t.playWithPlate;
-  document.getElementById('uiAtmosphereTitle').textContent = t.atmosphereTitle;
-  document.getElementById('uiQuoteBadge').textContent = t.quoteBadge;
-  document.getElementById('uiSecretTitle').textContent = t.secretTitle;
-  document.getElementById('uiGoGamesBtn').textContent = t.goGamesBtn;
-  document.getElementById('uiStartQuizBtn').textContent = t.startQuizBtn;
-  document.getElementById('uiQuizKicker').textContent = t.quizKicker;
-  document.getElementById('uiQuizHeading').textContent = t.quizHeading;
-  document.getElementById('uiQuizResetBtn').textContent = t.quizReset;
-  document.getElementById('uiShareQuizTitle').textContent = t.shareQuizTitle;
-  document.getElementById('uiShareQuizDesc').textContent = t.shareQuizDesc;
-  document.getElementById('uiShareQuizBtn').textContent = t.shareQuizBtn;
-  document.getElementById('uiGamesKicker').textContent = t.gamesKicker;
-  document.getElementById('uiGamesHeading').textContent = t.gamesHeading;
-  document.getElementById('uiMode2dLabel').textContent = t.mode2dLabel;
-  document.getElementById('uiMode3dLabel').textContent = t.mode3dLabel;
-  document.getElementById('uiDifficultyLabel').textContent = t.difficultyLabel;
-  document.getElementById('uiHintBtn').textContent = t.hintBtn;
-  document.getElementById('uiShuffleBtn').textContent = t.shuffleBtn;
-  document.getElementById('uiPuzzleInstructions').textContent = t.puzzleInstructions;
-  document.getElementById('uiSharePuzzleBtn').textContent = t.sharePuzzleBtn;
-  document.getElementById('uiWorksheetKicker').textContent = t.worksheetKicker;
-  document.getElementById('uiWorksheetTitle').textContent = t.worksheetTitle;
-  document.getElementById('uiWorksheetDesc').textContent = t.worksheetDesc;
-  document.getElementById('uiPrintWorksheetBtn').textContent = t.printBtn;
-  document.getElementById('uiBlankLabelsTitle').textContent = t.blankLabelsTitle;
-  document.getElementById('uiDiscussionPreviewTitle').textContent = t.discussionPreviewTitle;
-  document.getElementById('uiLibraryKicker').textContent = t.libraryKicker;
-  document.getElementById('uiLibraryTitle').textContent = t.libraryTitle;
-  document.getElementById('uiAffiliateNote').textContent = t.affiliateNote;
-  document.getElementById('uiGazetteKicker').textContent = t.gazetteKicker;
-  document.getElementById('uiGazetteTitle').textContent = t.gazetteTitle;
-  document.getElementById('uiGazetteDesc').textContent = t.gazetteDesc;
-  document.getElementById('gazetteEmailInput').placeholder = t.gazettePlaceholder;
-  document.getElementById('uiGazetteBtn').textContent = t.gazetteBtn;
-  document.getElementById('uiDirKicker').textContent = t.dirKicker;
-  document.getElementById('uiDirTitle').textContent = t.dirTitle;
-  document.getElementById('uiDirDesc').textContent = t.dirDesc;
-
+  setTxt('uiHeaderSubtitle', t.headerSubtitle);
+  setTxt('uiNavGlobeText', lang === 'fr' ? 'Le Globe' : 'The Globe');
+  setTxt('uiNavErasText', lang === 'fr' ? '\u00c9poques & Collections' : 'Eras & Collections');
+  setTxt('uiNavGazetteText', t.navGazetteText);
+  setTxt('uiKicker', t.kicker);
+  setTxt('uiTagline', t.tagline);
+  const searchIn = document.getElementById('questionSearchInput');
+  if (searchIn) {
+    searchIn.placeholder = lang === 'fr'
+      ? 'Chercher un lieu, une civilisation ou une \u00e9nigme\u2026'
+      : 'Search a place, civilization, or historical mystery\u2026';
+  }
+  setTxt('uiSearchBtn', t.searchBtn);
+  setTxt('uiErasKicker', lang === 'fr' ? 'Rep\u00e8res Chronologiques' : 'Chronological Landmarks');
+  setTxt('uiErasLabel', lang === 'fr' ? 'Traverser les \u00c9poques' : 'Journey Through the Eras');
+  setTxt('uiErasDesc', lang === 'fr'
+    ? 'Choisissez une \u00e8re historique pour filtrer les escales et orienter le globe.'
+    : 'Select a historical era to filter the stops and orient the globe.');
+  setTxt('uiCollectionsKicker', lang === 'fr' ? "Angles d'Exploration" : 'Curatorial Lenses');
+  setTxt('uiCollectionsLabel', lang === 'fr' ? "Les Collections de l'Atlas" : 'Atlas Collections');
+  setTxt('uiCollectionsDesc', lang === 'fr'
+    ? 'Trois regards compl\u00e9mentaires sur le g\u00e9nie humain, le quotidien et les cit\u00e9s oubli\u00e9es.'
+    : 'Three complementary lenses on human ingenuity, daily life, and forgotten cities.');
+  setTxt('uiMapKicker', t.mapKicker);
+  setTxt('uiStopsLabel', lang === 'fr' ? 'Escales correspondantes' : 'Matching Expeditions');
+  setTxt('uiClickStopHint', t.clickStopHint);
+  setTxt('uiInterludeKicker', t.interludeKicker);
+  setTxt('uiInterludeBtn', t.interludeBtn);
+  setTxt('uiHeartLabel', t.heartLabel);
+  setTxt('uiTabStory', t.tabStory);
+  setTxt('uiTabGames', t.tabGames);
+  setTxt('uiTabQuiz', t.tabQuiz);
+  setTxt('uiTabSheet', t.tabSheet);
+  setTxt('uiInquiryLabel', t.inquiryLabel);
+  setTxt('uiPlayWithPlateBtn', t.playWithPlate);
+  setTxt('uiAtmosphereTitle', t.atmosphereTitle);
+  setTxt('uiQuoteBadge', t.quoteBadge);
+  setTxt('uiSecretTitle', t.secretTitle);
+  setTxt('uiGoGamesBtn', t.goGamesBtn);
+  setTxt('uiStartQuizBtn', t.startQuizBtn);
+  setTxt('uiQuizKicker', t.quizKicker);
+  setTxt('uiQuizHeading', t.quizHeading);
+  setTxt('uiQuizResetBtn', t.quizReset);
+  setTxt('uiShareQuizTitle', t.shareQuizTitle);
+  setTxt('uiShareQuizDesc', t.shareQuizDesc);
+  setTxt('uiShareQuizBtn', t.shareQuizBtn);
+  setTxt('uiGamesKicker', t.gamesKicker);
+  setTxt('uiGamesHeading', t.gamesHeading);
+  setTxt('uiMode2dLabel', t.mode2dLabel);
+  setTxt('uiMode3dLabel', t.mode3dLabel);
+  setTxt('uiDifficultyLabel', t.difficultyLabel);
+  setTxt('uiHintBtn', t.hintBtn);
+  setTxt('uiShuffleBtn', t.shuffleBtn);
+  setTxt('uiPuzzleInstructions', t.puzzleInstructions);
+  setTxt('uiSharePuzzleBtn', t.sharePuzzleBtn);
+  setTxt('uiWorksheetKicker', t.worksheetKicker);
+  setTxt('uiWorksheetTitle', t.worksheetTitle);
+  setTxt('uiWorksheetDesc', t.worksheetDesc);
+  setTxt('uiPrintWorksheetBtn', t.printBtn);
+  setTxt('uiBlankLabelsTitle', t.blankLabelsTitle);
+  setTxt('uiDiscussionPreviewTitle', t.discussionPreviewTitle);
+  setTxt('uiLibraryKicker', t.libraryKicker);
+  setTxt('uiLibraryTitle', t.libraryTitle);
+  setTxt('uiAffiliateNote', t.affiliateNote);
+  setTxt('uiGazetteKicker', t.gazetteKicker);
+  setTxt('uiGazetteTitle', t.gazetteTitle);
+  setTxt('uiGazetteDesc', t.gazetteDesc);
+  const gazIn = document.getElementById('gazetteEmailInput');
+  if (gazIn) gazIn.placeholder = t.gazettePlaceholder;
+  setTxt('uiGazetteBtn', t.gazetteBtn);
+  setTxt('uiDirKicker', t.dirKicker);
+  setTxt('uiDirTitle', t.dirTitle);
+  setTxt('uiDirDesc', t.dirDesc);
   updateMapModeChrome();
   renderFilterPills();
   renderHeroQuickPrompts();

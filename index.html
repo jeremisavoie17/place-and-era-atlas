@@ -33,114 +33,48 @@
     <!-- ======================================================================
          ACTE 0 : BUREAU D'EXPLORATEUR À LA BOUGIE (PLEIN ÉCRAN IMMERSIF)
          ====================================================================== -->
-    <header class="hero-desk-stage relative min-h-[78vh] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
-      <!-- Image R2 avec détection automatique de l'extension (.jpg / .jpeg / .png) -->
-      <img
-        src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/header-desk.jpg"
-        onerror="if(!this.dataset.t){this.dataset.t='1';this.src='https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/header-desk.jpeg';}else if(this.dataset.t==='1'){this.dataset.t='2';this.src='https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/header-desk.png';}else if(this.dataset.t==='2'){this.dataset.t='3';this.src='https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/header-desk';}"
-        alt=""
-        class="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none" />
-
-      <div class="hero-desk-vignette absolute inset-0 z-10 pointer-events-none"></div>
-
-      <!-- Navigation haute discrète -->
-      <div class="relative z-20 w-full max-w-7xl mx-auto px-4 sm:px-8 pt-5">
-        <nav class="flex items-center justify-between gap-4 pb-4 border-b border-[#dfc17b]/25">
-          <div class="flex items-center gap-3">
-            <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#8b261d] text-[#f7efe0] font-engraved font-bold text-xs shadow-lg ring-2 ring-[#dfc17b]/70">
-              P&E
-            </span>
-            <div>
-              <span class="font-engraved font-bold tracking-[0.22em] text-xs sm:text-sm uppercase text-[#f7efe0] block">
-                PLACE & ERA
-              </span>
-              <span id="uiHeaderSubtitle" class="hidden sm:block text-[11px] text-[#dfc17b]/90 italic font-editorial">
-                Un lieu · Une époque · Une trace
-              </span>
-            </div>
-          </div>
-
-          <div class="flex items-center gap-2 sm:gap-3">
-            <a href="#globeSection"
-              class="hidden md:inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#f7efe0]/90 hover:text-[#dfc17b] hover:bg-white/10 transition-colors">
-              <span id="uiNavGlobeText">Globe & Époques</span>
-            </a>
-            <a href="#manuscriptSection"
-              class="hidden md:inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#f7efe0]/90 hover:text-[#dfc17b] hover:bg-white/10 transition-colors">
-              <span id="uiNavManuscriptText">Manuscrit</span>
-            </a>
-            <a href="#gazetteSection"
-              class="hidden md:inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold text-[#f7efe0]/90 hover:text-[#dfc17b] hover:bg-white/10 transition-colors">
-              <span id="uiNavGazetteText">La Gazette</span>
-            </a>
-
-            <div class="inline-flex rounded-full bg-[#120c08]/90 p-0.5 border border-[#dfc17b]/45" role="group" aria-label="Language switch">
-              <button id="langBtnFr" onclick="setLanguage('fr')"
-                class="px-3 py-1 rounded-full text-xs font-bold bg-[#dfc17b] text-[#160f09] transition-all">FR</button>
-              <button id="langBtnEn" onclick="setLanguage('en')"
-                class="px-3 py-1 rounded-full text-xs font-bold text-[#f7efe0] hover:text-[#dfc17b] transition-all">EN</button>
-            </div>
-          </div>
-        </nav>
+    <header class="hero-desk-stage relative min-h-[84vh] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
+  <img src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/header-desk.jpg" alt="" class="absolute inset-0 w-full h-full object-cover z-0 pointer-events-none" />
+  <div class="hero-desk-vignette absolute inset-0 z-10 pointer-events-none"></div>
+  <div class="hero-top-bar relative z-20 w-full border-b border-[#dfc17b]/20">
+    <nav class="max-w-7xl mx-auto px-5 sm:px-10 py-4 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3.5">
+        <span class="font-engraved font-bold tracking-[0.28em] text-xs sm:text-sm uppercase text-[#fbf4e4]">PLACE & ERA</span>
+        <span class="hidden sm:inline-block w-px h-4 bg-[#dfc17b]/40"></span>
+        <span id="uiHeaderSubtitle" class="hidden sm:block text-sm text-[#dfc17b] italic font-editorial tracking-wide">Un lieu · Une époque · Une trace</span>
       </div>
-
-      <!-- Cœur central du bureau : Titre Bronze Gravé + Parchemin de Recherche -->
-      <div class="relative z-20 max-w-4xl mx-auto px-4 sm:px-8 py-10 sm:py-14 text-center space-y-6">
-        <p id="uiKicker" class="text-xs uppercase tracking-[0.34em] text-[#dfc17b] font-bold drop-shadow">
-          Atlas Ancien · Manuscrits · Curiosité
-        </p>
-
-        <h1 class="font-engraved title-engraved-bronze text-5xl sm:text-7xl lg:text-[78px] font-extrabold tracking-[0.06em] leading-none">
-          PLACE & ERA
-        </h1>
-
-        <p id="uiTagline" class="font-editorial italic text-xl sm:text-2xl text-[#f7efe0]/95 leading-relaxed max-w-2xl mx-auto drop-shadow-md">
-          Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.
-        </p>
-
-        <!-- Bande de parchemin de recherche -->
-        <div class="parchment-search-scroll max-w-2xl mx-auto rounded-2xl p-3 sm:p-4 text-left space-y-2.5">
-          <label for="questionSearchInput" id="uiHeroSearchLabel"
-            class="block text-[10px] uppercase tracking-[0.22em] text-[#8b261d] font-bold text-center">
-            Posez une question ou cherchez un lieu
-          </label>
-          <div class="flex items-center bg-[#fbf5e8] border border-[#6e4e1e]/45 focus-within:border-[#8b261d] rounded-xl p-1 shadow-inner transition-colors">
-            <input id="questionSearchInput" type="text"
-              oninput="handleQuestionSearch(this.value)"
-              onkeydown="if(event.key==='Enter') executeBestMatchSearch()"
-              placeholder="Explorer les traces du temps…"
-              class="w-full bg-transparent px-3.5 py-2 text-xs sm:text-sm text-[#231912] placeholder:text-[#6e5d4f] font-medium focus:outline-none" />
-            <button onclick="executeBestMatchSearch()" id="uiSearchBtn"
-              class="shrink-0 px-5 py-2.5 bg-[#8b261d] hover:bg-[#231912] text-[#f7efe0] text-xs font-bold uppercase tracking-wider rounded-lg shadow transition-colors">
-              Explorer
-            </button>
-          </div>
-          <div id="heroQuickPrompts" class="flex flex-wrap justify-center gap-1.5 pt-0.5"></div>
+      <div class="flex items-center gap-5 sm:gap-7">
+        <a href="#globeSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavGlobeText">Le Globe</span></a>
+        <a href="#erasSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavErasText">Époques & Collections</span></a>
+        <a href="#gazetteSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavGazetteText">La Gazette</span></a>
+        <div class="inline-flex rounded bg-[#0c0806]/90 p-0.5 border border-[#dfc17b]/50 shadow-md" role="group">
+          <button id="langBtnFr" onclick="setLanguage('fr')" class="px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold bg-[#dfc17b] text-[#140d08]">FR</button>
+          <button id="langBtnEn" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold text-[#f5ecdc] hover:text-[#dfc17b]">EN</button>
         </div>
       </div>
-
-      <!-- Rail inférieur en laiton & ivoire : Époques & Collections -->
-      <div class="relative z-20 w-full bg-[#0e0906]/85 backdrop-blur-xs border-t border-[#a67c37]/50 py-4">
-        <div class="max-w-7xl mx-auto px-4 sm:px-8 flex flex-col lg:flex-row items-center justify-between gap-3">
-          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar w-full lg:w-auto justify-start lg:justify-center">
-            <span id="uiErasLabel" class="brass-label-plaque px-3.5 py-1.5 rounded-full text-[11px] uppercase tracking-[0.2em] font-engraved font-bold shrink-0">
-              Époques
-            </span>
-            <div id="eraPillsBar" class="flex items-center gap-2"></div>
-          </div>
-
-          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar w-full lg:w-auto justify-start lg:justify-center">
-            <span id="uiCollectionsLabel" class="brass-label-plaque px-3.5 py-1.5 rounded-full text-[11px] uppercase tracking-[0.2em] font-engraved font-bold shrink-0">
-              Collections
-            </span>
-            <div id="collectionPillsBar" class="flex items-center gap-2"></div>
-            <span id="uiFilteredCount" class="ml-2 text-xs font-bold text-[#dfc17b] shrink-0">
-              6 Escales
-            </span>
-          </div>
-        </div>
+    </nav>
+  </div>
+  <div class="hero-center-halo relative z-20 max-w-4xl mx-auto px-5 sm:px-8 py-14 sm:py-20 text-center space-y-6">
+    <div class="flex items-center justify-center gap-3.5">
+      <span class="ornament-line"></span>
+      <p id="uiKicker" class="font-engraved text-[11px] sm:text-xs uppercase tracking-[0.34em] text-[#dfc17b] font-semibold">Atlas Ancien · Manuscrits · Curiosité</p>
+      <span class="ornament-line"></span>
+    </div>
+    <h1 class="font-engraved title-mature-gold text-5xl sm:text-7xl lg:text-[82px] font-bold tracking-[0.14em] leading-none">PLACE & ERA</h1>
+    <p id="uiTagline" class="font-editorial italic text-xl sm:text-[26px] text-[#f6efe2] leading-[1.5] max-w-2xl mx-auto">Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.</p>
+    <div class="pt-3 max-w-2xl mx-auto space-y-3">
+      <div class="archival-search-bar rounded-md p-1.5 flex items-center gap-2">
+        <span class="pl-3 text-[#dfc17b] opacity-85"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+        <input id="questionSearchInput" type="text" oninput="handleQuestionSearch(this.value)" onkeydown="if(event.key==='Enter') executeBestMatchSearch()" placeholder="Chercher un lieu, une civilisation ou une énigme…" class="w-full bg-transparent px-2 py-2 font-editorial text-lg sm:text-xl text-[#fbf4e4] placeholder:text-[#bfa988] placeholder:italic focus:outline-none" />
+        <button onclick="executeBestMatchSearch()" id="uiSearchBtn" class="archival-search-btn shrink-0 px-5 py-2.5 rounded-xs font-engraved text-[11px] font-bold uppercase tracking-[0.2em]">Explorer</button>
       </div>
-    </header>
+      <div id="heroQuickPrompts" class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm"></div>
+    </div>
+  </div>
+  <div class="relative z-20 pb-5 text-center">
+    <a href="#globeSection" class="inline-flex flex-col items-center gap-1 text-[#dfc17b]/80 hover:text-[#fbf4e4]"><span class="font-engraved text-[10px] uppercase tracking-[0.28em]">Explorer l'Atlas</span><span class="text-xs">↓</span></a>
+  </div>
+</header>
 
     <!-- BANDEAU SECRET ATELIER CRÉATEUR (?atelier=1 / Ctrl+Shift+A / 3x clic sur 1581) -->
     <div id="secretCreatorBar" class="hidden bg-[#08121c] py-6 px-4 sm:px-8 border-b border-[#a67c37]/40">
@@ -192,68 +126,69 @@
     <!-- ======================================================================
          ACTE I : LE GRAND GLOBE TERRESTRE EN PLEIN ÉCRAN (ATMOSPHÈRE NOCTURNE)
          ====================================================================== -->
-    <section id="globeSection" class="midnight-globe-section min-h-[88vh] flex flex-col justify-center py-14 px-4 sm:px-8 text-[#f7efe0]">
-      <div class="max-w-7xl mx-auto w-full space-y-7">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-          <div>
-            <p id="uiMapKicker" class="text-[11px] uppercase tracking-[0.28em] text-[#dfc17b] font-bold">
-              Acte I · Cartographie d'Archive
-            </p>
-            <div class="flex items-center gap-3 mt-1">
-              <h2 id="uiMapTitle" class="font-engraved font-bold text-3xl sm:text-4xl text-[#f7efe0]">
-                Sphère Terrestre Ancienne
-              </h2>
-              <span id="mapModeBadge" class="px-3 py-1 bg-[#8b261d] border border-[#dfc17b]/50 text-[#f7efe0] text-[10px] uppercase tracking-wider font-bold rounded-full">
-                Globe 3D
-              </span>
-            </div>
-            <p id="uiMapHint" class="text-xs sm:text-sm text-[#cbbca4] mt-1">
-              Faites pivoter la sphère, filtrez par époque ou cliquez sur un sceau pour ouvrir son manuscrit
-            </p>
-          </div>
-
-          <div class="flex items-center gap-2 shrink-0">
-            <button id="backToGlobeBtn" onclick="switchToGlobeMode()"
-              class="hidden brass-label-plaque px-4 h-10 rounded-full text-xs font-bold hover:border-[#dfc17b] transition-all">
-              🌐 Globe 3D
-            </button>
-            <button onclick="adjustAtlasZoom(1.28)" aria-label="Zoomer"
-              class="brass-label-plaque w-10 h-10 rounded-full font-bold text-base hover:border-[#dfc17b] transition-all">+</button>
-            <button onclick="adjustAtlasZoom(0.78)" aria-label="Dézoomer"
-              class="brass-label-plaque w-10 h-10 rounded-full font-bold text-base hover:border-[#dfc17b] transition-all">−</button>
-          </div>
+    <section id="globeSection" class="midnight-globe-section min-h-[86vh] flex flex-col justify-center py-14 px-4 sm:px-8 text-[#f7efe0]">
+  <div class="max-w-7xl mx-auto w-full space-y-6">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+      <div>
+        <p id="uiMapKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b] font-semibold">Acte I · Cartographie d'Archive</p>
+        <div class="flex items-center gap-3 mt-1.5">
+          <h2 id="uiMapTitle" class="font-engraved font-bold text-3xl sm:text-4xl tracking-wide text-[#fbf4e4]">Sphère Terrestre Ancienne</h2>
+          <span id="mapModeBadge" class="px-3 py-1 bg-[#8b261d] border border-[#dfc17b]/50 text-[#f7efe0] text-[10px] uppercase tracking-widest font-engraved font-bold rounded-xs">Globe 3D</span>
         </div>
-
-        <!-- Grand Canevas D3 + TopoJSON Pleine Largeur -->
-        <div id="atlasViewport" class="antique-globe-stage relative w-full h-[430px] sm:h-[540px] rounded-3xl overflow-hidden">
-          <svg id="atlasSvg" viewBox="0 0 760 460" class="w-full h-full block"></svg>
-
-          <div class="absolute bottom-5 left-5 right-5 flex flex-wrap items-center justify-between gap-3 pointer-events-none">
-            <span id="mapActiveBadge"
-              class="brass-label-plaque px-4 py-2 rounded-full text-xs font-semibold truncate max-w-full">
-              📍 Villa d'Este · 41° 57′ 47″ N, 12° 47′ 46″ E
-            </span>
-            <button id="toggleRegionalBtn" onclick="toggleRegional2DView()"
-              class="pointer-events-auto ivory-pill px-4 py-2 rounded-full text-xs font-bold transition-all">
-              🗺️ Carte 2D
-            </button>
-          </div>
+        <p id="uiMapHint" class="font-editorial italic text-base sm:text-lg text-[#d2c3aa] mt-1">Faites pivoter la sphère ou cliquez sur un sceau pour ouvrir son manuscrit</p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="backToGlobeBtn" onclick="switchToGlobeMode()" class="hidden brass-label-plaque px-4 h-10 rounded-xs font-engraved text-xs font-bold hover:border-[#dfc17b]">Globe 3D</button>
+        <button onclick="adjustAtlasZoom(1.28)" aria-label="Zoomer" class="brass-label-plaque w-10 h-10 rounded-xs font-bold text-base hover:border-[#dfc17b]">+</button>
+        <button onclick="adjustAtlasZoom(0.78)" aria-label="Dézoomer" class="brass-label-plaque w-10 h-10 rounded-xs font-bold text-base hover:border-[#dfc17b]">−</button>
+      </div>
+    </div>
+    <div id="atlasViewport" class="antique-globe-stage relative w-full h-[440px] sm:h-[550px] rounded-xl overflow-hidden">
+      <svg id="atlasSvg" viewBox="0 0 760 460" class="w-full h-full block"></svg>
+      <div class="absolute bottom-5 left-5 right-5 flex flex-wrap items-center justify-between gap-3 pointer-events-none">
+        <span id="mapActiveBadge" class="brass-label-plaque px-4 py-2 rounded-xs text-xs font-semibold truncate max-w-full">📍 Villa d'Este</span>
+        <button id="toggleRegionalBtn" onclick="toggleRegional2DView()" class="pointer-events-auto ivory-pill px-4 py-2 rounded-xs font-engraved text-xs font-bold">Carte 2D</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="erasSection" class="curated-sections-stage py-16 sm:py-24 px-4 sm:px-8 text-[#f7efe0]">
+  <div class="max-w-7xl mx-auto space-y-16">
+    <div class="space-y-7">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-[#dfc17b]/25 pb-4">
+        <div>
+          <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b]">Repères Chronologiques</p>
+          <h2 id="uiErasLabel" class="font-engraved text-2xl sm:text-4xl font-bold tracking-wide text-[#fbf4e4] mt-1">Traverser les Époques</h2>
         </div>
-
-        <!-- Escales filtrées sous le Globe -->
-        <div class="space-y-3 pt-1">
-          <div class="flex items-center justify-between">
-            <span id="uiStopsLabel" class="text-[11px] uppercase tracking-[0.24em] text-[#dfc17b] font-bold">
-              Escales filtrées
-            </span>
-            <span id="uiClickStopHint" class="text-xs text-[#cbbca4]">
-              Cliquez pour ouvrir le manuscrit
-            </span>
-          </div>
-          <div id="quickPlaceCards" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3"></div>
+        <p id="uiErasDesc" class="font-editorial italic text-lg text-[#cbbca4] max-w-md">Choisissez une ère historique pour filtrer les escales et orienter le globe.</p>
+      </div>
+      <div id="eraPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </div>
+    <div id="collectionsSection" class="space-y-7">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-[#dfc17b]/25 pb-4">
+        <div>
+          <p id="uiCollectionsKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b]">Angles d'Exploration</p>
+          <h2 id="uiCollectionsLabel" class="font-engraved text-2xl sm:text-4xl font-bold tracking-wide text-[#fbf4e4] mt-1">Les Collections de l'Atlas</h2>
+        </div>
+        <p id="uiCollectionsDesc" class="font-editorial italic text-lg text-[#cbbca4] max-w-md">Trois regards sur le génie humain, le quotidien et les cités oubliées.</p>
+      </div>
+      <div id="collectionPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </div>
+    <div class="space-y-5 pt-4 border-t border-[#dfc17b]/20">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <span id="uiStopsLabel" class="font-engraved text-xs uppercase tracking-[0.24em] text-[#dfc17b] font-bold">Escales correspondantes</span>
+          <span id="uiFilteredCount" class="px-2.5 py-0.5 rounded-xs bg-[#8b261d] border border-[#dfc17b]/40 text-xs font-engraved font-bold text-[#fbf4e4]">6 Escales</span>
+        </div>
+        <div class="flex items-center gap-4 text-xs">
+          <span id="uiClickStopHint" class="font-editorial italic text-base text-[#cbbca4]">Cliquez sur une escale pour ouvrir son manuscrit</span>
+          <a href="#globeSection" class="font-engraved text-[11px] uppercase tracking-wider text-[#dfc17b] hover:underline">↑ Voir sur le Globe</a>
         </div>
       </div>
-    </section>
+      <div id="quickPlaceCards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </div>
+  </div>
+</section>
 
     <!-- ======================================================================
          SÉPARATEUR VIVANT : LA VIDÉO DU LIVRE ANCIEN QUI S'OUVRE (PLEINE LARGEUR)
