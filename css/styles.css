@@ -613,3 +613,17 @@ body {
 #manuscriptSection .montaigne-leather-plaque { padding: 13px 16px !important; }
 #manuscriptSection #storyQuoteText { font-size: 16px !important; line-height: 1.5 !important; }
 /* === BOOK-MARGINS-FIX-END === */
+
+/* === BOOK-POLISH-V2-START === */
+@media (min-width: 1024px) {
+  .book-five-col-grid { align-items: stretch !important; }
+  .book-five-col-grid > .book-page-column:nth-child(2) { display: flex; flex-direction: column; }
+}
+#bookTabBar { margin-top: auto !important; padding-top: 14px; }
+#bookTabBar button.brass-tab,
+#bookTabBar button.brass-tab-active {
+  padding: 7px 11px !important;
+  font-size: 10.5px !important;
+  letter-spacing: 0.04em !important;
+}
+/* === BOOK-POLISH-V2-END === */

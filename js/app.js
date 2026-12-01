@@ -904,20 +904,56 @@ function selectPlaceAndOpenManuscript(placeId) {
   if (target) target.scrollIntoView({ behavior: 'smooth' });
 }
 
+function openPhotoLightbox(src, caption) {
+  const modal = document.getElementById('bookPhotoLightbox');
+  const img = document.getElementById('bookLightboxImg');
+  const cap = document.getElementById('bookLightboxCaption');
+  if (!modal || !img || !src) return;
+  img.src = src;
+  if (cap) cap.textContent = caption || '';
+  modal.classList.remove('hidden');
+}
+
+function closePhotoLightbox() {
+  const modal = document.getElementById('bookPhotoLightbox');
+  if (modal) modal.classList.add('hidden');
+}
+
+function openStoryLightbox() {
+  const img = document.getElementById('storyMainPhoto');
+  const badge = document.getElementById('storyShotBadge');
+  if (img) openPhotoLightbox(img.src, badge ? badge.textContent : '');
+}
+
+function openCurrentPuzzleLightbox() {
+  const cap = document.getElementById('puzzleSubjectCaption');
+  openPhotoLightbox(activePuzzleImageSrc, cap ? cap.textContent : '');
+}
+
+function openQuizLightbox() {
+  const img = document.getElementById('quizSceneImg');
+  const cap = document.getElementById('quizSceneCaption');
+  if (img) openPhotoLightbox(img.src, cap ? cap.textContent : '');
+}
+
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closePhotoLightbox();
+});
+
 function switchDossierTab(tab) {
   activeDossierTab = tab;
   ['story', 'games', 'quiz', 'sheet'].forEach(t => {
     const panel = document.getElementById('panel' + t.charAt(0).toUpperCase() + t.slice(1));
     const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
-    if (!panel || !btn) return;
-    if (t === tab) {
-      panel.classList.remove('hidden');
-      btn.className = 'brass-tab-active px-5 py-2.5 rounded-xl text-xs sm:text-sm font-engraved font-bold transition-all shrink-0';
-    } else {
-      panel.classList.add('hidden');
-      btn.className = 'brass-tab px-5 py-2.5 rounded-xl text-xs sm:text-sm font-engraved font-bold transition-all shrink-0';
-    }
+    if (panel) panel.classList.toggle('hidden', t !== tab);
+    if (btn) btn.className = (t === tab ? 'brass-tab-active' : 'brass-tab') + ' transition-all shrink-0';
   });
+  const activePanel = document.getElementById('panel' + tab.charAt(0).toUpperCase() + tab.slice(1));
+  const tabBar = document.getElementById('bookTabBar');
+  if (activePanel && tabBar) {
+    const leftCol = activePanel.querySelector('.book-page-column');
+    if (leftCol && tabBar.parentElement !== leftCol) leftCol.appendChild(tabBar);
+  }
 }
 
 function renderActivePlaceDossier() {
@@ -1021,7 +1057,7 @@ function preparePuzzleImageAndStart() {
       <button type="button" onclick="selectPuzzleScene(${i})"
         class="text-left p-1 rounded-xs border transition-all bg-[#f7eed9] ${i === safeIdx ? 'border-[#8b261d] ring-1 ring-[#8b261d]' : 'border-[#6e4e22]/35 opacity-80 hover:opacity-100'}">
         <img src="${sc.thumb}" alt="${sc.code}" onerror="this.src='${fallbackArt}'" class="w-full h-11 object-cover block" />
-        <span class="block text-[9px] font-bold text-[#23170e] truncate mt-0.5">${sc.code}</span>
+        
       </button>
     `).join('');
   }
