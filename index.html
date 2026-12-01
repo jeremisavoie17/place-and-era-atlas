@@ -355,129 +355,83 @@
         </div>
 
         <!-- ONGLET 2 : PUZZLES 2D & 3D -->
-        <div id="panelGames" class="hidden">
+                <div id="panelGames" class="hidden">
           <div class="book-five-col-grid">
             <div class="book-spacer-col"></div>
-
-            <div class="book-page-column space-y-4">
-              <div class="border-b border-[#6e4e22]/35 pb-2.5">
-                <p id="uiGamesKicker" class="text-[10.5px] uppercase tracking-[0.2em] text-[#8b261d] font-bold">
-                  Fragments d'Archives & Relief Spatial
-                </p>
-                <h3 id="uiGamesHeading" class="font-engraved text-2xl font-bold text-[#1c1108]">
-                  Reconstitution 2D & 3D
-                </h3>
+            <div class="book-page-column space-y-3.5">
+              <div class="border-b border-[#6e4e22]/35 pb-2">
+                <p id="uiGamesKicker" class="text-[10px] uppercase tracking-[0.2em] text-[#8b261d] font-bold">Atelier d'Observation</p>
+                <h3 id="uiGamesHeading" class="font-engraved text-2xl font-bold text-[#1c1108]">Puzzle des Scènes</h3>
               </div>
-
-              <div class="flex flex-wrap gap-2">
-                <button id="mode2dBtn" onclick="setPuzzle3DMode(false)" class="px-3.5 py-1.5 rounded text-xs font-bold bg-[#231912] text-[#f7efe0]">
-                  <span id="uiMode2dLabel">📜 2D · Carte d'origine</span>
-                </button>
-                <button id="mode3dBtn" onclick="setPuzzle3DMode(true)" class="px-3.5 py-1.5 rounded text-xs font-bold text-[#574739] border border-[#6e4e22]/40">
-                  <span id="uiMode3dLabel">🧊 3D · Monument en relief</span>
-                </button>
+              <div class="space-y-1.5">
+                <p class="text-[11px] uppercase tracking-[0.14em] font-engraved font-bold text-[#523922]">Choisir une scène de l'épisode :</p>
+                <div id="puzzleSceneStrip" class="grid grid-cols-3 gap-2"></div>
               </div>
-
-              <div class="flex items-center justify-between gap-2 border-y border-[#6e4e22]/25 py-2">
-                <span id="puzzleSubjectCaption" class="font-editorial italic text-lg font-semibold"></span>
-                <span id="puzzleSubjectBadge" class="px-2 py-0.5 bg-[#8b261d] text-[#f7efe0] rounded-xs text-[10px] font-bold uppercase shrink-0"></span>
-              </div>
-
-              <div class="space-y-3 text-xs">
-                <div class="flex flex-wrap items-center justify-between gap-2">
-                  <span id="uiDifficultyLabel" class="font-bold text-[#4a3725]">Nombre de fragments :</span>
-                  <div class="flex flex-wrap gap-1.5">
-                    <button onclick="setPuzzleDifficulty(3)" id="diffBtn3" class="px-2.5 py-1 rounded-xs font-bold bg-[#231912] text-[#f7efe0]">3×3 (9)</button>
-                    <button onclick="setPuzzleDifficulty(4)" id="diffBtn4" class="px-2.5 py-1 rounded-xs font-bold bg-[#f7efe0] text-[#231912] border border-[#6e4e22]/35">4×4 (16)</button>
-                    <button onclick="setPuzzleDifficulty(5)" id="diffBtn5" class="px-2.5 py-1 rounded-xs font-bold bg-[#f7efe0] text-[#231912] border border-[#6e4e22]/35">5×5 (25)</button>
-                  </div>
+              <div class="pt-2 border-t border-[#6e4e22]/25 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <div class="flex items-center gap-1.5">
+                  <button onclick="setPuzzleDifficulty(3)" id="diffBtn3" class="px-2.5 py-1 rounded-xs font-bold bg-[#231912] text-[#f7efe0]">3×3</button>
+                  <button onclick="setPuzzleDifficulty(4)" id="diffBtn4" class="px-2.5 py-1 rounded-xs font-bold bg-[#f7efe0] text-[#231912] border border-[#6e4e22]/35">4×4</button>
+                  <button onclick="setPuzzleDifficulty(5)" id="diffBtn5" class="px-2.5 py-1 rounded-xs font-bold bg-[#f7efe0] text-[#231912] border border-[#6e4e22]/35">5×5</button>
                 </div>
-
-                <div id="puzzle3dTiltControls" class="hidden pt-2 border-t border-[#6e4e22]/20 flex flex-wrap items-center justify-between gap-2">
-                  <label for="tiltSliderX" class="font-bold text-[#8b261d]">Inclinaison 3D :</label>
-                  <input id="tiltSliderX" type="range" min="15" max="48" value="32" oninput="update3DTiltAngle()" class="w-28 accent-[#8b261d]" />
-                  <label for="tiltSliderZ" class="font-bold text-[#4a3725]">Rotation :</label>
-                  <input id="tiltSliderZ" type="range" min="-22" max="22" value="-8" oninput="update3DTiltAngle()" class="w-24 accent-[#231912]" />
-                </div>
-
-                <div class="pt-2 border-t border-[#6e4e22]/20 flex flex-wrap items-center justify-between gap-2">
-                  <div class="flex items-center gap-3 font-bold">
-                    <span id="puzzleMovesBadge" class="text-[#8b261d]">Coups : 0</span>
-                    <span id="puzzleTimerBadge" class="text-[#4a3725]">00:00</span>
-                  </div>
-                  <div class="flex flex-wrap items-center gap-1.5">
-                    <label class="cursor-pointer px-2.5 py-1 bg-[#f6ecd6] border border-[#6e4e22]/45 rounded-xs font-semibold">
-                      Ma photo
-                      <input type="file" accept="image/*" onchange="loadCustomPuzzlePhoto(event)" class="hidden" />
-                    </label>
-                    <button onclick="togglePuzzleHint()" id="uiHintBtn" class="px-2.5 py-1 bg-[#f6ecd6] border border-[#6e4e22]/45 rounded-xs font-semibold">Modèle</button>
-                    <button onclick="shuffleAndStartPuzzle()" id="uiShuffleBtn" class="px-3 py-1 bg-[#8b261d] text-[#f7efe0] rounded-xs font-bold">Mélanger</button>
-                  </div>
+                <div class="flex items-center gap-1.5">
+                  <button onclick="togglePuzzleHint()" id="uiHintBtn" class="px-2.5 py-1 bg-[#f6ecd6] border border-[#6e4e22]/45 rounded-xs font-semibold">Modèle</button>
+                  <button onclick="shuffleAndStartPuzzle()" id="uiShuffleBtn" class="px-3 py-1 bg-[#8b261d] text-[#f7efe0] rounded-xs font-bold">Mélanger</button>
                 </div>
               </div>
-
-              <p id="uiPuzzleInstructions" class="font-editorial italic text-lg text-[#3d2b1b]"></p>
-
-              <div id="puzzleHintBox" class="hidden max-w-[240px] mounted-archival-plate">
-                <img id="puzzleHintImg" alt="Modèle du puzzle" class="w-full h-auto block" />
+              <div class="flex items-center justify-between text-xs font-bold pt-1">
+                <span id="puzzleSubjectCaption" class="font-editorial italic text-base text-[#3d2b1b] truncate"></span>
+                <div class="flex items-center gap-3 shrink-0">
+                  <span id="puzzleMovesBadge" class="text-[#8b261d]">Coups : 0</span>
+                  <span id="puzzleTimerBadge" class="text-[#4a3725]">00:00</span>
+                </div>
+              </div>
+              <div id="puzzleHintBox" class="hidden max-w-[210px] mounted-archival-plate">
+                <img id="puzzleHintImg" alt="Modele" class="w-full h-auto block" />
               </div>
             </div>
-
             <div class="book-spacer-col"></div>
-
-            <div class="book-page-column space-y-4">
-              <div id="puzzleWinBanner" class="hidden montaigne-leather-plaque text-center space-y-2">
-                <p id="puzzleWinText" class="font-engraved font-bold text-sm text-[#dfc17b]"></p>
-                <button onclick="sharePuzzleWin()" id="uiSharePuzzleBtn" class="px-3.5 py-1.5 bg-[#dfc17b] text-[#18110c] text-xs font-bold rounded-xs">Partager ce score</button>
+            <div class="book-page-column space-y-3">
+              <div id="puzzleWinBanner" class="hidden montaigne-leather-plaque text-center py-2.5 px-4">
+                <p id="puzzleWinText" class="font-engraved font-bold text-xs text-[#dfc17b]"></p>
               </div>
-
-              <div class="puzzle-perspective-stage flex justify-center">
-                <div id="puzzleBoard" class="puzzle-grid-surface puzzle-surface-2d torn-parchment-edge w-full aspect-[16/10] overflow-hidden"></div>
+              <div class="mounted-archival-plate">
+                <div id="puzzleBoard" class="puzzle-grid-surface puzzle-surface-2d w-full aspect-[16/10] overflow-hidden"></div>
               </div>
+              <p id="uiPuzzleInstructions" class="font-editorial italic text-sm text-[#4a3725] text-center">Glissez une pièce sur une autre (ou cliquez sur deux pièces) pour reconstituer la scène.</p>
             </div>
-
             <div class="book-spacer-col"></div>
           </div>
         </div>
 
-        <!-- ONGLET 3 : QUIZ -->
         <div id="panelQuiz" class="hidden">
           <div class="book-five-col-grid">
             <div class="book-spacer-col"></div>
-
-            <div class="book-page-column space-y-5">
-              <div class="border-b border-[#6e4e22]/35 pb-2.5">
-                <p id="uiQuizKicker" class="text-[10.5px] uppercase tracking-[0.2em] text-[#8b261d] font-bold">
-                  Validation des Découvertes · Curiosité
-                </p>
-                <h3 id="uiQuizHeading" class="font-engraved text-2xl font-bold text-[#1c1108]">
-                  Défi d'Exploration
-                </h3>
+            <div class="book-page-column space-y-4">
+              <div class="border-b border-[#6e4e22]/35 pb-2">
+                <p id="uiQuizKicker" class="text-[10px] uppercase tracking-[0.2em] text-[#8b261d] font-bold">Validation des Découvertes</p>
+                <h3 id="uiQuizHeading" class="font-engraved text-2xl font-bold text-[#1c1108]">Défi d'Exploration</h3>
               </div>
-
-              <div class="flex items-center gap-3">
+              <figure class="space-y-2">
+                <div class="mounted-archival-plate">
+                  <div class="aspect-[16/10] w-full overflow-hidden bg-[#1a120b]">
+                    <img id="quizSceneImg" alt="Scene" class="w-full h-full object-cover block" />
+                  </div>
+                </div>
+                <figcaption id="quizSceneCaption" class="font-editorial italic text-sm text-[#4a3725]"></figcaption>
+              </figure>
+              <div class="flex items-center justify-between pt-2 border-t border-[#6e4e22]/25">
                 <span id="quizScoreBadge" class="px-3.5 py-1.5 bg-[#23170e] text-[#dfc17b] rounded-xs text-xs font-bold">Score : 0 / 3</span>
-                <button onclick="resetCurrentQuiz()" id="uiQuizResetBtn" class="px-3 py-1.5 border border-[#6e4e22]/45 rounded-xs text-xs font-bold text-[#23170e]">Recommencer</button>
-              </div>
-
-              <div class="montaigne-leather-plaque text-[#f5ead2] space-y-2">
-                <p id="uiShareQuizTitle" class="font-engraved font-bold text-sm text-[#dfc17b]"></p>
-                <p id="uiShareQuizDesc" class="text-xs text-[#dfd0b2]"></p>
-                <button onclick="shareQuizResult()" id="uiShareQuizBtn" class="px-3.5 py-1.5 bg-[#dfc17b] text-[#18110c] text-xs font-bold rounded-xs">Copier le résultat</button>
+                <button onclick="resetCurrentQuiz()" id="uiQuizResetBtn" class="px-3 py-1.5 border border-[#6e4e22]/45 rounded-xs text-xs font-bold text-[#23170e] hover:bg-[#23170e] hover:text-[#f7efe0]">Recommencer</button>
               </div>
             </div>
-
             <div class="book-spacer-col"></div>
-
             <div class="book-page-column">
               <div id="quizQuestionsContainer" class="space-y-3"></div>
             </div>
-
             <div class="book-spacer-col"></div>
           </div>
         </div>
-
-        <!-- ONGLET 4 : FICHE PDF 1 PAGE & BIBLIOTHÈQUE -->
+<!-- ONGLET 4 : FICHE PDF 1 PAGE & BIBLIOTHÈQUE -->
         <div id="panelSheet" class="hidden">
           <div class="book-five-col-grid">
             <div class="book-spacer-col"></div>
