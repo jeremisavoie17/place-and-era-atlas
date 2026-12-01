@@ -565,3 +565,11 @@ body {
 .archival-card:hover{border-color:rgba(223,193,123,.85);transform:translateY(-2px)}
 .archival-card-active{background:linear-gradient(180deg,rgba(54,36,22,.98) 0%,rgba(29,18,11,.98) 100%);border:1.5px solid #dfc17b;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.65),0 0 22px rgba(223,193,123,.16)}
 /* === MATURE-HEADER-END === */
+
+/* === PUZZLE-3D-INTERACTIVE-START === */
+.puzzle-3d-shell { perspective: 1100px; }
+.puzzle-3d-cube-stage { transform-style: preserve-3d; transition: transform 180ms ease-out; }
+.puzzle-piece-3d { transform-style: preserve-3d; transition: transform 180ms ease, box-shadow 180ms ease; box-shadow: 0 8px 18px rgba(0,0,0,0.42); }
+.puzzle-piece-3d:hover { transform: translateZ(14px) scale(1.02); }
+.puzzle-piece-drag-over { outline: 2px dashed #dfc17b; outline-offset: -3px; }
+/* === PUZZLE-3D-INTERACTIVE-END === */

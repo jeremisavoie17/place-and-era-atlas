@@ -1087,14 +1087,109 @@ function setPuzzle3DMode(enable3D) {
   preparePuzzleImageAndStart();
 }
 
+let puzzleRotY = -12;
+let puzzleRotX = 24;
+let draggedPuzzleIdx = null;
+
 function update3DTiltAngle() {
   if (!puzzleIs3D) return;
   const board = document.getElementById('puzzleBoard');
-  const rx = document.getElementById('tiltSliderX').value;
-  const rz = document.getElementById('tiltSliderZ').value;
+  const rxEl = document.getElementById('tiltSliderX');
+  const rzEl = document.getElementById('tiltSliderZ');
+  puzzleRotX = rxEl ? Number(rxEl.value) : puzzleRotX;
+  puzzleRotY = rzEl ? Number(rzEl.value) * 4 : puzzleRotY;
   if (board) {
-    board.style.transform = `rotateX(${rx}deg) rotateZ(${rz}deg) scale(0.92)`;
+    board.parentElement.classList.add('puzzle-3d-shell');
+    board.classList.add('puzzle-3d-cube-stage');
+    board.style.transform = `rotateX(${puzzleRotX}deg) rotateY(${puzzleRotY}deg) scale(0.92)`;
   }
+}
+
+function rotate3DPuzzle360(deltaY) {
+  puzzleRotY = ((puzzleRotY + deltaY + 180) % 360) - 180;
+  const rzEl = document.getElementById('tiltSliderZ');
+  if (rzEl) rzEl.value = Math.max(-22, Math.min(22, Math.round(puzzleRotY / 4)));
+  update3DTiltAngle();
+}
+
+function swapPuzzleSlots(fromIdx, toIdx) {
+  if (fromIdx === null || toIdx === null || fromIdx === toIdx) return;
+  [puzzleOrder[fromIdx], puzzleOrder[toIdx]] = [puzzleOrder[toIdx], puzzleOrder[fromIdx]];
+  selectedTileIdx = null;
+  draggedPuzzleIdx = null;
+  puzzleMoves++;
+  renderPuzzleBoard();
+  if (puzzleOrder.every((val, idx) => val === idx)) {
+    clearInterval(puzzleTimerInterval);
+    const place = getCurrentPlace();
+    const total = puzzleGridSize * puzzleGridSize;
+    const winBanner = document.getElementById('puzzleWinBanner');
+    const winText = document.getElementById('puzzleWinText');
+    if (winText && winBanner) {
+      winText.textContent = lang === 'fr'
+        ? `Bravo ! ${place.fr.title} (${total} pieces) reconstitue en ${puzzleMoves} coups !`
+        : `Well done! ${place.en.title} (${total} pieces) restored in ${puzzleMoves} moves!`;
+      winBanner.classList.remove('hidden');
+    }
+  }
+}
+
+function renderPuzzleBoard() {
+  const board = document.getElementById('puzzleBoard');
+  const movesBadge = document.getElementById('puzzleMovesBadge');
+  if (!board) return;
+  if (movesBadge) {
+    movesBadge.textContent = lang === 'fr' ? `Coups : ${puzzleMoves}` : `Moves: ${puzzleMoves}`;
+  }
+  const n = puzzleGridSize;
+  board.style.gridTemplateColumns = `repeat(${n}, 1fr)`;
+  board.style.gridTemplateRows = `repeat(${n}, 1fr)`;
+  board.style.gap = puzzleIs3D ? '6px' : '2px';
+  board.style.padding = puzzleIs3D ? '8px' : '4px';
+
+  board.innerHTML = puzzleOrder.map((pieceId, slotIdx) => {
+    const origRow = Math.floor(pieceId / n);
+    const origCol = pieceId % n;
+    const posX = n > 1 ? (origCol / (n - 1)) * 100 : 0;
+    const posY = n > 1 ? (origRow / (n - 1)) * 100 : 0;
+    const isSel = selectedTileIdx === slotIdx;
+    const depthZ = puzzleIs3D ? ((pieceId % 3) + 1) * 4 : 0;
+
+    return `
+      <div draggable="true"
+        ondragstart="draggedPuzzleIdx = ${slotIdx};"
+        ondragover="event.preventDefault(); this.classList.add('puzzle-piece-drag-over');"
+        ondragleave="this.classList.remove('puzzle-piece-drag-over');"
+        ondrop="event.preventDefault(); this.classList.remove('puzzle-piece-drag-over'); swapPuzzleSlots(draggedPuzzleIdx, ${slotIdx});"
+        onclick="handlePuzzleTileTap(${slotIdx})"
+        class="puzzle-tile ${puzzleIs3D ? 'rounded-md puzzle-piece-3d' : 'rounded-xs'} ${isSel ? 'puzzle-tile-active' : ''}"
+        style="
+          background-image: url('${activePuzzleImageSrc}');
+          background-size: ${n * 100}% ${n * 100}%;
+          background-position: ${posX}% ${posY}%;
+          ${puzzleIs3D ? `transform: translateZ(${depthZ}px);` : ''}
+        ">
+        <span class="absolute bottom-1 right-1 text-[10px] font-bold bg-[#241b15]/80 text-[#fbf7ef] px-1.5 py-0.5 rounded-full pointer-events-none">
+          ${pieceId + 1}
+        </span>
+      </div>
+    `;
+  }).join('');
+  if (puzzleIs3D) update3DTiltAngle();
+}
+
+function handlePuzzleTileTap(slotIdx) {
+  if (selectedTileIdx === null) {
+    selectedTileIdx = slotIdx;
+    renderPuzzleBoard();
+    return;
+  }
+  if (selectedTileIdx === slotIdx) {
+    selectedTileIdx = null;
+    renderPuzzleBoard();
+    return;
+  }
+  swapPuzzleSlots(selectedTileIdx, slotIdx);
 }
 
 function togglePuzzleHint() {
