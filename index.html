@@ -152,45 +152,8 @@
     </div>
   </div>
 </section>
-<section id="erasSection" class="curated-sections-stage py-16 sm:py-24 px-4 sm:px-8 text-[#f7efe0]">
-  <div class="max-w-7xl mx-auto space-y-16">
-    <div class="space-y-7">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-[#dfc17b]/25 pb-4">
-        <div>
-          <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b]">Repères Chronologiques</p>
-          <h2 id="uiErasLabel" class="font-engraved text-2xl sm:text-4xl font-bold tracking-wide text-[#fbf4e4] mt-1">Traverser les Époques</h2>
-        </div>
-        <p id="uiErasDesc" class="font-editorial italic text-lg text-[#cbbca4] max-w-md">Choisissez une ère historique pour filtrer les escales et orienter le globe.</p>
-      </div>
-      <div id="eraPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
-    </div>
-    <div id="collectionsSection" class="space-y-7">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-[#dfc17b]/25 pb-4">
-        <div>
-          <p id="uiCollectionsKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b]">Angles d'Exploration</p>
-          <h2 id="uiCollectionsLabel" class="font-engraved text-2xl sm:text-4xl font-bold tracking-wide text-[#fbf4e4] mt-1">Les Collections de l'Atlas</h2>
-        </div>
-        <p id="uiCollectionsDesc" class="font-editorial italic text-lg text-[#cbbca4] max-w-md">Trois regards sur le génie humain, le quotidien et les cités oubliées.</p>
-      </div>
-      <div id="collectionPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
-    </div>
-    <div class="space-y-5 pt-4 border-t border-[#dfc17b]/20">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <div class="flex items-center gap-3">
-          <span id="uiStopsLabel" class="font-engraved text-xs uppercase tracking-[0.24em] text-[#dfc17b] font-bold">Escales correspondantes</span>
-          <span id="uiFilteredCount" class="px-2.5 py-0.5 rounded-xs bg-[#8b261d] border border-[#dfc17b]/40 text-xs font-engraved font-bold text-[#fbf4e4]">6 Escales</span>
-        </div>
-        <div class="flex items-center gap-4 text-xs">
-          <span id="uiClickStopHint" class="font-editorial italic text-base text-[#cbbca4]">Cliquez sur une escale pour ouvrir son manuscrit</span>
-          <a href="#globeSection" class="font-engraved text-[11px] uppercase tracking-wider text-[#dfc17b] hover:underline">↑ Voir sur le Globe</a>
-        </div>
-      </div>
-      <div id="quickPlaceCards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
-    </div>
-  </div>
-</section>
 
-    <!-- ======================================================================
+<!-- ======================================================================
          SÉPARATEUR VIVANT : LA VIDÉO DU LIVRE ANCIEN QUI S'OUVRE (PLEINE LARGEUR)
          ====================================================================== -->
     <section class="book-divider-stage relative w-full h-64 sm:h-80 lg:h-96 overflow-hidden">
@@ -453,6 +416,28 @@
     <!-- ======================================================================
          ACTE III : LA GAZETTE PLACE & ERA & RÉPERTOIRE DES CHRONIQUES
          ====================================================================== -->
+        <section id="erasSection" class="eras-video-stage min-h-[540px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
+      <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-65 pointer-events-none">
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/eras-loop.webm" type="video/webm" />
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/eras-loop.mp4" type="video/mp4" />
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/hero-book.webm" type="video/webm" />
+      </video>
+      <div class="eras-video-vignette absolute inset-0 z-10 pointer-events-none"></div>
+
+      <div class="relative z-20 max-w-5xl mx-auto px-5 pt-14 pb-8 text-center space-y-3">
+        <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.32em] text-[#dfc17b] font-semibold">Repères Chronologiques</p>
+        <h2 id="uiErasLabel" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4] drop-shadow-lg">Traverser les Époques</h2>
+        <p id="uiErasDesc" class="font-editorial italic text-lg sm:text-xl text-[#e8dcc8] max-w-2xl mx-auto">Choisissez une ère ou une collection ci-dessous pour filtrer toutes les escales de l'atlas.</p>
+      </div>
+
+      <div class="relative z-20 max-w-7xl mx-auto w-full px-4 sm:px-8 pb-10 space-y-4">
+        <div id="eraPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+        <div id="collectionsSection" class="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-[#dfc17b]/20">
+          <span id="uiCollectionsLabel" class="font-engraved text-[10.5px] uppercase tracking-[0.24em] text-[#dfc17b]">Collections :</span>
+          <div id="collectionPillsBar" class="flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+    </section>
     <section id="gazetteSection" class="bg-[#120c08] border-t-2 border-[#a67c37]/60 py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
       <div class="max-w-7xl mx-auto space-y-16">
 

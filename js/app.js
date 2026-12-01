@@ -998,6 +998,8 @@ function renderActivePlaceDossier() {
    8. PUZZLES 2D & 3D
    ========================================================================== */
 let activePuzzleShotIdx = 0;
+let activePuzzleImgRatio = 1.6;
+let puzzleLoadToken = 0;
 let lastPuzzlePlaceId = null;
 let draggedPuzzleIdx = null;
 let activeQuizIdx = 0;
@@ -1053,28 +1055,34 @@ function preparePuzzleImageAndStart() {
       <button type="button" onclick="selectPuzzleScene(${i})"
         class="text-left p-1 rounded-xs border transition-all bg-[#f7eed9] ${i === safeIdx ? 'border-[#8b261d] ring-1 ring-[#8b261d]' : 'border-[#6e4e22]/35 opacity-80 hover:opacity-100'}">
         <img src="${sc.thumb}" alt="${sc.code}" onerror="this.src='${fallbackArt}'" class="w-full h-11 object-cover block" />
-        
       </button>
     `).join('');
   }
 
-  const applySrc = (src) => {
+  const token = ++puzzleLoadToken;
+  const applyLoaded = (src, w, h) => {
+    if (token !== puzzleLoadToken) return;
     activePuzzleImageSrc = src;
+    activePuzzleImgRatio = (w && h) ? (w / h) : 1.6;
     const hintImg = document.getElementById('puzzleHintImg');
     if (hintImg) hintImg.src = src;
     shuffleAndStartPuzzle();
   };
 
-  if (customPuzzlePhotoUrl) { applySrc(customPuzzlePhotoUrl); return; }
-  const probe = new Image();
-  probe.onload = () => applySrc(chosen.primary);
-  probe.onerror = () => {
-    const probe2 = new Image();
-    probe2.onload = () => applySrc(chosen.secondary);
-    probe2.onerror = () => applySrc(fallbackArt);
-    probe2.src = chosen.secondary;
+  const tryLoad = (url, nextFn) => {
+    const img = new Image();
+    img.onload = () => applyLoaded(url, img.naturalWidth, img.naturalHeight);
+    img.onerror = nextFn;
+    img.src = url;
   };
-  probe.src = chosen.primary;
+
+  if (customPuzzlePhotoUrl) {
+    tryLoad(customPuzzlePhotoUrl, () => applyLoaded(fallbackArt, 1000, 625));
+    return;
+  }
+  tryLoad(chosen.primary, () => {
+    tryLoad(chosen.secondary, () => applyLoaded(fallbackArt, 1000, 625));
+  });
 }
 
 function setPuzzleDifficulty(n) {
@@ -1089,10 +1097,7 @@ function setPuzzleDifficulty(n) {
   shuffleAndStartPuzzle();
 }
 
-function togglePuzzleHint() {
-  const box = document.getElementById('puzzleHintBox');
-  if (box) box.classList.toggle('hidden');
-}
+function togglePuzzleHint() {}
 
 function shuffleAndStartPuzzle() {
   const total = puzzleGridSize * puzzleGridSize;
@@ -1130,8 +1135,8 @@ function swapPuzzleSlots(fromIdx, toIdx) {
     const winT = document.getElementById('puzzleWinText');
     if (winB && winT) {
       winT.textContent = lang === 'fr'
-        ? `Sc\u00e8ne reconstitu\u00e9e en ${puzzleMoves} coups ! Choisissez une autre image \u00e0 gauche.`
-        : `Scene restored in ${puzzleMoves} moves! Pick another image on the left.`;
+        ? `Sc\u00e8ne reconstitu\u00e9e en ${puzzleMoves} coups ! Choisissez une autre sc\u00e8ne \u00e0 gauche.`
+        : `Scene restored in ${puzzleMoves} moves! Pick another scene on the left.`;
       winB.classList.remove('hidden');
     }
   }
@@ -1143,6 +1148,13 @@ function renderPuzzleBoard() {
   if (!board) return;
   if (movesBadge) movesBadge.textContent = (lang === 'fr' ? 'Coups : ' : 'Moves: ') + puzzleMoves;
   const n = puzzleGridSize;
+  const boardRatio = 1.6;
+  const imgRatio = activePuzzleImgRatio || 1.6;
+  const kx = imgRatio < boardRatio ? n : n * (imgRatio / boardRatio);
+  const ky = imgRatio < boardRatio ? n * (boardRatio / imgRatio) : n;
+  const bgW = (kx * 100).toFixed(3) + '%';
+  const bgH = (ky * 100).toFixed(3) + '%';
+
   board.style.transform = '';
   board.style.gridTemplateColumns = `repeat(${n}, 1fr)`;
   board.style.gridTemplateRows = `repeat(${n}, 1fr)`;
@@ -1150,8 +1162,8 @@ function renderPuzzleBoard() {
   board.style.padding = '3px';
   board.innerHTML = puzzleOrder.map((pieceId, slotIdx) => {
     const r = Math.floor(pieceId / n), c = pieceId % n;
-    const px = n > 1 ? (c / (n - 1)) * 100 : 0;
-    const py = n > 1 ? (r / (n - 1)) * 100 : 0;
+    const px = kx > 1 ? (((kx - n) / 2 + c) / (kx - 1)) * 100 : 50;
+    const py = ky > 1 ? (((ky - n) / 2 + r) / (ky - 1)) * 100 : 50;
     const isSel = selectedTileIdx === slotIdx;
     return `<div draggable="true"
       ondragstart="draggedPuzzleIdx=${slotIdx};"
@@ -1160,7 +1172,7 @@ function renderPuzzleBoard() {
       ondrop="event.preventDefault();this.classList.remove('puzzle-piece-drag-over');swapPuzzleSlots(draggedPuzzleIdx,${slotIdx});"
       onclick="handlePuzzleTileTap(${slotIdx})"
       class="puzzle-tile rounded-xs ${isSel ? 'puzzle-tile-active' : ''}"
-      style="background-image:url('${activePuzzleImageSrc}');background-size:${n*100}% ${n*100}%;background-position:${px}% ${py}%;"></div>`;
+      style="background-image:url('${activePuzzleImageSrc}');background-size:${bgW} ${bgH};background-position:${px.toFixed(3)}% ${py.toFixed(3)}%;"></div>`;
   }).join('');
 }
 
@@ -1336,7 +1348,7 @@ function renderEditorialDirectory() {
   const grid = document.getElementById('editorialDirectoryGrid');
   if (!grid) return;
 
-  grid.innerHTML = PLACES.map(p => {
+  grid.innerHTML = getFilteredPlaces().map(p => {
     const data = p[lang];
     const hv = heartVotes[p.id] || { count: p.baseHearts, voted: false };
     const fallbackUrl = customPlaceImages[p.id] || getArtisticSceneDataUrl(p.id);
@@ -1389,34 +1401,10 @@ function renderEditorialDirectory() {
 
 function renderFilterPills() {
   const eraMeta = {
-    all: {
-      roman: 'I \u2013 III',
-      spanFr: '3180 av. J.-C. \u2013 XVIe s.',
-      spanEn: '3180 BCE \u2013 16th C.',
-      descFr: "Parcourir l'ensemble des manuscrits et rep\u00e8res g\u00e9ographiques de l'atlas.",
-      descEn: 'Browse all manuscripts and geographic landmarks across the atlas.'
-    },
-    neolithic: {
-      roman: lang === 'fr' ? '\u00c8RE I' : 'ERA I',
-      spanFr: 'v. 3200 \u2013 2500 av. J.-C.',
-      spanEn: 'c. 3200 \u2013 2500 BCE',
-      descFr: 'Premiers foyers de pierre, \u00eeles battues par les vents et m\u00e9moire sous les dunes.',
-      descEn: 'Early stone hearths, windswept islands, and memory sealed beneath the dunes.'
-    },
-    medieval: {
-      roman: lang === 'fr' ? '\u00c8RE II' : 'ERA II',
-      spanFr: 'Xe \u2013 XVe si\u00e8cle',
-      spanEn: '10th \u2013 15th Century',
-      descFr: 'Cit\u00e9s caravani\u00e8res, sanctuaires souterrains, lagons de basalte et tertres sacr\u00e9s.',
-      descEn: 'Caravan capitals, subterranean sanctuaries, basalt lagoons, and sacred mounds.'
-    },
-    renaissance: {
-      roman: lang === 'fr' ? '\u00c8RE III' : 'ERA III',
-      spanFr: 'XVIe si\u00e8cle',
-      spanEn: '16th Century',
-      descFr: 'G\u00e9nie hydraulique, jardins suspendus et renaissance des savoirs antiques.',
-      descEn: 'Hydraulic engineering, hanging gardens, and classical rebirth.'
-    }
+    all: { roman: 'I \u2013 III', spanFr: '3180 av. J.-C. \u2013 XVIe s.', spanEn: '3180 BCE \u2013 16th C.' },
+    neolithic: { roman: lang === 'fr' ? '\u00c8RE I' : 'ERA I', spanFr: 'v. 3200 \u2013 2500 av. J.-C.', spanEn: 'c. 3200 \u2013 2500 BCE' },
+    medieval: { roman: lang === 'fr' ? '\u00c8RE II' : 'ERA II', spanFr: 'Xe \u2013 XVe si\u00e8cle', spanEn: '10th \u2013 15th Century' },
+    renaissance: { roman: lang === 'fr' ? '\u00c8RE III' : 'ERA III', spanFr: 'XVIe si\u00e8cle', spanEn: '16th Century' }
   };
   const eraBar = document.getElementById('eraPillsBar');
   if (eraBar) {
@@ -1427,66 +1415,32 @@ function renderFilterPills() {
       const count = k === 'all' ? PLACES.length : PLACES.filter(p => p.eraKey === k).length;
       const countLabel = lang === 'fr' ? `${count} escale${count > 1 ? 's' : ''}` : `${count} stop${count > 1 ? 's' : ''}`;
       return `
-        <button onclick="filterByEra('${k}')"
-          class="text-left p-5 flex flex-col justify-between gap-3 ${active ? 'archival-card-active' : 'archival-card'}">
-          <div class="space-y-1.5 w-full">
-            <div class="flex items-center justify-between text-[10px] font-engraved uppercase tracking-[0.2em]">
-              <span class="text-[#dfc17b] font-bold">${m.roman}</span>
-              <span class="px-2 py-0.5 rounded-xs ${active ? 'bg-[#8b261d] text-[#fbf4e4]' : 'bg-white/5 text-[#cbbca4]'}">${countLabel}</span>
-            </div>
-            <h3 class="font-engraved font-bold text-lg text-[#fbf4e4] leading-snug">${eras[k]}</h3>
-            <p class="font-editorial italic text-sm text-[#dfc17b]/90">${lang === 'fr' ? m.spanFr : m.spanEn}</p>
+        <button type="button" onclick="filterByEra('${k}')"
+          class="text-left px-4 py-3.5 flex flex-col justify-between gap-1 ${active ? 'era-glass-card-active' : 'era-glass-card'}">
+          <div class="flex items-center justify-between text-[9.5px] font-engraved uppercase tracking-[0.2em] w-full">
+            <span class="text-[#dfc17b] font-bold">${m.roman}</span>
+            <span class="px-2 py-0.5 rounded-xs ${active ? 'bg-[#8b261d] text-[#fbf4e4]' : 'bg-white/10 text-[#d8cbb5]'}">${countLabel}</span>
           </div>
-          <p class="font-editorial text-[15px] leading-relaxed text-[#d2c3aa]">${lang === 'fr' ? m.descFr : m.descEn}</p>
+          <h3 class="font-engraved font-bold text-base text-[#fbf4e4] leading-snug mt-0.5">${eras[k]}</h3>
+          <p class="font-editorial italic text-sm text-[#dfc17b]/90">${lang === 'fr' ? m.spanFr : m.spanEn}</p>
         </button>
       `;
     }).join('');
   }
-  const colMeta = {
-    all: {
-      tagFr: 'CATALOGUE COMPLET',
-      tagEn: 'FULL CATALOGUE',
-      descFr: 'Toutes les collections r\u00e9unies pour explorer librement le globe.',
-      descEn: 'All curatorial collections combined for open exploration.'
-    },
-    prowess: {
-      tagFr: 'COLLECTION I',
-      tagEn: 'COLLECTION I',
-      descFr: "D\u00e9fier la gravit\u00e9, la roche ou l'oc\u00e9an sans aucun moteur moderne.",
-      descEn: 'Defying gravity, stone, and ocean tides without modern engines.'
-    },
-    daily: {
-      tagFr: 'COLLECTION II',
-      tagEn: 'COLLECTION II',
-      descFr: "Entrer dans l'intimit\u00e9 des demeures, des foyers et des vies d'autrefois.",
-      descEn: 'Stepping inside ancient dwellings, hearths, and daily lives.'
-    },
-    civilizations: {
-      tagFr: 'COLLECTION III',
-      tagEn: 'COLLECTION III',
-      descFr: 'M\u00e9tropoles disparues, carrefours marchands et grands centres c\u00e9r\u00e9moniels.',
-      descEn: 'Lost metropolises, trade crossroads, and monumental ceremonial centers.'
-    }
-  };
+
   const colBar = document.getElementById('collectionPillsBar');
   if (colBar) {
     const themes = UI_STRINGS[lang].themes;
     colBar.innerHTML = ['all', 'prowess', 'daily', 'civilizations'].map(k => {
       const active = activeTheme === k;
-      const m = colMeta[k];
-      const count = k === 'all' ? PLACES.length : PLACES.filter(p => p.themeKey === k).length;
-      const countLabel = lang === 'fr' ? `${count} escale${count > 1 ? 's' : ''}` : `${count} stop${count > 1 ? 's' : ''}`;
       return `
-        <button onclick="filterByTheme('${k}')"
-          class="text-left p-5 flex flex-col justify-between gap-3 ${active ? 'archival-card-active' : 'archival-card'}">
-          <div class="space-y-1.5 w-full">
-            <div class="flex items-center justify-between text-[10px] font-engraved uppercase tracking-[0.2em]">
-              <span class="text-[#dfc17b] font-bold">${lang === 'fr' ? m.tagFr : m.tagEn}</span>
-              <span class="px-2 py-0.5 rounded-xs ${active ? 'bg-[#8b261d] text-[#fbf4e4]' : 'bg-white/5 text-[#cbbca4]'}">${countLabel}</span>
-            </div>
-            <h3 class="font-engraved font-bold text-lg text-[#fbf4e4] leading-snug">${themes[k]}</h3>
-          </div>
-          <p class="font-editorial text-[15px] leading-relaxed text-[#d2c3aa]">${lang === 'fr' ? m.descFr : m.descEn}</p>
+        <button type="button" onclick="filterByTheme('${k}')"
+          class="px-3.5 py-1.5 rounded-xs font-engraved text-[11px] font-bold tracking-wide transition-all ${
+            active
+              ? 'bg-[#dfc17b] text-[#140d08] border border-[#fbf4e4]'
+              : 'bg-[#140d08]/80 text-[#e8dcc8] border border-[#dfc17b]/35 hover:border-[#dfc17b]'
+          }">
+          ${themes[k]}
         </button>
       `;
     }).join('');
@@ -1497,6 +1451,7 @@ function filterByEra(eraKey) {
   activeEra = eraKey;
   renderFilterPills();
   renderQuickPlaceCards();
+  renderEditorialDirectory();
   renderAtlasMap();
 }
 
@@ -1504,6 +1459,7 @@ function filterByTheme(themeKey) {
   activeTheme = themeKey;
   renderFilterPills();
   renderQuickPlaceCards();
+  renderEditorialDirectory();
   renderAtlasMap();
 }
 
