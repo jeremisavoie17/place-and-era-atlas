@@ -226,10 +226,13 @@
 
             <div class="book-page-column space-y-3.5">
               <figure>
-                <div class="mounted-archival-plate">
+                                <div class="mounted-archival-plate">
                   <div onclick="openStoryLightbox()" class="relative aspect-[16/10] w-full overflow-hidden bg-[#1a120b] cursor-pointer group">
                     <img id="storyMainPhoto" alt="Illustration du site" class="w-full h-full object-cover block group-hover:scale-[1.02] transition-transform duration-300" />
                     <span class="absolute bottom-2 right-2 px-2 py-0.5 bg-[#140d08]/80 text-[#fbf4e4] border border-[#dfc17b]/45 text-[9.5px] font-engraved tracking-wider opacity-85 group-hover:opacity-100">⤢ Plein écran</span>
+                    <div id="storyVideoWrap" onclick="event.stopPropagation()" class="hidden absolute inset-0 z-20 bg-[#0c0806] flex items-center justify-center">
+                      <video id="storyEpisodeVideo" controls playsinline class="w-full h-full object-contain bg-black"></video>
+                    </div>
                   </div>
                 </div>
                 <div class="mt-2 flex items-center justify-between gap-2 text-xs text-[#3d2b1b]">
@@ -239,9 +242,14 @@
                     <span id="storyShotBadge" class="italic font-editorial text-xs sm:text-sm">Planche I</span>
                     <span id="storyPlateSource" class="hidden"></span>
                   </div>
-                  <button type="button" onclick="toggleSlideshowAuto()" id="slideshowBtn" class="hidden shrink-0 px-2.5 py-0.5 rounded-xs bg-[#8b261d]/12 hover:bg-[#8b261d] text-[#8b261d] hover:text-[#fbf4e4] border border-[#8b261d]/45 text-[10.5px] font-engraved font-bold transition-colors">
-                    ▶ Séquence
-                  </button>
+                  <div class="flex items-center gap-1.5 shrink-0">
+                    <button type="button" onclick="toggleStoryEpisodeVideo(event)" id="watchEpisodeBtn" class="px-2.5 py-0.5 rounded-xs bg-[#23170e] hover:bg-[#8b261d] text-[#dfc17b] hover:text-[#fbf4e4] border border-[#c79a46]/70 text-[10.5px] font-engraved font-bold transition-colors">
+                      ▶ Voir le Film
+                    </button>
+                    <button type="button" onclick="toggleSlideshowAuto()" id="slideshowBtn" class="hidden px-2.5 py-0.5 rounded-xs bg-[#8b261d]/12 hover:bg-[#8b261d] text-[#8b261d] hover:text-[#fbf4e4] border border-[#8b261d]/45 text-[10.5px] font-engraved font-bold transition-colors">
+                      ▶ Séquence
+                    </button>
+                  </div>
                 </div>
                 <div id="storyThumbnailsStrip"></div>
               </figure>

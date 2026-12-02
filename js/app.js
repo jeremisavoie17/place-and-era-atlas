@@ -792,25 +792,95 @@ function toggleSlideshowAuto() {
   }
 }
 
-function setImgWithDriveFallback(imgEl, shotObj, fallbackDataUrl) {
+const R2_PUBLIC_BASE = 'https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev';
+let storyVideoOpen = false;
+
+function getShotPrimaryUrl(placeId, shot, idx, width = 1400) {
+  if (shot && shot.r2File) return `${R2_PUBLIC_BASE}/episodes/${placeId}/${shot.r2File}`;
+  if (shot && shot.r2Url) return shot.r2Url;
+  const num = String((idx || 0) + 1).padStart(2, '0');
+  return `${R2_PUBLIC_BASE}/episodes/${placeId}/${num}.jpg`;
+}
+
+function getEpisodeVideoCandidates(place) {
+  const pid = place.id;
+  const lg = lang === 'en' ? 'en' : 'fr';
+  const list = [];
+  if (place.videoR2Fr && lg === 'fr') list.push(`${R2_PUBLIC_BASE}/episodes/${pid}/${place.videoR2Fr}`);
+  if (place.videoR2En && lg === 'en') list.push(`${R2_PUBLIC_BASE}/episodes/${pid}/${place.videoR2En}`);
+  list.push(`${R2_PUBLIC_BASE}/episodes/${pid}/film-${lg}.mp4`);
+  list.push(`${R2_PUBLIC_BASE}/episodes/${pid}/film-${lg}.webm`);
+  list.push(`${R2_PUBLIC_BASE}/episodes/${pid}/film.mp4`);
+  list.push(`${R2_PUBLIC_BASE}/hero-book.webm`);
+  return list;
+}
+
+function closeStoryVideoMode() {
+  storyVideoOpen = false;
+  const vWrap = document.getElementById('storyVideoWrap');
+  const vEl = document.getElementById('storyEpisodeVideo');
+  const pBtn = document.getElementById('watchEpisodeBtn');
+  if (vEl) { vEl.pause(); vEl.removeAttribute('src'); }
+  if (vWrap) vWrap.classList.add('hidden');
+  if (pBtn) pBtn.innerHTML = lang === 'fr' ? '▶ Voir le Film' : '▶ Watch Film';
+}
+
+function toggleStoryEpisodeVideo(event) {
+  if (event) event.stopPropagation();
+  const vWrap = document.getElementById('storyVideoWrap');
+  const vEl = document.getElementById('storyEpisodeVideo');
+  const pBtn = document.getElementById('watchEpisodeBtn');
+  if (!vWrap || !vEl) return;
+
+  if (storyVideoOpen) {
+    closeStoryVideoMode();
+    return;
+  }
+
+  if (slideshowTimer) {
+    clearInterval(slideshowTimer);
+    slideshowTimer = null;
+  }
+  storyVideoOpen = true;
+  vWrap.classList.remove('hidden');
+  if (pBtn) pBtn.innerHTML = lang === 'fr' ? '✕ Planches' : '✕ Plates';
+
+  const candidates = getEpisodeVideoCandidates(getCurrentPlace());
+  let cIdx = 0;
+  const tryNextVideo = () => {
+    if (cIdx >= candidates.length) return;
+    vEl.src = candidates[cIdx++];
+    vEl.load();
+    vEl.play().catch(() => {});
+  };
+  vEl.onerror = tryNextVideo;
+  tryNextVideo();
+}
+
+function setImgWithDriveFallback(imgEl, shotObj, fallbackDataUrl, placeId, shotIdx) {
   if (!shotObj) {
     imgEl.src = fallbackDataUrl;
     return;
   }
+  const r2Candidate = getShotPrimaryUrl(placeId || selectedPlaceId, shotObj, shotIdx || 0, 1400);
   imgEl.dataset.fallbackStage = '0';
   imgEl.onerror = function () {
-    if (this.dataset.fallbackStage === '0') {
+    if (this.dataset.fallbackStage === '0' && shotObj.driveId) {
       this.dataset.fallbackStage = '1';
+      this.src = getDriveDirectUrl(shotObj.driveId, 1400);
+    } else if (this.dataset.fallbackStage !== '2' && shotObj.driveId) {
+      this.dataset.fallbackStage = '2';
       this.src = getDriveThumbUrl(shotObj.driveId, 1400);
     } else {
       this.onerror = null;
       this.src = fallbackDataUrl;
     }
   };
-  imgEl.src = getDriveDirectUrl(shotObj.driveId, 1400);
+  imgEl.src = r2Candidate;
 }
 
 function renderStoryMedia(place) {
+  closeStoryVideoMode();
   const mainImg = document.getElementById('storyMainPhoto');
   const thumbStrip = document.getElementById('storyThumbnailsStrip');
   const shotBadge = document.getElementById('storyShotBadge');
@@ -829,8 +899,10 @@ function renderStoryMedia(place) {
   const shots = place.shots || [];
   if (shots.length === 0) {
     mainImg.onerror = null;
-    mainImg.src = fallbackUrl;
-    if (shotBadge) shotBadge.textContent = `${place.code} · Reconstitution d'archive`;
+    mainImg.dataset.fallbackStage = '0';
+    mainImg.onerror = function () { this.onerror = null; this.src = fallbackUrl; };
+    mainImg.src = `${R2_PUBLIC_BASE}/episodes/${place.id}/01.jpg`;
+    if (shotBadge) shotBadge.textContent = `${place.code} \u00b7 Reconstitution d'archive`;
     if (thumbStrip) thumbStrip.classList.add('hidden');
     if (slideBtn) slideBtn.classList.add('hidden');
     return;
@@ -838,10 +910,10 @@ function renderStoryMedia(place) {
 
   const safeIdx = Math.min(activeShotIndex, shots.length - 1);
   const currentShot = shots[safeIdx];
-  setImgWithDriveFallback(mainImg, currentShot, fallbackUrl);
+  setImgWithDriveFallback(mainImg, currentShot, fallbackUrl, place.id, safeIdx);
 
   if (shotBadge) {
-    shotBadge.textContent = `${currentShot.code} · ${lang === 'fr' ? currentShot.labelFr : currentShot.labelEn}`;
+    shotBadge.textContent = `${currentShot.code} \u00b7 ${lang === 'fr' ? currentShot.labelFr : currentShot.labelEn}`;
   }
 
   if (shots.length > 1 && thumbStrip) {
@@ -849,17 +921,17 @@ function renderStoryMedia(place) {
     if (slideBtn) slideBtn.classList.remove('hidden');
     thumbStrip.innerHTML = shots.map((s, idx) => {
       const active = idx === safeIdx;
+      const r2Thumb = getShotPrimaryUrl(place.id, s, idx, 360);
+      const drvThumb = s.driveId ? getDriveThumbUrl(s.driveId, 360) : fallbackUrl;
       return `
-        <button onclick="selectStoryShot(${idx})"
-          class="shrink-0 w-32 rounded-xl overflow-hidden border-2 transition-all text-left bg-[#16110d] ${
-            active ? 'border-[#cfa458] scale-[1.02] shadow-md' : 'border-transparent opacity-75 hover:opacity-100'
+        <button type="button" onclick="selectStoryShot(${idx})"
+          class="shrink-0 rounded-xs overflow-hidden border transition-all text-left bg-[#f7eed9] ${
+            active ? 'border-[#8b261d] ring-1 ring-[#8b261d] shadow-md' : 'border-[#5c401e]/40 opacity-80 hover:opacity-100'
           }">
-          <img src="${getDriveThumbUrl(s.driveId, 360)}" alt="${s.code}"
-            onerror="this.src='${fallbackUrl}'"
-            class="w-full h-16 object-cover block" />
-          <span class="block px-2 py-1 text-[10px] truncate text-[#f9f3e6] font-medium">
-            ${s.code}
-          </span>
+          <img src="${r2Thumb}" alt="${s.code}"
+            onerror="if(!this.dataset.d){this.dataset.d='1';this.src='${drvThumb}';}else{this.onerror=null;this.src='${fallbackUrl}';}"
+            class="w-full h-11 object-cover block" />
+          <span class="block px-1 py-0.5 text-[8.5px] truncate text-[#24170d] font-medium">${s.code}</span>
         </button>
       `;
     }).join('');
@@ -1006,10 +1078,10 @@ let activeQuizIdx = 0;
 let lastQuizPlaceId = null;
 
 function getEpisodeScenes(place) {
-  const shots = (place.shots || []).map(s => ({
+  const shots = (place.shots || []).map((s, idx) => ({
     code: s.code,
     label: lang === 'fr' ? s.labelFr : s.labelEn,
-    primary: s.r2Url || getDriveDirectUrl(s.driveId, 1200),
+    primary: getShotPrimaryUrl(place.id, s, idx, 1200),
     secondary: s.r2Url || getDriveThumbUrl(s.driveId, 1200),
     thumb: s.r2Url || getDriveThumbUrl(s.driveId, 360)
   }));
