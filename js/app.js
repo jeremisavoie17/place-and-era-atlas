@@ -792,7 +792,6 @@ function toggleSlideshowAuto() {
   }
 }
 
-const R2_PUBLIC_BASE = 'https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev';
 let storyVideoOpen = false;
 
 function getShotPrimaryUrl(placeId, shot, idx, width = 1400) {
@@ -857,7 +856,6 @@ function toggleStoryEpisodeVideo(event) {
   tryNextVideo();
 }
 
-const R2_PUBLIC_BASE = 'https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev';
 let storyVideoOpen = false;
 
 function getShotPrimaryUrl(placeId, shot, idx, width = 1400) {
