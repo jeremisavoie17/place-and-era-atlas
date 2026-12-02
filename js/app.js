@@ -857,6 +857,71 @@ function toggleStoryEpisodeVideo(event) {
   tryNextVideo();
 }
 
+const R2_PUBLIC_BASE = 'https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev';
+let storyVideoOpen = false;
+
+function getShotPrimaryUrl(placeId, shot, idx, width = 1400) {
+  if (shot && shot.r2File) return `${R2_PUBLIC_BASE}/episodes/${placeId}/${shot.r2File}`;
+  if (shot && shot.r2Url) return shot.r2Url;
+  const num = String((idx || 0) + 1).padStart(2, '0');
+  return `${R2_PUBLIC_BASE}/episodes/${placeId}/${num}.jpg`;
+}
+
+function getEpisodeVideoCandidates(place) {
+  const pid = place.id;
+  const lg = lang === 'en' ? 'en' : 'fr';
+  const list = [];
+  if (place.videoR2Fr && lg === 'fr') list.push(`${R2_PUBLIC_BASE}/episodes/${pid}/${place.videoR2Fr}`);
+  if (place.videoR2En && lg === 'en') list.push(`${R2_PUBLIC_BASE}/episodes/${pid}/${place.videoR2En}`);
+  list.push(`${R2_PUBLIC_BASE}/episodes/${pid}/film-${lg}.mp4`);
+  list.push(`${R2_PUBLIC_BASE}/episodes/${pid}/film-${lg}.webm`);
+  list.push(`${R2_PUBLIC_BASE}/episodes/${pid}/film.mp4`);
+  list.push(`${R2_PUBLIC_BASE}/hero-book.webm`);
+  return list;
+}
+
+function closeStoryVideoMode() {
+  storyVideoOpen = false;
+  const vWrap = document.getElementById('storyVideoWrap');
+  const vEl = document.getElementById('storyEpisodeVideo');
+  const pBtn = document.getElementById('watchEpisodeBtn');
+  if (vEl) { vEl.pause(); vEl.removeAttribute('src'); }
+  if (vWrap) vWrap.classList.add('hidden');
+  if (pBtn) pBtn.innerHTML = lang === 'fr' ? '▶ Voir le Film' : '▶ Watch Film';
+}
+
+function toggleStoryEpisodeVideo(event) {
+  if (event) event.stopPropagation();
+  const vWrap = document.getElementById('storyVideoWrap');
+  const vEl = document.getElementById('storyEpisodeVideo');
+  const pBtn = document.getElementById('watchEpisodeBtn');
+  if (!vWrap || !vEl) return;
+
+  if (storyVideoOpen) {
+    closeStoryVideoMode();
+    return;
+  }
+
+  if (slideshowTimer) {
+    clearInterval(slideshowTimer);
+    slideshowTimer = null;
+  }
+  storyVideoOpen = true;
+  vWrap.classList.remove('hidden');
+  if (pBtn) pBtn.innerHTML = lang === 'fr' ? '✕ Planches' : '✕ Plates';
+
+  const candidates = getEpisodeVideoCandidates(getCurrentPlace());
+  let cIdx = 0;
+  const tryNextVideo = () => {
+    if (cIdx >= candidates.length) return;
+    vEl.src = candidates[cIdx++];
+    vEl.load();
+    vEl.play().catch(() => {});
+  };
+  vEl.onerror = tryNextVideo;
+  tryNextVideo();
+}
+
 function setImgWithDriveFallback(imgEl, shotObj, fallbackDataUrl, placeId, shotIdx) {
   if (!shotObj) {
     imgEl.src = fallbackDataUrl;
