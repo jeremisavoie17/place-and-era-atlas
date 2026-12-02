@@ -1399,6 +1399,19 @@ function renderEditorialDirectory() {
   }).join('');
 }
 
+function focusStopOnGlobe(placeId) {
+  selectedPlaceId = placeId;
+  activeShotIndex = 0;
+  customPuzzlePhotoUrl = null;
+  const place = getCurrentPlace();
+  isRegional2D = false;
+  updateMapModeChrome();
+  flyGlobeToPlace(place, false);
+  renderFilterPills();
+  renderEditorialDirectory();
+  renderActivePlaceDossier();
+}
+
 function renderFilterPills() {
   const eraMeta = {
     all: { roman: 'I \u2013 III', spanFr: '3180 av. J.-C. \u2013 XVIe s.', spanEn: '3180 BCE \u2013 16th C.' },
@@ -1414,17 +1427,14 @@ function renderFilterPills() {
       const m = eraMeta[k];
       const count = k === 'all' ? PLACES.length : PLACES.filter(p => p.eraKey === k).length;
       const countLabel = lang === 'fr' ? `${count} escale${count > 1 ? 's' : ''}` : `${count} stop${count > 1 ? 's' : ''}`;
-      return `
-        <button type="button" onclick="filterByEra('${k}')"
-          class="text-left px-4 py-3.5 flex flex-col justify-between gap-1 ${active ? 'era-glass-card-active' : 'era-glass-card'}">
-          <div class="flex items-center justify-between text-[9.5px] font-engraved uppercase tracking-[0.2em] w-full">
-            <span class="text-[#dfc17b] font-bold">${m.roman}</span>
-            <span class="px-2 py-0.5 rounded-xs ${active ? 'bg-[#8b261d] text-[#fbf4e4]' : 'bg-white/10 text-[#d8cbb5]'}">${countLabel}</span>
-          </div>
-          <h3 class="font-engraved font-bold text-base text-[#fbf4e4] leading-snug mt-0.5">${eras[k]}</h3>
-          <p class="font-editorial italic text-sm text-[#dfc17b]/90">${lang === 'fr' ? m.spanFr : m.spanEn}</p>
-        </button>
-      `;
+      return `<button type="button" onclick="filterByEra('${k}')" class="text-left px-4 py-3.5 flex flex-col justify-between gap-1 ${active ? 'era-glass-card-active' : 'era-glass-card'}">
+        <div class="flex items-center justify-between text-[9.5px] font-engraved uppercase tracking-[0.2em] w-full">
+          <span class="text-[#dfc17b] font-bold">${m.roman}</span>
+          <span class="px-2 py-0.5 rounded-xs ${active ? 'bg-[#8b261d] text-[#fbf4e4]' : 'bg-white/10 text-[#d8cbb5]'}">${countLabel}</span>
+        </div>
+        <h3 class="font-engraved font-bold text-base text-[#fbf4e4] leading-snug mt-0.5">${eras[k]}</h3>
+        <p class="font-editorial italic text-sm text-[#dfc17b]/90">${lang === 'fr' ? m.spanFr : m.spanEn}</p>
+      </button>`;
     }).join('');
   }
 
@@ -1433,22 +1443,26 @@ function renderFilterPills() {
     const themes = UI_STRINGS[lang].themes;
     colBar.innerHTML = ['all', 'prowess', 'daily', 'civilizations'].map(k => {
       const active = activeTheme === k;
-      return `
-        <button type="button" onclick="filterByTheme('${k}')"
-          class="px-3.5 py-1.5 rounded-xs font-engraved text-[11px] font-bold tracking-wide transition-all ${
-            active
-              ? 'bg-[#dfc17b] text-[#140d08] border border-[#fbf4e4]'
-              : 'bg-[#140d08]/80 text-[#e8dcc8] border border-[#dfc17b]/35 hover:border-[#dfc17b]'
-          }">
-          ${themes[k]}
-        </button>
-      `;
+      return `<button type="button" onclick="filterByTheme('${k}')" class="px-3.5 py-2 rounded-xs font-engraved text-[11px] font-bold tracking-wide transition-all ${active ? 'bg-[#dfc17b] text-[#140d08] border border-[#fbf4e4] shadow' : 'bg-[#140d08]/85 text-[#e8dcc8] border border-[#dfc17b]/35 hover:border-[#dfc17b]'}">${themes[k]}</button>`;
+    }).join('');
+  }
+
+  const stopsStrip = document.getElementById('globeCollectionStops');
+  if (stopsStrip) {
+    const visible = getFilteredPlaces();
+    const eraTag = activeEra !== 'all'
+      ? `<button type="button" onclick="filterByEra('all')" class="px-2.5 py-1 rounded-xs bg-[#8b261d] text-[#fbf4e4] text-[10px] font-engraved uppercase tracking-wider">\u00c9poque : ${UI_STRINGS[lang].eras[activeEra]} ×</button>`
+      : '';
+    stopsStrip.innerHTML = eraTag + visible.map(p => {
+      const isSel = p.id === selectedPlaceId;
+      return `<button type="button" onclick="focusStopOnGlobe('${p.id}')" class="px-3 py-1 rounded-xs text-xs font-editorial transition-all border ${isSel ? 'bg-[#2a1c12] text-[#dfc17b] border-[#dfc17b]' : 'bg-[#0e0906]/75 text-[#d8cbb5] border-[#dfc17b]/20 hover:border-[#dfc17b]/60'}"><strong class="font-engraved text-[10px] mr-1 text-[#dfc17b]">${p.code}</strong>${p[lang].title}</button>`;
     }).join('');
   }
 }
 
 function filterByEra(eraKey) {
   activeEra = eraKey;
+  if (eraKey !== 'all') activeTheme = 'all';
   renderFilterPills();
   renderQuickPlaceCards();
   renderEditorialDirectory();
@@ -1457,6 +1471,13 @@ function filterByEra(eraKey) {
 
 function filterByTheme(themeKey) {
   activeTheme = themeKey;
+  if (themeKey !== 'all') activeEra = 'all';
+  const visible = getFilteredPlaces();
+  if (visible.length > 0 && !visible.some(p => p.id === selectedPlaceId)) {
+    selectedPlaceId = visible[0].id;
+    renderActivePlaceDossier();
+  }
+  if (visible.length > 0) flyGlobeToPlace(getCurrentPlace(), false);
   renderFilterPills();
   renderQuickPlaceCards();
   renderEditorialDirectory();
@@ -1531,8 +1552,8 @@ function setLanguage(newLang) {
   };
   const t = UI_STRINGS[lang];
   setTxt('uiHeaderSubtitle', t.headerSubtitle);
-  setTxt('uiNavGlobeText', lang === 'fr' ? 'Le Globe' : 'The Globe');
-  setTxt('uiNavErasText', lang === 'fr' ? '\u00c9poques & Collections' : 'Eras & Collections');
+  setTxt('uiNavGlobeText', 'Globe & Collections');
+  setTxt('uiNavErasText', lang === 'fr' ? 'Les \u00c9poques' : 'The Eras');
   setTxt('uiNavGazetteText', t.navGazetteText);
   setTxt('uiKicker', t.kicker);
   setTxt('uiTagline', t.tagline);
@@ -1548,7 +1569,7 @@ function setLanguage(newLang) {
   setTxt('uiErasDesc', lang === 'fr'
     ? 'Choisissez une \u00e8re historique pour filtrer les escales et orienter le globe.'
     : 'Select a historical era to filter the stops and orient the globe.');
-  setTxt('uiCollectionsKicker', lang === 'fr' ? "Angles d'Exploration" : 'Curatorial Lenses');
+  setTxt('uiCollectionsKicker', lang === 'fr' ? 'Explorer par th\u00e8me :' : 'Explore by theme:');
   setTxt('uiCollectionsLabel', lang === 'fr' ? "Les Collections de l'Atlas" : 'Atlas Collections');
   setTxt('uiCollectionsDesc', lang === 'fr'
     ? 'Trois regards compl\u00e9mentaires sur le g\u00e9nie humain, le quotidien et les cit\u00e9s oubli\u00e9es.'

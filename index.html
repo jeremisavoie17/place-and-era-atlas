@@ -126,32 +126,44 @@
     <!-- ======================================================================
          ACTE I : LE GRAND GLOBE TERRESTRE EN PLEIN ÉCRAN (ATMOSPHÈRE NOCTURNE)
          ====================================================================== -->
-    <section id="globeSection" class="midnight-globe-section min-h-[86vh] flex flex-col justify-center py-14 px-4 sm:px-8 text-[#f7efe0]">
-  <div class="max-w-7xl mx-auto w-full space-y-6">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
-      <div>
-        <p id="uiMapKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b] font-semibold">Acte I · Cartographie d'Archive</p>
-        <div class="flex items-center gap-3 mt-1.5">
-          <h2 id="uiMapTitle" class="font-engraved font-bold text-3xl sm:text-4xl tracking-wide text-[#fbf4e4]">Sphère Terrestre Ancienne</h2>
-          <span id="mapModeBadge" class="px-3 py-1 bg-[#8b261d] border border-[#dfc17b]/50 text-[#f7efe0] text-[10px] uppercase tracking-widest font-engraved font-bold rounded-xs">Globe 3D</span>
+        <section id="globeSection" class="midnight-globe-section min-h-[86vh] flex flex-col justify-center py-14 px-4 sm:px-8 text-[#f7efe0]">
+      <div class="max-w-7xl mx-auto w-full space-y-6">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <p id="uiMapKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b] font-semibold">Acte I · Cartographie d'Archive</p>
+            <div class="flex items-center gap-3 mt-1.5">
+              <h2 id="uiMapTitle" class="font-engraved font-bold text-3xl sm:text-4xl tracking-wide text-[#fbf4e4]">Sphère Terrestre Ancienne</h2>
+              <span id="mapModeBadge" class="px-3 py-1 bg-[#8b261d] border border-[#dfc17b]/50 text-[#f7efe0] text-[10px] uppercase tracking-widest font-engraved font-bold rounded-xs">Globe 3D</span>
+            </div>
+            <p id="uiMapHint" class="font-editorial italic text-base sm:text-lg text-[#d2c3aa] mt-1">Faites pivoter la sphère, choisissez une collection ou cliquez sur un sceau</p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button id="backToGlobeBtn" onclick="switchToGlobeMode()" class="hidden brass-label-plaque px-4 h-10 rounded-xs font-engraved text-xs font-bold hover:border-[#dfc17b]">Globe 3D</button>
+            <button onclick="adjustAtlasZoom(1.28)" aria-label="Zoomer" class="brass-label-plaque w-10 h-10 rounded-xs font-bold text-base hover:border-[#dfc17b]">+</button>
+            <button onclick="adjustAtlasZoom(0.78)" aria-label="Dezoomer" class="brass-label-plaque w-10 h-10 rounded-xs font-bold text-base hover:border-[#dfc17b]">−</button>
+          </div>
         </div>
-        <p id="uiMapHint" class="font-editorial italic text-base sm:text-lg text-[#d2c3aa] mt-1">Faites pivoter la sphère ou cliquez sur un sceau pour ouvrir son manuscrit</p>
+
+        <div id="atlasViewport" class="antique-globe-stage relative w-full h-[440px] sm:h-[540px] rounded-xl overflow-hidden">
+          <svg id="atlasSvg" viewBox="0 0 760 460" class="w-full h-full block"></svg>
+          <div class="absolute bottom-5 left-5 right-5 flex flex-wrap items-center justify-between gap-3 pointer-events-none">
+            <span id="mapActiveBadge" class="brass-label-plaque px-4 py-2 rounded-xs text-xs font-semibold truncate max-w-full">Villa d'Este</span>
+            <button id="toggleRegionalBtn" onclick="toggleRegional2DView()" class="pointer-events-auto ivory-pill px-4 py-2 rounded-xs font-engraved text-xs font-bold">Carte 2D</button>
+          </div>
+        </div>
+
+        <div id="collectionsSection" class="pt-4 border-t border-[#dfc17b]/25 space-y-3">
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+            <div class="flex items-center gap-2.5">
+              <span id="uiCollectionsKicker" class="font-engraved text-[10px] uppercase tracking-[0.24em] text-[#dfc17b]">Explorer par thème :</span>
+              <span id="uiCollectionsLabel" class="hidden">Les Collections de l'Atlas</span>
+            </div>
+            <div id="collectionPillsBar" class="flex flex-wrap gap-2"></div>
+          </div>
+          <div id="globeCollectionStops" class="flex flex-wrap items-center gap-2 pt-1"></div>
+        </div>
       </div>
-      <div class="flex items-center gap-2 shrink-0">
-        <button id="backToGlobeBtn" onclick="switchToGlobeMode()" class="hidden brass-label-plaque px-4 h-10 rounded-xs font-engraved text-xs font-bold hover:border-[#dfc17b]">Globe 3D</button>
-        <button onclick="adjustAtlasZoom(1.28)" aria-label="Zoomer" class="brass-label-plaque w-10 h-10 rounded-xs font-bold text-base hover:border-[#dfc17b]">+</button>
-        <button onclick="adjustAtlasZoom(0.78)" aria-label="Dézoomer" class="brass-label-plaque w-10 h-10 rounded-xs font-bold text-base hover:border-[#dfc17b]">−</button>
-      </div>
-    </div>
-    <div id="atlasViewport" class="antique-globe-stage relative w-full h-[440px] sm:h-[550px] rounded-xl overflow-hidden">
-      <svg id="atlasSvg" viewBox="0 0 760 460" class="w-full h-full block"></svg>
-      <div class="absolute bottom-5 left-5 right-5 flex flex-wrap items-center justify-between gap-3 pointer-events-none">
-        <span id="mapActiveBadge" class="brass-label-plaque px-4 py-2 rounded-xs text-xs font-semibold truncate max-w-full">📍 Villa d'Este</span>
-        <button id="toggleRegionalBtn" onclick="toggleRegional2DView()" class="pointer-events-auto ivory-pill px-4 py-2 rounded-xs font-engraved text-xs font-bold">Carte 2D</button>
-      </div>
-    </div>
-  </div>
-</section>
+    </section>
 
 <!-- ======================================================================
          SÉPARATEUR VIVANT : LA VIDÉO DU LIVRE ANCIEN QUI S'OUVRE (PLEINE LARGEUR)
@@ -170,16 +182,9 @@
       <div class="book-divider-vignette absolute inset-0 z-10 pointer-events-none"></div>
 
       <div class="relative z-20 max-w-6xl mx-auto h-full px-4 sm:px-8 pb-6 flex flex-col items-center justify-end text-center space-y-3">
-        <p id="uiInterludeKicker" class="text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-bold drop-shadow">
-          Cahier d'Exploration · Ouverture du Manuscrit
-        </p>
-        <h3 id="interludeActiveTitle" class="font-engraved text-2xl sm:text-3xl font-bold text-[#f7efe0] drop-shadow-lg">
-          Manuscrit ouvert : N°1 · Villa d'Este (Renaissance · XVIe s.)
-        </h3>
-        <a href="#manuscriptSection" id="uiInterludeBtn"
-          class="ivory-pill-active px-5 py-2 rounded-full text-xs font-bold uppercase tracking-wider transition-transform hover:scale-105">
-          Lire la chronique ci-dessous ↓
-        </a>
+        <div class="interlude-ornament-wrap flex items-center justify-center gap-4 py-2"><span class="ornament-line"></span><h2 id="uiInterludeKicker" class="font-engraved text-sm sm:text-lg md:text-xl uppercase tracking-[0.28em] text-[#f3dfb6] font-bold drop-shadow-lg">Cahier d'Exploration · Ouverture du Manuscrit</h2><span class="ornament-line"></span></div>
+        
+        
       </div>
     </section>
 
@@ -416,7 +421,7 @@
     <!-- ======================================================================
          ACTE III : LA GAZETTE PLACE & ERA & RÉPERTOIRE DES CHRONIQUES
          ====================================================================== -->
-        <section id="erasSection" class="eras-video-stage min-h-[540px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
+            <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
       <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-65 pointer-events-none">
         <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/eras-loop.webm" type="video/webm" />
         <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/eras-loop.mp4" type="video/mp4" />
@@ -427,14 +432,13 @@
       <div class="relative z-20 max-w-5xl mx-auto px-5 pt-14 pb-8 text-center space-y-3">
         <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.32em] text-[#dfc17b] font-semibold">Repères Chronologiques</p>
         <h2 id="uiErasLabel" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4] drop-shadow-lg">Traverser les Époques</h2>
-        <p id="uiErasDesc" class="font-editorial italic text-lg sm:text-xl text-[#e8dcc8] max-w-2xl mx-auto">Choisissez une ère ou une collection ci-dessous pour filtrer toutes les escales de l'atlas.</p>
+        <p id="uiErasDesc" class="font-editorial italic text-lg sm:text-xl text-[#e8dcc8] max-w-2xl mx-auto">Choisissez une ère historique ci-dessous pour filtrer le catalogue des escales.</p>
       </div>
 
-      <div class="relative z-20 max-w-7xl mx-auto w-full px-4 sm:px-8 pb-10 space-y-4">
+      <div class="relative z-20 max-w-7xl mx-auto w-full px-4 sm:px-8 pb-10 space-y-3">
         <div id="eraPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
-        <div id="collectionsSection" class="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-[#dfc17b]/20">
-          <span id="uiCollectionsLabel" class="font-engraved text-[10.5px] uppercase tracking-[0.24em] text-[#dfc17b]">Collections :</span>
-          <div id="collectionPillsBar" class="flex flex-wrap gap-2"></div>
+        <div class="flex justify-end pt-1">
+          <a href="#globeSection" class="font-engraved text-[10.5px] uppercase tracking-[0.2em] text-[#dfc17b]/90 hover:text-[#fbf4e4] transition-colors">↑ Voir cette époque sur le Globe</a>
         </div>
       </div>
     </section>
