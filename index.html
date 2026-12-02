@@ -126,41 +126,52 @@
     <!-- ======================================================================
          ACTE I : LE GRAND GLOBE TERRESTRE EN PLEIN ÉCRAN (ATMOSPHÈRE NOCTURNE)
          ====================================================================== -->
-        <section id="globeSection" class="midnight-globe-section min-h-[86vh] flex flex-col justify-center py-14 px-4 sm:px-8 text-[#f7efe0]">
+            <section id="globeSection" class="midnight-globe-section py-14 sm:py-18 px-4 sm:px-8 text-[#f7efe0]">
       <div class="max-w-7xl mx-auto w-full space-y-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-[#dfc17b]/20 pb-4">
           <div>
-            <p id="uiMapKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b] font-semibold">Acte I · Cartographie d'Archive</p>
-            <div class="flex items-center gap-3 mt-1.5">
-              <h2 id="uiMapTitle" class="font-engraved font-bold text-3xl sm:text-4xl tracking-wide text-[#fbf4e4]">Sphère Terrestre Ancienne</h2>
-              <span id="mapModeBadge" class="px-3 py-1 bg-[#8b261d] border border-[#dfc17b]/50 text-[#f7efe0] text-[10px] uppercase tracking-widest font-engraved font-bold rounded-xs">Globe 3D</span>
+            <p id="uiMapKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b] font-semibold">Acte I · Cartographie & Collections</p>
+            <div class="flex items-center gap-3 mt-1">
+              <h2 id="uiMapTitle" class="font-engraved font-bold text-2xl sm:text-4xl tracking-wide text-[#fbf4e4]">Sphère Terrestre Ancienne</h2>
+              <span id="mapModeBadge" class="px-2.5 py-0.5 bg-[#8b261d] border border-[#dfc17b]/50 text-[#f7efe0] text-[10px] uppercase tracking-widest font-engraved font-bold rounded-xs">Globe 3D</span>
             </div>
-            <p id="uiMapHint" class="font-editorial italic text-base sm:text-lg text-[#d2c3aa] mt-1">Faites pivoter la sphère, choisissez une collection ou cliquez sur un sceau</p>
           </div>
-          <div class="flex items-center gap-2 shrink-0">
-            <button id="backToGlobeBtn" onclick="switchToGlobeMode()" class="hidden brass-label-plaque px-4 h-10 rounded-xs font-engraved text-xs font-bold hover:border-[#dfc17b]">Globe 3D</button>
-            <button onclick="adjustAtlasZoom(1.28)" aria-label="Zoomer" class="brass-label-plaque w-10 h-10 rounded-xs font-bold text-base hover:border-[#dfc17b]">+</button>
-            <button onclick="adjustAtlasZoom(0.78)" aria-label="Dezoomer" class="brass-label-plaque w-10 h-10 rounded-xs font-bold text-base hover:border-[#dfc17b]">−</button>
-          </div>
+          <p id="uiMapHint" class="font-editorial italic text-base sm:text-lg text-[#cbbca4]">Choisissez une collection à droite ou tournez la sphère pour explorer</p>
         </div>
 
-        <div id="atlasViewport" class="antique-globe-stage relative w-full h-[440px] sm:h-[540px] rounded-xl overflow-hidden">
-          <svg id="atlasSvg" viewBox="0 0 760 460" class="w-full h-full block"></svg>
-          <div class="absolute bottom-5 left-5 right-5 flex flex-wrap items-center justify-between gap-3 pointer-events-none">
-            <span id="mapActiveBadge" class="brass-label-plaque px-4 py-2 rounded-xs text-xs font-semibold truncate max-w-full">Villa d'Este</span>
-            <button id="toggleRegionalBtn" onclick="toggleRegional2DView()" class="pointer-events-auto ivory-pill px-4 py-2 rounded-xs font-engraved text-xs font-bold">Carte 2D</button>
-          </div>
-        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <div id="atlasViewport" class="lg:col-span-7 antique-globe-stage relative w-full h-[420px] sm:h-[510px] rounded-md overflow-hidden border border-[#dfc17b]/30">
+            <svg id="atlasSvg" viewBox="0 0 760 460" class="w-full h-full block"></svg>
 
-        <div id="collectionsSection" class="pt-4 border-t border-[#dfc17b]/25 space-y-3">
-          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
-            <div class="flex items-center gap-2.5">
-              <span id="uiCollectionsKicker" class="font-engraved text-[10px] uppercase tracking-[0.24em] text-[#dfc17b]">Explorer par thème :</span>
-              <span id="uiCollectionsLabel" class="hidden">Les Collections de l'Atlas</span>
+            <div class="absolute top-4 right-4 flex items-center gap-1.5">
+              <button id="backToGlobeBtn" onclick="switchToGlobeMode()" class="hidden brass-label-plaque px-3 h-9 rounded-xs font-engraved text-[11px] font-bold hover:border-[#dfc17b]">Globe 3D</button>
+              <button onclick="adjustAtlasZoom(1.28)" aria-label="Zoomer" class="brass-label-plaque w-9 h-9 rounded-xs font-bold text-base hover:border-[#dfc17b]">+</button>
+              <button onclick="adjustAtlasZoom(0.78)" aria-label="Dezoomer" class="brass-label-plaque w-9 h-9 rounded-xs font-bold text-base hover:border-[#dfc17b]">−</button>
             </div>
-            <div id="collectionPillsBar" class="flex flex-wrap gap-2"></div>
+
+            <div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+              <span id="mapActiveBadge" class="brass-label-plaque px-3.5 py-1.5 rounded-xs text-xs font-semibold truncate max-w-full">Villa d'Este</span>
+              <button id="toggleRegionalBtn" onclick="toggleRegional2DView()" class="pointer-events-auto ivory-pill px-3.5 py-1.5 rounded-xs font-engraved text-[11px] font-bold">Carte 2D</button>
+            </div>
           </div>
-          <div id="globeCollectionStops" class="flex flex-wrap items-center gap-2 pt-1"></div>
+
+          <aside id="collectionsSection" class="lg:col-span-5 cabinet-panel rounded-md p-5 flex flex-col justify-between gap-5">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between border-b border-[#dfc17b]/20 pb-2">
+                <span id="uiCollectionsKicker" class="font-engraved text-[10.5px] uppercase tracking-[0.24em] text-[#dfc17b] font-bold">Collections de l'Atlas</span>
+                <span id="uiCollectionsLabel" class="hidden">Collections</span>
+              </div>
+              <div id="collectionPillsBar" class="grid grid-cols-2 gap-2.5"></div>
+            </div>
+
+            <div class="space-y-2.5 flex-1 flex flex-col min-h-0">
+              <div class="flex items-center justify-between text-[10px] font-engraved uppercase tracking-[0.2em] text-[#cbbca4]">
+                <span>Escales sur la sphère</span>
+                <span id="globeStopsCount" class="text-[#dfc17b]">6 lieux</span>
+              </div>
+              <div id="globeCollectionStops" class="atlas-scroll space-y-2 overflow-y-auto max-h-[270px] pr-1"></div>
+            </div>
+          </aside>
         </div>
       </div>
     </section>

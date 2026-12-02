@@ -1438,24 +1438,58 @@ function renderFilterPills() {
     }).join('');
   }
 
+  const colCards = {
+    all: { fr: "Tout l'Atlas", en: 'Full Atlas', subFr: 'Toutes les escales', subEn: 'All expeditions' },
+    prowess: { fr: 'Grandes Prouesses', en: 'Human Feats', subFr: 'Eau, pierre & gravit\u00e9', subEn: 'Water, stone & gravity' },
+    daily: { fr: 'Vie Quotidienne', en: 'Daily Life', subFr: 'Foyers & intimit\u00e9', subEn: 'Hearths & homes' },
+    civilizations: { fr: 'Civilisations', en: 'Civilizations', subFr: 'Cit\u00e9s & caravanes', subEn: 'Cities & trade routes' }
+  };
   const colBar = document.getElementById('collectionPillsBar');
   if (colBar) {
-    const themes = UI_STRINGS[lang].themes;
     colBar.innerHTML = ['all', 'prowess', 'daily', 'civilizations'].map(k => {
       const active = activeTheme === k;
-      return `<button type="button" onclick="filterByTheme('${k}')" class="px-3.5 py-2 rounded-xs font-engraved text-[11px] font-bold tracking-wide transition-all ${active ? 'bg-[#dfc17b] text-[#140d08] border border-[#fbf4e4] shadow' : 'bg-[#140d08]/85 text-[#e8dcc8] border border-[#dfc17b]/35 hover:border-[#dfc17b]'}">${themes[k]}</button>`;
+      const c = colCards[k];
+      return `<button type="button" onclick="filterByTheme('${k}')" class="text-left p-3 rounded-xs ${active ? 'col-tile-active' : 'col-tile'}">
+        <div class="flex items-center justify-between gap-1">
+          <span class="font-engraved font-bold text-xs text-[#fbf4e4] leading-tight">${lang === 'fr' ? c.fr : c.en}</span>
+          <span class="text-[9px] ${active ? 'text-[#dfc17b]' : 'text-[#dfc17b]/35'}">◆</span>
+        </div>
+        <p class="font-editorial italic text-xs text-[#cbbca4] mt-0.5 truncate">${lang === 'fr' ? c.subFr : c.subEn}</p>
+      </button>`;
     }).join('');
   }
 
   const stopsStrip = document.getElementById('globeCollectionStops');
+  const stopsCount = document.getElementById('globeStopsCount');
   if (stopsStrip) {
     const visible = getFilteredPlaces();
-    const eraTag = activeEra !== 'all'
-      ? `<button type="button" onclick="filterByEra('all')" class="px-2.5 py-1 rounded-xs bg-[#8b261d] text-[#fbf4e4] text-[10px] font-engraved uppercase tracking-wider">\u00c9poque : ${UI_STRINGS[lang].eras[activeEra]} ×</button>`
+    if (stopsCount) {
+      stopsCount.textContent = lang === 'fr' ? `${visible.length} lieu${visible.length > 1 ? 'x' : ''}` : `${visible.length} place${visible.length > 1 ? 's' : ''}`;
+    }
+    const eraBanner = activeEra !== 'all'
+      ? `<div class="flex items-center justify-between px-3 py-1.5 rounded-xs bg-[#8b261d]/25 border border-[#8b261d] text-xs"><span class="font-editorial italic text-[#f5ecdc]">Filtre : ${UI_STRINGS[lang].eras[activeEra]}</span><button type="button" onclick="filterByEra('all')" class="font-engraved text-[10px] text-[#dfc17b] uppercase">Tout voir ×</button></div>`
       : '';
-    stopsStrip.innerHTML = eraTag + visible.map(p => {
+    stopsStrip.innerHTML = eraBanner + visible.map(p => {
       const isSel = p.id === selectedPlaceId;
-      return `<button type="button" onclick="focusStopOnGlobe('${p.id}')" class="px-3 py-1 rounded-xs text-xs font-editorial transition-all border ${isSel ? 'bg-[#2a1c12] text-[#dfc17b] border-[#dfc17b]' : 'bg-[#0e0906]/75 text-[#d8cbb5] border-[#dfc17b]/20 hover:border-[#dfc17b]/60'}"><strong class="font-engraved text-[10px] mr-1 text-[#dfc17b]">${p.code}</strong>${p[lang].title}</button>`;
+      const data = p[lang];
+      const hasPhoto = (customPlaceImages[p.id]) || (p.shots && p.shots.length > 0);
+      const thumbSrc = customPlaceImages[p.id] ? customPlaceImages[p.id] : (hasPhoto ? getDriveThumbUrl(p.shots[0].driveId, 240) : '');
+      const visualBox = hasPhoto
+        ? `<img src="${thumbSrc}" alt="${data.title}" class="w-12 h-12 rounded-xs object-cover shrink-0 border border-[#dfc17b]/35 bg-[#0c0806]" />`
+        : `<div class="w-12 h-12 rounded-xs shrink-0 border border-[#dfc17b]/35 bg-gradient-to-br from-[#261910] to-[#0f0a06] flex items-center justify-center font-engraved font-bold text-xs text-[#dfc17b]">${p.code}</div>`;
+      return `<div onclick="focusStopOnGlobe('${p.id}')" class="cursor-pointer p-2.5 rounded-xs flex items-center justify-between gap-3 ${isSel ? 'stop-row-active' : 'stop-row'}">
+        <div class="flex items-center gap-3 min-w-0">
+          ${visualBox}
+          <div class="min-w-0">
+            <div class="text-[9.5px] font-engraved uppercase tracking-[0.16em] text-[#dfc17b]">${p.code} · ${data.eraBadge}</div>
+            <div class="font-display font-bold text-sm text-[#fbf4e4] truncate">${data.title}</div>
+            <div class="font-editorial italic text-xs text-[#cbbca4] truncate">${data.location}</div>
+          </div>
+        </div>
+        <button type="button" onclick="event.stopPropagation(); selectPlaceAndOpenManuscript('${p.id}')" class="shrink-0 px-2.5 py-1.5 rounded-xs bg-[#261910] hover:bg-[#8b261d] border border-[#dfc17b]/40 text-[10px] font-engraved uppercase tracking-wider text-[#fbf4e4] transition-colors">
+          ${lang === 'fr' ? 'Lire \u2193' : 'Read \u2193'}
+        </button>
+      </div>`;
     }).join('');
   }
 }
