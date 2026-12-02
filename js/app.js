@@ -811,6 +811,7 @@ function setImgWithDriveFallback(imgEl, shotObj, fallbackDataUrl) {
 }
 
 function renderStoryMedia(place) {
+  closeEpisodeVideoPlayer();
   const mainImg = document.getElementById('storyMainPhoto');
   const thumbStrip = document.getElementById('storyThumbnailsStrip');
   const shotBadge = document.getElementById('storyShotBadge');
@@ -1678,3 +1679,60 @@ window.addEventListener('DOMContentLoaded', () => {
   selectPlace('villa-deste', false);
   loadWorldAtlasData();
 });
+
+/* === EPISODE-VIDEO-START === */
+const EPISODE_R2_FILMS = {
+  'villa-deste': { fr: 'episodes/villa-deste/film-fr.mp4', en: 'episodes/villa-deste/film-fr.mp4' }
+};
+let isEpisodeVideoPlaying = false;
+
+function getEpisodeFilmUrl(placeId) {
+  const base = 'https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev';
+  const entry = EPISODE_R2_FILMS[placeId];
+  if (!entry) return null;
+  const rel = (lang === 'en' && entry.en) ? entry.en : entry.fr;
+  return rel ? (base + '/' + rel) : null;
+}
+
+function syncEpisodeWatchButton() {
+  const btn = document.getElementById('watchEpisodeBtn');
+  if (!btn) return;
+  const url = getEpisodeFilmUrl(selectedPlaceId);
+  btn.classList.toggle('hidden', !url);
+  if (!isEpisodeVideoPlaying) {
+    btn.innerHTML = lang === 'fr' ? '▶ Voir le Film' : '▶ Watch Film';
+  }
+}
+
+function closeEpisodeVideoPlayer() {
+  isEpisodeVideoPlaying = false;
+  const wrap = document.getElementById('storyVideoWrap');
+  const vid = document.getElementById('storyEpisodeVideo');
+  if (vid) { vid.pause(); vid.removeAttribute('src'); vid.load(); }
+  if (wrap) wrap.classList.add('hidden');
+  syncEpisodeWatchButton();
+}
+
+function toggleStoryEpisodeVideo(ev) {
+  if (ev) ev.stopPropagation();
+  if (isEpisodeVideoPlaying) {
+    closeEpisodeVideoPlayer();
+    return;
+  }
+  const url = getEpisodeFilmUrl(selectedPlaceId);
+  const wrap = document.getElementById('storyVideoWrap');
+  const vid = document.getElementById('storyEpisodeVideo');
+  const btn = document.getElementById('watchEpisodeBtn');
+  if (!url || !wrap || !vid) return;
+
+  if (typeof slideshowTimer !== 'undefined' && slideshowTimer) {
+    clearInterval(slideshowTimer);
+    slideshowTimer = null;
+  }
+  isEpisodeVideoPlaying = true;
+  wrap.classList.remove('hidden');
+  if (btn) btn.innerHTML = lang === 'fr' ? '✕ Planches' : '✕ Plates';
+  vid.src = url;
+  vid.play().catch(() => {});
+}
+/* === EPISODE-VIDEO-END === */
