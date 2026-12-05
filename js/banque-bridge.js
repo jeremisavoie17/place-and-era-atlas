@@ -1,0 +1,4063 @@
+/* ==========================================================================
+   PONT AUTOMATIQUE : BANQUE DE SUJETS (87) & AFFILIATION -> SITE PLACE & ERA
+   Genere automatiquement par synchroniser_site_depuis_banque.py
+   ========================================================================== */
+const BANQUE_META = {"syncedAt": "2026-12-05T12:27:45Z", "totalBanque": 87, "totalGlobe": 16};
+const BANQUE_SUJETS = [
+  {
+    "code": "S-03",
+    "title": "Ani",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "ancienne cité et vestiges",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "frontière Turquie/Arménie",
+    "approach": "Ouvrir sur la ville actuelle, puis suivre le relief et les monuments pour comprendre la ville médiévale.",
+    "site": "Ani, près de Kars, Türkiye",
+    "mapPlan": "Anatolie orientale → Kars → plateau d’Ani et vallée de l’Akhourian.",
+    "howTo": "Lire le relief et le tracé des remparts sur un plan, puis situer deux monuments.",
+    "lat": 40.5075,
+    "lon": 43.5728,
+    "linkedPlaceId": "ani",
+    "baseHearts": 17
+  },
+  {
+    "code": "S-05",
+    "title": "Cahokia",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "ville précolombienne et tertres",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "États-Unis",
+    "approach": "Partir du tertre visible aujourd’hui, puis élargir au plan de la ville et aux espaces collectifs.",
+    "site": "Cahokia Mounds, près de Collinsville, Illinois, États-Unis",
+    "mapPlan": "Bassin du Mississippi → région de Saint-Louis → Monks Mound et Grand Plaza.",
+    "howTo": "Proposer une coupe montrant la construction d’un tertre par étapes. Faire valider la séquence.",
+    "lat": 38.6551,
+    "lon": -90.0621,
+    "linkedPlaceId": "cahokia",
+    "baseHearts": 18
+  },
+  {
+    "code": "S-04",
+    "title": "Nan Madol",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "cité de pierre bâtie sur des îlots",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Micronésie",
+    "approach": "Ouvrir au ras de l’eau, puis passer à une vue aérienne pour révéler le réseau d’îlots.",
+    "site": "Nan Madol, au large de Temwen, Pohnpei, Micronésie",
+    "mapPlan": "Pacifique → Pohnpei → Temwen → îlots et canaux du site.",
+    "howTo": "Décomposer une assise en basalte et son remplissage. Présenter le transport des blocs comme une question à vérifier.",
+    "lat": 6.8419,
+    "lon": 158.3322,
+    "linkedPlaceId": "nan-madol",
+    "baseHearts": 19
+  },
+  {
+    "code": "S-14",
+    "title": "Skara Brae",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "intérieur des maisons néolithiques et quotidien",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Écosse",
+    "approach": "Entrer dans une maison, suivre le foyer et les meubles pour raconter le quotidien.",
+    "site": "Skara Brae, baie de Skaill, Orcades, Écosse",
+    "mapPlan": "Écosse → Orcades → baie de Skaill → plan du village.",
+    "howTo": "Suivre le parcours de l’entrée au foyer et montrer comment le mobilier en pierre organise la pièce.",
+    "lat": 59.0487,
+    "lon": -3.3418,
+    "linkedPlaceId": "skara-brae",
+    "baseHearts": 20
+  },
+  {
+    "code": "S-75",
+    "title": "Angkor",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Comment une ville a-t-elle organisé l’eau à travers saisons sèches et moussons ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Cambodge, époque angkorienne et transformations ultérieures",
+    "approach": "Cartographier réservoirs et canaux, puis illustrer les limites de leur gestion.",
+    "site": "Angkor, province de Siem Reap, Cambodge",
+    "mapPlan": "Asie du Sud-Est → Cambodge → lac Tonlé Sap → réseau des barays d'Angkor",
+    "howTo": "Schéma du réseau hydraulique : dérivation des rivières vers les barays, canaux de décantation et trop-pleins vers les rizières",
+    "lat": 13.412,
+    "lon": 103.867,
+    "linkedPlaceId": null,
+    "baseHearts": 21
+  },
+  {
+    "code": "S-77",
+    "title": "Civilisation de l’Indus",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Comment les quartiers d’une ville de l’Indus géraient-ils l’eau au quotidien ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Pakistan et nord-ouest de l’Inde, IIIe–IIe millénaires av. n. è.",
+    "approach": "Coupe d’un quartier, du puits au drainage, et comparaison entre villes.",
+    "site": "Mohenjo-daro et Harappa, bassin de l'Indus, Pakistan",
+    "mapPlan": "Asie du Sud → bassin de l'Indus et de la Ghaggar-Hakra → citadelle et ville basse de Mohenjo-daro",
+    "howTo": "Coupe d'une maison standard montrant le puits individuel en brique conique, le sol carrelé étanche et l'évacuation vers l'égout couvert de rue",
+    "lat": 27.324,
+    "lon": 68.138,
+    "linkedPlaceId": null,
+    "baseHearts": 22
+  },
+  {
+    "code": "S-73",
+    "title": "Effondrement de l’âge du bronze",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Pourquoi plusieurs réseaux de palais ont-ils cessé de fonctionner à peu d’intervalle ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Méditerranée orientale, autour de 1200 av. n. è.",
+    "approach": "Montrer les ruptures par site et comparer archives, traces matérielles et climat.",
+    "site": "Ougarit, Mycènes et Hattusa, Méditerranée orientale",
+    "mapPlan": "Bassin égéen et Levant → routes maritimes du cuivre et de l'étain → sites palatiaux détruits vers 1200 av. n. è.",
+    "howTo": "Cartographie dynamique des ruptures d'approvisionnement en bronze et des couches d'incendie simultanées",
+    "lat": 35.602,
+    "lon": 35.785,
+    "linkedPlaceId": null,
+    "baseHearts": 23
+  },
+  {
+    "code": "S-79",
+    "title": "Göbekli Tepe",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Qu’est-ce que les enceintes et leurs piliers révèlent sur l’organisation des communautés ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Sud-est de l’Anatolie, Néolithique précéramique",
+    "approach": "Mettre un pilier à l’échelle, montrer sa taille dans le plan d’une enceinte et comparer les usages proposés.",
+    "site": "Göbekli Tepe, près de Şanlıurfa, sud-est de la Türkiye",
+    "mapPlan": "Haute-Mésopotamie → plateau de Şanlıurfa → colline de Göbekli Tepe",
+    "howTo": "Schéma de carrier : taille des piliers monolithiques en T dans le calcaire sommital, extraction par leviers et insertion dans les banquettes circulaires",
+    "lat": 37.223,
+    "lon": 38.922,
+    "linkedPlaceId": null,
+    "baseHearts": 24
+  },
+  {
+    "code": "S-74",
+    "title": "Mayas",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Pourquoi certaines grandes cités ont-elles changé ou décliné alors que les peuples mayas ont perduré ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Basses terres mayas, transition classique–postclassique",
+    "approach": "Comparer deux cités et leurs réservoirs, inscriptions et trajectoires.",
+    "site": "Tikal et Calakmul, bassin du Petén, Guatemala / Mexique",
+    "mapPlan": "Mésoamérique → péninsule du Yucatán → forêts du Petén → cités de Tikal et Calakmul",
+    "howTo": "Coupe d'un réservoir (aguada) pavé de stuc calcaire collectant les eaux de ruissellement des places cérémonielles inclinées",
+    "lat": 17.222,
+    "lon": -89.623,
+    "linkedPlaceId": null,
+    "baseHearts": 25
+  },
+  {
+    "code": "S-78",
+    "title": "Nabatéens",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Comment une ville au milieu d’un paysage aride stockait-elle assez d’eau ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Pétra et routes caravanières, Antiquité",
+    "approach": "Suivre la pluie jusqu’à une citerne et situer les routes du commerce.",
+    "site": "Pétra, monts de Shara, Jordanie",
+    "mapPlan": "Proche-Orient → vallée de la mer Morte → défilé du Siq et bassin de Pétra",
+    "howTo": "Schéma hydraulique du Siq : canalisations en terre cuite encastrées dans la roche, barrages de dérivation des crues et citernes souterraines étanchées au plâtre",
+    "lat": 30.328,
+    "lon": 35.444,
+    "linkedPlaceId": null,
+    "baseHearts": 26
+  },
+  {
+    "code": "S-11",
+    "title": "Pompéi",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Que peut-on apprendre d’une journée ordinaire à partir des traces laissées dans une seule rue ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Campanie romaine, Ier siècle de n. è.",
+    "approach": "Suivre une habitation, une boutique et un objet datés sur le plan d’une rue, puis faire relever les indices.",
+    "site": "Pompéi, Campanie, Italie",
+    "mapPlan": "Golfe de Naples → pied du Vésuve → tracé des remparts et des decumani de Pompéi",
+    "howTo": "Suivi d'une journée type dans la rue de l'Abondance : alimentation par château d'eau (castellum aquae), distribution de pain au moulin et thermopolium",
+    "lat": 40.75,
+    "lon": 14.487,
+    "linkedPlaceId": null,
+    "baseHearts": 27
+  },
+  {
+    "code": "S-76",
+    "title": "Vikings du Groenland",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Comment des fermes ont-elles tenu plusieurs siècles près de la limite agricole ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Sud du Groenland, du Moyen Âge à la fin des établissements nordiques",
+    "approach": "Comparer fourrage, alimentation et commerce sur cartes et données archéologiques.",
+    "site": "Eystribyggð (Brattahlíð et Garðar), sud du Groenland",
+    "mapPlan": "Atlantique Nord → mer du Labrador → fjords de Narsaq et Qaqortoq (Eystribyggð)",
+    "howTo": "Modèle de subsistance : collecte du foin d'été pour l'étable chauffée, chasse aux phoques migratoires et troc d'ivoire de morse contre fer européen",
+    "lat": 61.158,
+    "lon": -45.517,
+    "linkedPlaceId": null,
+    "baseHearts": 28
+  },
+  {
+    "code": "S-13",
+    "title": "Derinkuyu",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment pouvait-on vivre sous terre à Derinkuyu ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Turquie",
+    "approach": "Suivre une personne de l’entrée aux espaces de vie sur une coupe, puis montrer comment l’air circule.",
+    "site": "Derinkuyu, Cappadoce, province de Nevşehir, Türkiye",
+    "mapPlan": "Plateau anatolien → Cappadoce → cônes de tuf volcanique et Derinkuyu",
+    "howTo": "Coupe technique sur 8 étages souterrains : puits central d'aération traversant, meules circulaires de fermeture des galeries et pressoir à huile taillé dans le tuf",
+    "lat": 38.373,
+    "lon": 34.735,
+    "linkedPlaceId": null,
+    "baseHearts": 29
+  },
+  {
+    "code": "S-16",
+    "title": "Le naufrage de l'Endurance",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Comment l’équipage de l’Endurance a-t-il continué après la perte du navire ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Antarctique et Atlantique Sud, 1914–1916",
+    "approach": "Partir d’une photographie d’expédition et suivre les étapes de la survie sur une carte.",
+    "site": "Mer de Weddell et île de l'Éléphant, Antarctique",
+    "mapPlan": "Géorgie du Sud → mer de Weddell → dérive de la banquise → traversée vers l'île de l'Éléphant",
+    "howTo": "Schéma de survie maritime : camping sur glace mouvante, traîne des canots de sauvetage James Caird et navigation au sextant sans repère côtier",
+    "lat": -68.5,
+    "lon": -52.0,
+    "linkedPlaceId": null,
+    "baseHearts": 30
+  },
+  {
+    "code": "S-06",
+    "title": "Le phare de Tévennec",
+    "collection": "Lieux oubliés & Villages abandonnés",
+    "themeKey": "forgotten",
+    "question": "À quoi ressemblait une journée de garde au phare de Tévennec ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "France",
+    "approach": "Suivre une relève depuis la côte, puis montrer les gestes du gardien et les contraintes de l’isolement.",
+    "site": "Îlot de Tévennec, raz de Sein, Finistère, France",
+    "mapPlan": "Mer d'Iroise → pointe du Raz → raz de Sein → îlot rocheux de Tévennec",
+    "howTo": "Schéma d'isolement insulaire : ravitaillement par va-et-vient à la corde par forte houle, fonctionnement du brûleur à huile et récupération d'eau de pluie",
+    "lat": 48.0717,
+    "lon": -4.7981,
+    "linkedPlaceId": "phare-tevennec",
+    "baseHearts": 16
+  },
+  {
+    "code": "S-57",
+    "title": "Aqueducs romains",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment l’eau gardait-elle assez de pente sur des dizaines de kilomètres ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Nîmes, époque impériale romaine",
+    "approach": "Tracer le profil d’un aqueduc, faire lire la dénivellation et la comparer à un trajet moderne.",
+    "site": "Aqueduc de Nîmes et Pont du Gard, Occitanie, France",
+    "mapPlan": "Source d'Uzès → gorges du Gardon → pont du Gard → castellum divisorium de Nîmes",
+    "howTo": "Démonstration de nivellement à la chorobate : maintien d'une pente constante moyenne de 25 cm/km sur 50 km de conduits maçonnés",
+    "lat": 43.947,
+    "lon": 4.535,
+    "linkedPlaceId": null,
+    "baseHearts": 17
+  },
+  {
+    "code": "S-59",
+    "title": "Cathédrales médiévales",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment élever des voûtes de pierre au-dessus de murs percés de grandes fenêtres ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Chartres, Moyen Âge central",
+    "approach": "Animer la transmission des poussées avec une maquette et comparer hauteurs.",
+    "site": "Cathédrale Notre-Dame de Chartres, Eure-et-Loir, France",
+    "mapPlan": "Bassin parisien → plateau de Beauce → colline de Chartres",
+    "howTo": "Coupe dynamique des poussées : arc brisé reportant la charge sur les piles et arcs-boutants extérieurs libérant les murs pour les verrières",
+    "lat": 48.447,
+    "lon": 1.487,
+    "linkedPlaceId": null,
+    "baseHearts": 18
+  },
+  {
+    "code": "S-62",
+    "title": "Polders néerlandais",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment créer une terre cultivable sous le niveau des eaux voisines ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Pays-Bas, époque moderne à contemporaine",
+    "approach": "Animer digue, pompage et drainage sur une coupe et comparer les surfaces gagnées.",
+    "site": "Beemster et polders du Zuiderzee, Hollande-Septentrionale, Pays-Bas",
+    "mapPlan": "Mer du Nord → Zuiderzee → polder du Beemster quadrillé de canaux",
+    "howTo": "Coupe de drainage étagé : digue circulaire d'enceinte (ringdijk), moulins à vent actionnant des vis d'Archimède et canaux de décharge",
+    "lat": 52.549,
+    "lon": 4.912,
+    "linkedPlaceId": null,
+    "baseHearts": 19
+  },
+  {
+    "code": "S-56",
+    "title": "Pyramides d’Égypte",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment organiser l’approvisionnement d’un chantier à l’échelle d’une pyramide ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Gizeh, Ancien Empire",
+    "approach": "Suivre un bloc depuis sa carrière puis comparer masse, trajets et durée.",
+    "site": "Nécropole de Gizeh, plateau du Caire, Égypte",
+    "mapPlan": "Vallée du Nil → Tourah et Assouan (carrières) → port fluvial et plateau de Gizeh",
+    "howTo": "Logistique du transport de pierre : halage fluvial lors de la crue du Nil, traîneaux sur sable mouillé et rampes d'accès en calcaire local",
+    "lat": 29.979,
+    "lon": 31.134,
+    "linkedPlaceId": null,
+    "baseHearts": 20
+  },
+  {
+    "code": "S-63",
+    "title": "Qanats persans",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment faire venir l’eau jusqu’à un village tout en limitant l’évaporation ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Plateau iranien, longue durée historique",
+    "approach": "Coupe à l’échelle des puits verticaux et du tunnel en pente douce.",
+    "site": "Qanat de Gonabad et région de Yazd, plateau iranien, Iran",
+    "mapPlan": "Monts Zagros et plateau central iranien → vallée de Gonabad → canalisations souterraines",
+    "howTo": "Coupe hydrogéologique : forage du puits mère en nappe alluviale montagnarde, tunnel horizontal sous 1 à 2 % de pente et puits verticaux d'aération",
+    "lat": 34.352,
+    "lon": 58.683,
+    "linkedPlaceId": null,
+    "baseHearts": 21
+  },
+  {
+    "code": "S-61",
+    "title": "Routes romaines",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment une route reliait-elle soldats, marchands et messagers toute l’année ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Italie et monde romain, République et Empire",
+    "approach": "Coupe d’un tronçon attesté, carte des relais et comparaison du temps de déplacement.",
+    "site": "Via Appia, de Rome à Brindisi, Italie",
+    "mapPlan": "Péninsule italienne → plaine du Latium → marais Pontins → voie Appienne vers Brindisi",
+    "howTo": "Coupe stratigraphique de la chaussée romaine : statumen (grosses pierres), rudus (gravats damés), nucleus (sable et chaux) et pavage de basalte (summum dorsum)",
+    "lat": 41.842,
+    "lon": 12.532,
+    "linkedPlaceId": null,
+    "baseHearts": 22
+  },
+  {
+    "code": "S-60",
+    "title": "Statues de Rapa Nui",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment déplacer et dresser des statues monumentales sur des kilomètres ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Rapa Nui, période précoloniale",
+    "approach": "Carte carrière–plateforme, silhouette à l’échelle, comparaison des hypothèses de transport.",
+    "site": "Rano Raraku et ahu d'Anakena, île de Pâques (Rapa Nui), Chili",
+    "mapPlan": "Pacifique Sud oriental → cratère du volcan Rano Raraku → plateformes cérémonielles (ahu) côtières",
+    "howTo": "Analyse mécanique du déplacement : débitage dans le tuf volcanique, taille de la quille ventrale et marche oscillante debout par cordages coordonnés",
+    "lat": -27.125,
+    "lon": -109.277,
+    "linkedPlaceId": null,
+    "baseHearts": 23
+  },
+  {
+    "code": "S-58",
+    "title": "Terrasses agricoles incas",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment rendre cultivable un versant escarpé ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Andes péruviennes, époque inca et aménagements antérieurs selon le site",
+    "approach": "Coupe d’une terrasse avec eau, sol et mur, puis mesure de la surface cultivable.",
+    "site": "Pisac et Moray, Vallée sacrée des Incas, région de Cusco, Pérou",
+    "mapPlan": "Cordillère des Andes → fleuve Urubamba → terrasses étagées de Pisac et amphithéâtre de Moray",
+    "howTo": "Coupe thermique d'un andén : mur de soutènement en pierre absorbant la chaleur solaire diurne, drain de gravier, couche de terre arable et canaux d'arrosage",
+    "lat": -13.33,
+    "lon": -72.196,
+    "linkedPlaceId": null,
+    "baseHearts": 24
+  },
+  {
+    "code": "S-18",
+    "title": "Le mécanisme d'Anticythère",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment des fragments d’engrenages peuvent-ils révéler ce qu’une machine antique calculait ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Mer Égée / Rhodes, IIe–Ier siècle av. n. è.",
+    "approach": "Passer du fragment à un modèle animé, puis montrer ce que l’utilisateur pouvait lire.",
+    "site": "Épave d'Anticythère, sud du Péloponnèse, Grèce",
+    "mapPlan": "Mer Égée méridionale → détroit entre Cythère et la Crète → îlot d'Anticythère",
+    "howTo": "Cinématique d'un calculateur d'engrenages différentiels : train d'engrenages bronze reproduisant le cycle métonique, saros et anomalies lunaires",
+    "lat": 35.883,
+    "lon": 23.308,
+    "linkedPlaceId": null,
+    "baseHearts": 25
+  },
+  {
+    "code": "S-07",
+    "title": "Centralia",
+    "collection": "Lieux oubliés & Villages abandonnés",
+    "themeKey": "forgotten",
+    "question": "Comment un feu sous terre peut-il vider une ville ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Pennsylvanie",
+    "approach": "Partir d’une rue de Centralia, passer en coupe sous le sol, puis suivre le départ des habitants.",
+    "site": "Centralia, comté de Columbia, Pennsylvanie, États-Unis",
+    "mapPlan": "Montagnes Appalaches → bassin houiller d'anthracite de Pennsylvanie → borough désert de Centralia",
+    "howTo": "Schéma de combustion souterraine : propagation d'un feu de décharge dans les veines d'anthracite fracturées, effondrement des galeries et gaz toxiques",
+    "lat": 40.804,
+    "lon": -76.34,
+    "linkedPlaceId": null,
+    "baseHearts": 26
+  },
+  {
+    "code": "S-10",
+    "title": "Kolmanskop",
+    "collection": "Lieux oubliés & Villages abandonnés",
+    "themeKey": "forgotten",
+    "question": "Que racontent les maisons ensablées de Kolmanskop sur la vie dans une cité minière ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Namibie",
+    "approach": "Comparer une pièce aujourd’hui à une archive de la ville habitée, puis élargir aux lieux de travail.",
+    "site": "Kolmanskop, désert du Namib, près de Lüderitz, Namibie",
+    "mapPlan": "Désert du Namib → littoral atlantique de Lüderitz → Sperrgebiet diamantifère",
+    "howTo": "Anatomie d'un campement de fortune devenu ville modèle : usine de concassage, fabrique de glace, voie ferrée et invasion progressive par les dunes",
+    "lat": -26.703,
+    "lon": 15.233,
+    "linkedPlaceId": null,
+    "baseHearts": 27
+  },
+  {
+    "code": "S-15",
+    "title": "Pripyat",
+    "collection": "Lieux oubliés & Villages abandonnés",
+    "themeKey": "forgotten",
+    "question": "Que peut raconter un objet du quotidien sur la vie interrompue à Pripyat ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Ukraine",
+    "approach": "Suivre un objet dont la provenance est connue, puis le replacer dans un quartier avant l’évacuation.",
+    "site": "Pripyat, oblast de Kiev / Polésie, Ukraine",
+    "mapPlan": "Bassin du Dniepr → marais de Polésie → centrale de Tchernobyl et ville neuve de Pripyat",
+    "howTo": "Chronique d'une rupture : aménagement modèle d'une cité soviétique de 50 000 habitants, ordre d'évacuation par bus en 3 heures et abandon définitif",
+    "lat": 51.405,
+    "lon": 30.054,
+    "linkedPlaceId": null,
+    "baseHearts": 28
+  },
+  {
+    "code": "S-01",
+    "title": "Craco",
+    "collection": "Lieux oubliés & Villages abandonnés",
+    "themeKey": "forgotten",
+    "question": "Que garde un village de ses habitants après leur départ ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Italie",
+    "approach": "Suivre une rue ou une maison de Craco à travers photos anciennes et témoignages.",
+    "site": "Craco, province de Matera, Basilicate, Italie",
+    "mapPlan": "Italie du Sud → vallée du Cavone → calanques argileuses et éperon de Craco",
+    "howTo": "Mécanique du glissement de terrain : fissuration des maisons médiévales bâties sur un substrat d'argile instable déstabilisé par des travaux de voirie",
+    "lat": 40.378,
+    "lon": 16.44,
+    "linkedPlaceId": null,
+    "baseHearts": 29
+  },
+  {
+    "code": "S-20",
+    "title": "Le village de Tyneham",
+    "collection": "Lieux oubliés & Villages abandonnés",
+    "themeKey": "forgotten",
+    "question": "Que laisse derrière elle une famille quand tout un village doit partir ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Angleterre",
+    "approach": "À Tyneham, suivre une maison et un document d’époque, du départ à ce qu’on peut voir aujourd’hui.",
+    "site": "Tyneham, île de Purbeck, Dorset, Angleterre, Royaume-Uni",
+    "mapPlan": "Manche → Jurassic Coast → vallée isolée de Tyneham et champ de tir de Lulworth",
+    "howTo": "Logistique de réquisition de guerre : lettre d'expulsion de 1943 pour entraînement au Débarquement, promesse de retour non tenue et conservation en état",
+    "lat": 50.619,
+    "lon": -2.168,
+    "linkedPlaceId": null,
+    "baseHearts": 30
+  },
+  {
+    "code": "S-09",
+    "title": "Humberstone",
+    "collection": "Lieux oubliés & Villages abandonnés",
+    "themeKey": "forgotten",
+    "question": "Comment la production du salpêtre organisait-elle la journée d’une famille ouvrière ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Chili",
+    "approach": "Suivre un trajet à Humberstone entre logement, lieu de travail et services du village.",
+    "site": "Usine de salpêtre de Humberstone, désert d'Atacama, Chili",
+    "mapPlan": "Désert d'Atacama → pampa du Tamarugal → bureau de salpêtre de Humberstone",
+    "howTo": "Chaîne industrielle du caliche : extraction de minerai dans le désert aride, lixiviation à la vapeur dans l'usine et paiement des mineurs en jetons d'entreprise",
+    "lat": -20.206,
+    "lon": -69.794,
+    "linkedPlaceId": null,
+    "baseHearts": 16
+  },
+  {
+    "code": "S-17",
+    "title": "La bibliothèque d'Ashurbanipal",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Comment des textes gravés dans l’argile ont-ils traversé les siècles ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Ninive, Assyrie, VIIe siècle av. n. è.",
+    "approach": "Suivre une tablette de sa fabrication à sa lecture moderne, en montrant ce que révèlent ses traces.",
+    "site": "Kouyunjik (Ninive), près de Mossoul, Haute-Mésopotamie, Irak",
+    "mapPlan": "Vallée du Tigre → empire néo-assyrien → acropole de Kouyunjik à Ninive",
+    "howTo": "Chaîne du livre cunéiforme : rédaction sur argile fraîche au stylet de roseau, classification en paniers étiquetés et cuisson involontaire préservatrice lors du sac de 612 av. n. è.",
+    "lat": 36.359,
+    "lon": 43.152,
+    "linkedPlaceId": null,
+    "baseHearts": 17
+  },
+  {
+    "code": "S-08",
+    "title": "Oradour-sur-Glane",
+    "collection": "Lieux oubliés & Villages abandonnés",
+    "themeKey": "forgotten",
+    "question": "Pourquoi conserver les ruines d’un village comme lieu de mémoire ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "France",
+    "approach": "Suivre le parcours commémoratif d’Oradour à partir d’archives et de témoignages documentés.",
+    "site": "Oradour-sur-Glane, Haute-Vienne, Limousin, France",
+    "mapPlan": "Limousin → vallée de la Glane → village martyr d'Oradour préservé",
+    "howTo": "Analyse mémorielle : rassemblement sur la place du champ de foire, séparation des hommes dans les granges et des femmes/enfants dans l'église, conservation sanctuarisée",
+    "lat": 45.932,
+    "lon": 1.032,
+    "linkedPlaceId": null,
+    "baseHearts": 18
+  },
+  {
+    "code": "S-47",
+    "title": "Atlantide",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Pourquoi Platon raconte-t-il l’engloutissement d’une puissance insulaire ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Grèce classique pour les textes de Platon, île située dans le récit",
+    "approach": "Distinguer le monde du dialogue et une carte de contexte grecque, puis lire un court passage.",
+    "site": "Athènes et détroit de Gibraltar (colonnes d'Héraclès), Grèce / Méditerranée",
+    "mapPlan": "Bassin méditerranéen → colonnes d'Héraclès → océan Atlantique mythique",
+    "howTo": "Déconstruction textuelle : analyse des anneaux de terre et de mer concentriques décrits dans le Critias comme métaphore politique de la cité idéale vs impérialiste",
+    "lat": 35.95,
+    "lon": -5.6,
+    "linkedPlaceId": null,
+    "baseHearts": 19
+  },
+  {
+    "code": "S-53",
+    "title": "Dédale et Icare",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Pourquoi le récit fait-il de l’invention de Dédale une épreuve pour Icare ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Crète et mer Égée, cadre mythique",
+    "approach": "Illustrer le vol comme scène mythique, puis relier l’itinéraire au relief et aux vents réels.",
+    "site": "Cnossos et mer Icarienne, Crète et mer Égée, Grèce",
+    "mapPlan": "Crète centrale (Cnossos) → archipel des Cyclades → île d'Icarie et Samos",
+    "howTo": "Physique et mythe du vol : fabrication des ailes d'osier, plumes liées au fil et cire, navigation selon le vent égéen et limite thermique d'élévation",
+    "lat": 37.6,
+    "lon": 26.15,
+    "linkedPlaceId": null,
+    "baseHearts": 20
+  },
+  {
+    "code": "S-48",
+    "title": "Douze travaux d’Héraclès",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Pourquoi les travaux d’Héraclès sont-ils racontés comme une épreuve de réparation ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Grèce et espaces du récit, traditions antiques",
+    "approach": "Associer une sélection de travaux à des objets figurés, puis comparer les variantes.",
+    "site": "Némée, Lerne, Érymanthe et Péloponnèse, Grèce",
+    "mapPlan": "Péloponnèse archaïque → plaine d'Argolide → sites des six travaux péloponnésiens",
+    "howTo": "Cartographie des épreuves civiques : élimination des monstres sauvages marquant l'assainissement et la pacification de l'espace agricole grec",
+    "lat": 37.809,
+    "lon": 22.71,
+    "linkedPlaceId": null,
+    "baseHearts": 21
+  },
+  {
+    "code": "S-45",
+    "title": "Guerre de Troie",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Que peut éclairer une ville fouillée sur le récit d’une guerre chantée ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Troade, âge du bronze pour le site et tradition grecque ultérieure",
+    "approach": "Superposer les couches du site et faire lire un passage de l’épopée.",
+    "site": "Hisarlık (Troie), détroit des Dardanelles, Türkiye",
+    "mapPlan": "Détroit des Dardanelles → mont Ida → colline d'Hisarlık contrôlant les routes maritimes",
+    "howTo": "Confrontation mythe et archéologie : superposition des neuf niveaux de destruction d'Hisarlık (Troie VI/VIIa) face aux passages de l'Iliade",
+    "lat": 39.957,
+    "lon": 26.239,
+    "linkedPlaceId": null,
+    "baseHearts": 22
+  },
+  {
+    "code": "S-50",
+    "title": "Hadès et monde souterrain",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Que révèle le passage vers Hadès sur la façon dont les Grecs imaginaient la mort ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Grèce antique et géographie mythique",
+    "approach": "Comparer une scène textuelle, un vase et un rite documenté.",
+    "site": "Fleuve Achéron et cap Ténare, Épire et Péloponnèse, Grèce",
+    "mapPlan": "Géographie des Enfers grecs : rivières Achéron, Cocyte, Styx → nécromantéion d'Éphyre",
+    "howTo": "Schéma du rite funéraire grec : dépôt de l'obole pour le passeur, traversée des eaux souterraines et séparation champs Élysées / Tartare",
+    "lat": 39.298,
+    "lon": 20.573,
+    "linkedPlaceId": null,
+    "baseHearts": 23
+  },
+  {
+    "code": "S-55",
+    "title": "Jason et Toison d’or",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Pourquoi la Toison conduit-elle les Argonautes jusqu’aux limites de leur monde ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Égée et mer Noire, géographie antique et itinéraire du récit",
+    "approach": "Comparer carte des routes maritimes et trajet raconté, avec légendes distinctes.",
+    "site": "Iolcos (Thessalie) et Colchide (fleuve Rioni, Géorgie actuelle)",
+    "mapPlan": "Mer Égée → détroit du Bosphore → mer Noire méridionale → littoral caucasien de Colchide",
+    "howTo": "Décodage d'un mythe métallurgique : tradition colchidienne de piégeage des paillettes d'or des rivières du Caucase dans des toisons de mouton",
+    "lat": 42.15,
+    "lon": 41.67,
+    "linkedPlaceId": null,
+    "baseHearts": 24
+  },
+  {
+    "code": "S-46",
+    "title": "Minotaure et palais de Cnossos",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Qu’est-ce qui a pu nourrir l’association entre palais, taureau et labyrinthe ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Crète, âge du bronze pour le palais et tradition grecque ultérieure",
+    "approach": "Comparer le plan de Cnossos, un objet figurant un taureau et un plan imaginaire étiqueté.",
+    "site": "Palais de Cnossos, Crète, Grèce",
+    "mapPlan": "Mer Égée méridionale → golfe d'Héraklion → colline de Kephala et palais de Cnossos",
+    "howTo": "Origine architecturale du labyrinthe : réseau compact de centaines de magasins, cours et couloirs sans axe central du complexe palatial minoen",
+    "lat": 35.298,
+    "lon": 25.163,
+    "linkedPlaceId": null,
+    "baseHearts": 25
+  },
+  {
+    "code": "S-49",
+    "title": "Mont Olympe et dieux grecs",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Pourquoi la demeure des dieux se conçoit-elle au sommet d’une vraie montagne ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Olympe, Thessalie et Macédoine, et traditions grecques antiques",
+    "approach": "Passer d’un relief réel à une scène mythique puis situer un sanctuaire attesté.",
+    "site": "Massif du mont Olympe (pic Mytikas), Thessalie / Macédoine, Grèce",
+    "mapPlan": "Golfe Thermaïque → contreforts de Litochoro → sanctuaire de Dion au pied de l'Olympe",
+    "howTo": "Analyse du sanctuaire naturel : sommet couronné de nuages orageux visible de loin, abritant le culte de Zeus Olympios sans temple sommital",
+    "lat": 40.086,
+    "lon": 22.358,
+    "linkedPlaceId": null,
+    "baseHearts": 26
+  },
+  {
+    "code": "S-44",
+    "title": "Odyssée et voyage d’Ulysse",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Pourquoi le retour d’Ulysse prend-il la forme d’une succession d’épreuves ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Méditerranée et Ithaque, cadre mythique et poésie grecque archaïque",
+    "approach": "Faire alterner épisodes racontés, carte à repères attestés et exercice de navigation par les vents.",
+    "site": "Ithaque, détroit de Messine et bassin méditerranéen, Grèce / Italie",
+    "mapPlan": "Bassin méditerranéen central → côtes de Sicile et mer Tyrrhénienne → île d'Ithaque",
+    "howTo": "Confrontation de navigation antique : vents dominants étésiens, repères côtiers de cabotage et transposition des monstres marins (Scylla et Charybde)",
+    "lat": 38.366,
+    "lon": 20.718,
+    "linkedPlaceId": null,
+    "baseHearts": 27
+  },
+  {
+    "code": "S-51",
+    "title": "Oracle de Delphes",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Pourquoi des voyageurs venaient-ils de si loin demander conseil à Delphes ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Delphes, Grèce antique",
+    "approach": "Suivre une route de consultant, situer le sanctuaire et comparer plusieurs récits d’oracle.",
+    "site": "Sanctuaire d'Apollon à Delphes, mont Parnasse, Phocide, Grèce",
+    "mapPlan": "Golfe de Corinthe → port de Kirrha → gorge de la Pleistos et terrasse sacrée de Delphes",
+    "howTo": "Chaîne rituelle de la consultation : purification à la fontaine Castalie, sacrifice préalable d'une chèvre et descente de la Pythie dans l'adyton du temple",
+    "lat": 38.4824,
+    "lon": 22.501,
+    "linkedPlaceId": "oracle-delphes",
+    "baseHearts": 28
+  },
+  {
+    "code": "S-54",
+    "title": "Perséphone et les saisons",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Comment l’absence de Perséphone donne-t-elle un sens au cycle agricole ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Éleusis et Grèce, tradition antique",
+    "approach": "Le tiers de Perséphone. Partir d’une grenade, comparer le tiers de l’année dans l’Hymne à Déméter à la moitié chez Ovide, puis revenir aux vestiges d’Éleusis.",
+    "site": "Éleusis",
+    "mapPlan": "Situer Éleusis près d’Athènes.",
+    "howTo": "Deux cercles de 12 segments pour comparer 4 et 6 mois.",
+    "lat": 38.041,
+    "lon": 23.538,
+    "linkedPlaceId": null,
+    "baseHearts": 29
+  },
+  {
+    "code": "S-52",
+    "title": "Prométhée et le feu",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Pourquoi le feu apparaît-il à la fois comme un don et une transgression ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Traditions grecques antiques, cadre mythique",
+    "approach": "Comparer des versions et montrer les usages matériels du feu par trois objets.",
+    "site": "Monts du Caucase et agora d'Athènes, Grèce",
+    "mapPlan": "Monde grec antique → limites sauvages du Caucase où le Titan est enchaîné",
+    "howTo": "Rôle matériel du feu civilisateur : maîtrise thermique indispensable à la métallurgie du bronze, à la cuisson céramique et aux sacrifices civiques",
+    "lat": 43.35,
+    "lon": 42.439,
+    "linkedPlaceId": null,
+    "baseHearts": 30
+  },
+  {
+    "code": "S-37",
+    "title": "Charbon et industrialisation",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Pourquoi la proximité des gisements a-t-elle compté dans l’essor des usines ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Grande-Bretagne, XVIIIe–XIXe siècles",
+    "approach": "Relier mine, canal et usine sur une carte, puis comparer l’énergie du charbon et du bois.",
+    "site": "Pontcysyllte et vallée de Coalbrookdale, Pays de Galles / Shropshire, Royaume-Uni",
+    "mapPlan": "Midlands britanniques → gisements houillers du Shropshire → canaux d'exportation vers Liverpool",
+    "howTo": "Économie énergétique du charbon : extraction souterraine par puits cuvelés, transport par chalands de canal et combustion dans les hauts fourneaux",
+    "lat": 52.637,
+    "lon": -2.492,
+    "linkedPlaceId": null,
+    "baseHearts": 16
+  },
+  {
+    "code": "S-40",
+    "title": "Commerce des épices",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Pourquoi les épices prenaient-elles autant de valeur entre producteur et acheteur ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Océan Indien et Europe, Moyen Âge tardif et époque moderne",
+    "approach": "Suivre le poivre à travers ports, intermédiaires et cartes saisonnières.",
+    "site": "Calicut (Kozhikode) et îles Banda (Moluques), Inde / Indonésie",
+    "mapPlan": "Océan Indien → détroit de Malacca → îles Moluques de la muscade → côte de Malabar",
+    "howTo": "Logistique maritime des moussons : navigation rythmée par l'inversion semestrielle des vents et séchage des baies de poivre avant arrimage étanche",
+    "lat": -4.525,
+    "lon": 129.898,
+    "linkedPlaceId": null,
+    "baseHearts": 17
+  },
+  {
+    "code": "S-35",
+    "title": "Cuivre, étain et âge du bronze",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Pourquoi la fabrication du bronze dépendait-elle de longues routes commerciales ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Méditerranée orientale, âge du bronze",
+    "approach": "Décomposer un objet en matières premières et cartographier les origines possibles.",
+    "site": "Épave d'Uluburun et mines de l'Olympe / Troodos, littoral lycien / Chypre",
+    "mapPlan": "Méditerranée orientale → Chypre (lingots de cuivre) et Taurus / Afghanistan (étain) → fonderies",
+    "howTo": "Chaîne pyrotechnologique du bronze : fusion à 1 000 °C de 90 % de cuivre et 10 % d'étain, coulée en lingots bœufs (oxhide) et frappe des lames",
+    "lat": 36.132,
+    "lon": 29.688,
+    "linkedPlaceId": null,
+    "baseHearts": 18
+  },
+  {
+    "code": "S-41",
+    "title": "Glace naturelle",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Comment de la glace pouvait-elle traverser les tropiques avant la réfrigération mécanique ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Nouvelle-Angleterre et marchés d’exportation, XIXe siècle",
+    "approach": "Coupe d’une glacière et suivi d’un chargement depuis le lac jusqu’au client.",
+    "site": "Boston et étang de Walden, Massachusetts, États-Unis",
+    "mapPlan": "Nouvelle-Angleterre → routes transatlantiques et Caraïbes → La Havane, Calcutta et Rio",
+    "howTo": "Chaîne logistique du froid préindustriel : sciage au cheval de blocs de lac réguliers, stockage sous double paroi isolée de sciure et transport maritime à moins de 8 % de perte",
+    "lat": 42.439,
+    "lon": -71.34,
+    "linkedPlaceId": null,
+    "baseHearts": 19
+  },
+  {
+    "code": "S-39",
+    "title": "Guano du Pérou",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Comment des déjections d’oiseaux sont-elles devenues un enjeu mondial ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Îles Chincha et ports péruviens, XIXe siècle",
+    "approach": "Suivre un chargement du littoral au champ et comparer son apport fertilisant.",
+    "site": "Îles Chincha, au large de Pisco, Pérou",
+    "mapPlan": "Océan Pacifique sud → courant de Humboldt → archipel désertique des îles Chincha",
+    "howTo": "Cycle écologique et minier : accumulation millénaire de fientes d'oiseaux marins due à l'absence de pluie, extraction manuelle à la pioche et chargement en vrac",
+    "lat": -13.638,
+    "lon": -76.403,
+    "linkedPlaceId": null,
+    "baseHearts": 20
+  },
+  {
+    "code": "S-42",
+    "title": "Irrigation en Mésopotamie",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Comment partager l’eau entre villages et champs au fil des saisons ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Sud mésopotamien, IIIe–IIe millénaires av. n. è.",
+    "approach": "Maquette de canaux et carte du calendrier agricole, avec comparaison des surfaces irriguées.",
+    "site": "Girsu (Tello) et Lagash, basse Mésopotamie, Irak",
+    "mapPlan": "Plaine alluviale entre Tigre et Euphrate → réseau de canaux de Lagash et Girsu",
+    "howTo": "Gestion hydraulique alluviale : élévation de digues de terre, canaux d'amenée par gravité, vannages de régulation et lessivage du sel des sols arables",
+    "lat": 31.564,
+    "lon": 46.176,
+    "linkedPlaceId": null,
+    "baseHearts": 21
+  },
+  {
+    "code": "S-34",
+    "title": "Le bois des grandes flottes",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Combien de forêt fallait-il pour faire flotter un navire ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Europe atlantique, XVIIe–XIXe siècles",
+    "approach": "Suivre un chêne de la forêt au chantier et comparer des volumes de bois utilisable.",
+    "site": "Forêt de Tronçais et arsenal de Brest, Allier / Finistère, France",
+    "mapPlan": "Massif central (chênes de Tronçais) → rivières flottables → arsenaux atlantiques de Brest et Rochefort",
+    "howTo": "Chaîne du bois de marine : sélection sous Colbert d'arbres courbés (bois tors) pour les membrures, équarrissage et séchage lent avant chevillage en chêne",
+    "lat": 46.65,
+    "lon": 2.7,
+    "linkedPlaceId": null,
+    "baseHearts": 22
+  },
+  {
+    "code": "S-36",
+    "title": "Le fer et les sociétés",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Qu’est-ce qui a favorisé l’adoption du fer malgré les contraintes de sa fabrication ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Anatolie et Méditerranée orientale, transition vers l’âge du fer",
+    "approach": "Comparer deux outils, leurs matières premières et leurs chaînes de fabrication.",
+    "site": "Région du Pont et plateaux anatoliens, mer Noire, Türkiye",
+    "mapPlan": "Caucase méridional et Anatolie → diffusion vers l'Égée et l'Europe centrale",
+    "howTo": "Métallurgie réductrice du fer : bas fourneau en argile alimenté au charbon de bois, obtention d'une loupe de fer spongieux (massiau) et martelage pour expulser les scories",
+    "lat": 40.8,
+    "lon": 38.4,
+    "linkedPlaceId": null,
+    "baseHearts": 23
+  },
+  {
+    "code": "S-33",
+    "title": "Le sel comme ressource stratégique",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Pourquoi un produit ordinaire pouvait-il financer un État et nourrir la contrebande ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "France, Ancien Régime, avec comparaison à préciser",
+    "approach": "Mettre un sac de sel à l’échelle d’un ménage puis montrer les frontières fiscales.",
+    "site": "Saline royale d'Arc-et-Senans et marais de Guérande, Doubs / Loire-Atlantique, France",
+    "mapPlan": "Frontières fiscales de la France d'Ancien Régime (pays de grande gabelle vs pays rédimés)",
+    "howTo": "Évaporation et fiscalité : pompage de la saumure des puits, ébullition dans des poêles en cuivre et perception du monopole royal de la gabelle",
+    "lat": 47.033,
+    "lon": 5.778,
+    "linkedPlaceId": null,
+    "baseHearts": 24
+  },
+  {
+    "code": "S-32",
+    "title": "Mines d’argent de Potosí",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Comment l’argent d’une montagne andine a-t-il circulé jusqu’en Asie ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Bolivie actuelle, époque coloniale",
+    "approach": "Suivre le minerai, les travailleurs et la monnaie sur une coupe puis une carte commerciale.",
+    "site": "Cerro Rico et Casa de la Moneda, Potosí, Bolivie",
+    "mapPlan": "Haut-plateau andin (4 000 m) → Cerro Rico → routes de l'argent vers le port de Lima/Arica",
+    "howTo": "Procédé d'amalgamation au mercure : broyage du minerai par moulins hydrauliques, mélange avec le mercure de Huancavelica sur patios et fusion des lingots",
+    "lat": -19.589,
+    "lon": -65.753,
+    "linkedPlaceId": null,
+    "baseHearts": 25
+  },
+  {
+    "code": "S-31",
+    "title": "Mines d’or de Las Médulas",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Comment des canaux ont-ils permis de transformer une montagne en mine ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Nord-ouest de l’Hispanie romaine, Haut-Empire",
+    "approach": "Remonter l’eau sur une carte puis utiliser une coupe du relief pour expliquer son rôle.",
+    "site": "Las Médulas, région du Bierzo, León, Espagne",
+    "mapPlan": "Monts Cantabriques → réseau de canaux d'amenée d'eau des sommets → monts de Las Médulas",
+    "howTo": "Technique de la ruina montium : creusement d'un labyrinthe de galeries aveugles dans la montagne alluviale et injection soudaine d'eau sous pression pour faire effondrer la roche",
+    "lat": 42.459,
+    "lon": -6.759,
+    "linkedPlaceId": null,
+    "baseHearts": 26
+  },
+  {
+    "code": "S-38",
+    "title": "Pétrole et monde moderne",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Comment le contenu d’un baril a-t-il changé les déplacements et les objets du quotidien ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "États-Unis et réseaux mondiaux, XIXe–XXe siècles",
+    "approach": "Suivre les fractions d’un baril par un schéma et situer leurs usages dans le temps.",
+    "site": "Puits Drake, Titusville, comté de Crawford, Pennsylvanie, États-Unis",
+    "mapPlan": "Vallée d'Oil Creek → Titusville → raffineries et oléoducs vers Philadelphie et New York",
+    "howTo": "Naissance du forage pétrolier : tubage en fonte pour empêcher l'eau de s'infiltrer, trépan à percussion actionné à la vapeur et distillation fractionnée en kérosène",
+    "lat": 41.627,
+    "lon": -79.673,
+    "linkedPlaceId": null,
+    "baseHearts": 27
+  },
+  {
+    "code": "S-43",
+    "title": "Ressources sur Rapa Nui",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Comment cultiver sur une île exposée au vent et aux sols inégaux ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Rapa Nui, avant et après les premiers contacts européens",
+    "approach": "Montrer un jardin de pierres, cartographier les sols et rapprocher plusieurs indices environnementaux.",
+    "site": "Plaine de Vinapu et versants du Maunga Terevaka, île de Pâques (Rapa Nui), Chili",
+    "mapPlan": "Isolement du Pacifique Sud oriental → plateau central et jardins lithiques de Rapa Nui",
+    "howTo": "Agronomie de résilience insulaire : paillage lithique (manavai) en pierres volcaniques protégeant l'humidité du sol, réduisant l'évaporation et libérant des minéraux",
+    "lat": -27.112,
+    "lon": -109.349,
+    "linkedPlaceId": null,
+    "baseHearts": 28
+  },
+  {
+    "code": "S-30",
+    "title": "Chute de Constantinople",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Pourquoi une ville protégée par de puissantes murailles est-elle tombée ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Constantinople, 1453",
+    "approach": "Cartographier les accès terrestres et maritimes puis mettre à l’échelle les remparts.",
+    "site": "Murailles théodosiennes et Corne d'Or, Constantinople (Istanbul), Türkiye",
+    "mapPlan": "Mer de Marmara → détroit du Bosphore → Corne d'Or barrée par la chaîne et remparts terrestres",
+    "howTo": "Tactique de siège combinée : bombardement par le canon géant de bronze d'Urbain, transport de galères ottomanes par voie de terre sur des madriers graissés",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "linkedPlaceId": "constantinople-1453",
+    "baseHearts": 29
+  },
+  {
+    "code": "S-22",
+    "title": "Églises sous le régime soviétique",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Pourquoi certaines églises ont-elles été fermées, démolies ou reconverties ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "URSS, 1917–1991",
+    "approach": "Suivre le parcours d’un bâtiment sur trois plans datés et comparer les usages.",
+    "site": "Moscou, Saint-Pétersbourg et provinces russes / ukrainiennes, URSS",
+    "mapPlan": "Territoire soviétique → Moscou (cathédrale du Christ-Sauveur) et villes industrielles",
+    "howTo": "Processus de reconversion d'État : inventaire confiscatoire des métaux précieux, démolition par explosifs ou transformation en entrepôts, musées de l'athéisme ou piscines",
+    "lat": 55.755,
+    "lon": 37.617,
+    "linkedPlaceId": null,
+    "baseHearts": 30
+  },
+  {
+    "code": "S-24",
+    "title": "Grand Bond en avant",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Comment les objectifs de production ont-ils changé la vie d’un village ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Chine, 1958–début des années 1960",
+    "approach": "Suivre le grain du champ aux registres et rendre visibles les écarts entre déclarations et récoltes.",
+    "site": "Communes populaires du Henan et provinces rurales, Chine",
+    "mapPlan": "Plaine centrale de Chine → réseau des communes populaires et bassins agricoles",
+    "howTo": "Mécanisme de distorsion planificatrice : collectivisation des terres, hauts fourneaux d'arrière-cour produisant de la fonte inutilisable et surévaluation dramatique des quotas",
+    "lat": 34.765,
+    "lon": 113.753,
+    "linkedPlaceId": null,
+    "baseHearts": 16
+  },
+  {
+    "code": "S-23",
+    "title": "Mao et le Petit Livre rouge",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Comment un recueil de citations est-il devenu un objet du quotidien ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Chine, années 1960–1970",
+    "approach": "Suivre un exemplaire de l’impression à la lecture collective, avec comparaison des éditions.",
+    "site": "Imprimeries d'État de Pékin et places publiques, Chine",
+    "mapPlan": "Territoire chinois → Pékin → diffusion de masse dans les usines, écoles et casernes",
+    "howTo": "Industrie de masse du livre de poche : format compact en vinyle rouge souple, sélection thématique de citations simples récitées quotidiennement en groupe",
+    "lat": 39.904,
+    "lon": 116.407,
+    "linkedPlaceId": null,
+    "baseHearts": 17
+  },
+  {
+    "code": "S-28",
+    "title": "Restauration de Meiji",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Comment le Japon a-t-il transformé ses institutions en une génération ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Japon, à partir de 1868",
+    "approach": "L’école dans le temple. Partir d’une ardoise et du trajet d’une enfant pour montrer comment des locaux existants ont servi aux écoles au début des réformes de Meiji.",
+    "site": "Japon, village à documenter",
+    "mapPlan": "Situer le Japon et le lieu si un exemple local est documenté.",
+    "howTo": "Relier la réforme de 1872 aux locaux réutilisés et comparer les catégories du bilan de 1875.",
+    "lat": 35.676,
+    "lon": 139.65,
+    "linkedPlaceId": null,
+    "baseHearts": 18
+  },
+  {
+    "code": "S-21",
+    "title": "Révolution bolchevique",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Comment des conseils locaux ont-ils contribué à un changement de régime ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Russie, 1917–début des années 1920",
+    "approach": "Suivre un ouvrier entre usine, soviet et rue sur une carte de Petrograd, puis comparer février et octobre.",
+    "site": "Petrograd (Saint-Pétersbourg), Russie",
+    "mapPlan": "Golfe de Finlande → delta de la Neva → forteresse Pierre-et-Paul, institut Smolny et palais d'Hiver",
+    "howTo": "Chronologie de l'insurrection urbaine : prise de contrôle méthodique des ponts sur la Neva, du télégraphe central, de la gare de Finlande et signal du croiseur Aurore",
+    "lat": 59.934,
+    "lon": 30.335,
+    "linkedPlaceId": null,
+    "baseHearts": 19
+  },
+  {
+    "code": "S-25",
+    "title": "Révolution culturelle chinoise",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Comment une campagne politique a-t-elle transformé l’école et la transmission du patrimoine ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Chine, 1966–1976",
+    "approach": "Suivre une école et un objet culturel à travers témoignages et archives datées.",
+    "site": "Universités et collèges de Pékin, Shanghai et provinces, Chine",
+    "mapPlan": "Chine urbaine → université de Pékin → campagnes de rééducation paysanne",
+    "howTo": "Dynamique de mobilisation idéologique : rédaction de dazibao (journaux muraux manuscrits), destruction des « Quatre Vieilleries » et séances publiques de critique",
+    "lat": 31.23,
+    "lon": 121.473,
+    "linkedPlaceId": null,
+    "baseHearts": 20
+  },
+  {
+    "code": "S-26",
+    "title": "Révolution française",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Comment le prix du pain et la crise fiscale ont-ils pesé sur la mobilisation ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "France, à partir de 1789",
+    "approach": "Partir d’un panier et d’un cahier de doléances puis comparer prix et salaire journalier.",
+    "site": "Paris et Versailles, Île-de-France, France",
+    "mapPlan": "Bassin parisien → Versailles → faubourg Saint-Antoine, Bastille et marché des Halles",
+    "howTo": "Économie politique de l'émeute : envolée du prix du pain à 14,5 sous (80 % du salaire ouvrier), marche des femmes sur Versailles en octobre et réquisition des grains",
+    "lat": 48.856,
+    "lon": 2.352,
+    "linkedPlaceId": null,
+    "baseHearts": 21
+  },
+  {
+    "code": "S-29",
+    "title": "Révolution haïtienne",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Comment des personnes réduites en esclavage ont-elles renversé l’ordre colonial ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Saint-Domingue, 1791–1804",
+    "approach": "Suivre plusieurs acteurs sur une carte des plantations, des ports et des alliances changeantes.",
+    "site": "Plaine du Nord, Bois-Caïman et Crête-à-Pierrot, Saint-Domingue (Haïti)",
+    "mapPlan": "Île d'Hispaniola → plaine sucrière du Nord de Saint-Domingue → forteresse de la Crête-à-Pierrot",
+    "howTo": "Stratégie militaire anticoloniale : cérémonie fédératrice de Bois-Caïman, incendie coordonné des plantations sucrières, tactique de guérilla et guerre d'usure contre l'armée napoléonienne",
+    "lat": 19.759,
+    "lon": -72.204,
+    "linkedPlaceId": null,
+    "baseHearts": 22
+  },
+  {
+    "code": "S-27",
+    "title": "Révolution industrielle",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Comment l’usine a-t-elle changé le rythme d’une journée de travail ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Grande-Bretagne, XVIIIe–XIXe siècles",
+    "approach": "Juxtaposer atelier domestique et filature, avec une horloge et une carte des approvisionnements.",
+    "site": "Cromford Mill et Manchester (« Cottonopolis »), Derbyshire / Lancashire, Royaume-Uni",
+    "mapPlan": "Bassin houiller anglais → vallée de la Derwent → filatures hydrauliques de Manchester",
+    "howTo": "Standardisation de la production : passage du travail textile à domicile (putting-out) à l'usine mécanisée par machine à vapeur, cadencée par la cloche et les shifts de 14 h",
+    "lat": 53.111,
+    "lon": -1.556,
+    "linkedPlaceId": null,
+    "baseHearts": 23
+  },
+  {
+    "code": "S-19",
+    "title": "Bagan",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Comment comprendre le paysage de Bagan en suivant les usages de quelques temples ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Myanmar",
+    "approach": "Passer d’une vue d’ensemble à deux édifices, puis relier leur plan aux pratiques documentées.",
+    "site": "Plaine de Bagan, berges de l'Irrawaddy, région de Mandalay, Myanmar",
+    "mapPlan": "Bassin de l'Irrawaddy → plaine aride de Bagan et ses 3 000 monuments bouddhistes",
+    "howTo": "Architecture sacrée en brique cuite : stupas solides (zedi) abritant des reliques et temples creux (gu) à déambulatoires voûtés et fresques de jataka",
+    "lat": 21.172,
+    "lon": 94.858,
+    "linkedPlaceId": null,
+    "baseHearts": 24
+  },
+  {
+    "code": "S-12",
+    "title": "Les lignes de Nazca",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Comment tracer un dessin immense quand on travaille au niveau du sol ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Pérou",
+    "approach": "Passer d’un détail au sol à la vue aérienne, puis montrer un tracé à l’échelle.",
+    "site": "Pampa de Jumana et Nazca, région d'Ica, Pérou",
+    "mapPlan": "Côte Pacifique aride du Pérou → plateau désertique de Nazca entre Ingenio et Nazca",
+    "howTo": "Procédé de géoglyphe : retrait de la couche superficielle de cailloux oxydés sombres pour révéler le gypse clair sous-jacent, tracé à la corde et piquets d'angle",
+    "lat": -14.739,
+    "lon": -75.13,
+    "linkedPlaceId": null,
+    "baseHearts": 25
+  },
+  {
+    "code": "S-02",
+    "title": "Hashima",
+    "collection": "Lieux oubliés & Villages abandonnés",
+    "themeKey": "forgotten",
+    "question": "Comment organisait-on la vie quotidienne sur une île industrielle aussi compacte ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Japon",
+    "approach": "Suivre un trajet du logement aux lieux de travail et de vie collective à Hashima.",
+    "site": "Île d'Hashima (Gunkanjima), baie de Nagasaki, Japon",
+    "mapPlan": "Mer du Japon → baie de Nagasaki → silhouette de cuirassé de l'îlot fortifié d'Hashima",
+    "howTo": "Organisation d'une cité-forteresse industrielle : digues anti-typhons, puits de mine descendant à 1 000 m sous l'océan et immeubles en béton armé parmi les plus denses du monde",
+    "lat": 32.628,
+    "lon": 129.738,
+    "linkedPlaceId": null,
+    "baseHearts": 26
+  },
+  {
+    "code": "S-68",
+    "title": "Agriculture",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Quelle surface et combien de travail fallait-il pour nourrir une famille ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Vallée du Nil et Europe préindustrielle, périodes à préciser",
+    "approach": "Mettre deux parcelles à l’échelle et comparer le calendrier des travaux.",
+    "site": "Bassin parisien et vallée du Nil égyptienne, France / Égypte",
+    "mapPlan": "Plaine céréalière européenne (assolement triennal) vs vallée inondable du Nil",
+    "howTo": "Calcul de subsistance vivrière : rendement grain/semence de 4 pour 1, surface arable nécessaire de 4 à 5 hectares par ménage et calendrier des corvées agricoles",
+    "lat": 25.687,
+    "lon": 32.639,
+    "linkedPlaceId": null,
+    "baseHearts": 27
+  },
+  {
+    "code": "S-64",
+    "title": "Alimentation",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Que pouvait acheter et manger un ménage ordinaire en une journée ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Exemples à choisir entre Rome antique et ville européenne moderne",
+    "approach": "Recomposer deux paniers et les comparer en part du salaire, à l’oral ou en classe.",
+    "site": "Cités romaines et quartiers populaires de Paris au XVIIIe s., Italie / France",
+    "mapPlan": "Bassin méditerranéen antique vs ceinture maraîchère de Paris d'Ancien Régime",
+    "howTo": "Décomposition du panier nourricier : part du pain (1 kg/jour/adulte représentant 60 % des calories), légumineuses, huile/saindoux et part des revenus consacrée à la nourriture",
+    "lat": 41.89,
+    "lon": 12.485,
+    "linkedPlaceId": null,
+    "baseHearts": 28
+  },
+  {
+    "code": "S-65",
+    "title": "Chauffage",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Combien de travail fallait-il pour garder une pièce chaude ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Europe du Nord, Moyen Âge et XIXe siècle",
+    "approach": "Suivre bois, foyer et fumée en coupe puis comparer chaleur utile et ventilation.",
+    "site": "Maisons à colombages d'Allemagne et d'Angleterre, Moyen Âge et XIXe siècle",
+    "mapPlan": "Bassins forestiers d'Europe du Nord → villes médiévales et faubourgs",
+    "howTo": "Bilan thermique d'un foyer : rendement de 10 % d'une cheminée ouverte médiévale exigeant 15 à 20 stères de bois par an vs introduction des poêles en faïence fermés",
+    "lat": 51.507,
+    "lon": -0.127,
+    "linkedPlaceId": null,
+    "baseHearts": 29
+  },
+  {
+    "code": "S-72",
+    "title": "Conservation des aliments",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Comment garder un aliment plusieurs mois avec les moyens d’une époque ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Atlantique nord, époque moderne et XXe siècle",
+    "approach": "Suivre le poisson du débarquement à la table dans deux filières, salage et froid.",
+    "site": "Bancs de Terre-Neuve et ports de Bretagne / Normandie, Canada / France",
+    "mapPlan": "Grands Bancs de l'Atlantique Nord → ports morutiers de Saint-Malo et Granville",
+    "howTo": "Chaîne du salage : habillage de la morue sur le pont, égouttage et enfouissement sous couches de sel dans la cale pour empêcher l'oxydation bactérienne durant des mois",
+    "lat": 47.561,
+    "lon": -52.712,
+    "linkedPlaceId": null,
+    "baseHearts": 30
+  },
+  {
+    "code": "S-66",
+    "title": "Éclairage",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Combien coûtait une heure de lumière ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Méditerranée antique et ville du XIXe siècle",
+    "approach": "Comparer la zone éclairée par lampe à huile et éclairage au gaz pour un même usage.",
+    "site": "Rues de Londres et de Paris, de l'Antiquité au XIXe siècle",
+    "mapPlan": "Centres urbains européens → réseau des premières canalisations de gaz d'éclairage",
+    "howTo": "Physique et coût de la lumière : comparaison d'intensité (bougie de cire, chandelle de suif qui fume, bec de gaz) et temps de travail ouvrier nécessaire pour 1 h d'éclairage",
+    "lat": 48.86,
+    "lon": 2.34,
+    "linkedPlaceId": null,
+    "baseHearts": 16
+  },
+  {
+    "code": "S-69",
+    "title": "Enfance et éducation",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Qu’est-ce qui déterminait si un enfant passait la journée à l’école, au travail ou à la maison ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "France rurale et urbaine, XIXe siècle",
+    "approach": "Comparer deux emplois du temps à partir de registres et de cahiers.",
+    "site": "Villages ruraux et villes manufacturières françaises, XIXe siècle",
+    "mapPlan": "France rurale vs bassins textiles du Nord et de Normandie",
+    "howTo": "Emploi du temps saisonnier de l'enfant : fréquentation scolaire intermittente en hiver, garde des troupeaux et moissons en été avant les lois Ferry de 1881–1882",
+    "lat": 45.764,
+    "lon": 4.835,
+    "linkedPlaceId": null,
+    "baseHearts": 17
+  },
+  {
+    "code": "S-67",
+    "title": "Hygiène",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Comment les habitants obtenaient-ils l’eau nécessaire pour se laver ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Rome antique et villes européennes du XIXe siècle",
+    "approach": "Suivre le même geste en deux lieux, comparer accès et distance de portage.",
+    "site": "Thermes de Caracalla à Rome et lavoirs publics de Paris / Londres, Italie / France",
+    "mapPlan": "Réseau des aqueducs de Rome antique vs réseau de fontaines publiques du Paris de 1850",
+    "howTo": "Effort physique d'accès à l'eau : 20 litres d'eau quotidienne portée à dos d'homme par escalier vs bassins collectifs des thermes romains alimentés en continu",
+    "lat": 41.879,
+    "lon": 12.492,
+    "linkedPlaceId": null,
+    "baseHearts": 18
+  },
+  {
+    "code": "S-71",
+    "title": "Mesure du temps",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Pourquoi fallait-il s’accorder sur l’heure pour faire circuler les trains ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Europe, de l’époque médiévale à l’ère ferroviaire",
+    "approach": "Faire comparer cadran solaire, heure locale et horaire ferroviaire.",
+    "site": "Gares de Londres (Greenwich) et de Paris, Royaume-Uni / France",
+    "mapPlan": "Lignes de chemin de fer britanniques (Great Western Railway) et méridien de Greenwich",
+    "howTo": "Passage à l'heure unifiée : abandon des heures solaires locales variables d'une ville à l'autre pour l'heure ferroviaire synchronisée par le télégraphe électrique",
+    "lat": 51.477,
+    "lon": -0.001,
+    "linkedPlaceId": null,
+    "baseHearts": 19
+  },
+  {
+    "code": "S-70",
+    "title": "Voyages et déplacements",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Combien de temps fallait-il pour parcourir la même distance ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Europe, époque romaine et début du rail",
+    "approach": "Comparer deux trajets, arrêts compris, sur une carte assortie d’une frise.",
+    "site": "Voies romaines d'Italie et routes de poste Paris-Lyon, France / Italie",
+    "mapPlan": "Itinéraire d'Antonin (monde romain) vs carte des relais de poste de France en 1830",
+    "howTo": "Calcul des vitesses et relais : 50 km/jour en diligence avec changement de chevaux tous les 15 km vs révolution de la vitesse ferroviaire réduisant le trajet à 4 heures",
+    "lat": 43.769,
+    "lon": 11.255,
+    "linkedPlaceId": null,
+    "baseHearts": 20
+  },
+  {
+    "code": "S-80",
+    "title": "Shibam",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment construire en hauteur avec des briques de terre séchées au soleil ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Hadramawt, Yémen, ville fortifiée du XVIe siècle",
+    "approach": "Partir d’une brique, remonter la façade, puis montrer la ville et le wadi.",
+    "site": "Shibam",
+    "mapPlan": "Situer le wadi et la plaine inondable.",
+    "howTo": "Montrer le moulage d’une brique et la superposition des niveaux.",
+    "lat": 15.9269,
+    "lon": 48.6267,
+    "linkedPlaceId": "shibam",
+    "baseHearts": 21
+  },
+  {
+    "code": "S-81",
+    "title": "Pueblo Bonito",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment bâtir un complexe de pierre quand le bois doit venir de loin ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Chaco Canyon, Nouveau-Mexique, env. 850–1250 pour le centre culturel",
+    "approach": "Partir d’une poutre et mettre les pièces à l’échelle à partir du plan.",
+    "site": "Pueblo Bonito",
+    "mapPlan": "Situer Chaco Canyon et les provenances documentées du bois.",
+    "howTo": "Schématiser l’assemblage du bois et de la maçonnerie.",
+    "lat": 36.06,
+    "lon": -107.961,
+    "linkedPlaceId": null,
+    "baseHearts": 22
+  },
+  {
+    "code": "PE-RB-001",
+    "title": "Red Bay · La lumière en baril",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Comment l’huile produite au Labrador finissait-elle dans des lampes en Europe ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Red Bay, Labrador, détroit de Belle-Isle, XVIe siècle",
+    "approach": "Suivre le travail d’un tonnelier, des fours du rivage à la cargaison, puis aux lampes.",
+    "site": "Red Bay et Saddle Island",
+    "mapPlan": "Carte de la traversée, avec repères régionaux.",
+    "howTo": "Schéma des fours et du conditionnement en barils.",
+    "lat": 51.7319,
+    "lon": -56.4256,
+    "linkedPlaceId": "red-bay",
+    "baseHearts": 23
+  },
+  {
+    "code": "S-82",
+    "title": "Les aboiteaux acadiens de Grand-Pré",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment un simple clapet de bois dans une digue transformait-il les plus hautes marées du monde en terres fertiles sans pompe ?",
+    "favoriteRank": "1",
+    "addedToProd": false,
+    "eraPlace": "Bassin des Mines, Acadie (Nouvelle-Écosse), XVIIe–XVIIIe siècles",
+    "approach": "Partir de la marée géante de la baie de Fundy, descendre dans la tranchée d'argile, puis montrer le clapet s'ouvrir à marée basse et se fermer sous la poussée de l'océan.",
+    "site": "Grand-Pré, bassin des Mines, Nouvelle-Écosse, Canada",
+    "mapPlan": "Baie de Fundy → bassin des Mines → cap Blomidon et prés endigués de Grand-Pré.",
+    "howTo": "Coupe animée d'une digue montrant la dalle en bois d'épinette et le clapet battant selon la hauteur de marée.",
+    "lat": 45.1094,
+    "lon": -64.3103,
+    "linkedPlaceId": "grand-pre",
+    "baseHearts": 28
+  },
+  {
+    "code": "S-83",
+    "title": "Grand Zimbabwe",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Comment élever des murailles courbes de granit de onze mètres de haut sans une seule goutte de mortier ?",
+    "favoriteRank": "2",
+    "addedToProd": false,
+    "eraPlace": "Plateau du Zimbabwe, Afrique australe, XIe–XVe siècles",
+    "approach": "Ouvrir sur la frise en double chevron et la tour conique, puis suivre le débitage thermique du granit et l'ajustement par gravité.",
+    "site": "Grand Zimbabwe, près de Masvingo, Zimbabwe",
+    "mapPlan": "Afrique australe → plateau entre Zambèze et Limpopo → Grand Enclos et colline royale.",
+    "howTo": "Coupe d'un mur en pierre sèche montrant le fruit (inclinaison vers l'intérieur) et la répartition des charges sans liant.",
+    "lat": -20.267,
+    "lon": 30.933,
+    "linkedPlaceId": "grand-zimbabwe",
+    "baseHearts": 28
+  },
+  {
+    "code": "S-84",
+    "title": "Puits de sel et pipelines en bambou de Zigong",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment forer à mille mètres de profondeur et transporter du gaz naturel dans des tuyaux de bambou avant l'ère pétrolière ?",
+    "favoriteRank": "3",
+    "addedToProd": false,
+    "eraPlace": "Zigong, Sichuan, Chine, XIe–XIXe siècles (puits Shenhai 1835)",
+    "approach": "Partir d'un tronçon de bambou évidé et jointoyé, remonter jusqu'au derrick en bois (tianche), puis suivre le gaz jusqu'aux poêles à sel.",
+    "site": "Zigong, province du Sichuan, Chine",
+    "mapPlan": "Chine → bassin du Sichuan → rivière Fuxi et champ de puits de Zigong.",
+    "howTo": "Schéma couplant le trépan à percussion sur tambour à buffle et la séparation saumure / gaz vers les bacs d'évaporation.",
+    "lat": 29.3375,
+    "lon": 104.7772,
+    "linkedPlaceId": "zigong",
+    "baseHearts": 28
+  },
+  {
+    "code": "S-85",
+    "title": "L’horloge à éléphant d’Al-Jazari",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment un bol percé caché dans le ventre d'un éléphant faisait-il sonner les demi-heures grâce à l'eau ?",
+    "favoriteRank": "4",
+    "addedToProd": false,
+    "eraPlace": "Diyarbakir (Amid), Haute-Mésopotamie / Anatolie, 1206",
+    "approach": "Ouvrir sur l'automate complet, puis ouvrir le flanc de l'éléphant pour suivre l'immersion de 30 minutes du flotteur tarjahar et la chute des billes.",
+    "site": "Diyarbakir (ancienne Amid), Türkiye",
+    "mapPlan": "Méditerranée orientale → Haute-Mésopotamie → Diyarbakir sur le Tigre.",
+    "howTo": "Animation en coupe du cycle de 30 minutes : flotteur percé qui coule, traction de corde, bille lâchée dans le dragon qui réinitialise le bol.",
+    "lat": 37.9109,
+    "lon": 40.2273,
+    "linkedPlaceId": "al-jazari",
+    "baseHearts": 28
+  },
+  {
+    "code": "S-86",
+    "title": "La forteresse de Louisbourg en hiver",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Comment ravitailler et chauffer une ville fortifiée entière coupée de l'Europe par les glaces de l'Atlantique ?",
+    "favoriteRank": "5",
+    "addedToProd": false,
+    "eraPlace": "Île Royale (Cap-Breton), Nouvelle-France, vers 1740",
+    "approach": "Suivre une traîne de bois de chauffage et de barriques de morue depuis le quai pris par les glaces jusqu'aux cheminées du Magasin du Roi.",
+    "site": "Louisbourg, île du Cap-Breton, Nouvelle-Écosse, Canada",
+    "mapPlan": "Atlantique Nord → golfe du Saint-Laurent → Île Royale → port et remparts de Louisbourg.",
+    "howTo": "Bilan visuel d'un hiver : cordes de bois brûlées par foyer, stocks de farine/morue salée et calendrier de fermeture des glaces.",
+    "lat": 45.8925,
+    "lon": -59.985,
+    "linkedPlaceId": "louisbourg",
+    "baseHearts": 28
+  }
+];
+const EXTRA_PLACES = [
+  {
+    "id": "shibam",
+    "subjectCode": "S-80",
+    "code": "N°7",
+    "lat": 15.9269,
+    "lon": 48.6267,
+    "unesco": "UNESCO 192",
+    "themeKey": "prowess",
+    "eraKey": "renaissance",
+    "baseHearts": 54,
+    "keywords": "shibam yemen hadramaout terre crue gratte ciel desert brique soleil chaux architecture",
+    "shots": [
+      {
+        "driveId": "1MJg_En2FuvIodkPKxDAbSadqTsBeYyB9",
+        "code": "Shibam · XVIe s.",
+        "labelFr": "Tours de terre crue face au wadi Hadramaout",
+        "labelEn": "Mud-brick tower houses above Wadi Hadramawt"
+      }
+    ],
+    "fr": {
+      "collection": "Grandes prouesses & Ingénierie",
+      "eraBadge": "XVIe siècle",
+      "title": "Shibam",
+      "location": "Vallée de l'Hadramaout · Yémen",
+      "era": "Reconstruction fortifiée · v. 1532",
+      "coordsText": "15° 55′ 37″ N, 48° 37′ 36″ E",
+      "sampleQuestion": "Gratte-ciel en terre crue ?",
+      "centralQuestion": "Comment élever près de cinq cents tours de sept étages en terre crue sans acier en plein désert ?",
+      "plateTitle": "La cité verticale de l'Hadramaout · Reconstitution XVIe s.",
+      "plateSource": "Archives visuelles PLACE & ERA · Shibam (S-80)",
+      "puzzle2dCaption": "Plan fortifié de Shibam sur son tertre rocheux",
+      "puzzle3dCaption": "Façades chaulées et tours de briques crues",
+      "narrative": "Après la grande crue de 1532, les habitants de Shibam reconstruisent leur cité sur un éperon surélevé au cœur du wadi Hadramaout. Faute de pierre de taille ou de charpentes géantes, ils empilent des briques de limon mêlé de paille séchées au soleil, élevant une forêt serrée de maisons-tours hautes de trente mètres.",
+      "atmosphere": "Au lever du jour, les ruelles étroites restent plongées dans une ombre fraîche tandis que les dômes supérieurs brillent d'un enduit blanc à la chaux vive qui repousse les rares averses du désert.",
+      "quote": {
+        "text": "Une couronne de tours serrées les unes contre les autres, dressée d'un seul bloc au-dessus du lit sec des crues et des palmeraies.",
+        "author": "Chroniques caravanières de l'Hadramaout",
+        "source": "Tradition architecturale yéménite",
+        "year": "XVIe siècle"
+      },
+      "context": "Les murs diminuent d'épaisseur d'étage en étage pour alléger la charge : rez-de-chaussée aveugle pour le grain, salons ventilés par moucharabiehs au sommet et entretien régulier au lait de chaux.",
+      "quiz": [
+        {
+          "q": "Quel matériau principal compose les tours de sept étages de Shibam ?",
+          "options": [
+            "Le granit taillé",
+            "La brique de terre crue mêlée de paille",
+            "Le bois de cèdre"
+          ],
+          "answer": 1,
+          "explanation": "Le limon alluvial mêlé de paille séché au soleil offre une isolation thermique remarquable."
+        },
+        {
+          "q": "Pourquoi le sommet des maisons-tours est-il blanchi à la chaux ?",
+          "options": [
+            "Pour réfléchir la lune",
+            "Pour protéger la terre crue contre l'érosion des pluies",
+            "Pour distinguer les clans"
+          ],
+          "answer": 1,
+          "explanation": "L'enduit de chaux imperméabilise les toitures et corniches exposées aux pluies saisonnières."
+        },
+        {
+          "q": "Comment la structure allège-t-elle son poids en montant ?",
+          "options": [
+            "Les murs s'affinent progressivement vers le haut",
+            "Les étages hauts sont en toile",
+            "Par des câbles métalliques"
+          ],
+          "answer": 0,
+          "explanation": "La réduction progressive de l'épaisseur des murs abaisse le centre de gravité de chaque tour."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Indice 1 : Mélange de limon et de ________ séché au soleil.",
+          "Indice 2 : Enduit supérieur blanc à la ________ contre la pluie.",
+          "Indice 3 : Hauteur atteignant jusqu'à ____ étages sans acier."
+        ],
+        "geoPrompt": "Situe la péninsule Arabique et le Yémen sur le globe. Quel océan borde la côte au sud de l'Hadramaout ?",
+        "prompts": [
+          "Pourquoi les ruelles étroites entre de hautes tours gardent-elles la fraîcheur en plein désert ?",
+          "À quoi servaient les étages inférieurs sans fenêtres dans une ville caravanière ?",
+          "Compare la durée de vie d'un bâtiment entretenu en terre crue avec celle du béton moderne."
+        ]
+      },
+      "resources": [
+        {
+          "type": "Ouvrage de référence",
+          "title": "Salma Samar Damluji — The Valley of Mud Brick Architecture: Shibam & Tarim",
+          "note": "Pack Explorateur #06 « Bâtir avec la Terre » : Coupe thermique tour 7 étages + Sticker Porte sculptée Hadramaout",
+          "url": "https://whc.unesco.org/en/list/192/"
+        },
+        {
+          "type": "Architecture vernaculaire",
+          "title": "Bâtir avec la terre dans l'Hadramaout",
+          "note": "Coupes thermiques et maçonnerie solaire."
+        },
+        {
+          "type": "Maquette & Expérience",
+          "title": "Kit de construction briques miniatures en terre cuite (Teifoc — vraie maçonnerie soluble à l'eau pour enfants)",
+          "note": "Atlas des cités extraordinaires et routes de l'encens",
+          "url": "https://whc.unesco.org/en/list/192/"
+        }
+      ]
+    },
+    "en": {
+      "collection": "Engineering Feats",
+      "eraBadge": "16th Century",
+      "title": "Shibam",
+      "location": "Wadi Hadramawt · Yemen",
+      "era": "Fortified Reconstruction · c. 1532",
+      "coordsText": "15° 55′ 37″ N, 48° 37′ 36″ E",
+      "sampleQuestion": "Mud-brick skyscrapers?",
+      "centralQuestion": "How did builders raise nearly five hundred seven-story mud-brick towers in the desert without steel?",
+      "plateTitle": "Vertical Mud-Brick City of Hadramawt · 16th C.",
+      "plateSource": "PLACE & ERA Visual Archives · Shibam (S-80)",
+      "puzzle2dCaption": "Fortified layout of Shibam above the wadi",
+      "puzzle3dCaption": "Lime-washed roofs and sun-dried brick towers",
+      "narrative": "Following a devastating flood in 1532, residents of Shibam rebuilt their walled town atop a rocky spur in Wadi Hadramawt. Using sun-dried alluvial mud bricks mixed with straw, master masons raised a dense skyline of thirty-meter tower houses.",
+      "atmosphere": "At dawn, narrow canyon-like alleys stay cool in deep shade while the upper parapets gleam with white lime plaster designed to shed sudden desert downpours.",
+      "quote": {
+        "text": "A tight crown of earthen towers rising sheer above the dry floodbed and date-palm groves.",
+        "author": "Hadramawt Caravan Chronicles",
+        "source": "Yemeni Architectural Tradition",
+        "year": "16th Century"
+      },
+      "context": "Walls taper inward from thick windowless grain cellars at ground level to airy carved-wood reception rooms near the roof, regularly recoated with waterproof lime.",
+      "quiz": [
+        {
+          "q": "What primary material forms Shibam's seven-story towers?",
+          "options": [
+            "Cut granite",
+            "Sun-dried mud brick mixed with straw",
+            "Cedar timber"
+          ],
+          "answer": 1,
+          "explanation": "Sun-baked earth and straw bricks provide strength and natural desert insulation."
+        },
+        {
+          "q": "Why are the upper roofs coated in white lime plaster?",
+          "options": [
+            "To reflect moonlight",
+            "To shield mud brick from rain erosion",
+            "To mark family districts"
+          ],
+          "answer": 1,
+          "explanation": "Waterproof lime plaster protects vulnerable roof edges from rare torrential rains."
+        },
+        {
+          "q": "How do the towers stay stable at heights of 30 meters?",
+          "options": [
+            "Walls taper thinner toward the top",
+            "Iron cables anchor them",
+            "Upper floors use canvas"
+          ],
+          "answer": 0,
+          "explanation": "Tapering wall thickness lowers the center of gravity and reduces load on lower courses."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Clue 1: Sun-dried bricks made of river mud and ________.",
+          "Clue 2: Waterproof white ________ plaster on roofs.",
+          "Clue 3: Towers rising up to ____ stories without steel."
+        ],
+        "geoPrompt": "Locate Yemen on the Arabian Peninsula. Which body of water lies south of Hadramawt?",
+        "prompts": [
+          "How do tall, closely spaced towers keep streets cool in desert heat?",
+          "Why were ground floors built without large windows?",
+          "What maintenance keeps earthen architecture standing for five centuries?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Reference Book",
+          "title": "Salma Samar Damluji — The Valley of Mud Brick Architecture: Shibam & Tarim",
+          "note": "Pack Explorateur #06 « Bâtir avec la Terre » : Coupe thermique tour 7 étages + Sticker Porte sculptée Hadramaout",
+          "url": "https://whc.unesco.org/en/list/192/"
+        },
+        {
+          "type": "Vernacular Engineering",
+          "title": "Mud-Brick Towers of Hadramawt",
+          "note": "Thermal design and desert masonry."
+        },
+        {
+          "type": "Scale Model & STEM Kit",
+          "title": "Kit de construction briques miniatures en terre cuite (Teifoc — vraie maçonnerie soluble à l'eau pour enfants)",
+          "note": "Atlas des cités extraordinaires et routes de l'encens",
+          "url": "https://whc.unesco.org/en/list/192/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "red-bay",
+    "subjectCode": "PE-RB-001",
+    "code": "N°8",
+    "lat": 51.7319,
+    "lon": -56.4256,
+    "unesco": "UNESCO 1412",
+    "themeKey": "resources",
+    "eraKey": "renaissance",
+    "baseHearts": 58,
+    "keywords": "red bay labrador baleine basque baril huile eclairage europe tonnellerie galion detroit belle isle",
+    "shots": [
+      {
+        "driveId": "194ANhNhvWIiTovP5JHfWrDV_p-jCDf40",
+        "code": "Red Bay · XVIe s.",
+        "labelFr": "Tonnellerie et fours à huile basques au Labrador",
+        "labelEn": "Basque cooperage and tryworks in Labrador"
+      }
+    ],
+    "fr": {
+      "collection": "Ressources & Routes du monde",
+      "eraBadge": "XVIe siècle",
+      "title": "Red Bay · La lumière en baril",
+      "location": "Détroit de Belle-Isle, Labrador · Canada",
+      "era": "Saisons baleinières basques · v. 1550–1600",
+      "coordsText": "51° 43′ 55″ N, 56° 25′ 32″ O",
+      "sampleQuestion": "L'huile qui éclairait l'Europe ?",
+      "centralQuestion": "Comment un havre glacé du Labrador est-il devenu au XVIe siècle le premier centre énergétique éclairant les villes d'Europe ?",
+      "plateTitle": "Fours de fonte et barriques de Saddle Island",
+      "plateSource": "Archives visuelles PLACE & ERA · Red Bay (PE-RB-001)",
+      "puzzle2dCaption": "Détroit de Belle-Isle et mouillage de Saddle Island",
+      "puzzle3dCaption": "Atelier de tonnellerie et chaloupes basques",
+      "narrative": "Chaque été dès 1550, une quinzaine de galions basques traversent l'Atlantique Nord pour jeter l'ancre dans le havre abrité de Red Bay. Sur l'île Saddle, près de mille marins, charpentiers et tonneliers transforment la graisse de baleine en une huile limpide expédiée par dizaines de milliers de barriques vers l'Europe.",
+      "atmosphere": "Sous les toits de tuiles rouges importées du Pays basque, les chaudrons de cuivre fument jour et nuit au bord de l'eau glacée pendant que les tonneliers ajustent les douelles de chêne.",
+      "quote": {
+        "text": "Un navire comme le San Juan pouvait rapporter près de mille barriques d'huile claire destinée aux lampes et aux ateliers d'Europe.",
+        "author": "Archives maritimes et fouilles de Parcs Canada",
+        "source": "Épave du galion San Juan (1565)",
+        "year": "Red Bay, 1565"
+      },
+      "context": "Plus brillante et moins fumeuse que le suif, l'huile de baleine du Labrador alimentait l'éclairage urbain, le savon et le traitement des draps en Europe de la Renaissance.",
+      "quiz": [
+        {
+          "q": "À quoi servait principalement l'huile produite à Red Bay au XVIe siècle ?",
+          "options": [
+            "À éclairer les lampes d'Europe et traiter la laine",
+            "À propulser des moteurs",
+            "À peindre les navires"
+          ],
+          "answer": 0,
+          "explanation": "L'huile de baleine était le combustible d'éclairage le plus recherché d'Europe."
+        },
+        {
+          "q": "Quel indice archéologique couvre encore le rivage de Saddle Island ?",
+          "options": [
+            "Des tuiles rouges basques en terre cuite",
+            "Des colonnes de marbre",
+            "Des rails de fer"
+          ],
+          "answer": 0,
+          "explanation": "Les baleiniers apportaient des tuiles rouges du Pays basque pour couvrir leurs fours et ateliers."
+        },
+        {
+          "q": "Quelle épave célèbre de 1565 a été fouillée sous l'eau glacée de Red Bay ?",
+          "options": [
+            "Le galion basque San Juan",
+            "La Santa María",
+            "Le Vasa"
+          ],
+          "answer": 0,
+          "explanation": "Coulé par une tempête en 1565, le San Juan a livré la charpente navale la mieux conservée du XVIe siècle."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Indice 1 : Les chaudrons de ________ où fondait la graisse.",
+          "Indice 2 : Les barriques assemblées par les ____________ basques.",
+          "Indice 3 : Les tuiles ________ venues du Pays basque."
+        ],
+        "geoPrompt": "Repère le détroit de Belle-Isle entre Terre-Neuve et le Labrador. Quel océan les galions traversaient-ils jusqu'à l'Espagne et la France ?",
+        "prompts": [
+          "Pourquoi l'eau froide de Red Bay a-t-elle si bien conservé le bois du galion San Juan depuis 1565 ?",
+          "Quels métiers devaient coopérer sur l'île pendant les quelques mois sans glace ?",
+          "Quelle ressource remplace l'huile d'éclairage dans nos maisons aujourd'hui ?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Ouvrage de référence",
+          "title": "Robert Grenier & James A. Tuck — Red Bay, Labrador: World Whaling Capital A.D. 1550–1600",
+          "note": "Pack Explorateur #07 « Atlantique & Acadie » : Carte détroit de Belle-Isle + Sticker Galion Basque + Expérience densité huile/eau",
+          "url": "https://whc.unesco.org/en/list/1412/"
+        },
+        {
+          "type": "Archéologie sous-marine",
+          "title": "Red Bay et l'épave du San Juan (1565)",
+          "note": "Découvertes subaquatiques au Labrador."
+        },
+        {
+          "type": "Maquette & Expérience",
+          "title": "Maquette navire galion en bois découpé laser (ROKR / Occre débutant)",
+          "note": "Atlas historique du Canada / Parcs Canada — L'aventure basque en Amérique",
+          "url": "https://whc.unesco.org/en/list/1412/"
+        }
+      ]
+    },
+    "en": {
+      "collection": "Resources & World Routes",
+      "eraBadge": "16th Century",
+      "title": "Red Bay · Light in a Barrel",
+      "location": "Strait of Belle Isle, Labrador · Canada",
+      "era": "Basque Whaling Seasons · c. 1550–1600",
+      "coordsText": "51° 43′ 55″ N, 56° 25′ 32″ W",
+      "sampleQuestion": "Oil that lit Renaissance Europe?",
+      "centralQuestion": "How did an icy harbor in Labrador become a 16th-century energy hub lighting towns across Europe?",
+      "plateTitle": "Basque Tryworks & Barrels on Saddle Island",
+      "plateSource": "PLACE & ERA Visual Archives · Red Bay (PE-RB-001)",
+      "puzzle2dCaption": "Strait of Belle Isle and Saddle Island anchorage",
+      "puzzle3dCaption": "16th-century Basque cooperage and whaleboats",
+      "narrative": "Every summer from the 1550s onward, Basque galleons crossed the North Atlantic to anchor in sheltered Red Bay. Nearly a thousand mariners, coopers, and shipwrights rendered whale blubber into prized lamp oil shipped back to Europe in oak casks.",
+      "atmosphere": "Beneath roofs of red terracotta tiles carried as ballast from the Basque Country, copper cauldrons simmered day and night beside icy subarctic waters.",
+      "quote": {
+        "text": "A single galleon like the San Juan carried nearly a thousand barrels of clear lamp oil bound for European ports.",
+        "author": "Parks Canada Underwater Archaeology",
+        "source": "Wreck of the San Juan (1565)",
+        "year": "Red Bay, 1565"
+      },
+      "context": "Burning brighter and cleaner than tallow candles, Labrador whale oil illuminated Renaissance workshops, churches, and ports while supplying soap and textile mills.",
+      "quiz": [
+        {
+          "q": "What was Red Bay's whale oil primarily used for in 16th-century Europe?",
+          "options": [
+            "Lamp lighting, soap, and textile processing",
+            "Steam engines",
+            "Road paving"
+          ],
+          "answer": 0,
+          "explanation": "Whale oil was Europe's premier clean-burning lamp fuel and industrial lubricant."
+        },
+        {
+          "q": "What unmistakable European artifact still carpets Saddle Island's shore?",
+          "options": [
+            "Red Basque terracotta roof tiles",
+            "Marble statues",
+            "Bronze coins"
+          ],
+          "answer": 0,
+          "explanation": "Basque crews brought red clay tiles to roof their shoreline ovens and workshops."
+        },
+        {
+          "q": "Which 1565 Basque galleon was preserved beneath Red Bay's cold waters?",
+          "options": [
+            "The San Juan",
+            "The Mary Rose",
+            "The Endurance"
+          ],
+          "answer": 0,
+          "explanation": "Sunk in an autumn gale in 1565, the San Juan preserved 16th-century shipbuilding in extraordinary detail."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Clue 1: Copper __________ used to render oil along the shore.",
+          "Clue 2: Oak barrels assembled on site by Basque __________.",
+          "Clue 3: Red clay ________ brought across the Atlantic."
+        ],
+        "geoPrompt": "Locate the Strait of Belle Isle between Labrador and Newfoundland. Which European coast did the Basque fleets sail from?",
+        "prompts": [
+          "Why did Red Bay's near-freezing water preserve the 1565 San Juan shipwreck so well?",
+          "What skilled trades were needed to run a seasonal port far from Europe?",
+          "How did energy trade shape early transatlantic voyages?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Reference Book",
+          "title": "Robert Grenier & James A. Tuck — Red Bay, Labrador: World Whaling Capital A.D. 1550–1600",
+          "note": "Pack Explorateur #07 « Atlantique & Acadie » : Carte détroit de Belle-Isle + Sticker Galion Basque + Expérience densité huile/eau",
+          "url": "https://whc.unesco.org/en/list/1412/"
+        },
+        {
+          "type": "Maritime Archaeology",
+          "title": "Red Bay & the 1565 San Juan Galleon",
+          "note": "Basque whaling heritage in Labrador."
+        },
+        {
+          "type": "Scale Model & STEM Kit",
+          "title": "Maquette navire galion en bois découpé laser (ROKR / Occre débutant)",
+          "note": "Atlas historique du Canada / Parcs Canada — L'aventure basque en Amérique",
+          "url": "https://whc.unesco.org/en/list/1412/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "grand-pre",
+    "subjectCode": "S-82",
+    "code": "N°9",
+    "lat": 45.1094,
+    "lon": -64.3103,
+    "unesco": "UNESCO 1404",
+    "themeKey": "prowess",
+    "eraKey": "renaissance",
+    "baseHearts": 69,
+    "keywords": "grand pre acadie aboiteau digue maree baie fundy clapet terres agricoles sel eau douce nouvelle ecosse",
+    "shots": [
+      {
+        "driveId": "1lmwEPCm3Gy0fhgD4zHLr748cz0SEIqC_",
+        "code": "Grand-Pré · XVIIe s.",
+        "labelFr": "Digues de mottes et coffre d'aboiteau acadien",
+        "labelEn": "Acadian sod dykes and wooden aboiteau sluice"
+      }
+    ],
+    "fr": {
+      "collection": "Grandes prouesses & Ingénierie",
+      "eraBadge": "XVIIe siècle",
+      "title": "Les aboiteaux acadiens de Grand-Pré",
+      "location": "Bassin des Mines, Acadie · Nouvelle-Écosse",
+      "era": "Génie hydraulique acadien · v. 1680–1750",
+      "coordsText": "45° 06′ 34″ N, 64° 18′ 37″ O",
+      "sampleQuestion": "Cultiver sous les plus hautes marées ?",
+      "centralQuestion": "Comment les Acadiens ont-ils transformé les prés salés balayés par les marées géantes de la baie de Fundy en terres parmi les plus fertiles d'Amérique ?",
+      "plateTitle": "Levées de spartine et clapet automatique d'aboiteau",
+      "plateSource": "Archives visuelles PLACE & ERA · Grand-Pré (S-82)",
+      "puzzle2dCaption": "Bassin des Mines et réseau des digues de Grand-Pré",
+      "puzzle3dCaption": "Pose d'un coffre en bois à clapet sous la levée",
+      "narrative": "Autour de 1680 sur les rives du bassin des Mines, les familles acadiennes choisissent de ne pas défricher la forêt rocheuse mais d'apprivoiser les marais salés. Armés de bêches ferrées à lame étroite, ils découpent des mottes d'argile entrelacées de racines de spartine pour ériger des kilomètres de digues souples.",
+      "atmosphere": "À marée basse, l'eau douce des pluies pousse le clapet de bois vers la mer et dessale lentement la terre ; dès que la marée géante remonte, la pression de l'océan referme d'elle-même la porte sans qu'aucune main humaine n'intervienne.",
+      "quote": {
+        "text": "Ils ferment le passage aux marées par de fortes chaussées de gazon où loge un conduit muni d'un clapet qui laisse sortir l'eau douce et repousse la mer.",
+        "author": "Sieur de Dièreville",
+        "source": "Relation du voyage du Port Royal de l'Acadie",
+        "year": "1708"
+      },
+      "context": "Après deux à trois ans de rinçage naturel par la pluie et la fonte des neiges, l'alluvion marine dessalée offrait des récoltes abondantes de blé, de pois et de foin sans épuiser le sol.",
+      "quiz": [
+        {
+          "q": "Quel est le rôle du clapet en bois caché dans le coffre de l'aboiteau ?",
+          "options": [
+            "Laisser sortir l'eau douce à marée basse et bloquer l'eau salée à marée haute",
+            "Produire de l'électricité",
+            "Capturer le saumon"
+          ],
+          "answer": 0,
+          "explanation": "C'est une valve hydraulique automatique actionnée par la seule différence de pression de l'eau."
+        },
+        {
+          "q": "Qu'est-ce qui rendait les mottes de terre des digues si résistantes aux vagues ?",
+          "options": [
+            "Le ciment romain",
+            "Le réseau dense des racines d'herbe de marais (spartine)",
+            "Des plaques de fer"
+          ],
+          "answer": 1,
+          "explanation": "Les racines entrelacées de la spartine armaient naturellement l'argile marine."
+        },
+        {
+          "q": "Combien de temps fallait-il à la pluie pour dessaler un nouveau pré endigué ?",
+          "options": [
+            "Deux à trois ans",
+            "Une seule journée",
+            "Cinquante ans"
+          ],
+          "answer": 0,
+          "explanation": "Deux à trois saisons de pluie et de fonte des neiges suffisaient à laver le sel du sol."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Indice 1 : Le conduit de bois muni d'un ________ à sens unique.",
+          "Indice 2 : Les mottes d'argile armées de racines de __________.",
+          "Indice 3 : Le rinçage naturel du sel par l'eau de ________."
+        ],
+        "geoPrompt": "Situe la baie de Fundy entre le Nouveau-Brunswick et la Nouvelle-Écosse. Pourquoi ses marées comptent-elles parmi les plus hautes du monde ?",
+        "prompts": [
+          "Explique avec tes mots comment le clapet s'ouvre et se ferme tout seul deux fois par jour.",
+          "Pourquoi était-il plus avantageux d'endiguer le marais en communauté plutôt que de défricher seul ?",
+          "Où voit-on encore des traces d'aboiteaux aujourd'hui en Acadie et dans les Maritimes ?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Ouvrage de référence",
+          "title": "Ronnie-Gilles LeBlanc / Sally Ross — Histoire de l'Acadie et du paysage de Grand-Pré",
+          "note": "Pack Explorateur #07 « Atlantique & Acadie » : Schéma clapet d'aboiteau + Sticker Étoile & Digue de Grand-Pré + Poster Bassin des Mines",
+          "url": "https://whc.unesco.org/en/list/1404/"
+        },
+        {
+          "type": "Patrimoine d'Acadie",
+          "title": "Paysage culturel de Grand-Pré (UNESCO)",
+          "note": "Génie hydraulique acadien et mémoire du bassin des Mines."
+        },
+        {
+          "type": "Maquette & Expérience",
+          "title": "Kit expérience hydraulique & écluses STEM pour enfants (4M / Engino Fluid Dynamics)",
+          "note": "L'Acadie racontée aux jeunes / Atlas de la baie de Fundy",
+          "url": "https://whc.unesco.org/en/list/1404/"
+        }
+      ]
+    },
+    "en": {
+      "collection": "Engineering Feats",
+      "eraBadge": "17th Century",
+      "title": "Acadian Aboiteaux of Grand-Pré",
+      "location": "Minas Basin, Acadia · Nova Scotia",
+      "era": "Acadian Hydraulic Engineering · c. 1680–1750",
+      "coordsText": "45° 06′ 34″ N, 64° 18′ 37″ W",
+      "sampleQuestion": "Farming beneath giant tides?",
+      "centralQuestion": "How did Acadian settlers turn salt marshes swept by the giant tides of the Bay of Fundy into rich farmland?",
+      "plateTitle": "Cordgrass Sod Dykes & One-Way Wooden Valve",
+      "plateSource": "PLACE & ERA Visual Archives · Grand-Pré (S-82)",
+      "puzzle2dCaption": "Minas Basin and the Grand-Pré dykeland network",
+      "puzzle3dCaption": "Installing a hollowed spruce aboiteau sluice",
+      "narrative": "Around 1680 along the Minas Basin, Acadian families bypassed rocky upland forests to reclaim tidal marshes. Using narrow iron-shod spades, neighbors cut interlocking sods of clay bound by cordgrass roots to raise miles of resilient earthen dykes.",
+      "atmosphere": "At low tide, fresh rainwater pushes open a hinged wooden clapper valve inside a buried log culvert; as the giant Fundy tide surges back, ocean pressure snaps the valve shut automatically.",
+      "quote": {
+        "text": "They bar the sea with thick sod embankments pierced by a wooden sluice whose hinged clapper lets fresh water out while shutting out the rising tide.",
+        "author": "Sieur de Dièreville",
+        "source": "Voyage to Port Royal in Acadia",
+        "year": "1708"
+      },
+      "context": "Within two to three years of rainfall and snowmelt flushing salt from the marine silt, the reclaimed polders yielded abundant wheat, peas, and hay.",
+      "quiz": [
+        {
+          "q": "How does the wooden clapper valve inside an aboiteau work?",
+          "options": [
+            "It opens for outgoing freshwater at low tide and seals against incoming salt water",
+            "It pumps seawater inland",
+            "It grinds grain"
+          ],
+          "answer": 0,
+          "explanation": "Water pressure alone opens and closes the hinged wooden gate twice every tidal cycle."
+        },
+        {
+          "q": "What natural reinforcement held the earthen dyke sods together?",
+          "options": [
+            "Dense marsh cordgrass roots",
+            "Iron chains",
+            "Fired brick"
+          ],
+          "answer": 0,
+          "explanation": "Intertwined Spartina roots bound the marine clay into tough, wave-resistant blocks."
+        },
+        {
+          "q": "How long did rainwater take to wash salt out of newly dyked marshland?",
+          "options": [
+            "Two to three years",
+            "One week",
+            "Forty years"
+          ],
+          "answer": 0,
+          "explanation": "Two to three years of rain and snowmelt desalinated the rich alluvial soil."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Clue 1: Buried wooden culvert with a hinged one-way ________.",
+          "Clue 2: Clay sods reinforced by marsh ____________ roots.",
+          "Clue 3: Natural desalination driven by fresh __________."
+        ],
+        "geoPrompt": "Find the Bay of Fundy between New Brunswick and Nova Scotia. How does its funnel shape amplify the tides?",
+        "prompts": [
+          "Sketch or explain how water pressure opens and shuts the valve without electricity.",
+          "Why did building and maintaining dykes foster close cooperation among Acadian neighbors?",
+          "How do historic dykelands still protect coastal towns today?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Reference Book",
+          "title": "Ronnie-Gilles LeBlanc / Sally Ross — Histoire de l'Acadie et du paysage de Grand-Pré",
+          "note": "Pack Explorateur #07 « Atlantique & Acadie » : Schéma clapet d'aboiteau + Sticker Étoile & Digue de Grand-Pré + Poster Bassin des Mines",
+          "url": "https://whc.unesco.org/en/list/1404/"
+        },
+        {
+          "type": "Acadian Heritage",
+          "title": "Landscape of Grand-Pré (UNESCO)",
+          "note": "Tidal reclamation and Minas Basin history."
+        },
+        {
+          "type": "Scale Model & STEM Kit",
+          "title": "Kit expérience hydraulique & écluses STEM pour enfants (4M / Engino Fluid Dynamics)",
+          "note": "L'Acadie racontée aux jeunes / Atlas de la baie de Fundy",
+          "url": "https://whc.unesco.org/en/list/1404/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "grand-zimbabwe",
+    "subjectCode": "S-83",
+    "code": "N°10",
+    "lat": -20.267,
+    "lon": 30.933,
+    "unesco": "UNESCO 364",
+    "themeKey": "civilizations",
+    "eraKey": "medieval",
+    "baseHearts": 51,
+    "keywords": "grand zimbabwe granit pierre seche sans mortier enclos tour conique afrique australe shona or commerce",
+    "shots": [
+      {
+        "driveId": "1pkjNj-i-wvgTIEYHJ31oZZgdiKAdzCfl",
+        "code": "Grand Enclos · XIVe s.",
+        "labelFr": "Murailles courbes en granit ajusté sans mortier",
+        "labelEn": "Curved dry-stone granite walls of the Great Enclosure"
+      }
+    ],
+    "fr": {
+      "collection": "Cités & Civilisations anciennes",
+      "eraBadge": "XIIe – XVe s.",
+      "title": "Grand Zimbabwe",
+      "location": "Plateau de Masvingo · Zimbabwe",
+      "era": "Apogée du royaume · XIIIe–XVe siècle",
+      "coordsText": "20° 16′ 01″ S, 30° 55′ 59″ E",
+      "sampleQuestion": "Murailles géantes sans mortier ?",
+      "centralQuestion": "Comment les bâtisseurs de Grand Zimbabwe ont-ils élevé d'immenses murailles courbes de onze mètres de haut sans une seule goutte de mortier ?",
+      "plateTitle": "Le Grand Enclos et la Tour Conique en granit",
+      "plateSource": "Archives visuelles PLACE & ERA · Grand Zimbabwe (S-83)",
+      "puzzle2dCaption": "Tracé elliptique du Grand Enclos et couloir étroit",
+      "puzzle3dCaption": "Assises régulières de granit et frise en chevrons",
+      "narrative": "Entre le XIIe et le XVe siècle sur les hauts plateaux d'Afrique australe, une capitale prospère relie les mines d'or de l'intérieur aux ports swahilis de l'océan Indien. Ses maîtres maçons fendent les dômes naturels de granit par le feu et l'eau froide pour empiler près d'un million de blocs calibrés.",
+      "atmosphere": "En longeant l'étroit couloir d'ombre entre deux parois courbes de onze mètres, le regard débouche soudain sur la haute Tour Conique couronnée d'un double motif géométrique en chevrons.",
+      "quote": {
+        "text": "Au milieu du pays s'élève une forteresse bâtie de pierres d'une grandeur merveilleuse, posées les unes sur les autres sans qu'on y voie aucune chaux.",
+        "author": "João de Barros",
+        "source": "Décadas da Ásia (d'après les marchands de Sofala)",
+        "year": "1552"
+      },
+      "context": "Sans angle droit rigide, la courbure continue des murs et leur léger fruit vers l'intérieur absorbent les tassements du sol tout en laissant filtrer les pluies tropicales entre les joints secs.",
+      "quiz": [
+        {
+          "q": "Quel liant maintient ensemble les blocs du Grand Enclos ?",
+          "options": [
+            "Aucun mortier : seul l'ajustement par gravité et le fruit du mur",
+            "Du ciment de chaux",
+            "Du bitume"
+          ],
+          "answer": 0,
+          "explanation": "La maçonnerie en pierre sèche repose sur le calibrage des blocs et l'inclinaison interne des parois."
+        },
+        {
+          "q": "Comment les carriers obtenaient-ils des dalles régulières dans les collines de granit ?",
+          "options": [
+            "Par choc thermique (feu puis eau) suivant l'exfoliation naturelle de la roche",
+            "À la dynamite",
+            "À la scie hydraulique"
+          ],
+          "answer": 0,
+          "explanation": "Le chauffage au feu suivi d'eau détachait des feuillets réguliers sur les dômes granitiques."
+        },
+        {
+          "q": "À quel grand réseau commercial Grand Zimbabwe était-il relié ?",
+          "options": [
+            "Aux ports de la côte swahilie et de l'océan Indien",
+            "À la mer Baltique",
+            "Au détroit de Béring"
+          ],
+          "answer": 0,
+          "explanation": "On y a retrouvé perles de verre, céladon chinois et faïences persanes échangés via Kilwa et Sofala."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Indice 1 : Maçonnerie de granit posée à sec sans __________.",
+          "Indice 2 : Frise décorative supérieure en motif de __________.",
+          "Indice 3 : La grande Tour ________ haute de dix mètres."
+        ],
+        "geoPrompt": "Situe le Zimbabwe en Afrique australe et repère le canal du Mozambique vers l'océan Indien.",
+        "prompts": [
+          "Pourquoi un mur de pierre sèche résiste-t-il mieux aux fortes pluies qu'un mur plein qui retient l'eau ?",
+          "Que révèlent les porcelaines chinoises retrouvées à Grand Zimbabwe sur le commerce médiéval ?",
+          "Pourquoi le pays moderne a-t-il choisi le nom « Zimbabwe » (maisons de pierre en shona) ?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Patrimoine mondial",
+          "title": "Monument national du Grand Zimbabwe (UNESCO)",
+          "note": "Architecture shona en pierre sèche et routes de l'océan Indien.",
+          "url": "https://whc.unesco.org/fr/list/364/"
+        }
+      ]
+    },
+    "en": {
+      "collection": "Ancient Cities",
+      "eraBadge": "12th – 15th C.",
+      "title": "Great Zimbabwe",
+      "location": "Masvingo Plateau · Zimbabwe",
+      "era": "Kingdom Flourishing · 13th–15th Century",
+      "coordsText": "20° 16′ 01″ S, 30° 55′ 59″ E",
+      "sampleQuestion": "Giant walls without mortar?",
+      "centralQuestion": "How did builders at Great Zimbabwe raise sweeping eleven-meter granite walls without a drop of mortar?",
+      "plateTitle": "The Great Enclosure & Conical Tower",
+      "plateSource": "PLACE & ERA Visual Archives · Great Zimbabwe (S-83)",
+      "puzzle2dCaption": "Curved plan of the Great Enclosure and Parallel Passage",
+      "puzzle3dCaption": "Dry-stone granite courses and chevron frieze",
+      "narrative": "Between the 12th and 15th centuries on the southern African plateau, a thriving capital linked inland goldfields with Swahili ports along the Indian Ocean. Master masons split exfoliating granite domes with fire and water to stack nearly a million dressed blocks.",
+      "atmosphere": "Walking down the cool, narrow Parallel Passage between towering curved walls, visitors emerge before the solid Conical Tower crowned with double chevron stonework.",
+      "quote": {
+        "text": "In the midst of the plains stands a fortress built of stones of marvelous size, laid one upon another without any mortar.",
+        "author": "João de Barros",
+        "source": "Décadas da Ásia",
+        "year": "1552"
+      },
+      "context": "Avoiding brittle right-angled corners, battering walls lean gently inward so gravity locks each course while tropical rain drains freely through dry joints.",
+      "quiz": [
+        {
+          "q": "What holds the stone blocks of the Great Enclosure together?",
+          "options": [
+            "Careful dry-stone fitting and inward wall batter without mortar",
+            "Lime cement",
+            "Iron clamps"
+          ],
+          "answer": 0,
+          "explanation": "Gravity, block dressing, and inward slope stabilize the walls without mortar."
+        },
+        {
+          "q": "How did quarry workers split regular granite slabs?",
+          "options": [
+            "Thermal shock using fire and water along natural rock sheets",
+            "Explosives",
+            "Steam saws"
+          ],
+          "answer": 0,
+          "explanation": "Heating granite domes and dousing them split clean slabs ready for dressing."
+        },
+        {
+          "q": "Which maritime trade network connected with Great Zimbabwe?",
+          "options": [
+            "Swahili Coast and Indian Ocean ports",
+            "North Sea ports",
+            "Bering Strait"
+          ],
+          "answer": 0,
+          "explanation": "Chinese celadon, Persian glazed ware, and glass beads attest to Indian Ocean trade."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Clue 1: Granite blocks fitted together without __________.",
+          "Clue 2: Upper ornamental pattern carved in __________.",
+          "Clue 3: The ten-meter solid __________ Tower."
+        ],
+        "geoPrompt": "Locate Zimbabwe in southern Africa and trace the route eastward to the Indian Ocean coast.",
+        "prompts": [
+          "How do dry-stone joints prevent water pressure from toppling tall walls during heavy rains?",
+          "What do Chinese porcelain shards found inland tell us about medieval African trade?",
+          "What does 'Dzimba dza mabwe' (Zimbabwe) mean in Shona?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "World Heritage",
+          "title": "Great Zimbabwe National Monument (UNESCO)",
+          "note": "Dry-stone architecture and Indian Ocean trade.",
+          "url": "https://whc.unesco.org/en/list/364/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "zigong",
+    "subjectCode": "S-84",
+    "code": "N°11",
+    "lat": 29.3375,
+    "lon": 104.7772,
+    "unesco": "Patrimoine Shenhai 1835",
+    "themeKey": "prowess",
+    "eraKey": "renaissance",
+    "baseHearts": 56,
+    "keywords": "zigong sichuan chine sel puits forage bambou gaz naturel saumure shenhai treuil",
+    "shots": [
+      {
+        "driveId": "1zIZzU2YXVtzFnjo21h4n0SlvfjYkxQB5",
+        "code": "Zigong · Puits Shenhai",
+        "labelFr": "Chevalements de bois haubanés et conduites de bambou",
+        "labelEn": "Lashed timber derricks and bamboo pipelines of Zigong"
+      }
+    ],
+    "fr": {
+      "collection": "Grandes prouesses & Ingénierie",
+      "eraBadge": "XVIIIe – XIXe s.",
+      "title": "Puits de sel et bambou de Zigong",
+      "location": "Zigong, Sichuan · Chine",
+      "era": "Premier forage à 1 000 m · 1835",
+      "coordsText": "29° 20′ 15″ N, 104° 46′ 38″ E",
+      "sampleQuestion": "Forer à 1 000 m avec du bambou ?",
+      "centralQuestion": "Comment les foreurs du Sichuan ont-ils percé la roche à mille mètres de profondeur en 1835 avec des câbles et des pipelines de bambou ?",
+      "plateTitle": "Chevalements Tianche et aqueducs de saumure en bambou",
+      "plateSource": "Archives visuelles PLACE & ERA · Zigong (S-84)",
+      "puzzle2dCaption": "Bassin salifère de Zigong au cœur du Sichuan",
+      "puzzle3dCaption": "Derricks de bois et conduites de bambou étanchées",
+      "narrative": "Loin de tout océan dans la cuvette brumeuse du Sichuan, le sel vital gît sous près d'un kilomètre de roche dure. En 1835, le puits Shenhai atteint pour la première fois au monde 1 001 mètres de profondeur grâce au trépan à percussion suspendu à de souples lanières de bambou.",
+      "atmosphere": "Des milliers de tiges de bambou évidées et ligaturées à l'huile de tung courent sur des chevalets au-dessus des collines, acheminant la saumure vers des poêles chauffées par le gaz naturel capté dans le même sous-sol.",
+      "quote": {
+        "text": "Le bambou sert à la fois de câble de battage, de tube de puisage et de conduite sur plusieurs lieues jusqu'aux chaudières ardentes.",
+        "author": "Chroniques techniques des salines du Sichuan",
+        "source": "Archives du puits Shenhai",
+        "year": "Zigong, 1835"
+      },
+      "context": "Plus résistant à la traction dans l'eau salée que le chanvre et insensible à la rouille, le bambou formait un réseau intégré de forage, de pompage par buffles et de transport de gaz et de saumure.",
+      "quiz": [
+        {
+          "q": "Quel record mondial le puits Shenhai de Zigong a-t-il franchi en 1835 ?",
+          "options": [
+            "Premier forage humain dépassant 1 000 mètres de profondeur",
+            "Plus grand barrage en pierre",
+            "Plus long pont suspendu"
+          ],
+          "answer": 0,
+          "explanation": "Le puits Shenhai a atteint 1 001,42 mètres en 1835 par forage à percussion."
+        },
+        {
+          "q": "Quelle énergie chauffait les poêles d'évaporation de la saumure à Zigong ?",
+          "options": [
+            "Le gaz naturel capté dans les puits et conduit par bambou",
+            "Le charbon importé d'Europe",
+            "Des miroirs solaires"
+          ],
+          "answer": 0,
+          "explanation": "Les sauniers captaient le gaz naturel souterrain pour faire bouillir la saumure."
+        },
+        {
+          "q": "Comment étanchait-on les joints des pipelines en bambou ?",
+          "options": [
+            "Avec de l'étoupe de chanvre, de la chaux et de l'huile de tung",
+            "Avec du caoutchouc volcanisé",
+            "Avec du plomb fondu"
+          ],
+          "answer": 0,
+          "explanation": "Le mastic traditionnel d'huile de tung et de chaux rendait les raccords parfaitement étanches."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Indice 1 : Profondeur record de ______ mètres atteinte en 1835.",
+          "Indice 2 : Conduites et câbles fabriqués en tiges de ________.",
+          "Indice 3 : Cuisson du sel grâce au ____ naturel souterrain."
+        ],
+        "geoPrompt": "Repère la province du Sichuan à l'intérieur de la Chine. Pourquoi le sel gemme souterrain y était-il indispensable ?",
+        "prompts": [
+          "Quels avantages le bambou offrait-il face au fer face à l'eau très salée ?",
+          "Comment fonctionne le forage par percussion (laisser tomber un trépan des milliers de fois) ?",
+          "Pourquoi le sel était-il une ressource vitale avant l'invention du réfrigérateur ?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Ouvrage de référence",
+          "title": "Mark Kurlansky — Salt: A World History (Histoire mondiale du sel, best-seller)",
+          "note": "Pack Explorateur #09 « Trésors Souterrains » : Coupe de 1 000 m à l'échelle + Sticker Derrick Tianche + Expérience cristallisation de sel",
+          "url": "https://cseg.ca/ancient-chinese-drilling/"
+        },
+        {
+          "type": "Histoire des techniques",
+          "title": "Les puits profonds de Zigong (1835)",
+          "note": "Forage par percussion et réseaux en bambou."
+        },
+        {
+          "type": "Maquette & Expérience",
+          "title": "Kit mécanique treuil, poulies et levage en bois (ROKR / Pathfinders STEM Wooden Crane)",
+          "note": "Joseph Needham (abrégé illustré) — Le Génie scientifique de la Chine",
+          "url": "https://cseg.ca/ancient-chinese-drilling/"
+        }
+      ]
+    },
+    "en": {
+      "collection": "Engineering Feats",
+      "eraBadge": "18th – 19th C.",
+      "title": "Salt Wells & Bamboo Pipelines of Zigong",
+      "location": "Zigong, Sichuan · China",
+      "era": "First 1,000 m Borehole · 1835",
+      "coordsText": "29° 20′ 15″ N, 104° 46′ 38″ E",
+      "sampleQuestion": "Drilling 1,000 m with bamboo?",
+      "centralQuestion": "How did drillers in inland Sichuan pierce solid rock to a depth of one thousand meters in 1835 using bamboo cables and pipelines?",
+      "plateTitle": "Tianche Timber Derricks & Bamboo Brine Conduits",
+      "plateSource": "PLACE & ERA Visual Archives · Zigong (S-84)",
+      "puzzle2dCaption": "Sichuan Basin and the Zigong brine fields",
+      "puzzle3dCaption": "Lashed timber derricks and tung-sealed bamboo pipes",
+      "narrative": "Landlocked far from the sea in misty Sichuan, vital salt lay trapped nearly a kilometer underground. In 1835, the Shenhai Well became the first borehole on Earth to pass 1,000 meters using percussion iron bits suspended from flexible bamboo strips.",
+      "atmosphere": "Miles of hollowed bamboo trunks sealed with tung oil and lime snake across wooden trestles, carrying brine to evaporating pans heated by natural gas tapped from the same rock strata.",
+      "quote": {
+        "text": "Bamboo serves alike as percussion cable, bailer tube, and pipeline spanning hills to the roaring salt pans.",
+        "author": "Sichuan Saltworks Chronicles",
+        "source": "Shenhai Well Archives",
+        "year": "Zigong, 1835"
+      },
+      "context": "Immune to rust in corrosive brine and lighter than iron, split and whole bamboo created a complete drilling, buffalo-hoisting, and gas-and-brine pipeline network.",
+      "quiz": [
+        {
+          "q": "What world milestone did Zigong's Shenhai Well achieve in 1835?",
+          "options": [
+            "First borehole drilled deeper than 1,000 meters",
+            "Longest stone aqueduct",
+            "Deepest open quarry"
+          ],
+          "answer": 0,
+          "explanation": "Shenhai Well reached 1,001.42 meters in 1835—still producing brine centuries later."
+        },
+        {
+          "q": "What fuel boiled the giant iron salt pans at Zigong?",
+          "options": [
+            "Subterranean natural gas piped through bamboo",
+            "Peat moss",
+            "Whale oil"
+          ],
+          "answer": 0,
+          "explanation": "Workers piped natural gas from underground pockets directly beneath the evaporation pans."
+        },
+        {
+          "q": "How were bamboo pipeline joints sealed against leaks?",
+          "options": [
+            "Hemp fiber, lime putty, and waterproof tung oil",
+            "Rubber gaskets",
+            "Lead solder"
+          ],
+          "answer": 0,
+          "explanation": "Tung-oil lime putty cured into a rock-hard, brine-proof seal."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Clue 1: World-record depth of ______ meters reached in 1835.",
+          "Clue 2: Cables and pipelines crafted from ________ stems.",
+          "Clue 3: Brine pans heated by underground natural ____."
+        ],
+        "geoPrompt": "Locate landlocked Sichuan Province in China. Why couldn't residents rely on coastal sea salt?",
+        "prompts": [
+          "Why did bamboo outperform iron pipes when carrying corrosive salt brine?",
+          "How can patient rhythmic percussion crush solid rock hundreds of meters below?",
+          "Why was salt essential to every household before refrigeration?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Reference Book",
+          "title": "Mark Kurlansky — Salt: A World History (Histoire mondiale du sel, best-seller)",
+          "note": "Pack Explorateur #09 « Trésors Souterrains » : Coupe de 1 000 m à l'échelle + Sticker Derrick Tianche + Expérience cristallisation de sel",
+          "url": "https://cseg.ca/ancient-chinese-drilling/"
+        },
+        {
+          "type": "History of Technology",
+          "title": "Deep Percussion Drilling at Zigong",
+          "note": "1,000-meter salt wells and bamboo networks."
+        },
+        {
+          "type": "Scale Model & STEM Kit",
+          "title": "Kit mécanique treuil, poulies et levage en bois (ROKR / Pathfinders STEM Wooden Crane)",
+          "note": "Joseph Needham (abrégé illustré) — Le Génie scientifique de la Chine",
+          "url": "https://cseg.ca/ancient-chinese-drilling/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "al-jazari",
+    "subjectCode": "S-85",
+    "code": "N°12",
+    "lat": 37.9109,
+    "lon": 40.2273,
+    "unesco": "Manuscrit d'Amid · 1206",
+    "themeKey": "prowess",
+    "eraKey": "medieval",
+    "baseHearts": 62,
+    "keywords": "al jazari horloge elephant automate eau flotteur 1206 diyarbakir mecanique engrenage dragon scribe",
+    "shots": [
+      {
+        "driveId": "1VAAJrpKlhUZ7aRENlom7kus677ZmpxpQ",
+        "code": "Amid · 1206",
+        "labelFr": "L'Horloge à éléphant décrite par Al-Jazari en 1206",
+        "labelEn": "Al-Jazari's Elephant Water Clock (1206)"
+      }
+    ],
+    "fr": {
+      "collection": "Grandes prouesses & Ingénierie",
+      "eraBadge": "Moyen Âge · 1206",
+      "title": "L’horloge à éléphant d’Al-Jazari",
+      "location": "Diyarbakır (ancienne Amid) · Anatolie",
+      "era": "Traité des procédés mécaniques · 1206",
+      "coordsText": "37° 54′ 39″ N, 40° 13′ 38″ E",
+      "sampleQuestion": "Un automate hydraulique en 1206 ?",
+      "centralQuestion": "Comment un bol percé caché dans le ventre d'un éléphant de laiton mesurait-il chaque demi-heure avec une précision théâtrale en 1206 ?",
+      "plateTitle": "L'Automate aux quatre civilisations · Amid, 1206",
+      "plateSource": "Archives visuelles PLACE & ERA · Al-Jazari (S-85)",
+      "puzzle2dCaption": "Haute-Mésopotamie et cité fortifiée d'Amid",
+      "puzzle3dCaption": "Mécanisme du bol flotteur, dragons et scribe",
+      "narrative": "En 1206 au palais artukide d'Amid, l'ingénieur Ismail al-Jazari achève son grand traité illustré de cinquante machines. Son chef-d'œuvre réunit l'éléphant indien, les dragons chinois, le phénix égyptien et le tapis persan autour d'un secret caché : un bol de cuivre percé qui met exactement trente minutes à couler.",
+      "atmosphere": "Tandis que le bol s'enfonce lentement dans le réservoir dissimulé, le scribe tourne sur lui-même pour pointer les minutes ; à la trentième minute, une bille de bronze tombe dans la gueule du dragon qui bascule et remet le bol à flot dans un coup de cymbale.",
+      "quote": {
+        "text": "Je n'ai décrit aucun appareil sans l'avoir d'abord construit de mes mains et éprouvé par l'expérience.",
+        "author": "Ismail al-Jazari",
+        "source": "Livre de la connaissance des procédés mécaniques",
+        "year": "Amid, 1206"
+      },
+      "context": "Ce cycle à rétroaction mécanique (le dragon qui bascule sous le poids de la bille relève lui-même le flotteur vide) préfigure de plusieurs siècles l'automatique et la robotique programmée.",
+      "quiz": [
+        {
+          "q": "Quel organe caché mesure exactement les trente minutes dans l'horloge ?",
+          "options": [
+            "Un bol de cuivre percé d'un orifice calibré (tarjahar) qui coule lentement",
+            "Un ressort d'acier",
+            "Un sablier de verre"
+          ],
+          "answer": 0,
+          "explanation": "Le bol tarjahar met exactement 30 minutes à se remplir et couler au fond du réservoir caché."
+        },
+        {
+          "q": "Comment le bol vide remonte-t-il à la surface toutes les demi-heures ?",
+          "options": [
+            "La bille de bronze fait basculer le dragon dont la chaîne relève le bol",
+            "Un serviteur l'ouvre à la main",
+            "L'eau bout"
+          ],
+          "answer": 0,
+          "explanation": "Le poids de la bille entraîne le dragon vers le bas, tirant la chaîne qui vide et relève le flotteur."
+        },
+        {
+          "q": "Pourquoi Al-Jazari a-t-il réuni éléphant, dragons et phénix sur une même machine ?",
+          "options": [
+            "Pour rendre hommage aux savoirs de l'Inde, de la Chine, de l'Égypte et du monde islamique",
+            "Par pur hasard",
+            "Pour effrayer les chevaux"
+          ],
+          "answer": 0,
+          "explanation": "Chaque élément symbolise les grandes civilisations qui ont contribué à la mesure du temps."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Indice 1 : Le bol percé caché dans le ventre de l'__________.",
+          "Indice 2 : Durée exacte d'un cycle de remplissage : ____ minutes.",
+          "Indice 3 : Le ________ articulé qui bascule et relève le flotteur."
+        ],
+        "geoPrompt": "Situe Diyarbakır sur le cours supérieur du Tigre en Anatolie, au carrefour des routes entre Méditerranée, Perse et Asie.",
+        "prompts": [
+          "Fais l'expérience dans un lavabo : perce un minuscule trou dans un gobelet flottant et chronomètre sa descente !",
+          "En quoi le dragon qui relève le bol constitue-t-il une boucle automatique ?",
+          "Pourquoi Al-Jazari tenait-il à dessiner chaque pièce pour qu'un artisan puisse la reconstruire ?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Ouvrage de référence",
+          "title": "Donald R. Hill (trad.) — The Book of Knowledge of Ingenious Mechanical Devices / Jo Marchant — Decoding the Heavens (Anticythère)",
+          "note": "Pack Explorateur #08 « Machines du Temps » : Schéma flotteur 30 min à expérimenter dans un bol + Sticker Astrolabe & Automate",
+          "url": "https://ugearsmodels.com/products/aero-clock"
+        },
+        {
+          "type": "Automates médiévaux",
+          "title": "Le Traité mécanique d'Al-Jazari (1206)",
+          "note": "Horloges hydrauliques, cames et automates."
+        },
+        {
+          "type": "Maquette & Expérience",
+          "title": "Ugears — Aero Clock (horloge murale mécanique en bois à pendule) & ROKR Pendulum Clock",
+          "note": "David Macaulay — The Way Things Work Now (Comment ça marche, best-seller illustré)",
+          "url": "https://ugearsmodels.com/products/aero-clock"
+        }
+      ]
+    },
+    "en": {
+      "collection": "Engineering Feats",
+      "eraBadge": "Middle Ages · 1206",
+      "title": "Al-Jazari's Elephant Clock",
+      "location": "Diyarbakır (Ancient Amid) · Anatolia",
+      "era": "Book of Ingenious Mechanical Devices · 1206",
+      "coordsText": "37° 54′ 39″ N, 40° 13′ 38″ E",
+      "sampleQuestion": "A self-resetting robot in 1206?",
+      "centralQuestion": "How did a perforated copper bowl hidden inside a brass elephant measure every half hour and reset itself automatically in 1206?",
+      "plateTitle": "Water Clock of Four Civilizations · Amid, 1206",
+      "plateSource": "PLACE & ERA Visual Archives · Al-Jazari (S-85)",
+      "puzzle2dCaption": "Upper Tigris valley and walled city of Amid",
+      "puzzle3dCaption": "Sinking float bowl, tipping dragon, and scribe",
+      "narrative": "In 1206 at the Artuqid court of Amid, engineer Ismail al-Jazari completed his illustrated compendium of fifty mechanical devices. His Elephant Clock united an Indian elephant, Chinese dragons, an Egyptian phoenix, and Persian carpets around a hidden copper bowl calibrated to sink in exactly thirty minutes.",
+      "atmosphere": "As the submerged bowl slowly fills, a wooden scribe rotates across an arc of minutes; at the half-hour mark, a bronze ball drops into a dragon's jaws, tipping it downward to hoist and empty the bowl with a chime of cymbals.",
+      "quote": {
+        "text": "I have described no device without first constructing it with my own hands and testing its motion by experiment.",
+        "author": "Ismail al-Jazari",
+        "source": "The Book of Knowledge of Ingenious Mechanical Devices",
+        "year": "Amid, 1206"
+      },
+      "context": "Its closed mechanical feedback loop—where the falling ball powers the dragon that resets the sunken float—stands as a milestone in medieval automation.",
+      "quiz": [
+        {
+          "q": "What hidden mechanism times each 30-minute interval inside the elephant?",
+          "options": [
+            "A perforated copper bowl (tarjahar) sinking slowly in water",
+            "A coiled steel mainspring",
+            "A pendulum rod"
+          ],
+          "answer": 0,
+          "explanation": "Water enters a calibrated pinhole so the bowl submerges in precisely thirty minutes."
+        },
+        {
+          "q": "How does the sunken bowl reset itself for the next half hour?",
+          "options": [
+            "A falling bronze ball tips the dragon, whose chain hoists and empties the bowl",
+            "Steam pressure lifts it",
+            "An attendant winds a crank"
+          ],
+          "answer": 0,
+          "explanation": "Gravity acting on the bronze ball swings the dragon arm down, pulling the float back up."
+        },
+        {
+          "q": "Why did Al-Jazari combine an elephant, phoenix, and dragons?",
+          "options": [
+            "To celebrate shared timekeeping traditions of India, Egypt, China, and the Islamic world",
+            "To disguise a weapon",
+            "To tell weather forecasts"
+          ],
+          "answer": 0,
+          "explanation": "He deliberately honored the global cultures whose sciences converged along Silk Road routes."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Clue 1: Perforated copper bowl hidden inside the __________.",
+          "Clue 2: Exact sinking cycle of ____ minutes per chime.",
+          "Clue 3: Swinging ________ arm that hoists the bowl back up."
+        ],
+        "geoPrompt": "Locate Diyarbakır along the upper Tigris River at the crossroads of Anatolia, Mesopotamia, and Silk Road trade.",
+        "prompts": [
+          "Try floating a cup with a tiny pinhole in a bowl of water and time how evenly it sinks!",
+          "Why do engineers call the dragon-and-float reset a feedback loop?",
+          "Why were Al-Jazari's step-by-step assembly drawings revolutionary in 1206?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Reference Book",
+          "title": "Donald R. Hill (trad.) — The Book of Knowledge of Ingenious Mechanical Devices / Jo Marchant — Decoding the Heavens (Anticythère)",
+          "note": "Pack Explorateur #08 « Machines du Temps » : Schéma flotteur 30 min à expérimenter dans un bol + Sticker Astrolabe & Automate",
+          "url": "https://ugearsmodels.com/products/aero-clock"
+        },
+        {
+          "type": "Medieval Automata",
+          "title": "Al-Jazari's 1206 Compendium",
+          "note": "Water clocks, camshafts, and feedback mechanics."
+        },
+        {
+          "type": "Scale Model & STEM Kit",
+          "title": "Ugears — Aero Clock (horloge murale mécanique en bois à pendule) & ROKR Pendulum Clock",
+          "note": "David Macaulay — The Way Things Work Now (Comment ça marche, best-seller illustré)",
+          "url": "https://ugearsmodels.com/products/aero-clock"
+        }
+      ]
+    }
+  },
+  {
+    "id": "louisbourg",
+    "subjectCode": "S-86",
+    "code": "N°13",
+    "lat": 45.8925,
+    "lon": -59.985,
+    "unesco": "Lieu historique national",
+    "themeKey": "daily",
+    "eraKey": "renaissance",
+    "baseHearts": 61,
+    "keywords": "louisbourg hiver cap breton ile royale nouvelle france 1740 four pain cheminee neige garnison port",
+    "shots": [
+      {
+        "driveId": "1mf_sU5ilRPCCGgXNbnTlDWhRgM7Up1Dj",
+        "code": "Louisbourg · v. 1740",
+        "labelFr": "Quais givrés et cheminées fumantes de l'Île Royale",
+        "labelEn": "Ice-rimmed quays and smoking hearths of Île Royale"
+      }
+    ],
+    "fr": {
+      "collection": "Vie quotidienne & Métiers",
+      "eraBadge": "XVIIIe s. · v. 1740",
+      "title": "La forteresse de Louisbourg en hiver",
+      "location": "Île Royale (Cap-Breton) · Nouvelle-Écosse",
+      "era": "Port fortifié de l'Atlantique · v. 1740",
+      "coordsText": "45° 53′ 33″ N, 59° 59′ 06″ O",
+      "sampleQuestion": "Hiverner dans une forteresse glacée ?",
+      "centralQuestion": "Comment deux mille habitants, pêcheurs et soldats survivaient-ils six mois d'hiver atlantique derrière les remparts verglacés de Louisbourg ?",
+      "plateTitle": "Corvées de bois, fours du Roi et brouillard givrant",
+      "plateSource": "Archives visuelles PLACE & ERA · Louisbourg (S-86)",
+      "puzzle2dCaption": "Rade abritée de Louisbourg à la pointe du Cap-Breton",
+      "puzzle3dCaption": "Maisons de pierre et de charpente sous la poudrerie",
+      "narrative": "Lorsque les derniers navires marchands regagnent La Rochelle ou les Antilles à l'automne 1740, Louisbourg se referme face aux tempêtes de l'Atlantique Nord. Quatrième port le plus actif d'Amérique l'été, la ville fortifiée dépend désormais de ses greniers à farine, de ses salaisons et d'une immense corvée quotidienne de bois de chauffage.",
+      "atmosphere": "Dans les rues balayées de grésil, l'odeur chaude des miches de six livres sortant de la boulangerie du Roi se mêle à la fumée résineuse des cheminées pendant que les traîneaux glissent vers le quai Frédéric.",
+      "quote": {
+        "text": "L'hiver y est long et chargé de brumes glacées ; une seule garnison consomme des milliers de cordes de bois pour tenir l'humidité hors des casernes.",
+        "author": "Correspondance administrative de l'Île Royale",
+        "source": "Archives coloniales de Louisbourg",
+        "year": "vers 1740"
+      },
+      "context": "Tout reposait sur l'anticipation maritime : farine de France, pois du Canada, mélasse des Antilles et morue séchée sur place permettaient de tenir jusqu'au dégel du printemps.",
+      "quiz": [
+        {
+          "q": "Quel défi quotidien mobilisait le plus d'efforts à Louisbourg en plein hiver ?",
+          "options": [
+            "L'approvisionnement en milliers de cordes de bois de chauffage",
+            "La récolte des oranges",
+            "L'arrosage des jardins"
+          ],
+          "answer": 0,
+          "explanation": "Chauffer les casernes de pierre humides et les fours exigeait d'immenses corvées de bois en forêt."
+        },
+        {
+          "q": "Pourquoi le port de Louisbourg avait-il été établi à cet endroit précis du Cap-Breton ?",
+          "options": [
+            "Sa rade profonde restait généralement libre de banquise côtière",
+            "On y trouvait des mines d'or",
+            "Le climat y était tropical"
+          ],
+          "answer": 0,
+          "explanation": "Contrairement au fleuve Saint-Laurent pris dans les glaces, le havre de Louisbourg restait accessible sur l'Atlantique."
+        },
+        {
+          "q": "D'où venaient les vivres stockés dans les magasins du Roi avant l'hiver ?",
+          "options": [
+            "D'un commerce triangulaire reliant France, Nouvelle-France, Acadie et Antilles",
+            "Uniquement des jardins de la ville",
+            "Par train"
+          ],
+          "answer": 0,
+          "explanation": "Louisbourg échangeait sa morue séchée contre farine, pois, sel et denrées coloniales."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Indice 1 : Les milliers de cordes de ________ nécessaires aux cheminées.",
+          "Indice 2 : La ______________ du Roi qui cuisait les rations de pain.",
+          "Indice 3 : La ________ séchée, richesse principale du port."
+        ],
+        "geoPrompt": "Repère l'île du Cap-Breton à l'entrée du golfe du Saint-Laurent. Pourquoi sa position gardait-elle l'accès au Canada ?",
+        "prompts": [
+          "Compare la vie à Louisbourg en juillet (150 navires au port) et en janvier sous le verglas.",
+          "Comment conservait-on le poisson, la viande et les légumes pendant six mois sans électricité ?",
+          "Pourquoi les maisons à charpente de bois piqueté gardaient-elles parfois mieux la chaleur que la pierre épaisse ?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Histoire vivante",
+          "title": "Forteresse de Louisbourg · Parcs Canada",
+          "note": "Plus grande reconstruction du XVIIIe siècle en Amérique du Nord.",
+          "url": "https://parcs.canada.ca/lhn-nhs/ns/louisbourg"
+        }
+      ]
+    },
+    "en": {
+      "collection": "Daily Life & Crafts",
+      "eraBadge": "18th C. · c. 1740",
+      "title": "Fortress of Louisbourg in Winter",
+      "location": "Île Royale (Cape Breton) · Nova Scotia",
+      "era": "Atlantic Walled Port · c. 1740",
+      "coordsText": "45° 53′ 33″ N, 59° 59′ 06″ W",
+      "sampleQuestion": "Wintering in an Atlantic fortress?",
+      "centralQuestion": "How did two thousand townspeople, fishers, and soldiers endure six months of freezing Atlantic gales inside walled Louisbourg?",
+      "plateTitle": "Firewood Sleds, the King's Bakery & Ice-Rimmed Quays",
+      "plateSource": "PLACE & ERA Visual Archives · Louisbourg (S-86)",
+      "puzzle2dCaption": "Ice-free harbor of Louisbourg on Cape Breton Island",
+      "puzzle3dCaption": "Timber-and-stone streetscape beneath winter sleet",
+      "narrative": "When the last merchant fleets sailed for France and the Caribbean each autumn around 1740, Louisbourg braced against North Atlantic blizzards. One of Colonial America's busiest summer ports suddenly relied on vaulted flour stores, salted cod, and relentless firewood hauling.",
+      "atmosphere": "Along sleet-swept lanes, the warm scent of six-pound loaves from the King's Bakery mingled with spruce smoke pouring from stone chimneys along Quay Frédéric.",
+      "quote": {
+        "text": "Winter lingers long with freezing sea fogs; keeping dampness from the stone barracks consumes thousands of cords of wood.",
+        "author": "Île Royale Colonial Dispatches",
+        "source": "Louisbourg Garrison Archives",
+        "year": "c. 1740"
+      },
+      "context": "Survival hinged on maritime logistics: French flour, Canadian peas, Acadian livestock, and West Indian molasses traded against dried Atlantic cod.",
+      "quiz": [
+        {
+          "q": "What winter task demanded constant labor for Louisbourg's households and garrison?",
+          "options": [
+            "Cutting and hauling thousands of cords of firewood",
+            "Picking citrus fruit",
+            "Irrigating rice paddies"
+          ],
+          "answer": 0,
+          "explanation": "Damp stone quarters and bread ovens required vast quantities of timber throughout winter."
+        },
+        {
+          "q": "Why did planners build Louisbourg on the tip of Cape Breton Island?",
+          "options": [
+            "Its deep harbor stayed mostly ice-free year-round unlike the St. Lawrence",
+            "It had tropical weather",
+            "It sat atop silver mines"
+          ],
+          "answer": 0,
+          "explanation": "Louisbourg guarded the Gulf of St. Lawrence from a sheltered, ice-free Atlantic harbor."
+        },
+        {
+          "q": "What export paid for the flour and supplies stored in Louisbourg's warehouses?",
+          "options": [
+            "Dried salted Atlantic cod",
+            "Silk textiles",
+            "Porcelain"
+          ],
+          "answer": 0,
+          "explanation": "Dried cod was the economic engine of Île Royale's Atlantic trade."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Clue 1: Thousands of cords of __________ burned in hearths.",
+          "Clue 2: Six-pound loaves baked daily at the King's __________.",
+          "Clue 3: Salted Atlantic ____ traded across the ocean."
+        ],
+        "geoPrompt": "Locate Cape Breton Island at the entrance to the Gulf of St. Lawrence.",
+        "prompts": [
+          "Contrast daily life on Louisbourg's quays in busy July versus snowbound January.",
+          "How did families preserve food for six winter months before refrigeration?",
+          "Why was damp ocean cold inside thick stone walls harder to heat than dry inland snow?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Living History",
+          "title": "Fortress of Louisbourg · Parks Canada",
+          "note": "18th-century fortified port in Nova Scotia.",
+          "url": "https://parks.canada.ca/lhn-nhs/ns/louisbourg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "phare-tevennec",
+    "subjectCode": "S-06",
+    "code": "N°14",
+    "lat": 48.0717,
+    "lon": -4.7981,
+    "unesco": "Monument maritime · 1875",
+    "themeKey": "forgotten",
+    "eraKey": "renaissance",
+    "baseHearts": 49,
+    "keywords": "tevennec phare bretagne raz de sein ile rocher gardien tempete automatisation 1910",
+    "shots": [],
+    "fr": {
+      "collection": "Lieux oubliés & Villages abandonnés",
+      "eraBadge": "XIXe s. · 1875",
+      "title": "Le phare de Tévennec",
+      "location": "Raz de Sein, Finistère · Bretagne",
+      "era": "Maison-phare isolée · 1875–1910",
+      "coordsText": "48° 04′ 18″ N, 4° 47′ 53″ O",
+      "sampleQuestion": "Habiter un rocher battu par l'océan ?",
+      "centralQuestion": "Comment bâtir et habiter une maison-phare accrochée à un îlot nu balayé par les courants les plus violents de Bretagne ?",
+      "plateTitle": "La sentinelle solitaire du raz de Sein",
+      "plateSource": "Archives PLACE & ERA · Tévennec (S-06)",
+      "puzzle2dCaption": "Courants du raz de Sein et pointe du Raz",
+      "puzzle3dCaption": "Tour carrée et pignon face à la houle atlantique",
+      "narrative": "Allumé en mars 1875 au nord du redoutable raz de Sein, le phare de Tévennec se dresse sur un écueil sans arbre ni terre où les lames déferlent parfois par-dessus le toit. Vingt-trois gardiens s'y succèdent en trente-cinq ans avant qu'il ne devienne dès 1910 l'un des premiers feux automatisés en mer.",
+      "atmosphere": "Quand la tempête résonne dans les failles sous-marines du rocher, l'écume blanche enveloppe les murs de granit scellés au fer tandis que la relève par canot devient impossible pendant des semaines.",
+      "quote": {
+        "text": "Sur ce rocher étroit où la mer brise de toutes parts, le ravitaillement ne s'arrache qu'à quelques minutes d'accalmie.",
+        "author": "Service des Phares et Balises",
+        "source": "Notices des feux des côtes de France",
+        "year": "Finistère, v. 1880"
+      },
+      "context": "Face à l'isolement extrême, les ingénieurs y installèrent dès 1910 un feu permanent au gaz sans gardien, transformant la maison habitée en silhouette inhabitée.",
+      "quiz": [
+        {
+          "q": "Dans quel passage maritime redouté se dresse le rocher de Tévennec ?",
+          "options": [
+            "Le raz de Sein, en Bretagne",
+            "Le détroit de Messine",
+            "La Manche orientale"
+          ],
+          "answer": 0,
+          "explanation": "Tévennec balise l'entrée nord du raz de Sein face à la pointe du Raz."
+        },
+        {
+          "q": "Pourquoi aucun gardien n'y habite plus depuis 1910 ?",
+          "options": [
+            "Le feu a été automatisé très tôt à cause des difficultés extrêmes de relève",
+            "L'îlot a coulé",
+            "Les navires n'y passaient plus"
+          ],
+          "answer": 0,
+          "explanation": "Dès 1910, un brûleur automatique permit d'éviter d'exposer des gardiens sur l'écueil."
+        },
+        {
+          "q": "D'où provenaient les sons sourds qui ont nourri les légendes autour du rocher ?",
+          "options": [
+            "De l'air et des vagues engouffrés dans une grotte sous-marine traversant l'îlot",
+            "D'un volcan",
+            "D'une cloche engloutie"
+          ],
+          "answer": 0,
+          "explanation": "Une faille sous-marine comprime l'air sous les coups de houle et fait gronder le rocher."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Indice 1 : Allumage du feu en ______ au nord du raz de Sein.",
+          "Indice 2 : Faille sous-marine comprimant l'____ sous la houle.",
+          "Indice 3 : Automatisation précoce du phare dès ______."
+        ],
+        "geoPrompt": "Situe la pointe du Raz et l'île de Sein à l'extrémité ouest de la Bretagne.",
+        "prompts": [
+          "Comment débarquait-on pierres de taille, eau douce et charbon sur un rocher sans port ?",
+          "Pourquoi l'isolement psychologique était-il aussi rude que le froid pour les gardiens de mer ?",
+          "Quel rôle jouent encore les phares à l'époque du GPS ?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Patrimoine maritime",
+          "title": "Les phares d'enfer de la mer d'Iroise",
+          "note": "Architecture en mer ouverte et vie des gardiens."
+        }
+      ]
+    },
+    "en": {
+      "collection": "Forgotten Places",
+      "eraBadge": "19th C. · 1875",
+      "title": "Tévennec Lighthouse",
+      "location": "Raz de Sein, Brittany · France",
+      "era": "Offshore Keeper's Rock · 1875–1910",
+      "coordsText": "48° 04′ 18″ N, 4° 47′ 53″ W",
+      "sampleQuestion": "Living on a wave-swept rock?",
+      "centralQuestion": "How did engineers build—and keepers endure—a lighthouse clinging to a barren reef in Brittany's fiercest tidal race?",
+      "plateTitle": "Solitary Sentinel of the Raz de Sein",
+      "plateSource": "PLACE & ERA Archives · Tévennec (S-06)",
+      "puzzle2dCaption": "Tidal currents of the Raz de Sein off western Brittany",
+      "puzzle3dCaption": "Granite keeper's house and square beacon tower",
+      "narrative": "First lit in March 1875 north of the treacherous Raz de Sein, Tévennec stands atop a treeless crag where Atlantic breakers leap clear over the roof. Twenty-three keepers rotated through its solitary watch before engineers automated the beacon in 1910.",
+      "atmosphere": "When winter swells boom through sea caves beneath the reef, salt spray sheets across iron-pinned granite walls and relief boats wait weeks for a calm tide.",
+      "quote": {
+        "text": "Upon this narrow crag where seas break from every quarter, landing supplies must be seized in brief minutes of slack water.",
+        "author": "French Lighthouse Service",
+        "source": "Coastal Beacon Records",
+        "year": "Finistère, c. 1880"
+      },
+      "context": "Because boat reliefs proved so perilous, engineers fitted an unmanned gas burner in 1910, leaving the stone house empty above the surf.",
+      "quiz": [
+        {
+          "q": "Which dangerous strait does Tévennec guard?",
+          "options": [
+            "The Raz de Sein off Brittany",
+            "The Strait of Dover",
+            "Gibraltar"
+          ],
+          "answer": 0,
+          "explanation": "Tévennec marks the northern approach to the Raz de Sein."
+        },
+        {
+          "q": "Why did keepers stop living on Tévennec in 1910?",
+          "options": [
+            "Engineers installed an early automated gas light due to perilous reliefs",
+            "Ships stopped using lighthouses",
+            "The tower collapsed"
+          ],
+          "answer": 0,
+          "explanation": "Early automation spared keepers from dangerous winter landings."
+        },
+        {
+          "q": "What natural feature caused eerie groaning sounds beneath the house?",
+          "options": [
+            "Waves compressing air inside an underwater cavern",
+            "Volcanic vents",
+            "Whales"
+          ],
+          "answer": 0,
+          "explanation": "Ocean swells rushing into a sea cave beneath the rock produced booming echoes."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Clue 1: Beacon lit in ______ above the Raz de Sein.",
+          "Clue 2: Sea cavern compressing ____ beneath breaking swells.",
+          "Clue 3: Automated without resident keepers in ______."
+        ],
+        "geoPrompt": "Locate western Brittany jutting into the Atlantic Ocean.",
+        "prompts": [
+          "How did masons anchor first courses of stone onto wave-washed rock between tides?",
+          "What supplies had to last months when storms prevented boat landings?",
+          "Why do mariners still maintain visual beacons alongside satellite navigation?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Maritime Heritage",
+          "title": "Offshore Lighthouses of the Iroise Sea",
+          "note": "Wave-swept granite towers of Brittany."
+        }
+      ]
+    }
+  },
+  {
+    "id": "oracle-delphes",
+    "subjectCode": "S-51",
+    "code": "N°15",
+    "lat": 38.4824,
+    "lon": 22.501,
+    "unesco": "UNESCO 393",
+    "themeKey": "myths",
+    "eraKey": "neolithic",
+    "baseHearts": 55,
+    "keywords": "delphes oracle apollon pythie grece antique mont parnasse voie sacree omphalos sanctuaire",
+    "shots": [],
+    "fr": {
+      "collection": "Mythologies, Légendes & Sanctuaires",
+      "eraBadge": "Antiquité · VIe–IVe s. av. n. è.",
+      "title": "Sanctuaire et Oracle de Delphes",
+      "location": "Mont Parnasse, Phocide · Grèce",
+      "era": "Grèce classique · VIe–IVe s. av. J.-C.",
+      "coordsText": "38° 28′ 57″ N, 22° 30′ 04″ E",
+      "sampleQuestion": "Pourquoi tout un monde consultait Delphes ?",
+      "centralQuestion": "Comment un sanctuaire accroché aux falaises abruptes du mont Parnasse est-il devenu l'arbitre spirituel et diplomatique du monde grec ?",
+      "plateTitle": "La Voie Sacrée et les terrasses d'Apollon",
+      "plateSource": "Archives PLACE & ERA · Delphes (S-51)",
+      "puzzle2dCaption": "Golfe de Corinthe et cirque rocheux des Phédriades",
+      "puzzle3dCaption": "Terrasses polygonales, Trésors et temple d'Apollon",
+      "narrative": "Suspendu à six cents mètres au-dessus d'une vallée d'oliviers descendant vers le golfe de Corinthe, Delphes était pour les Grecs l'Omphalos — le nombril du monde. Cités rivales, colons en partance et souverains étrangers gravissaient la Voie Sacrée en lacets avant d'interroger la Pythie.",
+      "atmosphere": "Sous les hautes falaises dorées des Phédriades où résonne l'eau glacée de la fontaine Castalie, chaque cité exposait ses offrandes de bronze et ses petits temples-trésors le long de la montée.",
+      "quote": {
+        "text": "Connais-toi toi-même — et rien de trop : telles étaient les maximes gravées à l'entrée du temple d'Apollon.",
+        "author": "Pausanias",
+        "source": "Description de la Grèce (Livre X, Phocide)",
+        "year": "IIe siècle"
+      },
+      "context": "Maintenu par d'admirables murs de soutènement à joints polygonaux parasismiques, le sanctuaire servait aussi de carrefour d'information où se croisaient navigateurs et ambassadeurs de toute la Méditerranée.",
+      "quiz": [
+        {
+          "q": "Comment les Grecs appelaient-ils la pierre marquant à Delphes le « centre du monde » ?",
+          "options": [
+            "L'Omphalos",
+            "L'Obélisque",
+            "L'Acropole"
+          ],
+          "answer": 0,
+          "explanation": "L'Omphalos (« nombril ») marquait symboliquement le centre de la Terre dans le sanctuaire."
+        },
+        {
+          "q": "Pourquoi les murs de soutènement de Delphes utilisent-ils des pierres polygonales emboîtées ?",
+          "options": [
+            "Pour mieux résister aux séismes fréquents du mont Parnasse",
+            "Par manque de ciseaux",
+            "Pour imiter des écailles"
+          ],
+          "answer": 0,
+          "explanation": "Les joints courbes et polygonaux dissipent les secousses sismiques sans se fissurer en ligne droite."
+        },
+        {
+          "q": "Quel rôle concret Delphes jouait-il avant la fondation d'une nouvelle colonie grecque ?",
+          "options": [
+            "Carrefour d'arbitrage et de renseignements géographiques entre marins et cités",
+            "Chantier naval",
+            "Grenier à blé"
+          ],
+          "answer": 0,
+          "explanation": "Les délégations venues de toute la Méditerranée faisaient du sanctuaire un centre d'information unique."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Indice 1 : La pierre sacrée nommée __________ (centre du monde).",
+          "Indice 2 : La prêtresse d'Apollon appelée la ________.",
+          "Indice 3 : Le mur ____________ conçu pour résister aux séismes."
+        ],
+        "geoPrompt": "Situe le mont Parnasse au nord du golfe de Corinthe en Grèce centrale.",
+        "prompts": [
+          "Pourquoi une réponse formulée en énigme obligeait-elle les citoyens à débattre prudemment ?",
+          "Comment les architectes ont-ils bâti un théâtre et un stade sur un versant aussi raide ?",
+          "Que signifient encore aujourd'hui les maximes « Connais-toi toi-même » et « Rien de trop » ?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Ouvrage de référence",
+          "title": "Homère — L'Odyssée (éd. abrégée illustrée / Folio) & Stephen Fry — Mythos / Heroes",
+          "note": "Pack Explorateur #10 « Mythes & Repères Réels » : Carte Méditerranée (trajet mythique vs vents réels) + Planche de 6 Stickers Sceaux Antiques",
+          "url": "https://www.goodreads.com/en/book/show/64239.Pyramid"
+        },
+        {
+          "type": "Monde antique",
+          "title": "Sanctuaire panhellénique de Delphes (UNESCO)",
+          "note": "Architecture en terrasses et traditions civiques grecques."
+        },
+        {
+          "type": "Maquette & Expérience",
+          "title": "LEGO Architecture / Icons — Parthénon / Grèce antique & Casse-tête carte de la Méditerranée antique",
+          "note": "National Geographic / Usborne — Illustrated Greek Myths (album illustré famille)",
+          "url": "https://www.goodreads.com/en/book/show/64239.Pyramid"
+        }
+      ]
+    },
+    "en": {
+      "collection": "Myths & Sanctuaries",
+      "eraBadge": "Antiquity · 6th–4th C. BCE",
+      "title": "Sanctuary & Oracle of Delphi",
+      "location": "Mount Parnassus, Phocis · Greece",
+      "era": "Classical Greece · 6th–4th C. BCE",
+      "coordsText": "38° 28′ 57″ N, 22° 30′ 04″ E",
+      "sampleQuestion": "Why did rival cities consult Delphi?",
+      "centralQuestion": "How did a cliffside sanctuary high on Mount Parnassus become the spiritual and diplomatic crossroads of the ancient Mediterranean?",
+      "plateTitle": "The Sacred Way & Terraces of Apollo",
+      "plateSource": "PLACE & ERA Archives · Delphi (S-51)",
+      "puzzle2dCaption": "Gulf of Corinth and twin cliffs of Mount Parnassus",
+      "puzzle3dCaption": "Polygonal retaining walls and Temple of Apollo",
+      "narrative": "Perched six hundred meters above an olive-filled gorge sloping toward the Gulf of Corinth, Delphi held the Omphalos—the symbolic navel of the ancient Greek world. Rival city-states, prospective colonists, and envoys climbed the switchback Sacred Way to consult the Pythia.",
+      "atmosphere": "Beneath towering limestone cliffs beside icy Castalian spring water, rival cities lined the steep path with marble treasuries and bronze offerings.",
+      "quote": {
+        "text": "Know thyself—and nothing in excess: these maxims greeted every pilgrim at the forecourt of Apollo's temple.",
+        "author": "Pausanias",
+        "source": "Description of Greece (Book X)",
+        "year": "2nd Century CE"
+      },
+      "context": "Engineered with earthquake-resistant polygonal masonry terraces, Delphi also functioned as an unmatched clearinghouse of maritime geography and diplomacy.",
+      "quiz": [
+        {
+          "q": "What carved stone at Delphi symbolized the center of the Earth?",
+          "options": [
+            "The Omphalos",
+            "The Rosetta Stone",
+            "The Parthenon frieze"
+          ],
+          "answer": 0,
+          "explanation": "The Omphalos ('navel') marked the mythic meeting point of Zeus's two eagles."
+        },
+        {
+          "q": "Why did builders lock curved polygonal blocks into Delphi's retaining wall?",
+          "options": [
+            "To withstand frequent earthquakes on Mount Parnassus",
+            "To save bronze tools",
+            "To channel water"
+          ],
+          "answer": 0,
+          "explanation": "Interlocking multi-angled joints absorb seismic tremors without shearing along straight lines."
+        },
+        {
+          "q": "Beyond prophecy, what practical role did Delphi play for Greek expeditions?",
+          "options": [
+            "A neutral diplomatic hub rich in geographic news from across the Mediterranean",
+            "A shipyard",
+            "A silver mint"
+          ],
+          "answer": 0,
+          "explanation": "Envoys and sailors constantly exchanged news of coastlines, harbors, and alliances there."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Clue 1: Sacred stone called the __________ ('navel of the world').",
+          "Clue 2: Priestess of Apollo known as the ________.",
+          "Clue 3: Earthquake-resistant ____________ stone wall."
+        ],
+        "geoPrompt": "Locate Mount Parnassus just north of the Gulf of Corinth in central Greece.",
+        "prompts": [
+          "Why did ambiguous oracle riddles encourage citizens to weigh decisions carefully?",
+          "How did neutral sanctuaries allow rival cities to meet peacefully?",
+          "What do the inscriptions 'Know thyself' and 'Nothing in excess' mean to you?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Reference Book",
+          "title": "Homère — L'Odyssée (éd. abrégée illustrée / Folio) & Stephen Fry — Mythos / Heroes",
+          "note": "Pack Explorateur #10 « Mythes & Repères Réels » : Carte Méditerranée (trajet mythique vs vents réels) + Planche de 6 Stickers Sceaux Antiques",
+          "url": "https://www.goodreads.com/en/book/show/64239.Pyramid"
+        },
+        {
+          "type": "Classical Antiquity",
+          "title": "Archaeological Site of Delphi (UNESCO)",
+          "note": "Terraced mountain sanctuary and Greek civic culture."
+        },
+        {
+          "type": "Scale Model & STEM Kit",
+          "title": "LEGO Architecture / Icons — Parthénon / Grèce antique & Casse-tête carte de la Méditerranée antique",
+          "note": "National Geographic / Usborne — Illustrated Greek Myths (album illustré famille)",
+          "url": "https://www.goodreads.com/en/book/show/64239.Pyramid"
+        }
+      ]
+    }
+  },
+  {
+    "id": "constantinople-1453",
+    "subjectCode": "S-30",
+    "code": "N°16",
+    "lat": 41.0082,
+    "lon": 28.9784,
+    "unesco": "Murailles Théodosiennes",
+    "themeKey": "turning",
+    "eraKey": "medieval",
+    "baseHearts": 59,
+    "keywords": "constantinople 1453 murailles theodosiennes corne or chaine canon bosphore tournant histoire",
+    "shots": [],
+    "fr": {
+      "collection": "Grands tournants & Révolutions",
+      "eraBadge": "Tournant · 1453",
+      "title": "Les Murailles de Constantinople",
+      "location": "Corne d'Or & Bosphore · Istanbul",
+      "era": "Le grand basculement · Printemps 1453",
+      "coordsText": "41° 00′ 30″ N, 28° 58′ 42″ E",
+      "sampleQuestion": " mille ans de remparts face au canon ?",
+      "centralQuestion": "Comment le triple rempart réputé imprenable pendant mille ans a-t-il affronté en 1453 la naissance de l'artillerie géante et le transport d'une flotte par-dessus une colline ?",
+      "plateTitle": "Triple enceinte théodosienne et chaîne de la Corne d'Or",
+      "plateSource": "Archives PLACE & ERA · Constantinople (S-30)",
+      "puzzle2dCaption": "Péninsule triangulaire entre mer de Marmara et Corne d'Or",
+      "puzzle3dCaption": "Fossé, avant-mur et lits de briques parasismiques",
+      "narrative": "Érigées au Ve siècle, les murailles terrestres de Théodose alternent pierre calcaire et chaînages de brique rouge sur trois lignes successives. Pendant dix siècles, vingt sièges s'y brisent — jusqu'au printemps 1453 où la fonderie de bronze et une manœuvre navale inédite changent l'art des fortifications dans tout l'Ancien Monde.",
+      "atmosphere": "Une lourde chaîne de fer tendue sur des flotteurs de bois ferme l'entrée de la Corne d'Or, tandis qu'à l'aube du 22 avril soixante-dix navires glissent sur une voie de madriers graissés par-dessus les collines de Galata.",
+      "quote": {
+        "text": "On vit alors une chose incroyable : des navires voguer sur la terre ferme par-dessus la colline comme s'ils fendaient les flots.",
+        "author": "Niccolò Barbaro",
+        "source": "Journal du siège de Constantinople",
+        "year": "Avril 1453"
+      },
+      "context": "Ce tournant de 1453 marque le passage des hautes courtines verticales médiévales aux fortifications basses bastionnées et redessine les routes commerciales entre Europe et Asie.",
+      "quiz": [
+        {
+          "q": "Pourquoi les murailles de Théodose alternent-elles pierre blanche et bandes de brique rouge ?",
+          "options": [
+            "Ces chaînages souples de brique et mortier absorbent les séismes et les chocs",
+            "Pour décorer la route",
+            "Faute de pierre"
+          ],
+          "answer": 0,
+          "explanation": "Les lits de briques liés au mortier de tuileau amortissaient les tremblements de terre."
+        },
+        {
+          "q": "Quel obstacle bloquait l'entrée maritime de la Corne d'Or ?",
+          "options": [
+            "Une gigantesque chaîne de fer soutenue par des radeaux de bois",
+            "Un mur de pierre sous-marin",
+            "Des filets de chanvre"
+          ],
+          "answer": 0,
+          "explanation": "La grande chaîne tendue entre Eugéniou et Galata interdisait l'accès au port intérieur."
+        },
+        {
+          "q": "Comment l'architecture défensive a-t-elle évolué après 1453 ?",
+          "options": [
+            "Les hauts murs fins ont cédé la place à des remparts bas, épais et bastionnés",
+            "On a cessé de bâtir des forts",
+            "On a construit uniquement en bois"
+          ],
+          "answer": 0,
+          "explanation": "Face au canon de siège, les ingénieurs de la Renaissance ont inventé le tracé à l'italienne bas et taluté."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Indice 1 : Triple ligne de défense : fossé, avant-mur et grand __________.",
+          "Indice 2 : Grande ________ de fer fermant l'estuaire de la Corne d'Or.",
+          "Indice 3 : Navires hissés sur des madriers par-dessus la colline de ________."
+        ],
+        "geoPrompt": "Situe le détroit du Bosphore reliant la mer Noire à la mer de Marmara, au carrefour de l'Europe et de l'Asie.",
+        "prompts": [
+          "Comment la géographie d'une péninsule entourée d'eau sur trois côtés aidait-elle la défense ?",
+          "Pourquoi ce tournant de 1453 a-t-il poussé marins portugais et espagnols à chercher d'autres routes océaniques ?",
+          "Observe comment une innovation technique transforme brusquement l'architecture d'une époque."
+        ]
+      },
+      "resources": [
+        {
+          "type": "Tournant historique",
+          "title": "Les Murailles terrestres d'Istanbul (UNESCO)",
+          "note": "Génie militaire tardo-antique et bascule de 1453.",
+          "url": "https://whc.unesco.org/fr/list/356/"
+        }
+      ]
+    },
+    "en": {
+      "collection": "Turning Points",
+      "eraBadge": "Turning Point · 1453",
+      "title": "Walls of Constantinople",
+      "location": "Golden Horn & Bosphorus · Istanbul",
+      "era": "The Great Pivot · Spring 1453",
+      "coordsText": "41° 00′ 30″ N, 28° 58′ 42″ E",
+      "sampleQuestion": "1,000-year walls vs. giant bronze cannon?",
+      "centralQuestion": "How did triple land walls that stood unconquered for a millennium face giant bronze artillery and ships hauled overland across a hill in 1453?",
+      "plateTitle": "Triple Theodosian Walls & Chain of the Golden Horn",
+      "plateSource": "PLACE & ERA Archives · Constantinople (S-30)",
+      "puzzle2dCaption": "Triangular peninsula between Marmara and the Golden Horn",
+      "puzzle3dCaption": "Moat, outer terrace, and earthquake-proof brick bands",
+      "narrative": "Built in the 5th century, the Theodosian Land Walls layered limestone courses with shock-absorbing red brick bands across three defensive lines. For ten centuries they repelled every siege—until spring 1453 brought heavy bronze artillery and a daring overland portage of seventy ships.",
+      "atmosphere": "A massive iron boom chain floated on wooden pontoons sealed the Golden Horn harbor until greased timber rollers carried galleys straight over the hills of Galata at dawn on April 22.",
+      "quote": {
+        "text": "Then was seen an astonishing feat: ships sailing across dry land over the hillcrest as though cleaving the waves.",
+        "author": "Niccolò Barbaro",
+        "source": "Diary of the Siege of Constantinople",
+        "year": "April 1453"
+      },
+      "context": "The 1453 turning point ended the era of tall vertical medieval curtain walls, ushered in low angled bastions, and reshaped global trade routes.",
+      "quiz": [
+        {
+          "q": "Why do the Theodosian Walls alternate white limestone with bands of red brick?",
+          "options": [
+            "Flexible brick-and-mortar courses absorb earthquake shocks and impacts",
+            "Purely to mark royal colors",
+            "Stone ran short"
+          ],
+          "answer": 0,
+          "explanation": "Crushed-brick mortar bands acted as seismic shock absorbers across the wall."
+        },
+        {
+          "q": "What barrier closed the mouth of the Golden Horn harbor?",
+          "options": [
+            "A heavy forged-iron chain buoyed on wooden floats",
+            "A sunken stone dam",
+            "Copper nets"
+          ],
+          "answer": 0,
+          "explanation": "A giant iron chain stretched from Old Constantinople to Galata blocked enemy fleets."
+        },
+        {
+          "q": "How did fortification design change across Europe and Asia after 1453?",
+          "options": [
+            "Tall thin stone walls gave way to low, thick earthen-backed bastions",
+            "Cities abandoned walls completely",
+            "Towers grew twice as tall"
+          ],
+          "answer": 0,
+          "explanation": "Artillery prompted Renaissance engineers to design low, sloped trace italienne bastions."
+        }
+      ],
+      "worksheet": {
+        "labels": [
+          "Clue 1: Triple defense of moat, outer wall, and inner __________.",
+          "Clue 2: Floating iron ________ sealing the Golden Horn.",
+          "Clue 3: Galleys hauled on greased timbers over ________ hill."
+        ],
+        "geoPrompt": "Locate the Bosphorus Strait linking the Black Sea and Sea of Marmara between Europe and Asia.",
+        "prompts": [
+          "How did sitting on a triangular peninsula simplify defending the city for a thousand years?",
+          "Why did 1453 accelerate Atlantic ocean voyages seeking direct spice routes?",
+          "How does one breakthrough technology force architecture to reinvent itself?"
+        ]
+      },
+      "resources": [
+        {
+          "type": "Historical Pivot",
+          "title": "Theodosian Walls of Istanbul (UNESCO)",
+          "note": "Late antique engineering and the 1453 turning point.",
+          "url": "https://whc.unesco.org/en/list/356/"
+        }
+      ]
+    }
+  }
+];
+const EXTRA_SHOTS = {
+  "rani-ki-vav": [
+    {
+      "driveId": "1Vr-NWkK46RtwVg1EzYJ3TLizAfKDGo9E",
+      "code": "Marches · XIe s.",
+      "labelFr": "Les sept niveaux d'escaliers sculptés",
+      "labelEn": "Seven terraced levels of carved stairs"
+    },
+    {
+      "driveId": "1IwZ83eY_NQgnvymexl4BWL9u4tkeaHL7",
+      "code": "Perspective",
+      "labelFr": "Descente vers le bassin profond de Patan",
+      "labelEn": "Descent toward the deep shaft of Patan"
+    },
+    {
+      "driveId": "16SD01YTFPVmSSO7lEK1ANxdpeL7s4PwS",
+      "code": "Sculptures",
+      "labelFr": "Galeries de grès finement ciselées",
+      "labelEn": "Finely chiselled sandstone galleries"
+    },
+    {
+      "driveId": "1nI-O3Dd1-4XpzsQTBMyQxb213g28aa_j",
+      "code": "Colonnes",
+      "labelFr": "Pavillons souterrains qui retiennent les terres",
+      "labelEn": "Subterranean pavilions bracing the earth"
+    },
+    {
+      "driveId": "1c6EedPBAmMVfoSy2ZXHJSBK0fZwXtBei",
+      "code": "Chantier XIe s.",
+      "labelFr": "Tailleurs de grès et porteurs au XIe siècle",
+      "labelEn": "11th-century sandstone masons at Patan"
+    }
+  ],
+  "nan-madol": [
+    {
+      "driveId": "1qBUyhPmO7aKkbsaVX9tBsihtQR5feA_6",
+      "code": "Nan Douwas",
+      "labelFr": "Enceinte d'orgues basaltiques sur le lagon",
+      "labelEn": "Basalt log enclosure above the lagoon"
+    },
+    {
+      "driveId": "1nza9nqcAaBqSEyV0AfFOU1wPIBLqSBza",
+      "code": "Assises croisées",
+      "labelFr": "Empilement prismatique sans mortier",
+      "labelEn": "Interlocking prismatic basalt masonry"
+    },
+    {
+      "driveId": "1W1g-HrbDq9Ypre3WtjM_RM6vx2mvjWDu",
+      "code": "Îlot sacré",
+      "labelFr": "Murailles mégalithiques de Pohnpei",
+      "labelEn": "Megalithic walls of Pohnpei"
+    },
+    {
+      "driveId": "1_7fSugAZvfp8mi4jy6-D6LUNs0PljGL_",
+      "code": "Canaux marins",
+      "labelFr": "Réseau de chenaux soumis aux marées",
+      "labelEn": "Tidal canal network between islets"
+    }
+  ],
+  "skara-brae": [
+    {
+      "driveId": "1_Q0W5ULb9Y8jEyNk2-wurATG8BkF4RNz",
+      "code": "Dressoir · -3180",
+      "labelFr": "Dressoir néolithique en dalles de pierre",
+      "labelEn": "Neolithic stone dresser facing the entrance"
+    },
+    {
+      "driveId": "1x4pCajBRgCM7qIkB_Q5D1nIjWdKtdNi_",
+      "code": "Foyer & Lits",
+      "labelFr": "Âtre central et alcôves bordées de lauzes",
+      "labelEn": "Central hearth and flagstone bed enclosures"
+    },
+    {
+      "driveId": "1RhE-xsvbxstgV7YBBdJqYjlrEdEmI9p_",
+      "code": "Village enfoui",
+      "labelFr": "Maisons reliées par des couloirs couverts",
+      "labelEn": "Clustered stone houses beneath the dunes"
+    }
+  ]
+};
+const AFFILIATE_BY_PLACE = {
+  "villa-deste": {
+    "code": "episode-001",
+    "subject": "Villa d’Este (Tivoli, 1581)",
+    "book": "Michel de Montaigne — Journal de voyage en Italie (Folio / Livre de Poche)",
+    "atlas": "Italian Renaissance Gardens / Villas & Gardens of Rome (Taschen / Thames & Hudson)",
+    "model": "LEGO Architecture 21062 — Fontaine de Trevi (Rome, maçonnerie et eau)",
+    "pack": "Pack Explorateur #01 « Maîtres de l'Eau » : Cahier coupe hydraulique + Sticker Sceau Cardinal d'Este + Poster Carte Italie 1579 (300 DPI)",
+    "url": "https://www.lego.com/en-ca/product/trevi-fountain-21062"
+  },
+  "rani-ki-vav": {
+    "code": "episode-002",
+    "subject": "Rani-ki-Vav (Patan, XIe s.)",
+    "book": "Morna Livingston — Steps to Water: The Ancient Stepwells of India (Princeton Architectural Press)",
+    "atlas": "Victoria Lautman — The Vanishing Stepwells of India (Merrell, grand format photo)",
+    "model": "Ugears / ROKR — Mécanisme élévateur à engrenages bois & Architecture d'Asie",
+    "pack": "Pack Explorateur #01 « Maîtres de l'Eau » : Schéma 7 niveaux à légender + Sticker Sceau Patan + Carte Gujarat 1896",
+    "url": "https://whc.unesco.org/en/list/922/"
+  },
+  "nan-madol": {
+    "code": "episode-003",
+    "subject": "Nan Madol (Micronésie, XIIe–XVe s.)",
+    "book": "David Childress / Athens — Nan Madol & Archéologie du Pacifique (ouvrages académiques vulgarisés)",
+    "atlas": "DK — History Year by Year / L'Histoire du monde jour après jour (Atlas familial illustré)",
+    "model": "Ugears — Globus mécanique 3D en bois à rotation (exploration Pacifique)",
+    "pack": "Pack Explorateur #02 « Îles & Pierres Géantes » : Plan des canaux 1910 + Sticker Colonne de Basalte + Défi empilement croisé à la maison",
+    "url": "https://ugearsmodels.com/products/globus"
+  },
+  "skara-brae": {
+    "code": "episode-004",
+    "subject": "Skara Brae (Orcades, 3000 av. n. è.)",
+    "book": "Vere Gordon Childe / Historic Scotland — Skara Brae Official Guidebook & Neolithic Orkney",
+    "atlas": "DK Eyewitness / Gallimard Jeunesse — Les Premiers Hommes / Stone Age",
+    "model": "Kit archéologie & maquette pierre jeunesse (National Geographic STEM / Thames & Kosmos)",
+    "pack": "Pack Explorateur #03 « Foyer Néolithique » : Plan de maison à découper + Sticker Boussole des Orcades + Poster Carte Blaeu 1654",
+    "url": "https://www.historicenvironment.scot/visit/all/skara-brae/history-and-stories/"
+  }
+};
+
+let directoryScope = 'all87'; // 'globe' | 'all87'
+let directorySearchQuery = '';
+
+(function applyBanqueBridge() {
+  // 1. Alignement des 6 escales d'origine + ajout des vraies photos Drive studio et liens Affiliation
+  const origThemeFix = {
+    'villa-deste': 'prowess',
+    'skara-brae': 'civilizations',
+    'rani-ki-vav': 'prowess',
+    'nan-madol': 'civilizations',
+    'ani': 'civilizations',
+    'cahokia': 'civilizations'
+  };
+  const origSubjCode = {
+    'villa-deste': 'EP-01',
+    'skara-brae': 'S-14',
+    'rani-ki-vav': 'EP-02',
+    'nan-madol': 'S-04',
+    'ani': 'S-03',
+    'cahokia': 'S-05'
+  };
+
+  PLACES.forEach(p => {
+    if (origThemeFix[p.id]) p.themeKey = origThemeFix[p.id];
+    if (origSubjCode[p.id]) p.subjectCode = origSubjCode[p.id];
+    if (EXTRA_SHOTS[p.id] && EXTRA_SHOTS[p.id].length > 0) {
+      const existingIds = new Set((p.shots || []).map(s => s.driveId));
+      p.shots = p.shots || [];
+      EXTRA_SHOTS[p.id].forEach(s => {
+        if (!existingIds.has(s.driveId)) {
+          p.shots.push(s);
+          existingIds.add(s.driveId);
+        }
+      });
+    }
+    const aff = AFFILIATE_BY_PLACE[p.id];
+    if (aff) {
+      ['fr', 'en'].forEach(lg => {
+        p[lg].resources = p[lg].resources || [];
+        if (aff.book) {
+          p[lg].resources.unshift({
+            type: lg === 'fr' ? 'Ouvrage de référence' : 'Reference Book',
+            title: aff.book,
+            note: aff.pack || '',
+            url: aff.url || ''
+          });
+        }
+        if (aff.model) {
+          p[lg].resources.push({
+            type: lg === 'fr' ? 'Maquette & Atelier' : 'Scale Model & Kit',
+            title: aff.model,
+            note: aff.atlas || '',
+            url: aff.url || ''
+          });
+        }
+      });
+    }
+  });
+
+  // 2. Ajout des nouvelles escales illustrees de la Banque de sujets sur la Sphere 3D
+  const existingPlaceIds = new Set(PLACES.map(p => p.id));
+  EXTRA_PLACES.forEach(ep => {
+    if (!existingPlaceIds.has(ep.id)) {
+      PLACES.push(ep);
+      existingPlaceIds.add(ep.id);
+    }
+  });
+
+  // 3. Mise a jour des 7 collections officielles et de l'amplitude chronologique
+  const themesFr = {
+    all: "Tout l'Atlas",
+    civilizations: 'Cités & Civilisations',
+    prowess: 'Grandes Prouesses',
+    daily: 'Vie & Métiers',
+    resources: 'Ressources & Routes',
+    forgotten: 'Lieux Oubliés',
+    myths: 'Mythes & Sanctuaires',
+    turning: 'Grands Tournants'
+  };
+  const themesEn = {
+    all: 'Full Atlas',
+    civilizations: 'Ancient Cities',
+    prowess: 'Engineering Feats',
+    daily: 'Daily Life & Crafts',
+    resources: 'Resources & Routes',
+    forgotten: 'Forgotten Places',
+    myths: 'Myths & Sanctuaries',
+    turning: 'Turning Points'
+  };
+  if (typeof UI_STRINGS !== 'undefined') {
+    UI_STRINGS.fr.themes = themesFr;
+    UI_STRINGS.en.themes = themesEn;
+    UI_STRINGS.fr.eras.renaissance = 'Temps Modernes (XVIe–XIXe s.)';
+    UI_STRINGS.en.eras.renaissance = 'Early Modern (16th–19th C.)';
+    UI_STRINGS.fr.tabSheet = 'Fiche PDF & Boutique';
+    UI_STRINGS.en.tabSheet = '1-Page PDF & Picks';
+    UI_STRINGS.fr.dirKicker = 'Banque Officielle du Studio · ' + BANQUE_SUJETS.length + ' Sujets & Votes (♥)';
+    UI_STRINGS.en.dirKicker = 'Official Studio Subject Bank · ' + BANQUE_SUJETS.length + ' Subjects & Votes (♥)';
+    UI_STRINGS.fr.dirTitle = "L'Atlas & Toute la Banque de Sujets";
+    UI_STRINGS.en.dirTitle = 'The Atlas & Complete Subject Bank';
+  }
+})();
+
+// 4. Filtres 7 Collections Officielles + Epoques
+renderFilterPills = window.renderFilterPills = function renderFilterPillsBanque() {
+  const eraMeta = {
+    all: { roman: 'I – III', spanFr: '3180 av. J.-C. – XIXe s.', spanEn: '3180 BCE – 19th C.' },
+    neolithic: { roman: lang === 'fr' ? 'ÈRE I' : 'ERA I', spanFr: 'Néolithique – Antiquité', spanEn: 'Neolithic – Antiquity' },
+    medieval: { roman: lang === 'fr' ? 'ÈRE II' : 'ERA II', spanFr: 'Xe – XVe siècle', spanEn: '10th – 15th Century' },
+    renaissance: { roman: lang === 'fr' ? 'ÈRE III' : 'ERA III', spanFr: 'XVIe – XIXe siècle', spanEn: '16th – 19th Century' }
+  };
+  const eraBar = document.getElementById('eraPillsBar');
+  if (eraBar) {
+    const eras = UI_STRINGS[lang].eras;
+    eraBar.innerHTML = ['all', 'neolithic', 'medieval', 'renaissance'].map(k => {
+      const active = activeEra === k;
+      const m = eraMeta[k];
+      const count = k === 'all' ? PLACES.length : PLACES.filter(p => p.eraKey === k).length;
+      const countLabel = lang === 'fr' ? `${count} escale${count > 1 ? 's' : ''}` : `${count} stop${count > 1 ? 's' : ''}`;
+      return `<button type="button" onclick="filterByEra('${k}')" class="text-left px-4 py-3.5 flex flex-col justify-between gap-1 ${active ? 'era-glass-card-active' : 'era-glass-card'}">
+        <div class="flex items-center justify-between text-[9.5px] font-engraved uppercase tracking-[0.2em] w-full">
+          <span class="text-[#dfc17b] font-bold">${m.roman}</span>
+          <span class="px-2 py-0.5 rounded-xs ${active ? 'bg-[#8b261d] text-[#fbf4e4]' : 'bg-white/10 text-[#d8cbb5]'}">${countLabel}</span>
+        </div>
+        <h3 class="font-engraved font-bold text-base text-[#fbf4e4] leading-snug mt-0.5">${eras[k]}</h3>
+        <p class="font-editorial italic text-sm text-[#dfc17b]/90">${lang === 'fr' ? m.spanFr : m.spanEn}</p>
+      </button>`;
+    }).join('');
+  }
+
+  const colCards = {
+    all: { fr: "Tout l'Atlas", en: 'Full Atlas', subFr: `${PLACES.length} sur sphère · ${BANQUE_SUJETS.length} banque`, subEn: `${PLACES.length} on globe · ${BANQUE_SUJETS.length} bank` },
+    civilizations: { fr: 'Cités & Civilisations', en: 'Ancient Cities', subFr: 'Cités, canaux & foyers', subEn: 'Cities, canals & hearths' },
+    prowess: { fr: 'Grandes Prouesses', en: 'Engineering Feats', subFr: 'Eau, pierre & gravité', subEn: 'Water, stone & gravity' },
+    daily: { fr: 'Vie & Métiers', en: 'Daily Life & Crafts', subFr: 'Gestes, foyers & saisons', subEn: 'Hearths, crafts & seasons' },
+    resources: { fr: 'Ressources & Routes', en: 'Resources & Routes', subFr: 'Sel, huile & océans', subEn: 'Salt, oil & oceans' },
+    forgotten: { fr: 'Lieux Oubliés', en: 'Forgotten Places', subFr: 'Écueils, sable & mémoire', subEn: 'Islands, sand & memory' },
+    myths: { fr: 'Mythes & Sanctuaires', en: 'Myths & Sanctuaries', subFr: 'Oracles & hauts lieux', subEn: 'Oracles & sacred sites' },
+    turning: { fr: 'Grands Tournants', en: 'Turning Points', subFr: 'Sièges & révolutions', subEn: 'Sieges & revolutions' }
+  };
+  const order = ['all', 'civilizations', 'prowess', 'daily', 'resources', 'forgotten', 'myths', 'turning'];
+  const colBar = document.getElementById('collectionPillsBar');
+  if (colBar) {
+    colBar.innerHTML = order.map(k => {
+      const active = activeTheme === k;
+      const c = colCards[k];
+      return `<button type="button" onclick="filterByTheme('${k}')" class="text-left p-2 rounded-xs ${active ? 'col-tile-active' : 'col-tile'}">
+        <div class="flex items-center justify-between gap-1">
+          <span class="font-engraved font-bold text-[11px] text-[#fbf4e4] leading-tight truncate">${lang === 'fr' ? c.fr : c.en}</span>
+          <span class="text-[8.5px] ${active ? 'text-[#dfc17b]' : 'text-[#dfc17b]/35'}">◆</span>
+        </div>
+        <p class="font-editorial italic text-[11px] text-[#cbbca4] truncate">${lang === 'fr' ? c.subFr : c.subEn}</p>
+      </button>`;
+    }).join('');
+  }
+
+  const dirPills = document.getElementById('banqueCollectionBar');
+  if (dirPills) {
+    dirPills.innerHTML = order.map(k => {
+      const active = activeTheme === k;
+      const c = colCards[k];
+      const cnt = k === 'all'
+        ? BANQUE_SUJETS.length
+        : BANQUE_SUJETS.filter(s => s.themeKey === k).length;
+      return `<button type="button" onclick="filterByTheme('${k}')" class="px-3 py-1.5 rounded-full text-xs font-engraved font-bold transition-all border ${
+        active
+          ? 'bg-[#8b261d] text-[#fbf4e4] border-[#dfc17b]'
+          : 'bg-[#1c130d] text-[#d8cbb5] border-[#dfc17b]/30 hover:border-[#dfc17b]'
+      }">${lang === 'fr' ? c.fr : c.en} <span class="opacity-80">(${cnt})</span></button>`;
+    }).join('');
+  }
+
+  const stopsStrip = document.getElementById('globeCollectionStops');
+  const stopsCount = document.getElementById('globeStopsCount');
+  if (stopsStrip) {
+    const visible = getFilteredPlaces();
+    if (stopsCount) {
+      stopsCount.textContent = lang === 'fr' ? `${visible.length} lieu${visible.length > 1 ? 'x' : ''}` : `${visible.length} place${visible.length > 1 ? 's' : ''}`;
+    }
+    stopsStrip.innerHTML = visible.map(p => {
+      const isSel = p.id === selectedPlaceId;
+      const data = p[lang];
+      const hasPhoto = (customPlaceImages[p.id]) || (p.shots && p.shots.length > 0);
+      const fallbackUrl = hasPhoto ? getArtisticSceneDataUrl(p.id) : '';
+      const thumbSrc = customPlaceImages[p.id] ? customPlaceImages[p.id] : (hasPhoto ? getDriveThumbUrl(p.shots[0].driveId, 240) : '');
+      const visualBox = hasPhoto
+        ? `<img src="${thumbSrc}" onerror="this.src='${fallbackUrl}'" alt="${data.title}" class="w-11 h-11 rounded-xs object-cover shrink-0 border border-[#dfc17b]/35 bg-[#0c0806]" />`
+        : `<div class="w-11 h-11 rounded-xs shrink-0 border border-[#dfc17b]/35 bg-gradient-to-br from-[#261910] to-[#0f0a06] flex items-center justify-center font-engraved font-bold text-[11px] text-[#dfc17b]">${p.code}</div>`;
+      return `<div onclick="focusStopOnGlobe('${p.id}')" class="cursor-pointer p-2 rounded-xs flex items-center justify-between gap-2.5 ${isSel ? 'stop-row-active' : 'stop-row'}">
+        <div class="flex items-center gap-2.5 min-w-0">
+          ${visualBox}
+          <div class="min-w-0">
+            <div class="text-[9px] font-engraved uppercase tracking-[0.15em] text-[#dfc17b]">${p.code} · ${data.eraBadge}</div>
+            <div class="font-display font-bold text-sm text-[#fbf4e4] truncate">${data.title}</div>
+            <div class="font-editorial italic text-xs text-[#cbbca4] truncate">${data.location}</div>
+          </div>
+        </div>
+        <button type="button" onclick="event.stopPropagation(); selectPlaceAndOpenManuscript('${p.id}')" class="shrink-0 px-2.5 py-1 rounded-xs bg-[#261910] hover:bg-[#8b261d] border border-[#dfc17b]/40 text-[10px] font-engraved uppercase tracking-wider text-[#fbf4e4] transition-colors">
+          ${lang === 'fr' ? 'Lire ↓' : 'Read ↓'}
+        </button>
+      </div>`;
+    }).join('');
+  }
+};
+
+// 5. Fiche PDF 1-Page & Boutique Affiliee Cliquable
+renderWorksheetAndLibrary = window.renderWorksheetAndLibrary = function renderWorksheetAndLibraryBanque(place) {
+  const data = place[lang];
+  const labelsList = document.getElementById('worksheetPreviewLabels');
+  const promptsList = document.getElementById('worksheetPreviewPrompts');
+  if (labelsList && data.worksheet) labelsList.innerHTML = data.worksheet.labels.map(l => `<li>• ${l}</li>`).join('');
+  if (promptsList && data.worksheet) promptsList.innerHTML = data.worksheet.prompts.map((p, i) => `<li><strong>${i + 1}.</strong> ${p}</li>`).join('');
+
+  const libContainer = document.getElementById('curatedResourcesList');
+  if (libContainer && data.resources) {
+    libContainer.innerHTML = data.resources.map(res => {
+      const linkHtml = res.url
+        ? `<a href="${res.url}" target="_blank" rel="noopener noreferrer" class="font-bold text-[#8b2e24] hover:underline">${lang === 'fr' ? 'Découvrir ↗' : 'Explore ↗'}</a>`
+        : `<span class="font-bold text-[#8b2e24]">${lang === 'fr' ? 'Sélection Studio' : 'Studio Pick'}</span>`;
+      return `
+        <div class="bg-[#eadec8]/75 border border-[#9e7330]/35 p-3.5 rounded-xl flex flex-col justify-between gap-2">
+          <div>
+            <span class="text-[9.5px] uppercase tracking-wider font-bold text-[#8b261d]">${res.type}</span>
+            <h4 class="font-display font-bold text-sm sm:text-base text-[#1c1108] mt-0.5 leading-snug">${res.title}</h4>
+            <p class="text-xs text-[#4a3725] mt-1 leading-relaxed">${res.note || ''}</p>
+          </div>
+          <div class="pt-2 border-t border-[#241b15]/15 flex items-center justify-between text-[11px] text-[#5c4e41]">
+            <span>PLACE & ERA · ${place.subjectCode || place.code}</span>
+            ${linkHtml}
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  const pTitle = document.getElementById('printTitle');
+  if (pTitle && data.worksheet) {
+    pTitle.textContent = `${place.code} · ${data.title}`;
+    document.getElementById('printMeta').textContent = `${data.location} · ${data.era} · ${data.coordsText}`;
+    document.getElementById('printQuestion').textContent = `« ${data.centralQuestion} »`;
+    const printImg = document.getElementById('printImageSlot');
+    if (printImg) {
+      printImg.src = customPlaceImages[place.id]
+        || (place.shots && place.shots[0] ? getDriveThumbUrl(place.shots[0].driveId, 900) : getArtisticSceneDataUrl(place.id));
+    }
+    document.getElementById('printCalloutLines').innerHTML = data.worksheet.labels.map(l => `<div>${l}</div>`).join('');
+    document.getElementById('printGeoPrompt').innerHTML = `<div><strong>•</strong> ${data.worksheet.geoPrompt}</div><div style="margin-top:4px;">__________________________________________________________________________</div>`;
+    document.getElementById('printPromptsSlot').innerHTML = data.worksheet.prompts.map((pr, idx) => `<div style="margin-bottom:6px;"><strong>${idx + 1}.</strong> ${pr}<br/><span style="color:#666;">__________________________________________________________________________</span></div>`).join('');
+  }
+};
+
+// 6. Votes par coeurs sur les 87 sujets + Export Studio JSON (PIN 1581)
+initHeartVotes = window.initHeartVotes = function initHeartVotesBanque() {
+  try {
+    const saved = localStorage.getItem('place_era_hearts_v4');
+    if (saved) heartVotes = JSON.parse(saved);
+  } catch (e) {}
+  PLACES.forEach(p => {
+    if (!heartVotes[p.id]) heartVotes[p.id] = { count: p.baseHearts || 45, voted: false };
+  });
+  BANQUE_SUJETS.forEach(s => {
+    const key = s.linkedPlaceId || s.code;
+    if (!heartVotes[key]) heartVotes[key] = { count: s.baseHearts || 18, voted: false };
+  });
+};
+
+toggleHeartVote = window.toggleHeartVote = function toggleHeartVoteBanque(voteKey) {
+  if (!heartVotes[voteKey]) heartVotes[voteKey] = { count: 18, voted: false };
+  const entry = heartVotes[voteKey];
+  entry.voted = !entry.voted;
+  entry.count += entry.voted ? 1 : -1;
+  try {
+    localStorage.setItem('place_era_hearts_v4', JSON.stringify(heartVotes));
+  } catch (e) {}
+  updateDossierHeartUI();
+  renderEditorialDirectory();
+  if (isCreatorUnlocked) renderStudioHeartsRanking();
+  const modalBtn = document.getElementById('banqueModalHeartBtn');
+  if (modalBtn && modalBtn.dataset.voteKey === voteKey) {
+    modalBtn.innerHTML = `${entry.voted ? '♥' : '♡'} ${lang === 'fr' ? 'Soutenir ce sujet' : 'Support this topic'} (${entry.count})`;
+  }
+};
+
+renderStudioHeartsRanking = window.renderStudioHeartsRanking = function renderStudioHeartsRankingBanque() {
+  const box = document.getElementById('studioHeartsRanking');
+  if (!box) return;
+  const allItems = BANQUE_SUJETS.map(s => {
+    const key = s.linkedPlaceId || s.code;
+    const c = (heartVotes[key] && heartVotes[key].count) || s.baseHearts || 18;
+    return { code: s.code, title: s.title, count: c, open: !!s.linkedPlaceId };
+  }).sort((a, b) => b.count - a.count);
+  box.innerHTML = allItems.slice(0, 18).map((it, idx) =>
+    `<div class="flex justify-between text-[#f4ebd9] gap-2"><span class="truncate">${idx + 1}. [${it.code}] ${it.title}${it.open ? ' ★' : ''}</span><span class="text-[#e5c17b] font-bold shrink-0">♥ ${it.count}</span></div>`
+  ).join('');
+};
+
+exportStudioOrderJSON = window.exportStudioOrderJSON = function exportStudioOrderJSONBanque() {
+  const ranking = BANQUE_SUJETS.map(s => {
+    const key = s.linkedPlaceId || s.code;
+    return {
+      id_banque: s.code,
+      place_id: s.linkedPlaceId || null,
+      titre: s.title,
+      collection: s.collection,
+      lieu_epoque: s.eraPlace,
+      manuscrit_actif: !!s.linkedPlaceId,
+      coeurs_public: (heartVotes[key] && heartVotes[key].count) || s.baseHearts || 18
+    };
+  }).sort((a, b) => b.coeurs_public - a.coeurs_public);
+  const payload = {
+    studio: 'PLACE & ERA · Banque de sujets connectée (87 sujets)',
+    date_sync_tableau: BANQUE_META.syncedAt,
+    date_export: new Date().toISOString(),
+    priorite_votes_public: ranking
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `place-era-banque-votes-${new Date().toISOString().slice(0, 10)}.json`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+  showToast('Classement complet des 87 sujets exporté en JSON.');
+};
+
+// 7. Repertoire complet : Chroniques du Globe (16) + Toute la Banque de sujets (87)
+window.setDirectoryScope = function setDirectoryScope(scope) {
+  directoryScope = scope;
+  const bGlobe = document.getElementById('scopeBtnGlobe');
+  const bAll = document.getElementById('scopeBtnAll87');
+  if (bGlobe && bAll) {
+    bGlobe.className = scope === 'globe'
+      ? 'px-4 py-2 rounded-full text-xs font-engraved font-bold bg-[#dfc17b] text-[#140d08]'
+      : 'px-4 py-2 rounded-full text-xs font-engraved font-bold text-[#f7efe0] hover:text-[#dfc17b]';
+    bAll.className = scope === 'all87'
+      ? 'px-4 py-2 rounded-full text-xs font-engraved font-bold bg-[#dfc17b] text-[#140d08]'
+      : 'px-4 py-2 rounded-full text-xs font-engraved font-bold text-[#f7efe0] hover:text-[#dfc17b]';
+  }
+  renderEditorialDirectory();
+};
+
+window.handleDirectoryFilterSearch = function handleDirectoryFilterSearch(val) {
+  directorySearchQuery = (val || '').trim();
+  renderEditorialDirectory();
+};
+
+window.openBanqueSubjectModal = function openBanqueSubjectModal(code) {
+  const s = BANQUE_SUJETS.find(x => x.code === code);
+  if (!s) return;
+  if (s.linkedPlaceId) {
+    selectPlaceAndOpenManuscript(s.linkedPlaceId);
+    return;
+  }
+  const modal = document.getElementById('banquePreviewModal');
+  if (!modal) return;
+  const voteKey = s.code;
+  const hv = heartVotes[voteKey] || { count: s.baseHearts || 18, voted: false };
+  document.getElementById('bmCodeCol').textContent = `${s.code} · ${s.collection}`;
+  document.getElementById('bmTitle').textContent = s.title;
+  document.getElementById('bmLoc').textContent = `${s.site || s.eraPlace} (${s.eraPlace})`;
+  document.getElementById('bmQuestion').textContent = `« ${s.question} »`;
+  document.getElementById('bmApproach').textContent = s.approach || '';
+  document.getElementById('bmMap').textContent = s.mapPlan || 'Repérage cartographique en préparation au studio.';
+  document.getElementById('bmHowTo').textContent = s.howTo || 'Coupe explicative en préparation.';
+  const hBtn = document.getElementById('banqueModalHeartBtn');
+  hBtn.dataset.voteKey = voteKey;
+  hBtn.onclick = () => toggleHeartVote(voteKey);
+  hBtn.innerHTML = `${hv.voted ? '♥' : '♡'} ${lang === 'fr' ? 'Voter pour produire cet épisode' : 'Vote to produce this episode'} (${hv.count})`;
+  modal.classList.remove('hidden');
+};
+
+window.closeBanqueSubjectModal = function closeBanqueSubjectModal() {
+  const modal = document.getElementById('banquePreviewModal');
+  if (modal) modal.classList.add('hidden');
+};
+
+renderEditorialDirectory = window.renderEditorialDirectory = function renderEditorialDirectoryBanque() {
+  const grid = document.getElementById('editorialDirectoryGrid');
+  if (!grid) return;
+  const qNorm = normalizeStr(directorySearchQuery);
+
+  const countSpan = document.getElementById('banqueVisibleCount');
+
+  if (directoryScope === 'globe') {
+    const list = getFilteredPlaces().filter(p => {
+      if (!qNorm) return true;
+      return normalizeStr([p.code, p.subjectCode, p.fr.title, p.en.title, p.fr.location, p.keywords].join(' ')).includes(qNorm);
+    });
+    if (countSpan) countSpan.textContent = `${list.length} / ${PLACES.length}`;
+    grid.innerHTML = list.map(p => renderPlaceDirectoryCard(p)).join('');
+    return;
+  }
+
+  // Mode complet : les escales ouvertes du Globe + tous les autres sujets des 87 de la Banque
+  const openMap = new Map();
+  PLACES.forEach(p => {
+    if (p.subjectCode) openMap.set(p.subjectCode, p);
+  });
+
+  const cardsHtml = [];
+  // D'abord Villa d'Este et Rani-ki-Vav s'ils matchent le filtre
+  ['villa-deste', 'rani-ki-vav'].forEach(pid => {
+    const p = PLACES.find(x => x.id === pid);
+    if (!p) return;
+    if (activeTheme !== 'all' && p.themeKey !== activeTheme) return;
+    if (qNorm && !normalizeStr([p.code, p.fr.title, p.en.title, p.fr.location, p.keywords].join(' ')).includes(qNorm)) return;
+    cardsHtml.push(renderPlaceDirectoryCard(p));
+  });
+
+  BANQUE_SUJETS.forEach(s => {
+    if (activeTheme !== 'all' && s.themeKey !== activeTheme) return;
+    if (qNorm) {
+      const hay = normalizeStr([s.code, s.title, s.collection, s.question, s.eraPlace, s.site, s.howTo].join(' '));
+      if (!hay.includes(qNorm)) return;
+    }
+    const linked = s.linkedPlaceId ? PLACES.find(x => x.id === s.linkedPlaceId) : null;
+    if (linked) {
+      cardsHtml.push(renderPlaceDirectoryCard(linked));
+    } else {
+      const hv = heartVotes[s.code] || { count: s.baseHearts || 18, voted: false };
+      cardsHtml.push(`
+        <article class="bg-[#fbf7ef] border border-[#9e7330]/35 hover:border-[#8b2e24] rounded-2xl overflow-hidden shadow-sm hover:shadow-xl flex flex-col justify-between transition-all">
+          <div onclick="openBanqueSubjectModal('${s.code}')" class="cursor-pointer p-5 space-y-2.5">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-[#23170e] text-[#dfc17b] text-[10px] font-engraved font-bold uppercase tracking-wider">${s.code}</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-[#eadec8] border border-[#9e7330]/40 text-[#5c4e41] text-[10px] font-bold uppercase tracking-wider">${lang === 'fr' ? 'En préparation' : 'In Studio Queue'}</span>
+            </div>
+            <div class="text-[10px] uppercase tracking-wider font-bold text-[#8b2e24]">${s.collection}</div>
+            <h3 class="font-engraved font-bold text-lg text-[#1c1108] leading-snug">${s.title}</h3>
+            <p class="text-xs text-[#5c4e41] font-medium">${s.site || s.eraPlace}</p>
+            <p class="font-editorial italic text-base text-[#2e241d] line-clamp-3 leading-snug pt-1">« ${s.question} »</p>
+          </div>
+          <div class="px-4 py-3 bg-[#eadec8]/65 border-t border-[#241b15]/10 flex items-center justify-between">
+            <button onclick="openBanqueSubjectModal('${s.code}')" class="text-xs font-bold text-[#23170e] hover:text-[#8b2e24] transition-colors">
+              ${lang === 'fr' ? 'Voir la fiche studio →' : 'View Studio Brief →'}
+            </button>
+            <button onclick="toggleHeartVote('${s.code}')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#8b2e24]/35 text-xs font-bold transition-all ${
+              hv.voted ? 'bg-[#8b2e24] text-[#fbf7ef]' : 'bg-[#fbf7ef] text-[#8b2e24] hover:bg-[#8b2e24] hover:text-[#fbf7ef]'
+            }">
+              <span>${hv.voted ? '♥' : '♡'}</span><span>${hv.count}</span>
+            </button>
+          </div>
+        </article>
+      `);
+    }
+  });
+
+  if (countSpan) countSpan.textContent = `${cardsHtml.length} ${lang === 'fr' ? 'sujets affichés' : 'topics shown'}`;
+  grid.innerHTML = cardsHtml.join('');
+};
+
+function renderPlaceDirectoryCard(p) {
+  const data = p[lang];
+  const hv = heartVotes[p.id] || { count: p.baseHearts, voted: false };
+  const fallbackUrl = customPlaceImages[p.id] || getArtisticSceneDataUrl(p.id);
+  const thumbSrc = customPlaceImages[p.id]
+    ? customPlaceImages[p.id]
+    : (p.shots && p.shots[0] ? getDriveThumbUrl(p.shots[0].driveId, 700) : fallbackUrl);
+  return `
+    <article class="bg-[#fbf7ef] border-2 border-[#a67c37]/60 hover:border-[#8b2e24] rounded-2xl overflow-hidden shadow-sm hover:shadow-xl flex flex-col justify-between transition-all">
+      <div>
+        <div onclick="selectPlaceAndOpenManuscript('${p.id}')" class="cursor-pointer relative h-44 bg-[#16110d] overflow-hidden">
+          <img src="${thumbSrc}" alt="${data.title}" onerror="this.src='${fallbackUrl}'" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#16110d]/90 via-transparent to-transparent"></div>
+          <span class="absolute top-3 left-3 bg-[#16110d]/90 border border-[#cfa458]/50 text-[#e5c17b] px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider">
+            ${p.code} · ${data.eraBadge}
+          </span>
+          <span class="absolute top-3 right-3 bg-[#8b261d] text-[#fbf4e4] px-2.5 py-0.5 rounded-full text-[9.5px] font-engraved font-bold uppercase tracking-wider">
+            ${lang === 'fr' ? 'Manuscrit Complet' : 'Full Manuscript'}
+          </span>
+          <div class="absolute bottom-3 left-3.5 right-3.5 text-[#fbf7ef]">
+            <h3 class="font-engraved font-bold text-lg leading-tight">${data.title}</h3>
+            <p class="text-[11px] text-[#e6dac6]/90">${data.location}</p>
+          </div>
+        </div>
+        <div onclick="selectPlaceAndOpenManuscript('${p.id}')" class="cursor-pointer p-4 space-y-1.5">
+          <span class="text-[10px] uppercase tracking-wider font-bold text-[#8b2e24]">${data.collection}</span>
+          <p class="font-editorial italic text-base text-[#2e241d] line-clamp-2 leading-snug">« ${data.centralQuestion} »</p>
+        </div>
+      </div>
+      <div class="px-4 py-3 bg-[#eadec8]/65 border-t border-[#241b15]/10 flex items-center justify-between">
+        <button onclick="selectPlaceAndOpenManuscript('${p.id}')" class="text-xs font-bold text-[#8b2e24] hover:text-[#241b15] transition-colors">
+          ${lang === 'fr' ? 'Ouvrir le manuscrit →' : 'Open Manuscript →'}
+        </button>
+        <button onclick="toggleHeartVote('${p.id}')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#8b2e24]/35 text-xs font-bold transition-all ${
+          hv.voted ? 'bg-[#8b2e24] text-[#fbf7ef]' : 'bg-[#fbf7ef] text-[#8b2e24] hover:bg-[#8b2e24] hover:text-[#fbf7ef]'
+        }">
+          <span>${hv.voted ? '♥' : '♡'}</span><span>${hv.count}</span>
+        </button>
+      </div>
+    </article>
+  `;
+}
+
+// 8. Recherche hero elargie aux 87 sujets de la Banque
+const _origExecSearch = window.executeBestMatchSearch;
+executeBestMatchSearch = window.executeBestMatchSearch = function executeBestMatchSearchBanque() {
+  const val = (document.getElementById('questionSearchInput').value || '').trim();
+  if (!val) return;
+  const q = normalizeStr(val);
+  const globeHit = PLACES.find(p => normalizeStr([p.keywords, p.fr.title, p.en.title, p.fr.location].join(' ')).includes(q));
+  if (globeHit) {
+    selectPlaceAndOpenManuscript(globeHit.id);
+    return;
+  }
+  const bankHit = BANQUE_SUJETS.find(s => normalizeStr([s.code, s.title, s.question, s.site, s.eraPlace].join(' ')).includes(q));
+  if (bankHit) {
+    openBanqueSubjectModal(bankHit.code);
+    return;
+  }
+  if (_origExecSearch) _origExecSearch();
+};
+
+// 9. Anti-chevauchement automatique des etiquettes sur le Globe 3D
+const _origRenderAtlasMap = renderAtlasMap;
+renderAtlasMap = window.renderAtlasMap = function renderAtlasMapClean() {
+  _origRenderAtlasMap();
+  const svg = document.getElementById('atlasSvg');
+  if (!svg || !svg.querySelectorAll) return;
+  const pins = Array.from(svg.querySelectorAll('g.cursor-pointer'));
+  const placed = [];
+  pins.forEach(pin => {
+    const tr = pin.getAttribute('transform') || '';
+    const m = tr.match(/translate\(([-0-9.]+),\s*([-0-9.]+)\)/);
+    if (!m) return;
+    const x = parseFloat(m[1]), y = parseFloat(m[2]);
+    const labelG = pin.querySelector('g');
+    if (!labelG) return;
+    let dy = -14;
+    for (const prev of placed) {
+      if (Math.abs(prev.x - x) < 92 && Math.abs((prev.y + prev.dy) - (y + dy)) < 19) {
+        dy = prev.dy < 0 ? 22 : -32;
+      }
+    }
+    labelG.setAttribute('transform', `translate(0, ${dy})`);
+    placed.push({ x, y, dy });
+  });
+};
