@@ -126,52 +126,138 @@
     <!-- ======================================================================
          ACTE I : LE GRAND GLOBE TERRESTRE EN PLEIN ÉCRAN (ATMOSPHÈRE NOCTURNE)
          ====================================================================== -->
-            <section id="globeSection" class="midnight-globe-section py-14 sm:py-18 px-4 sm:px-8 text-[#f7efe0]">
+            <section id="globeSection" class="midnight-globe-section py-12 sm:py-16 px-4 sm:px-8 text-[#f7efe0]">
       <div class="max-w-7xl mx-auto w-full space-y-6">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-[#dfc17b]/20 pb-4">
           <div>
-            <p id="uiMapKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b] font-semibold">Acte I · Cartographie & Collections</p>
-            <div class="flex items-center gap-3 mt-1">
-              <h2 id="uiMapTitle" class="font-engraved font-bold text-2xl sm:text-4xl tracking-wide text-[#fbf4e4]">Sphère Terrestre Ancienne</h2>
+            <p id="uiMapKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b] font-semibold">Acte I · Le Lieu & L'Année</p>
+            <div class="flex flex-wrap items-center gap-3 mt-1">
+              <h2 id="uiMapTitle" class="font-engraved font-bold text-2xl sm:text-4xl tracking-wide text-[#fbf4e4]">Sphère Terrestre & Horloge des Siècles</h2>
               <span id="mapModeBadge" class="px-2.5 py-0.5 bg-[#8b261d] border border-[#dfc17b]/50 text-[#f7efe0] text-[10px] uppercase tracking-widest font-engraved font-bold rounded-xs">Globe 3D</span>
+              <span id="activeYearHeaderBadge" class="px-2.5 py-0.5 bg-[#231912] border border-[#dfc17b]/40 text-[#dfc17b] text-[10px] uppercase tracking-widest font-engraved font-bold rounded-xs">Toutes les époques</span>
             </div>
           </div>
-          <p id="uiMapHint" class="font-editorial italic text-base sm:text-lg text-[#cbbca4]">Choisissez une collection à droite ou tournez la sphère pour explorer</p>
+          <p id="uiMapHint" class="font-editorial italic text-base sm:text-lg text-[#cbbca4]">Tournez la roue des années à droite ou zoomez sur un continent pour révéler ses archives</p>
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          <div id="atlasViewport" class="lg:col-span-7 antique-globe-stage relative w-full h-[420px] sm:h-[510px] rounded-md overflow-hidden border border-[#dfc17b]/30">
-            <svg id="atlasSvg" viewBox="0 0 760 460" class="w-full h-full block"></svg>
+          <div id="atlasViewport" class="lg:col-span-8 antique-globe-stage relative w-full h-[470px] sm:h-[580px] rounded-md overflow-hidden border border-[#dfc17b]/35 shadow-2xl">
+            <svg id="atlasSvg" viewBox="0 0 760 500" class="w-full h-full block"></svg>
+
+            <div class="absolute top-4 left-4 pointer-events-none flex flex-col gap-1">
+              <span id="globeZoomHintPill" class="px-3 py-1 rounded-xs bg-[#140d08]/85 border border-[#dfc17b]/35 text-[10.5px] font-engraved uppercase tracking-[0.16em] text-[#dfc17b]">Vue Continentale · Cliquez sur un chiffre pour zoomer</span>
+            </div>
 
             <div class="absolute top-4 right-4 flex items-center gap-1.5">
               <button id="backToGlobeBtn" onclick="switchToGlobeMode()" class="hidden brass-label-plaque px-3 h-9 rounded-xs font-engraved text-[11px] font-bold hover:border-[#dfc17b]">Globe 3D</button>
-              <button onclick="adjustAtlasZoom(1.28)" aria-label="Zoomer" class="brass-label-plaque w-9 h-9 rounded-xs font-bold text-base hover:border-[#dfc17b]">+</button>
-              <button onclick="adjustAtlasZoom(0.78)" aria-label="Dezoomer" class="brass-label-plaque w-9 h-9 rounded-xs font-bold text-base hover:border-[#dfc17b]">−</button>
+              <button onclick="resetGlobeOverview()" title="Vue d'ensemble des continents" class="brass-label-plaque px-2.5 h-9 rounded-xs font-engraved text-[10px] font-bold hover:border-[#dfc17b]">Vue Monde</button>
+              <button onclick="adjustAtlasZoom(1.32)" aria-label="Zoomer" class="brass-label-plaque w-9 h-9 rounded-xs font-bold text-base hover:border-[#dfc17b]">+</button>
+              <button onclick="adjustAtlasZoom(0.76)" aria-label="Dézoomer" class="brass-label-plaque w-9 h-9 rounded-xs font-bold text-base hover:border-[#dfc17b]">−</button>
             </div>
 
             <div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
-              <span id="mapActiveBadge" class="brass-label-plaque px-3.5 py-1.5 rounded-xs text-xs font-semibold truncate max-w-full">Villa d'Este</span>
+              <span id="mapActiveBadge" class="brass-label-plaque px-3.5 py-1.5 rounded-xs text-xs font-semibold truncate max-w-full">Villa d'Este · 1550</span>
               <button id="toggleRegionalBtn" onclick="toggleRegional2DView()" class="pointer-events-auto ivory-pill px-3.5 py-1.5 rounded-xs font-engraved text-[11px] font-bold">Carte 2D</button>
             </div>
           </div>
 
-          <aside id="collectionsSection" class="lg:col-span-5 cabinet-panel rounded-md p-5 flex flex-col justify-between gap-5">
+          <aside id="chronoSection" class="lg:col-span-4 cabinet-panel rounded-md p-5 flex flex-col justify-between gap-4 border border-[#dfc17b]/35">
             <div class="space-y-3">
-              <div class="flex items-center justify-between border-b border-[#dfc17b]/20 pb-2">
-                <span id="uiCollectionsKicker" class="font-engraved text-[10.5px] uppercase tracking-[0.24em] text-[#dfc17b] font-bold">Collections de l'Atlas</span>
-                <span id="uiCollectionsLabel" class="hidden">Collections</span>
+              <div class="flex items-center justify-between border-b border-[#dfc17b]/25 pb-2">
+                <span class="font-engraved text-[10.5px] uppercase tracking-[0.24em] text-[#dfc17b] font-bold">Serrure des Siècles</span>
+                <button type="button" onclick="clearYearFilter()" id="resetYearBtn" class="text-[9.5px] font-engraved uppercase tracking-[0.18em] text-[#cbbca4] hover:text-[#dfc17b] cursor-pointer">❖ Tout déverrouiller</button>
               </div>
-              <div id="collectionPillsBar" class="grid grid-cols-2 gap-2.5"></div>
+
+              <div class="cryptex-vault-frame rounded-md p-4 space-y-3">
+                <span class="cryptex-corner-rivet" style="top:7px;left:7px"></span>
+                <span class="cryptex-corner-rivet" style="top:7px;right:7px"></span>
+                <span class="cryptex-corner-rivet" style="bottom:7px;left:7px"></span>
+                <span class="cryptex-corner-rivet" style="bottom:7px;right:7px"></span>
+
+                <div class="text-center space-y-0.5">
+                  <p id="chronoEraSubLabel" class="font-engraved text-[9.5px] uppercase tracking-[0.26em] text-[#dfc17b]">Toutes les Archives du Monde</p>
+                  <p id="chronoWindowHint" class="font-editorial italic text-xs text-[#cbbca4]">Tournez les tambours de laiton pour verrouiller une année</p>
+                </div>
+
+                <div class="cryptex-brass-housing">
+                  <div class="cryptex-window-slot">
+                    <div class="cryptex-sightline"></div>
+                    <div class="grid grid-cols-5 gap-1.5 relative z-10">
+                      <div class="flex flex-col items-center gap-1 select-none">
+                        <button type="button" onclick="spinCryptexEra()" class="cryptex-step-btn" title="Changer Avant / Après J.-C.">▲</button>
+                        <div onwheel="wheelCryptexEra(event)" onclick="spinCryptexEra()" class="cryptex-drum-wheel cryptex-drum-era" title="Ère : Avant J.-C. ou An de grâce">
+                          <span id="drumEraPrev" class="cryptex-drum-prev">AV.</span>
+                          <span id="drumEraVal" class="cryptex-drum-active">ÈRE</span>
+                          <span id="drumEraNext" class="cryptex-drum-next">AN</span>
+                        </div>
+                        <button type="button" onclick="spinCryptexEra()" class="cryptex-step-btn">▼</button>
+                      </div>
+                      <div class="flex flex-col items-center gap-1 select-none">
+                        <button type="button" onclick="spinCryptexDigit(0, 1)" class="cryptex-step-btn">▲</button>
+                        <div onwheel="wheelCryptexDigit(event, 0)" class="cryptex-drum-wheel" id="drumWheel0">
+                          <span id="drumD0Prev" class="cryptex-drum-prev">0</span>
+                          <span id="drumD0Val" class="cryptex-drum-active">✦</span>
+                          <span id="drumD0Next" class="cryptex-drum-next">2</span>
+                        </div>
+                        <button type="button" onclick="spinCryptexDigit(0, -1)" class="cryptex-step-btn">▼</button>
+                      </div>
+                      <div class="flex flex-col items-center gap-1 select-none">
+                        <button type="button" onclick="spinCryptexDigit(1, 1)" class="cryptex-step-btn">▲</button>
+                        <div onwheel="wheelCryptexDigit(event, 1)" class="cryptex-drum-wheel" id="drumWheel1">
+                          <span id="drumD1Prev" class="cryptex-drum-prev">4</span>
+                          <span id="drumD1Val" class="cryptex-drum-active">✦</span>
+                          <span id="drumD1Next" class="cryptex-drum-next">6</span>
+                        </div>
+                        <button type="button" onclick="spinCryptexDigit(1, -1)" class="cryptex-step-btn">▼</button>
+                      </div>
+                      <div class="flex flex-col items-center gap-1 select-none">
+                        <button type="button" onclick="spinCryptexDigit(2, 1)" class="cryptex-step-btn">▲</button>
+                        <div onwheel="wheelCryptexDigit(event, 2)" class="cryptex-drum-wheel" id="drumWheel2">
+                          <span id="drumD2Prev" class="cryptex-drum-prev">7</span>
+                          <span id="drumD2Val" class="cryptex-drum-active">✦</span>
+                          <span id="drumD2Next" class="cryptex-drum-next">9</span>
+                        </div>
+                        <button type="button" onclick="spinCryptexDigit(2, -1)" class="cryptex-step-btn">▼</button>
+                      </div>
+                      <div class="flex flex-col items-center gap-1 select-none">
+                        <button type="button" onclick="spinCryptexDigit(3, 1)" class="cryptex-step-btn">▲</button>
+                        <div onwheel="wheelCryptexDigit(event, 3)" class="cryptex-drum-wheel" id="drumWheel3">
+                          <span id="drumD3Prev" class="cryptex-drum-prev">0</span>
+                          <span id="drumD3Val" class="cryptex-drum-active">✦</span>
+                          <span id="drumD3Next" class="cryptex-drum-next">2</span>
+                        </div>
+                        <button type="button" onclick="spinCryptexDigit(3, -1)" class="cryptex-step-btn">▼</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-12 gap-2 pt-0.5">
+                  <button type="button" onclick="spinRandomYearAndPlace()" class="col-span-7 bg-gradient-to-b from-[#7c2219] to-[#4d120c] hover:from-[#962a20] hover:to-[#611710] border border-[#dfc17b]/65 text-[#fbf4e4] h-8 rounded-xs font-engraved text-[9.5px] uppercase tracking-[0.16em] font-bold cursor-pointer shadow-md transition-all">✦ Combinaison Secrète</button>
+                  <input id="chronoYearInput" type="number" min="-9999" max="2025" placeholder="An (1740)" onkeydown="if(event.key==='Enter') applyTypedYear(this.value)" onchange="applyTypedYear(this.value)" class="col-span-5 bg-[#120b06] border border-[#a67c37]/55 rounded-xs px-2 h-8 text-center font-engraved text-[11px] text-[#dfc17b] placeholder-[#cbbca4]/45 focus:outline-none focus:border-[#dfc17b]" />
+                </div>
+              </div>
             </div>
 
-            <div class="space-y-2.5 flex-1 flex flex-col min-h-0">
+            <div class="space-y-2 flex-1 flex flex-col min-h-0">
               <div class="flex items-center justify-between text-[10px] font-engraved uppercase tracking-[0.2em] text-[#cbbca4]">
-                <span>Escales sur la sphère</span>
-                <span id="globeStopsCount" class="text-[#dfc17b]">6 lieux</span>
+                <span>Archives Révélées</span>
+                <span id="globeStopsCount" class="text-[#dfc17b]">16 lieux</span>
               </div>
-              <div id="globeCollectionStops" class="atlas-scroll space-y-2 overflow-y-auto max-h-[270px] pr-1"></div>
+              <div id="globeCollectionStops" class="atlas-scroll space-y-2 overflow-y-auto max-h-[195px] pr-1"></div>
             </div>
           </aside>
+        </div>
+
+        <div id="collectionsSection" class="cabinet-panel rounded-md p-4 sm:p-5 border border-[#dfc17b]/25 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[#dfc17b]/15 pb-2">
+            <div class="flex items-center gap-2">
+              <span id="uiCollectionsKicker" class="font-engraved text-[10.5px] uppercase tracking-[0.24em] text-[#dfc17b] font-bold">Catégories & Collections de l'Atlas</span>
+              <span id="uiCollectionsLabel" class="hidden">Collections</span>
+            </div>
+            <span class="font-editorial italic text-sm text-[#cbbca4]">Filtrez les pastilles du globe par thématique</span>
+          </div>
+          <div id="collectionPillsBar" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5"></div>
         </div>
       </div>
     </section>
@@ -218,10 +304,28 @@
           <button id="tabBtnSheet" onclick="switchDossierTab('sheet')" role="tab" class="brass-tab">
             <span id="uiTabSheet">Fiche PDF & Boutique</span>
           </button>
+          <button id="tabBtnStrata" onclick="switchDossierTab('strata')" role="tab" class="brass-tab"><span id="uiTabStrata">⏳ L'Époque & Ses Gens</span></button>
+          <button id="tabBtnIndex" onclick="switchDossierTab('index')" role="tab" class="brass-tab"><span id="uiTabIndex">☰ Sommaire</span></button>
         </div>
       </div>
 
-      <div class="real-book-stage">
+            <div id="bookNavRibbon" class="max-w-5xl mx-auto px-4 mb-2.5 flex flex-wrap items-center justify-between gap-2 text-[10.5px] font-engraved uppercase tracking-[0.18em] text-[#dfc17b]">
+        <div class="flex items-center gap-2">
+          <span id="bookSeqLabel">Fil Chronologique · Récit 1 / 6</span>
+          <button type="button" onclick="toggleBookOrderMode()" id="bookOrderModeBtn" class="px-2 py-0.5 rounded-xs bg-[#1b120b] border border-[#dfc17b]/40 text-[#fbf4e4] hover:border-[#dfc17b] cursor-pointer text-[9.5px]">Ordre : Chronologique</button>
+        </div>
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="switchDossierTab('strata')" class="hover:text-[#fbf4e4] underline cursor-pointer">⏳ Lire sur l'époque</button>
+          <button type="button" onclick="switchDossierTab('index')" class="hover:text-[#fbf4e4] underline cursor-pointer">☰ Aller au Sommaire</button>
+        </div>
+      </div>
+
+      <div class="real-book-stage relative">
+        <button type="button" id="bookPrevBtn" onclick="stepBookChronicle(-1)" title="Récit précédent" class="book-clasp-arrow book-clasp-left">‹</button>
+        <button type="button" id="bookNextBtn" onclick="stepBookChronicle(1)" title="Récit suivant" class="book-clasp-arrow book-clasp-right">›</button>
+
+        <div id="panelStrata" class="hidden"><div class="book-five-col-grid"><div class="book-spacer-col"></div><div id="strataLeftPage" class="book-page-column space-y-3"></div><div class="book-spacer-col"></div><div id="strataRightPage" class="book-page-column book-right-page space-y-3"></div><div class="book-spacer-col"></div></div></div>
+        <div id="panelIndex" class="hidden"><div class="book-five-col-grid"><div class="book-spacer-col"></div><div id="indexLeftPage" class="book-page-column space-y-3"></div><div class="book-spacer-col"></div><div id="indexRightPage" class="book-page-column book-right-page space-y-3"></div><div class="book-spacer-col"></div></div></div>
 
         <div id="panelStory">
           <div class="book-five-col-grid">
@@ -269,7 +373,7 @@
               <header class="border-b border-[#6e4e22]/35 pb-2">
                 <div class="flex items-center justify-between gap-2">
                   <div class="flex items-center gap-1.5 text-[9.5px] uppercase tracking-[0.13em] text-[#593e25] font-bold min-w-0 truncate">
-                    <span id="dossierEraBadge" class="text-[#8b261d] shrink-0">Renaissance</span>
+                    <span id="dossierEraBadge" onclick="switchDossierTab('strata')" title="Découvrir la vie des gens à cette époque" class="text-[#8b261d] shrink-0 cursor-pointer underline decoration-dotted hover:text-[#52130c]">Renaissance</span>
                     <span>•</span>
                     <span id="dossierCollection" class="truncate">Collection</span>
                     <span class="hidden xl:inline">•</span>
@@ -668,5 +772,7 @@
   <script src="js/data.js"></script>
   <script src="js/app.js"></script>
   <script src="js/banque-bridge.js"></script>
+  <script src="js/chrono-globe.js"></script>
+  <script src="js/book-strata.js"></script>
 </body>
 </html>

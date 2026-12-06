@@ -715,3 +715,116 @@ body {
 .atlas-scroll::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.03); }
 .atlas-scroll::-webkit-scrollbar-thumb { background: rgba(223, 193, 123, 0.35); border-radius: 3px; }
 /* === GLOBE-CONSOLE-END === */
+
+.chrono-gear-svg{transition:transform .65s cubic-bezier(.22,1,.36,1);transform-origin:50% 50%}.chrono-range-slider{-webkit-appearance:none;appearance:none;height:6px;border-radius:999px;background:linear-gradient(90deg,#3b2818,#a67c37,#8b261d);outline:none}.chrono-range-slider::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:18px;height:18px;border-radius:50%;background:#fbf4e4;border:2px solid #8b261d;cursor:grab}.continent-cluster-badge{cursor:pointer}.continent-cluster-badge:hover circle.cluster-main{stroke-width:3px;fill:#8b261d}
+/* === ARTEFACT CRYPTEX / SERRURE A COMBINAISON EN LAITON PATINE === */
+.cryptex-vault-frame {
+  background: radial-gradient(ellipse at 50% 20%, #2a1d12 0%, #140d08 75%, #0b0704 100%);
+  border: 2px solid #8c662b;
+  box-shadow: inset 0 2px 18px rgba(0,0,0,0.85), inset 0 0 0 1px rgba(223,193,123,0.22), 0 10px 26px rgba(0,0,0,0.65);
+  position: relative;
+}
+.cryptex-brass-housing {
+  background: linear-gradient(180deg, #4b3417 0%, #9c7432 16%, #dfc17b 30%, #7d5923 50%, #cfa95e 72%, #3d2911 100%);
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid #231609;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.75), inset 0 1px 1px rgba(255,244,214,0.65);
+}
+.cryptex-window-slot {
+  background: #0e0906;
+  border-radius: 4px;
+  padding: 6px 5px;
+  box-shadow: inset 0 6px 14px rgba(0,0,0,0.95);
+  position: relative;
+}
+.cryptex-window-slot::after {
+  content: "";
+  position: absolute;
+  left: 4px; right: 4px; top: 50%; height: 34px;
+  transform: translateY(-50%);
+  border-top: 1.5px solid rgba(223,193,123,0.75);
+  border-bottom: 1.5px solid rgba(223,193,123,0.75);
+  background: linear-gradient(90deg, rgba(223,193,123,0.08), rgba(255,240,195,0.14), rgba(223,193,123,0.08));
+  pointer-events: none;
+}
+.cryptex-drum-col { display: flex; flex-direction: column; align-items: center; gap: 3px; user-select: none; }
+.cryptex-step-btn {
+  width: 100%; height: 20px; display: flex; align-items: center; justify-content: center;
+  color: #dfc17b; font-size: 9px; background: rgba(26,18,11,0.9); border: 1px solid rgba(166,124,55,0.45);
+  border-radius: 2px; cursor: pointer; transition: all 0.15s ease;
+}
+.cryptex-step-btn:hover { background: #6e4e22; color: #fff7e6; border-color: #dfc17b; }
+.cryptex-drum-wheel {
+  width: 100%; height: 92px; border-radius: 3px; overflow: hidden; position: relative; cursor: ns-resize;
+  background: linear-gradient(180deg, #160f08 0%, #6d4f22 18%, #d4b26a 38%, #f5e3b3 50%, #c69f53 62%, #5c411a 82%, #140d07 100%);
+  border-left: 2px solid #2b1d0e; border-right: 2px solid #2b1d0e;
+  box-shadow: inset 0 14px 14px -6px rgba(0,0,0,0.92), inset 0 -14px 14px -6px rgba(0,0,0,0.92);
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 5px 0;
+}
+.cryptex-drum-prev, .cryptex-drum-next {
+  font-family: 'Cinzel', serif; font-size: 11px; font-weight: 700; color: rgba(42,27,12,0.58);
+  transform: scaleY(0.72); line-height: 1;
+}
+.cryptex-drum-active {
+  font-family: 'Cinzel', serif; font-size: 21px; font-weight: 900; color: #1b1006;
+  text-shadow: 0 1px 0 rgba(255,250,235,0.75); line-height: 1; letter-spacing: 0.02em;
+}
+.cryptex-drum-era .cryptex-drum-active { font-size: 13px; letter-spacing: 0.06em; color: #6e1710; }
+.cryptex-spin-anim { animation: cryptexClick 0.22s cubic-bezier(0.22, 1, 0.36, 1); }
+@keyframes cryptexClick { 0% { transform: translateY(-7px); filter: brightness(1.18); } 100% { transform: translateY(0); filter: brightness(1); } }
+
+/* === ARTEFACT CRYPTEX EN LAITON CISÉLÉ === */
+.cryptex-vault-frame {
+  background: radial-gradient(ellipse at 50% 15%, #2c1d11 0%, #140d08 72%, #0a0604 100%);
+  border: 1.5px solid #9c7432;
+  box-shadow: inset 0 2px 20px rgba(0,0,0,0.9), inset 0 0 0 1px rgba(223,193,123,0.2), 0 10px 24px rgba(0,0,0,0.65);
+  position: relative;
+}
+.cryptex-corner-rivet {
+  position: absolute; width: 7px; height: 7px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff2cc, #b5893d 65%, #422c0d 100%);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.85);
+}
+.cryptex-brass-housing {
+  background: linear-gradient(180deg, #3d2810 0%, #9e7533 15%, #e5c883 30%, #75521f 50%, #c9a155 74%, #33210c 100%);
+  padding: 6px; border-radius: 6px; border: 1px solid #1c1107;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.8), inset 0 1px 1px rgba(255,246,220,0.7);
+}
+.cryptex-window-slot {
+  background: #0c0704; border-radius: 4px; padding: 6px 6px;
+  box-shadow: inset 0 6px 14px rgba(0,0,0,0.95); position: relative;
+}
+.cryptex-sightline {
+  position: absolute; left: 3px; right: 3px; top: 50%; height: 34px; transform: translateY(-50%);
+  border-top: 1.5px solid #dfc17b; border-bottom: 1.5px solid #dfc17b;
+  background: linear-gradient(90deg, rgba(139,38,29,0.18), rgba(255,238,190,0.12), rgba(139,38,29,0.18));
+  pointer-events: none; z-index: 5;
+}
+.cryptex-step-btn {
+  width: 100%; height: 19px; display: flex; align-items: center; justify-content: center;
+  color: #dfc17b; font-size: 8.5px; background: linear-gradient(180deg, #261a10, #140d08);
+  border: 1px solid rgba(184,139,64,0.45); border-radius: 2px; cursor: pointer;
+}
+.cryptex-step-btn:hover { background: #7a2219; color: #fbf4e4; border-color: #dfc17b; }
+.cryptex-drum-wheel {
+  width: 100%; height: 90px; border-radius: 3px; overflow: hidden; position: relative; cursor: ns-resize;
+  background: linear-gradient(180deg, #120b06 0%, #63461d 17%, #cca85e 36%, #f7e7be 50%, #c49c50 64%, #573d18 83%, #100a05 100%);
+  border-left: 2px solid #24170a; border-right: 2px solid #24170a;
+  box-shadow: inset 0 15px 13px -6px rgba(0,0,0,0.94), inset 0 -15px 13px -6px rgba(0,0,0,0.94);
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 5px 0;
+}
+.cryptex-drum-prev, .cryptex-drum-next {
+  font-family: 'Cinzel', serif; font-size: 10.5px; font-weight: 700; color: rgba(38,23,9,0.55);
+  transform: scaleY(0.7); line-height: 1;
+}
+.cryptex-drum-active {
+  font-family: 'Cinzel', serif; font-size: 20px; font-weight: 900; color: #1a0f05;
+  text-shadow: 0 1px 0 rgba(255,250,235,0.8); line-height: 1;
+}
+.cryptex-drum-era .cryptex-drum-active { font-size: 12px; letter-spacing: 0.06em; color: #781912; }
+.cryptex-tumble { animation: cryptexRoll 0.18s ease-out; }
+@keyframes cryptexRoll { 0% { transform: translateY(-6px); filter: brightness(1.2); } 100% { transform: translateY(0); filter: brightness(1); } }
+
+.book-clasp-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:35;width:42px;height:82px;display:flex;align-items:center;justify-content:center;font-family:'Cinzel',serif;font-size:30px;font-weight:700;color:#fbf4e4;background:linear-gradient(180deg,#4a3316 0%,#9e7533 25%,#6d1c14 52%,#26170b 100%);border:1.5px solid #dfc17b;box-shadow:0 8px 20px rgba(0,0,0,.75),inset 0 1px 1px rgba(255,245,215,.6);cursor:pointer;transition:all .2s ease}.book-clasp-arrow:hover{filter:brightness(1.2);transform:translateY(-50%) scale(1.05)}.book-clasp-left{left:8px;border-radius:4px 10px 10px 4px}.book-clasp-right{right:8px;border-radius:10px 4px 4px 10px}@media(max-width:768px){.book-clasp-arrow{width:30px;height:60px;font-size:22px}.book-clasp-left{left:2px}.book-clasp-right{right:2px}}
+
