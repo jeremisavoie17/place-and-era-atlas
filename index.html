@@ -320,7 +320,15 @@
         </div>
       </div>
 
-      <div class="real-book-stage relative">
+            <div class="real-book-stage relative pt-3">
+        <div id="book-PhysicalRibbons" class="book-ribbons-dock">
+          <button type="button" onclick="switchDossierTab('index')" id="ribbonIndexBtn" class="book-silk-ribbon ribbon-crimson" title="Ouvrir la Table des Matières">
+            <span>☰ Sommaire & Index</span>
+          </button>
+          <button type="button" onclick="switchDossierTab('strata')" id="ribbonStrataBtn" class="book-silk-ribbon ribbon-bronze" title="Découvrir les gens et la vie quotidienne à cette époque">
+            <span>⏳ L'Époque & Ses Gens</span>
+          </button>
+        </div>
         <button type="button" id="bookPrevBtn" onclick="stepBookChronicle(-1)" title="Récit précédent" class="book-clasp-arrow book-clasp-left">‹</button>
         <button type="button" id="bookNextBtn" onclick="stepBookChronicle(1)" title="Récit suivant" class="book-clasp-arrow book-clasp-right">›</button>
 
