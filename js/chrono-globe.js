@@ -144,22 +144,80 @@
         g.append('text').attr('y',31).attr('text-anchor','middle').attr('font-family','Cinzel, serif').attr('font-size','8').attr('font-weight','700').attr('fill','#f3dfb1').text(lb);
       });
     } else {
-      const placed = [];
+      const projected = [];
       vis.forEach(it => {
-        if (!isRegional2D && d3.geoDistance([it.lon,it.lat],[-globeRotation[0],-globeRotation[1]])>1.53) return;
-        const xy = proj([it.lon,it.lat]); if (!xy) return; const [px,py] = xy, sel = it.isMain && it.placeId===selectedPlaceId;
-        const g = pl.append('g').attr('class','cursor-pointer').attr('transform',`translate(${px.toFixed(1)},${py.toFixed(1)})`).on('click',ev=>{ev.stopPropagation();window.openUnifiedSubject(it.uid,it.isMain);});
-        if (sel) g.append('circle').attr('r',14).attr('fill','#8b2e24').attr('opacity',0.35);
-        g.append('circle').attr('r',sel?8:(it.isMain?6.5:5.2)).attr('fill',sel?'#8b2e24':(it.isMain?'#261d17':'#52341e')).attr('stroke','#f9f3e6').attr('stroke-width',1.8);
-        g.append('circle').attr('r',2).attr('fill','#dfc17b');
-        let dy = -13, cr = false;
-        for (const pv of placed) { if (Math.hypot(pv.x-px,pv.y-py)<(globeZoomFactor>=2.2?22:42)){cr=true;break;} if (Math.abs(pv.x-px)<84&&Math.abs((pv.y+pv.dy)-(py+dy))<17) dy=pv.dy<0?19:-28; }
-        if (!cr || sel) {
-          const st = it.title.length>20?it.title.slice(0,19)+'…':it.title, tw = Math.min(148,Math.max(72,st.length*6.2+16));
-          const tg = g.append('g').attr('transform',`translate(0,${dy})`);
-          tg.append('rect').attr('x',-tw/2).attr('y',-13).attr('width',tw).attr('height',15.5).attr('rx',6).attr('fill',sel?'#8b2e24':'#f9f3e6').attr('stroke','#261d17').attr('stroke-width',0.9);
-          tg.append('text').attr('y',-2.5).attr('text-anchor','middle').attr('font-family','Plus Jakarta Sans, sans-serif').attr('font-size','8.5').attr('font-weight','700').attr('fill',sel?'#fbf4e4':'#1c120c').text(st);
-          placed.push({x:px,y:py,dy});
+        if (!isRegional2D && d3.geoDistance([it.lon, it.lat], [-globeRotation[0], -globeRotation[1]]) > 1.53) return;
+        const xy = proj([it.lon, it.lat]);
+        if (xy) projected.push({ x: xy[0], y: xy[1], it });
+      });
+      const clusterRadius = globeZoomFactor >= 3.1 ? 30 : (globeZoomFactor >= 2.25 ? 50 : 78);
+      const used = new Array(projected.length).fill(false);
+      const clusters = [];
+      for (let i = 0; i < projected.length; i++) {
+        if (used[i]) continue;
+        used[i] = true;
+        const members = [projected[i]];
+        let sx = projected[i].x, sy = projected[i].y, added = true;
+        while (added) {
+          added = false;
+          const cx = sx / members.length, cy = sy / members.length;
+          for (let j = 0; j < projected.length; j++) {
+            if (used[j]) continue;
+            if (Math.hypot(projected[j].x - cx, projected[j].y - cy) <= clusterRadius) {
+              used[j] = true;
+              members.push(projected[j]);
+              sx += projected[j].x;
+              sy += projected[j].y;
+              added = true;
+            }
+          }
+        }
+        const avgLon = members.reduce((a, m) => a + m.it.lon, 0) / members.length;
+        const avgLat = members.reduce((a, m) => a + m.it.lat, 0) / members.length;
+        clusters.push({ x: sx / members.length, y: sy / members.length, avgLon, avgLat, members });
+      }
+      const occupiedBoxes = clusters.filter(c => c.members.length >= 2).map(c => ({ x: c.x, y: c.y, w: 42, h: 42 }));
+      clusters.forEach(cl => {
+        if (cl.members.length >= 2) {
+          const cnt = cl.members.length;
+          const rMain = Math.min(20, 14 + Math.log2(cnt) * 2.2);
+          const g = pl.append('g')
+            .attr('class', 'continent-cluster-badge')
+            .attr('transform', `translate(${cl.x.toFixed(1)},${cl.y.toFixed(1)})`)
+            .on('click', ev => {
+              ev.stopPropagation();
+              if (globeZoomFactor < 3.55 && !isRegional2D) {
+                flyTo(cl.avgLon, cl.avgLat, Math.min(3.75, globeZoomFactor * 1.55));
+              } else {
+                const sb = document.getElementById('globeCollectionStops');
+                const ce = document.getElementById('globeStopsCount');
+                if (ce) ce.textContent = `${cnt} sujet(s) ici`;
+                if (sb) {
+                  sb.innerHTML = cl.members.map(m => m.it).map(it => `<button type="button" onclick="openUnifiedSubject('${it.uid}',${it.isMain})" class="w-full text-left px-3 py-2 rounded-xs border transition-all flex items-center justify-between gap-2 cursor-pointer bg-[#1a120b]/90 border-[#dfc17b]/45 hover:border-[#dfc17b] text-[#fbf4e4]"><div class="min-w-0"><div class="font-engraved font-bold text-xs truncate">${it.title}</div><div class="font-editorial italic text-[11.5px] text-[#cbbca4] truncate">${it.eraLabel}</div></div><span class="shrink-0 px-1.5 py-0.5 rounded-xs text-[9px] font-engraved uppercase bg-[#120c08]/80 border border-[#dfc17b]/35 text-[#dfc17b]">${it.isMain ? 'Manuscrit' : it.code}</span></button>`).join('');
+                }
+              }
+            });
+          g.append('circle').attr('r', rMain + 5).attr('fill', '#8b261d').attr('fill-opacity', 0.22);
+          g.append('circle').attr('class', 'cluster-main').attr('r', rMain).attr('fill', '#6b1912').attr('stroke', '#dfc17b').attr('stroke-width', 2);
+          g.append('text').attr('y', 4.5).attr('text-anchor', 'middle').attr('font-family', 'Cinzel, serif').attr('font-size', '12.5').attr('font-weight', '700').attr('fill', '#fbf4e4').text(cnt);
+        } else {
+          const it = cl.members[0].it;
+          const px = cl.x, py = cl.y;
+          const sel = it.isMain && it.placeId === selectedPlaceId;
+          const g = pl.append('g').attr('class', 'cursor-pointer').attr('transform', `translate(${px.toFixed(1)},${py.toFixed(1)})`).on('click', ev => { ev.stopPropagation(); window.openUnifiedSubject(it.uid, it.isMain); });
+          if (sel) g.append('circle').attr('r', 14).attr('fill', '#8b2e24').attr('opacity', 0.35);
+          g.append('circle').attr('r', sel ? 8 : (it.isMain ? 6.5 : 5.2)).attr('fill', sel ? '#8b2e24' : (it.isMain ? '#261d17' : '#52341e')).attr('stroke', '#f9f3e6').attr('stroke-width', 1.8);
+          g.append('circle').attr('r', 2).attr('fill', '#dfc17b');
+          const st = it.title.length > 20 ? it.title.slice(0, 19) + '…' : it.title;
+          const tw = Math.min(148, Math.max(72, st.length * 6.2 + 16));
+          const labelY = py - 21;
+          const collides = occupiedBoxes.some(b => Math.abs(b.x - px) < (b.w / 2 + tw / 2 + 8) && Math.abs(b.y - labelY) < (b.h / 2 + 11));
+          if (!collides || sel) {
+            const tg = g.append('g').attr('transform', 'translate(0,-13)');
+            tg.append('rect').attr('x', -tw / 2).attr('y', -13).attr('width', tw).attr('height', 15.5).attr('rx', 6).attr('fill', sel ? '#8b2e24' : '#f9f3e6').attr('stroke', '#261d17').attr('stroke-width', 0.9);
+            tg.append('text').attr('y', -2.5).attr('text-anchor', 'middle').attr('font-family', 'Plus Jakarta Sans, sans-serif').attr('font-size', '8.5').attr('font-weight', '700').attr('fill', sel ? '#fbf4e4' : '#1c120c').text(st);
+            occupiedBoxes.push({ x: px, y: labelY, w: tw, h: 18 });
+          }
         }
       });
     }

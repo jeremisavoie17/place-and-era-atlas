@@ -1,0 +1,114 @@
+!function(){let e=null;function t(t){try{const n=window.AudioContext||window.webkitAudioContext;if(!n)return;e||(e=new n),
+"suspended"===e.state&&e.resume().catch((()=>{}));const a=e.currentTime,i=e.createOscillator(),s=e.createGain();i.type="triangle",
+i.frequency.setValueAtTime(160+14*(t||0),a),i.frequency.exponentialRampToValueAtTime(52,a+.045),s.gain.setValueAtTime(.18,a),
+s.gain.exponentialRampToValueAtTime(.001,a+.05),i.connect(s),s.connect(e.destination),i.start(a),i.stop(a+.055)}catch(e){}}const n=[{key:"all",idx:0,fr:
+"Tout l'Atlas",en:"All Atlas"},{key:"civilizations",idx:1,fr:"Cit\xe9s",en:"Cities"},{key:"prowess",idx:2,fr:"Prouesses",en:"Feats"},{key:"daily",idx:3,
+fr:"M\xe9tiers",en:"Crafts"},{key:"resources",idx:4,fr:"Routes",en:"Routes"},{key:"forgotten",idx:5,fr:"Lieux Oubli\xe9s",en:"Forgotten"},{key:"myths",
+idx:6,fr:"Mythes",en:"Myths"},{key:"turning",idx:7,fr:"Tournants",en:"Turning Points"}],a={italie:
+"italie italy rome tivoli pompei herculanum venise florence sicile latium",egypte:"egypte egypt gizeh nil pharaon karnak louxor alexandrie",inde:
+"inde india gujarat patan rani-ki-vav indus",ecosse:"ecosse scotland orcades skara brae",france:"france bretagne tevennec paris gaule"};let i=null,s=0,
+o="";const c=e=>String(e||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");function l(e){const t=String(e||""),
+n=/av\.\s*J|av\.\s*n|BC/i.test(t),a=t.match(/\b(\d{3,4})\b/);return a?n?-parseInt(a[1],10):parseInt(a[1],10):/antiquit|romain|pompei/i.test(t)?79:
+/renaissance/i.test(t)?1550:1100}function r(){if(!i||!i.length)return;const e=i[s],t=document.getElementById("panelArchivePage"),
+n=document.getElementById("bookSeqLabel"),a=document.getElementById("clearBookSearchBtn");if(a&&a.classList.remove("hidden"),
+e.isMain)t&&t.classList.add("hidden"),"function"==typeof switchDossierTab&&switchDossierTab("story"),"function"==typeof selectPlace&&selectPlace(e.id,!0);
+else{const n=e.raw;if(["panelStory","panelGames","panelQuiz","panelSheet","panelStrata","panelIndex"].forEach((e=>{const t=document.getElementById(e);
+t&&t.classList.add("hidden")})),t){t.classList.remove("hidden");const e=document.getElementById("archiveLeftPage"),
+a=document.getElementById("archiveRightPage");e&&a&&(e.innerHTML='<div class="arch-p-hdr"><p class="arch-p-kicker">Archive \xb7 '+(n.code||"")+
+'</p><p class="arch-p-sub">'+(n.eraPlace||"")+'</p></div><div class="arch-p-box"><p class="arch-p-kicker">L\'\xc9nigme</p><p class="arch-p-q">'+
+(n.question||n.title)+"</p></div>"+("number"==typeof n.lat?'<button type="button" onclick="openUnifiedSubject(\''+n.code+
+'\',false)" class="arch-p-btn">\u2922 Voir sur le Globe</button>':""),a.innerHTML='<div class="arch-p-hdr"><span class="arch-p-kicker">Page '+(s+1)+" / "+
+i.length+'</span></div><h2 class="arch-p-title">'+(n.title||"")+'</h2><p class="arch-p-body">'+(n.summary||n.pitch||n.angle||n.eraPlace||"")+
+'</p><div class="arch-p-nav"><button type="button" onclick="stepBookChronicle(-1)">\u2039 Pr\xe9c\xe9dente</button>'+
+'<button type="button" onclick="stepBookChronicle(1)" class="arch-p-next">Page suivante \u203a</button></div>')
+}
+}n&&(n.textContent="Recherche \xab "+o+" \xbb \xb7 Page "+(s+1)+" / "+i.length)}function d(){!function(){
+const e=document.getElementById("pascalinePlateWrap");if(!e)return;const n=["22.37%","39.87%","57.36%","74.67%","92.16%"],a=[];[{left:"11.38%",width:
+"9.75%",isEra:!0},{left:"28.87%",width:"9.56%",isEra:!1},{left:"46.37%",width:"9.37%",isEra:!1},{left:"63.96%",width:"9.27%",isEra:!1},{left:"81.45%",
+width:"9.18%",isEra:!1}].forEach(((t,i)=>{const s=document.createElement("div");s.className="pasc-win",s.style.left=t.left,s.style.width=t.width,
+s.dataset.col=String(i);const o=document.createElement("div");o.className="pasc-strip",(t.isEra?["AN","AV."]:["0","1","2","3","4","5","6","7","8",
+"9"]).forEach((e=>{const n=document.createElement("div");n.className="pasc-cell"+(t.isEra?" pasc-cell-era":"")+("AV."===e?" pasc-cell-bc":""),
+n.textContent=e,o.appendChild(n)})),s.appendChild(o),e.appendChild(s);const c=document.createElement("div");c.className="pasc-wheel",c.style.left=n[i],
+c.dataset.col=String(i);const l=document.createElement("div");l.className="pasc-wheel-teeth",c.appendChild(l),e.appendChild(c),a.push({win:s,strip:o,
+teeth:l,isEra:t.isEra,idx:0,toothOffset:0})}));const YNOW=(new Date).getFullYear();let i=YNOW;function s(e,n){const s=Math.max(-9999,Math.min(YNOW,Math.round(e)));i=s;
+const o=String(Math.abs(s)).padStart(4,"0"),c=[s<0?1:0,+o[0],+o[1],+o[2],+o[3]];let l=0;if(a.forEach(((e,t)=>{e.idx!==c[t]&&(e.toothOffset=(e.toothOffset+
+11*(c[t]-e.idx))%24,e.idx=c[t],l++),e.strip.style.transform="translateY("+-100*e.idx+"%)",e.teeth.style.transform="translateY("+e.toothOffset+"px)"})),
+n&&l>0)for(let e=0;e<Math.min(l,3);e++)setTimeout((()=>t(e)),42*e)}function o(e,t){const n=i;let a;if(0===e)a=0===n?-500:-n;else{const i=e-1,s=n<0?-1:1,
+o=String(Math.min(9999,Math.abs(n))).padStart(4,"0").split("").map(Number);o[i]=(o[i]+t+10)%10;let c=1e3*o[0]+100*o[1]+10*o[2]+o[3];s>0&&c>YNOW&&(c=YNOW),
+0===c&&(c=1),a=s*c}const s=document.getElementById("chronoYearInput");s&&(s.value=a),window.applyTypedYear(a)}const c=window.applyTypedYear;
+window.applyTypedYear=function(e,t){if(""===e||null==e)return;const n=Math.max(-9999,Math.min(YNOW,parseInt(e,10)));Number.isNaN(n)||(c&&c(n,t),s(n,!0))};
+const l=window.clearYearFilter;window.clearYearFilter=function(){l&&l(),s(YNOW,!0)};const r=window.spinRandomYearAndPlace;
+window.spinRandomYearAndPlace=function(){r&&r(),setTimeout((()=>{const e=document.getElementById("chronoYearInput");if(e&&""!==e.value){
+const t=parseInt(e.value,10);Number.isNaN(t)||s(t,!0)}}),120)};let d=null;e.addEventListener("pointerdown",(t=>{
+const n=t.target.closest(".pasc-win, .pasc-wheel");if(!n)return;const a=n.getBoundingClientRect();e.setPointerCapture(t.pointerId),d={col:
+parseInt(n.dataset.col,10),startY:t.clientY,relY:(t.clientY-a.top)/a.height,stepsDone:0}})),e.addEventListener("pointermove",(e=>{if(!d)return;
+const t=Math.trunc(-(e.clientY-d.startY)/20);if(t!==d.stepsDone){const e=t-d.stepsDone;d.stepsDone=t,o(d.col,e>0?1:-1)}})),e.addEventListener("pointerup",
+(e=>{d&&(Math.abs(e.clientY-d.startY)<5&&0===d.stepsDone&&o(d.col,d.relY<.5?1:-1),d=null)})),e.addEventListener("wheel",(e=>{
+const t=e.target.closest(".pasc-win, .pasc-wheel");t&&(e.preventDefault(),o(parseInt(t.dataset.col,10),e.deltaY<0?1:-1))}),{passive:!1}),s(YNOW,!1)}(),
+function(){const e=document.getElementById("sealManualScroller"),a=document.getElementById("sealCarouselTrack");if(!e||!a)return;function i(){
+const e="undefined"!=typeof lang&&"en"===lang?"en":"fr",t="undefined"!=typeof activeTheme?activeTheme:"all";a.innerHTML=n.map((n=>{const a=t===n.key,
+i=(100*n.idx/7).toFixed(3)+"%";return'<button type="button" data-theme="'+n.key+'" class="seal-item'+(a?" seal-item-active":"")+
+'"><span class="seal-medallion-ring"><span class="seal-medallion-img" style="background-position:'+i+' 50%"></span></span><span class="seal-plaque">'+
+("en"===e?n.en:n.fr)+"</span></button>"})).join("")}i();let s=!1,o=0,c=0,l=0;e.addEventListener("pointerdown",(t=>{s=!0,o=t.clientX,c=e.scrollLeft,l=0})),
+window.addEventListener("pointermove",(t=>{if(!s)return;const n=t.clientX-o;l=Math.max(l,Math.abs(n)),l>4&&(e.scrollLeft=c-n)})),
+window.addEventListener("pointerup",(e=>{if(s&&(s=!1,l<6)){const n=e.target.closest(".seal-item");n&&n.dataset.theme&&(t(1),
+window.clearBookSearchSequence(!0),window.filterByTheme(n.dataset.theme),i())}})),window.scrollSealBar=function(t){e.scrollBy({left:240*t,behavior:
+"smooth"})};const r=window.filterByTheme;window.filterByTheme=function(e){r&&r(e),i()};const d=window.setLanguage;window.setLanguage=function(e){d&&d(e),
+i()}}(),function(){window.handleQuestionSearch=function(){},window.executeBestMatchSearch=function(){
+const e=document.getElementById("questionSearchInput"),t=(e?e.value:"").trim();if(!t)return void window.clearBookSearchSequence(!1);const n=c(t),d=(a[n]?
+a[n]+" "+n:n).split(/\s+/).filter((e=>e.length>=3)),u=new Set,p=[];"undefined"!=typeof PLACES&&PLACES.forEach((e=>{const t=c([e.keywords,e.fr&&e.fr.title,
+e.fr&&e.fr.location,e.fr&&e.fr.narrative,e.en&&e.en.title,e.en&&e.en.location].join(" "));
+(t.includes(n)||a[n]&&d.some((e=>t.includes(e)))||d.every((e=>t.includes(e))))&&(u.add(e.id),p.push({isMain:!0,id:e.id,year:l(e.fr&&e.fr.era)}))})),
+"undefined"!=typeof BANQUE_SUJETS&&BANQUE_SUJETS.forEach((e=>{if(e.linkedPlaceId&&u.has(e.linkedPlaceId))return;const t=c([e.code,e.title,e.question,
+e.site,e.eraPlace,e.summary,e.pitch].join(" "));
+(t.includes(n)||a[n]&&d.some((e=>t.includes(e)))||d.every((e=>t.includes(e))))&&(e.linkedPlaceId&&"undefined"!=typeof PLACES
+&&PLACES.some((t=>t.id===e.linkedPlaceId))?
+(u.add(e.linkedPlaceId),p.push({isMain:!0,id:e.linkedPlaceId,year:l(e.eraPlace)})):p.push({isMain:!1,code:e.code,raw:e,year:l(e.eraPlace)}))})),p.length?
+(p.sort(((e,t)=>e.year-t.year)),i=p,s=0,o=t,r()):"function"==typeof showToast&&showToast("Aucun r\xe9cit trouv\xe9 pour \xab "+t+" \xbb")};
+const e=window.stepBookChronicle;window.stepBookChronicle=function(n){if(i&&i.length>0)return s=(s+n+i.length)%i.length,t(1),void r();e&&e(n)};
+const n=window.switchDossierTab;window.switchDossierTab=function(e){const t=document.getElementById("panelArchivePage");t&&t.classList.add("hidden"),
+n&&n(e)}}()}window.clearBookSearchSequence=function(e){i=null,s=0,o="";const t=document.getElementById("panelArchivePage");t&&t.classList.add("hidden");
+const n=document.getElementById("clearBookSearchBtn");n&&n.classList.add("hidden");const a=document.getElementById("questionSearchInput");
+a&&!e&&(a.value=""),e||"function"!=typeof switchDossierTab||switchDossierTab("story")},"loading"===document.readyState?
+document.addEventListener("DOMContentLoaded",(()=>setTimeout(d,100))):setTimeout(d,100)}();
+/*MIN_SEO*/ ;(function(){
+var F='Explorez le monde \u00e0 travers ses traces historiques d\x27\u00e9poque \u2014 manuscrits, fouilles et r\u00e9cits de voyage.';
+var E='Explore the world through authentic historical traces \u2014 manuscripts, excavations, and travel accounts.';
+function ui(){
+var e=(typeof lang!=='undefined'&&lang==='en'),g=function(i){return document.getElementById(i);};
+if(g('uiTagline'))g('uiTagline').textContent=e?E:F;
+if(g('uiMapKicker'))g('uiMapKicker').textContent=e?'Archival Cartography':'Cartographie d\x27archive';
+var t=g('uiMapTitle');if(t){t.textContent=e?'Historical Globe':'Globe Historique';var b=t.closest('.border-b');if(b)b.style.borderBottom='none';}
+var n=g('uiNavGlobeText');if(n){n.textContent=e?'The Manuscript':'Le Manuscrit';var a=n.closest('a');if(a)a.setAttribute('href','#manuscriptSection');}
+if(g('chronoEraSubLabel'))g('chronoEraSubLabel').textContent='';
+document.querySelectorAll('#bookNavRibbon [onclick*="switchDossierTab"]').forEach(function(x){x.style.display='none';});
+}
+var p=window.setLanguage;window.setLanguage=function(l){if(p)p(l);ui();};
+var c=window.clearYearFilter;window.clearYearFilter=function(){if(c)c();setTimeout(ui,20);};setTimeout(ui,160);})();
+/*DOM_V6*/ ;(function(){
+var g=function(i){return document.getElementById(i);},q=function(s){return document.querySelector(s);};
+var cs=g("chronoSection");if(cs){cs.className="lg:col-span-4 flex flex-col items-center justify-center p-4";
+cs.innerHTML="<p id=\"chronoEraLabel\" class=\"text-xs uppercase tracking-widest text-[#c8a45d] mb-3\">Chronologie</p>"
++"<p id=\"chronoEraSubLabel\" class=\"hidden\"></p>"
++"<div id=\"pascalinePlateWrap\" class=\"pascaline-wrap relative w-full max-w-[390px] mx-auto select-none\">"
++"<img src=\"assets/pascaline-plate.webp\" class=\"w-full h-auto block pointer-events-none\"></div>"
++"<input id=\"chronoYearInput\" type=\"hidden\"><div class=\"flex items-center gap-5 mt-4\">"
++"<button onclick=\"spinRandomYearAndPlace()\" class=\"px-3 py-1.5 border border-[#c8a45d]/40 text-[#e2c792] text-xs\">\u2726 AU HASARD</button>"
++"<button onclick=\"clearYearFilter()\" class=\"px-3 py-1.5 text-[#c8a45d] text-xs\">\u2756 TOUT VOIR</button></div>";}
+var cl=g("collectionsSection");if(cl){cl.className="mt-6 pt-2";
+cl.innerHTML="<div class=\"seal-manual-wrap flex items-center justify-center gap-2 mx-auto px-2\">"
++"<button onclick=\"scrollSealBar(-1)\" class=\"seal-nav-btn px-2 text-2xl text-[#c8a45d]\">\u2039</button>"
++"<div id=\"sealManualScroller\" class=\"seal-manual-scroller overflow-x-auto\">"
++"<div id=\"sealCarouselTrack\" class=\"seal-carousel-track\"></div></div>"
++"<button onclick=\"scrollSealBar(1)\" class=\"seal-nav-btn px-2 text-2xl text-[#c8a45d]\">\u203a</button></div>";}
+/*P2*/ document.head.insertAdjacentHTML("beforeend",
+"<style>header{border:0!important}#globeSection,#atlasViewport{background:#030201!important}</style>");
+var e=g("heroQuickPrompts");if(e)e.remove();e=q(".interlude-ornament-wrap");if(e)e.remove();
+e=q(".book-divider-stage");if(e)e.style.height="480px";
+var i=g("questionSearchInput"),s=i&&i.closest(".pt-3"),t=g("bookTabBar");
+if(s&&t){t.parentNode.insertAdjacentElement("beforebegin",s);s.className="max-w-xl mx-auto px-3 pt-4 mb-4";
+if(!g("clearBookSearchBtn"))i.insertAdjacentHTML("afterend",
+"<button id=\"clearBookSearchBtn\" onclick=\"clearBookSearchSequence(false)\" class=\"hidden text-xs text-[#c8a45d] px-2\">\u2715</button>");}
+var w=g("panelStory");if(w&&!g("panelArchivePage"))w.insertAdjacentHTML("beforebegin",
+"<div id=\"panelArchivePage\" class=\"hidden grid grid-cols-1 lg:grid-cols-2 gap-8 relative z-10\">"
++"<div id=\"archiveLeftPage\"></div><div id=\"archiveRightPage\"></div></div>");})();
