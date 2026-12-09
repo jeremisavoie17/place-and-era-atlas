@@ -886,3 +886,12 @@ border-radius: 2px; cursor: pointer; }
 #mapModeBadge, #activeYearHeaderBadge, #uiMapHint, #globeZoomHintPill, #chronoYearInput, a[href="#erasSection"] { display:none !important; }
 #globeSection .border-b { border-bottom:none !important; padding-bottom:0 !important; }
 #chronoEraSubLabel:empty { display:none !important; }
+
+/*V8_UX*/ #bookNavRibbon{display:none!important}#collectionsSection{padding:16px 0 20px!important}
+.book-divider-stage{height:260px!important}@media(min-width:768px){.book-divider-stage{height:380px!important}}
+#manuscriptSection>.max-w-xl,#manuscriptSection>.max-w-7xl{max-width:660px!important;width:100%;margin:0 auto 10px!important;padding:0 12px!important}
+#bookTabBar{display:grid!important;grid-template-columns:1fr 1fr;width:100%!important;gap:8px;padding:6px;border-radius:6px}
+@media(min-width:540px){#bookTabBar{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#bookTabBar>button{width:100%;display:flex;align-items:center;justify-content:center;white-space:nowrap;padding:9px 8px}
+/*V9_UX*/ a[href="#gazetteSection"],#mapActiveBadge{display:none!important}#tabBtnIndex{order:-1}
+/*V10C*/ .ix-r{width:100%;text-align:left;padding:9px 12px;border-radius:2px;border:1px solid rgba(139,107,62,.35);background:rgba(239,225,194,.65);color:#1c1108;display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;margin-top:7px}.ix-r:hover{background:#e5d2aa}.ix-on,.ix-on:hover{background:#8b261d;color:#fbf4e4;border-color:#8b261d}.ix-b{font-family:Cinzel,serif;font-size:11.5px;font-weight:700}.ix-s{font-style:italic;font-size:12px;color:#4a3725}.ix-on .ix-s{color:#f5ead2}.ix-n{font-family:Cinzel,serif;font-size:11px;font-weight:700;padding:2px 8px;border-radius:2px;background:rgba(218,197,156,.75);color:#3b2816}.ix-on .ix-n{background:rgba(28,17,8,.35);color:#dfc17b}
