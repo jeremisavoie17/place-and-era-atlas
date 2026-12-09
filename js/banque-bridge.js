@@ -2,7 +2,7 @@
    PONT AUTOMATIQUE : BANQUE DE SUJETS (87) & AFFILIATION -> SITE PLACE & ERA
    Genere automatiquement par synchroniser_site_depuis_banque.py
    ========================================================================== */
-const BANQUE_META = {"syncedAt": "2026-12-09T19:50:14Z", "totalBanque": 87, "totalGlobe": 16};
+const BANQUE_META = {"syncedAt": "2026-12-09T21:42:05Z", "totalBanque": 87, "totalGlobe": 16};
 const BANQUE_SUJETS = [
   {
     "code": "S-03",
@@ -3251,6 +3251,18 @@ const EXTRA_PLACES = [
         "code": "s06-le-phare-de-tevenn",
         "labelFr": "Veille solitaire au petit matin depuis la galerie de Tévennec face aux courants croisant vers l'île de Sein (v. 1890)",
         "labelEn": "Veille solitaire au petit matin depuis la galerie de Tévennec face aux courants croisant vers l'île de Sein (v. 1890)"
+      },
+      {
+        "driveId": "1oBK3lYm2_0i8Un15D_bjzHeiZt7ylOpd",
+        "code": "s06-le-phare-de-tevenn",
+        "labelFr": "Maçons bretons profitant de l'étale sur l'écueil de Tévennec pour sceller au fer les premières assises de granit (1872)",
+        "labelEn": "Maçons bretons profitant de l'étale sur l'écueil de Tévennec pour sceller au fer les premières assises de granit (1872)"
+      },
+      {
+        "driveId": "1R9vNrchFX-YYxf2kV2wMumeOPMZ9OxTH",
+        "code": "s06-le-phare-de-tevenn",
+        "labelFr": "Février 1910 à Tévennec : techniciens des Phares installant les cuves de gaz comprimé du premier feu permanent sans gardien",
+        "labelEn": "Février 1910 à Tévennec : techniciens des Phares installant les cuves de gaz comprimé du premier feu permanent sans gardien"
       }
     ],
     "fr": {
@@ -3469,6 +3481,12 @@ const EXTRA_PLACES = [
         "code": "s51-oracle-de-delphes-",
         "labelFr": "Lumière de l'aube sur le pronaos dorique du temple d'Apollon et l'autel de Chios au cœur du sanctuaire de Delphes",
         "labelEn": "Lumière de l'aube sur le pronaos dorique du temple d'Apollon et l'autel de Chios au cœur du sanctuaire de Delphes"
+      },
+      {
+        "driveId": "1mXoip1Lk4Ra9vGXFxJCXW50yFSIcEviJ",
+        "code": "s51-oracle-de-delphes-",
+        "labelFr": "Ablutions rituelles à la fontaine Castalie taillée dans la gorge rocheuse de Delphes : aîné, mère et enfants",
+        "labelEn": "Ablutions rituelles à la fontaine Castalie taillée dans la gorge rocheuse de Delphes : aîné, mère et enfants"
       }
     ],
     "fr": {
