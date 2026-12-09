@@ -2,7 +2,7 @@
    PONT AUTOMATIQUE : BANQUE DE SUJETS (87) & AFFILIATION -> SITE PLACE & ERA
    Genere automatiquement par synchroniser_site_depuis_banque.py
    ========================================================================== */
-const BANQUE_META = {"syncedAt": "2026-12-09T17:11:52Z", "totalBanque": 87, "totalGlobe": 16};
+const BANQUE_META = {"syncedAt": "2026-12-09T17:39:15Z", "totalBanque": 87, "totalGlobe": 16};
 const BANQUE_SUJETS = [
   {
     "code": "S-03",
@@ -1585,10 +1585,58 @@ const EXTRA_PLACES = [
     "keywords": "shibam yemen hadramaout terre crue gratte ciel desert brique soleil chaux architecture",
     "shots": [
       {
-        "driveId": "1MJg_En2FuvIodkPKxDAbSadqTsBeYyB9",
-        "code": "Shibam · XVIe s.",
-        "labelFr": "Tours de terre crue face au wadi Hadramaout",
-        "labelEn": "Mud-brick tower houses above Wadi Hadramawt"
+        "driveId": "1SjMu0Dz7E8xOsV-yB9qSc4lyBdrezgoh",
+        "code": "s80-shibam-f01-moulage",
+        "labelFr": "Moulage au sol des briques de terre crue et paille (madar) au pied des remparts de Shibam (XVIe s.)",
+        "labelEn": "Moulage au sol des briques de terre crue et paille (madar) au pied des remparts de Shibam (XVIe s.)"
+      },
+      {
+        "driveId": "1fTmbV1JWx5VdmmZmTanTUXUfVdP0Aptr",
+        "code": "s80-shibam-f02-enduit-",
+        "labelFr": "Artisans polissant l'enduit etanche a la chaux blanche (noora) au sommet des maisons-tours de Shibam",
+        "labelEn": "Artisans polissant l'enduit etanche a la chaux blanche (noora) au sommet des maisons-tours de Shibam"
+      },
+      {
+        "driveId": "1cbFiEyEJrw3xrtapCrN0Lp_F0qLGwZE-",
+        "code": "s80-shibam-f03-generat",
+        "labelFr": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh",
+        "labelEn": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh"
+      },
+      {
+        "driveId": "1GLeFzvDObFvyRzrrVzCoOzKyTCoMevky",
+        "code": "s80-shibam-f04-transpo",
+        "labelFr": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam",
+        "labelEn": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam"
+      },
+      {
+        "driveId": "19HOHXg8aZDYcowXP7Yf4eDoLBSz8gm-T",
+        "code": "s80-shibam-f05-strates",
+        "labelFr": "Maitre macon (mu'allim) et marchand hadrami face aux porteurs d'eau dans une ruelle ombragee de Shibam",
+        "labelEn": "Maitre macon (mu'allim) et marchand hadrami face aux porteurs d'eau dans une ruelle ombragee de Shibam"
+      },
+      {
+        "driveId": "1HAJohfE_h8TJmKbY99PBHyosWBI-rDnJ",
+        "code": "s80-shibam-f06-aliment",
+        "labelFr": "Cuisine domestique a Shibam (XVIe s.) : pain plat au four d'argile tannour, dattes et miel de jujubier",
+        "labelEn": "Cuisine domestique a Shibam (XVIe s.) : pain plat au four d'argile tannour, dattes et miel de jujubier"
+      },
+      {
+        "driveId": "1Zzsa3hw6O9y7u2RbQlb94TOoo7ODr0dg",
+        "code": "s80-shibam-f07-charpen",
+        "labelFr": "Menuisiers hadramis sculptant moucharabiehs et serrures a chevilles en bois dur d'ilb a Shibam",
+        "labelEn": "Menuisiers hadramis sculptant moucharabiehs et serrures a chevilles en bois dur d'ilb a Shibam"
+      },
+      {
+        "driveId": "1vY_dllpaNMa9bMTCDdvb-fHv21Hv7Z94",
+        "code": "s80-shibam-f08-irrigat",
+        "labelFr": "Canaux de derivation des crues saisonnieres nourrissant les palmeraies et champs de sorgho sous Shibam",
+        "labelEn": "Canaux de derivation des crues saisonnieres nourrissant les palmeraies et champs de sorgho sous Shibam"
+      },
+      {
+        "driveId": "1M6f3qtxJkg0EUKLKQAYviKqegV0GIDB1",
+        "code": "s80-shibam-f09-puisage",
+        "labelFr": "Puisage de l'eau a la poulie de bois et remplissage des outres en peau de chevre au pied des tours de Shibam",
+        "labelEn": "Puisage de l'eau a la poulie de bois et remplissage des outres en peau de chevre au pied des tours de Shibam"
       }
     ],
     "fr": {
@@ -1779,10 +1827,58 @@ const EXTRA_PLACES = [
     "keywords": "red bay labrador baleine basque baril huile eclairage europe tonnellerie galion detroit belle isle",
     "shots": [
       {
-        "driveId": "194ANhNhvWIiTovP5JHfWrDV_p-jCDf40",
-        "code": "Red Bay · XVIe s.",
-        "labelFr": "Tonnellerie et fours à huile basques au Labrador",
-        "labelEn": "Basque cooperage and tryworks in Labrador"
+        "driveId": "10A_0VyzhunhozW8M-OR1ehkrMwtcgLak",
+        "code": "perb001-red-bay-la-lum",
+        "labelFr": "À hauteur d'yeux d'un habitant découvrant Red Bay · La lumière en baril en pleine vie (Red Bay, Labrador, détroit de Belle-Isle, XVIe siècle)",
+        "labelEn": "À hauteur d'yeux d'un habitant découvrant Red Bay · La lumière en baril en pleine vie (Red Bay, Labrador, détroit de Belle-Isle, XVIe siècle)"
+      },
+      {
+        "driveId": "17bNiBXN_UvP8WqNulp4jSral0PXRZ6en",
+        "code": "perb001-red-bay-la-lum",
+        "labelFr": "Générations réunies à Red Bay · La lumière en baril : aîné, mère enceinte, bébé emmailloté et enfants",
+        "labelEn": "Générations réunies à Red Bay · La lumière en baril : aîné, mère enceinte, bébé emmailloté et enfants"
+      },
+      {
+        "driveId": "1RildLsk6VAU1Jj5MxUDuI44g_R71e9qL",
+        "code": "perb001-red-bay-la-lum",
+        "labelFr": "Artisans et bâtisseurs à l'œuvre sur Red Bay · La lumière en baril selon les techniques d'époque",
+        "labelEn": "Artisans et bâtisseurs à l'œuvre sur Red Bay · La lumière en baril selon les techniques d'époque"
+      },
+      {
+        "driveId": "1nsy1wYi-XGeUFQXHtCDTwk5dIVLo2TGZ",
+        "code": "perb001-red-bay-la-lum",
+        "labelFr": "Acheminement des matériaux et moyens de transport d'époque autour de Red Bay · La lumière en baril",
+        "labelEn": "Acheminement des matériaux et moyens de transport d'époque autour de Red Bay · La lumière en baril"
+      },
+      {
+        "driveId": "1u1oj6Q_R9q8G5i1-bPIxcTrRQeAiQea2",
+        "code": "perb001-red-bay-f01-fo",
+        "labelFr": "Fours de fonte basques sur Saddle Island : chauffe des chaudrons de cuivre sous abri de tuiles rouges (v. 1565)",
+        "labelEn": "Fours de fonte basques sur Saddle Island : chauffe des chaudrons de cuivre sous abri de tuiles rouges (v. 1565)"
+      },
+      {
+        "driveId": "1mH1D8lKbBKkN0abiVey01o3f5oOoXXSR",
+        "code": "perb001-red-bay-f02-to",
+        "labelFr": "Maîtres tonneliers basques et jeunes apprentis assemblant les barriques de chêne (barrikak) à Red Bay",
+        "labelEn": "Maîtres tonneliers basques et jeunes apprentis assemblant les barriques de chêne (barrikak) à Red Bay"
+      },
+      {
+        "driveId": "1Xce8hIgt6zSydbLCLOGWplLEE4EraKmd",
+        "code": "perb001-red-bay-f03-tr",
+        "labelFr": "Chaloupes baleinières basques (txalupak) et roulage des barriques vers le galion dans la baie",
+        "labelEn": "Chaloupes baleinières basques (txalupak) et roulage des barriques vers le galion dans la baie"
+      },
+      {
+        "driveId": "1FgY5HgrH9jKfKzsMGGSNX-7BsVC1hhA2",
+        "code": "perb001-red-bay-f04-st",
+        "labelFr": "Armateur basque et écrivain de bord comptant les barriques d'huile face aux charpentiers et dépeceurs",
+        "labelEn": "Armateur basque et écrivain de bord comptant les barriques d'huile face aux charpentiers et dépeceurs"
+      },
+      {
+        "driveId": "1JuewiRLnUNuufBa3jQT41QY5UIRVlkK_",
+        "code": "perb001-red-bay-f05-ge",
+        "labelFr": "Transmission entre générations à Red Bay : vieux calfat basque formant les jeunes mousses (mutilak)",
+        "labelEn": "Transmission entre générations à Red Bay : vieux calfat basque formant les jeunes mousses (mutilak)"
       }
     ],
     "fr": {
@@ -1973,10 +2069,28 @@ const EXTRA_PLACES = [
     "keywords": "grand pre acadie aboiteau digue maree baie fundy clapet terres agricoles sel eau douce nouvelle ecosse",
     "shots": [
       {
-        "driveId": "1lmwEPCm3Gy0fhgD4zHLr748cz0SEIqC_",
-        "code": "Grand-Pré · XVIIe s.",
-        "labelFr": "Digues de mottes et coffre d'aboiteau acadien",
-        "labelEn": "Acadian sod dykes and wooden aboiteau sluice"
+        "driveId": "1uiWU-j--cy3n6SsS-eYCmjie1LVEzIFL",
+        "code": "s82-les-aboiteaux-acad",
+        "labelFr": "À hauteur d'yeux d'un habitant découvrant Les aboiteaux acadiens de Grand-Pré en pleine vie (Bassin des Mines, Acadie (Nouvelle-Écosse), XVIIe–XVIIIe siècles)",
+        "labelEn": "À hauteur d'yeux d'un habitant découvrant Les aboiteaux acadiens de Grand-Pré en pleine vie (Bassin des Mines, Acadie (Nouvelle-Écosse), XVIIe–XVIIIe siècles)"
+      },
+      {
+        "driveId": "1xtKFBH6ZXY_g18bqgc0Tn8Ytt5SykVxg",
+        "code": "s82-les-aboiteaux-acad",
+        "labelFr": "Générations réunies à Les aboiteaux acadiens de Grand-Pré : aîné, mère enceinte, bébé emmailloté et enfants",
+        "labelEn": "Générations réunies à Les aboiteaux acadiens de Grand-Pré : aîné, mère enceinte, bébé emmailloté et enfants"
+      },
+      {
+        "driveId": "1zIOl9J1-0ohN4fRnISCbxRY-nX80rGpQ",
+        "code": "s82-les-aboiteaux-acad",
+        "labelFr": "Artisans et bâtisseurs à l'œuvre sur Les aboiteaux acadiens de Grand-Pré selon les techniques d'époque",
+        "labelEn": "Artisans et bâtisseurs à l'œuvre sur Les aboiteaux acadiens de Grand-Pré selon les techniques d'époque"
+      },
+      {
+        "driveId": "1-YBg50E4jo4LnGZ-IRQAFjURF0yDB2G9",
+        "code": "s82-les-aboiteaux-acad",
+        "labelFr": "Acheminement des matériaux et moyens de transport d'époque autour de Les aboiteaux acadiens de Grand-Pré",
+        "labelEn": "Acheminement des matériaux et moyens de transport d'époque autour de Les aboiteaux acadiens de Grand-Pré"
       }
     ],
     "fr": {
@@ -2167,10 +2281,58 @@ const EXTRA_PLACES = [
     "keywords": "grand zimbabwe granit pierre seche sans mortier enclos tour conique afrique australe shona or commerce",
     "shots": [
       {
-        "driveId": "1pkjNj-i-wvgTIEYHJ31oZZgdiKAdzCfl",
-        "code": "Grand Enclos · XIVe s.",
-        "labelFr": "Murailles courbes en granit ajusté sans mortier",
-        "labelEn": "Curved dry-stone granite walls of the Great Enclosure"
+        "driveId": "158OMVlqLQeI9VrpHgYdQc0rjTD-wBXwt",
+        "code": "s83-grand-zimbabwe-f01",
+        "labelFr": "Extraction thermique du granit et taille aux percuteurs de dolerite par les carriers Shona (XIVe s.)",
+        "labelEn": "Extraction thermique du granit et taille aux percuteurs de dolerite par les carriers Shona (XIVe s.)"
+      },
+      {
+        "driveId": "134A_1rNdNfiq3fOzPaIiKmKafVvKKTmK",
+        "code": "s83-grand-zimbabwe-f02",
+        "labelFr": "Maitres macons Shona elevant sans mortier la frise en chevrons de la Grande Enceinte de Grand Zimbabwe",
+        "labelEn": "Maitres macons Shona elevant sans mortier la frise en chevrons de la Grande Enceinte de Grand Zimbabwe"
+      },
+      {
+        "driveId": "1D3o717My8Qmn3NY5yvBrJnaeMYXYn6xe",
+        "code": "s83-grand-zimbabwe-f03",
+        "labelFr": "Famille Shona devant les maisons circulaires en argile dhaka polie au coeur de Grand Zimbabwe (XIVe s.)",
+        "labelEn": "Famille Shona devant les maisons circulaires en argile dhaka polie au coeur de Grand Zimbabwe (XIVe s.)"
+      },
+      {
+        "driveId": "1spohouart_D-78PI3rfc8VxmIgM_-Hm9",
+        "code": "s83-grand-zimbabwe-f04",
+        "labelFr": "Dignitaires de la cour royale pres de la Tour Conique et porteurs de granit dans le couloir de pierre",
+        "labelEn": "Dignitaires de la cour royale pres de la Tour Conique et porteurs de granit dans le couloir de pierre"
+      },
+      {
+        "driveId": "1QnvdgiqNfCVisstnqmrHX4W63xWGfBkJ",
+        "code": "s83-grand-zimbabwe-f05",
+        "labelFr": "Boeufs Sanga et porteurs acheminant vivres et blocs de granit vers le complexe de la Colline",
+        "labelEn": "Boeufs Sanga et porteurs acheminant vivres et blocs de granit vers le complexe de la Colline"
+      },
+      {
+        "driveId": "15BMvtSPs75zggrYnOMrtbpbWR1J3Ip79",
+        "code": "s83-grand-zimbabwe-f06",
+        "labelFr": "Cuisine quotidienne a Grand Zimbabwe (XIVe s.) : bouillie de mil et sorgho en poterie noire et lait caille",
+        "labelEn": "Cuisine quotidienne a Grand Zimbabwe (XIVe s.) : bouillie de mil et sorgho en poterie noire et lait caille"
+      },
+      {
+        "driveId": "1NnWm5exkhxzZFouBnS8oAbWliI6QHPWY",
+        "code": "s83-grand-zimbabwe-f07",
+        "labelFr": "Maitres forgerons Shona actionnant les soufflets en peau de chevre pour forger houes de fer et parures",
+        "labelEn": "Maitres forgerons Shona actionnant les soufflets en peau de chevre pour forger houes de fer et parures"
+      },
+      {
+        "driveId": "1a2dpQfbJ8MB_CS4Q7bgjaPKHvovkZ7GK",
+        "code": "s83-grand-zimbabwe-f08",
+        "labelFr": "Sculpteur royal faconnant dans la steatite un oiseau emblematique sur monolithe a Grand Zimbabwe",
+        "labelEn": "Sculpteur royal faconnant dans la steatite un oiseau emblematique sur monolithe a Grand Zimbabwe"
+      },
+      {
+        "driveId": "1xQeyAqXItide8AAslmW73D0xJhZeisC_",
+        "code": "s83-grand-zimbabwe-f09",
+        "labelFr": "Commerce de l'ocean Indien a Grand Zimbabwe : perles de verre, cotonnades et celadon chinois contre or",
+        "labelEn": "Commerce de l'ocean Indien a Grand Zimbabwe : perles de verre, cotonnades et celadon chinois contre or"
       }
     ],
     "fr": {
@@ -2339,10 +2501,58 @@ const EXTRA_PLACES = [
     "keywords": "zigong sichuan chine sel puits forage bambou gaz naturel saumure shenhai treuil",
     "shots": [
       {
-        "driveId": "1zIZzU2YXVtzFnjo21h4n0SlvfjYkxQB5",
-        "code": "Zigong · Puits Shenhai",
-        "labelFr": "Chevalements de bois haubanés et conduites de bambou",
-        "labelEn": "Lashed timber derricks and bamboo pipelines of Zigong"
+        "driveId": "1uO7fYhZuK3paGEUM7ndojeexhWI_Lek0",
+        "code": "s84-zigong-f01-foreurs",
+        "labelFr": "Foreurs du Sichuan actionnant au pied le balancier sous le derrick en sapin ligature de Zigong (1835)",
+        "labelEn": "Foreurs du Sichuan actionnant au pied le balancier sous le derrick en sapin ligature de Zigong (1835)"
+      },
+      {
+        "driveId": "1SxC5wxRG4QIRfW2pCDGqYu9WmFWBegFz",
+        "code": "s84-zigong-f02-outilla",
+        "labelFr": "Artisans du bambou de Zigong ligaturant et calfant un pipeline au mastic d'huile de tung et chaux",
+        "labelEn": "Artisans du bambou de Zigong ligaturant et calfant un pipeline au mastic d'huile de tung et chaux"
+      },
+      {
+        "driveId": "1DzCDc2rmHk87sUbXWbg4wkQN0ty2dkM1",
+        "code": "s84-zigong-f03-generat",
+        "labelFr": "Famille de sauniers de Zigong devant la halle d'evaporation chauffee au gaz de bambou : aine, mere et enfants",
+        "labelEn": "Famille de sauniers de Zigong devant la halle d'evaporation chauffee au gaz de bambou : aine, mere et enfants"
+      },
+      {
+        "driveId": "1nQMVSTz8W1tO1cY_AFlEHEiIgdcrxoac",
+        "code": "s84-zigong-f04-strates",
+        "labelFr": "Marchand de sel du Sichuan et commis au boulier inspectant les sauniers et porteurs de paniers a Zigong",
+        "labelEn": "Marchand de sel du Sichuan et commis au boulier inspectant les sauniers et porteurs de paniers a Zigong"
+      },
+      {
+        "driveId": "1fx1n9oYEZfH1Q3NEghntYFmlw-g6B1x8",
+        "code": "s84-zigong-f05-aliment",
+        "labelFr": "Repas des foreurs et sauniers de Zigong (v. 1840) : bols de riz fumant, legumes saumures, tofu et the en bambou",
+        "labelEn": "Repas des foreurs et sauniers de Zigong (v. 1840) : bols de riz fumant, legumes saumures, tofu et the en bambou"
+      },
+      {
+        "driveId": "19bt3R6LLBd5ZkFsGm7K_rPM3Fd1wRrgM",
+        "code": "s84-zigong-f06-forge-t",
+        "labelFr": "Forgerons de Zigong martelant les longs trepans de forage en fer et griffes de repechage souterrain",
+        "labelEn": "Forgerons de Zigong martelant les longs trepans de forage en fer et griffes de repechage souterrain"
+      },
+      {
+        "driveId": "1Shf6KhuS3VFbD1HkaR8Nhz3T3GsCsTIp",
+        "code": "s84-zigong-f07-tube-pu",
+        "labelFr": "Tube de puisage en bambou geant a clapet de cuir deversant la saumure profonde dans le canal de decantation",
+        "labelEn": "Tube de puisage en bambou geant a clapet de cuir deversant la saumure profonde dans le canal de decantation"
+      },
+      {
+        "driveId": "10ElXJMxamSoaTu4YstatT9dmteabzm6F",
+        "code": "s84-zigong-f08-transpo",
+        "labelFr": "Chargement des paniers de sel blanc sur les jonques en bois de la riviere Fuxi au pied des derricks de Zigong",
+        "labelEn": "Chargement des paniers de sel blanc sur les jonques en bois de la riviere Fuxi au pied des derricks de Zigong"
+      },
+      {
+        "driveId": "11weoqBVB2czjZ0mW1_62PXRt3WGIdRVA",
+        "code": "s84-zigong-f09-transpo",
+        "labelFr": "Grand tambour de treuil tire par buffles d'eau et reseau de pipelines en bambou sur chevalets a Zigong",
+        "labelEn": "Grand tambour de treuil tire par buffles d'eau et reseau de pipelines en bambou sur chevalets a Zigong"
       }
     ],
     "fr": {
@@ -2533,10 +2743,58 @@ const EXTRA_PLACES = [
     "keywords": "al jazari horloge elephant automate eau flotteur 1206 diyarbakir mecanique engrenage dragon scribe",
     "shots": [
       {
-        "driveId": "1VAAJrpKlhUZ7aRENlom7kus677ZmpxpQ",
-        "code": "Amid · 1206",
-        "labelFr": "L'Horloge à éléphant décrite par Al-Jazari en 1206",
-        "labelEn": "Al-Jazari's Elephant Water Clock (1206)"
+        "driveId": "1zXRb_ytdlPyyPog60Ujo5NPUIlVhgbVr",
+        "code": "s85-al-jazari-f01-al-j",
+        "labelFr": "Al-Jazari et ses apprentis calibrant le bol flotteur perce (tarjahar) dans le bassin de l'elephant a Amid (1206)",
+        "labelEn": "Al-Jazari et ses apprentis calibrant le bol flotteur perce (tarjahar) dans le bassin de l'elephant a Amid (1206)"
+      },
+      {
+        "driveId": "1WuC_3K8RNZniywU4re5I35QA0dj7qQO1",
+        "code": "s85-al-jazari-f02-outi",
+        "labelFr": "Etabli d'horloger hydraulique a Diyarbakir (1206) : serpents de laiton, billes de bronze, poulies et manuscrit",
+        "labelEn": "Etabli d'horloger hydraulique a Diyarbakir (1206) : serpents de laiton, billes de bronze, poulies et manuscrit"
+      },
+      {
+        "driveId": "1AKsSd8ZEwNzQq3_hlKpM-54XX6ylMSLa",
+        "code": "s85-al-jazari-f03-stra",
+        "labelFr": "Demonstration de l'horloge a elephant devant le souverain artuqide a Amid et les artisans chaudronniers (1206)",
+        "labelEn": "Demonstration de l'horloge a elephant devant le souverain artuqide a Amid et les artisans chaudronniers (1206)"
+      },
+      {
+        "driveId": "17hqAIavzlcJloqfOa3vk5YZO54lev40P",
+        "code": "s85-al-jazari-f04-gene",
+        "labelFr": "Vie quotidienne dans le quartier des dinandiers de basalte noir d'Amid (1206) : aine, mere enceinte et enfants",
+        "labelEn": "Vie quotidienne dans le quartier des dinandiers de basalte noir d'Amid (1206) : aine, mere enceinte et enfants"
+      },
+      {
+        "driveId": "1vG0KW6LCe2c3kSG7UwgHMXT_1eyufW8n",
+        "code": "s85-al-jazari-f05-tran",
+        "labelFr": "Acheminement sur charrette a bras et mules du corps d'elephant en cuivre martele sous les portes d'Amid",
+        "labelEn": "Acheminement sur charrette a bras et mules du corps d'elephant en cuivre martele sous les portes d'Amid"
+      },
+      {
+        "driveId": "1uYLqfgtRyPeGYYRzWXps614ly0JSssiH",
+        "code": "s85-al-jazari-f06-alim",
+        "labelFr": "Repas d'atelier a Amid (1206) : pain plat au sesame, ragout de lentilles, grenades, pistaches et aiguiere de cuivre",
+        "labelEn": "Repas d'atelier a Amid (1206) : pain plat au sesame, ragout de lentilles, grenades, pistaches et aiguiere de cuivre"
+      },
+      {
+        "driveId": "1neEpG0_legDfB2eSK_X34FKhmb4nZDf_",
+        "code": "s85-al-jazari-f07-enlu",
+        "labelFr": "Al-Jazari tracant au calame et aux pigments mineraux le plan de l'horloge a elephant dans son traite de 1206",
+        "labelEn": "Al-Jazari tracant au calame et aux pigments mineraux le plan de l'horloge a elephant dans son traite de 1206"
+      },
+      {
+        "driveId": "1aK-onxi_GVSsn5bBe1EkQM-SYQn2jR_b",
+        "code": "s85-al-jazari-f08-meca",
+        "labelFr": "Reglage du sifflet pneumatique hydraulique faisant chanter et pivoter le phenix au sommet de l'horloge",
+        "labelEn": "Reglage du sifflet pneumatique hydraulique faisant chanter et pivoter le phenix au sommet de l'horloge"
+      },
+      {
+        "driveId": "1JWL1up1ozLwvl2bj8EG_fvzDvZ1xcyPv",
+        "code": "s85-al-jazari-f09-vue-",
+        "labelFr": "Les remparts monumentaux en basalte noir d'Amid dominant la vallee du Tigre au debut du XIIIe siecle",
+        "labelEn": "Les remparts monumentaux en basalte noir d'Amid dominant la vallee du Tigre au debut du XIIIe siecle"
       }
     ],
     "fr": {
@@ -2727,10 +2985,58 @@ const EXTRA_PLACES = [
     "keywords": "louisbourg hiver cap breton ile royale nouvelle france 1740 four pain cheminee neige garnison port",
     "shots": [
       {
-        "driveId": "1mf_sU5ilRPCCGgXNbnTlDWhRgM7Up1Dj",
-        "code": "Louisbourg · v. 1740",
-        "labelFr": "Quais givrés et cheminées fumantes de l'Île Royale",
-        "labelEn": "Ice-rimmed quays and smoking hearths of Île Royale"
+        "driveId": "1LHkgiPQtEGjrft8vKgMVU_zB8sFlhh9x",
+        "code": "s86-louisbourg-f01-gen",
+        "labelFr": "Hiver 1740 a Louisbourg : famille autour de l'atre de pierre, vieux pecheur, mere enceinte, bebe et morue salee",
+        "labelEn": "Hiver 1740 a Louisbourg : famille autour de l'atre de pierre, vieux pecheur, mere enceinte, bebe et morue salee"
+      },
+      {
+        "driveId": "1QbeEdQJEbLNG43PvYr5DSBZ9BMkFkQx0",
+        "code": "s86-louisbourg-f02-tra",
+        "labelFr": "Traineau a boeufs livrant les cordes de bois de chauffage dans les rues enneigees de Louisbourg (v. 1740)",
+        "labelEn": "Traineau a boeufs livrant les cordes de bois de chauffage dans les rues enneigees de Louisbourg (v. 1740)"
+      },
+      {
+        "driveId": "1miHwZt7XBAL-eCaUvFdEMRXYslwU7XfS",
+        "code": "s86-louisbourg-f03-str",
+        "labelFr": "Officier des Compagnies franches et commis du Roi face aux soldats et journaliers deblayant le quai gele",
+        "labelEn": "Officier des Compagnies franches et commis du Roi face aux soldats et journaliers deblayant le quai gele"
+      },
+      {
+        "driveId": "1YS25NaSusOhD14csx_X3o7pOLV7O94W0",
+        "code": "s86-louisbourg-f04-out",
+        "labelFr": "Reserves d'hivernage au Magasin du Roi de Louisbourg : barriques de farine, morue seche, raquettes et haches",
+        "labelEn": "Reserves d'hivernage au Magasin du Roi de Louisbourg : barriques de farine, morue seche, raquettes et haches"
+      },
+      {
+        "driveId": "11ISgCD9tpEFi_TnkEF0VvcjjqEzKdejo",
+        "code": "s86-louisbourg-f05-per",
+        "labelFr": "A hauteur d'yeux d'une sentinelle sur les remparts glaces de Louisbourg coupee de l'Europe par la banquise",
+        "labelEn": "A hauteur d'yeux d'une sentinelle sur les remparts glaces de Louisbourg coupee de l'Europe par la banquise"
+      },
+      {
+        "driveId": "1DBCHXU5rLmM2M31z--oYq5176Zhts6Ze",
+        "code": "s86-louisbourg-f06-ali",
+        "labelFr": "Table d'hiver a Louisbourg (1740) : soupe aux pois et lard sale, morue pochee, pain de munition et biere d'epinette",
+        "labelEn": "Table d'hiver a Louisbourg (1740) : soupe aux pois et lard sale, morue pochee, pain de munition et biere d'epinette"
+      },
+      {
+        "driveId": "1giIeYZ2TtXWJcO5OHCOj-b7XuZOsMeoV",
+        "code": "s86-louisbourg-f07-fou",
+        "labelFr": "Boulangers du Roi enfournant a la pelle de bois les miches de trois livres pour la garnison de Louisbourg",
+        "labelEn": "Boulangers du Roi enfournant a la pelle de bois les miches de trois livres pour la garnison de Louisbourg"
+      },
+      {
+        "driveId": "1cxqUBL77WUeaxw9SEvWo07JI5XhvNdNi",
+        "code": "s86-louisbourg-f08-all",
+        "labelFr": "Chasseurs et femmes Mi'kmaq en raquettes apportant venaison et fourrures sur toboggan de bouleau a Louisbourg",
+        "labelEn": "Chasseurs et femmes Mi'kmaq en raquettes apportant venaison et fourrures sur toboggan de bouleau a Louisbourg"
+      },
+      {
+        "driveId": "10T4o_gXuRaxEsRPmerucSzgTxeOlb1Q9",
+        "code": "s86-louisbourg-f09-cal",
+        "labelFr": "Charpentiers de marine reparant sous la neige les chaloupes morutieres tirees au sec pour l'hiver a Louisbourg",
+        "labelEn": "Charpentiers de marine reparant sous la neige les chaloupes morutieres tirees au sec pour l'hiver a Louisbourg"
       }
     ],
     "fr": {
@@ -3405,63 +3711,342 @@ const EXTRA_PLACES = [
 const EXTRA_SHOTS = {
   "rani-ki-vav": [
     {
-      "driveId": "1Vr-NWkK46RtwVg1EzYJ3TLizAfKDGo9E",
-      "code": "Marches · XIe s.",
-      "labelFr": "Les sept niveaux d'escaliers sculptés",
-      "labelEn": "Seven terraced levels of carved stairs"
-    },
-    {
-      "driveId": "1IwZ83eY_NQgnvymexl4BWL9u4tkeaHL7",
-      "code": "Perspective",
-      "labelFr": "Descente vers le bassin profond de Patan",
-      "labelEn": "Descent toward the deep shaft of Patan"
-    },
-    {
-      "driveId": "16SD01YTFPVmSSO7lEK1ANxdpeL7s4PwS",
-      "code": "Sculptures",
-      "labelFr": "Galeries de grès finement ciselées",
-      "labelEn": "Finely chiselled sandstone galleries"
-    },
-    {
-      "driveId": "1nI-O3Dd1-4XpzsQTBMyQxb213g28aa_j",
-      "code": "Colonnes",
-      "labelFr": "Pavillons souterrains qui retiennent les terres",
-      "labelEn": "Subterranean pavilions bracing the earth"
-    },
-    {
       "driveId": "1c6EedPBAmMVfoSy2ZXHJSBK0fZwXtBei",
-      "code": "Chantier XIe s.",
-      "labelFr": "Tailleurs de grès et porteurs au XIe siècle",
-      "labelEn": "11th-century sandstone masons at Patan"
+      "code": "R5-Chantier",
+      "labelFr": "Chantier des tailleurs de grès au XIe siècle",
+      "labelEn": "Chantier des tailleurs de grès au XIe siècle"
+    },
+    {
+      "driveId": "1iLifiyHwq8r9b1ZIHG_Z9s7kqcJ3HOKM",
+      "code": "rani-famille",
+      "labelFr": "Puisage quotidien sur les degrés au XIe siècle",
+      "labelEn": "Puisage quotidien sur les degrés au XIe siècle"
+    },
+    {
+      "driveId": "1hdLsOj1wAx1OVcU-A7tIhCJqtZSx3evH",
+      "code": "rani-patronage",
+      "labelFr": "Mécénat hydraulique de la reine Udayamati",
+      "labelEn": "Mécénat hydraulique de la reine Udayamati"
+    },
+    {
+      "driveId": "1ds91_1yGmxCXRyNthIu5yRsF6Es3ntGz",
+      "code": "r8-context",
+      "labelFr": "Coupe souterraine de la descente vers la nappe",
+      "labelEn": "Coupe souterraine de la descente vers la nappe"
+    },
+    {
+      "driveId": "17AD-_dNF0fpks9Hqe3918mQSKZVxjFv7",
+      "code": "r8-archive",
+      "labelFr": "Carte historique du Gujarat (1896)",
+      "labelEn": "Carte historique du Gujarat (1896)"
+    },
+    {
+      "driveId": "1C6NlhLH5WX1Kh0MgrRv4wjmcxKpf7iDQ",
+      "code": "rani-ki-vav-1C6Nlh",
+      "labelFr": "Rani-ki-Vav",
+      "labelEn": "Rani-ki-Vav"
+    },
+    {
+      "driveId": "1R4vcrz1dQs0RzhBdUaB5N1lgJc2ghXJ8",
+      "code": "rani-ki-vav-1R4vcr",
+      "labelFr": "Rani-ki-Vav",
+      "labelEn": "Rani-ki-Vav"
+    },
+    {
+      "driveId": "1K9K4u_GsGYoUUPeL1fzsyCAfYALo__2K",
+      "code": "rani-ki-vav-1K9K4u",
+      "labelFr": "Rani-ki-Vav",
+      "labelEn": "Rani-ki-Vav"
+    },
+    {
+      "driveId": "11imXeQPhRPc6PN1Ap0oOeG9R4DeZgBIC",
+      "code": "rani-ki-vav-11imXe",
+      "labelFr": "Rani-ki-Vav",
+      "labelEn": "Rani-ki-Vav"
+    },
+    {
+      "driveId": "16gfMyOAM8uPvl3Otq1HMqo4NlcN7fCtV",
+      "code": "rani-ki-vav-16gfMy",
+      "labelFr": "Rani-ki-Vav",
+      "labelEn": "Rani-ki-Vav"
+    },
+    {
+      "driveId": "1g2jH-ff_xoQV0TmmWB4XLn31GLoRZa4u",
+      "code": "ep02-rani-ki-vav-f01-g",
+      "labelFr": "Famille du Gujarat sur les marches fraîches de Rani-ki-Vav : aîné, femme enceinte, bébé et cruches (v. 1065)",
+      "labelEn": "Famille du Gujarat sur les marches fraîches de Rani-ki-Vav : aîné, femme enceinte, bébé et cruches (v. 1065)"
+    },
+    {
+      "driveId": "1zgvH2k1M1Pfi6zl1cuxa8rq9KKJUhqRs",
+      "code": "ep02-rani-ki-vav-f02-e",
+      "labelFr": "La reine Udayamati et le maître architecte sthapati inspectant les tailleurs de grès (v. 1063)",
+      "labelEn": "La reine Udayamati et le maître architecte sthapati inspectant les tailleurs de grès (v. 1063)"
+    },
+    {
+      "driveId": "1sFkYOubwkyb0B-UvZSZR39k_TNWwPFI2",
+      "code": "ep02-rani-ki-vav-f03-o",
+      "labelFr": "Sculpteurs du XIe siècle taillant les reliefs de grès au maillet de bois dur et ciseau forgé",
+      "labelEn": "Sculpteurs du XIe siècle taillant les reliefs de grès au maillet de bois dur et ciseau forgé"
+    },
+    {
+      "driveId": "1DHi8-uFFCCSDEbOWScqNzXB8MTyybkOd",
+      "code": "ep02-rani-ki-vav-f04-t",
+      "labelFr": "Charrette à zébus et rouleaux de bois livrant les blocs de grès sur le chantier de Patan",
+      "labelEn": "Charrette à zébus et rouleaux de bois livrant les blocs de grès sur le chantier de Patan"
+    },
+    {
+      "driveId": "175_XbvLvzKg4tMYIZpNcqSnfsoxYeD1c",
+      "code": "ep02-rani-ki-vav-f05-d",
+      "labelFr": "Mise en eau du septième palier profond de Rani-ki-Vav devant les puisatiers du XIe siècle",
+      "labelEn": "Mise en eau du septième palier profond de Rani-ki-Vav devant les puisatiers du XIe siècle"
     }
   ],
   "nan-madol": [
     {
-      "driveId": "1qBUyhPmO7aKkbsaVX9tBsihtQR5feA_6",
-      "code": "Nan Douwas",
-      "labelFr": "Enceinte d'orgues basaltiques sur le lagon",
-      "labelEn": "Basalt log enclosure above the lagoon"
+      "driveId": "1hBi1aBpI_aYXEMvRGWsWBbEFNKCmnrZh",
+      "code": "nm-ensemble-epoque",
+      "labelFr": "Nan Madol sur le récif à l'époque des Saudeleur (v. 1200–1500)",
+      "labelEn": "Nan Madol sur le récif à l'époque des Saudeleur (v. 1200–1500)"
     },
     {
-      "driveId": "1nza9nqcAaBqSEyV0AfFOU1wPIBLqSBza",
-      "code": "Assises croisées",
-      "labelFr": "Empilement prismatique sans mortier",
-      "labelEn": "Interlocking prismatic basalt masonry"
+      "driveId": "1MK_Y18WPJio6JY1fCaCoIm5i33scgr4Q",
+      "code": "nm-ilots",
+      "labelFr": "Coupe d'un îlot artificiel en basalte et corail",
+      "labelEn": "Coupe d'un îlot artificiel en basalte et corail"
     },
     {
-      "driveId": "1W1g-HrbDq9Ypre3WtjM_RM6vx2mvjWDu",
-      "code": "Îlot sacré",
-      "labelFr": "Murailles mégalithiques de Pohnpei",
-      "labelEn": "Megalithic walls of Pohnpei"
+      "driveId": "1t56uP2NZrG5xxefhDshIprr0GUTOAJ5U",
+      "code": "nm-recif",
+      "labelFr": "Plateforme récifale et canaux de marée à Pohnpei",
+      "labelEn": "Plateforme récifale et canaux de marée à Pohnpei"
     },
     {
-      "driveId": "1_7fSugAZvfp8mi4jy6-D6LUNs0PljGL_",
-      "code": "Canaux marins",
-      "labelFr": "Réseau de chenaux soumis aux marées",
-      "labelEn": "Tidal canal network between islets"
+      "driveId": "1hpnt_b4nIPhJ4w-5F7YhHjzlO147WI-7",
+      "code": "nm-archive",
+      "labelFr": "Relevé archéologique historique de Paul Hambruch (1910)",
+      "labelEn": "Relevé archéologique historique de Paul Hambruch (1910)"
+    },
+    {
+      "driveId": "1FgDdj7JOU_ssK_mLEycZp5G77mkUBlzm",
+      "code": "s04-nan-madol-f01-gene",
+      "labelFr": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants",
+      "labelEn": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants"
+    },
+    {
+      "driveId": "1nHNsAeMHLUPNOBhVoWD3LwxCiHt0c4F8",
+      "code": "s04-nan-madol-f02-tran",
+      "labelFr": "Pirogues à balancier naviguant à marée haute entre les murailles de basalte de Nan Madol",
+      "labelEn": "Pirogues à balancier naviguant à marée haute entre les murailles de basalte de Nan Madol"
+    },
+    {
+      "driveId": "1nOfKyn4PiN2xpKUkftNYH6BnS8zVTEw8",
+      "code": "s04-nan-madol-f03-stra",
+      "labelFr": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal",
+      "labelEn": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal"
+    },
+    {
+      "driveId": "1uZKpGZh3H_HIGfFFdHxLfloVmZ9uNwee",
+      "code": "s04-nan-madol-f04-outi",
+      "labelFr": "Calage d'un prisme de basalte sur rondins de palmier au moyen de leviers de bois dur et cordes sennit",
+      "labelEn": "Calage d'un prisme de basalte sur rondins de palmier au moyen de leviers de bois dur et cordes sennit"
+    },
+    {
+      "driveId": "1norrbBiIYWimathc9yeqd8o9NVCIn2CS",
+      "code": "s04-nan-madol-f05-deco",
+      "labelFr": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)",
+      "labelEn": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)"
+    },
+    {
+      "driveId": "1iTgNeTnWDT0W2HZM5OLVei14pFp6DRNk",
+      "code": "s04-nan-madol-f06-pers",
+      "labelFr": "Arrivée à fleur d'eau depuis le récif de Temwen vers la cité lacustre habitée (XIVe siècle)",
+      "labelEn": "Arrivée à fleur d'eau depuis le récif de Temwen vers la cité lacustre habitée (XIVe siècle)"
     }
   ],
-  "skara-brae": []
+  "skara-brae": [
+    {
+      "driveId": "1hRFklEHkwW3f4-iO-vP_vw58jwx2rNB9",
+      "code": "sb-intro",
+      "labelFr": "Le village néolithique de Skara Brae aux Orcades",
+      "labelEn": "Le village néolithique de Skara Brae aux Orcades"
+    },
+    {
+      "driveId": "1YIS0YSuADrLxMEvOsHAOOnqPpnCQwzpI",
+      "code": "sb-baie",
+      "labelFr": "Le littoral de la baie de Skaill aux Orcades",
+      "labelEn": "Le littoral de la baie de Skaill aux Orcades"
+    },
+    {
+      "driveId": "1XwByu4VrQSrjZRpY2xc2sSpORZjOhV24",
+      "code": "sb-ensemble-epoque",
+      "labelFr": "Skara Brae près du lac (v. 3100–2500 av. n. è.)",
+      "labelEn": "Skara Brae près du lac (v. 3100–2500 av. n. è.)"
+    },
+    {
+      "driveId": "1FNlS7IdA1mrkem6xS5mLa0QDTS78Q508",
+      "code": "sb-plan-maison",
+      "labelFr": "Une pièce, trois usages : mobilier de pierre néolithique",
+      "labelEn": "Une pièce, trois usages : mobilier de pierre néolithique"
+    },
+    {
+      "driveId": "1qBAI7SSxmMFRoVVQdUg_a8K-mCFgL2QN",
+      "code": "sb-carte",
+      "labelFr": "Carte ancienne des Orcades (Joan Blaeu, 1654)",
+      "labelEn": "Carte ancienne des Orcades (Joan Blaeu, 1654)"
+    },
+    {
+      "driveId": "1tzNrliP6Fobh4mHMNHONfrCkRxB4L2T-",
+      "code": "s14-skara-brae-f01-gen",
+      "labelFr": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)",
+      "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
+    },
+    {
+      "driveId": "169GopoXXjgDs0JSZhjfjB6mu2mSoIlhT",
+      "code": "s14-skara-brae-f02-out",
+      "labelFr": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie",
+      "labelEn": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie"
+    },
+    {
+      "driveId": "1eTRXCPu2IRpxeLmS1tE8KY5eifaduDB-",
+      "code": "s14-skara-brae-f03-tra",
+      "labelFr": "Traîneau de bois flotté et portage de lauzes plates sur la dune côtière de la baie de Skaill",
+      "labelEn": "Traîneau de bois flotté et portage de lauzes plates sur la dune côtière de la baie de Skaill"
+    },
+    {
+      "driveId": "1hJQW57ORjbvq0r2-CDUzb8WE3XJ6aBSp",
+      "code": "s14-skara-brae-f04-per",
+      "labelFr": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique",
+      "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
+    },
+    {
+      "driveId": "11Or6H5oI9mqFMylVYtgNEg1qpj7UxW3S",
+      "code": "s14-skara-brae-f05-dec",
+      "labelFr": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte",
+      "labelEn": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte"
+    }
+  ],
+  "villa-deste": [
+    {
+      "driveId": "1qS-6B3CfoPvU3syu9DnkGPqaBt7YA5_N",
+      "code": "v18-valle-gaudente-155",
+      "labelFr": "La Valle Gaudente à Tivoli avant les jardins (v. 1550)",
+      "labelEn": "La Valle Gaudente à Tivoli avant les jardins (v. 1550)"
+    },
+    {
+      "driveId": "1JiCTulI9oNyVt6pTTQhp4CZWHpvBaYyj",
+      "code": "v18-aniene-amont-mouli",
+      "labelFr": "L'Aniene en amont juste avant le saut des chutes (v. 1550)",
+      "labelEn": "L'Aniene en amont juste avant le saut des chutes (v. 1550)"
+    },
+    {
+      "driveId": "1WSF459ZqzyKWsSFtvbbV2t2Iv8hcN5ft",
+      "code": "v18-ponte-lucano-port",
+      "labelFr": "Port fluvial de Ponte Lucano sur l'Aniene et métiers des barques (v. 1555)",
+      "labelEn": "Port fluvial de Ponte Lucano sur l'Aniene et métiers des barques (v. 1555)"
+    },
+    {
+      "driveId": "1UY4hP-cpmNfS1EvT0tA_MYeAk-MPhDor",
+      "code": "r36-tivoli-vue-haute",
+      "labelFr": "Le versant escarpé de Tivoli avant les jardins",
+      "labelEn": "Le versant escarpé de Tivoli avant les jardins"
+    },
+    {
+      "driveId": "1EtMAwgpxWIZnwekMlesjKSqnT9k-GaZX",
+      "code": "r34-cardinal-falaise",
+      "labelFr": "Le Cardinal face au relief abrupt (1550)",
+      "labelEn": "Le Cardinal face au relief abrupt (1550)"
+    },
+    {
+      "driveId": "14eg_fGvhJiiDuOgRgmsY8HF0X6nQdhWj",
+      "code": "r36-allee-fontaines",
+      "labelFr": "L'Allée des Cent Fontaines à la Renaissance",
+      "labelEn": "L'Allée des Cent Fontaines à la Renaissance"
+    },
+    {
+      "driveId": "1trKgLEzUhd8NOxn6tIh6GS-gBBHCmSaR",
+      "code": "v18-jets",
+      "labelFr": "Les grands jets alimentés par seule gravité",
+      "labelEn": "Les grands jets alimentés par seule gravité"
+    },
+    {
+      "driveId": "1ijGN9wv62rWq0mYL8wuU9jCM9Y82GF0d",
+      "code": "r37-promenade-jardin",
+      "labelFr": "Promenade de cour le long des bassins",
+      "labelEn": "Promenade de cour le long des bassins"
+    },
+    {
+      "driveId": "1ClIRPcYquHaaDgLIn3DkZOUq_zoXH8VJ",
+      "code": "r36-vie-teinturier",
+      "labelFr": "Atelier des teinturiers alimenté par l'eau",
+      "labelEn": "Atelier des teinturiers alimenté par l'eau"
+    },
+    {
+      "driveId": "1CbuRpOf0FOfK4R4Zx_umYlIos__vRMIk",
+      "code": "v18-ligorio",
+      "labelFr": "Gravure des jardins d'Étienne Dupérac (1573)",
+      "labelEn": "Gravure des jardins d'Étienne Dupérac (1573)"
+    },
+    {
+      "driveId": "1H3kkxlnIIzJjcejPoHAWFALeCIsP-Tem",
+      "code": "v18-portrait-ligorio",
+      "labelFr": "Pirro Ligorio, architecte hydraulicien",
+      "labelEn": "Pirro Ligorio, architecte hydraulicien"
+    },
+    {
+      "driveId": "1Sfs098WCH-w_I8JRx6UiGdu9IEVpAXBN",
+      "code": "v18-montaigne",
+      "labelFr": "Michel de Montaigne à Tivoli (1581)",
+      "labelEn": "Michel de Montaigne à Tivoli (1581)"
+    },
+    {
+      "driveId": "1F6lrgZE_IUDhszibrzvk60PGCfpxNS4E",
+      "code": "v18-cardinal",
+      "labelFr": "Médaille d'Hippolyte II d'Este (1538)",
+      "labelEn": "Médaille d'Hippolyte II d'Este (1538)"
+    },
+    {
+      "driveId": "1J08Hf3ll2Wg5Ss9Ixu1Z-DcBdnCxgX8h",
+      "code": "v18-archive",
+      "labelFr": "Carte ancienne d'Italie (Ortelius, 1579)",
+      "labelEn": "Carte ancienne d'Italie (Ortelius, 1579)"
+    },
+    {
+      "driveId": "1aF_pI3nUf2mgkskxr7NbIZWOqB9-CK05",
+      "code": "villa-deste-1aF_pI",
+      "labelFr": "Villa d’Este",
+      "labelEn": "Villa d’Este"
+    },
+    {
+      "driveId": "10h1A587fXDmMAcGuqJpdpKsmRdV2gADR",
+      "code": "villa-deste-10h1A5",
+      "labelFr": "Villa d’Este",
+      "labelEn": "Villa d’Este"
+    },
+    {
+      "driveId": "1H9wLp_SQRNBWXcolApS-HSpt5aEx4CYM",
+      "code": "villa-deste-1H9wLp",
+      "labelFr": "Villa d’Este",
+      "labelEn": "Villa d’Este"
+    },
+    {
+      "driveId": "16PSFOKtOS5PhORhbJwRaagtiwNGduVGc",
+      "code": "villa-deste-16PSFO",
+      "labelFr": "Villa d’Este",
+      "labelEn": "Villa d’Este"
+    },
+    {
+      "driveId": "1Wu-hji50aQPdHQ5NcgWmIxWdCeetFLgW",
+      "code": "villa-deste-1Wu-hj",
+      "labelFr": "Villa d’Este",
+      "labelEn": "Villa d’Este"
+    },
+    {
+      "driveId": "1UDQvyhWbHagnpMCZlhj-bAxUiei3CWKX",
+      "code": "ep01-villa-deste-f01-s",
+      "labelFr": "Terrassiers sabins et visite de Pirro Ligorio sur les terrasses en chantier (v. 1565)",
+      "labelEn": "Terrassiers sabins et visite de Pirro Ligorio sur les terrasses en chantier (v. 1565)"
+    }
+  ]
 };
 const AFFILIATE_BY_PLACE = {
   "villa-deste": {
