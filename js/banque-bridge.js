@@ -2,21 +2,21 @@
    PONT AUTOMATIQUE : BANQUE DE SUJETS (87) & AFFILIATION -> SITE PLACE & ERA
    Genere automatiquement par synchroniser_site_depuis_banque.py
    ========================================================================== */
-const BANQUE_META = {"syncedAt": "2026-12-09T17:39:15Z", "totalBanque": 87, "totalGlobe": 16};
+const BANQUE_META = {"syncedAt": "2026-12-09T19:50:14Z", "totalBanque": 87, "totalGlobe": 16};
 const BANQUE_SUJETS = [
   {
     "code": "S-03",
     "title": "Ani",
     "collection": "Cités & Civilisations anciennes",
     "themeKey": "civilizations",
-    "question": "ancienne cité et vestiges",
+    "question": "Comment une métropole médiévale de cent mille habitants sur la Route de la Soie est-elle devenue une cité silencieuse au bord d'un gouffre ?",
     "favoriteRank": "",
     "addedToProd": false,
     "eraPlace": "frontière Turquie/Arménie",
-    "approach": "Ouvrir sur la ville actuelle, puis suivre le relief et les monuments pour comprendre la ville médiévale.",
+    "approach": "Au tournant de l'an mil, sur un plateau volcanique défendu par les gorges de l'Akhourian, les rois bagratides d'Arménie font d'Ani un carrefour caravanier rivalisant avec Constantinople et Bagdad.",
     "site": "Ani, près de Kars, Türkiye",
     "mapPlan": "Anatolie orientale → Kars → plateau d’Ani et vallée de l’Akhourian.",
-    "howTo": "Lire le relief et le tracé des remparts sur un plan, puis situer deux monuments.",
+    "howTo": "Les maîtres tailleurs assemblent le tuf volcanique ocre, rouge et noir en doubles remparts et en voûtes à arcs brisés conçues par l'architecte Trdat pour résister aux secousses.",
     "lat": 40.5075,
     "lon": 43.5728,
     "linkedPlaceId": "ani",
@@ -27,14 +27,14 @@ const BANQUE_SUJETS = [
     "title": "Cahokia",
     "collection": "Cités & Civilisations anciennes",
     "themeKey": "civilizations",
-    "question": "ville précolombienne et tertres",
+    "question": "Comment une cité nord-américaine sans roue ni bêtes de trait a-t-elle érigé une pyramide de terre plus vaste à sa base que celle de Khéops ?",
     "favoriteRank": "",
     "addedToProd": false,
     "eraPlace": "États-Unis",
-    "approach": "Partir du tertre visible aujourd’hui, puis élargir au plan de la ville et aux espaces collectifs.",
+    "approach": "Au douzième siècle, face à la confluence du Mississippi et du Missouri, Cahokia rassemble jusqu'à vingt mille habitants autour d'immenses esplanades et de cent vingt tertres monumentaux.",
     "site": "Cahokia Mounds, près de Collinsville, Illinois, États-Unis",
     "mapPlan": "Bassin du Mississippi → région de Saint-Louis → Monks Mound et Grand Plaza.",
-    "howTo": "Proposer une coupe montrant la construction d’un tertre par étapes. Faire valider la séquence.",
+    "howTo": "Panier après panier, les bâtisseurs portent sur le dos six cent mille mètres cubes de terre en alternant argile imperméable et sable drainant pour empêcher le grand tertre de s'affaisser sous les pluies.",
     "lat": 38.6551,
     "lon": -90.0621,
     "linkedPlaceId": "cahokia",
@@ -81,14 +81,14 @@ const BANQUE_SUJETS = [
     "title": "Angkor",
     "collection": "Cités & Civilisations anciennes",
     "themeKey": "civilizations",
-    "question": "Comment une ville a-t-elle organisé l’eau à travers saisons sèches et moussons ?",
+    "question": "Comment la cité khmère d'Angkor a-t-elle dompté six mois de mousson torrentielle et six mois de sécheresse pour nourrir près d'un million d'habitants ?",
     "favoriteRank": "",
     "addedToProd": false,
     "eraPlace": "Cambodge, époque angkorienne et transformations ultérieures",
-    "approach": "Cartographier réservoirs et canaux, puis illustrer les limites de leur gestion.",
+    "approach": "Entre le neuvième et le treizième siècle au nord du lac Tonlé Sap, les ingénieurs khmers transforment toute la plaine forestière en une immense machine hydraulique de canaux et de digues.",
     "site": "Angkor, province de Siem Reap, Cambodge",
     "mapPlan": "Asie du Sud-Est → Cambodge → lac Tonlé Sap → réseau des barays d'Angkor",
-    "howTo": "Schéma du réseau hydraulique : dérivation des rivières vers les barays, canaux de décantation et trop-pleins vers les rizières",
+    "howTo": "D'immenses réservoirs rectangulaires en terre endiguée, les barays longs de huit kilomètres, captent les rivières descendues des monts Kulen et redistribuent l'eau par gravité vers les rizières en saison sèche.",
     "lat": 13.412,
     "lon": 103.867,
     "linkedPlaceId": null,
@@ -99,14 +99,14 @@ const BANQUE_SUJETS = [
     "title": "Civilisation de l’Indus",
     "collection": "Cités & Civilisations anciennes",
     "themeKey": "civilizations",
-    "question": "Comment les quartiers d’une ville de l’Indus géraient-ils l’eau au quotidien ?",
+    "question": "Comment les habitants de Mohenjo-daro disposaient-ils d'eau courante, de salles d'eau pavées et d'égouts couverts dans chaque rue il y a plus de quatre mille ans ?",
     "favoriteRank": "",
     "addedToProd": false,
     "eraPlace": "Pakistan et nord-ouest de l’Inde, IIIe–IIe millénaires av. n. è.",
-    "approach": "Coupe d’un quartier, du puits au drainage, et comparaison entre villes.",
+    "approach": "Vers deux mille cinq cents avant notre ère, dans la vallée de l'Indus, les cités harappéennes s'organisent sur un plan quadrillé bâti en briques cuites de proportions strictement standardisées.",
     "site": "Mohenjo-daro et Harappa, bassin de l'Indus, Pakistan",
     "mapPlan": "Asie du Sud → bassin de l'Indus et de la Ghaggar-Hakra → citadelle et ville basse de Mohenjo-daro",
-    "howTo": "Coupe d'une maison standard montrant le puits individuel en brique conique, le sol carrelé étanche et l'évacuation vers l'égout couvert de rue",
+    "howTo": "Près de sept cents puits cylindriques en briques trapézoïdales alimentent les maisons : les eaux usées s'écoulent depuis des plates-formes étanches au bitume vers des rigoles en terre cuite reliées aux collecteurs couverts des rues.",
     "lat": 27.324,
     "lon": 68.138,
     "linkedPlaceId": null,
@@ -117,14 +117,14 @@ const BANQUE_SUJETS = [
     "title": "Effondrement de l’âge du bronze",
     "collection": "Cités & Civilisations anciennes",
     "themeKey": "civilizations",
-    "question": "Pourquoi plusieurs réseaux de palais ont-ils cessé de fonctionner à peu d’intervalle ?",
+    "question": "Comment les grands royaumes interconnectés de Méditerranée orientale se sont-ils effondrés en une seule génération vers douze cents avant notre ère ?",
     "favoriteRank": "",
     "addedToProd": false,
     "eraPlace": "Méditerranée orientale, autour de 1200 av. n. è.",
-    "approach": "Montrer les ruptures par site et comparer archives, traces matérielles et climat.",
+    "approach": "Avant la crise, palais mycéniens, cités levantines comme Ougarit, empire hittite et Égypte dépendent d'un réseau maritime fragile mariant le cuivre de Chypre à l'étain venu d'Asie centrale.",
     "site": "Ougarit, Mycènes et Hattusa, Méditerranée orientale",
     "mapPlan": "Bassin égéen et Levant → routes maritimes du cuivre et de l'étain → sites palatiaux détruits vers 1200 av. n. è.",
-    "howTo": "Cartographie dynamique des ruptures d'approvisionnement en bronze et des couches d'incendie simultanées",
+    "howTo": "Sécheresses prolongées attestées par les pollens, séismes en série, révoltes internes et raids maritimes des Peuples de la Mer coupent les routes de l'étain et paralysent l'économie des palais.",
     "lat": 35.602,
     "lon": 35.785,
     "linkedPlaceId": null,
@@ -135,14 +135,14 @@ const BANQUE_SUJETS = [
     "title": "Göbekli Tepe",
     "collection": "Cités & Civilisations anciennes",
     "themeKey": "civilizations",
-    "question": "Qu’est-ce que les enceintes et leurs piliers révèlent sur l’organisation des communautés ?",
+    "question": "Comment des chasseurs-cueilleurs ont-ils taillé et dressé des piliers de calcaire de seize tonnes il y a onze mille cinq cents ans, avant même l'invention de la poterie et du métal ?",
     "favoriteRank": "",
     "addedToProd": false,
     "eraPlace": "Sud-est de l’Anatolie, Néolithique précéramique",
-    "approach": "Mettre un pilier à l’échelle, montrer sa taille dans le plan d’une enceinte et comparer les usages proposés.",
+    "approach": "Au dixième millénaire avant notre ère, sur une crête calcaire de Haute-Mésopotamie dominant la plaine d'Harran, des groupes nomades se réunissent pour bâtir les enceintes circulaires de Göbekli Tepe.",
     "site": "Göbekli Tepe, près de Şanlıurfa, sud-est de la Türkiye",
     "mapPlan": "Haute-Mésopotamie → plateau de Şanlıurfa → colline de Göbekli Tepe",
-    "howTo": "Schéma de carrier : taille des piliers monolithiques en T dans le calcaire sommital, extraction par leviers et insertion dans les banquettes circulaires",
+    "howTo": "Armés uniquement de pics en silex, de coins de bois mouillés et de leviers, ils dégagent des monolithes en forme de T dans le plateau rocheux et les hissent sur rondins jusqu'aux socles creusés dans le roc.",
     "lat": 37.223,
     "lon": 38.922,
     "linkedPlaceId": null,
@@ -153,14 +153,14 @@ const BANQUE_SUJETS = [
     "title": "Mayas",
     "collection": "Cités & Civilisations anciennes",
     "themeKey": "civilizations",
-    "question": "Pourquoi certaines grandes cités ont-elles changé ou décliné alors que les peuples mayas ont perduré ?",
+    "question": "Comment les grandes cités mayas comme Tikal prospéraient-elles au cœur d'une jungle tropicale totalement dépourvue de rivières permanentes en saison sèche ?",
     "favoriteRank": "",
     "addedToProd": false,
     "eraPlace": "Basses terres mayas, transition classique–postclassique",
-    "approach": "Comparer deux cités et leurs réservoirs, inscriptions et trajectoires.",
+    "approach": "À l'époque classique, entre le troisième et le neuvième siècle dans le Petén, le sol calcaire poreux absorbe aussitôt la pluie, laissant des dizaines de milliers d'habitants sans cours d'eau pendant cinq mois.",
     "site": "Tikal et Calakmul, bassin du Petén, Guatemala / Mexique",
     "mapPlan": "Mésoamérique → péninsule du Yucatán → forêts du Petén → cités de Tikal et Calakmul",
-    "howTo": "Coupe d'un réservoir (aguada) pavé de stuc calcaire collectant les eaux de ruissellement des places cérémonielles inclinées",
+    "howTo": "Les architectes transforment les vastes places enduites de stuc de chaux en entonnoirs géants : chaque averse ruisselle par des canaux filtrés au sable de quartz et à la zéolithe vers d'immenses réservoirs étanches, les aguadas.",
     "lat": 17.222,
     "lon": -89.623,
     "linkedPlaceId": null,
@@ -261,14 +261,14 @@ const BANQUE_SUJETS = [
     "title": "Le phare de Tévennec",
     "collection": "Lieux oubliés & Villages abandonnés",
     "themeKey": "forgotten",
-    "question": "À quoi ressemblait une journée de garde au phare de Tévennec ?",
+    "question": "Comment bâtir et habiter une maison-phare accrochée à un récif nu balayé par les courants les plus violents de Bretagne ?",
     "favoriteRank": "",
     "addedToProd": false,
     "eraPlace": "France",
-    "approach": "Suivre une relève depuis la côte, puis montrer les gestes du gardien et les contraintes de l’isolement.",
+    "approach": "Allumé en dix-huit cent soixante-quinze au nord du redoutable raz de Sein, Tévennec se dresse sur un écueil sans arbre ni port où les tempêtes déferlent parfois par-dessus le toit.",
     "site": "Îlot de Tévennec, raz de Sein, Finistère, France",
     "mapPlan": "Mer d'Iroise → pointe du Raz → raz de Sein → îlot rocheux de Tévennec",
-    "howTo": "Schéma d'isolement insulaire : ravitaillement par va-et-vient à la corde par forte houle, fonctionnement du brûleur à huile et récupération d'eau de pluie",
+    "howTo": "Profitant de quelques heures d'étale, les maçons scellent au fer des blocs de granit dans la roche vive, tandis qu'une citerne recueille chaque goutte de pluie pour la survie du gardien.",
     "lat": 48.0717,
     "lon": -4.7981,
     "linkedPlaceId": "phare-tevennec",
@@ -747,14 +747,14 @@ const BANQUE_SUJETS = [
     "title": "Oracle de Delphes",
     "collection": "Mythologies, Légendes & Sanctuaires",
     "themeKey": "myths",
-    "question": "Pourquoi des voyageurs venaient-ils de si loin demander conseil à Delphes ?",
+    "question": "Comment un sanctuaire accroché aux falaises abruptes du mont Parnasse est-il devenu l'arbitre spirituel et diplomatique de toute la Méditerranée grecque ?",
     "favoriteRank": "",
     "addedToProd": false,
     "eraPlace": "Delphes, Grèce antique",
-    "approach": "Suivre une route de consultant, situer le sanctuaire et comparer plusieurs récits d’oracle.",
+    "approach": "Du sixième au quatrième siècle avant notre ère, cités rivales, marins et souverains gravissent la Voie Sacrée en lacets de Delphes, considérée comme l'Omphalos, le centre du monde.",
     "site": "Sanctuaire d'Apollon à Delphes, mont Parnasse, Phocide, Grèce",
     "mapPlan": "Golfe de Corinthe → port de Kirrha → gorge de la Pleistos et terrasse sacrée de Delphes",
-    "howTo": "Chaîne rituelle de la consultation : purification à la fontaine Castalie, sacrifice préalable d'une chèvre et descente de la Pythie dans l'adyton du temple",
+    "howTo": "Pour stabiliser la pente rocheuse contre les séismes fréquents, les tailleurs de pierre assemblent d'immenses murs de soutènement en blocs polygonaux courbes emboîtés au millimètre sans mortier.",
     "lat": 38.4824,
     "lon": 22.501,
     "linkedPlaceId": "oracle-delphes",
@@ -1035,14 +1035,14 @@ const BANQUE_SUJETS = [
     "title": "Chute de Constantinople",
     "collection": "Grands tournants & Révolutions",
     "themeKey": "turning",
-    "question": "Pourquoi une ville protégée par de puissantes murailles est-elle tombée ?",
+    "question": "Comment le triple rempart qui avait protégé Constantinople pendant mille ans a-t-il affronté en quatorze cent cinquante-trois l'artillerie géante et des navires hissés par-dessus une colline ?",
     "favoriteRank": "",
     "addedToProd": false,
     "eraPlace": "Constantinople, 1453",
-    "approach": "Cartographier les accès terrestres et maritimes puis mettre à l’échelle les remparts.",
+    "approach": "Bâties au cinquième siècle, les murailles théodosiennes alternent calcaire blanc et lits de briques rouges parasismiques sur trois lignes de défense, tandis qu'une lourde chaîne de fer verrouille la Corne d'Or.",
     "site": "Murailles théodosiennes et Corne d'Or, Constantinople (Istanbul), Türkiye",
     "mapPlan": "Mer de Marmara → détroit du Bosphore → Corne d'Or barrée par la chaîne et remparts terrestres",
-    "howTo": "Tactique de siège combinée : bombardement par le canon géant de bronze d'Urbain, transport de galères ottomanes par voie de terre sur des madriers graissés",
+    "howTo": "Au printemps quatorze cent cinquante-trois, le sultan Mehmed deux combine d'immenses bombardes de bronze fondues sur place avec une voie de madriers graissés pour faire glisser soixante-dix navires par-dessus Galata.",
     "lat": 41.0082,
     "lon": 28.9784,
     "linkedPlaceId": "constantinople-1453",
@@ -3203,7 +3203,56 @@ const EXTRA_PLACES = [
     "eraKey": "renaissance",
     "baseHearts": 49,
     "keywords": "tevennec phare bretagne raz de sein ile rocher gardien tempete automatisation 1910",
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "1SXoMw2F-tBInto6uwPlB4FcBP0NFh2UC",
+        "code": "s06-le-phare-de-tevenn",
+        "labelFr": "Chaloupe des Phares et Balises ravitaillant Tévennec au palan entre deux lames dans le raz de Sein (v. 1885)",
+        "labelEn": "Chaloupe des Phares et Balises ravitaillant Tévennec au palan entre deux lames dans le raz de Sein (v. 1885)"
+      },
+      {
+        "driveId": "163CPZhVjRrZHSZtT-BawKKQp1ZGn5Lz0",
+        "code": "s06-le-phare-de-tevenn",
+        "labelFr": "Gardien de Tévennec polissant les prismes de cristal de l'optique de Fresnel et remontant le mouvement à poids (v. 1885)",
+        "labelEn": "Gardien de Tévennec polissant les prismes de cristal de l'optique de Fresnel et remontant le mouvement à poids (v. 1885)"
+      },
+      {
+        "driveId": "1tawGjV1MJVTKiksASOJBT2SFBD5-TAF9",
+        "code": "s06-le-phare-de-tevenn",
+        "labelFr": "Cuisine exiguë de Tévennec pendant une tempête d'hiver : poêle en fonte, soupe au lard salé, biscuit de mer et eau de pluie",
+        "labelEn": "Cuisine exiguë de Tévennec pendant une tempête d'hiver : poêle en fonte, soupe au lard salé, biscuit de mer et eau de pluie"
+      },
+      {
+        "driveId": "1uQMkJgNXW53KIxuS3GpPS3QVe1hdqRE3",
+        "code": "s06-le-phare-de-tevenn",
+        "labelFr": "La vie de famille sur l'écueil (v. 1895) : le gardien Quéméneur, son épouse en coiffe bretonne et leurs enfants par mer calme",
+        "labelEn": "La vie de famille sur l'écueil (v. 1895) : le gardien Quéméneur, son épouse en coiffe bretonne et leurs enfants par mer calme"
+      },
+      {
+        "driveId": "1lu-J9VE7HqwrDgofCq61rMnEuFCrfP_e",
+        "code": "s06-le-phare-de-tevenn",
+        "labelFr": "Tempête d'équinoxe sur le raz de Sein : lames atlantiques explosant en gerbes d'écume contre le pignon de Tévennec",
+        "labelEn": "Tempête d'équinoxe sur le raz de Sein : lames atlantiques explosant en gerbes d'écume contre le pignon de Tévennec"
+      },
+      {
+        "driveId": "1OqfNGHWY2okky3gq7wpYslzi4qaGEie3",
+        "code": "s06-le-phare-de-tevenn",
+        "labelFr": "L'entrée de la caverne sous-marine traversant le rocher de Tévennec où la houle comprime l'air en grondements sourds",
+        "labelEn": "L'entrée de la caverne sous-marine traversant le rocher de Tévennec où la houle comprime l'air en grondements sourds"
+      },
+      {
+        "driveId": "1GT8A0RKhRFFuanb41JLqgECQhVPZtESV",
+        "code": "s06-le-phare-de-tevenn",
+        "labelFr": "Inspection annuelle de l'ingénieur des Ponts et Chaussées vérifiant le registre de veille avec le gardien de Tévennec",
+        "labelEn": "Inspection annuelle de l'ingénieur des Ponts et Chaussées vérifiant le registre de veille avec le gardien de Tévennec"
+      },
+      {
+        "driveId": "1ydHqyR6iCT5w-_U5PcyFaPhGOgotCMLq",
+        "code": "s06-le-phare-de-tevenn",
+        "labelFr": "Veille solitaire au petit matin depuis la galerie de Tévennec face aux courants croisant vers l'île de Sein (v. 1890)",
+        "labelEn": "Veille solitaire au petit matin depuis la galerie de Tévennec face aux courants croisant vers l'île de Sein (v. 1890)"
+      }
+    ],
     "fr": {
       "collection": "Lieux oubliés & Villages abandonnés",
       "eraBadge": "XIXe s. · 1875",
@@ -3366,7 +3415,62 @@ const EXTRA_PLACES = [
     "eraKey": "neolithic",
     "baseHearts": 55,
     "keywords": "delphes oracle apollon pythie grece antique mont parnasse voie sacree omphalos sanctuaire",
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "1lTami3Hn9NZWZe6CIYenuksK4o4T_EKP",
+        "code": "s51-oracle-de-delphes-",
+        "labelFr": "Maçons grecs ajustant au fil à plomb les blocs courbes sans mortier du grand mur polygonal parasismique de Delphes (VIe s. av. J.-C.)",
+        "labelEn": "Maçons grecs ajustant au fil à plomb les blocs courbes sans mortier du grand mur polygonal parasismique de Delphes (VIe s. av. J.-C.)"
+      },
+      {
+        "driveId": "1IFbFo39mmOpW8gavT_Id-erybhh01tSK",
+        "code": "s51-oracle-de-delphes-",
+        "labelFr": "Dans l'adyton du temple d'Apollon à Delphes : la Pythie sur le haut trépied de bronze, rameau de laurier et prêtres (Ve s. av. J.-C.)",
+        "labelEn": "Dans l'adyton du temple d'Apollon à Delphes : la Pythie sur le haut trépied de bronze, rameau de laurier et prêtres (Ve s. av. J.-C.)"
+      },
+      {
+        "driveId": "1fTrdaeWO9UBsJQ3YG0qhQ9Ltvntv8dWK",
+        "code": "s51-oracle-de-delphes-",
+        "labelFr": "Procession diplomatique gravissant la Voie Sacrée pavée devant le Trésor des Athéniens et les ex-voto de bronze",
+        "labelEn": "Procession diplomatique gravissant la Voie Sacrée pavée devant le Trésor des Athéniens et les ex-voto de bronze"
+      },
+      {
+        "driveId": "1tPjXQMObrZPeyEslWwux53OA_J_wL1Ms",
+        "code": "s51-oracle-de-delphes-",
+        "labelFr": "Halte des pèlerins sous les oliviers de Delphes : galettes d'orge maza, fromage de chèvre, figues, miel et amphores",
+        "labelEn": "Halte des pèlerins sous les oliviers de Delphes : galettes d'orge maza, fromage de chèvre, figues, miel et amphores"
+      },
+      {
+        "driveId": "1rLHm42AahT3oS0_77M81IMU3VoZeR1jp",
+        "code": "s51-oracle-de-delphes-",
+        "labelFr": "Bronziers grecs ciselant et assemblant un trépied votif et l'Omphalos sculpté dans un atelier de Delphes",
+        "labelEn": "Bronziers grecs ciselant et assemblant un trépied votif et l'Omphalos sculpté dans un atelier de Delphes"
+      },
+      {
+        "driveId": "1mTbTpSLCMNOXiQdR-V9VsSZl15WAvI3q",
+        "code": "s51-oracle-de-delphes-",
+        "labelFr": "Caravane de mules et de charrettes à bœufs montant du port de Kirrha à travers la mer d'oliviers vers Delphes",
+        "labelEn": "Caravane de mules et de charrettes à bœufs montant du port de Kirrha à travers la mer d'oliviers vers Delphes"
+      },
+      {
+        "driveId": "1IMu4cO9hZXVFqgC9qIIKf0bFAYasidtm",
+        "code": "s51-oracle-de-delphes-",
+        "labelFr": "Vue plongeante à hauteur d'yeux depuis les gradins calcaires du théâtre de Delphes sur le temple d'Apollon en couleurs",
+        "labelEn": "Vue plongeante à hauteur d'yeux depuis les gradins calcaires du théâtre de Delphes sur le temple d'Apollon en couleurs"
+      },
+      {
+        "driveId": "112GzAjr4-fUzrrb7FLa0YvfP5eFlpKr7",
+        "code": "s51-oracle-de-delphes-",
+        "labelFr": "Au stade supérieur de Delphes sous les falaises : préparation de la piste en terre battue pour les Jeux Pythiques",
+        "labelEn": "Au stade supérieur de Delphes sous les falaises : préparation de la piste en terre battue pour les Jeux Pythiques"
+      },
+      {
+        "driveId": "1u2TBrq8EIyz0B8Ey6zJcZbnaGcZBqZDv",
+        "code": "s51-oracle-de-delphes-",
+        "labelFr": "Lumière de l'aube sur le pronaos dorique du temple d'Apollon et l'autel de Chios au cœur du sanctuaire de Delphes",
+        "labelEn": "Lumière de l'aube sur le pronaos dorique du temple d'Apollon et l'autel de Chios au cœur du sanctuaire de Delphes"
+      }
+    ],
     "fr": {
       "collection": "Mythologies, Légendes & Sanctuaires",
       "eraBadge": "Antiquité · VIe–IVe s. av. n. è.",
@@ -3553,7 +3657,68 @@ const EXTRA_PLACES = [
     "eraKey": "medieval",
     "baseHearts": 59,
     "keywords": "constantinople 1453 murailles theodosiennes corne or chaine canon bosphore tournant histoire",
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "12Uifk35tgXGrRZQegCDwFlT05rKZ4jC9",
+        "code": "s30-chute-de-constanti",
+        "labelFr": "Coupe vivante de la triple enceinte théodosienne de Constantinople (1453) : fossé, avant-mur et chaînages de brique rouge",
+        "labelEn": "Coupe vivante de la triple enceinte théodosienne de Constantinople (1453) : fossé, avant-mur et chaînages de brique rouge"
+      },
+      {
+        "driveId": "1y_abwsPmgqdCP-eg5lFlBg4-Ijao0GWh",
+        "code": "s30-chute-de-constanti",
+        "labelFr": "La grande chaîne en fer forgé soutenue par des radeaux de bois verrouillant l'entrée de la Corne d'Or (avril 1453)",
+        "labelEn": "La grande chaîne en fer forgé soutenue par des radeaux de bois verrouillant l'entrée de la Corne d'Or (avril 1453)"
+      },
+      {
+        "driveId": "19cXih3NII2964A_xBcmhnjCpalSSv_gH",
+        "code": "s30-chute-de-constanti",
+        "labelFr": "Aube du 22 avril 1453 : bœufs et marins ottomans hissant les fustes sur une voie de madriers graissés par-dessus Galata",
+        "labelEn": "Aube du 22 avril 1453 : bœufs et marins ottomans hissant les fustes sur une voie de madriers graissés par-dessus Galata"
+      },
+      {
+        "driveId": "1ApHMp38NBAHJKGs6um_Z1uv5oPGlDKFJ",
+        "code": "s30-chute-de-constanti",
+        "labelFr": "Artilleurs et fondeurs calant la gigantesque bombarde de bronze d'Orban et ses boulets de granit face à la porte Saint-Romain",
+        "labelEn": "Artilleurs et fondeurs calant la gigantesque bombarde de bronze d'Orban et ses boulets de granit face à la porte Saint-Romain"
+      },
+      {
+        "driveId": "1p9zj3pMZ-7siugmEdqBFcQ0qVTekwQ_E",
+        "code": "s30-chute-de-constanti",
+        "labelFr": "Nuit sur la brèche du Lycus (mai 1453) : habitants, femmes et soldats rebouchant le rempart avec des tonneaux de terre",
+        "labelEn": "Nuit sur la brèche du Lycus (mai 1453) : habitants, femmes et soldats rebouchant le rempart avec des tonneaux de terre"
+      },
+      {
+        "driveId": "1R_j4vPbDlCpoJg7rpwht8-sb5HExzcVY",
+        "code": "s30-chute-de-constanti",
+        "labelFr": "Ravitaillement d'une famille de Constantinople pendant le siège : puisage en citerne voûtée, pain d'orge, olives et poisson salé",
+        "labelEn": "Ravitaillement d'une famille de Constantinople pendant le siège : puisage en citerne voûtée, pain d'orge, olives et poisson salé"
+      },
+      {
+        "driveId": "1iLpLZ3eNCdmT0xwI4C7XudM1eC41NJ4R",
+        "code": "s30-chute-de-constanti",
+        "labelFr": "Sur le chemin de ronde de Saint-Romain : Constantin XI, capitaines génois en armure milanaise et artisans volontaires",
+        "labelEn": "Sur le chemin de ronde de Saint-Romain : Constantin XI, capitaines génois en armure milanaise et artisans volontaires"
+      },
+      {
+        "driveId": "1ut9VoSh99OU3pGaeCTKYWpW5s-PNI2pt",
+        "code": "s30-chute-de-constanti",
+        "labelFr": "Familles toutes générations réunies sous les portiques de marbre et de brique de Constantinople au printemps 1453",
+        "labelEn": "Familles toutes générations réunies sous les portiques de marbre et de brique de Constantinople au printemps 1453"
+      },
+      {
+        "driveId": "1rhmDUSY9yuDVnABxLZEyfs7_tt7yFCKy",
+        "code": "s30-chute-de-constanti",
+        "labelFr": "Tailleurs de pierre calibrant au gabarit de bois les grands boulets sphériques en granit pour les bombardes de 1453",
+        "labelEn": "Tailleurs de pierre calibrant au gabarit de bois les grands boulets sphériques en granit pour les bombardes de 1453"
+      },
+      {
+        "driveId": "1KUIjk9V3m6h2pjAHDEEHeL4NpTRUWz4_",
+        "code": "s30-chute-de-constanti",
+        "labelFr": "La forteresse de Rumeli Hisari contrôlant le goulet le plus étroit du Bosphore entre l'Asie et l'Europe (1452--1453)",
+        "labelEn": "La forteresse de Rumeli Hisari contrôlant le goulet le plus étroit du Bosphore entre l'Asie et l'Europe (1452--1453)"
+      }
+    ],
     "fr": {
       "collection": "Grands tournants & Révolutions",
       "eraBadge": "Tournant · 1453",
@@ -4045,6 +4210,130 @@ const EXTRA_SHOTS = {
       "code": "ep01-villa-deste-f01-s",
       "labelFr": "Terrassiers sabins et visite de Pirro Ligorio sur les terrasses en chantier (v. 1565)",
       "labelEn": "Terrassiers sabins et visite de Pirro Ligorio sur les terrasses en chantier (v. 1565)"
+    }
+  ],
+  "ani": [
+    {
+      "driveId": "1MrH3bVkZm7ZrURWI58QKm_UXrzZ8WL0-",
+      "code": "s03-ani-f01-remparts-d",
+      "labelFr": "Caravane de chameaux de Bactriane franchissant la Porte du Lion des doubles remparts de tuf d'Ani (v. 1020)",
+      "labelEn": "Caravane de chameaux de Bactriane franchissant la Porte du Lion des doubles remparts de tuf d'Ani (v. 1020)"
+    },
+    {
+      "driveId": "1cUcMiuElWXws6VKbIfOshsN46_WuS7rb",
+      "code": "s03-ani-f02-chantier-c",
+      "labelFr": "L'architecte Trdat et les tailleurs arméniens élevant les piliers fasciculés et arcs brisés de la cathédrale d'Ani (1001)",
+      "labelEn": "L'architecte Trdat et les tailleurs arméniens élevant les piliers fasciculés et arcs brisés de la cathédrale d'Ani (1001)"
+    },
+    {
+      "driveId": "1puzWfYr8Sj3O_jaJ7bmUOz8ngYcHojkJ",
+      "code": "s03-ani-f03-alimentati",
+      "labelFr": "Boulangerie domestique à Ani (XIe s.) : cuisson du pain plat lavash au four en terre enterré tonir, fromage et abricots",
+      "labelEn": "Boulangerie domestique à Ani (XIe s.) : cuisson du pain plat lavash au four en terre enterré tonir, fromage et abricots"
+    },
+    {
+      "driveId": "1EemRdmfhXD6l_YGTvcfbX-a5UXUA3qVB",
+      "code": "s03-ani-f04-outillage",
+      "labelFr": "Maître sculpteur d'Ani ciselant un entrelacs géométrique dans une dalle de tuf orangé au maillet de bois",
+      "labelEn": "Maître sculpteur d'Ani ciselant un entrelacs géométrique dans une dalle de tuf orangé au maillet de bois"
+    },
+    {
+      "driveId": "10XiSDxcba-7zOTYdWVzzOWYOpZMU8V9p",
+      "code": "s03-ani-f05-strates",
+      "labelFr": "Marchands de soie persans et arméniens sous la voûte d'un caravansérail d'Ani face aux porteurs et muletiers",
+      "labelEn": "Marchands de soie persans et arméniens sous la voûte d'un caravansérail d'Ani face aux porteurs et muletiers"
+    },
+    {
+      "driveId": "13SFv8YmhMLLIhdDH77ViyBDjSDO263AV",
+      "code": "s03-ani-f06-generation",
+      "labelFr": "Famille de tisserands d'Ani : grand-mère teignant la laine à la garance rouge, mère au métier vertical et enfants",
+      "labelEn": "Famille de tisserands d'Ani : grand-mère teignant la laine à la garance rouge, mère au métier vertical et enfants"
+    },
+    {
+      "driveId": "1yk_eza6ruOq6M1eCQv31TZUagJ1eL-tn",
+      "code": "s03-ani-f07-ani-souter",
+      "labelFr": "Galeries souterraines creusées dans le tuf sous Ani : pressoir à huile de lin, jarres à grain et citernes fraîches",
+      "labelEn": "Galeries souterraines creusées dans le tuf sous Ani : pressoir à huile de lin, jarres à grain et citernes fraîches"
+    },
+    {
+      "driveId": "1knSLjgtgeLG6vqB_8WKDnBN0L3Vwle_T",
+      "code": "s03-ani-f08-pont-pierr",
+      "labelFr": "Le grand pont médiéval à arche unique franchissant le canyon de l'Akhourian au pied des falaises d'Ani",
+      "labelEn": "Le grand pont médiéval à arche unique franchissant le canyon de l'Akhourian au pied des falaises d'Ani"
+    },
+    {
+      "driveId": "1-GkFibR3H_sJkbcxsG62noRIjkVCq9ws",
+      "code": "s03-ani-f09-eglise-cir",
+      "labelFr": "Le roi Gagik Ier et ses maîtres d'œuvre examinant la maquette sculptée en pierre de la rotonde Saint-Grégoire (v. 1005)",
+      "labelEn": "Le roi Gagik Ier et ses maîtres d'œuvre examinant la maquette sculptée en pierre de la rotonde Saint-Grégoire (v. 1005)"
+    },
+    {
+      "driveId": "1fzlbGFAhisBozNTUohM2BJ7_DIUUIFxw",
+      "code": "s03-ani-f10-perspectiv",
+      "labelFr": "À hauteur d'yeux dans la grande artère pavée d'Ani en pleine vie : coupoles coniques de tuf, échoppes et fontaine",
+      "labelEn": "À hauteur d'yeux dans la grande artère pavée d'Ani en pleine vie : coupoles coniques de tuf, échoppes et fontaine"
+    }
+  ],
+  "cahokia": [
+    {
+      "driveId": "1R6M_EFm_46wxKbI1zs7VQUY4IMzptj7Z",
+      "code": "s05-cahokia-f01-strate",
+      "labelFr": "Bâtisseurs de Cahokia tassant en paniers d'osier les couches alternées de sable drainant et d'argile sur Monks Mound (v. 1120)",
+      "labelEn": "Bâtisseurs de Cahokia tassant en paniers d'osier les couches alternées de sable drainant et d'argile sur Monks Mound (v. 1120)"
+    },
+    {
+      "driveId": "1gq0mC5gYy9pXzoyHL88qVS6gqyfnZ3dE",
+      "code": "s05-cahokia-f02-outill",
+      "labelFr": "Paysans de Cahokia travaillant les champs de maïs, courges et tournesols avec de larges houes en silex poli (XIIe s.)",
+      "labelEn": "Paysans de Cahokia travaillant les champs de maïs, courges et tournesols avec de larges houes en silex poli (XIIe s.)"
+    },
+    {
+      "driveId": "17THy-ojym03qQ-EC-u_6FOYkxEBvQETP",
+      "code": "s05-cahokia-f03-alimen",
+      "labelFr": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé",
+      "labelEn": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé"
+    },
+    {
+      "driveId": "1gUYY7UIWe_4joQIIgFtArR5D_VY7KR8Q",
+      "code": "s05-cahokia-f04-decouv",
+      "labelFr": "À l'aube de l'équinoxe : les astronomes de Cahokia alignant le soleil levant depuis le cercle de cèdres de Woodhenge",
+      "labelEn": "À l'aube de l'équinoxe : les astronomes de Cahokia alignant le soleil levant depuis le cercle de cèdres de Woodhenge"
+    },
+    {
+      "driveId": "1t_B38jkMCq3zhbU6HrwFFEJbNismX67d",
+      "code": "s05-cahokia-f05-transp",
+      "labelFr": "Grandes pirogues monoxyles en cyprès accostant près de Cahokia avec coquillages marins, silex et cuivre martelé",
+      "labelEn": "Grandes pirogues monoxyles en cyprès accostant près de Cahokia avec coquillages marins, silex et cuivre martelé"
+    },
+    {
+      "driveId": "1NfA4_qvxmCSMJAdOdw5Mvlfhxl4qkzB6",
+      "code": "s05-cahokia-f06-genera",
+      "labelFr": "Intérieur d'une maison de chaume à Cahokia : aîné tressant des nattes de roseau, mère enceinte, bébé sur planche-berceau et enfants",
+      "labelEn": "Intérieur d'une maison de chaume à Cahokia : aîné tressant des nattes de roseau, mère enceinte, bébé sur planche-berceau et enfants"
+    },
+    {
+      "driveId": "1dDD70VVKiqc5l7_E3UowEw-cKZrUxti8",
+      "code": "s05-cahokia-f07-strate",
+      "labelFr": "Rassemblement sur la Grand Plaza nivelée de Cahokia : dignitaires sur la terrasse haute et joueurs de disque en pierre chunkey",
+      "labelEn": "Rassemblement sur la Grand Plaza nivelée de Cahokia : dignitaires sur la terrasse haute et joueurs de disque en pierre chunkey"
+    },
+    {
+      "driveId": "1SpxSJNWxKHCsgU7U2sYUBGghjycgBZTZ",
+      "code": "s05-cahokia-f08-artisa",
+      "labelFr": "Artisans de Cahokia perçant des perles de coquillage au foret à archet en silex et repoussant le cuivre natif à froid",
+      "labelEn": "Artisans de Cahokia perçant des perles de coquillage au foret à archet en silex et repoussant le cuivre natif à froid"
+    },
+    {
+      "driveId": "1fH9jATME9oJriZ1TQhUgQFEZ4byJJvR9",
+      "code": "s05-cahokia-f09-constr",
+      "labelFr": "Érection à la corde et aux leviers des troncs de chêne de la grande palissade bastionnée entourant le cœur de Cahokia",
+      "labelEn": "Érection à la corde et aux leviers des troncs de chêne de la grande palissade bastionnée entourant le cœur de Cahokia"
+    },
+    {
+      "driveId": "1yt9lAyigqdrWYbRQglOCRz_zMlsF0XbE",
+      "code": "s05-cahokia-f10-perspe",
+      "labelFr": "Vue immersive depuis la terrasse supérieure de Monks Mound sur les quartiers de chaume, places et tertres de Cahokia",
+      "labelEn": "Vue immersive depuis la terrasse supérieure de Monks Mound sur les quartiers de chaume, places et tertres de Cahokia"
     }
   ]
 };
