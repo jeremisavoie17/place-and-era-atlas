@@ -2,7 +2,7 @@
    PONT AUTOMATIQUE : BANQUE DE SUJETS (87) & AFFILIATION -> SITE PLACE & ERA
    Genere automatiquement par synchroniser_site_depuis_banque.py
    ========================================================================== */
-const BANQUE_META = {"syncedAt": "2026-12-10T03:02:43Z", "totalBanque": 87, "totalGlobe": 16};
+const BANQUE_META = {"syncedAt": "2026-12-10T10:00:10Z", "totalBanque": 87, "totalGlobe": 16};
 const BANQUE_SUJETS = [
   {
     "code": "S-03",
