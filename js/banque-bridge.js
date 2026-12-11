@@ -5785,6 +5785,7 @@ const EXTRA_PLACES = [
       "context": "Les murs diminuent d'épaisseur d'étage en étage pour alléger la charge : rez-de-chaussée aveugle pour le grain, salons ventilés par moucharabiehs au sommet et entretien régulier au lait de chaux.",
       "quiz": [
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel matériau principal compose les tours de sept étages de Shibam ?",
           "options": [
             "Le granit taillé",
@@ -5795,6 +5796,7 @@ const EXTRA_PLACES = [
           "explanation": "Le limon alluvial mêlé de paille séché au soleil offre une isolation thermique remarquable."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi le sommet des maisons-tours est-il blanchi à la chaux ?",
           "options": [
             "Pour réfléchir la lune",
@@ -5805,6 +5807,7 @@ const EXTRA_PLACES = [
           "explanation": "L'enduit de chaux imperméabilise les toitures et corniches exposées aux pluies saisonnières."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment la structure allège-t-elle son poids en montant ?",
           "options": [
             "Les murs s'affinent progressivement vers le haut",
@@ -5813,6 +5816,150 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "La réduction progressive de l'épaisseur des murs abaisse le centre de gravité de chaque tour."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "Quel événement de 1532–1533 a entraîné la reconstruction de la majorité des hautes maisons-tours actuelles de Shibam ?",
+          "options": [
+            "Une crue dévastatrice (*sayl*) dans le wadi, suivie d'une refondation fortifiée sous le sultan Badr Abu Tuwayriq",
+            "Un bombardement d'artillerie ottomane",
+            "La découverte d'un puits de sel à 1 000 m",
+            "Une éruption volcanique"
+          ],
+          "answer": 0,
+          "explanation": "Après la grande inondation de 1532–1533, la ville fut rebâtie de façon dense et surélevée derrière son rempart."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Pourquoi les habitants de Shibam ont-ils bâti des immeubles de 5 à 8 étages plutôt que d'étendre la ville dans la vallée ?",
+          "options": [
+            "Pour rester tous protégés sur une butte hors d'atteinte des crues et derrière un seul rempart contre les razzias bédouines",
+            "Pour capter la neige en hiver",
+            "Pour installer des ascenseurs hydrauliques",
+            "Parce que le terrain était une île volcanique entourée par l'océan"
+          ],
+          "answer": 0,
+          "explanation": "Se serrer sur un tertre surélevé fortifié protégeait à la fois des inondations soudaines du wadi, des pillages et du gaspillage des terres irriguées."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Comment appelle-t-on le maître-maçon traditionnel qui édifie ces tours de 30 mètres sans plan papier ?",
+          "options": [
+            "Le Sthapati",
+            "Le Mu'allim",
+            "Le Mambo",
+            "L'Upagile"
+          ],
+          "answer": 1,
+          "explanation": "Le *Mu'allim* maîtrise par tradition orale l'épaisseur dégressive des murs de terre crue et la répartition des charges."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Comment s'organisent verticalement les étages d'une maison-tour familiale à Shibam ?",
+          "options": [
+            "Un seul grand hall vide de 30 m de haut",
+            "Rez-de-chaussée sans fenêtres pour grains et bétail, étages médians pour les hôtes, étages supérieurs aérés pour la vie familiale et les femmes",
+            "Chaque étage appartient à une guilde militaire différente",
+            "Les animaux vivent sur le toit et la cuisine est à la cave"
+          ],
+          "answer": 1,
+          "explanation": "Cette hiérarchie verticale préserve la fraîcheur, la sécurité au sol et l'intimité lumineuse au sommet."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Quel bois local très dur et résistant aux termites sert aux poutres, colonnes et serrures sculptées de Shibam ?",
+          "options": [
+            "Le bois d'ilb (jujubier sauvage de l'Hadramaout) et le tronc de palmier",
+            "Le chêne de Normandie",
+            "Le sapin baumier d'Acadie",
+            "Le séquoia géant"
+          ],
+          "answer": 0,
+          "explanation": "Le jujubier (*Ziziphus spina-christi*, appelé *ilb*) offre un bois dense indispensable aux planchers, moucharabiehs et linteaux."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Grâce à quel aménagement architectural les femmes pouvaient-elles rendre visite à leurs voisines sans descendre dans la rue ?",
+          "options": [
+            "Un tunnel souterrain inondé",
+            "Des nacelles suspendues à des grues",
+            "Des barques sur un canal",
+            "Des passerelles et terrasses communicantes reliant le sommet de plusieurs maisons-tours"
+          ],
+          "answer": 3,
+          "explanation": "Les terrasses hautes blanchies à la chaux formaient un véritable réseau social aérien réservé aux femmes et aux familles."
+        },
+        {
+          "category": "Œil de l'Historien · Anachronismes",
+          "q": "Quel élément détruirait la fidélité historique d'une vue de Shibam au XVIe siècle ?",
+          "options": [
+            "Un bloc de béton armé gris, un climatiseur en façade ou des câbles électriques",
+            "Un artisan polissant un dôme blanc à la chaux",
+            "Un moucharabieh sculpté en bois d'ilb",
+            "Un âne chargé d'outres d'eau au pied d'un mur trapézoïdal"
+          ],
+          "answer": 0,
+          "explanation": "Toute l'unité architecturale de Shibam au XVIe siècle tient à la terre crue *madar*, à la chaux *nura* et au bois d'*ilb*."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Pourquoi les ruelles de Shibam sont-elles tracées de manière étroite, sinueuse et coudée ?",
+          "options": [
+            "Parce que les maçons n'avaient pas de cordeau",
+            "Pour projeter de l'ombre fraîche toute la journée et briser l'élan d'éventuels assaillants à cheval",
+            "Pour faire passer des galions",
+            "Pour suivre d'anciennes voies ferrées"
+          ],
+          "answer": 1,
+          "explanation": "L'étroitesse des passages maintient l'air frais au pied des tours en plein désert tout en facilitant la défense urbaine."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Comment l'enduit imperméable de chaux vive (*nura*) est-il rendu lisse et étanche sur les toitures ?",
+          "options": [
+            "Il est longuement battu puis poli à la main avec des galets lisses",
+            "Il est vitrifié au chalumeau",
+            "Il est peint à l'acrylique",
+            "Il est recouvert de goudron pétrolier"
+          ],
+          "answer": 0,
+          "explanation": "Ce polissage patient au galet referme les microfissures de la chaux et fait ruisseler les averses rares mais violentes."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Quel produit réputé de la région accompagne les pains plats au *tannur* et les dattes dans l'Hadramaout ?",
+          "options": [
+            "Le miel sauvage de fleurs de jujubier (*ilb*), célèbre dans toute la péninsule Arabique",
+            "L'huile de baleine",
+            "Le beurre de yak",
+            "Le sirop d'érable"
+          ],
+          "answer": 0,
+          "explanation": "Le miel d'*ilb* des vallées de l'Hadramaout est depuis des siècles l'un des plus prisés du Moyen-Orient."
+        },
+        {
+          "category": "Transports d'époque",
+          "q": "Quels animaux assuraient le transport des marchandises entre Shibam, le port de Mukalla et le désert ?",
+          "options": [
+            "Les caravanes de dromadaires et d'ânes",
+            "Les traîneaux à bœufs sur glace",
+            "Les pirogues à balancier",
+            "Les buffles d'eau"
+          ],
+          "answer": 0,
+          "explanation": "Les pistes chamelières reliaient la vallée intérieure de l'Hadramaout aux ports de l'océan Indien."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Que deviennent les matières organiques sèches grâce aux toilettes traditionnelles à séparation des tours de Shibam ?",
+          "options": [
+            "Elles sont jetées dans un fleuve permanent",
+            "Elles alimentent des machines à vapeur",
+            "Elles servent à fabriquer la chaux",
+            "Elles sèchent séparément des liquides et tombent dans un réceptacle au pied du mur pour servir d'engrais agricole"
+          ],
+          "answer": 3,
+          "explanation": "En climat hyper-aride, la séparation gravitaire immédiate des liquides et des solides permettait un recyclage agricole sans odeur."
         }
       ],
       "worksheet": {
@@ -6083,6 +6230,7 @@ const EXTRA_PLACES = [
       "context": "Plus brillante et moins fumeuse que le suif, l'huile de baleine du Labrador alimentait l'éclairage urbain, le savon et le traitement des draps en Europe de la Renaissance.",
       "quiz": [
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "À quoi servait principalement l'huile produite à Red Bay au XVIe siècle ?",
           "options": [
             "À éclairer les lampes d'Europe et traiter la laine",
@@ -6093,6 +6241,7 @@ const EXTRA_PLACES = [
           "explanation": "L'huile de baleine était le combustible d'éclairage le plus recherché d'Europe."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel indice archéologique couvre encore le rivage de Saddle Island ?",
           "options": [
             "Des tuiles rouges basques en terre cuite",
@@ -6103,6 +6252,7 @@ const EXTRA_PLACES = [
           "explanation": "Les baleiniers apportaient des tuiles rouges du Pays basque pour couvrir leurs fours et ateliers."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Quelle épave célèbre de 1565 a été fouillée sous l'eau glacée de Red Bay ?",
           "options": [
             "Le galion basque San Juan",
@@ -6111,6 +6261,150 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Coulé par une tempête en 1565, le San Juan a livré la charpente navale la mieux conservée du XVIe siècle."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "De quelle région d'Europe partaient chaque printemps les équipages qui exploitaient Red Bay au XVIe siècle ?",
+          "options": [
+            "Du Pays basque (ports de Pasaia, Saint-Jean-de-Luz, Orio, Saint-Sébastien)",
+            "De Venise et Tivoli",
+            "De Suède",
+            "Des Orcades écossaises"
+          ],
+          "answer": 0,
+          "explanation": "Forts d'un savoir-faire baleinier acquis dans le golfe de Gascogne, les marins basques traversaient l'Atlantique Nord jusqu'au Labrador."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Comment s'appelaient les fines chaloupes en chêne de 8 mètres lancées à l'aviron à la poursuite des baleines ?",
+          "options": [
+            "Les txalupak (chaloupes baleinières basques)",
+            "Les knarrs",
+            "Les jonques",
+            "Les gondoles"
+          ],
+          "answer": 0,
+          "explanation": "Quatre *txalupak* anciennes ont été retrouvées sous l'eau à Red Bay : rapides et légères, elles embarquaient un harponneur, un barreur et cinq rameurs."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Quel combustible gratuit permettait d'attiser le feu sous les chaudrons de cuivre sans épuiser tout le bois de la côte ?",
+          "options": [
+            "Du gaz naturel capté sous la mer",
+            "De la tourbe des Orcades",
+            "Les résidus de lard déjà frit (kretons / grattons) jetés directement dans le foyer",
+            "Du charbon importé du Pays de Galles"
+          ],
+          "answer": 2,
+          "explanation": "Une fois l'huile extraite, les morceaux de tissu adipeux grillés brûlaient avec une chaleur intense sous les chaudrons."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Comment les fondeurs purifiaient-ils l'huile bouillante avant de la mettre en barriques ?",
+          "options": [
+            "Avec des filtres chimiques en plastique",
+            "Par centrifugation électrique",
+            "En la gelant sur la banquise",
+            "En la versant dans des bacs remplis d'eau froide pour faire décanter toutes les impuretés au fond"
+          ],
+          "answer": 3,
+          "explanation": "Les impuretés coulaient dans l'eau tandis que l'huile pure flottait en surface, donnant une huile réputée pour brûler presque sans fumée noire."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quel métier spécialisé assemblait sur place les milliers de fûts étanches indispensables au voyage retour ?",
+          "options": [
+            "Les potiers d'amphores",
+            "Les souffleurs de verre",
+            "Les forgerons de chaudières",
+            "Les maîtres-tonneliers basques (upagileak) et leurs apprentis"
+          ],
+          "answer": 3,
+          "explanation": "Les douelles de chêne pré-façonnées arrivaient en bottes compactes à l'aller et étaient montées en barriques cerclées de coudrier sur Saddle Island."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Quelle boisson embarquée en grande quantité protégeait remarquablement les marins basques du scorbut ?",
+          "options": [
+            "Le cidre basque (sagarnoa), jusqu'à près de deux litres par homme et par jour",
+            "Le café sucré",
+            "Le lait frais de chamelle",
+            "L'eau distillée"
+          ],
+          "answer": 0,
+          "explanation": "Les contrats d'armement conservés dans les archives basques stipulent d'importantes rations quotidiennes de cidre naturel, source précieuse de vitamine C."
+        },
+        {
+          "category": "Œil de l'Historien · Anachronismes",
+          "q": "Quel équipement serait totalement anachronique sur une scène de chasse baleinière à Red Bay en 1565 ?",
+          "options": [
+            "Un harpon à main en fer forgé relié à une drogue en bois",
+            "Un canon-harpon explosif monté à l'étrave d'un navire à vapeur",
+            "Un four en pierres locales coiffé d'un toit en tuiles canal rouges",
+            "Une barrique de chêne cerclée de tiges de coudrier"
+          ],
+          "answer": 1,
+          "explanation": "Le canon-harpon industriel ne date que de la seconde moitié du XIXe siècle : au XVIe siècle, tout se jouait à l'aviron et au harpon lancé à la main."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "Quel document rédigé à Red Bay le 24 décembre 1584 est le plus ancien acte civil original conservé de l'histoire du Canada ?",
+          "options": [
+            "Le journal de Michel de Montaigne",
+            "Le testament du marin basque mourant Joanes de Echaniz",
+            "La charte de la Compagnie de la Baie d'Hudson",
+            "Le traité d'Utrecht"
+          ],
+          "answer": 1,
+          "explanation": "Conservé dans les archives notariales d'Oñati en Espagne, ce testament décrit avec émotion ses effets personnels, ses dettes et ses dons."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Pourquoi les archéologues retrouvent-ils tant de tuiles rouges méditerranéennes sur une île subarctique du Labrador ?",
+          "options": [
+            "Elles servaient de lest dans la cale des galions à l'aller, puis couvraient les toits des fours et ateliers contre le feu",
+            "Elles étaient moulées par les Inuits",
+            "Elles provenaient d'une villa romaine",
+            "Elles servaient d'assiettes jetables"
+          ],
+          "answer": 0,
+          "explanation": "À la fin de la saison, la place du lest de tuiles et de merrains dans la cale était remplacée par près de 1 000 barriques d'huile de baleine."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quelles espèces de baleines lentes et riches en épaisse graisse flottante chassaient les Basques dans le détroit ?",
+          "options": [
+            "La baleine franche de l'Atlantique Nord et la baleine boréale",
+            "Le cachalot des abysses tropicaux",
+            "Le rorqual bleu uniquement au canon",
+            "L'épaulard"
+          ],
+          "answer": 0,
+          "explanation": "Ces deux espèces nageaient près des côtes en migration d'automne et flottaient naturellement une fois harponnées."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Que se passait-il sur les stations de Red Bay après le départ des galions basques pour l'Europe à la fin de l'automne ?",
+          "options": [
+            "Des groupes autochtones Inuits et Innus fréquentaient les lieux et récupéraient clous de fer, outils et chaloupes",
+            "La station était démontée pierre par pierre",
+            "Des touristes venaient en paquebot",
+            "Une garnison suisse gardait les fours tout l'hiver"
+          ],
+          "answer": 0,
+          "explanation": "Les fouilles révèlent la présence régulière de campements inuits et innus réutilisant ingénieusement le métal et les matériaux laissés sur place."
+        },
+        {
+          "category": "Économie & Risques",
+          "q": "Quel danger majeur guettait les équipages qui restaient chasser la baleine boréale trop tard en novembre-décembre ?",
+          "options": [
+            "Être bloqués par la prise précoce des glaces de mer et contraints à un hivernage souvent mortel",
+            "La sécheresse des puits",
+            "Les attaques de cavalerie",
+            "La mousson tropicale"
+          ],
+          "answer": 0,
+          "explanation": "Plusieurs hivernages forcés par l'embâcle des glaces, comme en 1576–1577, ont été documentés par les archives notariales."
         }
       ],
       "worksheet": {
@@ -6381,6 +6675,7 @@ const EXTRA_PLACES = [
       "context": "Après deux à trois ans de rinçage naturel par la pluie et la fonte des neiges, l'alluvion marine dessalée offrait des récoltes abondantes de blé, de pois et de foin sans épuiser le sol.",
       "quiz": [
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel est le rôle du clapet en bois caché dans le coffre de l'aboiteau ?",
           "options": [
             "Laisser sortir l'eau douce à marée basse et bloquer l'eau salée à marée haute",
@@ -6391,6 +6686,7 @@ const EXTRA_PLACES = [
           "explanation": "C'est une valve hydraulique automatique actionnée par la seule différence de pression de l'eau."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Qu'est-ce qui rendait les mottes de terre des digues si résistantes aux vagues ?",
           "options": [
             "Le ciment romain",
@@ -6401,6 +6697,7 @@ const EXTRA_PLACES = [
           "explanation": "Les racines entrelacées de la spartine armaient naturellement l'argile marine."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Combien de temps fallait-il à la pluie pour dessaler un nouveau pré endigué ?",
           "options": [
             "Deux à trois ans",
@@ -6409,6 +6706,150 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Deux à trois saisons de pluie et de fonte des neiges suffisaient à laver le sel du sol."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Quelle particularité naturelle de la baie de Fundy rendait le défi hydraulique des Acadiens unique au monde ?",
+          "options": [
+            "Les marées les plus hautes du monde (pouvant atteindre 14 à 16 mètres d'amplitude dans le Bassin des Mines)",
+            "Une eau bouillante volcanique",
+            "Des crues de fonte himalayennes",
+            "L'absence totale de marée"
+          ],
+          "answer": 0,
+          "explanation": "Les digues acadiennes devaient résister deux fois par jour à la poussée colossale des marées géantes de la baie de Fundy."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Pourquoi les Acadiens ont-ils préféré endiguer les marais salés plutôt que de défricher les collines forestières voisines ?",
+          "options": [
+            "Parce qu'il n'y avait aucune forêt en Nouvelle-Écosse",
+            "Pour élever des chameaux",
+            "Parce qu'il était interdit de couper un seul arbre",
+            "Une fois dessalées, les alluvions marines donnaient des terres profondes sans pierres ni souches, parmi les plus fertiles d'Amérique"
+          ],
+          "answer": 3,
+          "explanation": "Au lieu d'arracher des souches pendant une génération sur un sol acide et rocailleux, l'endiguement offrait en 2 à 3 ans un limon riche en blé."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Comment s'appelle la pelle étroite à lame ferrée tranchante conçue spécialement pour découper les briques de gazon de marais ?",
+          "options": [
+            "La chaquitaclla inca",
+            "La groma romaine",
+            "La ferre (pelle à marais / dyking spade)",
+            "Le trépan de Zigong"
+          ],
+          "answer": 2,
+          "explanation": "Sa lame longue et étroite tranchait net les racines entrelacées de spartine pour obtenir des mottes régulières qui s'imbriquaient comme des briques."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Comment était fabriqué le conduit souterrain (dalot) traversant la base de la digue de terre ?",
+          "options": [
+            "Avec un tuyau en fonte boulonné",
+            "Dans un gros tronc d'épinette ou de pruche évidé à l'herminette et refermé par des madriers chevillés en bois",
+            "En bambou géant",
+            "Avec une buse ronde en béton armé"
+          ],
+          "answer": 1,
+          "explanation": "Enfouis dans la glaise bleue privée d'oxygène, ces coffres en bois résineux se sont si bien conservés que des exemplaires du XVIIIe siècle ont été retrouvés intacts !"
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Qui organisait et bâtissait les grandes levées et les aboiteaux à Grand-Pré ?",
+          "options": [
+            "Des ingénieurs militaires venus de Rome",
+            "L'entraide volontaire des familles et voisins guidés par les anciens « maîtres d'aboiteaux », sans lourd système seigneurial",
+            "Une compagnie minière",
+            "Une armée d'esclaves impériaux"
+          ],
+          "answer": 1,
+          "explanation": "La solidarité communautaire acadienne mobilisait toute la paroisse aux grandes marées basses pour poser le coffre et fermer le chenal."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quel peuple autochtone entretenait des liens d'alliance, d'échanges et d'entraide étroits avec les Acadiens de Grand-Pré ?",
+          "options": [
+            "Les Mayas du Petén",
+            "La nation Mi'kmaq (sur son territoire ancestral du Mi'kma'ki)",
+            "Les Inuits du Groenland oriental",
+            "Les Shona du plateau"
+          ],
+          "answer": 1,
+          "explanation": "Les relations harmonieuses, commerciales et familiales entre Mi'kmaq et Acadiens ont marqué durablement toute l'histoire de l'Acadie."
+        },
+        {
+          "category": "Œil de l'Historien · Anachronismes",
+          "q": "Quel élément serait un anachronisme flagrant sur une reconstitution d'un chantier d'aboiteau en 1720 ?",
+          "options": [
+            "Une buse métallique ondulée, du béton gris ou une pelle mécanique",
+            "Des paysans découpant des mottes de spartine à la ferre",
+            "Des pieux et fascines de sapin stabilisant la vase",
+            "Un clapet en bois incliné se fermant sous la poussée de la marée montante"
+          ],
+          "answer": 0,
+          "explanation": "Toute l'ingéniosité acadienne reposait sur le bois local, l'argile bleue et l'armature végétale vivante de la spartine."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Quelles cultures et arbres fruitiers faisaient la renommée du paysage agricole de Grand-Pré dès le début du XVIIIe siècle ?",
+          "options": [
+            "Les oliviers et les orangers",
+            "Le riz inondé et le thé",
+            "Les dattiers et le sorgho",
+            "Le froment (blé), les pois, le lin, le chanvre et d'abondants vergers de pommiers à cidre"
+          ],
+          "answer": 3,
+          "explanation": "Les voyageurs comme Dièreville (1708) admiraient l'abondance des moissons de blé, des troupeaux et des pommiers en fleurs de Grand-Pré."
+        },
+        {
+          "category": "Transports d'époque",
+          "q": "Avec quels animaux et embarcations les familles acadiennes déplaçaient-elles le foin salé, la glaise et les récoltes ?",
+          "options": [
+            "Tracteurs à vapeur",
+            "Caravanes de chameaux",
+            "Éléphants de trait",
+            "Attelages de bœufs sous joug, charrettes à grandes roues de bois, civières à bras, canots d'écorce et barques côtières"
+          ],
+          "answer": 3,
+          "explanation": "Les bœufs tiraient les charrettes sur les chemins de digue tandis que les barques profitaient de la marée haute dans les rivières."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Où étaient implantées les maisons acadiennes en bois par rapport aux terres basses endiguées ?",
+          "options": [
+            "Sous terre à 50 mètres de profondeur",
+            "Sur les crêtes et rebords secs légèrement surélevés bordant le marais, à l'abri des plus hautes marées",
+            "En tours de huit étages",
+            "Au milieu de l'eau sur des îlots de basalte"
+          ],
+          "answer": 1,
+          "explanation": "Le village s'étirait en ruban sur la lisière haute (d'où le nom de Grand-Pré face à l'immense prairie gagnée sur l'eau)."
+        },
+        {
+          "category": "Économie & Histoire",
+          "q": "Vers quelles destinations les surplus de blé et de bétail du Bassin des Mines étaient-ils souvent expédiés par mer ?",
+          "options": [
+            "Vers le Japon",
+            "Vers la forteresse française de Louisbourg (Île Royale) ainsi que vers Boston et la Nouvelle-Angleterre",
+            "Vers l'Égypte",
+            "Vers le Pérou"
+          ],
+          "answer": 1,
+          "explanation": "Véritable grenier maritime, Grand-Pré commerçait sur les côtes atlantiques malgré les interdictions croissantes entre empires rivaux."
+        },
+        {
+          "category": "Œil de l'Historien · Sources",
+          "q": "Quel chercheur a démontré par l'archéologie de terrain toute la finesse technique des digues acadiennes dans *Sods, Soil, and Spades* ?",
+          "options": [
+            "J. Sherman Bleakney (complété par les fouilles de Jonathan Fowler)",
+            "Donald R. Hill",
+            "Tony Freeth",
+            "Klaus Schmidt"
+          ],
+          "answer": 0,
+          "explanation": "L'ouvrage *Sods, Soil, and Spades: The Acadians at Grand-Pré* a documenté scientifiquement l'anatomie exacte des aboiteaux anciens."
         }
       ],
       "worksheet": {
@@ -6679,6 +7120,7 @@ const EXTRA_PLACES = [
       "context": "Sans angle droit rigide, la courbure continue des murs et leur léger fruit vers l'intérieur absorbent les tassements du sol tout en laissant filtrer les pluies tropicales entre les joints secs.",
       "quiz": [
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel liant maintient ensemble les blocs du Grand Enclos ?",
           "options": [
             "Aucun mortier : seul l'ajustement par gravité et le fruit du mur",
@@ -6689,6 +7131,7 @@ const EXTRA_PLACES = [
           "explanation": "La maçonnerie en pierre sèche repose sur le calibrage des blocs et l'inclinaison interne des parois."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment les carriers obtenaient-ils des dalles régulières dans les collines de granit ?",
           "options": [
             "Par choc thermique (feu puis eau) suivant l'exfoliation naturelle de la roche",
@@ -6699,6 +7142,7 @@ const EXTRA_PLACES = [
           "explanation": "Le chauffage au feu suivi d'eau détachait des feuillets réguliers sur les dômes granitiques."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "À quel grand réseau commercial Grand Zimbabwe était-il relié ?",
           "options": [
             "Aux ports de la côte swahilie et de l'océan Indien",
@@ -6707,6 +7151,150 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "On y a retrouvé perles de verre, céladon chinois et faïences persanes échangés via Kilwa et Sofala."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "Que signifie l'expression shona *dzimba dza mabwe* qui a donné son nom au Zimbabwe ?",
+          "options": [
+            "« Le port des galions »",
+            "« Le puits souterrain »",
+            "« La montagne de neige »",
+            "« Les maisons de pierre » (demeures royales et sacrées en granit)"
+          ],
+          "answer": 3,
+          "explanation": "Le nom moderne du pays vient directement des enceintes monumentales en pierre bâties par les ancêtres du peuple Shona."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Quelle structure pleine de 10 mètres de haut s'élève à l'intérieur de la Grande Enceinte comme symbole du pouvoir nourricier du roi ?",
+          "options": [
+            "La grande Tour Conique en blocs de granit appareillés à sec",
+            "Un obélisque d'une seule pierre",
+            "Un derrick en bambou",
+            "Un phare à lentille de Fresnel"
+          ],
+          "answer": 0,
+          "explanation": "La Tour Conique pleine évoque la forme des greniers à grains traditionnels, symbolisant la prospérité et la générosité royale du *Mambo*."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Quel motif géométrique décore le sommet extérieur du grand mur courbe de la Grande Enceinte ?",
+          "options": [
+            "Une double frise régulière de pierres disposées en chevrons (zigzag)",
+            "Des hiéroglyphes peints",
+            "Des tuiles vernissées bleues",
+            "Des gargouilles gothiques"
+          ],
+          "answer": 0,
+          "explanation": "La célèbre frise en double chevron couronne le mur principal sur plus de 70 mètres de longueur."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Dans quel type d'habitations vivaient réellement les familles et dignitaires à l'intérieur et autour des enclos de pierre ?",
+          "options": [
+            "Des tentes en toile de voile",
+            "Des maisons circulaires aux murs épais et polis de terre rouge-ocre (*daga*) coiffées de toits coniques en chaume",
+            "Des immeubles de huit étages",
+            "Des grottes creusées dans la glace"
+          ],
+          "answer": 1,
+          "explanation": "Les murs de granit formaient des écrans de prestige et des cours autour d'élégantes maisons rondes en terre *daga* soigneusement lissée."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Dans quelle pierre tendre ont été sculptés les huit célèbres Oiseaux emblématiques de Grand Zimbabwe ?",
+          "options": [
+            "La stéatite (pierre à savon)",
+            "L'obsidienne volcanique",
+            "Le marbre de Carrare",
+            "Le diamant brut"
+          ],
+          "answer": 0,
+          "explanation": "Perchés sur des monolithes, ces oiseaux en stéatite (*Shiri ya Mwari*) incarnaient le lien spirituel entre les ancêtres royaux et le ciel."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Sur quelles trois ressources complémentaires reposait la richesse du souverain (*Mambo*) de Grand Zimbabwe ?",
+          "options": [
+            "La chasse à la baleine, le cidre et la morue",
+            "Les tulipes, les moulins à vent et le hareng",
+            "L'argent du Mexique et la canne à sucre",
+            "Les grands troupeaux de bœufs Sanga, l'agriculture (sorgho/millet) et le contrôle du commerce de l'or et de l'ivoire"
+          ],
+          "answer": 3,
+          "explanation": "L'élevage bovin assurait le pouvoir local tandis que l'or orpaillé ou extrait sur le plateau alimentait le grand commerce maritime."
+        },
+        {
+          "category": "Œil de l'Historien · Anachronismes",
+          "q": "Quel mensonge colonial du XIXe siècle l'archéologie scientifique (Gertrude Caton-Thompson, Peter Garlake, Innocent Pikirayi) a-t-elle définitivement réfuté ?",
+          "options": [
+            "L'existence de la Tour Conique",
+            "La présence de granit sur le plateau",
+            "Le mythe selon lequel la cité aurait été bâtie par des étrangers phéniciens ou méditerranéens : elle est 100 % africaine et shona",
+            "Le commerce avec la côte swahilie"
+          ],
+          "answer": 2,
+          "explanation": "La stratigraphie, la langue, la céramique, l'architecture en *daga* et la métallurgie prouvent sans l'ombre d'un doute son origine locale shona."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quels objets lointains retrouvés par les archéologues à Grand Zimbabwe prouvent son intégration au commerce mondial du XIVe siècle ?",
+          "options": [
+            "Porcelaines céladon de Chine, faïences persanes et dizaines de milliers de perles de verre de l'océan Indien",
+            "Vases mayas de Tikal",
+            "Horloges suisses",
+            "Monnaies vikings du Groenland"
+          ],
+          "answer": 0,
+          "explanation": "Via les ports swahilis de Sofala et Kilwa sur la côte est-africaine, Grand Zimbabwe échangeait avec la Perse, l'Inde et la Chine."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Comment les forgerons shona attisaient-ils le feu de leurs bas-fourneaux pour travailler le fer, le cuivre et l'or ?",
+          "options": [
+            "Avec des soufflets doubles en peau de chèvre reliés à des tuyères en argile cuite",
+            "Avec des ventilateurs électriques",
+            "Avec une trompe hydraulique de chute d'eau",
+            "Avec du gaz naturel en pipeline"
+          ],
+          "answer": 0,
+          "explanation": "La métallurgie shona produisait houes agricoles, fers de lance, gongs doubles cérémoniels et fines feuilles d'or martelé."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Quelles céréales locales formaient la base des bouillies et de la bière communautaire sur le plateau ?",
+          "options": [
+            "Le blé tendre de Beauce et l'avoine",
+            "Le maïs américain et la pomme de terre",
+            "Le sorgho, l'éleusine (finger millet) et le millet perlé",
+            "Le fruit à pain"
+          ],
+          "answer": 2,
+          "explanation": "Ces céréales africaines bien adaptées aux pluies saisonnières du plateau nourrissaient les 10 000 à 18 000 habitants de la cité."
+        },
+        {
+          "category": "Transports d'époque",
+          "q": "Comment les marchandises d'or, d'ivoire et de tissus franchissaient-elles les 400 km séparant le plateau de la côte de l'océan Indien ?",
+          "options": [
+            "Par colonnes de porteurs organisés et bœufs de bât Sanga (sans charrettes à roues)",
+            "Par train à vapeur",
+            "Par galions remontant jusqu'au sommet du plateau",
+            "Par traîneaux à chiens"
+          ],
+          "answer": 0,
+          "explanation": "Les pistes marchandes suivaient les vallées fluviales comme le Save jusqu'au comptoir côtier de Sofala."
+        },
+        {
+          "category": "Œil de l'Historien · Anachronismes",
+          "q": "Quel détail visuel serait une erreur technique majeure sur les murs de Grand Zimbabwe au XIVe siècle ?",
+          "options": [
+            "Un mur s'inclinant légèrement vers l'intérieur en montant",
+            "Une maison ronde à toit de chaume à l'intérieur d'un enclos",
+            "Une frise de pierres en chevrons au sommet du mur",
+            "Des joints de mortier ou de ciment gris entre les pierres de granit"
+          ],
+          "answer": 3,
+          "explanation": "Le million de blocs de la Grande Enceinte tient uniquement par la gravité, la friction et le soin extrême de l'appareillage à sec."
         }
       ],
       "worksheet": {
@@ -6955,6 +7543,7 @@ const EXTRA_PLACES = [
       "context": "Plus résistant à la traction dans l'eau salée que le chanvre et insensible à la rouille, le bambou formait un réseau intégré de forage, de pompage par buffles et de transport de gaz et de saumure.",
       "quiz": [
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel record mondial le puits Shenhai de Zigong a-t-il franchi en 1835 ?",
           "options": [
             "Premier forage humain dépassant 1 000 mètres de profondeur",
@@ -6965,6 +7554,7 @@ const EXTRA_PLACES = [
           "explanation": "Le puits Shenhai a atteint 1 001,42 mètres en 1835 par forage à percussion."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Quelle énergie chauffait les poêles d'évaporation de la saumure à Zigong ?",
           "options": [
             "Le gaz naturel capté dans les puits et conduit par bambou",
@@ -6975,6 +7565,7 @@ const EXTRA_PLACES = [
           "explanation": "Les sauniers captaient le gaz naturel souterrain pour faire bouillir la saumure."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment étanchait-on les joints des pipelines en bambou ?",
           "options": [
             "Avec de l'étoupe de chanvre, de la chaux et de l'huile de tung",
@@ -6983,6 +7574,150 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Le mastic traditionnel d'huile de tung et de chaux rendait les raccords parfaitement étanches."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "Combien d'années d'efforts continus a-t-il fallu aux foreurs de Zigong pour atteindre 1 001 mètres au puits Shenhai en 1835 ?",
+          "options": [
+            "Trois jours avec une foreuse électrique",
+            "Environ 13 ans de forage patient à percussion",
+            "Deux cents ans",
+            "Six semaines"
+          ],
+          "answer": 1,
+          "explanation": "Commencé sous l'empereur Daoguang en 1823, le puits *Shenhai* franchit le cap historique du kilomètre de profondeur en 1835."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Comment le lourd trépan en fer forgé creusait-il la roche dure à un kilomètre sous les pieds des ouvriers ?",
+          "options": [
+            "Par rotation d'un moteur diesel",
+            "Par percussion répétée : une équipe d'ouvriers sautait en cadence sur un balancier en bois pour soulever et lâcher le trépan",
+            "À l'explosif dynamique",
+            "Par jet d'eau sous pression"
+          ],
+          "answer": 1,
+          "explanation": "Trente fois par minute, les sauteurs faisaient retomber le trépan suspendu à un souple ruban de bambou refendu qui pulvérisait le roc."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Pourquoi utilisait-on des lanières de bambou assemblées plutôt qu'une chaîne de fer de 1 000 mètres pour suspendre le trépan ?",
+          "options": [
+            "Parce que le fer était inconnu en Chine",
+            "Une chaîne de fer d'un kilomètre aurait cassé sous son propre poids : le bambou offre une résistance à la traction exceptionnelle pour un poids plume",
+            "Pour flotter dans l'air",
+            "Parce que le bambou fondait la roche"
+          ],
+          "answer": 1,
+          "explanation": "À résistance égale, la fibre externe du bambou *Nan* est légère, souple et élastique, idéale pour le forage profond à percussion."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Une fois la roche broyée et la saumure atteinte, comment remontait-on le liquide depuis un trou large comme un bol (12 cm) ?",
+          "options": [
+            "Avec une pompe électrique immergée",
+            "Avec des seaux portés par des mineurs descendant à l'échelle",
+            "Par évaporation souterraine",
+            "Avec un long tube en bambou évidé de 20 m muni à sa base d'un clapet anti-retour en cuir de buffle"
+          ],
+          "answer": 3,
+          "explanation": "En touchant le fond, le clapet de cuir s'ouvrait pour remplir le tube de bambou, puis se refermait sous le poids de la colonne de saumure à la remontée."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quelle force animale actionnait l'immense tambour vertical en bois de 5 mètres pour remonter le tube de saumure ?",
+          "options": [
+            "Des chevaux de course",
+            "Des buffles d'eau robustes tournant par relais autour du manège",
+            "Des éléphants",
+            "Des chiens de traîneau"
+          ],
+          "answer": 1,
+          "explanation": "Il fallait de puissants buffles d'eau (*Bubalus bubalis*) se relayant jour et nuit pour enrouler un kilomètre de câble de bambou."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "En quels matériaux étaient construits les hauts derricks de 30 à 50 mètres dominant le paysage de Zigong ?",
+          "options": [
+            "En troncs de sapin chinois emboîtés et puissamment ligaturés en faisceaux",
+            "En poutrelles d'acier rivetées",
+            "En béton précontraint",
+            "En briques crues"
+          ],
+          "answer": 0,
+          "explanation": "Ligaturer des dizaines de troncs de sapin permettait d'ériger des chevalements géants capables d'encaisser plusieurs tonnes de traction."
+        },
+        {
+          "category": "Œil de l'Historien · Anachronismes",
+          "q": "Quel élément serait anachronique sur une vue du puits Shenhai de Zigong en 1835 ?",
+          "options": [
+            "Un derrick métallique en acier soudé ou des tuyaux bleus en plastique PVC",
+            "Un chevalement géant en troncs de sapin ligaturés",
+            "Des buffles d'eau faisant tourner un grand tambour de treuil en bois",
+            "Des tuyaux en bambou cerclés et calfatés à l'huile de tung et à la chaux"
+          ],
+          "answer": 0,
+          "explanation": "Tout le système industriel de Zigong en 1835 est un triomphe organique du bois de sapin, du bambou, du fer forgé artisanal et de l'énergie hydraulique/animale."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quel génie démontraient les maîtres-foreurs (*Shanjiang*) lorsqu'un outil en fer ou un câble cassait à 800 mètres sous terre ?",
+          "options": [
+            "Ils abandonnaient toujours le puits",
+            "Ils forgeaient sur mesure des dizaines de pinces et cloches de repêchage mécaniques capables d'agripper la pièce à l'aveugle",
+            "Ils envoyaient un plongeur en scaphandre",
+            "Ils utilisaient un électro-aimant"
+          ],
+          "answer": 1,
+          "explanation": "Le musée du sel de Zigong conserve une collection fascinante d'outils de repêchage en fer forgé inventés pour sauver des années de travail."
+        },
+        {
+          "category": "Transports d'époque",
+          "q": "Quelle longueur totale pouvait atteindre le réseau de pipelines en bambou transportant saumure et gaz à travers collines et rivières ?",
+          "options": [
+            "Deux mètres par atelier",
+            "Aucun pipeline : uniquement des brouettes",
+            "Plus de 100 kilomètres de conduites sur chevalets et en tranchées",
+            "Seulement 15 mètres"
+          ],
+          "answer": 2,
+          "explanation": "Des tours de relevage intermédiaires permettaient même aux pipelines en bambou de franchir les reliefs de Zigong avant de redescendre par gravité."
+        },
+        {
+          "category": "Économie & Société",
+          "q": "Pourquoi l'État impérial des Qing surveillait-il de si près les marchands et les jonques de sel de Zigong ?",
+          "options": [
+            "Parce que la taxe sur le monopole du sel (gabelle impériale) était l'une des recettes fiscales majeures de l'Empire",
+            "Pour interdire la cuisine épicée",
+            "Par crainte des volcans",
+            "Parce que le sel servait de monnaie officielle en Europe"
+          ],
+          "answer": 0,
+          "explanation": "Denrée vitale pour des dizaines de millions d'habitants de Chine intérieure, le sel du Sichuan générait d'immenses fortunes marchandes et fiscales."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Que mangeaient les équipes de foreurs et de sauniers lors des pauses entre leurs quarts épuisants ?",
+          "options": [
+            "Riz vapeur, légumes saumurés, tofu, porc sauté au poivre du Sichuan (*huajiao*) et thé chaud",
+            "Pain de seigle et morue basque",
+            "Fruit à pain et kava",
+            "Galettes d'avoine écossaises"
+          ],
+          "answer": 0,
+          "explanation": "La cuisine relevée et les légumes conservés au sel de Zigong soutenaient l'effort physique intense dans la vapeur chaude des halles."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Quel double avantage unique offrait le puits Shenhai par rapport à une saline côtière ?",
+          "options": [
+            "Il donnait du pétrole lampant pour Londres",
+            "Le même forage fournissait à la fois la saumure salée profonde ET le gaz naturel qui la faisait bouillir gratuitement",
+            "Il fonctionnait uniquement l'été",
+            "Il produisait de l'eau douce glacée"
+          ],
+          "answer": 1,
+          "explanation": "Capter ensemble la saumure et le gaz évitait d'avoir à déboiser des montagnes entières pour chauffer les centaines de poêles en fonte."
         }
       ],
       "worksheet": {
@@ -7253,6 +7988,7 @@ const EXTRA_PLACES = [
       "context": "Ce cycle à rétroaction mécanique (le dragon qui bascule sous le poids de la bille relève lui-même le flotteur vide) préfigure de plusieurs siècles l'automatique et la robotique programmée.",
       "quiz": [
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel organe caché mesure exactement les trente minutes dans l'horloge ?",
           "options": [
             "Un bol de cuivre percé d'un orifice calibré (tarjahar) qui coule lentement",
@@ -7263,6 +7999,7 @@ const EXTRA_PLACES = [
           "explanation": "Le bol tarjahar met exactement 30 minutes à se remplir et couler au fond du réservoir caché."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment le bol vide remonte-t-il à la surface toutes les demi-heures ?",
           "options": [
             "La bille de bronze fait basculer le dragon dont la chaîne relève le bol",
@@ -7273,6 +8010,7 @@ const EXTRA_PLACES = [
           "explanation": "Le poids de la bille entraîne le dragon vers le bas, tirant la chaîne qui vide et relève le flotteur."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi Al-Jazari a-t-il réuni éléphant, dragons et phénix sur une même machine ?",
           "options": [
             "Pour rendre hommage aux savoirs de l'Inde, de la Chine, de l'Égypte et du monde islamique",
@@ -7281,6 +8019,150 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Chaque élément symbolise les grandes civilisations qui ont contribué à la mesure du temps."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "Dans quelle cité fortifiée aux remparts de basalte noir Al-Jazari a-t-il conçu l'Horloge à éléphant en 1206 ?",
+          "options": [
+            "Le Caire",
+            "Amid (aujourd'hui Diyarbakır, en Anatolie / Haute-Mésopotamie)",
+            "Cordoue",
+            "Tivoli"
+          ],
+          "answer": 1,
+          "explanation": "Al-Jazari servait la dynastie des princes Artuqides dans leur palais d'Amid, sur le haut fleuve Tigre."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Pourquoi l'orifice minuscule percé au fond du bol flottant (*tarjahar*) était-il serti d'une pierre dure (onyx ou agate) ?",
+          "options": [
+            "Pour filtrer le sel de mer",
+            "Pour produire des étincelles",
+            "Pour que le frottement de l'eau n'élargisse jamais le trou avec les années et ne dérègle pas les 30 minutes exactes",
+            "Uniquement pour cacher un trésor royal"
+          ],
+          "answer": 2,
+          "explanation": "Une tôle de cuivre mince se serait usée ou oxydée, faussant le débit : une gemme percée conservait un calibre invariable."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Quelle réaction en chaîne se déclenche à la seconde précise où le bol rempli d'eau finit par couler ?",
+          "options": [
+            "De la vapeur soulève le toit",
+            "Un serviteur caché doit pousser un levier à la main",
+            "Un ressort électrique sonne une cloche",
+            "Il tire une cordelette qui libère une bille de bronze au sommet : l'oiseau siffle, le faucon pivote, le dragon bascule et relève le bol vide !"
+          ],
+          "answer": 3,
+          "explanation": "C'est une véritable boucle mécanique autonome : la chute de la bille dans la gueule du dragon fait contrepoids, vide et remonte le bol pour le cycle suivant."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Comment l'automate produisait-il le chant de l'oiseau au sommet du château toutes les demi-heures ?",
+          "options": [
+            "L'eau brusquement vidée chassait l'air d'une chambre close à travers un sifflet pneumatique",
+            "Par une boîte à musique à lames d'acier",
+            "Avec un vrai oiseau vivant enfermé",
+            "Par un orgue électrique"
+          ],
+          "answer": 0,
+          "explanation": "Héritier créatif des pneumatiques antiques (Philon, Héron) et des frères Banu Musa, Al-Jazari maîtrisait les siphons et sifflets à air déplacé par l'eau."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quelle était l'intention remarquable d'Al-Jazari en rédigeant son livre illustré de 1206 ?",
+          "options": [
+            "Écrire un poème épique sans dessin",
+            "Fournir pour la première fois des plans cotés et instructions d'atelier si précis que tout artisan puisse refabriquer chaque machine",
+            "Vendre des montres de poche",
+            "Garder ses secrets indéchiffrables en écrivant en code"
+          ],
+          "answer": 1,
+          "explanation": "Contrairement à bien des traités théoriques anciens, Al-Jazari décrit pas à pas l'épaisseur du cuivre, le calibrage, le montage et la peinture."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Quels artisans du bazar d'Amid collaboraient à la fabrication d'un chef-d'œuvre comme l'Horloge à éléphant ?",
+          "options": [
+            "Dinandiers (marteleurs de cuivre/laiton), fondeurs de bronze, menuisiers-ébénistes et peintres-doreurs",
+            "Souffleurs de béton et soudeurs à l'arc",
+            "Tailleurs de silex néolithiques",
+            "Tonneliers baleiniers"
+          ],
+          "answer": 0,
+          "explanation": "L'éléphant était façonné en feuilles de cuivre martelées et brasées, les mécanismes en bronze coulé et le pavillon supérieur en bois peint."
+        },
+        {
+          "category": "Œil de l'Historien · Anachronismes",
+          "q": "Quel mécanisme serait un anachronisme total s'il était dessiné à l'intérieur de l'horloge d'Al-Jazari en 1206 ?",
+          "options": [
+            "Un réservoir d'eau caché dans le ventre de l'éléphant",
+            "Des billes de bronze roulant dans un canal incliné",
+            "Un balancier à pendule de Huygens (XVIIe s.), un ressort spiral d'acier ou une pile",
+            "Un flotteur relié à des poulies et chaînettes"
+          ],
+          "answer": 2,
+          "explanation": "En 1206, la régulation de précision repose entièrement sur l'écoulement calibré de l'eau, les flotteurs et la gravité des billes de bronze."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Quelles quatre cultures du monde connu Al-Jazari a-t-il volontairement associées dans le décor de cette horloge ?",
+          "options": [
+            "L'éléphant d'Inde, les dragons de Chine, le phénix d'Égypte antique et les figures enturbannées/tapis du monde islamique",
+            "La Grèce, la Gaule, la Bretagne et l'Écosse",
+            "Uniquement la Perse",
+            "Rome, les Vikings, les Incas et l'Australie"
+          ],
+          "answer": 0,
+          "explanation": "Au carrefour des routes commerciales, l'horloge célébrait l'universalité des savoirs scientifiques de son temps."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Quelles autres inventions mécaniques majeures figurent aussi dans le traité d'Al-Jazari de 1206 ?",
+          "options": [
+            "La boussole GPS",
+            "L'imprimerie à caractères mobiles en plomb",
+            "La locomotive à vapeur et le télégraphe",
+            "Des pompes élévatrices d'eau à système bielle-manivelle, arbres à cames, soupapes coniques rodées et serrures à combinaison"
+          ],
+          "answer": 3,
+          "explanation": "Ses pompes hydrauliques convertissant le mouvement rotatif d'une roue à eau en mouvement linéaire de pistons marquent un jalon majeur de l'histoire des techniques."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Dans quel cadre urbain caractéristique vivaient les habitants d'Amid (Diyarbakır) au début du XIIIe siècle ?",
+          "options": [
+            "Dans des maisons sur pilotis en bambou",
+            "Derrière d'immenses remparts de basalte noir dominant le Tigre, dans des maisons à cour rafraîchies par des bassins",
+            "Dans des huttes de tourbe sans arbres",
+            "Sous des tentes de banquise"
+          ],
+          "answer": 1,
+          "explanation": "Les remparts monumentaux en basalte noir d'Amid protégeaient une ville multiculturelle riche en vergers irrigués, souks et ateliers métallurgiques."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Quels aliments composaient un repas typique d'artisans et de citadins en Haute-Mésopotamie vers 1206 ?",
+          "options": [
+            "Morue séchée et bière d'épinette",
+            "Pain plat au sésame, boulgour, pois chiches, agneau, grenades, pistaches, miel et laitages",
+            "Fruit à pain fermenté",
+            "Pommes de terre, maïs et chocolat"
+          ],
+          "answer": 1,
+          "explanation": "Le blé dur (*boulgour*), les légumineuses, les vergers de grenadiers et pistachiers du haut Tigre nourrissaient la cité."
+        },
+        {
+          "category": "Œil de l'Historien · Sources",
+          "q": "Quel historien et ingénieur moderne a traduit intégralement le manuscrit d'Al-Jazari et reconstruit fonctionnellement ses mécanismes en 1974 ?",
+          "options": [
+            "Robert Grenier",
+            "Donald R. Hill",
+            "Sherman Bleakney",
+            "V. Gordon Childe"
+          ],
+          "answer": 1,
+          "explanation": "La traduction technique de Donald R. Hill (1974) a démontré que toutes les machines décrites par Al-Jazari fonctionnaient réellement au millimètre près."
         }
       ],
       "worksheet": {
@@ -7551,6 +8433,7 @@ const EXTRA_PLACES = [
       "context": "Tout reposait sur l'anticipation maritime : farine de France, pois du Canada, mélasse des Antilles et morue séchée sur place permettaient de tenir jusqu'au dégel du printemps.",
       "quiz": [
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel défi quotidien mobilisait le plus d'efforts à Louisbourg en plein hiver ?",
           "options": [
             "L'approvisionnement en milliers de cordes de bois de chauffage",
@@ -7561,6 +8444,7 @@ const EXTRA_PLACES = [
           "explanation": "Chauffer les casernes de pierre humides et les fours exigeait d'immenses corvées de bois en forêt."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi le port de Louisbourg avait-il été établi à cet endroit précis du Cap-Breton ?",
           "options": [
             "Sa rade profonde restait généralement libre de banquise côtière",
@@ -7571,6 +8455,7 @@ const EXTRA_PLACES = [
           "explanation": "Contrairement au fleuve Saint-Laurent pris dans les glaces, le havre de Louisbourg restait accessible sur l'Atlantique."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "D'où venaient les vivres stockés dans les magasins du Roi avant l'hiver ?",
           "options": [
             "D'un commerce triangulaire reliant France, Nouvelle-France, Acadie et Antilles",
@@ -7579,6 +8464,150 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Louisbourg échangeait sa morue séchée contre farine, pois, sel et denrées coloniales."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "Pourquoi la France a-t-elle bâti à grands frais la forteresse de Louisbourg sur l'Île Royale après 1713 ?",
+          "options": [
+            "Pour cultiver la canne à sucre",
+            "Pour chasser l'éléphant",
+            "Pour exploiter des mines d'or tropicales",
+            "Pour défendre l'entrée du golfe du Saint-Laurent et abriter sa grande flotte de pêche à la morue après la perte de Terre-Neuve et de l'Acadie péninsulaire"
+          ],
+          "answer": 3,
+          "explanation": "Louisbourg devint à la fois le verrou maritime de la Nouvelle-France et une plaque tournante de l'exportation de morue séchée."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Combien de bois de chauffage un seul foyer de Louisbourg devait-il brûler environ pour traverser un hiver complet ?",
+          "options": [
+            "Aucun bois : tout était chauffé au charbon de Pennsylvanie",
+            "Uniquement de la tourbe",
+            "À peine trois bûches par mois",
+            "Entre 15 et 25 cordes de bois par maison !"
+          ],
+          "answer": 3,
+          "explanation": "La corvée de coupe en forêt et le charroi des cordes de bois en traîneau à bœufs mobilisaient la garnison et les habitants dès l'automne."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Pourquoi de nombreux habitants de Louisbourg préféraient-ils vivre dans des maisons à charpente de bois (*piquet*) plutôt qu'en pierre ?",
+          "options": [
+            "Parce que le roi interdisait la pierre",
+            "Pour pouvoir déplacer la maison en bateau",
+            "Parce qu'il n'y avait aucune pierre au Cap-Breton",
+            "La maçonnerie humide suintait le givre et gardait le froid salin, tandis que les maisons de bois doublées de planches se chauffaient beaucoup mieux"
+          ],
+          "answer": 3,
+          "explanation": "L'ingénieur Étienne Verrier dut même tapisser de lambris de bois l'intérieur des casernes en pierre tant le gel marin dégradait le mortier de chaux."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quelles troupes composaient l'essentiel de la garnison montant la garde sur les remparts verglacés vers 1740 ?",
+          "options": [
+            "Des légionnaires romains",
+            "Des Habits rouges britanniques (avant 1745)",
+            "Les Compagnies franches de la Marine (uniforme gris-blanc et bleu) et les soldats suisses du régiment de Karrer",
+            "Les mousquetaires à cheval de la Garde"
+          ],
+          "answer": 2,
+          "explanation": "Les gardes aux guérites exposées au blizzard atlantique devaient être relevées fréquemment pour éviter les engelures graves."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quel rôle précieux jouaient les chasseurs et familles Mi'kmaq auprès de Louisbourg en plein hiver ?",
+          "options": [
+            "Ils forgeaient les canons en bronze",
+            "Seuls maîtres des déplacements rapides en raquettes, ils apportaient gibier frais (caribou, lièvre) et anguilles à la ville isolée",
+            "Ils dirigeaient la boulangerie royale",
+            "Ils livraient des oranges d'Espagne"
+          ],
+          "answer": 1,
+          "explanation": "Alliés militaires et partenaires d'échanges, les Mi'kmaq rompaient la monotonie des rations salées grâce à la chasse hivernale."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Quelle boisson locale brassée avec des aiguilles de conifère aidait les habitants et soldats à prévenir le scorbut l'hiver ?",
+          "options": [
+            "Le sakau",
+            "Le jus de citron frais cueilli au Cap-Breton",
+            "Le lait de chamelle",
+            "La bière d'épinette (sapinette)"
+          ],
+          "answer": 3,
+          "explanation": "Riche en vitamine C, la bière d'épinette fermentée avec un peu de mélasse des Antilles était un remède hivernal classique en Nouvelle-France."
+        },
+        {
+          "category": "Œil de l'Historien · Anachronismes",
+          "q": "Quel élément visuel serait anachronique dans une rue de Louisbourg pendant l'hiver français de 1740 ?",
+          "options": [
+            "Un soldat des Compagnies franches en justaucorps gris-blanc et guêtres",
+            "Des soldats britanniques en tunique rouge tenant garnison (avant le premier siège de 1745) ou un chasse-neige mécanique",
+            "De la fumée de cheminée s'élevant de maisons bardées de planches",
+            "Un traîneau tiré par des bœufs livrant des cordes de bois"
+          ],
+          "answer": 1,
+          "explanation": "En 1740, Louisbourg est en pleine période française ; le premier siège anglo-américain n'aura lieu qu'au printemps 1745."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Quel plat chaud constituait la base quotidienne de la ration hivernale des soldats et pêcheurs de Louisbourg ?",
+          "options": [
+            "La soupe épaisse aux pois jaunes secs avec du lard salé et le pain bis de la boulangerie du Roi",
+            "Les galettes de millet et ghee",
+            "Le maïs nixtamalisé et poisson-chat",
+            "Le riz au poivre du Sichuan"
+          ],
+          "answer": 0,
+          "explanation": "Les barils de pois secs, de farine et de lard salé stockés au Magasin du Roi permettaient de tenir jusqu'au retour des navires au printemps."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quel fait économique montre la place active de certaines femmes dans la société portuaire de Louisbourg ?",
+          "options": [
+            "Les femmes vivaient uniquement enfermées dans la citadelle",
+            "Elles n'avaient pas le droit de signer un contrat",
+            "Des veuves et marchandes (comme Marie-Anne Peré) dirigeaient elles-mêmes des entreprises de pêche à la morue, des auberges et des navires",
+            "Aucune femme ne résidait dans la ville"
+          ],
+          "answer": 2,
+          "explanation": "Les archives notariales de l'Île Royale attestent le dynamisme commercial remarquable de plusieurs femmes entrepreneures et aubergistes."
+        },
+        {
+          "category": "Économie & Crises",
+          "q": "Que risquait toute la population de 2 000 à 3 000 âmes si les derniers navires de vivres d'automne faisaient naufrage ?",
+          "options": [
+            "Un ravitaillement par chemin de fer",
+            "Une disette hivernale sévère forçant le gouverneur à rationner strictement le pain et les pois jusqu'en mai",
+            "L'évacuation immédiate à pied vers Paris",
+            "Rien, car le blé mûrissait en janvier au Cap-Breton"
+          ],
+          "answer": 1,
+          "explanation": "Le climat brumeux et pierreux du Cap-Breton ne permettant qu'une agriculture minuscule, Louisbourg dépendait vitalement du ravitaillement maritime."
+        },
+        {
+          "category": "Transports d'époque",
+          "q": "Quels trois pôles reliait le commerce maritime intense du port de Louisbourg dès la fonte des glaces ?",
+          "options": [
+            "La France métropolitaine, les Antilles françaises (sucre, mélasse, rhum) et l'Acadie / Nouvelle-Angleterre",
+            "La Chine, l'Inde et la Perse",
+            "La Méditerranée, la mer Noire et le Nil",
+            "L'Antarctique et Tahiti"
+          ],
+          "answer": 0,
+          "explanation": "Plus de 150 navires marchands faisaient escale chaque été à Louisbourg, échangeant morue séchée contre vin, farines, bois et guildive (rhum)."
+        },
+        {
+          "category": "Tensions d'époque",
+          "q": "Pourquoi une mutinerie éclata-t-elle dans la garnison de Louisbourg à la fin décembre 1744 ?",
+          "options": [
+            "Les soldats protestaient contre des légumes et vivres pourris distribués en plein hiver et contre les retenues abusives sur leur solde",
+            "Ils voulaient partir chercher de l'or en Californie",
+            "Ils réclamaient l'électricité",
+            "Ils refusaient de porter des casques à cornes"
+          ],
+          "answer": 0,
+          "explanation": "L'épisode bien documenté de décembre 1744 illustre la rudesse matérielle extrême de l'hivernage lorsque l'intendance livrait des rations avariées."
         }
       ],
       "worksheet": {
@@ -7827,6 +8856,7 @@ const EXTRA_PLACES = [
       "context": "Face à l'isolement extrême, les ingénieurs y installèrent dès 1910 un feu permanent au gaz sans gardien, transformant la maison habitée en silhouette inhabitée.",
       "quiz": [
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Dans quel passage maritime redouté se dresse le rocher de Tévennec ?",
           "options": [
             "Le raz de Sein, en Bretagne",
@@ -7837,6 +8867,7 @@ const EXTRA_PLACES = [
           "explanation": "Tévennec balise l'entrée nord du raz de Sein face à la pointe du Raz."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi aucun gardien n'y habite plus depuis 1910 ?",
           "options": [
             "Le feu a été automatisé très tôt à cause des difficultés extrêmes de relève",
@@ -7847,6 +8878,7 @@ const EXTRA_PLACES = [
           "explanation": "Dès 1910, un brûleur automatique permit d'éviter d'exposer des gardiens sur l'écueil."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "D'où provenaient les sons sourds qui ont nourri les légendes autour du rocher ?",
           "options": [
             "De l'air et des vagues engouffrés dans une grotte sous-marine traversant l'îlot",
@@ -7855,6 +8887,150 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Une faille sous-marine comprime l'air sous les coups de houle et fait gronder le rocher."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "En quelle année le feu de la maison-phare de Tévennec s'est-il allumé pour la première fois ?",
+          "options": [
+            "En 1962",
+            "En 1740",
+            "Le 15 mars 1875",
+            "En 1550"
+          ],
+          "answer": 2,
+          "explanation": "Après cinq années de travaux acharnés sur la roche battue par la houle (1869–1874), le feu entra en service le 15 mars 1875."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Avec quel autre grand phare en mer Tévennec croisait-il ses secteurs lumineux blanc et rouge pour sécuriser le Raz de Sein ?",
+          "options": [
+            "Le phare de Cordouan en Gironde",
+            "Le phare de la Vieille (complété au large par Ar-Men sur la chaussée de Sein)",
+            "La tour de Galata",
+            "Le phare d'Alexandrie"
+          ],
+          "answer": 1,
+          "explanation": "L'alignement et les secteurs colorés de Tévennec et de la Vieille guidaient les navires entre les brisants et les courants de 8 nœuds du Raz."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Quelle invention optique française démultipliait la portée de la flamme au sommet de la tour de Tévennec ?",
+          "options": [
+            "Une ampoule halogène alimentée au nucléaire",
+            "La lentille à échelons de cristal d'Augustin Fresnel",
+            "Un simple feu de bois à ciel ouvert",
+            "Un miroir en obsidienne polie"
+          ],
+          "answer": 1,
+          "explanation": "Les prismes concentriques en verre taillé de Fresnel concentraient presque toute la lumière de la lampe en un faisceau horizontal puissant."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Comment l'administration des Phares & Balises a-t-elle stabilisé le poste en 1897 après l'épuisement moral des premiers gardiens solitaires ?",
+          "options": [
+            "En y envoyant un régiment de cent soldats",
+            "En confiant le phare à un couple marié vivant sur le rocher (dont la famille de Louis et Marie-Jeanne Quéméré !)",
+            "En remplaçant le phare par un bateau",
+            "En fermant le phare pendant cinquante ans"
+          ],
+          "answer": 1,
+          "explanation": "Contrairement à la légende noire, des couples bretons courageux comme les Quéméré y vécurent cinq ans en famille avec une résilience admirable !"
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quel événement familial extraordinaire s'est réellement produit dans la maison-phare sous la garde du couple Quéméré ?",
+          "options": [
+            "Marie-Jeanne Quéméré y a élevé leurs enfants et y a même accouché sur le rocher pendant une tempête empêchant tout bateau d'accoster",
+            "Ils y cultivaient un verger de pommiers",
+            "Ils recevaient le train chaque dimanche",
+            "Ils y ont ouvert une école de cent élèves"
+          ],
+          "answer": 0,
+          "explanation": "Isolés par la mer déchaînée, Louis et Marie-Jeanne Quéméré mirent eux-mêmes leur enfant au monde dans la petite maison de granit."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "D'où provenait l'eau douce utilisée chaque jour par le gardien et sa famille sur cet écueil rocheux sans source ?",
+          "options": [
+            "D'un aqueduc romain venant du continent",
+            "De l'eau de pluie ruisselant sur la toiture et recueillie dans une citerne maçonnée sous la cour",
+            "De la fonte d'icebergs",
+            "D'un puits foré à 1 000 m dans l'océan"
+          ],
+          "answer": 1,
+          "explanation": "Encore fallait-il boucher la descente de gouttière lors des grosses tempêtes pour éviter que les embruns salés passant par-dessus le toit ne salent la citerne !"
+        },
+        {
+          "category": "Œil de l'Historien · Anachronismes",
+          "q": "Quel élément serait un anachronisme complet sur une scène de relève à Tévennec en 1895 ?",
+          "options": [
+            "Une chaloupe en bois bordée à franc-bord manœuvrée à l'aviron",
+            "Un hélicoptère, un canot pneumatique à moteur hors-bord ou un panneau solaire sur la galerie",
+            "Une optique en cristal de Fresnel dans la lanterne",
+            "Une cuisine étroite lambrissée de bois avec poêle en fonte"
+          ],
+          "answer": 1,
+          "explanation": "En 1895, tout repose sur la marine à voile et à aviron, le granit, l'optique de Fresnel et la lampe à huile minérale."
+        },
+        {
+          "category": "Transports d'époque",
+          "q": "Comment la chaloupe des Phares & Balises ravitaillait-elle Tévennec lorsque le ressac interdisait d'accoster contre la roche ?",
+          "options": [
+            "La chaloupe restait à distance sur ses avirons et l'on transbordait hommes, barils de pétrole et sacs de vivres suspendus à un mât de charge (bossoir)",
+            "Par hélicoptère",
+            "Par un pont-levis relié à la pointe du Van",
+            "Par sous-marin"
+          ],
+          "answer": 0,
+          "explanation": "La relève au filin au-dessus des brisants du Raz de Sein exigeait un sang-froid absolu des marins d'Audierne et de l'Île-de-Sein."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Quelle tâche minutieuse le gardien accomplissait-il chaque matin dès l'extinction de la lampe ?",
+          "options": [
+            "Tailler de nouveaux blocs de granit",
+            "Tondre les moutons sur l'écueil",
+            "Polir les prismes de cristal à la peau de chamois, tailler la mèche, remonter le contrepoids et tirer les rideaux contre le soleil",
+            "Pêcher la baleine au harpon"
+          ],
+          "answer": 2,
+          "explanation": "Sans rideaux de lin le jour, les lentilles de Fresnel auraient agi comme une loupe géante au soleil et enflammé le brûleur de pétrole !"
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Dans quelle roche bretonne ultra-résistante la maison-phare a-t-elle été ancrée au ciment prompt de Portland ?",
+          "options": [
+            "En brique de terre crue *madar*",
+            "En bois d'épinette uniquement",
+            "En blocs de granit de Bretagne cramponnés à la roche vive",
+            "En tuffeau tendre de Loire"
+          ],
+          "answer": 2,
+          "explanation": "Seul le granit breton scellé et goujonné dans le socle rocheux pouvait encaisser les lames d'équinoxe déferlant contre la façade."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "Quelle technologie innovante a permis dès février 1910 de laisser le feu de Tévennec fonctionner sans gardien permanent ?",
+          "options": [
+            "Une liaison par satellite",
+            "Un câble haute tension sous-marin moderne",
+            "Une alimentation automatique par réservoirs de gaz Pintsch sous pression",
+            "Des panneaux photovoltaïques"
+          ],
+          "answer": 2,
+          "explanation": "Des techniciens venaient périodiquement par mer recharger en gaz comprimé les cuves métalliques installées au phare."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "De quoi se composait le garde-manger de réserve d'un phare en mer vers 1895 quand la tempête retardait la relève de trois semaines ?",
+          "options": [
+            "Maïs frais et laitages du jour",
+            "Viande de caribou livrée en raquettes",
+            "Fruits frais cueillis sur place chaque matin",
+            "Biscuit de mer, lard et bœuf salés, pommes de terre, haricots secs, conserves appertisées et café"
+          ],
+          "answer": 3,
+          "explanation": "Chaque gardien devait maintenir une réserve réglementaire de vivres secs et salés pour faire face aux semaines d'isolement hivernal."
         }
       ],
       "worksheet": {
@@ -8101,6 +9277,7 @@ const EXTRA_PLACES = [
       "context": "Maintenu par d'admirables murs de soutènement à joints polygonaux parasismiques, le sanctuaire servait aussi de carrefour d'information où se croisaient navigateurs et ambassadeurs de toute la Méditerranée.",
       "quiz": [
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment les Grecs appelaient-ils la pierre marquant à Delphes le « centre du monde » ?",
           "options": [
             "L'Omphalos",
@@ -8111,6 +9288,7 @@ const EXTRA_PLACES = [
           "explanation": "L'Omphalos (« nombril ») marquait symboliquement le centre de la Terre dans le sanctuaire."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi les murs de soutènement de Delphes utilisent-ils des pierres polygonales emboîtées ?",
           "options": [
             "Pour mieux résister aux séismes fréquents du mont Parnasse",
@@ -8121,6 +9299,7 @@ const EXTRA_PLACES = [
           "explanation": "Les joints courbes et polygonaux dissipent les secousses sismiques sans se fissurer en ligne droite."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel rôle concret Delphes jouait-il avant la fondation d'une nouvelle colonie grecque ?",
           "options": [
             "Carrefour d'arbitrage et de renseignements géographiques entre marins et cités",
@@ -8129,6 +9308,150 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Les délégations venues de toute la Méditerranée faisaient du sanctuaire un centre d'information unique."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Qui était réellement la Pythie chargée de délivrer les oracles d'Apollon à l'époque classique ?",
+          "options": [
+            "Une statue mécanique parlante",
+            "Un collège de sénateurs romains",
+            "Une femme citoyenne de Delphes (souvent d'âge mûr, choisie pour sa vie irréprochable), assise sur le trépied de bronze de l'adyton",
+            "Un roi guerrier spartiate"
+          ],
+          "answer": 2,
+          "explanation": "Plutarque, qui fut lui-même prêtre à Delphes, précise qu'à l'époque classique la Pythie était une femme respectée de Delphes consacrée à Apollon."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "Combien de fois par an, à l'origine puis à l'époque classique, pouvait-on consulter officiellement la Pythie ?",
+          "options": [
+            "24 heures sur 24 toute l'année",
+            "Seulement une fois par siècle",
+            "Uniquement neuf jours par an : le 7 de chaque mois, sauf pendant les trois mois d'hiver où Apollon était réputé absent",
+            "Uniquement les nuits de pleine lune d'hiver"
+          ],
+          "answer": 2,
+          "explanation": "La rareté des jours fastes (neuf jours annuels !) expliquait les longues files d'ambassadeurs (*théores*) et de pèlerins sur la Voie Sacrée."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Dans quelle source sacrée jaillissant des falaises Phédriades la Pythie et les pèlerins devaient-ils se purifier avant d'entrer au sanctuaire ?",
+          "options": [
+            "La rivière Aniene",
+            "La fontaine Castalie",
+            "La nappe de la Saraswati",
+            "Le fleuve Tigre"
+          ],
+          "answer": 1,
+          "explanation": "Les ablutions à l'eau pure de la fontaine Castalie étaient une étape rituelle obligatoire avant de gravir la Voie Sacrée."
+        },
+        {
+          "category": "Outils & Matériaux",
+          "q": "Comment les architectes grecs reliaient-ils intérieurement les tambours des colonnes doriques contre les séismes du Parnasse ?",
+          "options": [
+            "Avec de la colle de poisson",
+            "Par des goujons de bronze ou de bois dur scellés au plomb fondu au centre des tambours",
+            "Avec des cordes de coco tressées",
+            "Avec des tiges de béton armé moderne"
+          ],
+          "answer": 1,
+          "explanation": "Le plomb coulé autour des scellements métalliques absorbait les chocs sismiques sans faire éclater le calcaire."
+        },
+        {
+          "category": "Œil de l'Historien · Anachronismes",
+          "q": "Quel aspect visuel avait réellement le sanctuaire de Delphes au IVe siècle av. J.-C., contrairement à ses ruines actuelles ?",
+          "options": [
+            "Tous les bâtiments étaient peints en noir mat",
+            "Les temples avaient leur charpente et leur toit complets, un stuc blanc éclatant rehaussé de polychromie rouge et bleue, et des centaines de statues de bronze doré",
+            "Les temples étaient couverts de coupoles en verre",
+            "C'étaient déjà des colonnes brisées grises envahies d'herbes"
+          ],
+          "answer": 1,
+          "explanation": "Représenter Delphes en ruines grises à l'époque classique serait un anachronisme : le sanctuaire resplendissait de couleurs, de toitures en marbre/terre cuite et d'offrandes de bronze."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quelle compétition célèbre, née à Delphes tous les quatre ans, plaçait à l'origine la musique et la poésie au-dessus même du sport ?",
+          "options": [
+            "Les régates de galions",
+            "Les joutes de chevaliers médiévaux",
+            "Les Jeux Pythiques (ouverts par le grand concours d'hymne à Apollon accompagné à la cithare, puis courses au stade et chars)",
+            "Les tournois de Chunkey"
+          ],
+          "answer": 2,
+          "explanation": "Apollon étant le dieu des arts et de la lyre, le concours musical au théâtre de Delphes était l'épreuve reine des Jeux Pythiques, récompensée d'une couronne de laurier."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quel acte juridique humain et concret est gravé à plus de mille exemplaires sur le grand mur polygonal de Delphes ?",
+          "options": [
+            "Des horaires de navires à vapeur",
+            "Des actes d'affranchissement d'esclaves rachetant leur liberté sous la garantie inviolable du dieu Apollon",
+            "Des plans d'horloges hydrauliques",
+            "Des recettes de cuisine"
+          ],
+          "answer": 1,
+          "explanation": "L'esclave confiait son pécule au sanctuaire sous forme d'une « vente » fictive au dieu Apollon, devenant ainsi juridiquement libre et intouchable."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Que construisaient les cités rivales (Athènes, Siphnos, Thèbes...) le long de la Voie Sacrée pour abriter leurs offrandes ?",
+          "options": [
+            "Des maisons-tours de sept étages en boue",
+            "De petits édifices votifs appelés « Trésors » rivalisant d'élégance sculptée",
+            "Des pyramides de terre",
+            "Des phares maritimes"
+          ],
+          "answer": 1,
+          "explanation": "Le Trésor des Athéniens ou celui des Siphniens servaient à la fois d'écrins aux offrandes civiques et de vitrines diplomatiques panhelléniques."
+        },
+        {
+          "category": "Transports d'époque",
+          "q": "Par quel itinéraire arrivaient les pèlerins venus par mer de tout le monde méditerranéen ?",
+          "options": [
+            "Les trières remontaient directement jusqu'au temple à 570 m d'altitude",
+            "À dos de chameau à travers les dunes",
+            "En traîneau sur la banquise",
+            "Ils débarquaient au port de Kirrha sur le golfe de Corinthe puis gravissaient à pied ou à dos de mule les pentes du mont Parnasse"
+          ],
+          "answer": 3,
+          "explanation": "Delphes domine la vallée du Pleistos à près de 600 m d'altitude : la montée depuis la mer à travers la plaine d'oliviers faisait partie du pèlerinage."
+        },
+        {
+          "category": "Vie, Repas & Outils",
+          "q": "Quelles offrandes et aliments partageait-on lors d'une journée de consultation à Delphes ?",
+          "options": [
+            "Gâteaux sacrés d'orge et de miel (*pelanos*), olives, fromage de chèvre, vin coupé d'eau et viande rôtie du sacrifice civique",
+            "Thé du Sichuan et tofu",
+            "Morue basque et bière d'épinette",
+            "Maïs, pommes de terre et chocolat"
+          ],
+          "answer": 0,
+          "explanation": "Avant d'entrer, chaque consultant acquittait le *pelanos* (gâteau rituel ou son équivalent) et vérifiait l'auspice favorable d'une chèvre aspergée d'eau froide."
+        },
+        {
+          "category": "Économie & Diplomatie",
+          "q": "Comment s'appelait le conseil religieux inter-cités chargé d'administrer et de protéger la neutralité du sanctuaire de Delphes ?",
+          "options": [
+            "La Ligue hanséatique",
+            "La Compagnie des Indes",
+            "Le Sénat de Venise",
+            "L'Amphictyonie delphique"
+          ],
+          "answer": 3,
+          "explanation": "L'Amphictyonie réunissait douze peuples grecs chargés de veiller sur le sanctuaire, la plaine sacrée et la trêve des Jeux Pythiques."
+        },
+        {
+          "category": "Œil de l'Historien · Sources",
+          "q": "Quels deux auteurs antiques majeurs nous ont laissé les descriptions les plus directes du fonctionnement et des monuments de Delphes ?",
+          "options": [
+            "Plutarque (lui-même prêtre d'Apollon à Delphes) et le voyageur Pausanias",
+            "Al-Jazari et Merutunga",
+            "Ernest Shackleton et Robert Grenier",
+            "Michel de Montaigne et Jules Verne"
+          ],
+          "answer": 0,
+          "explanation": "Les *Dialogues pythiques* de Plutarque et le livre X de Pausanias ont guidé les archéologues de l'École française d'Athènes sur chaque terrasse."
         }
       ],
       "worksheet": {
@@ -8399,6 +9722,7 @@ const EXTRA_PLACES = [
       "context": "Ce tournant de 1453 marque le passage des hautes courtines verticales médiévales aux fortifications basses bastionnées et redessine les routes commerciales entre Europe et Asie.",
       "quiz": [
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi les murailles de Théodose alternent-elles pierre blanche et bandes de brique rouge ?",
           "options": [
             "Ces chaînages souples de brique et mortier absorbent les séismes et les chocs",
@@ -8409,6 +9733,7 @@ const EXTRA_PLACES = [
           "explanation": "Les lits de briques liés au mortier de tuileau amortissaient les tremblements de terre."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel obstacle bloquait l'entrée maritime de la Corne d'Or ?",
           "options": [
             "Une gigantesque chaîne de fer soutenue par des radeaux de bois",
@@ -8419,6 +9744,7 @@ const EXTRA_PLACES = [
           "explanation": "La grande chaîne tendue entre Eugéniou et Galata interdisait l'accès au port intérieur."
         },
         {
+          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment l'architecture défensive a-t-elle évolué après 1453 ?",
           "options": [
             "Les hauts murs fins ont cédé la place à des remparts bas, épais et bastionnés",
@@ -8427,6 +9753,150 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Face au canon de siège, les ingénieurs de la Renaissance ont inventé le tracé à l'italienne bas et taluté."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "Quelle forteresse Mehmed II fit-il bâtir en quatre mois dès 1452 sur la rive étroite du Bosphore pour couper le ravitaillement de Constantinople ?",
+          "options": [
+            "La forteresse de Louisbourg",
+            "Nan Douwas",
+            "Rumeli Hisarı (« le château coupe-gorge » du détroit)",
+            "Krak des Chevaliers"
+          ],
+          "answer": 2,
+          "explanation": "Croisant ses tirs de canons avec Anadolu Hisarı sur la rive asiatique, Rumeli Hisarı verrouilla l'arrivée des navires de blé de la mer Noire."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Qui était Orban, l'ingénieur dont le savoir-faire bouleversa le siège du printemps 1453 ?",
+          "options": [
+            "L'architecte de la cathédrale d'Ani",
+            "Un maître-fondeur d'origine hongroise qui coula en bronze la gigantesque bombarde de Mehmed II après avoir d'abord proposé ses services à Byzance",
+            "Un moine copiste grec",
+            "L'amiral de la flotte vénitienne"
+          ],
+          "answer": 1,
+          "explanation": "Faute de moyens financiers chez Constantin XI pour payer le bronze et son salaire, Orban entra au service de Mehmed II à Andrinople."
+        },
+        {
+          "category": "Transports d'époque",
+          "q": "Comment l'immense bombarde de bronze d'Orban fut-elle acheminée sur les 200 km séparant Andrinople des murailles de Constantinople ?",
+          "options": [
+            "Transportée sur une seule galère rapide",
+            "Tirée pendant deux mois par un attelage géant de 30 à 60 paires de bœufs, précédée de centaines de pionniers nivelant ponts et chemins",
+            "Par voie ferrée",
+            "Démontée à dos de chameaux de course"
+          ],
+          "answer": 1,
+          "explanation": "Ses boulets de pierre pesaient jusqu'à un demi-tonne et ne pouvaient être tirés qu'environ sept fois par jour à cause de l'échauffement du bronze."
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Comment les défenseurs dirigés par Giustiniani réparaient-ils chaque nuit les brèches ouvertes le jour par les boulets géants ?",
+          "options": [
+            "Avec des plaques de blindage en acier",
+            "En inondant la colline",
+            "Avec des palissades de poutres, de la terre meuble tassée, des fascines et des tonneaux remplis de terre qui amortissaient l'impact des boulets mieux que la pierre dure !",
+            "Avec du béton à prise rapide"
+          ],
+          "answer": 2,
+          "explanation": "Alors que la maçonnerie rigide volait en éclats sous le choc, le remblai souple de terre et de bois absorbait l'énergie cinétique des boulets de pierre."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "Par quelle manœuvre audacieuse Mehmed II contourna-t-il le 22 avril 1453 la grande chaîne en fer forgé qui fermait la Corne d'Or ?",
+          "options": [
+            "Il fit fondre la chaîne avec un sous-marin",
+            "Il fit haler environ 70 navires sur une voie de rondins graissés par-dessus la colline terrestre de Galata, derrière les lignes génoises",
+            "Il assécha entièrement la Corne d'Or",
+            "Il attendit que la mer gèle"
+          ],
+          "answer": 1,
+          "explanation": "Tirés par des bœufs et des centaines d'hommes, les navires glissèrent sur des berceaux suiffés et apparurent au matin derrière la chaîne intacte !"
+        },
+        {
+          "category": "Énigme & Génie",
+          "q": "Comment l'ingénieur écossais/allemand Johannes Grant repérait-il les galeries de mine souterraines creusées sous les remparts ?",
+          "options": [
+            "Avec un sismographe électronique",
+            "En posant des récipients remplis d'eau le long du mur pour observer les ridules de vibration des coups de pioche souterrains",
+            "Avec des pigeons voyageurs",
+            "En écoutant le télégraphe"
+          ],
+          "answer": 1,
+          "explanation": "Dès que l'eau frémissait à la surface d'un baquet, les défenseurs creusaient une contre-mine pour intercepter et neutraliser la galerie ennemie."
+        },
+        {
+          "category": "Œil de l'Historien · Anachronismes",
+          "q": "Quel détail architectural très fréquent dans les mauvaises illustrations est pourtant anachronique sur une vue du siège en avril–mai 1453 ?",
+          "options": [
+            "Montrer une chaîne flottant sur des radeaux en bois dans la Corne d'Or",
+            "Montrer de gros boulets ronds en pierre",
+            "Montrer les quatre minarets autour de Sainte-Sophie pendant les combats du siège (ils ne furent édifiés qu'après la conquête ottomane !)",
+            "Montrer des lits de briques rouges dans les murs de Théodose"
+          ],
+          "answer": 2,
+          "explanation": "Avant le 29 mai 1453, la silhouette de Sainte-Sophie se dressait avec sa grande coupole byzantine sans aucun minaret périphérique."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Quel était le rapport de forces approximatif au printemps 1453 le long des 22 kilomètres de remparts ?",
+          "options": [
+            "Deux armées égales de 200 000 soldats",
+            "Seulement 50 chevaliers contre 200 archers",
+            "À peine 7 000 à 8 000 défenseurs grecs, génois et vénitiens (aidés de toute la population civile) face à une armée ottomane d'environ 60 000 à 80 000 hommes",
+            "Une ville surpeuplée d'un million de soldats"
+          ],
+          "answer": 2,
+          "explanation": "Dépeuplée depuis la Peste noire et la IVe croisade de 1204, Constantinople comptait de vastes jardins et terrains vagues entre ses quartiers."
+        },
+        {
+          "category": "Les Gens & Strates",
+          "q": "Que firent les habitants civils — femmes, vieillards, enfants et religieux — tout au long des 53 jours de siège ?",
+          "options": [
+            "Ils assistaient à des courses de chars à l'Hippodrome",
+            "Ils construisaient un nouveau palais",
+            "Ils charriaient nuit et jour pierres, terre, bois, eau et pain vers les brèches de la vallée du Lycus sous les tirs",
+            "Ils avaient tous quitté la ville en janvier"
+          ],
+          "answer": 2,
+          "explanation": "Les journaux oculaires soulignent la participation incessante des familles entières à la réfection nocturne du mur extérieur."
+        },
+        {
+          "category": "Économie & Culture",
+          "q": "Quel transfert culturel majeur vers l'Italie s'accéléra avec l'exil des érudits byzantins autour de 1453 ?",
+          "options": [
+            "La sauvegarde et la diffusion en Occident de centaines de manuscrits grecs antiques (Platon, Homère, mathématiques), nourrissant l'humanisme de la Renaissance",
+            "L'importation de la pomme de terre",
+            "L'invention de l'horloge à éléphant",
+            "L'abandon de l'imprimerie"
+          ],
+          "answer": 0,
+          "explanation": "Des lettrés grecs comme Bessarion ou Jean Argyropoulos transmirent en Italie bibliothèques et enseignement du grec ancien."
+        },
+        {
+          "category": "Événements & Époque",
+          "q": "Quel événement maritime du 20 avril 1453 redonna brièvement espoir aux assiégés massés sur les remparts ?",
+          "options": [
+            "Une tempête de neige gelant le Bosphore",
+            "Quatre hauts navires génois et impériaux chargés de blé forcèrent le blocus naval ottoman grâce au vent qui reprit au dernier instant",
+            "L'explosion accidentelle de tous les canons",
+            "L'arrivée d'une flotte de cent galions espagnols"
+          ],
+          "answer": 1,
+          "explanation": "Leurs hauts châteaux de bois permirent aux quatre caraques de dominer les bâtiments plus bas qui tentaient de les aborder avant de franchir la chaîne ouverte pour eux."
+        },
+        {
+          "category": "Œil de l'Historien · Sources",
+          "q": "Quel médecin vénitien présent dans la ville assiégée a tenu jour par jour le journal oculaire le plus précis du siège de 1453 ?",
+          "options": [
+            "Nicolò Barbaro",
+            "Pausanias",
+            "Frank Hurley",
+            "Michel de Montaigne"
+          ],
+          "answer": 0,
+          "explanation": "Le *Giornale dell'assedio di Costantinopoli* de Nicolò Barbaro consigne au jour le jour tirs de bombardes, sorties navales et réparations nocturnes."
         }
       ],
       "worksheet": {
