@@ -24,7 +24,7 @@ const PLACES = [
     ],
     fr: {
       collection: 'Grandes prouesses humaines',
-      eraBadge: 'Renaissance · XVIe s.',
+      eraBadge: 'Renaissance · XVIᵉ s.',
       title: "Villa d'Este",
       location: 'Tivoli, Latium · Italie',
       era: 'Renaissance · v. 1550–1572',
@@ -69,7 +69,7 @@ const PLACES = [
     },
     en: {
       collection: 'Great Human Feats',
-      eraBadge: 'Renaissance · 16th C.',
+      eraBadge: 'Renaissance · 16th c.',
       title: "Villa d'Este",
       location: 'Tivoli, Lazio · Italy',
       era: 'Renaissance · c. 1550–1572',
@@ -130,7 +130,7 @@ const PLACES = [
     ],
     fr: {
       collection: 'Vie quotidienne à travers les siècles',
-      eraBadge: 'Néolithique · -3180',
+      eraBadge: 'Néolithique · v. 3180 av. J.-C.',
       title: 'Skara Brae',
       location: 'Archipel des Orcades · Écosse',
       era: 'Néolithique · v. 3180–2500 av. J.-C.',
@@ -175,7 +175,7 @@ const PLACES = [
     },
     en: {
       collection: 'Daily Life Across the Centuries',
-      eraBadge: 'Neolithic · 3180 BCE',
+      eraBadge: 'Neolithic · c. 3180 BCE',
       title: 'Skara Brae',
       location: 'Orkney Archipelago · Scotland',
       era: 'Neolithic · c. 3180–2500 BCE',
@@ -234,7 +234,7 @@ const PLACES = [
     shots: [],
     fr: {
       collection: 'Grandes prouesses humaines',
-      eraBadge: 'Moyen Âge · XIe s.',
+      eraBadge: 'Inde Solanki · XIᵉ s.',
       title: 'Rani-ki-Vav (Le Puits de la Reine)',
       location: 'Patan, Gujarat · Inde',
       era: 'Dynastie Solanki · XIe siècle',
@@ -279,7 +279,7 @@ const PLACES = [
     },
     en: {
       collection: 'Great Human Feats',
-      eraBadge: 'Middle Ages · 11th C.',
+      eraBadge: 'Solanki India · 11th c.',
       title: "Rani-ki-Vav (The Queen's Stepwell)",
       location: 'Patan, Gujarat · India',
       era: 'Solanki Dynasty · 11th Century',
@@ -338,7 +338,7 @@ const PLACES = [
     shots: [],
     fr: {
       collection: 'Grandes prouesses humaines',
-      eraBadge: 'Moyen Âge · XIIIe s.',
+      eraBadge: 'Dynastie Saudeleur · XIIIᵉ s.',
       title: 'Nan Madol',
       location: 'Île de Pohnpei · Micronésie',
       era: 'Dynastie Saudeleur · v. 1200–1500',
@@ -383,7 +383,7 @@ const PLACES = [
     },
     en: {
       collection: 'Great Human Feats',
-      eraBadge: 'Middle Ages · 13th C.',
+      eraBadge: 'Saudeleur Dynasty · 13th c.',
       title: 'Nan Madol',
       location: 'Pohnpei Island · Micronesia',
       era: 'Saudeleur Dynasty · c. 1200–1500',
@@ -442,7 +442,7 @@ const PLACES = [
     shots: [],
     fr: {
       collection: 'Civilisations',
-      eraBadge: 'Moyen Âge · Xe s.',
+      eraBadge: 'Arménie Bagratide · Xᵉ–XIᵉ s.',
       title: "Les Ruines d'Ani",
       location: 'Province de Kars · Turquie',
       era: 'Apogée Bagratide · Xe–XIe siècles',
@@ -487,7 +487,7 @@ const PLACES = [
     },
     en: {
       collection: 'Civilizations',
-      eraBadge: 'Middle Ages · 10th C.',
+      eraBadge: 'Bagratid Armenia · 10th–11th c.',
       title: 'The Ruins of Ani',
       location: 'Kars Province · Turkey',
       era: 'Bagratid Golden Age · 10th–11th C.',
@@ -546,7 +546,7 @@ const PLACES = [
     shots: [],
     fr: {
       collection: 'Civilisations',
-      eraBadge: 'Moyen Âge · XIe s.',
+      eraBadge: 'Ère mississippienne · XIᵉ–XIIᵉ s.',
       title: 'Les Tertres de Cahokia',
       location: 'Illinois · États-Unis',
       era: 'Civilisation du Mississippi · v. 1050–1350',
@@ -591,7 +591,7 @@ const PLACES = [
     },
     en: {
       collection: 'Civilizations',
-      eraBadge: 'Middle Ages · 11th C.',
+      eraBadge: 'Mississippian · 11th–12th c.',
       title: 'Cahokia Mounds',
       location: 'Illinois · United States',
       era: 'Mississippian Culture · c. 1050–1350',
