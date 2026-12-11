@@ -183,10 +183,14 @@ function getArtisticSceneDataUrl(placeId) {
 }
 
 function getDriveDirectUrl(driveId, width = 1400) {
+  if (!driveId) return '';
+  if (/^(media\/|https?:\/\/|\/|data:)/i.test(String(driveId))) return String(driveId);
   return `https://lh3.googleusercontent.com/d/${driveId}=w${width}`;
 }
 
 function getDriveThumbUrl(driveId, width = 1400) {
+  if (!driveId) return '';
+  if (/^(media\/|https?:\/\/|\/|data:)/i.test(String(driveId))) return String(driveId);
   return `https://drive.google.com/thumbnail?id=${driveId}&sz=w${width}`;
 }
 
