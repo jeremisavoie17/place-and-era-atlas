@@ -13,74 +13,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-03/F01.jpg",
-        "r2Url": "media/sujets/S-03/F01.jpg",
-        "code": "S-03 F01",
-        "labelFr": "Ani - Plan 01 (Lieu Territoire)",
-        "labelEn": "Ani - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-03/S03-01-hauteur-yeux-grande-artere-pavee-ani.jpg",
+        "r2Url": "media/sujets/S-03/S03-01-hauteur-yeux-grande-artere-pavee-ani.jpg",
+        "code": "01 · Coupoles coniques",
+        "fileName": "S03-01-hauteur-yeux-grande-artere-pavee-ani.jpg",
+        "labelFr": "À hauteur d'yeux dans la grande artère pavée d'Ani en pleine vie : coupoles coniques de tuf, échoppes et fontaine",
+        "labelEn": "À hauteur d'yeux dans la grande artère pavée d'Ani en pleine vie : coupoles coniques de tuf, échoppes et fontaine"
       },
       {
-        "driveId": "media/sujets/S-03/F03.jpg",
-        "r2Url": "media/sujets/S-03/F03.jpg",
-        "code": "S-03 F02",
-        "labelFr": "L'architecte Trdat et les tailleurs arméniens élevant les piliers fasciculés et arcs brisés de la cathédrale d'Ani (1001)",
-        "labelEn": "L'architecte Trdat et les tailleurs arméniens élevant les piliers fasciculés et arcs brisés de la cathédrale d'Ani (1001)"
+        "driveId": "media/sujets/S-03/S03-02-grand-pont-medieval-arche-unique-franchi.jpg",
+        "r2Url": "media/sujets/S-03/S03-02-grand-pont-medieval-arche-unique-franchi.jpg",
+        "code": "02 · Grand pont médiéval",
+        "fileName": "S03-02-grand-pont-medieval-arche-unique-franchi.jpg",
+        "labelFr": "Le grand pont médiéval à arche unique franchissant le canyon de l'Akhourian au pied des falaises d'Ani",
+        "labelEn": "Le grand pont médiéval à arche unique franchissant le canyon de l'Akhourian au pied des falaises d'Ani"
       },
       {
-        "driveId": "media/sujets/S-03/F04.jpg",
-        "r2Url": "media/sujets/S-03/F04.jpg",
-        "code": "S-03 F02",
-        "labelFr": "Ani - Plan 02 (Contexte Origine)",
-        "labelEn": "Ani - Plan 02 (Contexte Origine)"
+        "driveId": "media/sujets/S-03/S03-03-caravane-chameaux-bactriane-franchissant.jpg",
+        "r2Url": "media/sujets/S-03/S03-03-caravane-chameaux-bactriane-franchissant.jpg",
+        "code": "03 · Caravane de chameaux",
+        "fileName": "S03-03-caravane-chameaux-bactriane-franchissant.jpg",
+        "labelFr": "Caravane de chameaux de Bactriane franchissant la Porte du Lion des doubles remparts de tuf d'Ani (v. 1020)",
+        "labelEn": "Caravane de chameaux de Bactriane franchissant la Porte du Lion des doubles remparts de tuf d'Ani (v. 1020)"
       },
       {
-        "driveId": "media/sujets/S-03/F06.jpg",
-        "r2Url": "media/sujets/S-03/F06.jpg",
-        "code": "S-03 F03",
-        "labelFr": "Ani - Plan 03 (Outillage Savoir)",
-        "labelEn": "Ani - Plan 03 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-03/F09.jpg",
-        "r2Url": "media/sujets/S-03/F09.jpg",
-        "code": "S-03 F05",
-        "labelFr": "Ani - Plan 05 (Scene Histoire)",
-        "labelEn": "Ani - Plan 05 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-03/F10.jpg",
-        "r2Url": "media/sujets/S-03/F10.jpg",
-        "code": "S-03 F05",
-        "labelFr": "Marchands de soie persans et arméniens sous la voûte d'un caravansérail d'Ani face aux porteurs et muletiers",
-        "labelEn": "Marchands de soie persans et arméniens sous la voûte d'un caravansérail d'Ani face aux porteurs et muletiers"
-      },
-      {
-        "driveId": "media/sujets/S-03/F11.jpg",
-        "r2Url": "media/sujets/S-03/F11.jpg",
-        "code": "S-03 F06",
-        "labelFr": "Famille de tisserands d'Ani : grand-mère teignant la laine à la garance rouge, mère au métier vertical et enfants",
-        "labelEn": "Famille de tisserands d'Ani : grand-mère teignant la laine à la garance rouge, mère au métier vertical et enfants"
-      },
-      {
-        "driveId": "media/sujets/S-03/F12.jpg",
-        "r2Url": "media/sujets/S-03/F12.jpg",
-        "code": "S-03 F06",
-        "labelFr": "Ani - Plan 06 (Scene Histoire)",
-        "labelEn": "Ani - Plan 06 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-03/F13.jpg",
-        "r2Url": "media/sujets/S-03/F13.jpg",
-        "code": "S-03 F07",
+        "driveId": "media/sujets/S-03/S03-04-galeries-souterraines-creusees-tuf-ani-p.jpg",
+        "r2Url": "media/sujets/S-03/S03-04-galeries-souterraines-creusees-tuf-ani-p.jpg",
+        "code": "04 · Pressoir à huile",
+        "fileName": "S03-04-galeries-souterraines-creusees-tuf-ani-p.jpg",
         "labelFr": "Galeries souterraines creusées dans le tuf sous Ani : pressoir à huile de lin, jarres à grain et citernes fraîches",
         "labelEn": "Galeries souterraines creusées dans le tuf sous Ani : pressoir à huile de lin, jarres à grain et citernes fraîches"
       },
       {
-        "driveId": "media/sujets/S-03/F19.jpg",
-        "r2Url": "media/sujets/S-03/F19.jpg",
-        "code": "S-03 F10",
-        "labelFr": "Ani - Plan 10 (Perspective Temps)",
-        "labelEn": "Ani - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/S-03/S03-05-architecte-trdat-tailleurs-armeniens-ele.jpg",
+        "r2Url": "media/sujets/S-03/S03-05-architecte-trdat-tailleurs-armeniens-ele.jpg",
+        "code": "05 · Architecte Trdat",
+        "fileName": "S03-05-architecte-trdat-tailleurs-armeniens-ele.jpg",
+        "labelFr": "L'architecte Trdat et les tailleurs arméniens élevant les piliers fasciculés et arcs brisés de la cathédrale d'Ani (1001)",
+        "labelEn": "L'architecte Trdat et les tailleurs arméniens élevant les piliers fasciculés et arcs brisés de la cathédrale d'Ani (1001)"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-06-maitre-sculpteur-ani-ciselant-entrelacs.jpg",
+        "r2Url": "media/sujets/S-03/S03-06-maitre-sculpteur-ani-ciselant-entrelacs.jpg",
+        "code": "06 · Maître sculpteur d.",
+        "fileName": "S03-06-maitre-sculpteur-ani-ciselant-entrelacs.jpg",
+        "labelFr": "Maître sculpteur d'Ani ciselant un entrelacs géométrique dans une dalle de tuf orangé au maillet de bois",
+        "labelEn": "Maître sculpteur d'Ani ciselant un entrelacs géométrique dans une dalle de tuf orangé au maillet de bois"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-07-boulangerie-domestique-ani-xie-s-cuisson.jpg",
+        "r2Url": "media/sujets/S-03/S03-07-boulangerie-domestique-ani-xie-s-cuisson.jpg",
+        "code": "07 · Cuisson du pain",
+        "fileName": "S03-07-boulangerie-domestique-ani-xie-s-cuisson.jpg",
+        "labelFr": "Boulangerie domestique à Ani (XIe s.) : cuisson du pain plat lavash au four en terre enterré tonir, fromage et abricots",
+        "labelEn": "Boulangerie domestique à Ani (XIe s.) : cuisson du pain plat lavash au four en terre enterré tonir, fromage et abricots"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-08-marchands-soie-persans-armeniens-voute-c.jpg",
+        "r2Url": "media/sujets/S-03/S03-08-marchands-soie-persans-armeniens-voute-c.jpg",
+        "code": "08 · Marchands de soie",
+        "fileName": "S03-08-marchands-soie-persans-armeniens-voute-c.jpg",
+        "labelFr": "Marchands de soie persans et arméniens sous la voûte d'un caravansérail d'Ani face aux porteurs et muletiers",
+        "labelEn": "Marchands de soie persans et arméniens sous la voûte d'un caravansérail d'Ani face aux porteurs et muletiers"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-09-famille-tisserands-ani-grand-mere-teigna.jpg",
+        "r2Url": "media/sujets/S-03/S03-09-famille-tisserands-ani-grand-mere-teigna.jpg",
+        "code": "09 · Grand-mère teignant",
+        "fileName": "S03-09-famille-tisserands-ani-grand-mere-teigna.jpg",
+        "labelFr": "Famille de tisserands d'Ani : grand-mère teignant la laine à la garance rouge, mère au métier vertical et enfants",
+        "labelEn": "Famille de tisserands d'Ani : grand-mère teignant la laine à la garance rouge, mère au métier vertical et enfants"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-10-roi-gagik-ier-ses-maitres-uvre.jpg",
+        "r2Url": "media/sujets/S-03/S03-10-roi-gagik-ier-ses-maitres-uvre.jpg",
+        "code": "10 · Roi Gagik Ier",
+        "fileName": "S03-10-roi-gagik-ier-ses-maitres-uvre.jpg",
+        "labelFr": "Le roi Gagik Ier et ses maîtres d'œuvre examinant la maquette sculptée en pierre de la rotonde Saint-Grégoire (v. 1005)",
+        "labelEn": "Le roi Gagik Ier et ses maîtres d'œuvre examinant la maquette sculptée en pierre de la rotonde Saint-Grégoire (v. 1005)"
       }
     ],
     "code": "S-03",
@@ -103,74 +113,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-05/F01.jpg",
-        "r2Url": "media/sujets/S-05/F01.jpg",
-        "code": "S-05 F01",
-        "labelFr": "Cahokia - Plan 01 (Outillage Savoir)",
-        "labelEn": "Cahokia - Plan 01 (Outillage Savoir)"
+        "driveId": "media/sujets/S-05/S05-01-vue-immersive-depuis-terrasse-superieure.jpg",
+        "r2Url": "media/sujets/S-05/S05-01-vue-immersive-depuis-terrasse-superieure.jpg",
+        "code": "01 · Vue immersive depuis",
+        "fileName": "S05-01-vue-immersive-depuis-terrasse-superieure.jpg",
+        "labelFr": "Vue immersive depuis la terrasse supérieure de Monks Mound sur les quartiers de chaume, places et tertres de Cahokia",
+        "labelEn": "Vue immersive depuis la terrasse supérieure de Monks Mound sur les quartiers de chaume, places et tertres de Cahokia"
       },
       {
-        "driveId": "media/sujets/S-05/F02.jpg",
-        "r2Url": "media/sujets/S-05/F02.jpg",
-        "code": "S-05 F01",
-        "labelFr": "Bâtisseurs de Cahokia tassant en paniers d'osier les couches alternées de sable drainant et d'argile sur Monks Mound (v. 1120)",
-        "labelEn": "Bâtisseurs de Cahokia tassant en paniers d'osier les couches alternées de sable drainant et d'argile sur Monks Mound (v. 1120)"
-      },
-      {
-        "driveId": "media/sujets/S-05/F03.jpg",
-        "r2Url": "media/sujets/S-05/F03.jpg",
-        "code": "S-05 F02",
-        "labelFr": "Cahokia - Plan 02 (Outillage Savoir)",
-        "labelEn": "Cahokia - Plan 02 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-05/F05.jpg",
-        "r2Url": "media/sujets/S-05/F05.jpg",
-        "code": "S-05 F03",
-        "labelFr": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé",
-        "labelEn": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé"
-      },
-      {
-        "driveId": "media/sujets/S-05/F06.jpg",
-        "r2Url": "media/sujets/S-05/F06.jpg",
-        "code": "S-05 F03",
-        "labelFr": "Cahokia - Plan 03 (Chantier Metiers)",
-        "labelEn": "Cahokia - Plan 03 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-05/F07.jpg",
-        "r2Url": "media/sujets/S-05/F07.jpg",
-        "code": "S-05 F04",
-        "labelFr": "À l'aube de l'équinoxe : les astronomes de Cahokia alignant le soleil levant depuis le cercle de cèdres de Woodhenge",
-        "labelEn": "À l'aube de l'équinoxe : les astronomes de Cahokia alignant le soleil levant depuis le cercle de cèdres de Woodhenge"
-      },
-      {
-        "driveId": "media/sujets/S-05/F08.jpg",
-        "r2Url": "media/sujets/S-05/F08.jpg",
-        "code": "S-05 F04",
-        "labelFr": "Cahokia - Plan 04 (Transport Routes)",
-        "labelEn": "Cahokia - Plan 04 (Transport Routes)"
-      },
-      {
-        "driveId": "media/sujets/S-05/F11.jpg",
-        "r2Url": "media/sujets/S-05/F11.jpg",
-        "code": "S-05 F06",
-        "labelFr": "Cahokia - Plan 06 (Generations Famille)",
-        "labelEn": "Cahokia - Plan 06 (Generations Famille)"
-      },
-      {
-        "driveId": "media/sujets/S-05/F14.jpg",
-        "r2Url": "media/sujets/S-05/F14.jpg",
-        "code": "S-05 F07",
+        "driveId": "media/sujets/S-05/S05-02-rassemblement-grand-plaza-nivelee-cahoki.jpg",
+        "r2Url": "media/sujets/S-05/S05-02-rassemblement-grand-plaza-nivelee-cahoki.jpg",
+        "code": "02 · Dignitaires",
+        "fileName": "S05-02-rassemblement-grand-plaza-nivelee-cahoki.jpg",
         "labelFr": "Rassemblement sur la Grand Plaza nivelée de Cahokia : dignitaires sur la terrasse haute et joueurs de disque en pierre chunkey",
         "labelEn": "Rassemblement sur la Grand Plaza nivelée de Cahokia : dignitaires sur la terrasse haute et joueurs de disque en pierre chunkey"
       },
       {
-        "driveId": "media/sujets/S-05/F19.jpg",
-        "r2Url": "media/sujets/S-05/F19.jpg",
-        "code": "S-05 F10",
-        "labelFr": "Cahokia - Plan 10 (Perspective Temps)",
-        "labelEn": "Cahokia - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/S-05/S05-03-paysans-cahokia-travaillant-champs-mais.jpg",
+        "r2Url": "media/sujets/S-05/S05-03-paysans-cahokia-travaillant-champs-mais.jpg",
+        "code": "03 · Paysans de Cahokia",
+        "fileName": "S05-03-paysans-cahokia-travaillant-champs-mais.jpg",
+        "labelFr": "Paysans de Cahokia travaillant les champs de maïs, courges et tournesols avec de larges houes en silex poli (XIIe s.)",
+        "labelEn": "Paysans de Cahokia travaillant les champs de maïs, courges et tournesols avec de larges houes en silex poli (XIIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-04-aube-equinoxe-astronomes-cahokia-alignan.jpg",
+        "r2Url": "media/sujets/S-05/S05-04-aube-equinoxe-astronomes-cahokia-alignan.jpg",
+        "code": "04 · À l'aube",
+        "fileName": "S05-04-aube-equinoxe-astronomes-cahokia-alignan.jpg",
+        "labelFr": "À l'aube de l'équinoxe : les astronomes de Cahokia alignant le soleil levant depuis le cercle de cèdres de Woodhenge",
+        "labelEn": "À l'aube de l'équinoxe : les astronomes de Cahokia alignant le soleil levant depuis le cercle de cèdres de Woodhenge"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-05-batisseurs-cahokia-tassant-paniers-osier.jpg",
+        "r2Url": "media/sujets/S-05/S05-05-batisseurs-cahokia-tassant-paniers-osier.jpg",
+        "code": "05 · Bâtisseurs de Cahok.",
+        "fileName": "S05-05-batisseurs-cahokia-tassant-paniers-osier.jpg",
+        "labelFr": "Bâtisseurs de Cahokia tassant en paniers d'osier les couches alternées de sable drainant et d'argile sur Monks Mound (v. 1120)",
+        "labelEn": "Bâtisseurs de Cahokia tassant en paniers d'osier les couches alternées de sable drainant et d'argile sur Monks Mound (v. 1120)"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-06-grandes-pirogues-monoxyles-cypres-accost.jpg",
+        "r2Url": "media/sujets/S-05/S05-06-grandes-pirogues-monoxyles-cypres-accost.jpg",
+        "code": "06 · Grandes pirogues mo.",
+        "fileName": "S05-06-grandes-pirogues-monoxyles-cypres-accost.jpg",
+        "labelFr": "Grandes pirogues monoxyles en cyprès accostant près de Cahokia avec coquillages marins, silex et cuivre martelé",
+        "labelEn": "Grandes pirogues monoxyles en cyprès accostant près de Cahokia avec coquillages marins, silex et cuivre martelé"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-07-erection-corde-leviers-troncs-chene-gran.jpg",
+        "r2Url": "media/sujets/S-05/S05-07-erection-corde-leviers-troncs-chene-gran.jpg",
+        "code": "07 · Érection",
+        "fileName": "S05-07-erection-corde-leviers-troncs-chene-gran.jpg",
+        "labelFr": "Érection à la corde et aux leviers des troncs de chêne de la grande palissade bastionnée entourant le cœur de Cahokia",
+        "labelEn": "Érection à la corde et aux leviers des troncs de chêne de la grande palissade bastionnée entourant le cœur de Cahokia"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+        "r2Url": "media/sujets/S-05/S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+        "code": "08 · Foyer domestique",
+        "fileName": "S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+        "labelFr": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé",
+        "labelEn": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-09-interieur-maison-chaume-cahokia-aine-tre.jpg",
+        "r2Url": "media/sujets/S-05/S05-09-interieur-maison-chaume-cahokia-aine-tre.jpg",
+        "code": "09 · Aîné tressant",
+        "fileName": "S05-09-interieur-maison-chaume-cahokia-aine-tre.jpg",
+        "labelFr": "Intérieur d'une maison de chaume à Cahokia : aîné tressant des nattes de roseau, mère enceinte, bébé sur planche-berceau et enfants",
+        "labelEn": "Intérieur d'une maison de chaume à Cahokia : aîné tressant des nattes de roseau, mère enceinte, bébé sur planche-berceau et enfants"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-10-artisans-cahokia-percant-perles-coquilla.jpg",
+        "r2Url": "media/sujets/S-05/S05-10-artisans-cahokia-percant-perles-coquilla.jpg",
+        "code": "10 · Artisans de Cahokia",
+        "fileName": "S05-10-artisans-cahokia-percant-perles-coquilla.jpg",
+        "labelFr": "Artisans de Cahokia perçant des perles de coquillage au foret à archet en silex et repoussant le cuivre natif à froid",
+        "labelEn": "Artisans de Cahokia perçant des perles de coquillage au foret à archet en silex et repoussant le cuivre natif à froid"
       }
     ],
     "code": "S-05",
@@ -193,102 +213,116 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-04/F01.jpg",
-        "r2Url": "media/sujets/S-04/F01.jpg",
-        "code": "S-04 F01",
-        "labelFr": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants",
-        "labelEn": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants"
-      },
-      {
-        "driveId": "media/sujets/S-04/F02.jpg",
-        "r2Url": "media/sujets/S-04/F02.jpg",
-        "code": "S-04 F01",
-        "labelFr": "Nan Madol - Plan 01 (Lieu Territoire)",
-        "labelEn": "Nan Madol - Plan 01 (Lieu Territoire)"
-      },
-      {
-        "driveId": "media/sujets/S-04/F03.jpg",
-        "r2Url": "media/sujets/S-04/F03.jpg",
-        "code": "S-04 F02",
-        "labelFr": "Nan Madol - Plan 02 (Outillage Savoir)",
-        "labelEn": "Nan Madol - Plan 02 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-04/F06.jpg",
-        "r2Url": "media/sujets/S-04/F06.jpg",
-        "code": "S-04 F03",
-        "labelFr": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal",
-        "labelEn": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal"
-      },
-      {
-        "driveId": "media/sujets/S-04/F09.jpg",
-        "r2Url": "media/sujets/S-04/F09.jpg",
-        "code": "S-04 F05",
-        "labelFr": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)",
-        "labelEn": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)"
-      },
-      {
-        "driveId": "media/sujets/S-04/F11.jpg",
-        "r2Url": "media/sujets/S-04/F11.jpg",
-        "code": "S-04 F06",
-        "labelFr": "Nan Madol - Plan 06 (Perspective Temps)",
-        "labelEn": "Nan Madol - Plan 06 (Perspective Temps)"
-      },
-      {
-        "driveId": "media/sujets/S-04/F13.jpg",
-        "r2Url": "media/sujets/S-04/F13.jpg",
-        "code": "S-04 F07",
-        "labelFr": "Nan Madol - Plan 07 (Scene Histoire)",
-        "labelEn": "Nan Madol - Plan 07 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-04/F14.jpg",
-        "r2Url": "media/sujets/S-04/F14.jpg",
-        "code": "S-04 F08",
-        "labelFr": "Nan Madol - Plan 08 (Scene Histoire)",
-        "labelEn": "Nan Madol - Plan 08 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-04/F15.jpg",
-        "r2Url": "media/sujets/S-04/F15.jpg",
-        "code": "S-04 F09",
-        "labelFr": "Nan Madol - Plan 09 (Scene Histoire)",
-        "labelEn": "Nan Madol - Plan 09 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-04/F16.jpg",
-        "r2Url": "media/sujets/S-04/F16.jpg",
-        "code": "S-04 F10",
-        "labelFr": "Nan Madol - Plan 10 (Scene Histoire)",
-        "labelEn": "Nan Madol - Plan 10 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-04/J17.jpg",
-        "r2Url": "media/sujets/S-04/J17.jpg",
-        "code": "nm-ensemble-epoque",
+        "driveId": "media/sujets/S-04/S04-01-nan-madol-recif-epoque-saudeleur-v.jpg",
+        "r2Url": "media/sujets/S-04/S04-01-nan-madol-recif-epoque-saudeleur-v.jpg",
+        "code": "01 · Nan Madol",
+        "fileName": "S04-01-nan-madol-recif-epoque-saudeleur-v.jpg",
         "labelFr": "Nan Madol sur le récif à l'époque des Saudeleur (v. 1200–1500)",
         "labelEn": "Nan Madol sur le récif à l'époque des Saudeleur (v. 1200–1500)"
       },
       {
-        "driveId": "media/sujets/S-04/J18.jpg",
-        "r2Url": "media/sujets/S-04/J18.jpg",
-        "code": "nm-ilots",
-        "labelFr": "Coupe d'un îlot artificiel en basalte et corail",
-        "labelEn": "Coupe d'un îlot artificiel en basalte et corail"
+        "driveId": "media/sujets/S-04/S04-02-arrivee-fleur-eau-depuis-recif-temwen.jpg",
+        "r2Url": "media/sujets/S-04/S04-02-arrivee-fleur-eau-depuis-recif-temwen.jpg",
+        "code": "02 · Arrivée à fleur",
+        "fileName": "S04-02-arrivee-fleur-eau-depuis-recif-temwen.jpg",
+        "labelFr": "Arrivée à fleur d'eau depuis le récif de Temwen vers la cité lacustre habitée (XIVe siècle)",
+        "labelEn": "Arrivée à fleur d'eau depuis le récif de Temwen vers la cité lacustre habitée (XIVe siècle)"
       },
       {
-        "driveId": "media/sujets/S-04/J19.jpg",
-        "r2Url": "media/sujets/S-04/J19.jpg",
-        "code": "nm-recif",
+        "driveId": "media/sujets/S-04/S04-03-plateforme-recifale-canaux-maree-pohnpei.jpg",
+        "r2Url": "media/sujets/S-04/S04-03-plateforme-recifale-canaux-maree-pohnpei.jpg",
+        "code": "03 · Plateforme récifale",
+        "fileName": "S04-03-plateforme-recifale-canaux-maree-pohnpei.jpg",
         "labelFr": "Plateforme récifale et canaux de marée à Pohnpei",
         "labelEn": "Plateforme récifale et canaux de marée à Pohnpei"
       },
       {
-        "driveId": "media/sujets/S-04/J20.jpg",
-        "r2Url": "media/sujets/S-04/J20.jpg",
-        "code": "nm-archive",
+        "driveId": "media/sujets/S-04/S04-04-vie-familiale-nan-madol-saudeleur-aine.jpg",
+        "r2Url": "media/sujets/S-04/S04-04-vie-familiale-nan-madol-saudeleur-aine.jpg",
+        "code": "04 · Aîné tressant",
+        "fileName": "S04-04-vie-familiale-nan-madol-saudeleur-aine.jpg",
+        "labelFr": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants",
+        "labelEn": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-05-nan-madol-scene-histoire.jpg",
+        "r2Url": "media/sujets/S-04/S04-05-nan-madol-scene-histoire.jpg",
+        "code": "05 · Nan Madol ·",
+        "fileName": "S04-05-nan-madol-scene-histoire.jpg",
+        "labelFr": "Nan Madol · Scene Histoire",
+        "labelEn": "Nan Madol · Scene Histoire"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-06-nan-madol-scene-histoire.jpg",
+        "r2Url": "media/sujets/S-04/S04-06-nan-madol-scene-histoire.jpg",
+        "code": "06 · Nan Madol ·",
+        "fileName": "S04-06-nan-madol-scene-histoire.jpg",
+        "labelFr": "Nan Madol · Scene Histoire",
+        "labelEn": "Nan Madol · Scene Histoire"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-07-nan-madol-scene-histoire.jpg",
+        "r2Url": "media/sujets/S-04/S04-07-nan-madol-scene-histoire.jpg",
+        "code": "07 · Nan Madol ·",
+        "fileName": "S04-07-nan-madol-scene-histoire.jpg",
+        "labelFr": "Nan Madol · Scene Histoire",
+        "labelEn": "Nan Madol · Scene Histoire"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-08-nan-madol-scene-histoire.jpg",
+        "r2Url": "media/sujets/S-04/S04-08-nan-madol-scene-histoire.jpg",
+        "code": "08 · Nan Madol ·",
+        "fileName": "S04-08-nan-madol-scene-histoire.jpg",
+        "labelFr": "Nan Madol · Scene Histoire",
+        "labelEn": "Nan Madol · Scene Histoire"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-09-coupe-ilot-artificiel-basalte-corail.jpg",
+        "r2Url": "media/sujets/S-04/S04-09-coupe-ilot-artificiel-basalte-corail.jpg",
+        "code": "09 · Coupe d'un îlot",
+        "fileName": "S04-09-coupe-ilot-artificiel-basalte-corail.jpg",
+        "labelFr": "Coupe d'un îlot artificiel en basalte et corail",
+        "labelEn": "Coupe d'un îlot artificiel en basalte et corail"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-10-pirogues-balancier-naviguant-maree-haute.jpg",
+        "r2Url": "media/sujets/S-04/S04-10-pirogues-balancier-naviguant-maree-haute.jpg",
+        "code": "10 · Pirogues à balancier",
+        "fileName": "S04-10-pirogues-balancier-naviguant-maree-haute.jpg",
+        "labelFr": "Pirogues à balancier naviguant à marée haute entre les murailles de basalte de Nan Madol",
+        "labelEn": "Pirogues à balancier naviguant à marée haute entre les murailles de basalte de Nan Madol"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-11-calage-prisme-basalte-rondins-palmier-mo.jpg",
+        "r2Url": "media/sujets/S-04/S04-11-calage-prisme-basalte-rondins-palmier-mo.jpg",
+        "code": "11 · Calage d'un prisme",
+        "fileName": "S04-11-calage-prisme-basalte-rondins-palmier-mo.jpg",
+        "labelFr": "Calage d'un prisme de basalte sur rondins de palmier au moyen de leviers de bois dur et cordes sennit",
+        "labelEn": "Calage d'un prisme de basalte sur rondins de palmier au moyen de leviers de bois dur et cordes sennit"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-12-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+        "r2Url": "media/sujets/S-04/S04-12-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+        "code": "12 · Dignitaires Saudele.",
+        "fileName": "S04-12-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+        "labelFr": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal",
+        "labelEn": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-13-releve-archeologique-historique-paul-ham.jpg",
+        "r2Url": "media/sujets/S-04/S04-13-releve-archeologique-historique-paul-ham.jpg",
+        "code": "13 · Relevé archéologiqu.",
+        "fileName": "S04-13-releve-archeologique-historique-paul-ham.jpg",
         "labelFr": "Relevé archéologique historique de Paul Hambruch (1910)",
         "labelEn": "Relevé archéologique historique de Paul Hambruch (1910)"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-14-releve-archeologique-paul-hambruch-ses-g.jpg",
+        "r2Url": "media/sujets/S-04/S04-14-releve-archeologique-paul-hambruch-ses-g.jpg",
+        "code": "14 · Relevé archéologique",
+        "fileName": "S04-14-releve-archeologique-paul-hambruch-ses-g.jpg",
+        "labelFr": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)",
+        "labelEn": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)"
       }
     ],
     "code": "S-04",
@@ -311,88 +345,100 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-14/F01.jpg",
-        "r2Url": "media/sujets/S-14/F01.jpg",
-        "code": "S-14 F01",
-        "labelFr": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)",
-        "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
+        "driveId": "media/sujets/S-14/S14-01-village-neolithique-skara-brae-orcades.jpg",
+        "r2Url": "media/sujets/S-14/S14-01-village-neolithique-skara-brae-orcades.jpg",
+        "code": "01 · Village néolithique",
+        "fileName": "S14-01-village-neolithique-skara-brae-orcades.jpg",
+        "labelFr": "Le village néolithique de Skara Brae aux Orcades",
+        "labelEn": "Le village néolithique de Skara Brae aux Orcades"
       },
       {
-        "driveId": "media/sujets/S-14/F02.jpg",
-        "r2Url": "media/sujets/S-14/F02.jpg",
-        "code": "S-14 F01",
-        "labelFr": "Skara Brae - Plan 01 (Outillage Savoir)",
-        "labelEn": "Skara Brae - Plan 01 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-14/F04.jpg",
-        "r2Url": "media/sujets/S-14/F04.jpg",
-        "code": "S-14 F02",
-        "labelFr": "Skara Brae - Plan 02 (Scene Histoire)",
-        "labelEn": "Skara Brae - Plan 02 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-14/F05.jpg",
-        "r2Url": "media/sujets/S-14/F05.jpg",
-        "code": "S-14 F03",
-        "labelFr": "Skara Brae - Plan 03 (Mecanisme Action)",
-        "labelEn": "Skara Brae - Plan 03 (Mecanisme Action)"
-      },
-      {
-        "driveId": "media/sujets/S-14/F08.jpg",
-        "r2Url": "media/sujets/S-14/F08.jpg",
-        "code": "S-14 F04",
-        "labelFr": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique",
-        "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
-      },
-      {
-        "driveId": "media/sujets/S-14/F09.jpg",
-        "r2Url": "media/sujets/S-14/F09.jpg",
-        "code": "S-14 F05",
-        "labelFr": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte",
-        "labelEn": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte"
-      },
-      {
-        "driveId": "media/sujets/S-14/F12.jpg",
-        "r2Url": "media/sujets/S-14/F12.jpg",
-        "code": "S-14 F07",
-        "labelFr": "Skara Brae - Plan 07 (Scene Histoire)",
-        "labelEn": "Skara Brae - Plan 07 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-14/F13.jpg",
-        "r2Url": "media/sujets/S-14/F13.jpg",
-        "code": "S-14 F08",
-        "labelFr": "Skara Brae - Plan 08 (Scene Histoire)",
-        "labelEn": "Skara Brae - Plan 08 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-14/J15.jpg",
-        "r2Url": "media/sujets/S-14/J15.jpg",
-        "code": "sb-baie",
-        "labelFr": "Le littoral de la baie de Skaill aux Orcades",
-        "labelEn": "Le littoral de la baie de Skaill aux Orcades"
-      },
-      {
-        "driveId": "media/sujets/S-14/J16.jpg",
-        "r2Url": "media/sujets/S-14/J16.jpg",
-        "code": "sb-ensemble-epoque",
+        "driveId": "media/sujets/S-14/S14-02-skara-brae-lac-v-31002500-av.jpg",
+        "r2Url": "media/sujets/S-14/S14-02-skara-brae-lac-v-31002500-av.jpg",
+        "code": "02 · Skara Brae",
+        "fileName": "S14-02-skara-brae-lac-v-31002500-av.jpg",
         "labelFr": "Skara Brae près du lac (v. 3100–2500 av. n. è.)",
         "labelEn": "Skara Brae près du lac (v. 3100–2500 av. n. è.)"
       },
       {
-        "driveId": "media/sujets/S-14/J17.jpg",
-        "r2Url": "media/sujets/S-14/J17.jpg",
-        "code": "sb-plan-maison",
+        "driveId": "media/sujets/S-14/S14-03-littoral-baie-skaill-orcades.jpg",
+        "r2Url": "media/sujets/S-14/S14-03-littoral-baie-skaill-orcades.jpg",
+        "code": "03 · Littoral",
+        "fileName": "S14-03-littoral-baie-skaill-orcades.jpg",
+        "labelFr": "Le littoral de la baie de Skaill aux Orcades",
+        "labelEn": "Le littoral de la baie de Skaill aux Orcades"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-04-traineau-bois-flotte-portage-lauzes-plat.jpg",
+        "r2Url": "media/sujets/S-14/S14-04-traineau-bois-flotte-portage-lauzes-plat.jpg",
+        "code": "04 · Traîneau de bois",
+        "fileName": "S14-04-traineau-bois-flotte-portage-lauzes-plat.jpg",
+        "labelFr": "Traîneau de bois flotté et portage de lauzes plates sur la dune côtière de la baie de Skaill",
+        "labelEn": "Traîneau de bois flotté et portage de lauzes plates sur la dune côtière de la baie de Skaill"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-05-skara-brae-scene-histoire.jpg",
+        "r2Url": "media/sujets/S-14/S14-05-skara-brae-scene-histoire.jpg",
+        "code": "05 · Skara Brae ·",
+        "fileName": "S14-05-skara-brae-scene-histoire.jpg",
+        "labelFr": "Skara Brae · Scene Histoire",
+        "labelEn": "Skara Brae · Scene Histoire"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-06-skara-brae-scene-histoire.jpg",
+        "r2Url": "media/sujets/S-14/S14-06-skara-brae-scene-histoire.jpg",
+        "code": "06 · Skara Brae ·",
+        "fileName": "S14-06-skara-brae-scene-histoire.jpg",
+        "labelFr": "Skara Brae · Scene Histoire",
+        "labelEn": "Skara Brae · Scene Histoire"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
+        "r2Url": "media/sujets/S-14/S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
+        "code": "07 · Une pièce, trois",
+        "fileName": "S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
         "labelFr": "Une pièce, trois usages : mobilier de pierre néolithique",
         "labelEn": "Une pièce, trois usages : mobilier de pierre néolithique"
       },
       {
-        "driveId": "media/sujets/S-14/J18.jpg",
-        "r2Url": "media/sujets/S-14/J18.jpg",
-        "code": "sb-carte",
+        "driveId": "media/sujets/S-14/S14-08-outillage-neolithique-orcades-pics-bois.jpg",
+        "r2Url": "media/sujets/S-14/S14-08-outillage-neolithique-orcades-pics-bois.jpg",
+        "code": "08 · Pics en bois",
+        "fileName": "S14-08-outillage-neolithique-orcades-pics-bois.jpg",
+        "labelFr": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie",
+        "labelEn": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-09-interieur-habite-skara-brae-autour-foyer.jpg",
+        "r2Url": "media/sujets/S-14/S14-09-interieur-habite-skara-brae-autour-foyer.jpg",
+        "code": "09 · Aîné, mère enceinte,",
+        "fileName": "S14-09-interieur-habite-skara-brae-autour-foyer.jpg",
+        "labelFr": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)",
+        "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-10-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "r2Url": "media/sujets/S-14/S14-10-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "code": "10 · Le passage couvert",
+        "fileName": "S14-10-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "labelFr": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique",
+        "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-11-carte-ancienne-orcades-joan-blaeu-1654.jpg",
+        "r2Url": "media/sujets/S-14/S14-11-carte-ancienne-orcades-joan-blaeu-1654.jpg",
+        "code": "11 · Carte ancienne",
+        "fileName": "S14-11-carte-ancienne-orcades-joan-blaeu-1654.jpg",
         "labelFr": "Carte ancienne des Orcades (Joan Blaeu, 1654)",
         "labelEn": "Carte ancienne des Orcades (Joan Blaeu, 1654)"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-12-lendemain-grande-tempete-hiver-1850-will.jpg",
+        "r2Url": "media/sujets/S-14/S14-12-lendemain-grande-tempete-hiver-1850-will.jpg",
+        "code": "12 · William Watt",
+        "fileName": "S14-12-lendemain-grande-tempete-hiver-1850-will.jpg",
+        "labelFr": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte",
+        "labelEn": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte"
       }
     ],
     "code": "S-14",
@@ -415,74 +461,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-75/F01.jpg",
-        "r2Url": "media/sujets/S-75/F01.jpg",
-        "code": "S-75 F01",
+        "driveId": "media/sujets/S-75/S75-01-vue-immersive-aube-bord-grandes-douves.jpg",
+        "r2Url": "media/sujets/S-75/S75-01-vue-immersive-aube-bord-grandes-douves.jpg",
+        "code": "01 · Lotus, pirogues",
+        "fileName": "S75-01-vue-immersive-aube-bord-grandes-douves.jpg",
+        "labelFr": "Vue immersive a l'aube au bord des grandes douves d'Angkor en pleine vie : lotus, pirogues et tours de gres",
+        "labelEn": "Vue immersive a l'aube au bord des grandes douves d'Angkor en pleine vie : lotus, pirogues et tours de gres"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-02-ingenieurs-ouvriers-khmers-reglant-dever.jpg",
+        "r2Url": "media/sujets/S-75/S75-02-ingenieurs-ouvriers-khmers-reglant-dever.jpg",
+        "code": "02 · Ingenieurs et ouvri.",
+        "fileName": "S75-02-ingenieurs-ouvriers-khmers-reglant-dever.jpg",
         "labelFr": "Ingenieurs et ouvriers khmers reglant un deversoir en laterite du grand Baray occidental d'Angkor (XIIe s.)",
         "labelEn": "Ingenieurs et ouvriers khmers reglant un deversoir en laterite du grand Baray occidental d'Angkor (XIIe s.)"
       },
       {
-        "driveId": "media/sujets/S-75/F03.jpg",
-        "r2Url": "media/sujets/S-75/F03.jpg",
-        "code": "S-75 F02",
-        "labelFr": "Angkor - Plan 02 (Lieu Territoire)",
-        "labelEn": "Angkor - Plan 02 (Lieu Territoire)"
-      },
-      {
-        "driveId": "media/sujets/S-75/F04.jpg",
-        "r2Url": "media/sujets/S-75/F04.jpg",
-        "code": "S-75 F02",
+        "driveId": "media/sujets/S-75/S75-03-flottage-bloc-gres-carrieres-monts-kulen.jpg",
+        "r2Url": "media/sujets/S-75/S75-03-flottage-bloc-gres-carrieres-monts-kulen.jpg",
+        "code": "03 · Flottage d'un bloc",
+        "fileName": "S75-03-flottage-bloc-gres-carrieres-monts-kulen.jpg",
         "labelFr": "Flottage d'un bloc de gres des carrieres des monts Kulen sur un radeau de bambou le long d'un canal d'Angkor",
         "labelEn": "Flottage d'un bloc de gres des carrieres des monts Kulen sur un radeau de bambou le long d'un canal d'Angkor"
       },
       {
-        "driveId": "media/sujets/S-75/F05.jpg",
-        "r2Url": "media/sujets/S-75/F05.jpg",
-        "code": "S-75 F03",
-        "labelFr": "Angkor - Plan 03 (Outillage Savoir)",
-        "labelEn": "Angkor - Plan 03 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-75/F07.jpg",
-        "r2Url": "media/sujets/S-75/F07.jpg",
-        "code": "S-75 F04",
-        "labelFr": "Repas familial khmer sous une maison sur pilotis a Angkor : riz gluant en bambou, poisson grille du Tonle Sap et sucre de palme",
-        "labelEn": "Repas familial khmer sous une maison sur pilotis a Angkor : riz gluant en bambou, poisson grille du Tonle Sap et sucre de palme"
-      },
-      {
-        "driveId": "media/sujets/S-75/F08.jpg",
-        "r2Url": "media/sujets/S-75/F08.jpg",
-        "code": "S-75 F04",
-        "labelFr": "Angkor - Plan 04 (Outillage Savoir)",
-        "labelEn": "Angkor - Plan 04 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-75/F10.jpg",
-        "r2Url": "media/sujets/S-75/F10.jpg",
-        "code": "S-75 F05",
-        "labelFr": "Maitres sculpteurs khmers ciselant les bas-reliefs en gres fin sur echafaudage de bambou ligature au rotin",
-        "labelEn": "Maitres sculpteurs khmers ciselant les bas-reliefs en gres fin sur echafaudage de bambou ligature au rotin"
-      },
-      {
-        "driveId": "media/sujets/S-75/F12.jpg",
-        "r2Url": "media/sujets/S-75/F12.jpg",
-        "code": "S-75 F06",
-        "labelFr": "Famille khmere repiquant le riz dans une parcelle irriguee par les canaux d'Angkor : aine, mere, bebe et enfants",
-        "labelEn": "Famille khmere repiquant le riz dans une parcelle irriguee par les canaux d'Angkor : aine, mere, bebe et enfants"
-      },
-      {
-        "driveId": "media/sujets/S-75/F13.jpg",
-        "r2Url": "media/sujets/S-75/F13.jpg",
-        "code": "S-75 F07",
+        "driveId": "media/sujets/S-75/S75-04-cortege-dignitaire-khmer-parasol-soie-cr.jpg",
+        "r2Url": "media/sujets/S-75/S75-04-cortege-dignitaire-khmer-parasol-soie-cr.jpg",
+        "code": "04 · Cortege d'un dignit.",
+        "fileName": "S75-04-cortege-dignitaire-khmer-parasol-soie-cr.jpg",
         "labelFr": "Cortege d'un dignitaire khmer sous parasol de soie croisant les porteurs de paniers sur une chaussee a balustrade Naga",
         "labelEn": "Cortege d'un dignitaire khmer sous parasol de soie croisant les porteurs de paniers sur une chaussee a balustrade Naga"
       },
       {
-        "driveId": "media/sujets/S-75/F14.jpg",
-        "r2Url": "media/sujets/S-75/F14.jpg",
-        "code": "S-75 F07",
-        "labelFr": "Angkor - Plan 07 (Transport Routes)",
-        "labelEn": "Angkor - Plan 07 (Transport Routes)"
+        "driveId": "media/sujets/S-75/S75-05-extraction-laterite-tendre-humide-blocs.jpg",
+        "r2Url": "media/sujets/S-75/S75-05-extraction-laterite-tendre-humide-blocs.jpg",
+        "code": "05 · Extraction",
+        "fileName": "S75-05-extraction-laterite-tendre-humide-blocs.jpg",
+        "labelFr": "Extraction de la laterite tendre humide en blocs reguliers pour les fondations et digues hydrauliques d'Angkor",
+        "labelEn": "Extraction de la laterite tendre humide en blocs reguliers pour les fondations et digues hydrauliques d'Angkor"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-06-pecheurs-khmers-relevant-grandes-nasses.jpg",
+        "r2Url": "media/sujets/S-75/S75-06-pecheurs-khmers-relevant-grandes-nasses.jpg",
+        "code": "06 · Pecheurs khmers rel.",
+        "fileName": "S75-06-pecheurs-khmers-relevant-grandes-nasses.jpg",
+        "labelFr": "Pecheurs khmers relevant les grandes nasses de bambou tresse lors de la crue nourriciere du lac Tonle Sap",
+        "labelEn": "Pecheurs khmers relevant les grandes nasses de bambou tresse lors de la crue nourriciere du lac Tonle Sap"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-07-tailleurs-pierre-khmers-rodant-deux-bloc.jpg",
+        "r2Url": "media/sujets/S-75/S75-07-tailleurs-pierre-khmers-rodant-deux-bloc.jpg",
+        "code": "07 · Tailleurs de pierre",
+        "fileName": "S75-07-tailleurs-pierre-khmers-rodant-deux-bloc.jpg",
+        "labelFr": "Tailleurs de pierre khmers rodant deux blocs de gres par frottement a l'eau et au sable de quartz sans mortier",
+        "labelEn": "Tailleurs de pierre khmers rodant deux blocs de gres par frottement a l'eau et au sable de quartz sans mortier"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-08-maitres-sculpteurs-khmers-ciselant-bas-r.jpg",
+        "r2Url": "media/sujets/S-75/S75-08-maitres-sculpteurs-khmers-ciselant-bas-r.jpg",
+        "code": "08 · Maitres sculpteurs.",
+        "fileName": "S75-08-maitres-sculpteurs-khmers-ciselant-bas-r.jpg",
+        "labelFr": "Maitres sculpteurs khmers ciselant les bas-reliefs en gres fin sur echafaudage de bambou ligature au rotin",
+        "labelEn": "Maitres sculpteurs khmers ciselant les bas-reliefs en gres fin sur echafaudage de bambou ligature au rotin"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-09-repas-familial-khmer-maison-pilotis-angk.jpg",
+        "r2Url": "media/sujets/S-75/S75-09-repas-familial-khmer-maison-pilotis-angk.jpg",
+        "code": "09 · Riz gluant",
+        "fileName": "S75-09-repas-familial-khmer-maison-pilotis-angk.jpg",
+        "labelFr": "Repas familial khmer sous une maison sur pilotis a Angkor : riz gluant en bambou, poisson grille du Tonle Sap et sucre de palme",
+        "labelEn": "Repas familial khmer sous une maison sur pilotis a Angkor : riz gluant en bambou, poisson grille du Tonle Sap et sucre de palme"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-10-famille-khmere-repiquant-riz-parcelle-ir.jpg",
+        "r2Url": "media/sujets/S-75/S75-10-famille-khmere-repiquant-riz-parcelle-ir.jpg",
+        "code": "10 · Aine, mere, bebe",
+        "fileName": "S75-10-famille-khmere-repiquant-riz-parcelle-ir.jpg",
+        "labelFr": "Famille khmere repiquant le riz dans une parcelle irriguee par les canaux d'Angkor : aine, mere, bebe et enfants",
+        "labelEn": "Famille khmere repiquant le riz dans une parcelle irriguee par les canaux d'Angkor : aine, mere, bebe et enfants"
       }
     ],
     "code": "S-75",
@@ -505,74 +561,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-77/F01.jpg",
-        "r2Url": "media/sujets/S-77/F01.jpg",
-        "code": "S-77 F01",
+        "driveId": "media/sujets/S-77/S77-01-maison-mohenjo-daro-v-2400-av.jpg",
+        "r2Url": "media/sujets/S-77/S77-01-maison-mohenjo-daro-v-2400-av.jpg",
+        "code": "01 · Maison de Mohenjo-d.",
+        "fileName": "S77-01-maison-mohenjo-daro-v-2400-av.jpg",
         "labelFr": "Maison de Mohenjo-daro (v. 2400 av. J.-C.) : puits prive en briques coniques, sol de bain etanche et conduite vers l'egout couvert",
         "labelEn": "Maison de Mohenjo-daro (v. 2400 av. J.-C.) : puits prive en briques coniques, sol de bain etanche et conduite vers l'egout couvert"
       },
       {
-        "driveId": "media/sujets/S-77/F02.jpg",
-        "r2Url": "media/sujets/S-77/F02.jpg",
-        "code": "S-77 F02",
+        "driveId": "media/sujets/S-77/S77-02-entretien-municipal-rue-rectiligne-mohen.jpg",
+        "r2Url": "media/sujets/S-77/S77-02-entretien-municipal-rue-rectiligne-mohen.jpg",
+        "code": "02 · Soulevement des dal.",
+        "fileName": "S77-02-entretien-municipal-rue-rectiligne-mohen.jpg",
         "labelFr": "Entretien municipal dans une rue rectiligne de Mohenjo-daro : soulevement des dalles de brique du collecteur d'egout",
         "labelEn": "Entretien municipal dans une rue rectiligne de Mohenjo-daro : soulevement des dalles de brique du collecteur d'egout"
       },
       {
-        "driveId": "media/sujets/S-77/F03.jpg",
-        "r2Url": "media/sujets/S-77/F03.jpg",
-        "code": "S-77 F03",
-        "labelFr": "Briquetiers de l'Indus moulant les briques standardisees au ratio exact 1:2:4 devant les fours de cuisson",
-        "labelEn": "Briquetiers de l'Indus moulant les briques standardisees au ratio exact 1:2:4 devant les fours de cuisson"
-      },
-      {
-        "driveId": "media/sujets/S-77/F04.jpg",
-        "r2Url": "media/sujets/S-77/F04.jpg",
-        "code": "S-77 F04",
-        "labelFr": "Cuisine familiale harappeenne : galettes d'orge et de ble sur plaque de terre cuite, lentilles, sesame et dattes",
-        "labelEn": "Cuisine familiale harappeenne : galettes d'orge et de ble sur plaque de terre cuite, lentilles, sesame et dattes"
-      },
-      {
-        "driveId": "media/sujets/S-77/F05.jpg",
-        "r2Url": "media/sujets/S-77/F05.jpg",
-        "code": "S-77 F05",
-        "labelFr": "Lapidaires et marchands de l'Indus : percage des longues perles de cornaline rouge et pesee aux cubes de silex calibres",
-        "labelEn": "Lapidaires et marchands de l'Indus : percage des longues perles de cornaline rouge et pesee aux cubes de silex calibres"
-      },
-      {
-        "driveId": "media/sujets/S-77/F06.jpg",
-        "r2Url": "media/sujets/S-77/F06.jpg",
-        "code": "S-77 F06",
-        "labelFr": "Charrettes en bois a zebus et barques a fond plat chargeant coton et poteries sur un quai de l'Indus",
-        "labelEn": "Charrettes en bois a zebus et barques a fond plat chargeant coton et poteries sur un quai de l'Indus"
-      },
-      {
-        "driveId": "media/sujets/S-77/F07.jpg",
-        "r2Url": "media/sujets/S-77/F07.jpg",
-        "code": "S-77 F07",
+        "driveId": "media/sujets/S-77/S77-03-grand-bain-citadelle-mohenjo-daro-bassin.jpg",
+        "r2Url": "media/sujets/S-77/S77-03-grand-bain-citadelle-mohenjo-daro-bassin.jpg",
+        "code": "03 · Bassin de briques",
+        "fileName": "S77-03-grand-bain-citadelle-mohenjo-daro-bassin.jpg",
         "labelFr": "Le Grand Bain de la citadelle de Mohenjo-daro : bassin de briques scellees au bitume naturel et galeries a piliers",
         "labelEn": "Le Grand Bain de la citadelle de Mohenjo-daro : bassin de briques scellees au bitume naturel et galeries a piliers"
       },
       {
-        "driveId": "media/sujets/S-77/F08.jpg",
-        "r2Url": "media/sujets/S-77/F08.jpg",
-        "code": "S-77 F08",
-        "labelFr": "Famille harappeenne dans la fraicheur d'une cour en brique : grand-pere, mere enceinte, bebe et jouets a roulettes en terre cuite",
-        "labelEn": "Famille harappeenne dans la fraicheur d'une cour en brique : grand-pere, mere enceinte, bebe et jouets a roulettes en terre cuite"
-      },
-      {
-        "driveId": "media/sujets/S-77/F09.jpg",
-        "r2Url": "media/sujets/S-77/F09.jpg",
-        "code": "S-77 F09",
+        "driveId": "media/sujets/S-77/S77-04-fondeurs-cuivre-bronze-indus-coulant-lam.jpg",
+        "r2Url": "media/sujets/S-77/S77-04-fondeurs-cuivre-bronze-indus-coulant-lam.jpg",
+        "code": "04 · Fondeurs de cuivre",
+        "fileName": "S77-04-fondeurs-cuivre-bronze-indus-coulant-lam.jpg",
         "labelFr": "Fondeurs de cuivre et de bronze de l'Indus coulant lames plates, miroirs polis et statuettes a la cire perdue",
         "labelEn": "Fondeurs de cuivre et de bronze de l'Indus coulant lames plates, miroirs polis et statuettes a la cire perdue"
       },
       {
-        "driveId": "media/sujets/S-77/F10.jpg",
-        "r2Url": "media/sujets/S-77/F10.jpg",
-        "code": "S-77 F10",
+        "driveId": "media/sujets/S-77/S77-05-hauteur-yeux-toits-terrasses-terre-briqu.jpg",
+        "r2Url": "media/sujets/S-77/S77-05-hauteur-yeux-toits-terrasses-terre-briqu.jpg",
+        "code": "05 · Les toits-terrasses",
+        "fileName": "S77-05-hauteur-yeux-toits-terrasses-terre-briqu.jpg",
         "labelFr": "A hauteur d'yeux sur les toits-terrasses en terre et brique de Mohenjo-daro au coucher du soleil",
         "labelEn": "A hauteur d'yeux sur les toits-terrasses en terre et brique de Mohenjo-daro au coucher du soleil"
+      },
+      {
+        "driveId": "media/sujets/S-77/S77-06-charrettes-bois-zebus-barques-fond-plat.jpg",
+        "r2Url": "media/sujets/S-77/S77-06-charrettes-bois-zebus-barques-fond-plat.jpg",
+        "code": "06 · Charrettes en bois",
+        "fileName": "S77-06-charrettes-bois-zebus-barques-fond-plat.jpg",
+        "labelFr": "Charrettes en bois a zebus et barques a fond plat chargeant coton et poteries sur un quai de l'Indus",
+        "labelEn": "Charrettes en bois a zebus et barques a fond plat chargeant coton et poteries sur un quai de l'Indus"
+      },
+      {
+        "driveId": "media/sujets/S-77/S77-07-cuisine-familiale-harappeenne-galettes-o.jpg",
+        "r2Url": "media/sujets/S-77/S77-07-cuisine-familiale-harappeenne-galettes-o.jpg",
+        "code": "07 · Galettes d'orge",
+        "fileName": "S77-07-cuisine-familiale-harappeenne-galettes-o.jpg",
+        "labelFr": "Cuisine familiale harappeenne : galettes d'orge et de ble sur plaque de terre cuite, lentilles, sesame et dattes",
+        "labelEn": "Cuisine familiale harappeenne : galettes d'orge et de ble sur plaque de terre cuite, lentilles, sesame et dattes"
+      },
+      {
+        "driveId": "media/sujets/S-77/S77-08-lapidaires-marchands-indus-percage-longu.jpg",
+        "r2Url": "media/sujets/S-77/S77-08-lapidaires-marchands-indus-percage-longu.jpg",
+        "code": "08 · Percage des longues",
+        "fileName": "S77-08-lapidaires-marchands-indus-percage-longu.jpg",
+        "labelFr": "Lapidaires et marchands de l'Indus : percage des longues perles de cornaline rouge et pesee aux cubes de silex calibres",
+        "labelEn": "Lapidaires et marchands de l'Indus : percage des longues perles de cornaline rouge et pesee aux cubes de silex calibres"
+      },
+      {
+        "driveId": "media/sujets/S-77/S77-09-famille-harappeenne-fraicheur-cour-briqu.jpg",
+        "r2Url": "media/sujets/S-77/S77-09-famille-harappeenne-fraicheur-cour-briqu.jpg",
+        "code": "09 · Grand-pere, mere en.",
+        "fileName": "S77-09-famille-harappeenne-fraicheur-cour-briqu.jpg",
+        "labelFr": "Famille harappeenne dans la fraicheur d'une cour en brique : grand-pere, mere enceinte, bebe et jouets a roulettes en terre cuite",
+        "labelEn": "Famille harappeenne dans la fraicheur d'une cour en brique : grand-pere, mere enceinte, bebe et jouets a roulettes en terre cuite"
+      },
+      {
+        "driveId": "media/sujets/S-77/S77-10-briquetiers-indus-moulant-briques-standa.jpg",
+        "r2Url": "media/sujets/S-77/S77-10-briquetiers-indus-moulant-briques-standa.jpg",
+        "code": "10 · 2:4 devant",
+        "fileName": "S77-10-briquetiers-indus-moulant-briques-standa.jpg",
+        "labelFr": "Briquetiers de l'Indus moulant les briques standardisees au ratio exact 1:2:4 devant les fours de cuisson",
+        "labelEn": "Briquetiers de l'Indus moulant les briques standardisees au ratio exact 1:2:4 devant les fours de cuisson"
       }
     ],
     "code": "S-77",
@@ -595,74 +661,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-73/F01.jpg",
-        "r2Url": "media/sujets/S-73/F01.jpg",
-        "code": "S-73 F01",
+        "driveId": "media/sujets/S-73/S73-01-renaissance-simplifiee-marchands-marins.jpg",
+        "r2Url": "media/sujets/S-73/S73-01-renaissance-simplifiee-marchands-marins.jpg",
+        "code": "01 · Renaissance simplif.",
+        "fileName": "S73-01-renaissance-simplifiee-marchands-marins.jpg",
+        "labelFr": "Renaissance simplifiee : marchands marins tracant a l'encre les vingt-deux lettres de l'alphabet phenicien au lieu du cuneiforme",
+        "labelEn": "Renaissance simplifiee : marchands marins tracant a l'encre les vingt-deux lettres de l'alphabet phenicien au lieu du cuneiforme"
+      },
+      {
+        "driveId": "media/sujets/S-73/S73-02-avant-tempete-v-1220-av-j.jpg",
+        "r2Url": "media/sujets/S-73/S73-02-avant-tempete-v-1220-av-j.jpg",
+        "code": "02 · Avant la tempete",
+        "fileName": "S73-02-avant-tempete-v-1220-av-j.jpg",
         "labelFr": "Avant la tempete (v. 1220 av. J.-C.) : navire marchand cananeen dechargeant lingots de cuivre peau-de-boeuf et etain a Ougarit",
         "labelEn": "Avant la tempete (v. 1220 av. J.-C.) : navire marchand cananeen dechargeant lingots de cuivre peau-de-boeuf et etain a Ougarit"
       },
       {
-        "driveId": "media/sujets/S-73/F02.jpg",
-        "r2Url": "media/sujets/S-73/F02.jpg",
-        "code": "S-73 F02",
+        "driveId": "media/sujets/S-73/S73-03-atelier-palatial-age-bronze-pesee-exacte.jpg",
+        "r2Url": "media/sujets/S-73/S73-03-atelier-palatial-age-bronze-pesee-exacte.jpg",
+        "code": "03 · Pesee exacte",
+        "fileName": "S73-03-atelier-palatial-age-bronze-pesee-exacte.jpg",
         "labelFr": "Atelier palatial de l'age du bronze : pesee exacte de neuf parts de cuivre et d'une part d'etain importe pour couler le bronze",
         "labelEn": "Atelier palatial de l'age du bronze : pesee exacte de neuf parts de cuivre et d'une part d'etain importe pour couler le bronze"
       },
       {
-        "driveId": "media/sujets/S-73/F03.jpg",
-        "r2Url": "media/sujets/S-73/F03.jpg",
-        "code": "S-73 F03",
+        "driveId": "media/sujets/S-73/S73-04-mega-secheresse-mediterranee-orientale-v.jpg",
+        "r2Url": "media/sujets/S-73/S73-04-mega-secheresse-mediterranee-orientale-v.jpg",
+        "code": "04 · Paysans devant",
+        "fileName": "S73-04-mega-secheresse-mediterranee-orientale-v.jpg",
         "labelFr": "Mega-secheresse en Mediterranee orientale (v. 1190 av. J.-C.) : paysans devant les epis d'orge brules et les silos presque vides",
         "labelEn": "Mega-secheresse en Mediterranee orientale (v. 1190 av. J.-C.) : paysans devant les epis d'orge brules et les silos presque vides"
       },
       {
-        "driveId": "media/sujets/S-73/F04.jpg",
-        "r2Url": "media/sujets/S-73/F04.jpg",
-        "code": "S-73 F04",
-        "labelFr": "Les dernieres lettres d'Ougarit (v. 1185 av. J.-C.) : tablettes cuneiformes d'alerte maritime durcies par l'incendie du palais",
-        "labelEn": "Les dernieres lettres d'Ougarit (v. 1185 av. J.-C.) : tablettes cuneiformes d'alerte maritime durcies par l'incendie du palais"
-      },
-      {
-        "driveId": "media/sujets/S-73/F05.jpg",
-        "r2Url": "media/sujets/S-73/F05.jpg",
-        "code": "S-73 F05",
+        "driveId": "media/sujets/S-73/S73-05-flotte-migratrice-peuples-mer-proues-tet.jpg",
+        "r2Url": "media/sujets/S-73/S73-05-flotte-migratrice-peuples-mer-proues-tet.jpg",
+        "code": "05 · Flotte migratrice",
+        "fileName": "S73-05-flotte-migratrice-peuples-mer-proues-tet.jpg",
         "labelFr": "Flotte migratrice des Peuples de la Mer aux proues a tete d'oiseau approchant d'un rivage de Mediterranee orientale (v. 1180 av. J.-C.)",
         "labelEn": "Flotte migratrice des Peuples de la Mer aux proues a tete d'oiseau approchant d'un rivage de Mediterranee orientale (v. 1180 av. J.-C.)"
       },
       {
-        "driveId": "media/sujets/S-73/F06.jpg",
-        "r2Url": "media/sujets/S-73/F06.jpg",
-        "code": "S-73 F06",
-        "labelFr": "Familles fuyant les cites palatiales incendiees avec boeufs, semences et enfants vers les villages refuges des collines",
-        "labelEn": "Familles fuyant les cites palatiales incendiees avec boeufs, semences et enfants vers les villages refuges des collines"
-      },
-      {
-        "driveId": "media/sujets/S-73/F07.jpg",
-        "r2Url": "media/sujets/S-73/F07.jpg",
-        "code": "S-73 F07",
+        "driveId": "media/sujets/S-73/S73-06-destruction-sismique-effondrement-partie.jpg",
+        "r2Url": "media/sujets/S-73/S73-06-destruction-sismique-effondrement-partie.jpg",
+        "code": "06 · Destruction sismique",
+        "fileName": "S73-06-destruction-sismique-effondrement-partie.jpg",
         "labelFr": "Destruction sismique et effondrement partiel d'une galerie cyclopeenne a Tirynthe / Mycenes a la fin du XIIIe s. av. J.-C.",
         "labelEn": "Destruction sismique et effondrement partiel d'une galerie cyclopeenne a Tirynthe / Mycenes a la fin du XIIIe s. av. J.-C."
       },
       {
-        "driveId": "media/sujets/S-73/F08.jpg",
-        "r2Url": "media/sujets/S-73/F08.jpg",
-        "code": "S-73 F08",
-        "labelFr": "Le tournant metallurgique (v. 1150 av. J.-C.) : forgerons chypriotes et levantins martelant le minerai de fer local faute d'etain",
-        "labelEn": "Le tournant metallurgique (v. 1150 av. J.-C.) : forgerons chypriotes et levantins martelant le minerai de fer local faute d'etain"
-      },
-      {
-        "driveId": "media/sujets/S-73/F09.jpg",
-        "r2Url": "media/sujets/S-73/F09.jpg",
-        "code": "S-73 F09",
+        "driveId": "media/sujets/S-73/S73-07-nouvelle-autonomie-villageoise-collines.jpg",
+        "r2Url": "media/sujets/S-73/S73-07-nouvelle-autonomie-villageoise-collines.jpg",
+        "code": "07 · Citernes enduites.",
+        "fileName": "S73-07-nouvelle-autonomie-villageoise-collines.jpg",
         "labelFr": "Nouvelle autonomie villageoise dans les collines (XIIe s. av. J.-C.) : citernes enduites, jarres a collerette, lentilles, figues et pain d'orge",
         "labelEn": "Nouvelle autonomie villageoise dans les collines (XIIe s. av. J.-C.) : citernes enduites, jarres a collerette, lentilles, figues et pain d'orge"
       },
       {
-        "driveId": "media/sujets/S-73/F10.jpg",
-        "r2Url": "media/sujets/S-73/F10.jpg",
-        "code": "S-73 F10",
-        "labelFr": "Renaissance simplifiee : marchands marins tracant a l'encre les vingt-deux lettres de l'alphabet phenicien au lieu du cuneiforme",
-        "labelEn": "Renaissance simplifiee : marchands marins tracant a l'encre les vingt-deux lettres de l'alphabet phenicien au lieu du cuneiforme"
+        "driveId": "media/sujets/S-73/S73-08-dernieres-lettres-ougarit-v-1185-av.jpg",
+        "r2Url": "media/sujets/S-73/S73-08-dernieres-lettres-ougarit-v-1185-av.jpg",
+        "code": "08 · Tablettes cuneiform.",
+        "fileName": "S73-08-dernieres-lettres-ougarit-v-1185-av.jpg",
+        "labelFr": "Les dernieres lettres d'Ougarit (v. 1185 av. J.-C.) : tablettes cuneiformes d'alerte maritime durcies par l'incendie du palais",
+        "labelEn": "Les dernieres lettres d'Ougarit (v. 1185 av. J.-C.) : tablettes cuneiformes d'alerte maritime durcies par l'incendie du palais"
+      },
+      {
+        "driveId": "media/sujets/S-73/S73-09-familles-fuyant-cites-palatiales-incendi.jpg",
+        "r2Url": "media/sujets/S-73/S73-09-familles-fuyant-cites-palatiales-incendi.jpg",
+        "code": "09 · Familles fuyant",
+        "fileName": "S73-09-familles-fuyant-cites-palatiales-incendi.jpg",
+        "labelFr": "Familles fuyant les cites palatiales incendiees avec boeufs, semences et enfants vers les villages refuges des collines",
+        "labelEn": "Familles fuyant les cites palatiales incendiees avec boeufs, semences et enfants vers les villages refuges des collines"
+      },
+      {
+        "driveId": "media/sujets/S-73/S73-10-tournant-metallurgique-v-1150-av-j.jpg",
+        "r2Url": "media/sujets/S-73/S73-10-tournant-metallurgique-v-1150-av-j.jpg",
+        "code": "10 · Tournant metallurgi.",
+        "fileName": "S73-10-tournant-metallurgique-v-1150-av-j.jpg",
+        "labelFr": "Le tournant metallurgique (v. 1150 av. J.-C.) : forgerons chypriotes et levantins martelant le minerai de fer local faute d'etain",
+        "labelEn": "Le tournant metallurgique (v. 1150 av. J.-C.) : forgerons chypriotes et levantins martelant le minerai de fer local faute d'etain"
       }
     ],
     "code": "S-73",
@@ -685,74 +761,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-79/F01.jpg",
-        "r2Url": "media/sujets/S-79/F01.jpg",
-        "code": "S-79 F01",
+        "driveId": "media/sujets/S-79/S79-01-carriere-neolithique-preceramique-gobekl.jpg",
+        "r2Url": "media/sujets/S-79/S79-01-carriere-neolithique-preceramique-gobekl.jpg",
+        "code": "01 · Degagement d'un pil.",
+        "fileName": "S79-01-carriere-neolithique-preceramique-gobekl.jpg",
         "labelFr": "Carriere neolithique preceramique de Gobekli Tepe (v. 9500 av. J.-C.) : degagement d'un pilier en T de 16 tonnes au pic de silex",
         "labelEn": "Carriere neolithique preceramique de Gobekli Tepe (v. 9500 av. J.-C.) : degagement d'un pilier en T de 16 tonnes au pic de silex"
       },
       {
-        "driveId": "media/sujets/S-79/F02.jpg",
-        "r2Url": "media/sujets/S-79/F02.jpg",
-        "code": "S-79 F01",
-        "labelFr": "Göbekli Tepe - Plan 01 (Outillage Savoir)",
-        "labelEn": "Göbekli Tepe - Plan 01 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-79/F04.jpg",
-        "r2Url": "media/sujets/S-79/F04.jpg",
-        "code": "S-79 F02",
-        "labelFr": "Centaines de chasseurs-cueilleurs calant et hissant sur rondins de chene sauvage un pilier en T vers l'Enceinte D",
-        "labelEn": "Centaines de chasseurs-cueilleurs calant et hissant sur rondins de chene sauvage un pilier en T vers l'Enceinte D"
-      },
-      {
-        "driveId": "media/sujets/S-79/F05.jpg",
-        "r2Url": "media/sujets/S-79/F05.jpg",
-        "code": "S-79 F03",
-        "labelFr": "Göbekli Tepe - Plan 03 (Chantier Metiers)",
-        "labelEn": "Göbekli Tepe - Plan 03 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-79/F07.jpg",
-        "r2Url": "media/sujets/S-79/F07.jpg",
-        "code": "S-79 F04",
-        "labelFr": "Le grand festin de chantier sans poterie (v. 9500 av. J.-C.) : gazelles roties et bouillie d'engrain sauvage dans les cuves de calcaire",
-        "labelEn": "Le grand festin de chantier sans poterie (v. 9500 av. J.-C.) : gazelles roties et bouillie d'engrain sauvage dans les cuves de calcaire"
-      },
-      {
-        "driveId": "media/sujets/S-79/F09.jpg",
-        "r2Url": "media/sujets/S-79/F09.jpg",
-        "code": "S-79 F05",
-        "labelFr": "Göbekli Tepe - Plan 05 (Chantier Metiers)",
-        "labelEn": "Göbekli Tepe - Plan 05 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-79/F10.jpg",
-        "r2Url": "media/sujets/S-79/F10.jpg",
-        "code": "S-79 F05",
+        "driveId": "media/sujets/S-79/S79-02-enceinte-achevee-son-sol-etanche-terrazz.jpg",
+        "r2Url": "media/sujets/S-79/S79-02-enceinte-achevee-son-sol-etanche-terrazz.jpg",
+        "code": "02 · Enceinte D achevee",
+        "fileName": "S79-02-enceinte-achevee-son-sol-etanche-terrazz.jpg",
         "labelFr": "L'Enceinte D achevee sur son sol etanche en terrazzo de chaux brulee polie autour des deux grands piliers anthropomorphes",
         "labelEn": "L'Enceinte D achevee sur son sol etanche en terrazzo de chaux brulee polie autour des deux grands piliers anthropomorphes"
       },
       {
-        "driveId": "media/sujets/S-79/F13.jpg",
-        "r2Url": "media/sujets/S-79/F13.jpg",
-        "code": "S-79 F07",
+        "driveId": "media/sujets/S-79/S79-03-campement-saisonnier-clans-reunis-gobekl.jpg",
+        "r2Url": "media/sujets/S-79/S79-03-campement-saisonnier-clans-reunis-gobekl.jpg",
+        "code": "03 · Aines, meres portant",
+        "fileName": "S79-03-campement-saisonnier-clans-reunis-gobekl.jpg",
         "labelFr": "Campement saisonnier des clans reunis sous Gobekli Tepe : aines, meres portant leurs bebes en peaux souples et enfants",
         "labelEn": "Campement saisonnier des clans reunis sous Gobekli Tepe : aines, meres portant leurs bebes en peaux souples et enfants"
       },
       {
-        "driveId": "media/sujets/S-79/F17.jpg",
-        "r2Url": "media/sujets/S-79/F17.jpg",
-        "code": "S-79 F09",
-        "labelFr": "Göbekli Tepe - Plan 09 (Strates Tournant)",
-        "labelEn": "Göbekli Tepe - Plan 09 (Strates Tournant)"
+        "driveId": "media/sujets/S-79/S79-04-recolte-peuplements-denses-ble-engrain-s.jpg",
+        "r2Url": "media/sujets/S-79/S79-04-recolte-peuplements-denses-ble-engrain-s.jpg",
+        "code": "04 · Recolte des peuplem.",
+        "fileName": "S79-04-recolte-peuplements-denses-ble-engrain-s.jpg",
+        "labelFr": "Recolte des peuplements denses de ble engrain sauvage sur les pentes du Karacadag avec des faucilles en os garnies de silex",
+        "labelEn": "Recolte des peuplements denses de ble engrain sauvage sur les pentes du Karacadag avec des faucilles en os garnies de silex"
       },
       {
-        "driveId": "media/sujets/S-79/F19.jpg",
-        "r2Url": "media/sujets/S-79/F19.jpg",
-        "code": "S-79 F10",
+        "driveId": "media/sujets/S-79/S79-05-vue-large-depuis-haute-crete-blanche.jpg",
+        "r2Url": "media/sujets/S-79/S79-05-vue-large-depuis-haute-crete-blanche.jpg",
+        "code": "05 · Vue large depuis",
+        "fileName": "S79-05-vue-large-depuis-haute-crete-blanche.jpg",
         "labelFr": "Vue large depuis la haute crete blanche de Gobekli Tepe dominant l'immense plaine d'Harran parcourue de troupeaux de gazelles",
         "labelEn": "Vue large depuis la haute crete blanche de Gobekli Tepe dominant l'immense plaine d'Harran parcourue de troupeaux de gazelles"
+      },
+      {
+        "driveId": "media/sujets/S-79/S79-06-centaines-chasseurs-cueilleurs-calant-hi.jpg",
+        "r2Url": "media/sujets/S-79/S79-06-centaines-chasseurs-cueilleurs-calant-hi.jpg",
+        "code": "06 · Centaines de chasse.",
+        "fileName": "S79-06-centaines-chasseurs-cueilleurs-calant-hi.jpg",
+        "labelFr": "Centaines de chasseurs-cueilleurs calant et hissant sur rondins de chene sauvage un pilier en T vers l'Enceinte D",
+        "labelEn": "Centaines de chasseurs-cueilleurs calant et hissant sur rondins de chene sauvage un pilier en T vers l'Enceinte D"
+      },
+      {
+        "driveId": "media/sujets/S-79/S79-07-sculpteurs-gobekli-tepe-degageant-burin.jpg",
+        "r2Url": "media/sujets/S-79/S79-07-sculpteurs-gobekli-tepe-degageant-burin.jpg",
+        "code": "07 · Sculpteurs de Gobek.",
+        "fileName": "S79-07-sculpteurs-gobekli-tepe-degageant-burin.jpg",
+        "labelFr": "Sculpteurs de Gobekli Tepe degageant au burin de silex les reliefs de renard, sanglier et vautours sur un pilier central",
+        "labelEn": "Sculpteurs de Gobekli Tepe degageant au burin de silex les reliefs de renard, sanglier et vautours sur un pilier central"
+      },
+      {
+        "driveId": "media/sujets/S-79/S79-08-grand-festin-chantier-poterie-v-9500.jpg",
+        "r2Url": "media/sujets/S-79/S79-08-grand-festin-chantier-poterie-v-9500.jpg",
+        "code": "08 · Gazelles roties",
+        "fileName": "S79-08-grand-festin-chantier-poterie-v-9500.jpg",
+        "labelFr": "Le grand festin de chantier sans poterie (v. 9500 av. J.-C.) : gazelles roties et bouillie d'engrain sauvage dans les cuves de calcaire",
+        "labelEn": "Le grand festin de chantier sans poterie (v. 9500 av. J.-C.) : gazelles roties et bouillie d'engrain sauvage dans les cuves de calcaire"
+      },
+      {
+        "driveId": "media/sujets/S-79/S79-09-tailleurs-lithiques-faconnant-pression-b.jpg",
+        "r2Url": "media/sujets/S-79/S79-09-tailleurs-lithiques-faconnant-pression-b.jpg",
+        "code": "09 · Tailleurs lithiques.",
+        "fileName": "S79-09-tailleurs-lithiques-faconnant-pression-b.jpg",
+        "labelFr": "Tailleurs lithiques faconnant par pression au bois de cerf les pointes de fleches en silex et obsidienne d'Anatolie",
+        "labelEn": "Tailleurs lithiques faconnant par pression au bois de cerf les pointes de fleches en silex et obsidienne d'Anatolie"
+      },
+      {
+        "driveId": "media/sujets/S-79/S79-10-rencontre-inter-clans-autour-enceintes-g.jpg",
+        "r2Url": "media/sujets/S-79/S79-10-rencontre-inter-clans-autour-enceintes-g.jpg",
+        "code": "10 · Porteurs d'obsidien.",
+        "fileName": "S79-10-rencontre-inter-clans-autour-enceintes-g.jpg",
+        "labelFr": "Rencontre inter-clans autour des enceintes de Gobekli Tepe : porteurs d'obsidienne, anciens rituels et sculpteurs",
+        "labelEn": "Rencontre inter-clans autour des enceintes de Gobekli Tepe : porteurs d'obsidienne, anciens rituels et sculpteurs"
       }
     ],
     "code": "S-79",
@@ -775,74 +861,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-74/F01.jpg",
-        "r2Url": "media/sujets/S-74/F01.jpg",
-        "code": "S-74 F01",
+        "driveId": "media/sujets/S-74/S74-01-vue-immersive-lever-soleil-cretes-peinte.jpg",
+        "r2Url": "media/sujets/S-74/S74-01-vue-immersive-lever-soleil-cretes-peinte.jpg",
+        "code": "01 · Vue immersive",
+        "fileName": "S74-01-vue-immersive-lever-soleil-cretes-peinte.jpg",
+        "labelFr": "Vue immersive au lever du soleil sur les cretes peintes en rouge de Tikal emergeant de la brume au-dessus des miroirs d'eau",
+        "labelEn": "Vue immersive au lever du soleil sur les cretes peintes en rouge de Tikal emergeant de la brume au-dessus des miroirs d'eau"
+      },
+      {
+        "driveId": "media/sujets/S-74/S74-02-averse-tropicale-tikal-viiie-s-ruisselle.jpg",
+        "r2Url": "media/sujets/S-74/S74-02-averse-tropicale-tikal-viiie-s-ruisselle.jpg",
+        "code": "02 · Averse tropicale",
+        "fileName": "S74-02-averse-tropicale-tikal-viiie-s-ruisselle.jpg",
         "labelFr": "Averse tropicale sur Tikal (VIIIe s.) : ruissellement de l'eau sur les places inclinees en stuc vers les canaux et reservoirs aguadas",
         "labelEn": "Averse tropicale sur Tikal (VIIIe s.) : ruissellement de l'eau sur les places inclinees en stuc vers les canaux et reservoirs aguadas"
       },
       {
-        "driveId": "media/sujets/S-74/F03.jpg",
-        "r2Url": "media/sujets/S-74/F03.jpg",
-        "code": "S-74 F02",
+        "driveId": "media/sujets/S-74/S74-03-ingenieurs-hydrauliciens-mayas-entretena.jpg",
+        "r2Url": "media/sujets/S-74/S74-03-ingenieurs-hydrauliciens-mayas-entretena.jpg",
+        "code": "03 · Ingenieurs hydrauli.",
+        "fileName": "S74-03-ingenieurs-hydrauliciens-mayas-entretena.jpg",
         "labelFr": "Ingenieurs hydrauliciens mayas entretenant le bassin de filtration au sable de quartz et a la zeolithe du reservoir Corriental",
         "labelEn": "Ingenieurs hydrauliciens mayas entretenant le bassin de filtration au sable de quartz et a la zeolithe du reservoir Corriental"
       },
       {
-        "driveId": "media/sujets/S-74/F05.jpg",
-        "r2Url": "media/sujets/S-74/F05.jpg",
-        "code": "S-74 F03",
-        "labelFr": "Mayas - Plan 03 (Outillage Savoir)",
-        "labelEn": "Mayas - Plan 03 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-74/F07.jpg",
-        "r2Url": "media/sujets/S-74/F07.jpg",
-        "code": "S-74 F04",
-        "labelFr": "Cuisine familiale maya (VIIIe s.) : mouture du mais sur metate de basalte, tamales cuits a la vapeur, courges et cacao battu",
-        "labelEn": "Cuisine familiale maya (VIIIe s.) : mouture du mais sur metate de basalte, tamales cuits a la vapeur, courges et cacao battu"
-      },
-      {
-        "driveId": "media/sujets/S-74/F08.jpg",
-        "r2Url": "media/sujets/S-74/F08.jpg",
-        "code": "S-74 F04",
-        "labelFr": "Mayas - Plan 04 (Transport Routes)",
-        "labelEn": "Mayas - Plan 04 (Transport Routes)"
-      },
-      {
-        "driveId": "media/sujets/S-74/F09.jpg",
-        "r2Url": "media/sujets/S-74/F09.jpg",
-        "code": "S-74 F05",
+        "driveId": "media/sujets/S-74/S74-04-jardins-intensifs-buttes-drainees-bajos.jpg",
+        "r2Url": "media/sujets/S-74/S74-04-jardins-intensifs-buttes-drainees-bajos.jpg",
+        "code": "04 · Culture associee ma.",
+        "fileName": "S74-04-jardins-intensifs-buttes-drainees-bajos.jpg",
         "labelFr": "Jardins intensifs sur buttes drainees (bajos) autour de Tikal : culture associee mais, haricots grimpants, courges et cacaoyers",
         "labelEn": "Jardins intensifs sur buttes drainees (bajos) autour de Tikal : culture associee mais, haricots grimpants, courges et cacaoyers"
       },
       {
-        "driveId": "media/sujets/S-74/F11.jpg",
-        "r2Url": "media/sujets/S-74/F11.jpg",
-        "code": "S-74 F06",
-        "labelFr": "Mayas - Plan 06 (Generations Famille)",
-        "labelEn": "Mayas - Plan 06 (Generations Famille)"
+        "driveId": "media/sujets/S-74/S74-05-colonne-porteurs-mayas-bandeau-frontal-m.jpg",
+        "r2Url": "media/sujets/S-74/S74-05-colonne-porteurs-mayas-bandeau-frontal-m.jpg",
+        "code": "05 · Colonne de porteurs",
+        "fileName": "S74-05-colonne-porteurs-mayas-bandeau-frontal-m.jpg",
+        "labelFr": "Colonne de porteurs mayas au bandeau frontal (mecapal) et porteurs d'eau marchant sur une chaussee blanche surelevee sacbe",
+        "labelEn": "Colonne de porteurs mayas au bandeau frontal (mecapal) et porteurs d'eau marchant sur une chaussee blanche surelevee sacbe"
       },
       {
-        "driveId": "media/sujets/S-74/F15.jpg",
-        "r2Url": "media/sujets/S-74/F15.jpg",
-        "code": "S-74 F08",
-        "labelFr": "Mayas - Plan 08 (Strates Tournant)",
-        "labelEn": "Mayas - Plan 08 (Strates Tournant)"
-      },
-      {
-        "driveId": "media/sujets/S-74/F17.jpg",
-        "r2Url": "media/sujets/S-74/F17.jpg",
-        "code": "S-74 F09",
+        "driveId": "media/sujets/S-74/S74-06-citerne-domestique-souterraine-forme-bou.jpg",
+        "r2Url": "media/sujets/S-74/S74-06-citerne-domestique-souterraine-forme-bou.jpg",
+        "code": "06 · Citerne domestique.",
+        "fileName": "S74-06-citerne-domestique-souterraine-forme-bou.jpg",
         "labelFr": "Citerne domestique souterraine en forme de bouteille (chultun) creusee dans le calcaire sous une cour d'habitation maya",
         "labelEn": "Citerne domestique souterraine en forme de bouteille (chultun) creusee dans le calcaire sous une cour d'habitation maya"
       },
       {
-        "driveId": "media/sujets/S-74/F19.jpg",
-        "r2Url": "media/sujets/S-74/F19.jpg",
-        "code": "S-74 F10",
-        "labelFr": "Mayas - Plan 10 (Perspective Temps)",
-        "labelEn": "Mayas - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/S-74/S74-07-artisans-mayas-debitant-lames-prismatiqu.jpg",
+        "r2Url": "media/sujets/S-74/S74-07-artisans-mayas-debitant-lames-prismatiqu.jpg",
+        "code": "07 · Artisans mayas debi.",
+        "fileName": "S74-07-artisans-mayas-debitant-lames-prismatiqu.jpg",
+        "labelFr": "Artisans mayas debitant des lames prismatiques d'obsidienne noire et polissant l'enduit etanche de chaux et seve d'arbre",
+        "labelEn": "Artisans mayas debitant des lames prismatiques d'obsidienne noire et polissant l'enduit etanche de chaux et seve d'arbre"
+      },
+      {
+        "driveId": "media/sujets/S-74/S74-08-scribe-astronome-cour-royale-tikal-peign.jpg",
+        "r2Url": "media/sujets/S-74/S74-08-scribe-astronome-cour-royale-tikal-peign.jpg",
+        "code": "08 · Scribe et astronome",
+        "fileName": "S74-08-scribe-astronome-cour-royale-tikal-peign.jpg",
+        "labelFr": "Scribe et astronome de la cour royale de Tikal peignant un codex en papier d'ecorce amatl face aux macons du reservoir",
+        "labelEn": "Scribe et astronome de la cour royale de Tikal peignant un codex en papier d'ecorce amatl face aux macons du reservoir"
+      },
+      {
+        "driveId": "media/sujets/S-74/S74-09-cuisine-familiale-maya-viiie-s-mouture.jpg",
+        "r2Url": "media/sujets/S-74/S74-09-cuisine-familiale-maya-viiie-s-mouture.jpg",
+        "code": "09 · Cuisine familiale m.",
+        "fileName": "S74-09-cuisine-familiale-maya-viiie-s-mouture.jpg",
+        "labelFr": "Cuisine familiale maya (VIIIe s.) : mouture du mais sur metate de basalte, tamales cuits a la vapeur, courges et cacao battu",
+        "labelEn": "Cuisine familiale maya (VIIIe s.) : mouture du mais sur metate de basalte, tamales cuits a la vapeur, courges et cacao battu"
+      },
+      {
+        "driveId": "media/sujets/S-74/S74-10-pleine-saison-seche-tikal-familles-toute.jpg",
+        "r2Url": "media/sujets/S-74/S74-10-pleine-saison-seche-tikal-familles-toute.jpg",
+        "code": "10 · Familles toutes gen.",
+        "fileName": "S74-10-pleine-saison-seche-tikal-familles-toute.jpg",
+        "labelFr": "En pleine saison seche a Tikal : familles toutes generations venues puiser l'eau claire conservee sous les nenuphars d'une aguada",
+        "labelEn": "En pleine saison seche a Tikal : familles toutes generations venues puiser l'eau claire conservee sous les nenuphars d'une aguada"
       }
     ],
     "code": "S-74",
@@ -865,81 +961,92 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-78/F01.jpg",
-        "r2Url": "media/sujets/S-78/F01.jpg",
-        "code": "S-78 F01",
-        "labelFr": "Hydrauliciens nabatéens scellant au mortier de chaux les conduites en terre cuite encastrées dans la paroi du Siq à Pétra (Ier s.)",
-        "labelEn": "Hydrauliciens nabatéens scellant au mortier de chaux les conduites en terre cuite encastrées dans la paroi du Siq à Pétra (Ier s.)"
-      },
-      {
-        "driveId": "media/sujets/S-78/F03.jpg",
-        "r2Url": "media/sujets/S-78/F03.jpg",
-        "code": "S-78 F02",
-        "labelFr": "Barrage nabatéen en pierre de taille détournant une crue éclair hivernale dans un tunnel de dérivation à l'entrée de Pétra",
-        "labelEn": "Barrage nabatéen en pierre de taille détournant une crue éclair hivernale dans un tunnel de dérivation à l'entrée de Pétra"
-      },
-      {
-        "driveId": "media/sujets/S-78/F04.jpg",
-        "r2Url": "media/sujets/S-78/F04.jpg",
-        "code": "S-78 F02",
-        "labelFr": "Nabatéens - Plan 02 (Lieu Territoire)",
-        "labelEn": "Nabatéens - Plan 02 (Lieu Territoire)"
-      },
-      {
-        "driveId": "media/sujets/S-78/F05.jpg",
-        "r2Url": "media/sujets/S-78/F05.jpg",
-        "code": "S-78 F03",
-        "labelFr": "Nabatéens - Plan 03 (Outillage Savoir)",
-        "labelEn": "Nabatéens - Plan 03 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-78/F06.jpg",
-        "r2Url": "media/sujets/S-78/F06.jpg",
-        "code": "S-78 F03",
+        "driveId": "media/sujets/S-78/S78-01-tailleurs-nabateens-sculptant-facade-mon.jpg",
+        "r2Url": "media/sujets/S-78/S78-01-tailleurs-nabateens-sculptant-facade-mon.jpg",
+        "code": "01 · Tailleurs nabatéens.",
+        "fileName": "S78-01-tailleurs-nabateens-sculptant-facade-mon.jpg",
         "labelFr": "Tailleurs nabatéens sculptant une façade monumentale du haut vers le bas sur des corniches rocheuses à Pétra",
         "labelEn": "Tailleurs nabatéens sculptant une façade monumentale du haut vers le bas sur des corniches rocheuses à Pétra"
       },
       {
-        "driveId": "media/sujets/S-78/F08.jpg",
-        "r2Url": "media/sujets/S-78/F08.jpg",
-        "code": "S-78 F04",
-        "labelFr": "Grande caravane de dromadaires chargés de sacs d'encens d'Arabie du Sud débouchant sur la voie à colonnades de Pétra",
-        "labelEn": "Grande caravane de dromadaires chargés de sacs d'encens d'Arabie du Sud débouchant sur la voie à colonnades de Pétra"
+        "driveId": "media/sujets/S-78/S78-02-vue-immersive-voyageur-ier-siecle-debouc.jpg",
+        "r2Url": "media/sujets/S-78/S78-02-vue-immersive-voyageur-ier-siecle-debouc.jpg",
+        "code": "02 · Vue immersive d'un",
+        "fileName": "S78-02-vue-immersive-voyageur-ier-siecle-debouc.jpg",
+        "labelFr": "Vue immersive d'un voyageur du Ier siècle débouchant de l'ombre du Siq face à la Khazneh fraîchement sculptée",
+        "labelEn": "Vue immersive d'un voyageur du Ier siècle débouchant de l'ombre du Siq face à la Khazneh fraîchement sculptée"
       },
       {
-        "driveId": "media/sujets/S-78/F09.jpg",
-        "r2Url": "media/sujets/S-78/F09.jpg",
-        "code": "S-78 F05",
+        "driveId": "media/sujets/S-78/S78-03-barrage-nabateen-pierre-taille-detournan.jpg",
+        "r2Url": "media/sujets/S-78/S78-03-barrage-nabateen-pierre-taille-detournan.jpg",
+        "code": "03 · Barrage nabatéen",
+        "fileName": "S78-03-barrage-nabateen-pierre-taille-detournan.jpg",
+        "labelFr": "Barrage nabatéen en pierre de taille détournant une crue éclair hivernale dans un tunnel de dérivation à l'entrée de Pétra",
+        "labelEn": "Barrage nabatéen en pierre de taille détournant une crue éclair hivernale dans un tunnel de dérivation à l'entrée de Pétra"
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-04-marchand-aromates-potier-petra-resine-en.jpg",
+        "r2Url": "media/sujets/S-78/S78-04-marchand-aromates-potier-petra-resine-en.jpg",
+        "code": "04 · Résine d'encens",
+        "fileName": "S78-04-marchand-aromates-potier-petra-resine-en.jpg",
         "labelFr": "Marchand d'aromates et potier à Pétra : résine d'encens sur balance de bronze et coupes en céramique nabatéenne fine comme une coquille d'œuf",
         "labelEn": "Marchand d'aromates et potier à Pétra : résine d'encens sur balance de bronze et coupes en céramique nabatéenne fine comme une coquille d'œuf"
       },
       {
-        "driveId": "media/sujets/S-78/F10.jpg",
-        "r2Url": "media/sujets/S-78/F10.jpg",
-        "code": "S-78 F05",
-        "labelFr": "Nabatéens - Plan 05 (Scene Histoire)",
-        "labelEn": "Nabatéens - Plan 05 (Scene Histoire)"
+        "driveId": "media/sujets/S-78/S78-05-agriculture-ruissellement-autour-petra-m.jpg",
+        "r2Url": "media/sujets/S-78/S78-05-agriculture-ruissellement-autour-petra-m.jpg",
+        "code": "05 · Murets de pierre",
+        "fileName": "S78-05-agriculture-ruissellement-autour-petra-m.jpg",
+        "labelFr": "Agriculture de ruissellement autour de Pétra : murets de pierre retenant la crue hivernale pour les oliviers et l'orge",
+        "labelEn": "Agriculture de ruissellement autour de Pétra : murets de pierre retenant la crue hivernale pour les oliviers et l'orge"
       },
       {
-        "driveId": "media/sujets/S-78/F13.jpg",
-        "r2Url": "media/sujets/S-78/F13.jpg",
-        "code": "S-78 F07",
+        "driveId": "media/sujets/S-78/S78-06-grande-caravane-dromadaires-charges-sacs.jpg",
+        "r2Url": "media/sujets/S-78/S78-06-grande-caravane-dromadaires-charges-sacs.jpg",
+        "code": "06 · Grande caravane",
+        "fileName": "S78-06-grande-caravane-dromadaires-charges-sacs.jpg",
+        "labelFr": "Grande caravane de dromadaires chargés de sacs d'encens d'Arabie du Sud débouchant sur la voie à colonnades de Pétra",
+        "labelEn": "Grande caravane de dromadaires chargés de sacs d'encens d'Arabie du Sud débouchant sur la voie à colonnades de Pétra"
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-07-hydrauliciens-nabateens-scellant-mortier.jpg",
+        "r2Url": "media/sujets/S-78/S78-07-hydrauliciens-nabateens-scellant-mortier.jpg",
+        "code": "07 · Hydrauliciens nabat.",
+        "fileName": "S78-07-hydrauliciens-nabateens-scellant-mortier.jpg",
+        "labelFr": "Hydrauliciens nabatéens scellant au mortier de chaux les conduites en terre cuite encastrées dans la paroi du Siq à Pétra (Ier s.)",
+        "labelEn": "Hydrauliciens nabatéens scellant au mortier de chaux les conduites en terre cuite encastrées dans la paroi du Siq à Pétra (Ier s.)"
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-08-repas-maison-cour-nabateenne-pain-plat.jpg",
+        "r2Url": "media/sujets/S-78/S78-08-repas-maison-cour-nabateenne-pain-plat.jpg",
+        "code": "08 · Pain plat d'orge",
+        "fileName": "S78-08-repas-maison-cour-nabateenne-pain-plat.jpg",
+        "labelFr": "Repas dans une maison-cour nabatéenne : pain plat d'orge et de blé, ragoût de lentilles, dattes, olives et eau fraîche de citerne",
+        "labelEn": "Repas dans une maison-cour nabatéenne : pain plat d'orge et de blé, ragoût de lentilles, dattes, olives et eau fraîche de citerne"
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-09-grand-jardin-bassin-plaisance-petra-pavi.jpg",
+        "r2Url": "media/sujets/S-78/S78-09-grand-jardin-bassin-plaisance-petra-pavi.jpg",
+        "code": "09 · Pavillon sur l'eau,",
+        "fileName": "S78-09-grand-jardin-bassin-plaisance-petra-pavi.jpg",
         "labelFr": "Le Grand Jardin et Bassin de plaisance de Pétra : pavillon sur l'eau, vergers irrigués de grenadiers et dignitaires nabatéens",
         "labelEn": "Le Grand Jardin et Bassin de plaisance de Pétra : pavillon sur l'eau, vergers irrigués de grenadiers et dignitaires nabatéens"
       },
       {
-        "driveId": "media/sujets/S-78/F15.jpg",
-        "r2Url": "media/sujets/S-78/F15.jpg",
-        "code": "S-78 F08",
-        "labelFr": "Nabatéens - Plan 08 (Generations Famille)",
-        "labelEn": "Nabatéens - Plan 08 (Generations Famille)"
+        "driveId": "media/sujets/S-78/S78-10-famille-nabateenne-puisant-eau-arches-pi.jpg",
+        "r2Url": "media/sujets/S-78/S78-10-famille-nabateenne-puisant-eau-arches-pi.jpg",
+        "code": "10 · Famille nabatéenne.",
+        "fileName": "S78-10-famille-nabateenne-puisant-eau-arches-pi.jpg",
+        "labelFr": "Famille nabatéenne puisant l'eau sous les arches de pierre d'une grande citerne couverte anti-évaporation",
+        "labelEn": "Famille nabatéenne puisant l'eau sous les arches de pierre d'une grande citerne couverte anti-évaporation"
       },
       {
-        "driveId": "media/sujets/S-78/F17.jpg",
-        "r2Url": "media/sujets/S-78/F17.jpg",
-        "code": "S-78 F09",
-        "labelFr": "Nabatéens - Plan 09 (Strates Tournant)",
-        "labelEn": "Nabatéens - Plan 09 (Strates Tournant)"
+        "driveId": "media/sujets/S-78/S78-11-hydrauliciens-nabateens-scellant-mortier.jpg",
+        "r2Url": "media/sujets/S-78/S78-11-hydrauliciens-nabateens-scellant-mortier.jpg",
+        "code": "11 · Hydrauliciens nabat.",
+        "fileName": "S78-11-hydrauliciens-nabateens-scellant-mortier.jpg",
+        "labelFr": "Hydrauliciens nabatéens scellant au mortier de chaux les conduites en terre cuite encastrées dans la paroi du Siq à Pétra (Ier s.)",
+        "labelEn": "Hydrauliciens nabatéens scellant au mortier de chaux les conduites en terre cuite encastrées dans la paroi du Siq à Pétra (Ier s.)"
       }
     ],
     "code": "S-78",
@@ -962,74 +1069,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-11/F01.jpg",
-        "r2Url": "media/sujets/S-11/F01.jpg",
-        "code": "S-11 F01",
-        "labelFr": "Pompéi - Plan 01 (Lieu Territoire)",
-        "labelEn": "Pompéi - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-11/S11-01-port-fluvial-pompei-sarno-dechargement-n.jpg",
+        "r2Url": "media/sujets/S-11/S11-01-port-fluvial-pompei-sarno-dechargement-n.jpg",
+        "code": "01 · Déchargement des na.",
+        "fileName": "S11-01-port-fluvial-pompei-sarno-dechargement-n.jpg",
+        "labelFr": "Au port fluvial de Pompéi sur le Sarno : déchargement des navires marchands à voile carrée vers les charrettes à mules",
+        "labelEn": "Au port fluvial de Pompéi sur le Sarno : déchargement des navires marchands à voile carrée vers les charrettes à mules"
       },
       {
-        "driveId": "media/sujets/S-11/F02.jpg",
-        "r2Url": "media/sujets/S-11/F02.jpg",
-        "code": "S-11 F01",
+        "driveId": "media/sujets/S-11/S11-02-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
+        "r2Url": "media/sujets/S-11/S11-02-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
+        "code": "02 · Jarres dolia encast.",
+        "fileName": "S11-02-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
         "labelFr": "Comptoir de rue chaud (thermopolium) à Pompéi en 78 : jarres dolia encastrées, lentilles, poisson au garum, olives et vin",
         "labelEn": "Comptoir de rue chaud (thermopolium) à Pompéi en 78 : jarres dolia encastrées, lentilles, poisson au garum, olives et vin"
       },
       {
-        "driveId": "media/sujets/S-11/F03.jpg",
-        "r2Url": "media/sujets/S-11/F03.jpg",
-        "code": "S-11 F02",
-        "labelFr": "Boulangerie romaine (pistrinum) à Pompéi : meules sablier en lave tournées par un âne et enfournement des miches panis quadratus",
-        "labelEn": "Boulangerie romaine (pistrinum) à Pompéi : meules sablier en lave tournées par un âne et enfournement des miches panis quadratus"
+        "driveId": "media/sujets/S-11/S11-03-foulonnerie-fullonica-stephanius-pompei.jpg",
+        "r2Url": "media/sujets/S-11/S11-03-foulonnerie-fullonica-stephanius-pompei.jpg",
+        "code": "03 · Foulage au pied",
+        "fileName": "S11-03-foulonnerie-fullonica-stephanius-pompei.jpg",
+        "labelFr": "Foulonnerie (fullonica) de Stephanius à Pompéi : foulage au pied des toges de laine dans les cuves d'argile et presse à vis en bois",
+        "labelEn": "Foulonnerie (fullonica) de Stephanius à Pompéi : foulage au pied des toges de laine dans les cuves d'argile et presse à vis en bois"
       },
       {
-        "driveId": "media/sujets/S-11/F07.jpg",
-        "r2Url": "media/sujets/S-11/F07.jpg",
-        "code": "S-11 F04",
-        "labelFr": "Intérieur du château d'eau (Castellum Aquae) de Pompéi : grilles de filtrage en bronze et trois conduites maîtresses en plomb",
-        "labelEn": "Intérieur du château d'eau (Castellum Aquae) de Pompéi : grilles de filtrage en bronze et trois conduites maîtresses en plomb"
+        "driveId": "media/sujets/S-11/S11-04-marchand-aulus-umbricius-scaurus-pompei.jpg",
+        "r2Url": "media/sujets/S-11/S11-04-marchand-aulus-umbricius-scaurus-pompei.jpg",
+        "code": "04 · Pesée des cruchons",
+        "fileName": "S11-04-marchand-aulus-umbricius-scaurus-pompei.jpg",
+        "labelFr": "Marchand d'Aulus Umbricius Scaurus à Pompéi : pesée des cruchons de sauce de poisson garum à la balance romaine en bronze",
+        "labelEn": "Marchand d'Aulus Umbricius Scaurus à Pompéi : pesée des cruchons de sauce de poisson garum à la balance romaine en bronze"
       },
       {
-        "driveId": "media/sujets/S-11/F08.jpg",
-        "r2Url": "media/sujets/S-11/F08.jpg",
-        "code": "S-11 F04",
-        "labelFr": "Pompéi - Plan 04 (Outillage Savoir)",
-        "labelEn": "Pompéi - Plan 04 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-11/F09.jpg",
-        "r2Url": "media/sujets/S-11/F09.jpg",
-        "code": "S-11 F05",
-        "labelFr": "Pompéi - Plan 05 (Chantier Metiers)",
-        "labelEn": "Pompéi - Plan 05 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-11/F11.jpg",
-        "r2Url": "media/sujets/S-11/F11.jpg",
-        "code": "S-11 F06",
-        "labelFr": "Pompéi - Plan 06 (Chantier Metiers)",
-        "labelEn": "Pompéi - Plan 06 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-11/F13.jpg",
-        "r2Url": "media/sujets/S-11/F13.jpg",
-        "code": "S-11 F07",
+        "driveId": "media/sujets/S-11/S11-05-vie-familiale-atrium-peristyle-domus-pom.jpg",
+        "r2Url": "media/sujets/S-11/S11-05-vie-familiale-atrium-peristyle-domus-pom.jpg",
+        "code": "05 · Grand-père, mère en.",
+        "fileName": "S11-05-vie-familiale-atrium-peristyle-domus-pom.jpg",
         "labelFr": "Vie familiale dans l'atrium et le péristyle d'une domus de Pompéi : grand-père, mère enceinte, nourrice avec bébé et enfants",
         "labelEn": "Vie familiale dans l'atrium et le péristyle d'une domus de Pompéi : grand-père, mère enceinte, nourrice avec bébé et enfants"
       },
       {
-        "driveId": "media/sujets/S-11/F15.jpg",
-        "r2Url": "media/sujets/S-11/F15.jpg",
-        "code": "S-11 F08",
-        "labelFr": "Pompéi - Plan 08 (Mecanisme Action)",
-        "labelEn": "Pompéi - Plan 08 (Mecanisme Action)"
+        "driveId": "media/sujets/S-11/S11-06-jour-marche-forum-dalle-pompei-magistrat.jpg",
+        "r2Url": "media/sujets/S-11/S11-06-jour-marche-forum-dalle-pompei-magistrat.jpg",
+        "code": "06 · Magistrats en toge",
+        "fileName": "S11-06-jour-marche-forum-dalle-pompei-magistrat.jpg",
+        "labelFr": "Jour de marché sur le Forum dallé de Pompéi : magistrats en toge blanche, peintres d'affiches électorales et vendeurs de fruits",
+        "labelEn": "Jour de marché sur le Forum dallé de Pompéi : magistrats en toge blanche, peintres d'affiches électorales et vendeurs de fruits"
       },
       {
-        "driveId": "media/sujets/S-11/F16.jpg",
-        "r2Url": "media/sujets/S-11/F16.jpg",
-        "code": "S-11 F08",
-        "labelFr": "Au port fluvial de Pompéi sur le Sarno : déchargement des navires marchands à voile carrée vers les charrettes à mules",
-        "labelEn": "Au port fluvial de Pompéi sur le Sarno : déchargement des navires marchands à voile carrée vers les charrettes à mules"
+        "driveId": "media/sujets/S-11/S11-07-peintres-muralistes-pictores-appliquant.jpg",
+        "r2Url": "media/sujets/S-11/S11-07-peintres-muralistes-pictores-appliquant.jpg",
+        "code": "07 · Peintres muralistes.",
+        "fileName": "S11-07-peintres-muralistes-pictores-appliquant.jpg",
+        "labelFr": "Peintres muralistes (pictores) appliquant les pigments de cinabre et d'ocre sur l'enduit de chaux frais après le séisme de 62",
+        "labelEn": "Peintres muralistes (pictores) appliquant les pigments de cinabre et d'ocre sur l'enduit de chaux frais après le séisme de 62"
+      },
+      {
+        "driveId": "media/sujets/S-11/S11-08-boulangerie-romaine-pistrinum-pompei-meu.jpg",
+        "r2Url": "media/sujets/S-11/S11-08-boulangerie-romaine-pistrinum-pompei-meu.jpg",
+        "code": "08 · Meules sablier",
+        "fileName": "S11-08-boulangerie-romaine-pistrinum-pompei-meu.jpg",
+        "labelFr": "Boulangerie romaine (pistrinum) à Pompéi : meules sablier en lave tournées par un âne et enfournement des miches panis quadratus",
+        "labelEn": "Boulangerie romaine (pistrinum) à Pompéi : meules sablier en lave tournées par un âne et enfournement des miches panis quadratus"
+      },
+      {
+        "driveId": "media/sujets/S-11/S11-09-interieur-chateau-eau-castellum-aquae-po.jpg",
+        "r2Url": "media/sujets/S-11/S11-09-interieur-chateau-eau-castellum-aquae-po.jpg",
+        "code": "09 · Grilles de filtrage",
+        "fileName": "S11-09-interieur-chateau-eau-castellum-aquae-po.jpg",
+        "labelFr": "Intérieur du château d'eau (Castellum Aquae) de Pompéi : grilles de filtrage en bronze et trois conduites maîtresses en plomb",
+        "labelEn": "Intérieur du château d'eau (Castellum Aquae) de Pompéi : grilles de filtrage en bronze et trois conduites maîtresses en plomb"
+      },
+      {
+        "driveId": "media/sujets/S-11/S11-10-carrefour-pave-pompei-hauts-blocs-passag.jpg",
+        "r2Url": "media/sujets/S-11/S11-10-carrefour-pave-pompei-hauts-blocs-passag.jpg",
+        "code": "10 · Carrefour pavé",
+        "fileName": "S11-10-carrefour-pave-pompei-hauts-blocs-passag.jpg",
+        "labelFr": "Carrefour pavé de Pompéi : hauts blocs de passage piétons entre les ornières de chars et fontaine publique nettoyant la rue",
+        "labelEn": "Carrefour pavé de Pompéi : hauts blocs de passage piétons entre les ornières de chars et fontaine publique nettoyant la rue"
       }
     ],
     "code": "S-11",
@@ -1052,74 +1169,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-76/F01.jpg",
-        "r2Url": "media/sujets/S-76/F01.jpg",
-        "code": "S-76 F01",
-        "labelFr": "Vikings du Groenland - Plan 01 (Contexte Origine)",
-        "labelEn": "Vikings du Groenland - Plan 01 (Contexte Origine)"
+        "driveId": "media/sujets/S-76/S76-01-navire-marchand-knarr-accostant-fjord-ig.jpg",
+        "r2Url": "media/sujets/S-76/S76-01-navire-marchand-knarr-accostant-fjord-ig.jpg",
+        "code": "01 · Embarquement des dé.",
+        "fileName": "S76-01-navire-marchand-knarr-accostant-fjord-ig.jpg",
+        "labelFr": "Navire marchand knarr accostant au fjord d'Igaliku (Gardar) : embarquement des défenses de morse et cordages contre fer et bois",
+        "labelEn": "Navire marchand knarr accostant au fjord d'Igaliku (Gardar) : embarquement des défenses de morse et cordages contre fer et bois"
       },
       {
-        "driveId": "media/sujets/S-76/F02.jpg",
-        "r2Url": "media/sujets/S-76/F02.jpg",
-        "code": "S-76 F02",
-        "labelFr": "Vikings du Groenland - Plan 02 (Outillage Savoir)",
-        "labelEn": "Vikings du Groenland - Plan 02 (Outillage Savoir)"
+        "driveId": "media/sujets/S-76/S76-02-course-contre-hiver-aout-gardar-fauchage.jpg",
+        "r2Url": "media/sujets/S-76/S76-02-course-contre-hiver-aout-gardar-fauchage.jpg",
+        "code": "02 · Fauchage et séchage",
+        "fileName": "S76-02-course-contre-hiver-aout-gardar-fauchage.jpg",
+        "labelFr": "Course contre l'hiver en août à Gardar : fauchage et séchage du foin vital sur les prés irrigués au pied des glaciers",
+        "labelEn": "Course contre l'hiver en août à Gardar : fauchage et séchage du foin vital sur les prés irrigués au pied des glaciers"
       },
       {
-        "driveId": "media/sujets/S-76/F03.jpg",
-        "r2Url": "media/sujets/S-76/F03.jpg",
-        "code": "S-76 F03",
-        "labelFr": "Vikings du Groenland - Plan 03 (Outillage Savoir)",
-        "labelEn": "Vikings du Groenland - Plan 03 (Outillage Savoir)"
+        "driveId": "media/sujets/S-76/S76-03-xive-siecle-fjord-englace-rencontre-entr.jpg",
+        "r2Url": "media/sujets/S-76/S76-03-xive-siecle-fjord-englace-rencontre-entr.jpg",
+        "code": "03 · Rencontre entre cha.",
+        "fileName": "S76-03-xive-siecle-fjord-englace-rencontre-entr.jpg",
+        "labelFr": "XIVe siècle sur un fjord englacé : rencontre entre chasseurs inuits de Thulé en kayaks de peau et pêcheurs nordiques en barque à clins",
+        "labelEn": "XIVe siècle sur un fjord englacé : rencontre entre chasseurs inuits de Thulé en kayaks de peau et pêcheurs nordiques en barque à clins"
       },
       {
-        "driveId": "media/sujets/S-76/F04.jpg",
-        "r2Url": "media/sujets/S-76/F04.jpg",
-        "code": "S-76 F04",
-        "labelFr": "Vikings du Groenland - Plan 04 (Chantier Metiers)",
-        "labelEn": "Vikings du Groenland - Plan 04 (Chantier Metiers)"
+        "driveId": "media/sujets/S-76/S76-04-longue-nuit-polaire-brattahlid-aine-scul.jpg",
+        "r2Url": "media/sujets/S-76/S76-04-longue-nuit-polaire-brattahlid-aine-scul.jpg",
+        "code": "04 · Aîné sculptant",
+        "fileName": "S76-04-longue-nuit-polaire-brattahlid-aine-scul.jpg",
+        "labelFr": "Longue nuit polaire à Brattahlid : aîné sculptant des pièces d'échecs en ivoire de morse, mère enceinte, bébé et enfants",
+        "labelEn": "Longue nuit polaire à Brattahlid : aîné sculptant des pièces d'échecs en ivoire de morse, mère enceinte, bébé et enfants"
       },
       {
-        "driveId": "media/sujets/S-76/F05.jpg",
-        "r2Url": "media/sujets/S-76/F05.jpg",
-        "code": "S-76 F05",
-        "labelFr": "Vikings du Groenland - Plan 05 (Chantier Metiers)",
-        "labelEn": "Vikings du Groenland - Plan 05 (Chantier Metiers)"
+        "driveId": "media/sujets/S-76/S76-05-devant-eglise-pierre-hvalsey-1408-rassem.jpg",
+        "r2Url": "media/sujets/S-76/S76-05-devant-eglise-pierre-hvalsey-1408-rassem.jpg",
+        "code": "05 · Rassemblement des d.",
+        "fileName": "S76-05-devant-eglise-pierre-hvalsey-1408-rassem.jpg",
+        "labelFr": "Devant l'église en pierre de Hvalsey (1408) : rassemblement des derniers fermiers nordiques en robes de laine d'Herjolfsnes",
+        "labelEn": "Devant l'église en pierre de Hvalsey (1408) : rassemblement des derniers fermiers nordiques en robes de laine d'Herjolfsnes"
       },
       {
-        "driveId": "media/sujets/S-76/F06.jpg",
-        "r2Url": "media/sujets/S-76/F06.jpg",
-        "code": "S-76 F06",
-        "labelFr": "Vikings du Groenland - Plan 06 (Transport Routes)",
-        "labelEn": "Vikings du Groenland - Plan 06 (Transport Routes)"
+        "driveId": "media/sujets/S-76/S76-06-refroidissement-petit-age-glaciaire-v-14.jpg",
+        "r2Url": "media/sujets/S-76/S76-06-refroidissement-petit-age-glaciaire-v-14.jpg",
+        "code": "06 · Banquise refermant",
+        "fileName": "S76-06-refroidissement-petit-age-glaciaire-v-14.jpg",
+        "labelFr": "Refroidissement du Petit Âge glaciaire (v. 1450) : banquise refermant le fjord devant une ferme de pierre et de tourbe désertée",
+        "labelEn": "Refroidissement du Petit Âge glaciaire (v. 1450) : banquise refermant le fjord devant une ferme de pierre et de tourbe désertée"
       },
       {
-        "driveId": "media/sujets/S-76/F07.jpg",
-        "r2Url": "media/sujets/S-76/F07.jpg",
-        "code": "S-76 F07",
-        "labelFr": "Vikings du Groenland - Plan 07 (Vie Alimentation)",
-        "labelEn": "Vikings du Groenland - Plan 07 (Vie Alimentation)"
+        "driveId": "media/sujets/S-76/S76-07-batisseurs-nordiques-groenland-xiie-s-el.jpg",
+        "r2Url": "media/sujets/S-76/S76-07-batisseurs-nordiques-groenland-xiie-s-el.jpg",
+        "code": "07 · Bâtisseurs nordiques",
+        "fileName": "S76-07-batisseurs-nordiques-groenland-xiie-s-el.jpg",
+        "labelFr": "Bâtisseurs nordiques du Groenland (XIIe s.) élevant les murs isolants d'un mètre cinquante en mottes de tourbe et pierre autour de bois flotté",
+        "labelEn": "Bâtisseurs nordiques du Groenland (XIIe s.) élevant les murs isolants d'un mètre cinquante en mottes de tourbe et pierre autour de bois flotté"
       },
       {
-        "driveId": "media/sujets/S-76/F08.jpg",
-        "r2Url": "media/sujets/S-76/F08.jpg",
-        "code": "S-76 F08",
-        "labelFr": "Vikings du Groenland - Plan 08 (Generations Famille)",
-        "labelEn": "Vikings du Groenland - Plan 08 (Generations Famille)"
+        "driveId": "media/sujets/S-76/S76-08-savoir-faire-faute-poterie-fer-taille.jpg",
+        "r2Url": "media/sujets/S-76/S76-08-savoir-faire-faute-poterie-fer-taille.jpg",
+        "code": "08 · Taille",
+        "fileName": "S76-08-savoir-faire-faute-poterie-fer-taille.jpg",
+        "labelFr": "Savoir-faire faute de poterie et de fer : taille de la stéatite tendre en marmites et pesons pour le métier à tisser vertical",
+        "labelEn": "Savoir-faire faute de poterie et de fer : taille de la stéatite tendre en marmites et pesons pour le métier à tisser vertical"
       },
       {
-        "driveId": "media/sujets/S-76/F09.jpg",
-        "r2Url": "media/sujets/S-76/F09.jpg",
-        "code": "S-76 F09",
-        "labelFr": "Vikings du Groenland - Plan 09 (Strates Tournant)",
-        "labelEn": "Vikings du Groenland - Plan 09 (Strates Tournant)"
+        "driveId": "media/sujets/S-76/S76-09-hivernage-ferme-centralisee-groenland-et.jpg",
+        "r2Url": "media/sujets/S-76/S76-09-hivernage-ferme-centralisee-groenland-et.jpg",
+        "code": "09 · L'étable dallée",
+        "fileName": "S76-09-hivernage-ferme-centralisee-groenland-et.jpg",
+        "labelFr": "Hivernage dans une ferme centralisée du Groenland : l'étable dallée sous le même toit de tourbe partageant sa chaleur avec le foyer",
+        "labelEn": "Hivernage dans une ferme centralisée du Groenland : l'étable dallée sous le même toit de tourbe partageant sa chaleur avec le foyer"
       },
       {
-        "driveId": "media/sujets/S-76/F10.jpg",
-        "r2Url": "media/sujets/S-76/F10.jpg",
-        "code": "S-76 F10",
-        "labelFr": "Vikings du Groenland - Plan 10 (Perspective Temps)",
-        "labelEn": "Vikings du Groenland - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/S-76/S76-10-repas-hiver-famille-nordique-groenland-l.jpg",
+        "r2Url": "media/sujets/S-76/S76-10-repas-hiver-famille-nordique-groenland-l.jpg",
+        "code": "10 · Laitage fermenté sk.",
+        "fileName": "S76-10-repas-hiver-famille-nordique-groenland-l.jpg",
+        "labelFr": "Repas d'hiver d'une famille nordique au Groenland : laitage fermenté skyr en tonneau, morue séchée, viande de phoque et chaudron de stéatite",
+        "labelEn": "Repas d'hiver d'une famille nordique au Groenland : laitage fermenté skyr en tonneau, morue séchée, viande de phoque et chaudron de stéatite"
       }
     ],
     "code": "S-76",
@@ -1142,72 +1269,82 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-13/F01.jpg",
-        "r2Url": "media/sujets/S-13/F01.jpg",
-        "code": "S-13 F01",
-        "labelFr": "Derinkuyu - Plan 01 (Outillage Savoir)",
-        "labelEn": "Derinkuyu - Plan 01 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-13/F02.jpg",
-        "r2Url": "media/sujets/S-13/F02.jpg",
-        "code": "S-13 F01",
+        "driveId": "media/sujets/S-13/S13-01-verrouillage-niveau-derinkuyu-ixe-s-deux.jpg",
+        "r2Url": "media/sujets/S-13/S13-01-verrouillage-niveau-derinkuyu-ixe-s-deux.jpg",
+        "code": "01 · Deux hommes roulant",
+        "fileName": "S13-01-verrouillage-niveau-derinkuyu-ixe-s-deux.jpg",
         "labelFr": "Verrouillage d'un niveau de Derinkuyu (IXe s.) : deux hommes roulant la lourde porte-meule circulaire en tuf dans sa rainure",
         "labelEn": "Verrouillage d'un niveau de Derinkuyu (IXe s.) : deux hommes roulant la lourde porte-meule circulaire en tuf dans sa rainure"
       },
       {
-        "driveId": "media/sujets/S-13/F04.jpg",
-        "r2Url": "media/sujets/S-13/F04.jpg",
-        "code": "S-13 F02",
-        "labelFr": "Au pied du grand puits vertical de 55 mètres de Derinkuyu : arrivée d'air frais du jour et puisage dans la nappe souterraine",
-        "labelEn": "Au pied du grand puits vertical de 55 mètres de Derinkuyu : arrivée d'air frais du jour et puisage dans la nappe souterraine"
-      },
-      {
-        "driveId": "media/sujets/S-13/F07.jpg",
-        "r2Url": "media/sujets/S-13/F07.jpg",
-        "code": "S-13 F04",
-        "labelFr": "Premier sous-sol de Derinkuyu près de la surface : étables taillées dans le roc avec anneaux d'attache et mangeoires en pierre",
-        "labelEn": "Premier sous-sol de Derinkuyu près de la surface : étables taillées dans le roc avec anneaux d'attache et mangeoires en pierre"
-      },
-      {
-        "driveId": "media/sujets/S-13/F08.jpg",
-        "r2Url": "media/sujets/S-13/F08.jpg",
-        "code": "S-13 F04",
-        "labelFr": "Derinkuyu - Plan 04 (Scene Histoire)",
-        "labelEn": "Derinkuyu - Plan 04 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-13/F09.jpg",
-        "r2Url": "media/sujets/S-13/F09.jpg",
-        "code": "S-13 F05",
+        "driveId": "media/sujets/S-13/S13-02-chambre-provisions-pressoir-souterrain-d.jpg",
+        "r2Url": "media/sujets/S-13/S13-02-chambre-provisions-pressoir-souterrain-d.jpg",
+        "code": "02 · Jarres de blé",
+        "fileName": "S13-02-chambre-provisions-pressoir-souterrain-d.jpg",
         "labelFr": "Chambre des provisions et du pressoir souterrain de Derinkuyu : jarres de blé scellées, fromage sec, raisins secs et vin",
         "labelEn": "Chambre des provisions et du pressoir souterrain de Derinkuyu : jarres de blé scellées, fromage sec, raisins secs et vin"
       },
       {
-        "driveId": "media/sujets/S-13/F10.jpg",
-        "r2Url": "media/sujets/S-13/F10.jpg",
-        "code": "S-13 F05",
-        "labelFr": "Derinkuyu - Plan 05 (Transport Routes)",
-        "labelEn": "Derinkuyu - Plan 05 (Transport Routes)"
-      },
-      {
-        "driveId": "media/sujets/S-13/F11.jpg",
-        "r2Url": "media/sujets/S-13/F11.jpg",
-        "code": "S-13 F06",
-        "labelFr": "Famille réfugiée au calme dans une chambre familiale de Derinkuyu : grand-mère, mère enceinte, bébé et enfants sur tapis de laine",
-        "labelEn": "Famille réfugiée au calme dans une chambre familiale de Derinkuyu : grand-mère, mère enceinte, bébé et enfants sur tapis de laine"
-      },
-      {
-        "driveId": "media/sujets/S-13/F13.jpg",
-        "r2Url": "media/sujets/S-13/F13.jpg",
-        "code": "S-13 F07",
+        "driveId": "media/sujets/S-13/S13-03-grande-salle-voutee-berceau-derinkuyu-an.jpg",
+        "r2Url": "media/sujets/S-13/S13-03-grande-salle-voutee-berceau-derinkuyu-an.jpg",
+        "code": "03 · Un ancien enseignant",
+        "fileName": "S13-03-grande-salle-voutee-berceau-derinkuyu-an.jpg",
         "labelFr": "La grande salle voûtée en berceau de Derinkuyu : un ancien enseignant la lecture aux enfants assis sur les banquettes de tuf",
         "labelEn": "La grande salle voûtée en berceau de Derinkuyu : un ancien enseignant la lecture aux enfants assis sur les banquettes de tuf"
       },
       {
-        "driveId": "media/sujets/S-13/F19.jpg",
-        "r2Url": "media/sujets/S-13/F19.jpg",
-        "code": "S-13 F10",
+        "driveId": "media/sujets/S-13/S13-04-mineurs-tailleurs-cappadociens-excavant.jpg",
+        "r2Url": "media/sujets/S-13/S13-04-mineurs-tailleurs-cappadociens-excavant.jpg",
+        "code": "04 · Mineurs-tailleurs c.",
+        "fileName": "S13-04-mineurs-tailleurs-cappadociens-excavant.jpg",
+        "labelFr": "Mineurs-tailleurs cappadociens excavant une nouvelle chambre et ses niches à lampes dans le tuf tendre de Derinkuyu",
+        "labelEn": "Mineurs-tailleurs cappadociens excavant une nouvelle chambre et ses niches à lampes dans le tuf tendre de Derinkuyu"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-05-pied-grand-puits-vertical-55-metres.jpg",
+        "r2Url": "media/sujets/S-13/S13-05-pied-grand-puits-vertical-55-metres.jpg",
+        "code": "05 · Arrivée d'air frais",
+        "fileName": "S13-05-pied-grand-puits-vertical-55-metres.jpg",
+        "labelFr": "Au pied du grand puits vertical de 55 mètres de Derinkuyu : arrivée d'air frais du jour et puisage dans la nappe souterraine",
+        "labelEn": "Au pied du grand puits vertical de 55 mètres de Derinkuyu : arrivée d'air frais du jour et puisage dans la nappe souterraine"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-06-premier-sol-derinkuyu-surface-etables-ta.jpg",
+        "r2Url": "media/sujets/S-13/S13-06-premier-sol-derinkuyu-surface-etables-ta.jpg",
+        "code": "06 · Étables taillées",
+        "fileName": "S13-06-premier-sol-derinkuyu-surface-etables-ta.jpg",
+        "labelFr": "Premier sous-sol de Derinkuyu près de la surface : étables taillées dans le roc avec anneaux d'attache et mangeoires en pierre",
+        "labelEn": "Premier sous-sol de Derinkuyu près de la surface : étables taillées dans le roc avec anneaux d'attache et mangeoires en pierre"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-07-famille-refugiee-calme-chambre-familiale.jpg",
+        "r2Url": "media/sujets/S-13/S13-07-famille-refugiee-calme-chambre-familiale.jpg",
+        "code": "07 · Grand-mère, mère en.",
+        "fileName": "S13-07-famille-refugiee-calme-chambre-familiale.jpg",
+        "labelFr": "Famille réfugiée au calme dans une chambre familiale de Derinkuyu : grand-mère, mère enceinte, bébé et enfants sur tapis de laine",
+        "labelEn": "Famille réfugiée au calme dans une chambre familiale de Derinkuyu : grand-mère, mère enceinte, bébé et enfants sur tapis de laine"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-08-alerte-surface-cappadoce-familles-descen.jpg",
+        "r2Url": "media/sujets/S-13/S13-08-alerte-surface-cappadoce-familles-descen.jpg",
+        "code": "08 · Familles descendant.",
+        "fileName": "S13-08-alerte-surface-cappadoce-familles-descen.jpg",
+        "labelFr": "Alerte en surface en Cappadoce : familles descendant discrètement vivres et bétail par l'entrée dissimulée d'une cour en pierre",
+        "labelEn": "Alerte en surface en Cappadoce : familles descendant discrètement vivres et bétail par l'entrée dissimulée d'une cour en pierre"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-09-tubes-acoustiques-verticaux-perces-roc-p.jpg",
+        "r2Url": "media/sujets/S-13/S13-09-tubes-acoustiques-verticaux-perces-roc-p.jpg",
+        "code": "09 · Tubes acoustiques v.",
+        "fileName": "S13-09-tubes-acoustiques-verticaux-perces-roc-p.jpg",
+        "labelFr": "Tubes acoustiques verticaux percés dans le roc permettant aux veilleurs de Derinkuyu de communiquer d'un niveau à l'autre",
+        "labelEn": "Tubes acoustiques verticaux percés dans le roc permettant aux veilleurs de Derinkuyu de communiquer d'un niveau à l'autre"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-10-redecouverte-historique-1963-cappadoce-h.jpg",
+        "r2Url": "media/sujets/S-13/S13-10-redecouverte-historique-1963-cappadoce-h.jpg",
+        "code": "10 · Un habitant abattant",
+        "fileName": "S13-10-redecouverte-historique-1963-cappadoce-h.jpg",
         "labelFr": "Redécouverte historique de 1963 en Cappadoce : un habitant abattant un muret de cave et révélant le couloir menant à Derinkuyu",
         "labelEn": "Redécouverte historique de 1963 en Cappadoce : un habitant abattant un muret de cave et révélant le couloir menant à Derinkuyu"
       }
@@ -1232,74 +1369,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-16/F01.jpg",
-        "r2Url": "media/sujets/S-16/F01.jpg",
-        "code": "S-16 F01",
-        "labelFr": "Le naufrage de l'Endurance - Plan 01 (Lieu Territoire)",
-        "labelEn": "Le naufrage de l'Endurance - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-16/S16-01-trois-mats-bois-endurance-immobilise-cre.jpg",
+        "r2Url": "media/sujets/S-16/S16-01-trois-mats-bois-endurance-immobilise-cre.jpg",
+        "code": "01 · Trois-mâts en bois",
+        "fileName": "S16-01-trois-mats-bois-endurance-immobilise-cre.jpg",
+        "labelFr": "Le trois-mâts en bois Endurance immobilisé dans les crêtes de compression de la mer de Weddell (hiver austral 1915)",
+        "labelEn": "Le trois-mâts en bois Endurance immobilisé dans les crêtes de compression de la mer de Weddell (hiver austral 1915)"
       },
       {
-        "driveId": "media/sujets/S-16/F02.jpg",
-        "r2Url": "media/sujets/S-16/F02.jpg",
-        "code": "S-16 F02",
-        "labelFr": "Le naufrage de l'Endurance - Plan 02 (Outillage Savoir)",
-        "labelEn": "Le naufrage de l'Endurance - Plan 02 (Outillage Savoir)"
+        "driveId": "media/sujets/S-16/S16-02-traversee-georgie-sud-mai-1916-frank.jpg",
+        "r2Url": "media/sujets/S-16/S16-02-traversee-georgie-sud-mai-1916-frank.jpg",
+        "code": "02 · Frank Worsley visant",
+        "fileName": "S16-02-traversee-georgie-sud-mai-1916-frank.jpg",
+        "labelFr": "Traversée vers la Géorgie du Sud (mai 1916) : Frank Worsley visant une éclaircie au sextant depuis le canot James Caird",
+        "labelEn": "Traversée vers la Géorgie du Sud (mai 1916) : Frank Worsley visant une éclaircie au sextant depuis le canot James Caird"
       },
       {
-        "driveId": "media/sujets/S-16/F03.jpg",
-        "r2Url": "media/sujets/S-16/F03.jpg",
-        "code": "S-16 F03",
-        "labelFr": "Le naufrage de l'Endurance - Plan 03 (Scene Histoire)",
-        "labelEn": "Le naufrage de l'Endurance - Plan 03 (Scene Histoire)"
+        "driveId": "media/sujets/S-16/S16-03-frank-hurley-triant-soudant-boites-fer.jpg",
+        "r2Url": "media/sujets/S-16/S16-03-frank-hurley-triant-soudant-boites-fer.jpg",
+        "code": "03 · Frank Hurley triant",
+        "fileName": "S16-03-frank-hurley-triant-soudant-boites-fer.jpg",
+        "labelFr": "Frank Hurley triant et soudant dans des boîtes en fer-blanc les plaques photographiques en verre sauvées de l'eau glacée",
+        "labelEn": "Frank Hurley triant et soudant dans des boîtes en fer-blanc les plaques photographiques en verre sauvées de l'eau glacée"
       },
       {
-        "driveId": "media/sujets/S-16/F04.jpg",
-        "r2Url": "media/sujets/S-16/F04.jpg",
-        "code": "S-16 F04",
-        "labelFr": "Le naufrage de l'Endurance - Plan 04 (Scene Histoire)",
-        "labelEn": "Le naufrage de l'Endurance - Plan 04 (Scene Histoire)"
+        "driveId": "media/sujets/S-16/S16-04-vingt-huit-hommes-atteles-bricoles-toile.jpg",
+        "r2Url": "media/sujets/S-16/S16-04-vingt-huit-hommes-atteles-bricoles-toile.jpg",
+        "code": "04 · Vingt-huit hommes a.",
+        "fileName": "S16-04-vingt-huit-hommes-atteles-bricoles-toile.jpg",
+        "labelFr": "Les vingt-huit hommes attelés aux bricoles de toile tirant le canot en bois James Caird sur la banquise disloquée",
+        "labelEn": "Les vingt-huit hommes attelés aux bricoles de toile tirant le canot en bois James Caird sur la banquise disloquée"
       },
       {
-        "driveId": "media/sujets/S-16/F05.jpg",
-        "r2Url": "media/sujets/S-16/F05.jpg",
-        "code": "S-16 F05",
-        "labelFr": "Le naufrage de l'Endurance - Plan 05 (Scene Histoire)",
-        "labelEn": "Le naufrage de l'Endurance - Plan 05 (Scene Histoire)"
+        "driveId": "media/sujets/S-16/S16-05-greve-glacee-ile-elephant-avril-1916.jpg",
+        "r2Url": "media/sujets/S-16/S16-05-greve-glacee-ile-elephant-avril-1916.jpg",
+        "code": "05 · Le charpentier Harry",
+        "fileName": "S16-05-greve-glacee-ile-elephant-avril-1916.jpg",
+        "labelFr": "Sur la grève glacée de l'île de l'Éléphant (avril 1916) : le charpentier Harry McNish rehaussant et pontant le James Caird",
+        "labelEn": "Sur la grève glacée de l'île de l'Éléphant (avril 1916) : le charpentier Harry McNish rehaussant et pontant le James Caird"
       },
       {
-        "driveId": "media/sujets/S-16/F06.jpg",
-        "r2Url": "media/sujets/S-16/F06.jpg",
-        "code": "S-16 F06",
-        "labelFr": "Le naufrage de l'Endurance - Plan 06 (Scene Histoire)",
-        "labelEn": "Le naufrage de l'Endurance - Plan 06 (Scene Histoire)"
+        "driveId": "media/sujets/S-16/S16-06-traversee-georgie-sud-mai-1916-frank.jpg",
+        "r2Url": "media/sujets/S-16/S16-06-traversee-georgie-sud-mai-1916-frank.jpg",
+        "code": "06 · Frank Worsley visant",
+        "fileName": "S16-06-traversee-georgie-sud-mai-1916-frank.jpg",
+        "labelFr": "Traversée vers la Géorgie du Sud (mai 1916) : Frank Worsley visant une éclaircie au sextant depuis le canot James Caird",
+        "labelEn": "Traversée vers la Géorgie du Sud (mai 1916) : Frank Worsley visant une éclaircie au sextant depuis le canot James Caird"
       },
       {
-        "driveId": "media/sujets/S-16/F07.jpg",
-        "r2Url": "media/sujets/S-16/F07.jpg",
-        "code": "S-16 F07",
-        "labelFr": "Le naufrage de l'Endurance - Plan 07 (Transport Routes)",
-        "labelEn": "Le naufrage de l'Endurance - Plan 07 (Transport Routes)"
+        "driveId": "media/sujets/S-16/S16-07-survie-banquise-ocean-camp-ragout-chaud.jpg",
+        "r2Url": "media/sujets/S-16/S16-07-survie-banquise-ocean-camp-ragout-chaud.jpg",
+        "code": "07 · Ragoût chaud",
+        "fileName": "S16-07-survie-banquise-ocean-camp-ragout-chaud.jpg",
+        "labelFr": "Survie sur la banquise à Ocean Camp : ragoût chaud de pemmican (Hoosh) et viande de phoque sur le poêle à graisse",
+        "labelEn": "Survie sur la banquise à Ocean Camp : ragoût chaud de pemmican (Hoosh) et viande de phoque sur le poêle à graisse"
       },
       {
-        "driveId": "media/sujets/S-16/F08.jpg",
-        "r2Url": "media/sujets/S-16/F08.jpg",
-        "code": "S-16 F08",
-        "labelFr": "Le naufrage de l'Endurance - Plan 08 (Vie Alimentation)",
-        "labelEn": "Le naufrage de l'Endurance - Plan 08 (Vie Alimentation)"
+        "driveId": "media/sujets/S-16/S16-08-naufrage-endurance-survie-banquise.jpg",
+        "r2Url": "media/sujets/S-16/S16-08-naufrage-endurance-survie-banquise.jpg",
+        "code": "08 · Naufrage de l'Endur.",
+        "fileName": "S16-08-naufrage-endurance-survie-banquise.jpg",
+        "labelFr": "Le naufrage de l'Endurance · Survie Banquise",
+        "labelEn": "Le naufrage de l'Endurance · Survie Banquise"
       },
       {
-        "driveId": "media/sujets/S-16/F09.jpg",
-        "r2Url": "media/sujets/S-16/F09.jpg",
-        "code": "S-16 F09",
-        "labelFr": "Le naufrage de l'Endurance - Plan 09 (Survie Banquise)",
-        "labelEn": "Le naufrage de l'Endurance - Plan 09 (Survie Banquise)"
+        "driveId": "media/sujets/S-16/S16-09-naufrage-endurance-survie-banquise.jpg",
+        "r2Url": "media/sujets/S-16/S16-09-naufrage-endurance-survie-banquise.jpg",
+        "code": "09 · Naufrage de l'Endur.",
+        "fileName": "S16-09-naufrage-endurance-survie-banquise.jpg",
+        "labelFr": "Le naufrage de l'Endurance · Survie Banquise",
+        "labelEn": "Le naufrage de l'Endurance · Survie Banquise"
       },
       {
-        "driveId": "media/sujets/S-16/F10.jpg",
-        "r2Url": "media/sujets/S-16/F10.jpg",
-        "code": "S-16 F10",
-        "labelFr": "Le naufrage de l'Endurance - Plan 10 (Survie Banquise)",
-        "labelEn": "Le naufrage de l'Endurance - Plan 10 (Survie Banquise)"
+        "driveId": "media/sujets/S-16/S16-10-mai-1916-shackleton-worsley-crean-franch.jpg",
+        "r2Url": "media/sujets/S-16/S16-10-mai-1916-shackleton-worsley-crean-franch.jpg",
+        "code": "10 · Mai 1916",
+        "fileName": "S16-10-mai-1916-shackleton-worsley-crean-franch.jpg",
+        "labelFr": "Mai 1916 : Shackleton, Worsley et Crean franchissant encordés les glaciers inexplorés de Géorgie du Sud vers Stromness",
+        "labelEn": "Mai 1916 : Shackleton, Worsley et Crean franchissant encordés les glaciers inexplorés de Géorgie du Sud vers Stromness"
       }
     ],
     "code": "S-16",
@@ -1322,74 +1469,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-06/F01.jpg",
-        "r2Url": "media/sujets/S-06/F01.jpg",
-        "code": "S-06 F01",
-        "labelFr": "Le phare de Tévennec - Plan 01 (Outillage Savoir)",
-        "labelEn": "Le phare de Tévennec - Plan 01 (Outillage Savoir)"
+        "driveId": "media/sujets/S-06/S06-01-tempete-equinoxe-raz-sein-lames-atlantiq.jpg",
+        "r2Url": "media/sujets/S-06/S06-01-tempete-equinoxe-raz-sein-lames-atlantiq.jpg",
+        "code": "01 · Lames atlantiques e.",
+        "fileName": "S06-01-tempete-equinoxe-raz-sein-lames-atlantiq.jpg",
+        "labelFr": "Tempête d'équinoxe sur le raz de Sein : lames atlantiques explosant en gerbes d'écume contre le pignon de Tévennec",
+        "labelEn": "Tempête d'équinoxe sur le raz de Sein : lames atlantiques explosant en gerbes d'écume contre le pignon de Tévennec"
       },
       {
-        "driveId": "media/sujets/S-06/F02.jpg",
-        "r2Url": "media/sujets/S-06/F02.jpg",
-        "code": "S-06 F02",
-        "labelFr": "Le phare de Tévennec - Plan 02 (Chantier Metiers)",
-        "labelEn": "Le phare de Tévennec - Plan 02 (Chantier Metiers)"
+        "driveId": "media/sujets/S-06/S06-02-veille-solitaire-petit-matin-depuis-gale.jpg",
+        "r2Url": "media/sujets/S-06/S06-02-veille-solitaire-petit-matin-depuis-gale.jpg",
+        "code": "02 · Veille solitaire",
+        "fileName": "S06-02-veille-solitaire-petit-matin-depuis-gale.jpg",
+        "labelFr": "Veille solitaire au petit matin depuis la galerie de Tévennec face aux courants croisant vers l'île de Sein (v. 1890)",
+        "labelEn": "Veille solitaire au petit matin depuis la galerie de Tévennec face aux courants croisant vers l'île de Sein (v. 1890)"
       },
       {
-        "driveId": "media/sujets/S-06/F03.jpg",
-        "r2Url": "media/sujets/S-06/F03.jpg",
-        "code": "S-06 F03",
-        "labelFr": "Le phare de Tévennec - Plan 03 (Scene Histoire)",
-        "labelEn": "Le phare de Tévennec - Plan 03 (Scene Histoire)"
+        "driveId": "media/sujets/S-06/S06-03-entree-caverne-marine-traversant-rocher.jpg",
+        "r2Url": "media/sujets/S-06/S06-03-entree-caverne-marine-traversant-rocher.jpg",
+        "code": "03 · Entrée",
+        "fileName": "S06-03-entree-caverne-marine-traversant-rocher.jpg",
+        "labelFr": "L'entrée de la caverne sous-marine traversant le rocher de Tévennec où la houle comprime l'air en grondements sourds",
+        "labelEn": "L'entrée de la caverne sous-marine traversant le rocher de Tévennec où la houle comprime l'air en grondements sourds"
       },
       {
-        "driveId": "media/sujets/S-06/F04.jpg",
-        "r2Url": "media/sujets/S-06/F04.jpg",
-        "code": "S-06 F04",
-        "labelFr": "Le phare de Tévennec - Plan 04 (Mecanisme Action)",
-        "labelEn": "Le phare de Tévennec - Plan 04 (Mecanisme Action)"
+        "driveId": "media/sujets/S-06/S06-04-gardien-tevennec-polissant-prismes-crist.jpg",
+        "r2Url": "media/sujets/S-06/S06-04-gardien-tevennec-polissant-prismes-crist.jpg",
+        "code": "04 · Gardien de Tévennec",
+        "fileName": "S06-04-gardien-tevennec-polissant-prismes-crist.jpg",
+        "labelFr": "Gardien de Tévennec polissant les prismes de cristal de l'optique de Fresnel et remontant le mouvement à poids (v. 1885)",
+        "labelEn": "Gardien de Tévennec polissant les prismes de cristal de l'optique de Fresnel et remontant le mouvement à poids (v. 1885)"
       },
       {
-        "driveId": "media/sujets/S-06/F05.jpg",
-        "r2Url": "media/sujets/S-06/F05.jpg",
-        "code": "S-06 F05",
-        "labelFr": "Le phare de Tévennec - Plan 05 (Transport Routes)",
-        "labelEn": "Le phare de Tévennec - Plan 05 (Transport Routes)"
+        "driveId": "media/sujets/S-06/S06-05-chaloupe-phares-balises-ravitaillant-tev.jpg",
+        "r2Url": "media/sujets/S-06/S06-05-chaloupe-phares-balises-ravitaillant-tev.jpg",
+        "code": "05 · Chaloupe des Phares",
+        "fileName": "S06-05-chaloupe-phares-balises-ravitaillant-tev.jpg",
+        "labelFr": "Chaloupe des Phares et Balises ravitaillant Tévennec au palan entre deux lames dans le raz de Sein (v. 1885)",
+        "labelEn": "Chaloupe des Phares et Balises ravitaillant Tévennec au palan entre deux lames dans le raz de Sein (v. 1885)"
       },
       {
-        "driveId": "media/sujets/S-06/F06.jpg",
-        "r2Url": "media/sujets/S-06/F06.jpg",
-        "code": "S-06 F06",
-        "labelFr": "Le phare de Tévennec - Plan 06 (Vie Alimentation)",
-        "labelEn": "Le phare de Tévennec - Plan 06 (Vie Alimentation)"
+        "driveId": "media/sujets/S-06/S06-06-macons-bretons-profitant-etale-ecueil-te.jpg",
+        "r2Url": "media/sujets/S-06/S06-06-macons-bretons-profitant-etale-ecueil-te.jpg",
+        "code": "06 · Maçons bretons prof.",
+        "fileName": "S06-06-macons-bretons-profitant-etale-ecueil-te.jpg",
+        "labelFr": "Maçons bretons profitant de l'étale sur l'écueil de Tévennec pour sceller au fer les premières assises de granit (1872)",
+        "labelEn": "Maçons bretons profitant de l'étale sur l'écueil de Tévennec pour sceller au fer les premières assises de granit (1872)"
       },
       {
-        "driveId": "media/sujets/S-06/F07.jpg",
-        "r2Url": "media/sujets/S-06/F07.jpg",
-        "code": "S-06 F07",
-        "labelFr": "Le phare de Tévennec - Plan 07 (Generations Famille)",
-        "labelEn": "Le phare de Tévennec - Plan 07 (Generations Famille)"
+        "driveId": "media/sujets/S-06/S06-07-cuisine-exigue-tevennec-pendant-tempete.jpg",
+        "r2Url": "media/sujets/S-06/S06-07-cuisine-exigue-tevennec-pendant-tempete.jpg",
+        "code": "07 · Poêle en fonte,",
+        "fileName": "S06-07-cuisine-exigue-tevennec-pendant-tempete.jpg",
+        "labelFr": "Cuisine exiguë de Tévennec pendant une tempête d'hiver : poêle en fonte, soupe au lard salé, biscuit de mer et eau de pluie",
+        "labelEn": "Cuisine exiguë de Tévennec pendant une tempête d'hiver : poêle en fonte, soupe au lard salé, biscuit de mer et eau de pluie"
       },
       {
-        "driveId": "media/sujets/S-06/F08.jpg",
-        "r2Url": "media/sujets/S-06/F08.jpg",
-        "code": "S-06 F08",
-        "labelFr": "Le phare de Tévennec - Plan 08 (Strates Tournant)",
-        "labelEn": "Le phare de Tévennec - Plan 08 (Strates Tournant)"
+        "driveId": "media/sujets/S-06/S06-08-vie-famille-ecueil-v-1895-gardien.jpg",
+        "r2Url": "media/sujets/S-06/S06-08-vie-famille-ecueil-v-1895-gardien.jpg",
+        "code": "08 · Le gardien Quéméneu.",
+        "fileName": "S06-08-vie-famille-ecueil-v-1895-gardien.jpg",
+        "labelFr": "La vie de famille sur l'écueil (v. 1895) : le gardien Quéméneur, son épouse en coiffe bretonne et leurs enfants par mer calme",
+        "labelEn": "La vie de famille sur l'écueil (v. 1895) : le gardien Quéméneur, son épouse en coiffe bretonne et leurs enfants par mer calme"
       },
       {
-        "driveId": "media/sujets/S-06/F09.jpg",
-        "r2Url": "media/sujets/S-06/F09.jpg",
-        "code": "S-06 F09",
-        "labelFr": "Le phare de Tévennec - Plan 09 (Strates Tournant)",
-        "labelEn": "Le phare de Tévennec - Plan 09 (Strates Tournant)"
+        "driveId": "media/sujets/S-06/S06-09-inspection-annuelle-ingenieur-ponts-chau.jpg",
+        "r2Url": "media/sujets/S-06/S06-09-inspection-annuelle-ingenieur-ponts-chau.jpg",
+        "code": "09 · Inspection annuelle",
+        "fileName": "S06-09-inspection-annuelle-ingenieur-ponts-chau.jpg",
+        "labelFr": "Inspection annuelle de l'ingénieur des Ponts et Chaussées vérifiant le registre de veille avec le gardien de Tévennec",
+        "labelEn": "Inspection annuelle de l'ingénieur des Ponts et Chaussées vérifiant le registre de veille avec le gardien de Tévennec"
       },
       {
-        "driveId": "media/sujets/S-06/F10.jpg",
-        "r2Url": "media/sujets/S-06/F10.jpg",
-        "code": "S-06 F10",
-        "labelFr": "Le phare de Tévennec - Plan 10 (Strates Tournant)",
-        "labelEn": "Le phare de Tévennec - Plan 10 (Strates Tournant)"
+        "driveId": "media/sujets/S-06/S06-10-fevrier-1910-tevennec-techniciens-phares.jpg",
+        "r2Url": "media/sujets/S-06/S06-10-fevrier-1910-tevennec-techniciens-phares.jpg",
+        "code": "10 · Février 1910",
+        "fileName": "S06-10-fevrier-1910-tevennec-techniciens-phares.jpg",
+        "labelFr": "Février 1910 à Tévennec : techniciens des Phares installant les cuves de gaz comprimé du premier feu permanent sans gardien",
+        "labelEn": "Février 1910 à Tévennec : techniciens des Phares installant les cuves de gaz comprimé du premier feu permanent sans gardien"
       }
     ],
     "code": "S-06",
@@ -1412,74 +1569,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-57/F01.jpg",
-        "r2Url": "media/sujets/S-57/F01.jpg",
-        "code": "S-57 F01",
-        "labelFr": "Ingénieurs arpenteurs romains réglant la pente millimétrique de l'aqueduc de Nîmes avec le grand niveau à eau (chorobate)",
-        "labelEn": "Ingénieurs arpenteurs romains réglant la pente millimétrique de l'aqueduc de Nîmes avec le grand niveau à eau (chorobate)"
+        "driveId": "media/sujets/S-57/S57-01-chantier-pont-gard-v-50-levage.jpg",
+        "r2Url": "media/sujets/S-57/S57-01-chantier-pont-gard-v-50-levage.jpg",
+        "code": "01 · Chantier du Pont",
+        "fileName": "S57-01-chantier-pont-gard-v-50-levage.jpg",
+        "labelFr": "Chantier du Pont du Gard (v. 50) : levage d'un voussoir de six tonnes à la grue à cage d'écureuil sur les cintres de chêne",
+        "labelEn": "Chantier du Pont du Gard (v. 50) : levage d'un voussoir de six tonnes à la grue à cage d'écureuil sur les cintres de chêne"
       },
       {
-        "driveId": "media/sujets/S-57/F03.jpg",
-        "r2Url": "media/sujets/S-57/F03.jpg",
-        "code": "S-57 F02",
-        "labelFr": "Aqueducs romains - Plan 02 (Chantier Metiers)",
-        "labelEn": "Aqueducs romains - Plan 02 (Chantier Metiers)"
+        "driveId": "media/sujets/S-57/S57-02-acheminement-blocs-six-tonnes-depuis-car.jpg",
+        "r2Url": "media/sujets/S-57/S57-02-acheminement-blocs-six-tonnes-depuis-car.jpg",
+        "code": "02 · Acheminement des bl.",
+        "fileName": "S57-02-acheminement-blocs-six-tonnes-depuis-car.jpg",
+        "labelFr": "Acheminement des blocs de six tonnes depuis la carrière jusqu'aux piles du pont par chaland plat sur le Gardon et bœufs",
+        "labelEn": "Acheminement des blocs de six tonnes depuis la carrière jusqu'aux piles du pont par chaland plat sur le Gardon et bœufs"
       },
       {
-        "driveId": "media/sujets/S-57/F05.jpg",
-        "r2Url": "media/sujets/S-57/F05.jpg",
-        "code": "S-57 F03",
-        "labelFr": "Dans le canal supérieur (specus) de l'aqueduc : maçons lissant le mortier hydraulique rose de tuileau et de graisse de porc",
-        "labelEn": "Dans le canal supérieur (specus) de l'aqueduc : maçons lissant le mortier hydraulique rose de tuileau et de graisse de porc"
-      },
-      {
-        "driveId": "media/sujets/S-57/F06.jpg",
-        "r2Url": "media/sujets/S-57/F06.jpg",
-        "code": "S-57 F03",
-        "labelFr": "Aqueducs romains - Plan 03 (Chantier Metiers)",
-        "labelEn": "Aqueducs romains - Plan 03 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-57/F08.jpg",
-        "r2Url": "media/sujets/S-57/F08.jpg",
-        "code": "S-57 F04",
-        "labelFr": "Aqueducs romains - Plan 04 (Chantier Metiers)",
-        "labelEn": "Aqueducs romains - Plan 04 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-57/F09.jpg",
-        "r2Url": "media/sujets/S-57/F09.jpg",
-        "code": "S-57 F05",
-        "labelFr": "Aqueducs romains - Plan 05 (Chantier Metiers)",
-        "labelEn": "Aqueducs romains - Plan 05 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-57/F11.jpg",
-        "r2Url": "media/sujets/S-57/F11.jpg",
-        "code": "S-57 F06",
-        "labelFr": "Deux siècles d'usage : ouvriers aquarii descendant par un regard pour décroûter au ciseau le dépôt de tuf calcaire dans la galerie",
-        "labelEn": "Deux siècles d'usage : ouvriers aquarii descendant par un regard pour décroûter au ciseau le dépôt de tuf calcaire dans la galerie"
-      },
-      {
-        "driveId": "media/sujets/S-57/F13.jpg",
-        "r2Url": "media/sujets/S-57/F13.jpg",
-        "code": "S-57 F07",
+        "driveId": "media/sujets/S-57/S57-03-pause-midi-tailleurs-pierre-pont-gard.jpg",
+        "r2Url": "media/sujets/S-57/S57-03-pause-midi-tailleurs-pierre-pont-gard.jpg",
+        "code": "03 · Pain d'épeautre, fr.",
+        "fileName": "S57-03-pause-midi-tailleurs-pierre-pont-gard.jpg",
         "labelFr": "Pause de midi des tailleurs de pierre du Pont du Gard : pain d'épeautre, fromage de brebis, ail, olives et cruche de posca",
         "labelEn": "Pause de midi des tailleurs de pierre du Pont du Gard : pain d'épeautre, fromage de brebis, ail, olives et cruche de posca"
       },
       {
-        "driveId": "media/sujets/S-57/F15.jpg",
-        "r2Url": "media/sujets/S-57/F15.jpg",
-        "code": "S-57 F08",
+        "driveId": "media/sujets/S-57/S57-04-vue-majestueuse-pont-gard-neuf-ier.jpg",
+        "r2Url": "media/sujets/S-57/S57-04-vue-majestueuse-pont-gard-neuf-ier.jpg",
+        "code": "04 · Pierres d'or",
+        "fileName": "S57-04-vue-majestueuse-pont-gard-neuf-ier.jpg",
+        "labelFr": "Vue majestueuse du Pont du Gard neuf au Ier siècle : pierres d'or aux bossages de chantier se reflétant dans le Gardon sauvage",
+        "labelEn": "Vue majestueuse du Pont du Gard neuf au Ier siècle : pierres d'or aux bossages de chantier se reflétant dans le Gardon sauvage"
+      },
+      {
+        "driveId": "media/sujets/S-57/S57-05-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
+        "r2Url": "media/sujets/S-57/S57-05-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
+        "code": "05 · Ingénieurs arpenteu.",
+        "fileName": "S57-05-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
+        "labelFr": "Ingénieurs arpenteurs romains réglant la pente millimétrique de l'aqueduc de Nîmes avec le grand niveau à eau (chorobate)",
+        "labelEn": "Ingénieurs arpenteurs romains réglant la pente millimétrique de l'aqueduc de Nîmes avec le grand niveau à eau (chorobate)"
+      },
+      {
+        "driveId": "media/sujets/S-57/S57-06-deux-siecles-usage-ouvriers-aquarii-desc.jpg",
+        "r2Url": "media/sujets/S-57/S57-06-deux-siecles-usage-ouvriers-aquarii-desc.jpg",
+        "code": "06 · Deux siècles d'usage",
+        "fileName": "S57-06-deux-siecles-usage-ouvriers-aquarii-desc.jpg",
+        "labelFr": "Deux siècles d'usage : ouvriers aquarii descendant par un regard pour décroûter au ciseau le dépôt de tuf calcaire dans la galerie",
+        "labelEn": "Deux siècles d'usage : ouvriers aquarii descendant par un regard pour décroûter au ciseau le dépôt de tuf calcaire dans la galerie"
+      },
+      {
+        "driveId": "media/sujets/S-57/S57-07-arrivee-triomphale-nimes-castellum-divis.jpg",
+        "r2Url": "media/sujets/S-57/S57-07-arrivee-triomphale-nimes-castellum-divis.jpg",
+        "code": "07 · Bassin rond",
+        "fileName": "S57-07-arrivee-triomphale-nimes-castellum-divis.jpg",
         "labelFr": "L'arrivée triomphale à Nîmes (Castellum Divisorium) : bassin rond en pierre distribuant l'eau vive par dix bouches de plomb",
         "labelEn": "L'arrivée triomphale à Nîmes (Castellum Divisorium) : bassin rond en pierre distribuant l'eau vive par dix bouches de plomb"
       },
       {
-        "driveId": "media/sujets/S-57/F17.jpg",
-        "r2Url": "media/sujets/S-57/F17.jpg",
-        "code": "S-57 F09",
+        "driveId": "media/sujets/S-57/S57-08-canal-superieur-specus-aqueduc-macons-li.jpg",
+        "r2Url": "media/sujets/S-57/S57-08-canal-superieur-specus-aqueduc-macons-li.jpg",
+        "code": "08 · Maçons lissant",
+        "fileName": "S57-08-canal-superieur-specus-aqueduc-macons-li.jpg",
+        "labelFr": "Dans le canal supérieur (specus) de l'aqueduc : maçons lissant le mortier hydraulique rose de tuileau et de graisse de porc",
+        "labelEn": "Dans le canal supérieur (specus) de l'aqueduc : maçons lissant le mortier hydraulique rose de tuileau et de graisse de porc"
+      },
+      {
+        "driveId": "media/sujets/S-57/S57-09-quartier-nemausus-famille-gallo-romaine.jpg",
+        "r2Url": "media/sujets/S-57/S57-09-quartier-nemausus-famille-gallo-romaine.jpg",
+        "code": "09 · Famille gallo-romai.",
+        "fileName": "S57-09-quartier-nemausus-famille-gallo-romaine.jpg",
         "labelFr": "Dans un quartier de Nemausus : famille gallo-romaine toutes générations remplissant ses cruches à une fontaine alimentée par l'aqueduc",
         "labelEn": "Dans un quartier de Nemausus : famille gallo-romaine toutes générations remplissant ses cruches à une fontaine alimentée par l'aqueduc"
+      },
+      {
+        "driveId": "media/sujets/S-57/S57-10-carriere-romaine-estel-gardon-debitage-g.jpg",
+        "r2Url": "media/sujets/S-57/S57-10-carriere-romaine-estel-gardon-debitage-g.jpg",
+        "code": "10 · Débitage des grands",
+        "fileName": "S57-10-carriere-romaine-estel-gardon-debitage-g.jpg",
+        "labelFr": "Carrière romaine de l'Estel près du Gardon : débitage des grands blocs de calcaire coquillier jaune aux coins de fer et maillets",
+        "labelEn": "Carrière romaine de l'Estel près du Gardon : débitage des grands blocs de calcaire coquillier jaune aux coins de fer et maillets"
       }
     ],
     "code": "S-57",
@@ -1502,74 +1669,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-59/F01.jpg",
-        "r2Url": "media/sujets/S-59/F01.jpg",
-        "code": "S-59 F01",
-        "labelFr": "Cathédrales médiévales - Plan 01 (Outillage Savoir)",
-        "labelEn": "Cathédrales médiévales - Plan 01 (Outillage Savoir)"
+        "driveId": "media/sujets/S-59/S59-01-sommet-murs-chartres-v-1210-deux.jpg",
+        "r2Url": "media/sujets/S-59/S59-01-sommet-murs-chartres-v-1210-deux.jpg",
+        "code": "01 · Deux ouvriers march.",
+        "fileName": "S59-01-sommet-murs-chartres-v-1210-deux.jpg",
+        "labelFr": "Au sommet des murs de Chartres (v. 1210) : deux ouvriers marchant dans la grande roue d'écureuil en chêne pour hisser les claveaux",
+        "labelEn": "Au sommet des murs de Chartres (v. 1210) : deux ouvriers marchant dans la grande roue d'écureuil en chêne pour hisser les claveaux"
       },
       {
-        "driveId": "media/sujets/S-59/F02.jpg",
-        "r2Url": "media/sujets/S-59/F02.jpg",
-        "code": "S-59 F02",
-        "labelFr": "Cathédrales médiévales - Plan 02 (Chantier Metiers)",
-        "labelEn": "Cathédrales médiévales - Plan 02 (Chantier Metiers)"
+        "driveId": "media/sujets/S-59/S59-02-convoi-lourds-chariots-bufs-tirant-blocs.jpg",
+        "r2Url": "media/sujets/S-59/S59-02-convoi-lourds-chariots-bufs-tirant-blocs.jpg",
+        "code": "02 · Convoi de lourds",
+        "fileName": "S59-02-convoi-lourds-chariots-bufs-tirant-blocs.jpg",
+        "labelFr": "Convoi de lourds chariots à bœufs tirant les blocs des carrières de Berchères-les-Pierres à travers les blés de Beauce vers Chartres",
+        "labelEn": "Convoi de lourds chariots à bœufs tirant les blocs des carrières de Berchères-les-Pierres à travers les blés de Beauce vers Chartres"
       },
       {
-        "driveId": "media/sujets/S-59/F03.jpg",
-        "r2Url": "media/sujets/S-59/F03.jpg",
-        "code": "S-59 F03",
-        "labelFr": "Cathédrales médiévales - Plan 03 (Chantier Metiers)",
-        "labelEn": "Cathédrales médiévales - Plan 03 (Chantier Metiers)"
+        "driveId": "media/sujets/S-59/S59-03-pose-doubles-arcs-boutants-rayons-ajoure.jpg",
+        "r2Url": "media/sujets/S-59/S59-03-pose-doubles-arcs-boutants-rayons-ajoure.jpg",
+        "code": "03 · Pose des doubles",
+        "fileName": "S59-03-pose-doubles-arcs-boutants-rayons-ajoure.jpg",
+        "labelFr": "Pose des doubles arcs-boutants à rayons ajourés enjambant le toit des bas-côtés pour contrebuter la haute nef de Chartres",
+        "labelEn": "Pose des doubles arcs-boutants à rayons ajourés enjambant le toit des bas-côtés pour contrebuter la haute nef de Chartres"
       },
       {
-        "driveId": "media/sujets/S-59/F04.jpg",
-        "r2Url": "media/sujets/S-59/F04.jpg",
-        "code": "S-59 F04",
-        "labelFr": "Cathédrales médiévales - Plan 04 (Chantier Metiers)",
-        "labelEn": "Cathédrales médiévales - Plan 04 (Chantier Metiers)"
+        "driveId": "media/sujets/S-59/S59-04-cintres-bois-37-metres-haut-macons.jpg",
+        "r2Url": "media/sujets/S-59/S59-04-cintres-bois-37-metres-haut-macons.jpg",
+        "code": "04 · Maçons posant",
+        "fileName": "S59-04-cintres-bois-37-metres-haut-macons.jpg",
+        "labelFr": "Sous les cintres de bois à 37 mètres de haut : maçons posant la clef de voûte sculptée d'une croisée d'ogives à Chartres",
+        "labelEn": "Sous les cintres de bois à 37 mètres de haut : maçons posant la clef de voûte sculptée d'une croisée d'ogives à Chartres"
       },
       {
-        "driveId": "media/sujets/S-59/F05.jpg",
-        "r2Url": "media/sujets/S-59/F05.jpg",
-        "code": "S-59 F05",
-        "labelFr": "Cathédrales médiévales - Plan 05 (Chantier Metiers)",
-        "labelEn": "Cathédrales médiévales - Plan 05 (Chantier Metiers)"
+        "driveId": "media/sujets/S-59/S59-05-loge-tailleurs-pierre-pied-chartres-mait.jpg",
+        "r2Url": "media/sujets/S-59/S59-05-loge-tailleurs-pierre-pied-chartres-mait.jpg",
+        "code": "05 · Maître d'œuvre",
+        "fileName": "S59-05-loge-tailleurs-pierre-pied-chartres-mait.jpg",
+        "labelFr": "Dans la loge des tailleurs de pierre au pied de Chartres : maître d'œuvre au grand compas de fer, corde à treize nœuds et gabarits",
+        "labelEn": "Dans la loge des tailleurs de pierre au pied de Chartres : maître d'œuvre au grand compas de fer, corde à treize nœuds et gabarits"
       },
       {
-        "driveId": "media/sujets/S-59/F06.jpg",
-        "r2Url": "media/sujets/S-59/F06.jpg",
-        "code": "S-59 F06",
-        "labelFr": "Cathédrales médiévales - Plan 06 (Chantier Metiers)",
-        "labelEn": "Cathédrales médiévales - Plan 06 (Chantier Metiers)"
+        "driveId": "media/sujets/S-59/S59-06-atelier-maitres-verriers-chartres-v-1215.jpg",
+        "r2Url": "media/sujets/S-59/S59-06-atelier-maitres-verriers-chartres-v-1215.jpg",
+        "code": "06 · Coupe au fer",
+        "fileName": "S59-06-atelier-maitres-verriers-chartres-v-1215.jpg",
+        "labelFr": "Atelier des maîtres verriers de Chartres (v. 1215) : coupe au fer chaud et sertissage au plomb du vitrail bleu de cobalt",
+        "labelEn": "Atelier des maîtres verriers de Chartres (v. 1215) : coupe au fer chaud et sertissage au plomb du vitrail bleu de cobalt"
       },
       {
-        "driveId": "media/sujets/S-59/F07.jpg",
-        "r2Url": "media/sujets/S-59/F07.jpg",
-        "code": "S-59 F07",
-        "labelFr": "Cathédrales médiévales - Plan 07 (Mecanisme Action)",
-        "labelEn": "Cathédrales médiévales - Plan 07 (Mecanisme Action)"
+        "driveId": "media/sujets/S-59/S59-07-foret-charpente-dessus-voutes-charpentie.jpg",
+        "r2Url": "media/sujets/S-59/S59-07-foret-charpente-dessus-voutes-charpentie.jpg",
+        "code": "07 · Charpentiers assemb.",
+        "fileName": "S59-07-foret-charpente-dessus-voutes-charpentie.jpg",
+        "labelFr": "La Forêt de charpente au-dessus des voûtes : charpentiers assemblant à chevilles de bois les fermes en chêne vert",
+        "labelEn": "La Forêt de charpente au-dessus des voûtes : charpentiers assemblant à chevilles de bois les fermes en chêne vert"
       },
       {
-        "driveId": "media/sujets/S-59/F08.jpg",
-        "r2Url": "media/sujets/S-59/F08.jpg",
-        "code": "S-59 F08",
-        "labelFr": "Cathédrales médiévales - Plan 08 (Vie Alimentation)",
-        "labelEn": "Cathédrales médiévales - Plan 08 (Vie Alimentation)"
+        "driveId": "media/sujets/S-59/S59-08-repas-compagnons-parvis-chartres-pain-bi.jpg",
+        "r2Url": "media/sujets/S-59/S59-08-repas-compagnons-parvis-chartres-pain-bi.jpg",
+        "code": "08 · Pain bis",
+        "fileName": "S59-08-repas-compagnons-parvis-chartres-pain-bi.jpg",
+        "labelFr": "Repas des compagnons sur le parvis de Chartres : pain bis de seigle et froment, potage de fèves et pois au lard, fromage et cidre",
+        "labelEn": "Repas des compagnons sur le parvis de Chartres : pain bis de seigle et froment, potage de fèves et pois au lard, fromage et cidre"
       },
       {
-        "driveId": "media/sujets/S-59/F09.jpg",
-        "r2Url": "media/sujets/S-59/F09.jpg",
-        "code": "S-59 F09",
-        "labelFr": "Cathédrales médiévales - Plan 09 (Generations Famille)",
-        "labelEn": "Cathédrales médiévales - Plan 09 (Generations Famille)"
+        "driveId": "media/sujets/S-59/S59-09-financement-metiers-chartres-maitres-bou.jpg",
+        "r2Url": "media/sujets/S-59/S59-09-financement-metiers-chartres-maitres-bou.jpg",
+        "code": "09 · Maîtres boulangers",
+        "fileName": "S59-09-financement-metiers-chartres-maitres-bou.jpg",
+        "labelFr": "Financement par les métiers à Chartres : maîtres boulangers et drapiers présentant aux chanoines le carton de leur vitrail corporatif",
+        "labelEn": "Financement par les métiers à Chartres : maîtres boulangers et drapiers présentant aux chanoines le carton de leur vitrail corporatif"
       },
       {
-        "driveId": "media/sujets/S-59/F10.jpg",
-        "r2Url": "media/sujets/S-59/F10.jpg",
-        "code": "S-59 F10",
-        "labelFr": "Cathédrales médiévales - Plan 10 (Strates Tournant)",
-        "labelEn": "Cathédrales médiévales - Plan 10 (Strates Tournant)"
+        "driveId": "media/sujets/S-59/S59-10-grande-nef-chartres-baignee-lumiere-bleu.jpg",
+        "r2Url": "media/sujets/S-59/S59-10-grande-nef-chartres-baignee-lumiere-bleu.jpg",
+        "code": "10 · Familles et pèlerins",
+        "fileName": "S59-10-grande-nef-chartres-baignee-lumiere-bleu.jpg",
+        "labelFr": "Dans la grande nef de Chartres baignée de lumière bleue et rubis : familles et pèlerins autour du grand labyrinthe dallé (v. 1225)",
+        "labelEn": "Dans la grande nef de Chartres baignée de lumière bleue et rubis : familles et pèlerins autour du grand labyrinthe dallé (v. 1225)"
       }
     ],
     "code": "S-59",
@@ -1592,74 +1769,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-62/F01.jpg",
-        "r2Url": "media/sujets/S-62/F01.jpg",
-        "code": "S-62 F01",
-        "labelFr": "Polders néerlandais - Plan 01 (Lieu Territoire)",
-        "labelEn": "Polders néerlandais - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-62/S62-01-batterie-etagee-quatre-moulins-drainage.jpg",
+        "r2Url": "media/sujets/S-62/S62-01-batterie-etagee-quatre-moulins-drainage.jpg",
+        "code": "01 · Batterie étagée",
+        "fileName": "S62-01-batterie-etagee-quatre-moulins-drainage.jpg",
+        "labelFr": "Batterie étagée de quatre moulins de drainage en chaume (molengang) relevant par paliers l'eau d'un lac hollandais (v. 1635)",
+        "labelEn": "Batterie étagée de quatre moulins de drainage en chaume (molengang) relevant par paliers l'eau d'un lac hollandais (v. 1635)"
       },
       {
-        "driveId": "media/sujets/S-62/F02.jpg",
-        "r2Url": "media/sujets/S-62/F02.jpg",
-        "code": "S-62 F02",
-        "labelFr": "Polders néerlandais - Plan 02 (Lieu Territoire)",
-        "labelEn": "Polders néerlandais - Plan 02 (Lieu Territoire)"
+        "driveId": "media/sujets/S-62/S62-02-plancher-moulin-polder-v-1640-grande.jpg",
+        "r2Url": "media/sujets/S-62/S62-02-plancher-moulin-polder-v-1640-grande.jpg",
+        "code": "02 · La grande vis",
+        "fileName": "S62-02-plancher-moulin-polder-v-1640-grande.jpg",
+        "labelFr": "Sous le plancher d'un moulin de polder (v. 1640) : la grande vis d'Archimède en chêne (vijzel) remontant des torrents d'eau",
+        "labelEn": "Sous le plancher d'un moulin de polder (v. 1640) : la grande vis d'Archimède en chêne (vijzel) remontant des torrents d'eau"
       },
       {
-        "driveId": "media/sujets/S-62/F03.jpg",
-        "r2Url": "media/sujets/S-62/F03.jpg",
-        "code": "S-62 F03",
-        "labelFr": "Polders néerlandais - Plan 03 (Outillage Savoir)",
-        "labelEn": "Polders néerlandais - Plan 03 (Outillage Savoir)"
+        "driveId": "media/sujets/S-62/S62-03-meunier-hollandais-tournant-treuil-queue.jpg",
+        "r2Url": "media/sujets/S-62/S62-03-meunier-hollandais-tournant-treuil-queue.jpg",
+        "code": "03 · Meunier hollandais.",
+        "fileName": "S62-03-meunier-hollandais-tournant-treuil-queue.jpg",
+        "labelFr": "Meunier hollandais tournant le treuil à queue extérieur (kruiwiel) pour orienter la calotte du moulin face au vent tournant",
+        "labelEn": "Meunier hollandais tournant le treuil à queue extérieur (kruiwiel) pour orienter la calotte du moulin face au vent tournant"
       },
       {
-        "driveId": "media/sujets/S-62/F04.jpg",
-        "r2Url": "media/sujets/S-62/F04.jpg",
-        "code": "S-62 F04",
-        "labelFr": "Polders néerlandais - Plan 04 (Chantier Metiers)",
-        "labelEn": "Polders néerlandais - Plan 04 (Chantier Metiers)"
+        "driveId": "media/sujets/S-62/S62-04-navigation-canal-annulaire-sureleve-ring.jpg",
+        "r2Url": "media/sujets/S-62/S62-04-navigation-canal-annulaire-sureleve-ring.jpg",
+        "code": "04 · Barques plates char.",
+        "fileName": "S62-04-navigation-canal-annulaire-sureleve-ring.jpg",
+        "labelFr": "Navigation sur le canal annulaire surélevé (ringvaart) : barques plates chargées de meules de fromage dominant les prés en contrebas",
+        "labelEn": "Navigation sur le canal annulaire surélevé (ringvaart) : barques plates chargées de meules de fromage dominant les prés en contrebas"
       },
       {
-        "driveId": "media/sujets/S-62/F05.jpg",
-        "r2Url": "media/sujets/S-62/F05.jpg",
-        "code": "S-62 F05",
-        "labelFr": "Polders néerlandais - Plan 05 (Mecanisme Action)",
-        "labelEn": "Polders néerlandais - Plan 05 (Mecanisme Action)"
+        "driveId": "media/sujets/S-62/S62-05-code-visuel-moulins-waterschap-reglage-t.jpg",
+        "r2Url": "media/sujets/S-62/S62-05-code-visuel-moulins-waterschap-reglage-t.jpg",
+        "code": "05 · Réglage des toiles",
+        "fileName": "S62-05-code-visuel-moulins-waterschap-reglage-t.jpg",
+        "labelFr": "Code visuel des moulins du Waterschap : réglage des toiles de lin sur les ailes en bois pour signaler le pompage à toute la lignée",
+        "labelEn": "Code visuel des moulins du Waterschap : réglage des toiles de lin sur les ailes en bois pour signaler le pompage à toute la lignée"
       },
       {
-        "driveId": "media/sujets/S-62/F06.jpg",
-        "r2Url": "media/sujets/S-62/F06.jpg",
-        "code": "S-62 F06",
-        "labelFr": "Polders néerlandais - Plan 06 (Mecanisme Action)",
-        "labelEn": "Polders néerlandais - Plan 06 (Mecanisme Action)"
+        "driveId": "media/sujets/S-62/S62-06-perspective-paysage-invente-beemster-xvi.jpg",
+        "r2Url": "media/sujets/S-62/S62-06-perspective-paysage-invente-beemster-xvi.jpg",
+        "code": "06 · Allées rectilignes.",
+        "fileName": "S62-06-perspective-paysage-invente-beemster-xvi.jpg",
+        "labelFr": "Perspective du paysage inventé du Beemster au XVIIe siècle : allées rectilignes d'ormes, fossés drainants, vaches pie-noir et moulins",
+        "labelEn": "Perspective du paysage inventé du Beemster au XVIIe siècle : allées rectilignes d'ormes, fossés drainants, vaches pie-noir et moulins"
       },
       {
-        "driveId": "media/sujets/S-62/F07.jpg",
-        "r2Url": "media/sujets/S-62/F07.jpg",
-        "code": "S-62 F07",
-        "labelFr": "Polders néerlandais - Plan 07 (Mecanisme Action)",
-        "labelEn": "Polders néerlandais - Plan 07 (Mecanisme Action)"
+        "driveId": "media/sujets/S-62/S62-07-terrassiers-hollandais-dijkwerkers-renfo.jpg",
+        "r2Url": "media/sujets/S-62/S62-07-terrassiers-hollandais-dijkwerkers-renfo.jpg",
+        "code": "07 · Terrassiers holland.",
+        "fileName": "S62-07-terrassiers-hollandais-dijkwerkers-renfo.jpg",
+        "labelFr": "Terrassiers hollandais (dijkwerkers) renforçant la digue annulaire en argile compactée et matelas d'osier tressé (XVIIe s.)",
+        "labelEn": "Terrassiers hollandais (dijkwerkers) renforçant la digue annulaire en argile compactée et matelas d'osier tressé (XVIIe s.)"
       },
       {
-        "driveId": "media/sujets/S-62/F08.jpg",
-        "r2Url": "media/sujets/S-62/F08.jpg",
-        "code": "S-62 F08",
-        "labelFr": "Polders néerlandais - Plan 08 (Mecanisme Action)",
-        "labelEn": "Polders néerlandais - Plan 08 (Mecanisme Action)"
+        "driveId": "media/sujets/S-62/S62-08-digue-beemster-1612-ingenieur-leeghwater.jpg",
+        "r2Url": "media/sujets/S-62/S62-08-digue-beemster-1612-ingenieur-leeghwater.jpg",
+        "code": "08 · Sur la digue",
+        "fileName": "S62-08-digue-beemster-1612-ingenieur-leeghwater.jpg",
+        "labelFr": "Sur la digue du Beemster (1612) : l'ingénieur Leeghwater et les marchands investisseurs d'Amsterdam face aux ouvriers des fossés",
+        "labelEn": "Sur la digue du Beemster (1612) : l'ingénieur Leeghwater et les marchands investisseurs d'Amsterdam face aux ouvriers des fossés"
       },
       {
-        "driveId": "media/sujets/S-62/F09.jpg",
-        "r2Url": "media/sujets/S-62/F09.jpg",
-        "code": "S-62 F09",
-        "labelFr": "Polders néerlandais - Plan 09 (Transport Routes)",
-        "labelEn": "Polders néerlandais - Plan 09 (Transport Routes)"
+        "driveId": "media/sujets/S-62/S62-09-interieur-habite-moulin-polder-famille-m.jpg",
+        "r2Url": "media/sujets/S-62/S62-09-interieur-habite-moulin-polder-famille-m.jpg",
+        "code": "09 · La famille",
+        "fileName": "S62-09-interieur-habite-moulin-polder-famille-m.jpg",
+        "labelFr": "Intérieur habité d'un moulin de polder : la famille du meunier vivant sous les grands arbres de charpente qui tournent jour et nuit",
+        "labelEn": "Intérieur habité d'un moulin de polder : la famille du meunier vivant sous les grands arbres de charpente qui tournent jour et nuit"
       },
       {
-        "driveId": "media/sujets/S-62/F10.jpg",
-        "r2Url": "media/sujets/S-62/F10.jpg",
-        "code": "S-62 F10",
-        "labelFr": "Polders néerlandais - Plan 10 (Vie Alimentation)",
-        "labelEn": "Polders néerlandais - Plan 10 (Vie Alimentation)"
+        "driveId": "media/sujets/S-62/S62-10-table-paysanne-ferme-pyramide-stolpboerd.jpg",
+        "r2Url": "media/sujets/S-62/S62-10-table-paysanne-ferme-pyramide-stolpboerd.jpg",
+        "code": "10 · Meules de fromage",
+        "fileName": "S62-10-table-paysanne-ferme-pyramide-stolpboerd.jpg",
+        "labelFr": "Table paysanne dans une ferme-pyramide (stolpboerderij) du Beemster : meules de fromage jaune, beurre, hareng saur et pain de seigle",
+        "labelEn": "Table paysanne dans une ferme-pyramide (stolpboerderij) du Beemster : meules de fromage jaune, beurre, hareng saur et pain de seigle"
       }
     ],
     "code": "S-62",
@@ -1682,74 +1869,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-56/F01.jpg",
-        "r2Url": "media/sujets/S-56/F01.jpg",
-        "code": "S-56 F01",
+        "driveId": "media/sujets/S-56/S56-01-port-royal-crue-pied-gizeh-v.jpg",
+        "r2Url": "media/sujets/S-56/S56-01-port-royal-crue-pied-gizeh-v.jpg",
+        "code": "01 · L'inspecteur Merer.",
+        "fileName": "S56-01-port-royal-crue-pied-gizeh-v.jpg",
         "labelFr": "Le port royal en crue au pied de Gizeh (v. 2560 av. J.-C.) : l'inspecteur Merer notant sur papyrus le déchargement du calcaire blanc de Tourah",
         "labelEn": "Le port royal en crue au pied de Gizeh (v. 2560 av. J.-C.) : l'inspecteur Merer notant sur papyrus le déchargement du calcaire blanc de Tourah"
       },
       {
-        "driveId": "media/sujets/S-56/F02.jpg",
-        "r2Url": "media/sujets/S-56/F02.jpg",
-        "code": "S-56 F02",
-        "labelFr": "Halage d'un bloc de 2,5 tonnes sur la rampe de Gizeh : versement d'eau devant les patins du traîneau de bois pour diviser la friction par deux",
-        "labelEn": "Halage d'un bloc de 2,5 tonnes sur la rampe de Gizeh : versement d'eau devant les patins du traîneau de bois pour diviser la friction par deux"
-      },
-      {
-        "driveId": "media/sujets/S-56/F03.jpg",
-        "r2Url": "media/sujets/S-56/F03.jpg",
-        "code": "S-56 F03",
+        "driveId": "media/sujets/S-56/S56-02-ajustement-dixieme-millimetre-pierres-pa.jpg",
+        "r2Url": "media/sujets/S-56/S56-02-ajustement-dixieme-millimetre-pierres-pa.jpg",
+        "code": "02 · Ciseaux en cuivre",
+        "fileName": "S56-02-ajustement-dixieme-millimetre-pierres-pa.jpg",
         "labelFr": "Ajustement au dixième de millimètre des pierres de parement : ciseaux en cuivre arsenical, percuteurs de dolérite et niveau en A",
         "labelEn": "Ajustement au dixième de millimètre des pierres de parement : ciseaux en cuivre arsenical, percuteurs de dolérite et niveau en A"
       },
       {
-        "driveId": "media/sujets/S-56/F04.jpg",
-        "r2Url": "media/sujets/S-56/F04.jpg",
-        "code": "S-56 F04",
+        "driveId": "media/sujets/S-56/S56-03-assouan-carriers-degageant-boules-doleri.jpg",
+        "r2Url": "media/sujets/S-56/S56-03-assouan-carriers-degageant-boules-doleri.jpg",
+        "code": "03 · À Assouan",
+        "fileName": "S56-03-assouan-carriers-degageant-boules-doleri.jpg",
         "labelFr": "À Assouan : carriers dégageant aux boules de dolérite les poutres monolithiques de granit rose de 50 tonnes pour la Chambre du Roi",
         "labelEn": "À Assouan : carriers dégageant aux boules de dolérite les poutres monolithiques de granit rose de 50 tonnes pour la Chambre du Roi"
       },
       {
-        "driveId": "media/sujets/S-56/F05.jpg",
-        "r2Url": "media/sujets/S-56/F05.jpg",
-        "code": "S-56 F05",
-        "labelFr": "Dans la cité des bâtisseurs (Heit el-Ghurab) à Gizeh : cuisson des lourds pains coniques en moules d'argile bedja, poisson, bœuf et bière",
-        "labelEn": "Dans la cité des bâtisseurs (Heit el-Ghurab) à Gizeh : cuisson des lourds pains coniques en moules d'argile bedja, poisson, bœuf et bière"
-      },
-      {
-        "driveId": "media/sujets/S-56/F06.jpg",
-        "r2Url": "media/sujets/S-56/F06.jpg",
-        "code": "S-56 F06",
-        "labelFr": "Direction du chantier royal : le vizir et maître des travaux Hémiounou consultant les scribes et chefs de phyles devant la pyramide",
-        "labelEn": "Direction du chantier royal : le vizir et maître des travaux Hémiounou consultant les scribes et chefs de phyles devant la pyramide"
-      },
-      {
-        "driveId": "media/sujets/S-56/F07.jpg",
-        "r2Url": "media/sujets/S-56/F07.jpg",
-        "code": "S-56 F07",
-        "labelFr": "Quartier des artisans permanents à Gizeh : familles, tisserandes de lin, bébé, enfants et rebouteux soignant la main d'un maçon",
-        "labelEn": "Quartier des artisans permanents à Gizeh : familles, tisserandes de lin, bébé, enfants et rebouteux soignant la main d'un maçon"
-      },
-      {
-        "driveId": "media/sujets/S-56/F08.jpg",
-        "r2Url": "media/sujets/S-56/F08.jpg",
-        "code": "S-56 F08",
+        "driveId": "media/sujets/S-56/S56-04-precision-astronomique-geometrique-nivel.jpg",
+        "r2Url": "media/sujets/S-56/S56-04-precision-astronomique-geometrique-nivel.jpg",
+        "code": "04 · Nivellement du plat.",
+        "fileName": "S56-04-precision-astronomique-geometrique-nivel.jpg",
         "labelFr": "Précision astronomique et géométrique : nivellement du plateau rocheux par rigoles d'eau et visée nocturne du Nord vrai",
         "labelEn": "Précision astronomique et géométrique : nivellement du plateau rocheux par rigoles d'eau et visée nocturne du Nord vrai"
       },
       {
-        "driveId": "media/sujets/S-56/F09.jpg",
-        "r2Url": "media/sujets/S-56/F09.jpg",
-        "code": "S-56 F09",
+        "driveId": "media/sujets/S-56/S56-05-grande-pyramide-achevee-2550-av-j.jpg",
+        "r2Url": "media/sujets/S-56/S56-05-grande-pyramide-achevee-2550-av-j.jpg",
+        "code": "05 · Ses quatre faces",
+        "fileName": "S56-05-grande-pyramide-achevee-2550-av-j.jpg",
+        "labelFr": "La Grande Pyramide achevée vers 2550 av. J.-C. : ses quatre faces lisses en calcaire blanc de Tourah poli brillant au soleil d'Égypte",
+        "labelEn": "La Grande Pyramide achevée vers 2550 av. J.-C. : ses quatre faces lisses en calcaire blanc de Tourah poli brillant au soleil d'Égypte"
+      },
+      {
+        "driveId": "media/sujets/S-56/S56-06-halage-bloc-2-5-tonnes-rampe.jpg",
+        "r2Url": "media/sujets/S-56/S56-06-halage-bloc-2-5-tonnes-rampe.jpg",
+        "code": "06 · Versement d'eau dev.",
+        "fileName": "S56-06-halage-bloc-2-5-tonnes-rampe.jpg",
+        "labelFr": "Halage d'un bloc de 2,5 tonnes sur la rampe de Gizeh : versement d'eau devant les patins du traîneau de bois pour diviser la friction par deux",
+        "labelEn": "Halage d'un bloc de 2,5 tonnes sur la rampe de Gizeh : versement d'eau devant les patins du traîneau de bois pour diviser la friction par deux"
+      },
+      {
+        "driveId": "media/sujets/S-56/S56-07-cite-batisseurs-heit-el-ghurab-gizeh.jpg",
+        "r2Url": "media/sujets/S-56/S56-07-cite-batisseurs-heit-el-ghurab-gizeh.jpg",
+        "code": "07 · Cuisson des lourds",
+        "fileName": "S56-07-cite-batisseurs-heit-el-ghurab-gizeh.jpg",
+        "labelFr": "Dans la cité des bâtisseurs (Heit el-Ghurab) à Gizeh : cuisson des lourds pains coniques en moules d'argile bedja, poisson, bœuf et bière",
+        "labelEn": "Dans la cité des bâtisseurs (Heit el-Ghurab) à Gizeh : cuisson des lourds pains coniques en moules d'argile bedja, poisson, bœuf et bière"
+      },
+      {
+        "driveId": "media/sujets/S-56/S56-08-direction-chantier-royal-vizir-maitre-tr.jpg",
+        "r2Url": "media/sujets/S-56/S56-08-direction-chantier-royal-vizir-maitre-tr.jpg",
+        "code": "08 · Le vizir",
+        "fileName": "S56-08-direction-chantier-royal-vizir-maitre-tr.jpg",
+        "labelFr": "Direction du chantier royal : le vizir et maître des travaux Hémiounou consultant les scribes et chefs de phyles devant la pyramide",
+        "labelEn": "Direction du chantier royal : le vizir et maître des travaux Hémiounou consultant les scribes et chefs de phyles devant la pyramide"
+      },
+      {
+        "driveId": "media/sujets/S-56/S56-09-interieur-grande-galerie-encorbellement.jpg",
+        "r2Url": "media/sujets/S-56/S56-09-interieur-grande-galerie-encorbellement.jpg",
+        "code": "09 · Calage par leviers",
+        "fileName": "S56-09-interieur-grande-galerie-encorbellement.jpg",
         "labelFr": "À l'intérieur de la Grande Galerie en encorbellement : calage par leviers de bois et contrepoids au cœur de la pyramide de Khéops",
         "labelEn": "À l'intérieur de la Grande Galerie en encorbellement : calage par leviers de bois et contrepoids au cœur de la pyramide de Khéops"
       },
       {
-        "driveId": "media/sujets/S-56/F10.jpg",
-        "r2Url": "media/sujets/S-56/F10.jpg",
-        "code": "S-56 F10",
-        "labelFr": "La Grande Pyramide achevée vers 2550 av. J.-C. : ses quatre faces lisses en calcaire blanc de Tourah poli brillant au soleil d'Égypte",
-        "labelEn": "La Grande Pyramide achevée vers 2550 av. J.-C. : ses quatre faces lisses en calcaire blanc de Tourah poli brillant au soleil d'Égypte"
+        "driveId": "media/sujets/S-56/S56-10-quartier-artisans-permanents-gizeh-famil.jpg",
+        "r2Url": "media/sujets/S-56/S56-10-quartier-artisans-permanents-gizeh-famil.jpg",
+        "code": "10 · Familles, tisserand.",
+        "fileName": "S56-10-quartier-artisans-permanents-gizeh-famil.jpg",
+        "labelFr": "Quartier des artisans permanents à Gizeh : familles, tisserandes de lin, bébé, enfants et rebouteux soignant la main d'un maçon",
+        "labelEn": "Quartier des artisans permanents à Gizeh : familles, tisserandes de lin, bébé, enfants et rebouteux soignant la main d'un maçon"
       }
     ],
     "code": "S-56",
@@ -1772,74 +1969,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-63/F01.jpg",
-        "r2Url": "media/sujets/S-63/F01.jpg",
-        "code": "S-63 F01",
-        "labelFr": "Qanats persans - Plan 01 (Outillage Savoir)",
-        "labelEn": "Qanats persans - Plan 01 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-63/F03.jpg",
-        "r2Url": "media/sujets/S-63/F03.jpg",
-        "code": "S-63 F02",
-        "labelFr": "Dans la galerie souterraine d'un qanat persan : maître muqanni vérifiant la pente et posant des anneaux ovales en terre cuite",
-        "labelEn": "Dans la galerie souterraine d'un qanat persan : maître muqanni vérifiant la pente et posant des anneaux ovales en terre cuite"
-      },
-      {
-        "driveId": "media/sujets/S-63/F04.jpg",
-        "r2Url": "media/sujets/S-63/F04.jpg",
-        "code": "S-63 F02",
-        "labelFr": "Qanats persans - Plan 02 (Outillage Savoir)",
-        "labelEn": "Qanats persans - Plan 02 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-63/F07.jpg",
-        "r2Url": "media/sujets/S-63/F07.jpg",
-        "code": "S-63 F04",
-        "labelFr": "Qanats persans - Plan 04 (Mecanisme Action)",
-        "labelEn": "Qanats persans - Plan 04 (Mecanisme Action)"
-      },
-      {
-        "driveId": "media/sujets/S-63/F09.jpg",
-        "r2Url": "media/sujets/S-63/F09.jpg",
-        "code": "S-63 F05",
-        "labelFr": "Climatisation naturelle à Yazd : l'eau glacée du qanat traversant le bassin d'une cave voûtée (sardab) sous une tour à vent",
-        "labelEn": "Climatisation naturelle à Yazd : l'eau glacée du qanat traversant le bassin d'une cave voûtée (sardab) sous une tour à vent"
-      },
-      {
-        "driveId": "media/sujets/S-63/F11.jpg",
-        "r2Url": "media/sujets/S-63/F11.jpg",
-        "code": "S-63 F06",
+        "driveId": "media/sujets/S-63/S63-01-bouche-qanat-mazhar-gardien-eau-mirab.jpg",
+        "r2Url": "media/sujets/S-63/S63-01-bouche-qanat-mazhar-gardien-eau-mirab.jpg",
+        "code": "01 · À la bouche",
+        "fileName": "S63-01-bouche-qanat-mazhar-gardien-eau-mirab.jpg",
         "labelFr": "À la bouche du qanat (mazhar) : le gardien de l'eau (mirab) chronométrant les parts d'irrigation au bol percé en cuivre (fenjaan)",
         "labelEn": "À la bouche du qanat (mazhar) : le gardien de l'eau (mirab) chronométrant les parts d'irrigation au bol percé en cuivre (fenjaan)"
       },
       {
-        "driveId": "media/sujets/S-63/F12.jpg",
-        "r2Url": "media/sujets/S-63/F12.jpg",
-        "code": "S-63 F06",
-        "labelFr": "Qanats persans - Plan 06 (Transport Routes)",
-        "labelEn": "Qanats persans - Plan 06 (Transport Routes)"
+        "driveId": "media/sujets/S-63/S63-02-puisatiers-persans-muqannis-remontant-de.jpg",
+        "r2Url": "media/sujets/S-63/S63-02-puisatiers-persans-muqannis-remontant-de.jpg",
+        "code": "02 · Puisatiers persans.",
+        "fileName": "S63-02-puisatiers-persans-muqannis-remontant-de.jpg",
+        "labelFr": "Puisatiers persans (muqannis) remontant les déblais au treuil en bois (charkh) sur un alignement de puits de qanat (XVIIe s.)",
+        "labelEn": "Puisatiers persans (muqannis) remontant les déblais au treuil en bois (charkh) sur un alignement de puits de qanat (XVIIe s.)"
       },
       {
-        "driveId": "media/sujets/S-63/F13.jpg",
-        "r2Url": "media/sujets/S-63/F13.jpg",
-        "code": "S-63 F07",
+        "driveId": "media/sujets/S-63/S63-03-galerie-souterraine-qanat-persan-maitre.jpg",
+        "r2Url": "media/sujets/S-63/S63-03-galerie-souterraine-qanat-persan-maitre.jpg",
+        "code": "03 · Maître muqanni véri.",
+        "fileName": "S63-03-galerie-souterraine-qanat-persan-maitre.jpg",
+        "labelFr": "Dans la galerie souterraine d'un qanat persan : maître muqanni vérifiant la pente et posant des anneaux ovales en terre cuite",
+        "labelEn": "Dans la galerie souterraine d'un qanat persan : maître muqanni vérifiant la pente et posant des anneaux ovales en terre cuite"
+      },
+      {
+        "driveId": "media/sujets/S-63/S63-04-moulin-grain-souterrain-asiab-construit.jpg",
+        "r2Url": "media/sujets/S-63/S63-04-moulin-grain-souterrain-asiab-construit.jpg",
+        "code": "04 · Moulin à grain",
+        "fileName": "S63-04-moulin-grain-souterrain-asiab-construit.jpg",
+        "labelFr": "Moulin à grain souterrain (asiab) construit sur une chute de niveau du qanat sous le désert de Yazd",
+        "labelEn": "Moulin à grain souterrain (asiab) construit sur une chute de niveau du qanat sous le désert de Yazd"
+      },
+      {
+        "driveId": "media/sujets/S-63/S63-05-climatisation-naturelle-yazd-eau-glacee.jpg",
+        "r2Url": "media/sujets/S-63/S63-05-climatisation-naturelle-yazd-eau-glacee.jpg",
+        "code": "05 · L'eau glacée",
+        "fileName": "S63-05-climatisation-naturelle-yazd-eau-glacee.jpg",
+        "labelFr": "Climatisation naturelle à Yazd : l'eau glacée du qanat traversant le bassin d'une cave voûtée (sardab) sous une tour à vent",
+        "labelEn": "Climatisation naturelle à Yazd : l'eau glacée du qanat traversant le bassin d'une cave voûtée (sardab) sous une tour à vent"
+      },
+      {
+        "driveId": "media/sujets/S-63/S63-06-descente-citerne-voutee-ab-anbar-aliment.jpg",
+        "r2Url": "media/sujets/S-63/S63-06-descente-citerne-voutee-ab-anbar-aliment.jpg",
+        "code": "06 · Aîné, mère enceinte,",
+        "fileName": "S63-06-descente-citerne-voutee-ab-anbar-aliment.jpg",
+        "labelFr": "Descente vers la citerne voûtée (ab-anbar) alimentée par le qanat : aîné, mère enceinte, bébé et enfants aux cruches de cuivre",
+        "labelEn": "Descente vers la citerne voûtée (ab-anbar) alimentée par le qanat : aîné, mère enceinte, bébé et enfants aux cruches de cuivre"
+      },
+      {
+        "driveId": "media/sujets/S-63/S63-07-contraste-saisissant-depuis-colline-lign.jpg",
+        "r2Url": "media/sujets/S-63/S63-07-contraste-saisissant-depuis-colline-lign.jpg",
+        "code": "07 · La ligne",
+        "fileName": "S63-07-contraste-saisissant-depuis-colline-lign.jpg",
+        "labelFr": "Contraste saisissant depuis une colline : la ligne de cratères du qanat traversant le désert nu pour faire naître l'oasis",
+        "labelEn": "Contraste saisissant depuis une colline : la ligne de cratères du qanat traversant le désert nu pour faire naître l'oasis"
+      },
+      {
+        "driveId": "media/sujets/S-63/S63-08-outillage-traditionnel-muqannis-persans.jpg",
+        "r2Url": "media/sujets/S-63/S63-08-outillage-traditionnel-muqannis-persans.jpg",
+        "code": "08 · Pioche courte coudé.",
+        "fileName": "S63-08-outillage-traditionnel-muqannis-persans.jpg",
+        "labelFr": "Outillage traditionnel des muqannis persans : pioche courte coudée, niveau à fil à plomb en bois, outre en cuir et lampe d'argile",
+        "labelEn": "Outillage traditionnel des muqannis persans : pioche courte coudée, niveau à fil à plomb en bois, outre en cuir et lampe d'argile"
+      },
+      {
+        "driveId": "media/sujets/S-63/S63-09-caravane-anes-livrant-anneaux-terre-cuit.jpg",
+        "r2Url": "media/sujets/S-63/S63-09-caravane-anes-livrant-anneaux-terre-cuit.jpg",
+        "code": "09 · Caravane d'ânes liv.",
+        "fileName": "S63-09-caravane-anes-livrant-anneaux-terre-cuit.jpg",
+        "labelFr": "Caravane d'ânes livrant les anneaux de terre cuite cuits au four vers les puits d'entretien du qanat dans la plaine",
+        "labelEn": "Caravane d'ânes livrant les anneaux de terre cuite cuits au four vers les puits d'entretien du qanat dans la plaine"
+      },
+      {
+        "driveId": "media/sujets/S-63/S63-10-repas-familial-verger-irrigue-qanat-pain.jpg",
+        "r2Url": "media/sujets/S-63/S63-10-repas-familial-verger-irrigue-qanat-pain.jpg",
+        "code": "10 · Pain plat",
+        "fileName": "S63-10-repas-familial-verger-irrigue-qanat-pain.jpg",
         "labelFr": "Repas familial dans un verger irrigué par le qanat : pain plat aux cailloux sangak, grenades, pistaches, herbes et fromage",
         "labelEn": "Repas familial dans un verger irrigué par le qanat : pain plat aux cailloux sangak, grenades, pistaches, herbes et fromage"
-      },
-      {
-        "driveId": "media/sujets/S-63/F15.jpg",
-        "r2Url": "media/sujets/S-63/F15.jpg",
-        "code": "S-63 F08",
-        "labelFr": "Qanats persans - Plan 08 (Generations Famille)",
-        "labelEn": "Qanats persans - Plan 08 (Generations Famille)"
-      },
-      {
-        "driveId": "media/sujets/S-63/F19.jpg",
-        "r2Url": "media/sujets/S-63/F19.jpg",
-        "code": "S-63 F10",
-        "labelFr": "Qanats persans - Plan 10 (Strates Tournant)",
-        "labelEn": "Qanats persans - Plan 10 (Strates Tournant)"
       }
     ],
     "code": "S-63",
@@ -1862,74 +2069,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-61/F01.jpg",
-        "r2Url": "media/sujets/S-61/F01.jpg",
-        "code": "S-61 F01",
+        "driveId": "media/sujets/S-61/S61-01-pont-romain-arches-plein-cintre-becs.jpg",
+        "r2Url": "media/sujets/S-61/S61-01-pont-romain-arches-plein-cintre-becs.jpg",
+        "code": "01 · Pont romain",
+        "fileName": "S61-01-pont-romain-arches-plein-cintre-becs.jpg",
+        "labelFr": "Pont romain à arches en plein cintre et becs brise-courant prolongeant la voie pavée au-dessus d'un torrent",
+        "labelEn": "Pont romain à arches en plein cintre et becs brise-courant prolongeant la voie pavée au-dessus d'un torrent"
+      },
+      {
+        "driveId": "media/sujets/S-61/S61-02-quand-montagne-barre-ligne-droite-galeri.jpg",
+        "r2Url": "media/sujets/S-61/S61-02-quand-montagne-barre-ligne-droite-galeri.jpg",
+        "code": "02 · La galerie routière",
+        "fileName": "S61-02-quand-montagne-barre-ligne-droite-galeri.jpg",
+        "labelFr": "Quand la montagne barre la ligne droite : la galerie routière du Furlo percée au ciseau dans la falaise calcaire sous Vespasien (76)",
+        "labelEn": "Quand la montagne barre la ligne droite : la galerie routière du Furlo percée au ciseau dans la falaise calcaire sous Vespasien (76)"
+      },
+      {
+        "driveId": "media/sujets/S-61/S61-03-ingenieurs-arpenteurs-romains-mensores-t.jpg",
+        "r2Url": "media/sujets/S-61/S61-03-ingenieurs-arpenteurs-romains-mensores-t.jpg",
+        "code": "03 · Ingénieurs arpenteu.",
+        "fileName": "S61-03-ingenieurs-arpenteurs-romains-mensores-t.jpg",
         "labelFr": "Ingénieurs arpenteurs romains (mensores) traçant une route parfaitement rectiligne à l'aide de la croix à fils à plomb (groma)",
         "labelEn": "Ingénieurs arpenteurs romains (mensores) traçant une route parfaitement rectiligne à l'aide de la croix à fils à plomb (groma)"
       },
       {
-        "driveId": "media/sujets/S-61/F03.jpg",
-        "r2Url": "media/sujets/S-61/F03.jpg",
-        "code": "S-61 F02",
-        "labelFr": "Coupe vivante d'un chantier routier romain : les quatre couches successives jusqu'aux dalles bombées en basalte polygonal",
-        "labelEn": "Coupe vivante d'un chantier routier romain : les quatre couches successives jusqu'aux dalles bombées en basalte polygonal"
+        "driveId": "media/sujets/S-61/S61-04-paveurs-romains-silicarii-taillant-cisea.jpg",
+        "r2Url": "media/sujets/S-61/S61-04-paveurs-romains-silicarii-taillant-cisea.jpg",
+        "code": "04 · Paveurs romains tai.",
+        "fileName": "S61-04-paveurs-romains-silicarii-taillant-cisea.jpg",
+        "labelFr": "Paveurs romains (silicarii) taillant au ciseau de fer les joints vifs du basalte volcanique et vérifiant le bombement",
+        "labelEn": "Paveurs romains (silicarii) taillant au ciseau de fer les joints vifs du basalte volcanique et vérifiant le bombement"
       },
       {
-        "driveId": "media/sujets/S-61/F04.jpg",
-        "r2Url": "media/sujets/S-61/F04.jpg",
-        "code": "S-61 F02",
-        "labelFr": "Routes romaines - Plan 02 (Outillage Savoir)",
-        "labelEn": "Routes romaines - Plan 02 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-61/F07.jpg",
-        "r2Url": "media/sujets/S-61/F07.jpg",
-        "code": "S-61 F04",
-        "labelFr": "Routes romaines - Plan 04 (Chantier Metiers)",
-        "labelEn": "Routes romaines - Plan 04 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-61/F08.jpg",
-        "r2Url": "media/sujets/S-61/F08.jpg",
-        "code": "S-61 F04",
+        "driveId": "media/sujets/S-61/S61-05-circulation-grande-voie-romaine-courrier.jpg",
+        "r2Url": "media/sujets/S-61/S61-05-circulation-grande-voie-romaine-courrier.jpg",
+        "code": "05 · Courrier rapide",
+        "fileName": "S61-05-circulation-grande-voie-romaine-courrier.jpg",
         "labelFr": "Circulation sur une grande voie romaine : courrier rapide du Cursus Publicus doublant un lourd chariot de blé à quatre roues",
         "labelEn": "Circulation sur une grande voie romaine : courrier rapide du Cursus Publicus doublant un lourd chariot de blé à quatre roues"
       },
       {
-        "driveId": "media/sujets/S-61/F11.jpg",
-        "r2Url": "media/sujets/S-61/F11.jpg",
-        "code": "S-61 F06",
+        "driveId": "media/sujets/S-61/S61-06-pose-peinture-minium-rouge-haute-borne.jpg",
+        "r2Url": "media/sujets/S-61/S61-06-pose-peinture-minium-rouge-haute-borne.jpg",
+        "code": "06 · Pose et peinture",
+        "fileName": "S61-06-pose-peinture-minium-rouge-haute-borne.jpg",
+        "labelFr": "Pose et peinture au minium rouge d'une haute borne milliaire cylindrique indiquant la distance depuis Rome",
+        "labelEn": "Pose et peinture au minium rouge d'une haute borne milliaire cylindrique indiquant la distance depuis Rome"
+      },
+      {
+        "driveId": "media/sujets/S-61/S61-07-cour-relais-routier-imperial-mansio-char.jpg",
+        "r2Url": "media/sujets/S-61/S61-07-cour-relais-routier-imperial-mansio-char.jpg",
+        "code": "07 · Charrons réparant",
+        "fileName": "S61-07-cour-relais-routier-imperial-mansio-char.jpg",
         "labelFr": "Cour d'un relais routier impérial (mansio) : charrons réparant une roue cerclée de fer et changement des mules",
         "labelEn": "Cour d'un relais routier impérial (mansio) : charrons réparant une roue cerclée de fer et changement des mules"
       },
       {
-        "driveId": "media/sujets/S-61/F13.jpg",
-        "r2Url": "media/sujets/S-61/F13.jpg",
-        "code": "S-61 F07",
+        "driveId": "media/sujets/S-61/S61-08-coupe-vivante-chantier-routier-romain-qu.jpg",
+        "r2Url": "media/sujets/S-61/S61-08-coupe-vivante-chantier-routier-romain-qu.jpg",
+        "code": "08 · Les quatre couches",
+        "fileName": "S61-08-coupe-vivante-chantier-routier-romain-qu.jpg",
+        "labelFr": "Coupe vivante d'un chantier routier romain : les quatre couches successives jusqu'aux dalles bombées en basalte polygonal",
+        "labelEn": "Coupe vivante d'un chantier routier romain : les quatre couches successives jusqu'aux dalles bombées en basalte polygonal"
+      },
+      {
+        "driveId": "media/sujets/S-61/S61-09-halte-repas-auberge-route-romaine-caupon.jpg",
+        "r2Url": "media/sujets/S-61/S61-09-halte-repas-auberge-route-romaine-caupon.jpg",
+        "code": "09 · Pain chaud, ragoût",
+        "fileName": "S61-09-halte-repas-auberge-route-romaine-caupon.jpg",
         "labelFr": "Halte repas dans une auberge de route romaine (caupona) : pain chaud, ragoût de fèves au lard, fromage de brebis et vin coupé",
         "labelEn": "Halte repas dans une auberge de route romaine (caupona) : pain chaud, ragoût de fèves au lard, fromage de brebis et vin coupé"
       },
       {
-        "driveId": "media/sujets/S-61/F15.jpg",
-        "r2Url": "media/sujets/S-61/F15.jpg",
-        "code": "S-61 F08",
-        "labelFr": "Routes romaines - Plan 08 (Generations Famille)",
-        "labelEn": "Routes romaines - Plan 08 (Generations Famille)"
-      },
-      {
-        "driveId": "media/sujets/S-61/F17.jpg",
-        "r2Url": "media/sujets/S-61/F17.jpg",
-        "code": "S-61 F09",
-        "labelFr": "Routes romaines - Plan 09 (Generations Famille)",
-        "labelEn": "Routes romaines - Plan 09 (Generations Famille)"
-      },
-      {
-        "driveId": "media/sujets/S-61/F19.jpg",
-        "r2Url": "media/sujets/S-61/F19.jpg",
-        "code": "S-61 F10",
-        "labelFr": "Routes romaines - Plan 10 (Generations Famille)",
-        "labelEn": "Routes romaines - Plan 10 (Generations Famille)"
+        "driveId": "media/sujets/S-61/S61-10-famille-voyage-trottoir-sureleve-via-app.jpg",
+        "r2Url": "media/sujets/S-61/S61-10-famille-voyage-trottoir-sureleve-via-app.jpg",
+        "code": "10 · Aîné, mère, bébé",
+        "fileName": "S61-10-famille-voyage-trottoir-sureleve-via-app.jpg",
+        "labelFr": "Famille en voyage sur le trottoir surélevé de la Via Appia à l'ombre des pins parasols : aîné, mère, bébé et enfants",
+        "labelEn": "Famille en voyage sur le trottoir surélevé de la Via Appia à l'ombre des pins parasols : aîné, mère, bébé et enfants"
       }
     ],
     "code": "S-61",
@@ -1952,74 +2169,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-60/F01.jpg",
-        "r2Url": "media/sujets/S-60/F01.jpg",
-        "code": "S-60 F01",
-        "labelFr": "Statues de Rapa Nui - Plan 01 (Outillage Savoir)",
-        "labelEn": "Statues de Rapa Nui - Plan 01 (Outillage Savoir)"
+        "driveId": "media/sujets/S-60/S60-01-moai-qui-marche-neke-neke-trois.jpg",
+        "r2Url": "media/sujets/S-60/S60-01-moai-qui-marche-neke-neke-trois.jpg",
+        "code": "01 · Moai qui marche",
+        "fileName": "S60-01-moai-qui-marche-neke-neke-trois.jpg",
+        "labelFr": "Le moai qui marche (neke-neke) : trois équipes de cordes en fibre d'hibiscus balançant la statue debout sur sa base arrondie",
+        "labelEn": "Le moai qui marche (neke-neke) : trois équipes de cordes en fibre d'hibiscus balançant la statue debout sur sa base arrondie"
       },
       {
-        "driveId": "media/sujets/S-60/F02.jpg",
-        "r2Url": "media/sujets/S-60/F02.jpg",
-        "code": "S-60 F02",
-        "labelFr": "Statues de Rapa Nui - Plan 02 (Outillage Savoir)",
-        "labelEn": "Statues de Rapa Nui - Plan 02 (Outillage Savoir)"
+        "driveId": "media/sujets/S-60/S60-02-ingenierie-agricole-face-vent-marin-jard.jpg",
+        "r2Url": "media/sujets/S-60/S60-02-ingenierie-agricole-face-vent-marin-jard.jpg",
+        "code": "02 · Jardins entourés",
+        "fileName": "S60-02-ingenierie-agricole-face-vent-marin-jard.jpg",
+        "labelFr": "Ingénierie agricole face au vent marin : jardins entourés de murets circulaires (manavai) et paillage de pierres volcaniques",
+        "labelEn": "Ingénierie agricole face au vent marin : jardins entourés de murets circulaires (manavai) et paillage de pierres volcaniques"
       },
       {
-        "driveId": "media/sujets/S-60/F03.jpg",
-        "r2Url": "media/sujets/S-60/F03.jpg",
-        "code": "S-60 F03",
-        "labelFr": "Statues de Rapa Nui - Plan 03 (Chantier Metiers)",
-        "labelEn": "Statues de Rapa Nui - Plan 03 (Chantier Metiers)"
+        "driveId": "media/sujets/S-60/S60-03-devant-maison-bateau-chaume-hare-paenga.jpg",
+        "r2Url": "media/sujets/S-60/S60-03-devant-maison-bateau-chaume-hare-paenga.jpg",
+        "code": "03 · Aîné racontant",
+        "fileName": "S60-03-devant-maison-bateau-chaume-hare-paenga.jpg",
+        "labelFr": "Devant une maison-bateau en chaume (hare paenga) : aîné racontant avec une figure de ficelle kai-kai, mère, bébé et enfants",
+        "labelEn": "Devant une maison-bateau en chaume (hare paenga) : aîné racontant avec une figure de ficelle kai-kai, mère, bébé et enfants"
       },
       {
-        "driveId": "media/sujets/S-60/F04.jpg",
-        "r2Url": "media/sujets/S-60/F04.jpg",
-        "code": "S-60 F04",
-        "labelFr": "Statues de Rapa Nui - Plan 04 (Chantier Metiers)",
-        "labelEn": "Statues de Rapa Nui - Plan 04 (Chantier Metiers)"
+        "driveId": "media/sujets/S-60/S60-04-depuis-petit-volcan-puna-pau-freinage.jpg",
+        "r2Url": "media/sujets/S-60/S60-04-depuis-petit-volcan-puna-pau-freinage.jpg",
+        "code": "04 · Freinage et roulage",
+        "fileName": "S60-04-depuis-petit-volcan-puna-pau-freinage.jpg",
+        "labelFr": "Depuis le petit volcan Puna Pau : freinage et roulage contrôlé d'un cylindre de scorie rouge (pukao) par encolure de cordes",
+        "labelEn": "Depuis le petit volcan Puna Pau : freinage et roulage contrôlé d'un cylindre de scorie rouge (pukao) par encolure de cordes"
       },
       {
-        "driveId": "media/sujets/S-60/F05.jpg",
-        "r2Url": "media/sujets/S-60/F05.jpg",
-        "code": "S-60 F05",
-        "labelFr": "Statues de Rapa Nui - Plan 05 (Chantier Metiers)",
-        "labelEn": "Statues de Rapa Nui - Plan 05 (Chantier Metiers)"
+        "driveId": "media/sujets/S-60/S60-05-pecheurs-rapa-nui-revenant-pirogue-balan.jpg",
+        "r2Url": "media/sujets/S-60/S60-05-pecheurs-rapa-nui-revenant-pirogue-balan.jpg",
+        "code": "05 · Pêcheurs de Rapa",
+        "fileName": "S60-05-pecheurs-rapa-nui-revenant-pirogue-balan.jpg",
+        "labelFr": "Pêcheurs de Rapa Nui revenant en pirogue à balancier cousue de cordes végétales avec des thons et hameçons en pierre et os",
+        "labelEn": "Pêcheurs de Rapa Nui revenant en pirogue à balancier cousue de cordes végétales avec des thons et hameçons en pierre et os"
       },
       {
-        "driveId": "media/sujets/S-60/F06.jpg",
-        "r2Url": "media/sujets/S-60/F06.jpg",
-        "code": "S-60 F06",
-        "labelFr": "Statues de Rapa Nui - Plan 06 (Mecanisme Action)",
-        "labelEn": "Statues de Rapa Nui - Plan 06 (Mecanisme Action)"
+        "driveId": "media/sujets/S-60/S60-06-cratere-rano-raraku-v-1400-sculpteurs.jpg",
+        "r2Url": "media/sujets/S-60/S60-06-cratere-rano-raraku-v-1400-sculpteurs.jpg",
+        "code": "06 · Sculpteurs polynési.",
+        "fileName": "S60-06-cratere-rano-raraku-v-1400-sculpteurs.jpg",
+        "labelFr": "Dans le cratère de Rano Raraku (v. 1400) : sculpteurs polynésiens dégageant un moai couché dans le tuf avec des pics en basalte toki",
+        "labelEn": "Dans le cratère de Rano Raraku (v. 1400) : sculpteurs polynésiens dégageant un moai couché dans le tuf avec des pics en basalte toki"
       },
       {
-        "driveId": "media/sujets/S-60/F07.jpg",
-        "r2Url": "media/sujets/S-60/F07.jpg",
-        "code": "S-60 F07",
-        "labelFr": "Statues de Rapa Nui - Plan 07 (Scene Histoire)",
-        "labelEn": "Statues de Rapa Nui - Plan 07 (Scene Histoire)"
+        "driveId": "media/sujets/S-60/S60-07-savoir-faire-lithique-rapa-nui-affutage.jpg",
+        "r2Url": "media/sujets/S-60/S60-07-savoir-faire-lithique-rapa-nui-affutage.jpg",
+        "code": "07 · Affûtage des hermin.",
+        "fileName": "S60-07-savoir-faire-lithique-rapa-nui-affutage.jpg",
+        "labelFr": "Savoir-faire lithique de Rapa Nui : affûtage des herminettes et pics en basalte toki, éclats d'obsidienne et tressage d'écorce hau",
+        "labelEn": "Savoir-faire lithique de Rapa Nui : affûtage des herminettes et pics en basalte toki, éclats d'obsidienne et tressage d'écorce hau"
       },
       {
-        "driveId": "media/sujets/S-60/F08.jpg",
-        "r2Url": "media/sujets/S-60/F08.jpg",
-        "code": "S-60 F08",
-        "labelFr": "Statues de Rapa Nui - Plan 08 (Vie Alimentation)",
-        "labelEn": "Statues de Rapa Nui - Plan 08 (Vie Alimentation)"
+        "driveId": "media/sujets/S-60/S60-08-erection-finale-plateforme-ahu-rampe-pie.jpg",
+        "r2Url": "media/sujets/S-60/S60-08-erection-finale-plateforme-ahu-rampe-pie.jpg",
+        "code": "08 · Rampe de pierres,",
+        "fileName": "S60-08-erection-finale-plateforme-ahu-rampe-pie.jpg",
+        "labelFr": "Érection finale sur la plateforme Ahu : rampe de pierres, chapeau de scorie rouge (pukao) et pose des yeux de corail blanc",
+        "labelEn": "Érection finale sur la plateforme Ahu : rampe de pierres, chapeau de scorie rouge (pukao) et pose des yeux de corail blanc"
       },
       {
-        "driveId": "media/sujets/S-60/F09.jpg",
-        "r2Url": "media/sujets/S-60/F09.jpg",
-        "code": "S-60 F09",
-        "labelFr": "Statues de Rapa Nui - Plan 09 (Generations Famille)",
-        "labelEn": "Statues de Rapa Nui - Plan 09 (Generations Famille)"
+        "driveId": "media/sujets/S-60/S60-09-rassemblement-clanique-devant-quinze-moa.jpg",
+        "r2Url": "media/sujets/S-60/S60-09-rassemblement-clanique-devant-quinze-moa.jpg",
+        "code": "09 · L'Ariki Mau,",
+        "fileName": "S60-09-rassemblement-clanique-devant-quinze-moa.jpg",
+        "labelFr": "Rassemblement clanique devant les quinze moai dressés d'Ahu Tongariki : l'Ariki Mau, les maîtres sculpteurs et le peuple",
+        "labelEn": "Rassemblement clanique devant les quinze moai dressés d'Ahu Tongariki : l'Ariki Mau, les maîtres sculpteurs et le peuple"
       },
       {
-        "driveId": "media/sujets/S-60/F10.jpg",
-        "r2Url": "media/sujets/S-60/F10.jpg",
-        "code": "S-60 F10",
-        "labelFr": "Statues de Rapa Nui - Plan 10 (Strates Tournant)",
-        "labelEn": "Statues de Rapa Nui - Plan 10 (Strates Tournant)"
+        "driveId": "media/sujets/S-60/S60-10-ouverture-four-polynesien-pierres-chaude.jpg",
+        "r2Url": "media/sujets/S-60/S60-10-ouverture-four-polynesien-pierres-chaude.jpg",
+        "code": "10 · Patates douces, tar.",
+        "fileName": "S60-10-ouverture-four-polynesien-pierres-chaude.jpg",
+        "labelFr": "Ouverture du four polynésien en pierres chaudes (umu pae) : patates douces, taro, bananes plantains et poisson grillé en feuilles",
+        "labelEn": "Ouverture du four polynésien en pierres chaudes (umu pae) : patates douces, taro, bananes plantains et poisson grillé en feuilles"
       }
     ],
     "code": "S-60",
@@ -2042,74 +2269,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-58/F01.jpg",
-        "r2Url": "media/sujets/S-58/F01.jpg",
-        "code": "S-58 F01",
-        "labelFr": "Terrasses agricoles incas - Plan 01 (Outillage Savoir)",
-        "labelEn": "Terrasses agricoles incas - Plan 01 (Outillage Savoir)"
+        "driveId": "media/sujets/S-58/S58-01-laboratoire-agronomique-circulaire-moray.jpg",
+        "r2Url": "media/sujets/S-58/S58-01-laboratoire-agronomique-circulaire-moray.jpg",
+        "code": "01 · Agronomes incas obs.",
+        "fileName": "S58-01-laboratoire-agronomique-circulaire-moray.jpg",
+        "labelFr": "Laboratoire agronomique circulaire de Moray (XVe s.) : agronomes incas observant la floraison étagée sur quinze degrés d'écart",
+        "labelEn": "Laboratoire agronomique circulaire de Moray (XVe s.) : agronomes incas observant la floraison étagée sur quinze degrés d'écart"
       },
       {
-        "driveId": "media/sujets/S-58/F02.jpg",
-        "r2Url": "media/sujets/S-58/F02.jpg",
-        "code": "S-58 F02",
-        "labelFr": "Terrasses agricoles incas - Plan 02 (Chantier Metiers)",
-        "labelEn": "Terrasses agricoles incas - Plan 02 (Chantier Metiers)"
+        "driveId": "media/sujets/S-58/S58-02-labour-communautaire-ayllu-haute-terrass.jpg",
+        "r2Url": "media/sujets/S-58/S58-02-labour-communautaire-ayllu-haute-terrass.jpg",
+        "code": "02 · Hommes actionnant",
+        "fileName": "S58-02-labour-communautaire-ayllu-haute-terrass.jpg",
+        "labelFr": "Labour communautaire (ayllu) sur une haute terrasse inca : hommes actionnant en ligne la bêche à pied chakitaklla et femmes retournant les mottes",
+        "labelEn": "Labour communautaire (ayllu) sur une haute terrasse inca : hommes actionnant en ligne la bêche à pied chakitaklla et femmes retournant les mottes"
       },
       {
-        "driveId": "media/sujets/S-58/F03.jpg",
-        "r2Url": "media/sujets/S-58/F03.jpg",
-        "code": "S-58 F03",
-        "labelFr": "Terrasses agricoles incas - Plan 03 (Chantier Metiers)",
-        "labelEn": "Terrasses agricoles incas - Plan 03 (Chantier Metiers)"
+        "driveId": "media/sujets/S-58/S58-03-hydraulique-precision-inca-rigole-andesi.jpg",
+        "r2Url": "media/sujets/S-58/S58-03-hydraulique-precision-inca-rigole-andesi.jpg",
+        "code": "03 · Rigole en andésite",
+        "fileName": "S58-03-hydraulique-precision-inca-rigole-andesi.jpg",
+        "labelFr": "Hydraulique de précision inca : rigole en andésite ajustée ralentissant l'eau des glaciers d'étage en étage sans éroder la terre",
+        "labelEn": "Hydraulique de précision inca : rigole en andésite ajustée ralentissant l'eau des glaciers d'étage en étage sans éroder la terre"
       },
       {
-        "driveId": "media/sujets/S-58/F04.jpg",
-        "r2Url": "media/sujets/S-58/F04.jpg",
-        "code": "S-58 F04",
-        "labelFr": "Terrasses agricoles incas - Plan 04 (Chantier Metiers)",
-        "labelEn": "Terrasses agricoles incas - Plan 04 (Chantier Metiers)"
+        "driveId": "media/sujets/S-58/S58-04-subsistance-genie-alimentaire-andin-sech.jpg",
+        "r2Url": "media/sujets/S-58/S58-04-subsistance-genie-alimentaire-andin-sech.jpg",
+        "code": "04 · Séchage",
+        "fileName": "S58-04-subsistance-genie-alimentaire-andin-sech.jpg",
+        "labelFr": "Subsistance et génie alimentaire andin : séchage par le gel des pommes de terre chuño, ragoût de quinoa et maïs grillé cancha",
+        "labelEn": "Subsistance et génie alimentaire andin : séchage par le gel des pommes de terre chuño, ragoût de quinoa et maïs grillé cancha"
       },
       {
-        "driveId": "media/sujets/S-58/F05.jpg",
-        "r2Url": "media/sujets/S-58/F05.jpg",
-        "code": "S-58 F05",
-        "labelFr": "Terrasses agricoles incas - Plan 05 (Chantier Metiers)",
-        "labelEn": "Terrasses agricoles incas - Plan 05 (Chantier Metiers)"
+        "driveId": "media/sujets/S-58/S58-05-recolte-familiale-terrasses-hautes-grand.jpg",
+        "r2Url": "media/sujets/S-58/S58-05-recolte-familiale-terrasses-hautes-grand.jpg",
+        "code": "05 · Grand-mère triant",
+        "fileName": "S58-05-recolte-familiale-terrasses-hautes-grand.jpg",
+        "labelFr": "Récolte familiale sur les terrasses hautes : grand-mère triant les pommes de terre violettes, jaunes et rouges, mère avec bébé en awayo",
+        "labelEn": "Récolte familiale sur les terrasses hautes : grand-mère triant les pommes de terre violettes, jaunes et rouges, mère avec bébé en awayo"
       },
       {
-        "driveId": "media/sujets/S-58/F06.jpg",
-        "r2Url": "media/sujets/S-58/F06.jpg",
-        "code": "S-58 F06",
-        "labelFr": "Terrasses agricoles incas - Plan 06 (Mecanisme Action)",
-        "labelEn": "Terrasses agricoles incas - Plan 06 (Mecanisme Action)"
+        "driveId": "media/sujets/S-58/S58-06-terrasses-salines-maras-vallee-sacree-re.jpg",
+        "r2Url": "media/sujets/S-58/S58-06-terrasses-salines-maras-vallee-sacree-re.jpg",
+        "code": "06 · Récolte des cristaux",
+        "fileName": "S58-06-terrasses-salines-maras-vallee-sacree-re.jpg",
+        "labelFr": "Les terrasses salines de Maras dans la Vallée Sacrée : récolte des cristaux de sel rose alimentés par une source chaude souterraine",
+        "labelEn": "Les terrasses salines de Maras dans la Vallée Sacrée : récolte des cristaux de sel rose alimentés par une source chaude souterraine"
       },
       {
-        "driveId": "media/sujets/S-58/F07.jpg",
-        "r2Url": "media/sujets/S-58/F07.jpg",
-        "code": "S-58 F07",
-        "labelFr": "Terrasses agricoles incas - Plan 07 (Scene Histoire)",
-        "labelEn": "Terrasses agricoles incas - Plan 07 (Scene Histoire)"
+        "driveId": "media/sujets/S-58/S58-07-crepuscule-glacial-andes-epais-murs-pier.jpg",
+        "r2Url": "media/sujets/S-58/S58-07-crepuscule-glacial-andes-epais-murs-pier.jpg",
+        "code": "07 · Les épais murs",
+        "fileName": "S58-07-crepuscule-glacial-andes-epais-murs-pier.jpg",
+        "labelFr": "Au crépuscule glacial dans les Andes : les épais murs de pierre restituant la chaleur solaire du jour aux cultures des terrasses",
+        "labelEn": "Au crépuscule glacial dans les Andes : les épais murs de pierre restituant la chaleur solaire du jour aux cultures des terrasses"
       },
       {
-        "driveId": "media/sujets/S-58/F08.jpg",
-        "r2Url": "media/sujets/S-58/F08.jpg",
-        "code": "S-58 F08",
-        "labelFr": "Terrasses agricoles incas - Plan 08 (Transport Routes)",
-        "labelEn": "Terrasses agricoles incas - Plan 08 (Transport Routes)"
+        "driveId": "media/sujets/S-58/S58-08-chantier-terrasse-inca-anden-vallee-sacr.jpg",
+        "r2Url": "media/sujets/S-58/S58-08-chantier-terrasse-inca-anden-vallee-sacr.jpg",
+        "code": "08 · Mur thermique",
+        "fileName": "S58-08-chantier-terrasse-inca-anden-vallee-sacr.jpg",
+        "labelFr": "Chantier d'une terrasse inca (andén) dans la Vallée Sacrée : mur thermique en pierre sèche, drain de galets et apport d'humus",
+        "labelEn": "Chantier d'une terrasse inca (andén) dans la Vallée Sacrée : mur thermique en pierre sèche, drain de galets et apport d'humus"
       },
       {
-        "driveId": "media/sujets/S-58/F09.jpg",
-        "r2Url": "media/sujets/S-58/F09.jpg",
-        "code": "S-58 F09",
-        "labelFr": "Terrasses agricoles incas - Plan 09 (Vie Alimentation)",
-        "labelEn": "Terrasses agricoles incas - Plan 09 (Vie Alimentation)"
+        "driveId": "media/sujets/S-58/S58-09-caravane-lamas-bates-sacs-laine-tissee.jpg",
+        "r2Url": "media/sujets/S-58/S58-09-caravane-lamas-bates-sacs-laine-tissee.jpg",
+        "code": "09 · Caravane de lamas",
+        "fileName": "S58-09-caravane-lamas-bates-sacs-laine-tissee.jpg",
+        "labelFr": "Caravane de lamas bâtés de sacs en laine tissée gravissant un sentier dallé entre les terrasses vers les greniers qullqa",
+        "labelEn": "Caravane de lamas bâtés de sacs en laine tissée gravissant un sentier dallé entre les terrasses vers les greniers qullqa"
       },
       {
-        "driveId": "media/sujets/S-58/F10.jpg",
-        "r2Url": "media/sujets/S-58/F10.jpg",
-        "code": "S-58 F10",
-        "labelFr": "Terrasses agricoles incas - Plan 10 (Perspective Temps)",
-        "labelEn": "Terrasses agricoles incas - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/S-58/S58-10-devant-greniers-ventiles-etat-qullqas-co.jpg",
+        "r2Url": "media/sujets/S-58/S58-10-devant-greniers-ventiles-etat-qullqas-co.jpg",
+        "code": "10 · Le comptable impéri.",
+        "fileName": "S58-10-devant-greniers-ventiles-etat-qullqas-co.jpg",
+        "labelFr": "Devant les greniers ventilés d'État (qullqas) : le comptable impérial au khipu enregistrant les récoltes des familles paysannes",
+        "labelEn": "Devant les greniers ventilés d'État (qullqas) : le comptable impérial au khipu enregistrant les récoltes des familles paysannes"
       }
     ],
     "code": "S-58",
@@ -2132,74 +2369,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-18/F01.jpg",
-        "r2Url": "media/sujets/S-18/F01.jpg",
-        "code": "S-18 F01",
-        "labelFr": "Le mécanisme d'Anticythère - Plan 01 (Outillage Savoir)",
-        "labelEn": "Le mécanisme d'Anticythère - Plan 01 (Outillage Savoir)"
+        "driveId": "media/sujets/S-18/S18-01-printemps-1901-falaises-anticythere-remo.jpg",
+        "r2Url": "media/sujets/S-18/S18-01-printemps-1901-falaises-anticythere-remo.jpg",
+        "code": "01 · Remontée",
+        "fileName": "S18-01-printemps-1901-falaises-anticythere-remo.jpg",
+        "labelFr": "Printemps 1901 sous les falaises d'Anticythère : remontée sur le pont du caïque des fragments de bronze vert-de-gris et statues",
+        "labelEn": "Printemps 1901 sous les falaises d'Anticythère : remontée sur le pont du caïque des fragments de bronze vert-de-gris et statues"
       },
       {
-        "driveId": "media/sujets/S-18/F02.jpg",
-        "r2Url": "media/sujets/S-18/F02.jpg",
-        "code": "S-18 F02",
-        "labelFr": "Le mécanisme d'Anticythère - Plan 02 (Chantier Metiers)",
-        "labelEn": "Le mécanisme d'Anticythère - Plan 02 (Chantier Metiers)"
+        "driveId": "media/sujets/S-18/S18-02-atelier-astronomique-rhodes-v-100-av.jpg",
+        "r2Url": "media/sujets/S-18/S18-02-atelier-astronomique-rhodes-v-100-av.jpg",
+        "code": "02 · Mécanicien grec tai.",
+        "fileName": "S18-02-atelier-astronomique-rhodes-v-100-av.jpg",
+        "labelFr": "Atelier astronomique de Rhodes (v. 100 av. J.-C.) : mécanicien grec taillant à la lime les dents triangulaires d'une roue de bronze",
+        "labelEn": "Atelier astronomique de Rhodes (v. 100 av. J.-C.) : mécanicien grec taillant à la lime les dents triangulaires d'une roue de bronze"
       },
       {
-        "driveId": "media/sujets/S-18/F03.jpg",
-        "r2Url": "media/sujets/S-18/F03.jpg",
-        "code": "S-18 F03",
-        "labelFr": "Le mécanisme d'Anticythère - Plan 03 (Chantier Metiers)",
-        "labelEn": "Le mécanisme d'Anticythère - Plan 03 (Chantier Metiers)"
+        "driveId": "media/sujets/S-18/S18-03-cur-mecanisme-anticythere-montage-genial.jpg",
+        "r2Url": "media/sujets/S-18/S18-03-cur-mecanisme-anticythere-montage-genial.jpg",
+        "code": "03 · Montage du génial",
+        "fileName": "S18-03-cur-mecanisme-anticythere-montage-genial.jpg",
+        "labelFr": "Au cœur du mécanisme d'Anticythère : montage du génial engrenage excentrique à goupille et fente reproduisant l'orbite elliptique de la Lune",
+        "labelEn": "Au cœur du mécanisme d'Anticythère : montage du génial engrenage excentrique à goupille et fente reproduisant l'orbite elliptique de la Lune"
       },
       {
-        "driveId": "media/sujets/S-18/F04.jpg",
-        "r2Url": "media/sujets/S-18/F04.jpg",
-        "code": "S-18 F04",
-        "labelFr": "Le mécanisme d'Anticythère - Plan 04 (Mecanisme Action)",
-        "labelEn": "Le mécanisme d'Anticythère - Plan 04 (Mecanisme Action)"
+        "driveId": "media/sujets/S-18/S18-04-65-av-j-c-chargement-coffret.jpg",
+        "r2Url": "media/sujets/S-18/S18-04-65-av-j-c-chargement-coffret.jpg",
+        "code": "04 · Vers 65 av.",
+        "fileName": "S18-04-65-av-j-c-chargement-coffret.jpg",
+        "labelFr": "Vers 65 av. J.-C. : chargement du coffret scientifique aux côtés de statues de bronze et d'amphores sur le grand navire marchand d'Anticythère",
+        "labelEn": "Vers 65 av. J.-C. : chargement du coffret scientifique aux côtés de statues de bronze et d'amphores sur le grand navire marchand d'Anticythère"
       },
       {
-        "driveId": "media/sujets/S-18/F05.jpg",
-        "r2Url": "media/sujets/S-18/F05.jpg",
-        "code": "S-18 F05",
-        "labelFr": "Le mécanisme d'Anticythère - Plan 05 (Mecanisme Action)",
-        "labelEn": "Le mécanisme d'Anticythère - Plan 05 (Mecanisme Action)"
+        "driveId": "media/sujets/S-18/S18-05-17-mai-1902-musee-national-athenes.jpg",
+        "r2Url": "media/sujets/S-18/S18-05-17-mai-1902-musee-national-athenes.jpg",
+        "code": "05 · L'archéologue Valer.",
+        "fileName": "S18-05-17-mai-1902-musee-national-athenes.jpg",
+        "labelFr": "17 mai 1902 au Musée national d'Athènes : l'archéologue Valerios Stais repérant la roue dentée et les inscriptions dans le bloc fendu",
+        "labelEn": "17 mai 1902 au Musée national d'Athènes : l'archéologue Valerios Stais repérant la roue dentée et les inscriptions dans le bloc fendu"
       },
       {
-        "driveId": "media/sujets/S-18/F06.jpg",
-        "r2Url": "media/sujets/S-18/F06.jpg",
-        "code": "S-18 F06",
-        "labelFr": "Le mécanisme d'Anticythère - Plan 06 (Mecanisme Action)",
-        "labelEn": "Le mécanisme d'Anticythère - Plan 06 (Mecanisme Action)"
+        "driveId": "media/sujets/S-18/S18-06-fragment-authentique-apres-deux-millenai.jpg",
+        "r2Url": "media/sujets/S-18/S18-06-fragment-authentique-apres-deux-millenai.jpg",
+        "code": "06 · La grande roue",
+        "fileName": "S18-06-fragment-authentique-apres-deux-millenai.jpg",
+        "labelFr": "Le Fragment A authentique après deux millénaires sous la mer : la grande roue à quatre rayons en bronze patiné vert émeraude",
+        "labelEn": "Le Fragment A authentique après deux millénaires sous la mer : la grande roue à quatre rayons en bronze patiné vert émeraude"
       },
       {
-        "driveId": "media/sujets/S-18/F07.jpg",
-        "r2Url": "media/sujets/S-18/F07.jpg",
-        "code": "S-18 F07",
-        "labelFr": "Le mécanisme d'Anticythère - Plan 07 (Mecanisme Action)",
-        "labelEn": "Le mécanisme d'Anticythère - Plan 07 (Mecanisme Action)"
+        "driveId": "media/sujets/S-18/S18-07-ecole-astronomique-posidonios-rhodes-dem.jpg",
+        "r2Url": "media/sujets/S-18/S18-07-ecole-astronomique-posidonios-rhodes-dem.jpg",
+        "code": "07 · Démonstration",
+        "fileName": "S18-07-ecole-astronomique-posidonios-rhodes-dem.jpg",
+        "labelFr": "À l'école astronomique de Posidonios à Rhodes : démonstration de la petite sphère lunaire mi-argent mi-noire devant érudits et armateurs",
+        "labelEn": "À l'école astronomique de Posidonios à Rhodes : démonstration de la petite sphère lunaire mi-argent mi-noire devant érudits et armateurs"
       },
       {
-        "driveId": "media/sujets/S-18/F08.jpg",
-        "r2Url": "media/sujets/S-18/F08.jpg",
-        "code": "S-18 F08",
-        "labelFr": "Le mécanisme d'Anticythère - Plan 08 (Mecanisme Action)",
-        "labelEn": "Le mécanisme d'Anticythère - Plan 08 (Mecanisme Action)"
+        "driveId": "media/sujets/S-18/S18-08-repas-midi-entre-artisans-bronziers-mari.jpg",
+        "r2Url": "media/sujets/S-18/S18-08-repas-midi-entre-artisans-bronziers-mari.jpg",
+        "code": "08 · Pain d'orge, poulpe",
+        "fileName": "S18-08-repas-midi-entre-artisans-bronziers-mari.jpg",
+        "labelFr": "Repas de midi entre artisans bronziers et marins à Rhodes : pain d'orge, poulpe grillé, fèves, fromage de chèvre, figues et olives",
+        "labelEn": "Repas de midi entre artisans bronziers et marins à Rhodes : pain d'orge, poulpe grillé, fèves, fromage de chèvre, figues et olives"
       },
       {
-        "driveId": "media/sujets/S-18/F09.jpg",
-        "r2Url": "media/sujets/S-18/F09.jpg",
-        "code": "S-18 F09",
-        "labelFr": "Le mécanisme d'Anticythère - Plan 09 (Mecanisme Action)",
-        "labelEn": "Le mécanisme d'Anticythère - Plan 09 (Mecanisme Action)"
+        "driveId": "media/sujets/S-18/S18-09-ile-symi-1900-familles-toutes-generation.jpg",
+        "r2Url": "media/sujets/S-18/S18-09-ile-symi-1900-familles-toutes-generation.jpg",
+        "code": "09 · Île de Symi",
+        "fileName": "S18-09-ile-symi-1900-familles-toutes-generation.jpg",
+        "labelFr": "Île de Symi en 1900 : familles toutes générations saluant le départ des caïques de plongeurs d'éponges du capitaine Kontos",
+        "labelEn": "Île de Symi en 1900 : familles toutes générations saluant le départ des caïques de plongeurs d'éponges du capitaine Kontos"
       },
       {
-        "driveId": "media/sujets/S-18/F10.jpg",
-        "r2Url": "media/sujets/S-18/F10.jpg",
-        "code": "S-18 F10",
-        "labelFr": "Le mécanisme d'Anticythère - Plan 10 (Mecanisme Action)",
-        "labelEn": "Le mécanisme d'Anticythère - Plan 10 (Mecanisme Action)"
+        "driveId": "media/sujets/S-18/S18-10-gravure-burin-fin-cadrans-arriere-spiral.jpg",
+        "r2Url": "media/sujets/S-18/S18-10-gravure-burin-fin-cadrans-arriere-spiral.jpg",
+        "code": "10 · Cycle d'éclipses",
+        "fileName": "S18-10-gravure-burin-fin-cadrans-arriere-spiral.jpg",
+        "labelFr": "Gravure au burin fin des cadrans arrière en spirale : cycle d'éclipses de Saros et petit cadran des Jeux olympiques et pythiques",
+        "labelEn": "Gravure au burin fin des cadrans arrière en spirale : cycle d'éclipses de Saros et petit cadran des Jeux olympiques et pythiques"
       }
     ],
     "code": "S-18",
@@ -2222,74 +2469,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-07/F01.jpg",
-        "r2Url": "media/sujets/S-07/F01.jpg",
-        "code": "S-07 F01",
-        "labelFr": "Centralia - Plan 01 (Lieu Territoire)",
-        "labelEn": "Centralia - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-07/S07-01-centralia-aujourd-hui-reprise-foret-chem.jpg",
+        "r2Url": "media/sujets/S-07/S07-01-centralia-aujourd-hui-reprise-foret-chem.jpg",
+        "code": "01 · Cheminées d'évent m.",
+        "fileName": "S07-01-centralia-aujourd-hui-reprise-foret-chem.jpg",
+        "labelFr": "Centralia aujourd'hui reprise par la forêt : cheminées d'évent métalliques fumant doucement au milieu des anciens quadrillages de rues",
+        "labelEn": "Centralia aujourd'hui reprise par la forêt : cheminées d'évent métalliques fumant doucement au milieu des anciens quadrillages de rues"
       },
       {
-        "driveId": "media/sujets/S-07/F03.jpg",
-        "r2Url": "media/sujets/S-07/F03.jpg",
-        "code": "S-07 F02",
+        "driveId": "media/sujets/S-07/S07-02-centralia-vivante-1955-pennsylvanie-mais.jpg",
+        "r2Url": "media/sujets/S-07/S07-02-centralia-vivante-1955-pennsylvanie-mais.jpg",
+        "code": "02 · Maisons en bois",
+        "fileName": "S07-02-centralia-vivante-1955-pennsylvanie-mais.jpg",
+        "labelFr": "Centralia vivante vers 1955 en Pennsylvanie : maisons en bois peintes, mineurs d'anthracite et chevalement charbonnier",
+        "labelEn": "Centralia vivante vers 1955 en Pennsylvanie : maisons en bois peintes, mineurs d'anthracite et chevalement charbonnier"
+      },
+      {
+        "driveId": "media/sujets/S-07/S07-03-rues-centralia-annees-1950-mineurs-anthr.jpg",
+        "r2Url": "media/sujets/S-07/S07-03-rues-centralia-annees-1950-mineurs-anthr.jpg",
+        "code": "03 · Sous les rues",
+        "fileName": "S07-03-rues-centralia-annees-1950-mineurs-anthr.jpg",
         "labelFr": "Sous les rues de Centralia (années 1950) : mineurs d'anthracite étayant une galerie inclinée de la veine Buck Mountain",
         "labelEn": "Sous les rues de Centralia (années 1950) : mineurs d'anthracite étayant une galerie inclinée de la veine Buck Mountain"
       },
       {
-        "driveId": "media/sujets/S-07/F04.jpg",
-        "r2Url": "media/sujets/S-07/F04.jpg",
-        "code": "S-07 F02",
-        "labelFr": "Centralia - Plan 02 (Lieu Territoire)",
-        "labelEn": "Centralia - Plan 02 (Lieu Territoire)"
-      },
-      {
-        "driveId": "media/sujets/S-07/F05.jpg",
-        "r2Url": "media/sujets/S-07/F05.jpg",
-        "code": "S-07 F03",
+        "driveId": "media/sujets/S-07/S07-04-mai-1962-lisiere-centralia-fumee-s.jpg",
+        "r2Url": "media/sujets/S-07/S07-04-mai-1962-lisiere-centralia-fumee-s.jpg",
+        "code": "04 · La fumée s'infiltra.",
+        "fileName": "S07-04-mai-1962-lisiere-centralia-fumee-s.jpg",
         "labelFr": "Mai 1962 à la lisière de Centralia : la fumée s'infiltrant depuis l'ancienne fosse à ciel ouvert dans l'affleurement de charbon",
         "labelEn": "Mai 1962 à la lisière de Centralia : la fumée s'infiltrant depuis l'ancienne fosse à ciel ouvert dans l'affleurement de charbon"
       },
       {
-        "driveId": "media/sujets/S-07/F06.jpg",
-        "r2Url": "media/sujets/S-07/F06.jpg",
-        "code": "S-07 F03",
-        "labelFr": "Centralia - Plan 03 (Outillage Savoir)",
-        "labelEn": "Centralia - Plan 03 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-07/F07.jpg",
-        "r2Url": "media/sujets/S-07/F07.jpg",
-        "code": "S-07 F04",
+        "driveId": "media/sujets/S-07/S07-05-hiver-1979-centralia-ingenieurs-mines-me.jpg",
+        "r2Url": "media/sujets/S-07/S07-05-hiver-1979-centralia-ingenieurs-mines-me.jpg",
+        "code": "05 · Hiver 1979",
+        "fileName": "S07-05-hiver-1979-centralia-ingenieurs-mines-me.jpg",
         "labelFr": "Hiver 1979 à Centralia : ingénieurs des mines mesurant plus de 400 degrés dans les tuyaux de sondage fumants devant les maisons",
         "labelEn": "Hiver 1979 à Centralia : ingénieurs des mines mesurant plus de 400 degrés dans les tuyaux de sondage fumants devant les maisons"
       },
       {
-        "driveId": "media/sujets/S-07/F11.jpg",
-        "r2Url": "media/sujets/S-07/F11.jpg",
-        "code": "S-07 F06",
+        "driveId": "media/sujets/S-07/S07-06-alerte-souterraine-1979-1981-controle-te.jpg",
+        "r2Url": "media/sujets/S-07/S07-06-alerte-souterraine-1979-1981-controle-te.jpg",
+        "code": "06 · Alerte souterraine",
+        "fileName": "S07-06-alerte-souterraine-1979-1981-controle-te.jpg",
+        "labelFr": "Alerte souterraine (1979--1981) : contrôle de la température et détecteurs de monoxyde de carbone dans les caves de Centralia",
+        "labelEn": "Alerte souterraine (1979--1981) : contrôle de la température et détecteurs de monoxyde de carbone dans les caves de Centralia"
+      },
+      {
+        "driveId": "media/sujets/S-07/S07-07-derniers-hivers-habites-centralia-v-1982.jpg",
+        "r2Url": "media/sujets/S-07/S07-07-derniers-hivers-habites-centralia-v-1982.jpg",
+        "code": "07 · Souper familial pen.",
+        "fileName": "S07-07-derniers-hivers-habites-centralia-v-1982.jpg",
         "labelFr": "Derniers hivers habités à Centralia (v. 1982) : souper familial pennsylvanien autour du ragoût chaud pendant que la cour fume dehors",
         "labelEn": "Derniers hivers habités à Centralia (v. 1982) : souper familial pennsylvanien autour du ragoût chaud pendant que la cour fume dehors"
       },
       {
-        "driveId": "media/sujets/S-07/F13.jpg",
-        "r2Url": "media/sujets/S-07/F13.jpg",
-        "code": "S-07 F07",
-        "labelFr": "Centralia - Plan 07 (Generations Famille)",
-        "labelEn": "Centralia - Plan 07 (Generations Famille)"
-      },
-      {
-        "driveId": "media/sujets/S-07/F15.jpg",
-        "r2Url": "media/sujets/S-07/F15.jpg",
-        "code": "S-07 F08",
-        "labelFr": "Centralia - Plan 08 (Generations Famille)",
-        "labelEn": "Centralia - Plan 08 (Generations Famille)"
-      },
-      {
-        "driveId": "media/sujets/S-07/F17.jpg",
-        "r2Url": "media/sujets/S-07/F17.jpg",
-        "code": "S-07 F09",
+        "driveId": "media/sujets/S-07/S07-08-fermeture-definitive-route-61-centralia.jpg",
+        "r2Url": "media/sujets/S-07/S07-08-fermeture-definitive-route-61-centralia.jpg",
+        "code": "08 · L'asphalte soulevé",
+        "fileName": "S07-08-fermeture-definitive-route-61-centralia.jpg",
         "labelFr": "Fermeture définitive de la Route 61 à Centralia (1993) : l'asphalte soulevé et fendu par l'affaissement des galeries consumées",
         "labelEn": "Fermeture définitive de la Route 61 à Centralia (1993) : l'asphalte soulevé et fendu par l'affaissement des galeries consumées"
+      },
+      {
+        "driveId": "media/sujets/S-07/S07-09-evacuation-progressive-centralia-1984-fa.jpg",
+        "r2Url": "media/sujets/S-07/S07-09-evacuation-progressive-centralia-1984-fa.jpg",
+        "code": "09 · Familles toutes gén.",
+        "fileName": "S07-09-evacuation-progressive-centralia-1984-fa.jpg",
+        "labelFr": "Évacuation progressive de Centralia (1984) : familles toutes générations chargeant leurs meubles devant les murs étayés de briques",
+        "labelEn": "Évacuation progressive de Centralia (1984) : familles toutes générations chargeant leurs meubles devant les murs étayés de briques"
+      },
+      {
+        "driveId": "media/sujets/S-07/S07-10-reunion-decisive-salle-municipale-1983-i.jpg",
+        "r2Url": "media/sujets/S-07/S07-10-reunion-decisive-salle-municipale-1983-i.jpg",
+        "code": "10 · Ingénieurs fédéraux.",
+        "fileName": "S07-10-reunion-decisive-salle-municipale-1983-i.jpg",
+        "labelFr": "Réunion décisive à la salle municipale (1983) : ingénieurs fédéraux dépliant les plans des galeries en feu devant les familles ouvrières",
+        "labelEn": "Réunion décisive à la salle municipale (1983) : ingénieurs fédéraux dépliant les plans des galeries en feu devant les familles ouvrières"
       }
     ],
     "code": "S-07",
@@ -2616,74 +2873,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-51/F01.jpg",
-        "r2Url": "media/sujets/S-51/F01.jpg",
-        "code": "S-51 F01",
-        "labelFr": "Maçons grecs ajustant au fil à plomb les blocs courbes sans mortier du grand mur polygonal parasismique de Delphes (VIe s. av. J.-C.)",
-        "labelEn": "Maçons grecs ajustant au fil à plomb les blocs courbes sans mortier du grand mur polygonal parasismique de Delphes (VIe s. av. J.-C.)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F02.jpg",
-        "r2Url": "media/sujets/S-51/F02.jpg",
-        "code": "S-51 F01",
-        "labelFr": "Oracle de Delphes - Plan 01 (Outillage Savoir)",
-        "labelEn": "Oracle de Delphes - Plan 01 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F03.jpg",
-        "r2Url": "media/sujets/S-51/F03.jpg",
-        "code": "S-51 F02",
-        "labelFr": "Dans l'adyton du temple d'Apollon à Delphes : la Pythie sur le haut trépied de bronze, rameau de laurier et prêtres (Ve s. av. J.-C.)",
-        "labelEn": "Dans l'adyton du temple d'Apollon à Delphes : la Pythie sur le haut trépied de bronze, rameau de laurier et prêtres (Ve s. av. J.-C.)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F05.jpg",
-        "r2Url": "media/sujets/S-51/F05.jpg",
-        "code": "S-51 F03",
-        "labelFr": "Oracle de Delphes - Plan 03 (Scene Histoire)",
-        "labelEn": "Oracle de Delphes - Plan 03 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F07.jpg",
-        "r2Url": "media/sujets/S-51/F07.jpg",
-        "code": "S-51 F04",
-        "labelFr": "Halte des pèlerins sous les oliviers de Delphes : galettes d'orge maza, fromage de chèvre, figues, miel et amphores",
-        "labelEn": "Halte des pèlerins sous les oliviers de Delphes : galettes d'orge maza, fromage de chèvre, figues, miel et amphores"
-      },
-      {
-        "driveId": "media/sujets/S-51/F08.jpg",
-        "r2Url": "media/sujets/S-51/F08.jpg",
-        "code": "S-51 F04",
-        "labelFr": "Oracle de Delphes - Plan 04 (Scene Histoire)",
-        "labelEn": "Oracle de Delphes - Plan 04 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F10.jpg",
-        "r2Url": "media/sujets/S-51/F10.jpg",
-        "code": "S-51 F05",
-        "labelFr": "Oracle de Delphes - Plan 05 (Transport Routes)",
-        "labelEn": "Oracle de Delphes - Plan 05 (Transport Routes)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F13.jpg",
-        "r2Url": "media/sujets/S-51/F13.jpg",
-        "code": "S-51 F07",
-        "labelFr": "Oracle de Delphes - Plan 07 (Generations Famille)",
-        "labelEn": "Oracle de Delphes - Plan 07 (Generations Famille)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F14.jpg",
-        "r2Url": "media/sujets/S-51/F14.jpg",
-        "code": "S-51 F07",
+        "driveId": "media/sujets/S-51/S51-01-vue-plongeante-hauteur-yeux-depuis-gradi.jpg",
+        "r2Url": "media/sujets/S-51/S51-01-vue-plongeante-hauteur-yeux-depuis-gradi.jpg",
+        "code": "01 · Vue plongeante",
+        "fileName": "S51-01-vue-plongeante-hauteur-yeux-depuis-gradi.jpg",
         "labelFr": "Vue plongeante à hauteur d'yeux depuis les gradins calcaires du théâtre de Delphes sur le temple d'Apollon en couleurs",
         "labelEn": "Vue plongeante à hauteur d'yeux depuis les gradins calcaires du théâtre de Delphes sur le temple d'Apollon en couleurs"
       },
       {
-        "driveId": "media/sujets/S-51/F17.jpg",
-        "r2Url": "media/sujets/S-51/F17.jpg",
-        "code": "S-51 F09",
+        "driveId": "media/sujets/S-51/S51-02-lumiere-aube-pronaos-dorique-temple-apol.jpg",
+        "r2Url": "media/sujets/S-51/S51-02-lumiere-aube-pronaos-dorique-temple-apol.jpg",
+        "code": "02 · Lumière de l'aube",
+        "fileName": "S51-02-lumiere-aube-pronaos-dorique-temple-apol.jpg",
         "labelFr": "Lumière de l'aube sur le pronaos dorique du temple d'Apollon et l'autel de Chios au cœur du sanctuaire de Delphes",
         "labelEn": "Lumière de l'aube sur le pronaos dorique du temple d'Apollon et l'autel de Chios au cœur du sanctuaire de Delphes"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-03-stade-superieur-delphes-falaises-prepara.jpg",
+        "r2Url": "media/sujets/S-51/S51-03-stade-superieur-delphes-falaises-prepara.jpg",
+        "code": "03 · Préparation",
+        "fileName": "S51-03-stade-superieur-delphes-falaises-prepara.jpg",
+        "labelFr": "Au stade supérieur de Delphes sous les falaises : préparation de la piste en terre battue pour les Jeux Pythiques",
+        "labelEn": "Au stade supérieur de Delphes sous les falaises : préparation de la piste en terre battue pour les Jeux Pythiques"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-04-ablutions-rituelles-fontaine-castalie-ta.jpg",
+        "r2Url": "media/sujets/S-51/S51-04-ablutions-rituelles-fontaine-castalie-ta.jpg",
+        "code": "04 · Aîné, mère",
+        "fileName": "S51-04-ablutions-rituelles-fontaine-castalie-ta.jpg",
+        "labelFr": "Ablutions rituelles à la fontaine Castalie taillée dans la gorge rocheuse de Delphes : aîné, mère et enfants",
+        "labelEn": "Ablutions rituelles à la fontaine Castalie taillée dans la gorge rocheuse de Delphes : aîné, mère et enfants"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-05-halte-pelerins-oliviers-delphes-galettes.jpg",
+        "r2Url": "media/sujets/S-51/S51-05-halte-pelerins-oliviers-delphes-galettes.jpg",
+        "code": "05 · Galettes d'orge maz.",
+        "fileName": "S51-05-halte-pelerins-oliviers-delphes-galettes.jpg",
+        "labelFr": "Halte des pèlerins sous les oliviers de Delphes : galettes d'orge maza, fromage de chèvre, figues, miel et amphores",
+        "labelEn": "Halte des pèlerins sous les oliviers de Delphes : galettes d'orge maza, fromage de chèvre, figues, miel et amphores"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-06-bronziers-grecs-ciselant-assemblant-trep.jpg",
+        "r2Url": "media/sujets/S-51/S51-06-bronziers-grecs-ciselant-assemblant-trep.jpg",
+        "code": "06 · Bronziers grecs cis.",
+        "fileName": "S51-06-bronziers-grecs-ciselant-assemblant-trep.jpg",
+        "labelFr": "Bronziers grecs ciselant et assemblant un trépied votif et l'Omphalos sculpté dans un atelier de Delphes",
+        "labelEn": "Bronziers grecs ciselant et assemblant un trépied votif et l'Omphalos sculpté dans un atelier de Delphes"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-07-macons-grecs-ajustant-fil-plomb-blocs.jpg",
+        "r2Url": "media/sujets/S-51/S51-07-macons-grecs-ajustant-fil-plomb-blocs.jpg",
+        "code": "07 · Maçons grecs ajusta.",
+        "fileName": "S51-07-macons-grecs-ajustant-fil-plomb-blocs.jpg",
+        "labelFr": "Maçons grecs ajustant au fil à plomb les blocs courbes sans mortier du grand mur polygonal parasismique de Delphes (VIe s. av. J.-C.)",
+        "labelEn": "Maçons grecs ajustant au fil à plomb les blocs courbes sans mortier du grand mur polygonal parasismique de Delphes (VIe s. av. J.-C.)"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-08-caravane-mules-charrettes-bufs-montant-p.jpg",
+        "r2Url": "media/sujets/S-51/S51-08-caravane-mules-charrettes-bufs-montant-p.jpg",
+        "code": "08 · Caravane de mules",
+        "fileName": "S51-08-caravane-mules-charrettes-bufs-montant-p.jpg",
+        "labelFr": "Caravane de mules et de charrettes à bœufs montant du port de Kirrha à travers la mer d'oliviers vers Delphes",
+        "labelEn": "Caravane de mules et de charrettes à bœufs montant du port de Kirrha à travers la mer d'oliviers vers Delphes"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-09-adyton-temple-apollon-delphes-pythie-hau.jpg",
+        "r2Url": "media/sujets/S-51/S51-09-adyton-temple-apollon-delphes-pythie-hau.jpg",
+        "code": "09 · La Pythie",
+        "fileName": "S51-09-adyton-temple-apollon-delphes-pythie-hau.jpg",
+        "labelFr": "Dans l'adyton du temple d'Apollon à Delphes : la Pythie sur le haut trépied de bronze, rameau de laurier et prêtres (Ve s. av. J.-C.)",
+        "labelEn": "Dans l'adyton du temple d'Apollon à Delphes : la Pythie sur le haut trépied de bronze, rameau de laurier et prêtres (Ve s. av. J.-C.)"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-10-procession-diplomatique-gravissant-voie.jpg",
+        "r2Url": "media/sujets/S-51/S51-10-procession-diplomatique-gravissant-voie.jpg",
+        "code": "10 · Procession diplomat.",
+        "fileName": "S51-10-procession-diplomatique-gravissant-voie.jpg",
+        "labelFr": "Procession diplomatique gravissant la Voie Sacrée pavée devant le Trésor des Athéniens et les ex-voto de bronze",
+        "labelEn": "Procession diplomatique gravissant la Voie Sacrée pavée devant le Trésor des Athéniens et les ex-voto de bronze"
       }
     ],
     "code": "S-51",
@@ -2991,74 +3258,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-30/F01.jpg",
-        "r2Url": "media/sujets/S-30/F01.jpg",
-        "code": "S-30 F01",
-        "labelFr": "Chute de Constantinople - Plan 01 (Lieu Territoire)",
-        "labelEn": "Chute de Constantinople - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-30/S30-01-coupe-vivante-triple-enceinte-theodosien.jpg",
+        "r2Url": "media/sujets/S-30/S30-01-coupe-vivante-triple-enceinte-theodosien.jpg",
+        "code": "01 · Fossé, avant-mur",
+        "fileName": "S30-01-coupe-vivante-triple-enceinte-theodosien.jpg",
+        "labelFr": "Coupe vivante de la triple enceinte théodosienne de Constantinople (1453) : fossé, avant-mur et chaînages de brique rouge",
+        "labelEn": "Coupe vivante de la triple enceinte théodosienne de Constantinople (1453) : fossé, avant-mur et chaînages de brique rouge"
       },
       {
-        "driveId": "media/sujets/S-30/F02.jpg",
-        "r2Url": "media/sujets/S-30/F02.jpg",
-        "code": "S-30 F02",
-        "labelFr": "Chute de Constantinople - Plan 02 (Lieu Territoire)",
-        "labelEn": "Chute de Constantinople - Plan 02 (Lieu Territoire)"
+        "driveId": "media/sujets/S-30/S30-02-grande-chaine-fer-forge-soutenue-radeaux.jpg",
+        "r2Url": "media/sujets/S-30/S30-02-grande-chaine-fer-forge-soutenue-radeaux.jpg",
+        "code": "02 · Grande chaîne",
+        "fileName": "S30-02-grande-chaine-fer-forge-soutenue-radeaux.jpg",
+        "labelFr": "La grande chaîne en fer forgé soutenue par des radeaux de bois verrouillant l'entrée de la Corne d'Or (avril 1453)",
+        "labelEn": "La grande chaîne en fer forgé soutenue par des radeaux de bois verrouillant l'entrée de la Corne d'Or (avril 1453)"
       },
       {
-        "driveId": "media/sujets/S-30/F03.jpg",
-        "r2Url": "media/sujets/S-30/F03.jpg",
-        "code": "S-30 F03",
-        "labelFr": "Chute de Constantinople - Plan 03 (Outillage Savoir)",
-        "labelEn": "Chute de Constantinople - Plan 03 (Outillage Savoir)"
+        "driveId": "media/sujets/S-30/S30-03-forteresse-rumeli-hisari-controlant-goul.jpg",
+        "r2Url": "media/sujets/S-30/S30-03-forteresse-rumeli-hisari-controlant-goul.jpg",
+        "code": "03 · Forteresse de Rumeli",
+        "fileName": "S30-03-forteresse-rumeli-hisari-controlant-goul.jpg",
+        "labelFr": "La forteresse de Rumeli Hisari contrôlant le goulet le plus étroit du Bosphore entre l'Asie et l'Europe (1452--1453)",
+        "labelEn": "La forteresse de Rumeli Hisari contrôlant le goulet le plus étroit du Bosphore entre l'Asie et l'Europe (1452--1453)"
       },
       {
-        "driveId": "media/sujets/S-30/F04.jpg",
-        "r2Url": "media/sujets/S-30/F04.jpg",
-        "code": "S-30 F04",
-        "labelFr": "Chute de Constantinople - Plan 04 (Chantier Metiers)",
-        "labelEn": "Chute de Constantinople - Plan 04 (Chantier Metiers)"
+        "driveId": "media/sujets/S-30/S30-04-chemin-ronde-saint-romain-constantin-xi.jpg",
+        "r2Url": "media/sujets/S-30/S30-04-chemin-ronde-saint-romain-constantin-xi.jpg",
+        "code": "04 · Constantin XI, capi.",
+        "fileName": "S30-04-chemin-ronde-saint-romain-constantin-xi.jpg",
+        "labelFr": "Sur le chemin de ronde de Saint-Romain : Constantin XI, capitaines génois en armure milanaise et artisans volontaires",
+        "labelEn": "Sur le chemin de ronde de Saint-Romain : Constantin XI, capitaines génois en armure milanaise et artisans volontaires"
       },
       {
-        "driveId": "media/sujets/S-30/F05.jpg",
-        "r2Url": "media/sujets/S-30/F05.jpg",
-        "code": "S-30 F05",
-        "labelFr": "Chute de Constantinople - Plan 05 (Scene Histoire)",
-        "labelEn": "Chute de Constantinople - Plan 05 (Scene Histoire)"
+        "driveId": "media/sujets/S-30/S30-05-aube-22-avril-1453-bufs-marins.jpg",
+        "r2Url": "media/sujets/S-30/S30-05-aube-22-avril-1453-bufs-marins.jpg",
+        "code": "05 · Aube du 22",
+        "fileName": "S30-05-aube-22-avril-1453-bufs-marins.jpg",
+        "labelFr": "Aube du 22 avril 1453 : bœufs et marins ottomans hissant les fustes sur une voie de madriers graissés par-dessus Galata",
+        "labelEn": "Aube du 22 avril 1453 : bœufs et marins ottomans hissant les fustes sur une voie de madriers graissés par-dessus Galata"
       },
       {
-        "driveId": "media/sujets/S-30/F06.jpg",
-        "r2Url": "media/sujets/S-30/F06.jpg",
-        "code": "S-30 F06",
-        "labelFr": "Chute de Constantinople - Plan 06 (Transport Routes)",
-        "labelEn": "Chute de Constantinople - Plan 06 (Transport Routes)"
+        "driveId": "media/sujets/S-30/S30-06-artilleurs-fondeurs-calant-gigantesque-b.jpg",
+        "r2Url": "media/sujets/S-30/S30-06-artilleurs-fondeurs-calant-gigantesque-b.jpg",
+        "code": "06 · Artilleurs et fonde.",
+        "fileName": "S30-06-artilleurs-fondeurs-calant-gigantesque-b.jpg",
+        "labelFr": "Artilleurs et fondeurs calant la gigantesque bombarde de bronze d'Orban et ses boulets de granit face à la porte Saint-Romain",
+        "labelEn": "Artilleurs et fondeurs calant la gigantesque bombarde de bronze d'Orban et ses boulets de granit face à la porte Saint-Romain"
       },
       {
-        "driveId": "media/sujets/S-30/F07.jpg",
-        "r2Url": "media/sujets/S-30/F07.jpg",
-        "code": "S-30 F07",
-        "labelFr": "Chute de Constantinople - Plan 07 (Transport Routes)",
-        "labelEn": "Chute de Constantinople - Plan 07 (Transport Routes)"
+        "driveId": "media/sujets/S-30/S30-07-tailleurs-pierre-calibrant-gabarit-bois.jpg",
+        "r2Url": "media/sujets/S-30/S30-07-tailleurs-pierre-calibrant-gabarit-bois.jpg",
+        "code": "07 · Tailleurs de pierre",
+        "fileName": "S30-07-tailleurs-pierre-calibrant-gabarit-bois.jpg",
+        "labelFr": "Tailleurs de pierre calibrant au gabarit de bois les grands boulets sphériques en granit pour les bombardes de 1453",
+        "labelEn": "Tailleurs de pierre calibrant au gabarit de bois les grands boulets sphériques en granit pour les bombardes de 1453"
       },
       {
-        "driveId": "media/sujets/S-30/F08.jpg",
-        "r2Url": "media/sujets/S-30/F08.jpg",
-        "code": "S-30 F08",
-        "labelFr": "Chute de Constantinople - Plan 08 (Vie Alimentation)",
-        "labelEn": "Chute de Constantinople - Plan 08 (Vie Alimentation)"
+        "driveId": "media/sujets/S-30/S30-08-ravitaillement-famille-constantinople-pe.jpg",
+        "r2Url": "media/sujets/S-30/S30-08-ravitaillement-famille-constantinople-pe.jpg",
+        "code": "08 · Puisage en citerne",
+        "fileName": "S30-08-ravitaillement-famille-constantinople-pe.jpg",
+        "labelFr": "Ravitaillement d'une famille de Constantinople pendant le siège : puisage en citerne voûtée, pain d'orge, olives et poisson salé",
+        "labelEn": "Ravitaillement d'une famille de Constantinople pendant le siège : puisage en citerne voûtée, pain d'orge, olives et poisson salé"
       },
       {
-        "driveId": "media/sujets/S-30/F09.jpg",
-        "r2Url": "media/sujets/S-30/F09.jpg",
-        "code": "S-30 F09",
-        "labelFr": "Chute de Constantinople - Plan 09 (Generations Famille)",
-        "labelEn": "Chute de Constantinople - Plan 09 (Generations Famille)"
+        "driveId": "media/sujets/S-30/S30-09-familles-toutes-generations-reunies-port.jpg",
+        "r2Url": "media/sujets/S-30/S30-09-familles-toutes-generations-reunies-port.jpg",
+        "code": "09 · Familles toutes gén.",
+        "fileName": "S30-09-familles-toutes-generations-reunies-port.jpg",
+        "labelFr": "Familles toutes générations réunies sous les portiques de marbre et de brique de Constantinople au printemps 1453",
+        "labelEn": "Familles toutes générations réunies sous les portiques de marbre et de brique de Constantinople au printemps 1453"
       },
       {
-        "driveId": "media/sujets/S-30/F10.jpg",
-        "r2Url": "media/sujets/S-30/F10.jpg",
-        "code": "S-30 F10",
-        "labelFr": "Chute de Constantinople - Plan 10 (Perspective Temps)",
-        "labelEn": "Chute de Constantinople - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/S-30/S30-10-nuit-breche-lycus-mai-1453-habitants.jpg",
+        "r2Url": "media/sujets/S-30/S30-10-nuit-breche-lycus-mai-1453-habitants.jpg",
+        "code": "10 · Habitants, femmes",
+        "fileName": "S30-10-nuit-breche-lycus-mai-1453-habitants.jpg",
+        "labelFr": "Nuit sur la brèche du Lycus (mai 1453) : habitants, femmes et soldats rebouchant le rempart avec des tonneaux de terre",
+        "labelEn": "Nuit sur la brèche du Lycus (mai 1453) : habitants, femmes et soldats rebouchant le rempart avec des tonneaux de terre"
       }
     ],
     "code": "S-30",
@@ -3480,74 +3757,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-80/F01.jpg",
-        "r2Url": "media/sujets/S-80/F01.jpg",
-        "code": "S-80 F01",
-        "labelFr": "Shibam - Plan 01 (Lieu Territoire)",
-        "labelEn": "Shibam - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-80/S80-01-artisans-polissant-enduit-etanche-chaux.jpg",
+        "r2Url": "media/sujets/S-80/S80-01-artisans-polissant-enduit-etanche-chaux.jpg",
+        "code": "01 · Artisans polissant.",
+        "fileName": "S80-01-artisans-polissant-enduit-etanche-chaux.jpg",
+        "labelFr": "Artisans polissant l'enduit etanche a la chaux blanche (noora) au sommet des maisons-tours de Shibam",
+        "labelEn": "Artisans polissant l'enduit etanche a la chaux blanche (noora) au sommet des maisons-tours de Shibam"
       },
       {
-        "driveId": "media/sujets/S-80/F03.jpg",
-        "r2Url": "media/sujets/S-80/F03.jpg",
-        "code": "S-80 F02",
-        "labelFr": "Shibam - Plan 02 (Chantier Metiers)",
-        "labelEn": "Shibam - Plan 02 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-80/F05.jpg",
-        "r2Url": "media/sujets/S-80/F05.jpg",
-        "code": "S-80 F03",
-        "labelFr": "Shibam - Plan 03 (Chantier Metiers)",
-        "labelEn": "Shibam - Plan 03 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-80/F06.jpg",
-        "r2Url": "media/sujets/S-80/F06.jpg",
-        "code": "S-80 F03",
-        "labelFr": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh",
-        "labelEn": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh"
-      },
-      {
-        "driveId": "media/sujets/S-80/F07.jpg",
-        "r2Url": "media/sujets/S-80/F07.jpg",
-        "code": "S-80 F04",
-        "labelFr": "Shibam - Plan 04 (Scene Histoire)",
-        "labelEn": "Shibam - Plan 04 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-80/F08.jpg",
-        "r2Url": "media/sujets/S-80/F08.jpg",
-        "code": "S-80 F04",
-        "labelFr": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam",
-        "labelEn": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam"
-      },
-      {
-        "driveId": "media/sujets/S-80/F09.jpg",
-        "r2Url": "media/sujets/S-80/F09.jpg",
-        "code": "S-80 F05",
-        "labelFr": "Shibam - Plan 05 (Scene Histoire)",
-        "labelEn": "Shibam - Plan 05 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-80/F10.jpg",
-        "r2Url": "media/sujets/S-80/F10.jpg",
-        "code": "S-80 F05",
+        "driveId": "media/sujets/S-80/S80-02-maitre-macon-mu-allim-marchand-hadrami.jpg",
+        "r2Url": "media/sujets/S-80/S80-02-maitre-macon-mu-allim-marchand-hadrami.jpg",
+        "code": "02 · Maitre macon",
+        "fileName": "S80-02-maitre-macon-mu-allim-marchand-hadrami.jpg",
         "labelFr": "Maitre macon (mu'allim) et marchand hadrami face aux porteurs d'eau dans une ruelle ombragee de Shibam",
         "labelEn": "Maitre macon (mu'allim) et marchand hadrami face aux porteurs d'eau dans une ruelle ombragee de Shibam"
       },
       {
-        "driveId": "media/sujets/S-80/F11.jpg",
-        "r2Url": "media/sujets/S-80/F11.jpg",
-        "code": "S-80 F06",
+        "driveId": "media/sujets/S-80/S80-03-caravane-dromadaires-anes-livrant-poutre.jpg",
+        "r2Url": "media/sujets/S-80/S80-03-caravane-dromadaires-anes-livrant-poutre.jpg",
+        "code": "03 · Caravane de dromada.",
+        "fileName": "S80-03-caravane-dromadaires-anes-livrant-poutre.jpg",
+        "labelFr": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam",
+        "labelEn": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-04-canaux-derivation-crues-saisonnieres-nou.jpg",
+        "r2Url": "media/sujets/S-80/S80-04-canaux-derivation-crues-saisonnieres-nou.jpg",
+        "code": "04 · Canaux de derivation",
+        "fileName": "S80-04-canaux-derivation-crues-saisonnieres-nou.jpg",
+        "labelFr": "Canaux de derivation des crues saisonnieres nourrissant les palmeraies et champs de sorgho sous Shibam",
+        "labelEn": "Canaux de derivation des crues saisonnieres nourrissant les palmeraies et champs de sorgho sous Shibam"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-05-vie-familiale-etage-frais-maison-tour.jpg",
+        "r2Url": "media/sujets/S-80/S80-05-vie-familiale-etage-frais-maison-tour.jpg",
+        "code": "05 · Aine, mere enceinte,",
+        "fileName": "S80-05-vie-familiale-etage-frais-maison-tour.jpg",
+        "labelFr": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh",
+        "labelEn": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-06-shibam-scene-histoire.jpg",
+        "r2Url": "media/sujets/S-80/S80-06-shibam-scene-histoire.jpg",
+        "code": "06 · Shibam · Scene",
+        "fileName": "S80-06-shibam-scene-histoire.jpg",
+        "labelFr": "Shibam · Scene Histoire",
+        "labelEn": "Shibam · Scene Histoire"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-07-moulage-sol-briques-terre-crue-paille.jpg",
+        "r2Url": "media/sujets/S-80/S80-07-moulage-sol-briques-terre-crue-paille.jpg",
+        "code": "07 · Moulage au sol",
+        "fileName": "S80-07-moulage-sol-briques-terre-crue-paille.jpg",
+        "labelFr": "Moulage au sol des briques de terre crue et paille (madar) au pied des remparts de Shibam (XVIe s.)",
+        "labelEn": "Moulage au sol des briques de terre crue et paille (madar) au pied des remparts de Shibam (XVIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-08-menuisiers-hadramis-sculptant-moucharabi.jpg",
+        "r2Url": "media/sujets/S-80/S80-08-menuisiers-hadramis-sculptant-moucharabi.jpg",
+        "code": "08 · Menuisiers hadramis.",
+        "fileName": "S80-08-menuisiers-hadramis-sculptant-moucharabi.jpg",
+        "labelFr": "Menuisiers hadramis sculptant moucharabiehs et serrures a chevilles en bois dur d'ilb a Shibam",
+        "labelEn": "Menuisiers hadramis sculptant moucharabiehs et serrures a chevilles en bois dur d'ilb a Shibam"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-09-cuisine-domestique-shibam-xvie-s-pain.jpg",
+        "r2Url": "media/sujets/S-80/S80-09-cuisine-domestique-shibam-xvie-s-pain.jpg",
+        "code": "09 · Pain plat",
+        "fileName": "S80-09-cuisine-domestique-shibam-xvie-s-pain.jpg",
         "labelFr": "Cuisine domestique a Shibam (XVIe s.) : pain plat au four d'argile tannour, dattes et miel de jujubier",
         "labelEn": "Cuisine domestique a Shibam (XVIe s.) : pain plat au four d'argile tannour, dattes et miel de jujubier"
       },
       {
-        "driveId": "media/sujets/S-80/F12.jpg",
-        "r2Url": "media/sujets/S-80/F12.jpg",
-        "code": "S-80 F06",
-        "labelFr": "Shibam - Plan 06 (Scene Histoire)",
-        "labelEn": "Shibam - Plan 06 (Scene Histoire)"
+        "driveId": "media/sujets/S-80/S80-10-puisage-eau-poulie-bois-remplissage-outr.jpg",
+        "r2Url": "media/sujets/S-80/S80-10-puisage-eau-poulie-bois-remplissage-outr.jpg",
+        "code": "10 · Puisage de l'eau",
+        "fileName": "S80-10-puisage-eau-poulie-bois-remplissage-outr.jpg",
+        "labelFr": "Puisage de l'eau a la poulie de bois et remplissage des outres en peau de chevre au pied des tours de Shibam",
+        "labelEn": "Puisage de l'eau a la poulie de bois et remplissage des outres en peau de chevre au pied des tours de Shibam"
       }
     ],
     "code": "S-80",
@@ -3570,74 +3857,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-81/F01.jpg",
-        "r2Url": "media/sujets/S-81/F01.jpg",
-        "code": "S-81 F01",
-        "labelFr": "Maîtres maçons chacoans assemblant l'appareil en fines plaquettes de grès (core-and-veneer) des quatre étages de Pueblo Bonito (v. 1060)",
-        "labelEn": "Maîtres maçons chacoans assemblant l'appareil en fines plaquettes de grès (core-and-veneer) des quatre étages de Pueblo Bonito (v. 1060)"
-      },
-      {
-        "driveId": "media/sujets/S-81/F03.jpg",
-        "r2Url": "media/sujets/S-81/F03.jpg",
-        "code": "S-81 F02",
-        "labelFr": "Pueblo Bonito - Plan 02 (Outillage Savoir)",
-        "labelEn": "Pueblo Bonito - Plan 02 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-81/F04.jpg",
-        "r2Url": "media/sujets/S-81/F04.jpg",
-        "code": "S-81 F02",
-        "labelFr": "Transport à pied sur 80 kilomètres : colonne de porteurs chacoans acheminant une grande poutre de pin ponderosa sur une route rectiligne",
-        "labelEn": "Transport à pied sur 80 kilomètres : colonne de porteurs chacoans acheminant une grande poutre de pin ponderosa sur une route rectiligne"
-      },
-      {
-        "driveId": "media/sujets/S-81/F05.jpg",
-        "r2Url": "media/sujets/S-81/F05.jpg",
-        "code": "S-81 F03",
-        "labelFr": "Pueblo Bonito - Plan 03 (Chantier Metiers)",
-        "labelEn": "Pueblo Bonito - Plan 03 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-81/F07.jpg",
-        "r2Url": "media/sujets/S-81/F07.jpg",
-        "code": "S-81 F04",
+        "driveId": "media/sujets/S-81/S81-01-solstice-ete-chaco-canyon-poignard-lumie.jpg",
+        "r2Url": "media/sujets/S-81/S81-01-solstice-ete-chaco-canyon-poignard-lumie.jpg",
+        "code": "01 · Le poignard",
+        "fileName": "S81-01-solstice-ete-chaco-canyon-poignard-lumie.jpg",
         "labelFr": "Solstice d'été à Chaco Canyon : le poignard de lumière solaire traversant le centre exact de la spirale gravée de Fajada Butte",
         "labelEn": "Solstice d'été à Chaco Canyon : le poignard de lumière solaire traversant le centre exact de la spirale gravée de Fajada Butte"
       },
       {
-        "driveId": "media/sujets/S-81/F08.jpg",
-        "r2Url": "media/sujets/S-81/F08.jpg",
-        "code": "S-81 F04",
-        "labelFr": "Pueblo Bonito - Plan 04 (Scene Histoire)",
-        "labelEn": "Pueblo Bonito - Plan 04 (Scene Histoire)"
+        "driveId": "media/sujets/S-81/S81-02-captage-averse-ete-pied-falaises-chaco.jpg",
+        "r2Url": "media/sujets/S-81/S81-02-captage-averse-ete-pied-falaises-chaco.jpg",
+        "code": "02 · Petits barrages",
+        "fileName": "S81-02-captage-averse-ete-pied-falaises-chaco.jpg",
+        "labelFr": "Captage d'une averse d'été au pied des falaises de Chaco : petits barrages de pierre et vannes dirigeant l'eau vers les carrés de maïs",
+        "labelEn": "Captage d'une averse d'été au pied des falaises de Chaco : petits barrages de pierre et vannes dirigeant l'eau vers les carrés de maïs"
       },
       {
-        "driveId": "media/sujets/S-81/F09.jpg",
-        "r2Url": "media/sujets/S-81/F09.jpg",
-        "code": "S-81 F05",
+        "driveId": "media/sujets/S-81/S81-03-salle-meules-pueblo-bonito-femmes-moulan.jpg",
+        "r2Url": "media/sujets/S-81/S81-03-salle-meules-pueblo-bonito-femmes-moulan.jpg",
+        "code": "03 · Femmes moulant",
+        "fileName": "S81-03-salle-meules-pueblo-bonito-femmes-moulan.jpg",
         "labelFr": "Salle des meules à Pueblo Bonito : femmes moulant le maïs bleu sur trois metates encastrés, haricots tepary, courges et pignons",
         "labelEn": "Salle des meules à Pueblo Bonito : femmes moulant le maïs bleu sur trois metates encastrés, haricots tepary, courges et pignons"
       },
       {
-        "driveId": "media/sujets/S-81/F10.jpg",
-        "r2Url": "media/sujets/S-81/F10.jpg",
-        "code": "S-81 F05",
-        "labelFr": "Pueblo Bonito - Plan 05 (Mecanisme Action)",
-        "labelEn": "Pueblo Bonito - Plan 05 (Mecanisme Action)"
+        "driveId": "media/sujets/S-81/S81-04-atelier-joailliers-pueblo-bonito-taille.jpg",
+        "r2Url": "media/sujets/S-81/S81-04-atelier-joailliers-pueblo-bonito-taille.jpg",
+        "code": "04 · Taille et perçage",
+        "fileName": "S81-04-atelier-joailliers-pueblo-bonito-taille.jpg",
+        "labelFr": "Atelier de joailliers de Pueblo Bonito : taille et perçage au foret en silex de milliers de perles de turquoise bleu-vert",
+        "labelEn": "Atelier de joailliers de Pueblo Bonito : taille et perçage au foret en silex de milliers de perles de turquoise bleu-vert"
       },
       {
-        "driveId": "media/sujets/S-81/F15.jpg",
-        "r2Url": "media/sujets/S-81/F15.jpg",
-        "code": "S-81 F08",
-        "labelFr": "Pueblo Bonito - Plan 08 (Generations Famille)",
-        "labelEn": "Pueblo Bonito - Plan 08 (Generations Famille)"
+        "driveId": "media/sujets/S-81/S81-05-vie-quotidienne-toits-terrasses-gradins.jpg",
+        "r2Url": "media/sujets/S-81/S81-05-vie-quotidienne-toits-terrasses-gradins.jpg",
+        "code": "05 · Échelles en pin,",
+        "fileName": "S81-05-vie-quotidienne-toits-terrasses-gradins.jpg",
+        "labelFr": "Vie quotidienne sur les toits-terrasses en gradins de Pueblo Bonito : échelles en pin, aîné, mère enceinte, bébé et séchage des courges",
+        "labelEn": "Vie quotidienne sur les toits-terrasses en gradins de Pueblo Bonito : échelles en pin, aîné, mère enceinte, bébé et séchage des courges"
       },
       {
-        "driveId": "media/sujets/S-81/F19.jpg",
-        "r2Url": "media/sujets/S-81/F19.jpg",
-        "code": "S-81 F10",
-        "labelFr": "Pueblo Bonito - Plan 10 (Perspective Temps)",
-        "labelEn": "Pueblo Bonito - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/S-81/S81-06-rassemblement-saisonnier-amphitheatre-pu.jpg",
+        "r2Url": "media/sujets/S-81/S81-06-rassemblement-saisonnier-amphitheatre-pu.jpg",
+        "code": "06 · Pèlerins des villag.",
+        "fileName": "S81-06-rassemblement-saisonnier-amphitheatre-pu.jpg",
+        "labelFr": "Rassemblement saisonnier dans l'amphithéâtre en D de Pueblo Bonito : pèlerins des villages reliés, poteries noires-sur-blanc et aras rouges",
+        "labelEn": "Rassemblement saisonnier dans l'amphithéâtre en D de Pueblo Bonito : pèlerins des villages reliés, poteries noires-sur-blanc et aras rouges"
+      },
+      {
+        "driveId": "media/sujets/S-81/S81-07-maitres-macons-chacoans-assemblant-appar.jpg",
+        "r2Url": "media/sujets/S-81/S81-07-maitres-macons-chacoans-assemblant-appar.jpg",
+        "code": "07 · Maîtres maçons chac.",
+        "fileName": "S81-07-maitres-macons-chacoans-assemblant-appar.jpg",
+        "labelFr": "Maîtres maçons chacoans assemblant l'appareil en fines plaquettes de grès (core-and-veneer) des quatre étages de Pueblo Bonito (v. 1060)",
+        "labelEn": "Maîtres maçons chacoans assemblant l'appareil en fines plaquettes de grès (core-and-veneer) des quatre étages de Pueblo Bonito (v. 1060)"
+      },
+      {
+        "driveId": "media/sujets/S-81/S81-08-transport-pied-80-kilometres-colonne-por.jpg",
+        "r2Url": "media/sujets/S-81/S81-08-transport-pied-80-kilometres-colonne-por.jpg",
+        "code": "08 · Colonne de porteurs",
+        "fileName": "S81-08-transport-pied-80-kilometres-colonne-por.jpg",
+        "labelFr": "Transport à pied sur 80 kilomètres : colonne de porteurs chacoans acheminant une grande poutre de pin ponderosa sur une route rectiligne",
+        "labelEn": "Transport à pied sur 80 kilomètres : colonne de porteurs chacoans acheminant une grande poutre de pin ponderosa sur une route rectiligne"
+      },
+      {
+        "driveId": "media/sujets/S-81/S81-09-interieur-grande-kiva-souterraine-pueblo.jpg",
+        "r2Url": "media/sujets/S-81/S81-09-interieur-grande-kiva-souterraine-pueblo.jpg",
+        "code": "09 · Quatre piliers mass.",
+        "fileName": "S81-09-interieur-grande-kiva-souterraine-pueblo.jpg",
+        "labelFr": "Intérieur d'une Grande Kiva souterraine de Pueblo Bonito : quatre piliers massifs sur disques de calcaire, foyer et banc circulaire",
+        "labelEn": "Intérieur d'une Grande Kiva souterraine de Pueblo Bonito : quatre piliers massifs sur disques de calcaire, foyer et banc circulaire"
+      },
+      {
+        "driveId": "media/sujets/S-81/S81-10-perspective-interieure-enfilade-celebres.jpg",
+        "r2Url": "media/sujets/S-81/S81-10-perspective-interieure-enfilade-celebres.jpg",
+        "code": "10 · Perspective intérie.",
+        "fileName": "S81-10-perspective-interieure-enfilade-celebres.jpg",
+        "labelFr": "Perspective intérieure en enfilade des célèbres portes en forme de T et plafonds en rondins d'écorce pelée de Pueblo Bonito",
+        "labelEn": "Perspective intérieure en enfilade des célèbres portes en forme de T et plafonds en rondins d'écorce pelée de Pueblo Bonito"
       }
     ],
     "code": "S-81",
@@ -3660,74 +3957,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/PE-RB-001/F01.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F01.jpg",
-        "code": "PE-RB-001 F01",
-        "labelFr": "Red Bay · La lumière en baril - Plan 01 (Chantier Metiers)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 01 (Chantier Metiers)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-01-chaloupes-baleinieres-basques-txalupak-r.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-01-chaloupes-baleinieres-basques-txalupak-r.jpg",
+        "code": "01 · Chaloupes baleinièr.",
+        "fileName": "PERB001-01-chaloupes-baleinieres-basques-txalupak-r.jpg",
+        "labelFr": "Chaloupes baleinières basques (txalupak) et roulage des barriques vers le galion dans la baie",
+        "labelEn": "Chaloupes baleinières basques (txalupak) et roulage des barriques vers le galion dans la baie"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F02.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F02.jpg",
-        "code": "PE-RB-001 F02",
-        "labelFr": "Red Bay · La lumière en baril - Plan 02 (Scene Histoire)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 02 (Scene Histoire)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-02-red-bay-lumiere-baril-scene-histoire.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-02-red-bay-lumiere-baril-scene-histoire.jpg",
+        "code": "02 · Red Bay ·",
+        "fileName": "PERB001-02-red-bay-lumiere-baril-scene-histoire.jpg",
+        "labelFr": "Red Bay · La lumière en baril · Scene Histoire",
+        "labelEn": "Red Bay · La lumière en baril · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F03.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F03.jpg",
-        "code": "PE-RB-001 F03",
-        "labelFr": "Red Bay · La lumière en baril - Plan 03 (Scene Histoire)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 03 (Scene Histoire)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-03-red-bay-lumiere-baril-perspective-temps.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-03-red-bay-lumiere-baril-perspective-temps.jpg",
+        "code": "03 · Red Bay ·",
+        "fileName": "PERB001-03-red-bay-lumiere-baril-perspective-temps.jpg",
+        "labelFr": "Red Bay · La lumière en baril · Perspective Temps",
+        "labelEn": "Red Bay · La lumière en baril · Perspective Temps"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F04.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F04.jpg",
-        "code": "PE-RB-001 F04",
-        "labelFr": "Red Bay · La lumière en baril - Plan 04 (Transport Routes)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 04 (Transport Routes)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-04-fours-fonte-basques-saddle-island-chauff.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-04-fours-fonte-basques-saddle-island-chauff.jpg",
+        "code": "04 · Chauffe des chaudro.",
+        "fileName": "PERB001-04-fours-fonte-basques-saddle-island-chauff.jpg",
+        "labelFr": "Fours de fonte basques sur Saddle Island : chauffe des chaudrons de cuivre sous abri de tuiles rouges (v. 1565)",
+        "labelEn": "Fours de fonte basques sur Saddle Island : chauffe des chaudrons de cuivre sous abri de tuiles rouges (v. 1565)"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F05.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F05.jpg",
-        "code": "PE-RB-001 F05",
-        "labelFr": "Red Bay · La lumière en baril - Plan 05 (Transport Routes)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 05 (Transport Routes)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-05-maitres-tonneliers-basques-jeunes-appren.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-05-maitres-tonneliers-basques-jeunes-appren.jpg",
+        "code": "05 · Maîtres tonneliers.",
+        "fileName": "PERB001-05-maitres-tonneliers-basques-jeunes-appren.jpg",
+        "labelFr": "Maîtres tonneliers basques et jeunes apprentis assemblant les barriques de chêne (barrikak) à Red Bay",
+        "labelEn": "Maîtres tonneliers basques et jeunes apprentis assemblant les barriques de chêne (barrikak) à Red Bay"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F06.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F06.jpg",
-        "code": "PE-RB-001 F06",
-        "labelFr": "Red Bay · La lumière en baril - Plan 06 (Vie Alimentation)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 06 (Vie Alimentation)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-06-armateur-basque-ecrivain-bord-comptant-b.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-06-armateur-basque-ecrivain-bord-comptant-b.jpg",
+        "code": "06 · Armateur basque",
+        "fileName": "PERB001-06-armateur-basque-ecrivain-bord-comptant-b.jpg",
+        "labelFr": "Armateur basque et écrivain de bord comptant les barriques d'huile face aux charpentiers et dépeceurs",
+        "labelEn": "Armateur basque et écrivain de bord comptant les barriques d'huile face aux charpentiers et dépeceurs"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F07.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F07.jpg",
-        "code": "PE-RB-001 F07",
-        "labelFr": "Red Bay · La lumière en baril - Plan 07 (Generations Famille)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 07 (Generations Famille)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-07-red-bay-lumiere-baril-chantier-metiers.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-07-red-bay-lumiere-baril-chantier-metiers.jpg",
+        "code": "07 · Red Bay ·",
+        "fileName": "PERB001-07-red-bay-lumiere-baril-chantier-metiers.jpg",
+        "labelFr": "Red Bay · La lumière en baril · Chantier Metiers",
+        "labelEn": "Red Bay · La lumière en baril · Chantier Metiers"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F08.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F08.jpg",
-        "code": "PE-RB-001 F08",
-        "labelFr": "Red Bay · La lumière en baril - Plan 08 (Generations Famille)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 08 (Generations Famille)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-08-red-bay-lumiere-baril-transport-routes.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-08-red-bay-lumiere-baril-transport-routes.jpg",
+        "code": "08 · Red Bay ·",
+        "fileName": "PERB001-08-red-bay-lumiere-baril-transport-routes.jpg",
+        "labelFr": "Red Bay · La lumière en baril · Transport Routes",
+        "labelEn": "Red Bay · La lumière en baril · Transport Routes"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F09.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F09.jpg",
-        "code": "PE-RB-001 F09",
-        "labelFr": "Red Bay · La lumière en baril - Plan 09 (Strates Tournant)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 09 (Strates Tournant)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-09-transmission-entre-generations-red-bay-v.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-09-transmission-entre-generations-red-bay-v.jpg",
+        "code": "09 · Vieux calfat basque",
+        "fileName": "PERB001-09-transmission-entre-generations-red-bay-v.jpg",
+        "labelFr": "Transmission entre générations à Red Bay : vieux calfat basque formant les jeunes mousses (mutilak)",
+        "labelEn": "Transmission entre générations à Red Bay : vieux calfat basque formant les jeunes mousses (mutilak)"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F10.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F10.jpg",
-        "code": "PE-RB-001 F10",
-        "labelFr": "Red Bay · La lumière en baril - Plan 10 (Perspective Temps)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-10-red-bay-lumiere-baril-generations-famill.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-10-red-bay-lumiere-baril-generations-famill.jpg",
+        "code": "10 · Red Bay ·",
+        "fileName": "PERB001-10-red-bay-lumiere-baril-generations-famill.jpg",
+        "labelFr": "Red Bay · La lumière en baril · Generations Famille",
+        "labelEn": "Red Bay · La lumière en baril · Generations Famille"
       }
     ],
     "code": "PE-RB-001",
@@ -3750,74 +4057,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-82/F01.jpg",
-        "r2Url": "media/sujets/S-82/F01.jpg",
-        "code": "S-82 F01",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 01 (Lieu Territoire)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-82/S82-01-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "r2Url": "media/sujets/S-82/S82-01-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "code": "01 · Aboiteaux acadiens",
+        "fileName": "S82-01-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Lieu Territoire",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Lieu Territoire"
       },
       {
-        "driveId": "media/sujets/S-82/F02.jpg",
-        "r2Url": "media/sujets/S-82/F02.jpg",
-        "code": "S-82 F02",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 02 (Lieu Territoire)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 02 (Lieu Territoire)"
+        "driveId": "media/sujets/S-82/S82-02-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "r2Url": "media/sujets/S-82/S82-02-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "code": "02 · Aboiteaux acadiens",
+        "fileName": "S82-02-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Lieu Territoire",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Lieu Territoire"
       },
       {
-        "driveId": "media/sujets/S-82/F03.jpg",
-        "r2Url": "media/sujets/S-82/F03.jpg",
-        "code": "S-82 F03",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 03 (Chantier Metiers)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 03 (Chantier Metiers)"
+        "driveId": "media/sujets/S-82/S82-03-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "r2Url": "media/sujets/S-82/S82-03-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "code": "03 · Aboiteaux acadiens",
+        "fileName": "S82-03-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-82/F04.jpg",
-        "r2Url": "media/sujets/S-82/F04.jpg",
-        "code": "S-82 F04",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 04 (Chantier Metiers)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 04 (Chantier Metiers)"
+        "driveId": "media/sujets/S-82/S82-04-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "r2Url": "media/sujets/S-82/S82-04-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "code": "04 · Aboiteaux acadiens",
+        "fileName": "S82-04-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-82/F05.jpg",
-        "r2Url": "media/sujets/S-82/F05.jpg",
-        "code": "S-82 F05",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 05 (Scene Histoire)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 05 (Scene Histoire)"
+        "driveId": "media/sujets/S-82/S82-05-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "r2Url": "media/sujets/S-82/S82-05-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "code": "05 · Aboiteaux acadiens",
+        "fileName": "S82-05-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-82/F06.jpg",
-        "r2Url": "media/sujets/S-82/F06.jpg",
-        "code": "S-82 F06",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 06 (Scene Histoire)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 06 (Scene Histoire)"
+        "driveId": "media/sujets/S-82/S82-06-aboiteaux-acadiens-grand-pre-perspective.jpg",
+        "r2Url": "media/sujets/S-82/S82-06-aboiteaux-acadiens-grand-pre-perspective.jpg",
+        "code": "06 · Aboiteaux acadiens",
+        "fileName": "S82-06-aboiteaux-acadiens-grand-pre-perspective.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Perspective Temps",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Perspective Temps"
       },
       {
-        "driveId": "media/sujets/S-82/F07.jpg",
-        "r2Url": "media/sujets/S-82/F07.jpg",
-        "code": "S-82 F07",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 07 (Scene Histoire)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 07 (Scene Histoire)"
+        "driveId": "media/sujets/S-82/S82-07-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "r2Url": "media/sujets/S-82/S82-07-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "code": "07 · Aboiteaux acadiens",
+        "fileName": "S82-07-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Chantier Metiers",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Chantier Metiers"
       },
       {
-        "driveId": "media/sujets/S-82/F08.jpg",
-        "r2Url": "media/sujets/S-82/F08.jpg",
-        "code": "S-82 F08",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 08 (Transport Routes)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 08 (Transport Routes)"
+        "driveId": "media/sujets/S-82/S82-08-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "r2Url": "media/sujets/S-82/S82-08-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "code": "08 · Aboiteaux acadiens",
+        "fileName": "S82-08-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Chantier Metiers",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Chantier Metiers"
       },
       {
-        "driveId": "media/sujets/S-82/F09.jpg",
-        "r2Url": "media/sujets/S-82/F09.jpg",
-        "code": "S-82 F09",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 09 (Generations Famille)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 09 (Generations Famille)"
+        "driveId": "media/sujets/S-82/S82-09-aboiteaux-acadiens-grand-pre-transport-r.jpg",
+        "r2Url": "media/sujets/S-82/S82-09-aboiteaux-acadiens-grand-pre-transport-r.jpg",
+        "code": "09 · Aboiteaux acadiens",
+        "fileName": "S82-09-aboiteaux-acadiens-grand-pre-transport-r.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Transport Routes",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Transport Routes"
       },
       {
-        "driveId": "media/sujets/S-82/F10.jpg",
-        "r2Url": "media/sujets/S-82/F10.jpg",
-        "code": "S-82 F10",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 10 (Perspective Temps)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/S-82/S82-10-aboiteaux-acadiens-grand-pre-generations.jpg",
+        "r2Url": "media/sujets/S-82/S82-10-aboiteaux-acadiens-grand-pre-generations.jpg",
+        "code": "10 · Aboiteaux acadiens",
+        "fileName": "S82-10-aboiteaux-acadiens-grand-pre-generations.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Generations Famille",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Generations Famille"
       }
     ],
     "code": "S-82",
@@ -3840,72 +4157,82 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-83/F01.jpg",
-        "r2Url": "media/sujets/S-83/F01.jpg",
-        "code": "S-83 F01",
-        "labelFr": "Grand Zimbabwe - Plan 01 (Outillage Savoir)",
-        "labelEn": "Grand Zimbabwe - Plan 01 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-83/F03.jpg",
-        "r2Url": "media/sujets/S-83/F03.jpg",
-        "code": "S-83 F02",
+        "driveId": "media/sujets/S-83/S83-01-maitres-macons-shona-elevant-mortier-fri.jpg",
+        "r2Url": "media/sujets/S-83/S83-01-maitres-macons-shona-elevant-mortier-fri.jpg",
+        "code": "01 · Maitres macons Shona",
+        "fileName": "S83-01-maitres-macons-shona-elevant-mortier-fri.jpg",
         "labelFr": "Maitres macons Shona elevant sans mortier la frise en chevrons de la Grande Enceinte de Grand Zimbabwe",
         "labelEn": "Maitres macons Shona elevant sans mortier la frise en chevrons de la Grande Enceinte de Grand Zimbabwe"
       },
       {
-        "driveId": "media/sujets/S-83/F05.jpg",
-        "r2Url": "media/sujets/S-83/F05.jpg",
-        "code": "S-83 F03",
-        "labelFr": "Grand Zimbabwe - Plan 03 (Chantier Metiers)",
-        "labelEn": "Grand Zimbabwe - Plan 03 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-83/F06.jpg",
-        "r2Url": "media/sujets/S-83/F06.jpg",
-        "code": "S-83 F03",
-        "labelFr": "Famille Shona devant les maisons circulaires en argile dhaka polie au coeur de Grand Zimbabwe (XIVe s.)",
-        "labelEn": "Famille Shona devant les maisons circulaires en argile dhaka polie au coeur de Grand Zimbabwe (XIVe s.)"
-      },
-      {
-        "driveId": "media/sujets/S-83/F07.jpg",
-        "r2Url": "media/sujets/S-83/F07.jpg",
-        "code": "S-83 F04",
-        "labelFr": "Grand Zimbabwe - Plan 04 (Scene Histoire)",
-        "labelEn": "Grand Zimbabwe - Plan 04 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-83/F08.jpg",
-        "r2Url": "media/sujets/S-83/F08.jpg",
-        "code": "S-83 F04",
+        "driveId": "media/sujets/S-83/S83-02-dignitaires-cour-royale-tour-conique-por.jpg",
+        "r2Url": "media/sujets/S-83/S83-02-dignitaires-cour-royale-tour-conique-por.jpg",
+        "code": "02 · Dignitaires",
+        "fileName": "S83-02-dignitaires-cour-royale-tour-conique-por.jpg",
         "labelFr": "Dignitaires de la cour royale pres de la Tour Conique et porteurs de granit dans le couloir de pierre",
         "labelEn": "Dignitaires de la cour royale pres de la Tour Conique et porteurs de granit dans le couloir de pierre"
       },
       {
-        "driveId": "media/sujets/S-83/F09.jpg",
-        "r2Url": "media/sujets/S-83/F09.jpg",
-        "code": "S-83 F05",
-        "labelFr": "Grand Zimbabwe - Plan 05 (Scene Histoire)",
-        "labelEn": "Grand Zimbabwe - Plan 05 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-83/F10.jpg",
-        "r2Url": "media/sujets/S-83/F10.jpg",
-        "code": "S-83 F05",
+        "driveId": "media/sujets/S-83/S83-03-boeufs-sanga-porteurs-acheminant-vivres.jpg",
+        "r2Url": "media/sujets/S-83/S83-03-boeufs-sanga-porteurs-acheminant-vivres.jpg",
+        "code": "03 · Boeufs Sanga",
+        "fileName": "S83-03-boeufs-sanga-porteurs-acheminant-vivres.jpg",
         "labelFr": "Boeufs Sanga et porteurs acheminant vivres et blocs de granit vers le complexe de la Colline",
         "labelEn": "Boeufs Sanga et porteurs acheminant vivres et blocs de granit vers le complexe de la Colline"
       },
       {
-        "driveId": "media/sujets/S-83/F11.jpg",
-        "r2Url": "media/sujets/S-83/F11.jpg",
-        "code": "S-83 F06",
+        "driveId": "media/sujets/S-83/S83-04-commerce-ocean-indien-grand-zimbabwe-per.jpg",
+        "r2Url": "media/sujets/S-83/S83-04-commerce-ocean-indien-grand-zimbabwe-per.jpg",
+        "code": "04 · Perles de verre,",
+        "fileName": "S83-04-commerce-ocean-indien-grand-zimbabwe-per.jpg",
+        "labelFr": "Commerce de l'ocean Indien a Grand Zimbabwe : perles de verre, cotonnades et celadon chinois contre or",
+        "labelEn": "Commerce de l'ocean Indien a Grand Zimbabwe : perles de verre, cotonnades et celadon chinois contre or"
+      },
+      {
+        "driveId": "media/sujets/S-83/S83-05-grand-zimbabwe-scene-histoire.jpg",
+        "r2Url": "media/sujets/S-83/S83-05-grand-zimbabwe-scene-histoire.jpg",
+        "code": "05 · Grand Zimbabwe ·",
+        "fileName": "S83-05-grand-zimbabwe-scene-histoire.jpg",
+        "labelFr": "Grand Zimbabwe · Scene Histoire",
+        "labelEn": "Grand Zimbabwe · Scene Histoire"
+      },
+      {
+        "driveId": "media/sujets/S-83/S83-06-sculpteur-royal-faconnant-steatite-oisea.jpg",
+        "r2Url": "media/sujets/S-83/S83-06-sculpteur-royal-faconnant-steatite-oisea.jpg",
+        "code": "06 · Sculpteur royal fac.",
+        "fileName": "S83-06-sculpteur-royal-faconnant-steatite-oisea.jpg",
+        "labelFr": "Sculpteur royal faconnant dans la steatite un oiseau emblematique sur monolithe a Grand Zimbabwe",
+        "labelEn": "Sculpteur royal faconnant dans la steatite un oiseau emblematique sur monolithe a Grand Zimbabwe"
+      },
+      {
+        "driveId": "media/sujets/S-83/S83-07-famille-shona-devant-maisons-circulaires.jpg",
+        "r2Url": "media/sujets/S-83/S83-07-famille-shona-devant-maisons-circulaires.jpg",
+        "code": "07 · Famille Shona devant",
+        "fileName": "S83-07-famille-shona-devant-maisons-circulaires.jpg",
+        "labelFr": "Famille Shona devant les maisons circulaires en argile dhaka polie au coeur de Grand Zimbabwe (XIVe s.)",
+        "labelEn": "Famille Shona devant les maisons circulaires en argile dhaka polie au coeur de Grand Zimbabwe (XIVe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-83/S83-08-cuisine-quotidienne-grand-zimbabwe-xive.jpg",
+        "r2Url": "media/sujets/S-83/S83-08-cuisine-quotidienne-grand-zimbabwe-xive.jpg",
+        "code": "08 · Bouillie de mil",
+        "fileName": "S83-08-cuisine-quotidienne-grand-zimbabwe-xive.jpg",
         "labelFr": "Cuisine quotidienne a Grand Zimbabwe (XIVe s.) : bouillie de mil et sorgho en poterie noire et lait caille",
         "labelEn": "Cuisine quotidienne a Grand Zimbabwe (XIVe s.) : bouillie de mil et sorgho en poterie noire et lait caille"
       },
       {
-        "driveId": "media/sujets/S-83/F13.jpg",
-        "r2Url": "media/sujets/S-83/F13.jpg",
-        "code": "S-83 F07",
+        "driveId": "media/sujets/S-83/S83-09-extraction-thermique-granit-taille-percu.jpg",
+        "r2Url": "media/sujets/S-83/S83-09-extraction-thermique-granit-taille-percu.jpg",
+        "code": "09 · Extraction thermique",
+        "fileName": "S83-09-extraction-thermique-granit-taille-percu.jpg",
+        "labelFr": "Extraction thermique du granit et taille aux percuteurs de dolerite par les carriers Shona (XIVe s.)",
+        "labelEn": "Extraction thermique du granit et taille aux percuteurs de dolerite par les carriers Shona (XIVe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-83/S83-10-maitres-forgerons-shona-actionnant-souff.jpg",
+        "r2Url": "media/sujets/S-83/S83-10-maitres-forgerons-shona-actionnant-souff.jpg",
+        "code": "10 · Maitres forgerons S.",
+        "fileName": "S83-10-maitres-forgerons-shona-actionnant-souff.jpg",
         "labelFr": "Maitres forgerons Shona actionnant les soufflets en peau de chevre pour forger houes de fer et parures",
         "labelEn": "Maitres forgerons Shona actionnant les soufflets en peau de chevre pour forger houes de fer et parures"
       }
@@ -3930,74 +4257,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-84/F01.jpg",
-        "r2Url": "media/sujets/S-84/F01.jpg",
-        "code": "S-84 F01",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 01 (Outillage Savoir)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 01 (Outillage Savoir)"
+        "driveId": "media/sujets/S-84/S84-01-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "r2Url": "media/sujets/S-84/S84-01-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "code": "01 · Foreurs du Sichuan",
+        "fileName": "S84-01-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "labelFr": "Foreurs du Sichuan actionnant au pied le balancier sous le derrick en sapin ligature de Zigong (1835)",
+        "labelEn": "Foreurs du Sichuan actionnant au pied le balancier sous le derrick en sapin ligature de Zigong (1835)"
       },
       {
-        "driveId": "media/sujets/S-84/F02.jpg",
-        "r2Url": "media/sujets/S-84/F02.jpg",
-        "code": "S-84 F02",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 02 (Outillage Savoir)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 02 (Outillage Savoir)"
+        "driveId": "media/sujets/S-84/S84-02-grand-tambour-treuil-tire-buffles-eau.jpg",
+        "r2Url": "media/sujets/S-84/S84-02-grand-tambour-treuil-tire-buffles-eau.jpg",
+        "code": "02 · Grand tambour",
+        "fileName": "S84-02-grand-tambour-treuil-tire-buffles-eau.jpg",
+        "labelFr": "Grand tambour de treuil tire par buffles d'eau et reseau de pipelines en bambou sur chevalets a Zigong",
+        "labelEn": "Grand tambour de treuil tire par buffles d'eau et reseau de pipelines en bambou sur chevalets a Zigong"
       },
       {
-        "driveId": "media/sujets/S-84/F03.jpg",
-        "r2Url": "media/sujets/S-84/F03.jpg",
-        "code": "S-84 F03",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 03 (Chantier Metiers)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 03 (Chantier Metiers)"
+        "driveId": "media/sujets/S-84/S84-03-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "r2Url": "media/sujets/S-84/S84-03-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "code": "03 · Marchand de sel",
+        "fileName": "S84-03-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "labelFr": "Marchand de sel du Sichuan et commis au boulier inspectant les sauniers et porteurs de paniers a Zigong",
+        "labelEn": "Marchand de sel du Sichuan et commis au boulier inspectant les sauniers et porteurs de paniers a Zigong"
       },
       {
-        "driveId": "media/sujets/S-84/F04.jpg",
-        "r2Url": "media/sujets/S-84/F04.jpg",
-        "code": "S-84 F04",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 04 (Chantier Metiers)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 04 (Chantier Metiers)"
+        "driveId": "media/sujets/S-84/S84-04-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "r2Url": "media/sujets/S-84/S84-04-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "code": "04 · Chargement des pani.",
+        "fileName": "S84-04-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "labelFr": "Chargement des paniers de sel blanc sur les jonques en bois de la riviere Fuxi au pied des derricks de Zigong",
+        "labelEn": "Chargement des paniers de sel blanc sur les jonques en bois de la riviere Fuxi au pied des derricks de Zigong"
       },
       {
-        "driveId": "media/sujets/S-84/F05.jpg",
-        "r2Url": "media/sujets/S-84/F05.jpg",
-        "code": "S-84 F05",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 05 (Mecanisme Action)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 05 (Mecanisme Action)"
+        "driveId": "media/sujets/S-84/S84-05-artisans-bambou-zigong-ligaturant-calfan.jpg",
+        "r2Url": "media/sujets/S-84/S84-05-artisans-bambou-zigong-ligaturant-calfan.jpg",
+        "code": "05 · Artisans du bambou",
+        "fileName": "S84-05-artisans-bambou-zigong-ligaturant-calfan.jpg",
+        "labelFr": "Artisans du bambou de Zigong ligaturant et calfant un pipeline au mastic d'huile de tung et chaux",
+        "labelEn": "Artisans du bambou de Zigong ligaturant et calfant un pipeline au mastic d'huile de tung et chaux"
       },
       {
-        "driveId": "media/sujets/S-84/F06.jpg",
-        "r2Url": "media/sujets/S-84/F06.jpg",
-        "code": "S-84 F06",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 06 (Scene Histoire)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 06 (Scene Histoire)"
+        "driveId": "media/sujets/S-84/S84-06-repas-foreurs-sauniers-zigong-v-1840.jpg",
+        "r2Url": "media/sujets/S-84/S84-06-repas-foreurs-sauniers-zigong-v-1840.jpg",
+        "code": "06 · Bols de riz",
+        "fileName": "S84-06-repas-foreurs-sauniers-zigong-v-1840.jpg",
+        "labelFr": "Repas des foreurs et sauniers de Zigong (v. 1840) : bols de riz fumant, legumes saumures, tofu et the en bambou",
+        "labelEn": "Repas des foreurs et sauniers de Zigong (v. 1840) : bols de riz fumant, legumes saumures, tofu et the en bambou"
       },
       {
-        "driveId": "media/sujets/S-84/F07.jpg",
-        "r2Url": "media/sujets/S-84/F07.jpg",
-        "code": "S-84 F07",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 07 (Scene Histoire)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 07 (Scene Histoire)"
+        "driveId": "media/sujets/S-84/S84-07-forgerons-zigong-martelant-longs-trepans.jpg",
+        "r2Url": "media/sujets/S-84/S84-07-forgerons-zigong-martelant-longs-trepans.jpg",
+        "code": "07 · Forgerons de Zigong",
+        "fileName": "S84-07-forgerons-zigong-martelant-longs-trepans.jpg",
+        "labelFr": "Forgerons de Zigong martelant les longs trepans de forage en fer et griffes de repechage souterrain",
+        "labelEn": "Forgerons de Zigong martelant les longs trepans de forage en fer et griffes de repechage souterrain"
       },
       {
-        "driveId": "media/sujets/S-84/F08.jpg",
-        "r2Url": "media/sujets/S-84/F08.jpg",
-        "code": "S-84 F08",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 08 (Transport Routes)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 08 (Transport Routes)"
+        "driveId": "media/sujets/S-84/S84-08-tube-puisage-bambou-geant-clapet-cuir.jpg",
+        "r2Url": "media/sujets/S-84/S84-08-tube-puisage-bambou-geant-clapet-cuir.jpg",
+        "code": "08 · Tube de puisage",
+        "fileName": "S84-08-tube-puisage-bambou-geant-clapet-cuir.jpg",
+        "labelFr": "Tube de puisage en bambou geant a clapet de cuir deversant la saumure profonde dans le canal de decantation",
+        "labelEn": "Tube de puisage en bambou geant a clapet de cuir deversant la saumure profonde dans le canal de decantation"
       },
       {
-        "driveId": "media/sujets/S-84/F09.jpg",
-        "r2Url": "media/sujets/S-84/F09.jpg",
-        "code": "S-84 F09",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 09 (Generations Famille)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 09 (Generations Famille)"
+        "driveId": "media/sujets/S-84/S84-09-puits-sel-pipelines-bambou-zigong-scene.jpg",
+        "r2Url": "media/sujets/S-84/S84-09-puits-sel-pipelines-bambou-zigong-scene.jpg",
+        "code": "09 · Puits de sel",
+        "fileName": "S84-09-puits-sel-pipelines-bambou-zigong-scene.jpg",
+        "labelFr": "Puits de sel et pipelines en bambou de Zigong · Scene Histoire",
+        "labelEn": "Puits de sel et pipelines en bambou de Zigong · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-84/F10.jpg",
-        "r2Url": "media/sujets/S-84/F10.jpg",
-        "code": "S-84 F10",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 10 (Strates Tournant)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 10 (Strates Tournant)"
+        "driveId": "media/sujets/S-84/S84-10-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "r2Url": "media/sujets/S-84/S84-10-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "code": "10 · Aine, mere",
+        "fileName": "S84-10-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "labelFr": "Famille de sauniers de Zigong devant la halle d'evaporation chauffee au gaz de bambou : aine, mere et enfants",
+        "labelEn": "Famille de sauniers de Zigong devant la halle d'evaporation chauffee au gaz de bambou : aine, mere et enfants"
       }
     ],
     "code": "S-84",
@@ -4020,74 +4357,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-85/F01.jpg",
-        "r2Url": "media/sujets/S-85/F01.jpg",
-        "code": "S-85 F01",
-        "labelFr": "Al-Jazari et ses apprentis calibrant le bol flotteur perce (tarjahar) dans le bassin de l'elephant a Amid (1206)",
-        "labelEn": "Al-Jazari et ses apprentis calibrant le bol flotteur perce (tarjahar) dans le bassin de l'elephant a Amid (1206)"
-      },
-      {
-        "driveId": "media/sujets/S-85/F02.jpg",
-        "r2Url": "media/sujets/S-85/F02.jpg",
-        "code": "S-85 F02",
-        "labelFr": "Etabli d'horloger hydraulique a Diyarbakir (1206) : serpents de laiton, billes de bronze, poulies et manuscrit",
-        "labelEn": "Etabli d'horloger hydraulique a Diyarbakir (1206) : serpents de laiton, billes de bronze, poulies et manuscrit"
-      },
-      {
-        "driveId": "media/sujets/S-85/F03.jpg",
-        "r2Url": "media/sujets/S-85/F03.jpg",
-        "code": "S-85 F03",
+        "driveId": "media/sujets/S-85/S85-01-demonstration-horloge-elephant-devant-so.jpg",
+        "r2Url": "media/sujets/S-85/S85-01-demonstration-horloge-elephant-devant-so.jpg",
+        "code": "01 · Demonstration de l.",
+        "fileName": "S85-01-demonstration-horloge-elephant-devant-so.jpg",
         "labelFr": "Demonstration de l'horloge a elephant devant le souverain artuqide a Amid et les artisans chaudronniers (1206)",
         "labelEn": "Demonstration de l'horloge a elephant devant le souverain artuqide a Amid et les artisans chaudronniers (1206)"
       },
       {
-        "driveId": "media/sujets/S-85/F04.jpg",
-        "r2Url": "media/sujets/S-85/F04.jpg",
-        "code": "S-85 F04",
-        "labelFr": "Vie quotidienne dans le quartier des dinandiers de basalte noir d'Amid (1206) : aine, mere enceinte et enfants",
-        "labelEn": "Vie quotidienne dans le quartier des dinandiers de basalte noir d'Amid (1206) : aine, mere enceinte et enfants"
-      },
-      {
-        "driveId": "media/sujets/S-85/F05.jpg",
-        "r2Url": "media/sujets/S-85/F05.jpg",
-        "code": "S-85 F05",
-        "labelFr": "Acheminement sur charrette a bras et mules du corps d'elephant en cuivre martele sous les portes d'Amid",
-        "labelEn": "Acheminement sur charrette a bras et mules du corps d'elephant en cuivre martele sous les portes d'Amid"
-      },
-      {
-        "driveId": "media/sujets/S-85/F06.jpg",
-        "r2Url": "media/sujets/S-85/F06.jpg",
-        "code": "S-85 F06",
-        "labelFr": "Repas d'atelier a Amid (1206) : pain plat au sesame, ragout de lentilles, grenades, pistaches et aiguiere de cuivre",
-        "labelEn": "Repas d'atelier a Amid (1206) : pain plat au sesame, ragout de lentilles, grenades, pistaches et aiguiere de cuivre"
-      },
-      {
-        "driveId": "media/sujets/S-85/F07.jpg",
-        "r2Url": "media/sujets/S-85/F07.jpg",
-        "code": "S-85 F07",
+        "driveId": "media/sujets/S-85/S85-02-al-jazari-tracant-calame-pigments-minera.jpg",
+        "r2Url": "media/sujets/S-85/S85-02-al-jazari-tracant-calame-pigments-minera.jpg",
+        "code": "02 · Al-Jazari tracant",
+        "fileName": "S85-02-al-jazari-tracant-calame-pigments-minera.jpg",
         "labelFr": "Al-Jazari tracant au calame et aux pigments mineraux le plan de l'horloge a elephant dans son traite de 1206",
         "labelEn": "Al-Jazari tracant au calame et aux pigments mineraux le plan de l'horloge a elephant dans son traite de 1206"
       },
       {
-        "driveId": "media/sujets/S-85/F08.jpg",
-        "r2Url": "media/sujets/S-85/F08.jpg",
-        "code": "S-85 F08",
-        "labelFr": "Reglage du sifflet pneumatique hydraulique faisant chanter et pivoter le phenix au sommet de l'horloge",
-        "labelEn": "Reglage du sifflet pneumatique hydraulique faisant chanter et pivoter le phenix au sommet de l'horloge"
+        "driveId": "media/sujets/S-85/S85-03-lhorloge-elephant-dal-jazari-scene-histo.jpg",
+        "r2Url": "media/sujets/S-85/S85-03-lhorloge-elephant-dal-jazari-scene-histo.jpg",
+        "code": "03 · Horloge à éléphant",
+        "fileName": "S85-03-lhorloge-elephant-dal-jazari-scene-histo.jpg",
+        "labelFr": "L’horloge à éléphant d’Al-Jazari · Scene Histoire",
+        "labelEn": "L’horloge à éléphant d’Al-Jazari · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-85/F09.jpg",
-        "r2Url": "media/sujets/S-85/F09.jpg",
-        "code": "S-85 F09",
+        "driveId": "media/sujets/S-85/S85-04-remparts-monumentaux-basalte-noir-amid-d.jpg",
+        "r2Url": "media/sujets/S-85/S85-04-remparts-monumentaux-basalte-noir-amid-d.jpg",
+        "code": "04 · Remparts monumentaux",
+        "fileName": "S85-04-remparts-monumentaux-basalte-noir-amid-d.jpg",
         "labelFr": "Les remparts monumentaux en basalte noir d'Amid dominant la vallee du Tigre au debut du XIIIe siecle",
         "labelEn": "Les remparts monumentaux en basalte noir d'Amid dominant la vallee du Tigre au debut du XIIIe siecle"
       },
       {
-        "driveId": "media/sujets/S-85/F17.jpg",
-        "r2Url": "media/sujets/S-85/F17.jpg",
-        "code": "S-85 F08",
-        "labelFr": "L’horloge à éléphant d’Al-Jazari - Plan 08 (Scene Histoire)",
-        "labelEn": "L’horloge à éléphant d’Al-Jazari - Plan 08 (Scene Histoire)"
+        "driveId": "media/sujets/S-85/S85-05-vie-quotidienne-quartier-dinandiers-basa.jpg",
+        "r2Url": "media/sujets/S-85/S85-05-vie-quotidienne-quartier-dinandiers-basa.jpg",
+        "code": "05 · Aine, mere enceinte",
+        "fileName": "S85-05-vie-quotidienne-quartier-dinandiers-basa.jpg",
+        "labelFr": "Vie quotidienne dans le quartier des dinandiers de basalte noir d'Amid (1206) : aine, mere enceinte et enfants",
+        "labelEn": "Vie quotidienne dans le quartier des dinandiers de basalte noir d'Amid (1206) : aine, mere enceinte et enfants"
+      },
+      {
+        "driveId": "media/sujets/S-85/S85-06-al-jazari-ses-apprentis-calibrant-bol.jpg",
+        "r2Url": "media/sujets/S-85/S85-06-al-jazari-ses-apprentis-calibrant-bol.jpg",
+        "code": "06 · Al-Jazari et ses",
+        "fileName": "S85-06-al-jazari-ses-apprentis-calibrant-bol.jpg",
+        "labelFr": "Al-Jazari et ses apprentis calibrant le bol flotteur perce (tarjahar) dans le bassin de l'elephant a Amid (1206)",
+        "labelEn": "Al-Jazari et ses apprentis calibrant le bol flotteur perce (tarjahar) dans le bassin de l'elephant a Amid (1206)"
+      },
+      {
+        "driveId": "media/sujets/S-85/S85-07-etabli-horloger-hydraulique-diyarbakir-1.jpg",
+        "r2Url": "media/sujets/S-85/S85-07-etabli-horloger-hydraulique-diyarbakir-1.jpg",
+        "code": "07 · Serpents de laiton,",
+        "fileName": "S85-07-etabli-horloger-hydraulique-diyarbakir-1.jpg",
+        "labelFr": "Etabli d'horloger hydraulique a Diyarbakir (1206) : serpents de laiton, billes de bronze, poulies et manuscrit",
+        "labelEn": "Etabli d'horloger hydraulique a Diyarbakir (1206) : serpents de laiton, billes de bronze, poulies et manuscrit"
+      },
+      {
+        "driveId": "media/sujets/S-85/S85-08-acheminement-charrette-bras-mules-corps.jpg",
+        "r2Url": "media/sujets/S-85/S85-08-acheminement-charrette-bras-mules-corps.jpg",
+        "code": "08 · Acheminement sur ch.",
+        "fileName": "S85-08-acheminement-charrette-bras-mules-corps.jpg",
+        "labelFr": "Acheminement sur charrette a bras et mules du corps d'elephant en cuivre martele sous les portes d'Amid",
+        "labelEn": "Acheminement sur charrette a bras et mules du corps d'elephant en cuivre martele sous les portes d'Amid"
+      },
+      {
+        "driveId": "media/sujets/S-85/S85-09-reglage-sifflet-pneumatique-hydraulique.jpg",
+        "r2Url": "media/sujets/S-85/S85-09-reglage-sifflet-pneumatique-hydraulique.jpg",
+        "code": "09 · Reglage du sifflet",
+        "fileName": "S85-09-reglage-sifflet-pneumatique-hydraulique.jpg",
+        "labelFr": "Reglage du sifflet pneumatique hydraulique faisant chanter et pivoter le phenix au sommet de l'horloge",
+        "labelEn": "Reglage du sifflet pneumatique hydraulique faisant chanter et pivoter le phenix au sommet de l'horloge"
+      },
+      {
+        "driveId": "media/sujets/S-85/S85-10-repas-atelier-amid-1206-pain-plat.jpg",
+        "r2Url": "media/sujets/S-85/S85-10-repas-atelier-amid-1206-pain-plat.jpg",
+        "code": "10 · Repas d'atelier",
+        "fileName": "S85-10-repas-atelier-amid-1206-pain-plat.jpg",
+        "labelFr": "Repas d'atelier a Amid (1206) : pain plat au sesame, ragout de lentilles, grenades, pistaches et aiguiere de cuivre",
+        "labelEn": "Repas d'atelier a Amid (1206) : pain plat au sesame, ragout de lentilles, grenades, pistaches et aiguiere de cuivre"
       }
     ],
     "code": "S-85",
@@ -4110,74 +4457,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-86/F01.jpg",
-        "r2Url": "media/sujets/S-86/F01.jpg",
-        "code": "S-86 F01",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 01 (Lieu Territoire)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-86/S86-01-hauteur-yeux-sentinelle-remparts-glaces.jpg",
+        "r2Url": "media/sujets/S-86/S86-01-hauteur-yeux-sentinelle-remparts-glaces.jpg",
+        "code": "01 · Les remparts glaces",
+        "fileName": "S86-01-hauteur-yeux-sentinelle-remparts-glaces.jpg",
+        "labelFr": "A hauteur d'yeux d'une sentinelle sur les remparts glaces de Louisbourg coupee de l'Europe par la banquise",
+        "labelEn": "A hauteur d'yeux d'une sentinelle sur les remparts glaces de Louisbourg coupee de l'Europe par la banquise"
       },
       {
-        "driveId": "media/sujets/S-86/F02.jpg",
-        "r2Url": "media/sujets/S-86/F02.jpg",
-        "code": "S-86 F02",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 02 (Outillage Savoir)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 02 (Outillage Savoir)"
+        "driveId": "media/sujets/S-86/S86-02-traineau-boeufs-livrant-cordes-bois-chau.jpg",
+        "r2Url": "media/sujets/S-86/S86-02-traineau-boeufs-livrant-cordes-bois-chau.jpg",
+        "code": "02 · Traineau a boeufs",
+        "fileName": "S86-02-traineau-boeufs-livrant-cordes-bois-chau.jpg",
+        "labelFr": "Traineau a boeufs livrant les cordes de bois de chauffage dans les rues enneigees de Louisbourg (v. 1740)",
+        "labelEn": "Traineau a boeufs livrant les cordes de bois de chauffage dans les rues enneigees de Louisbourg (v. 1740)"
       },
       {
-        "driveId": "media/sujets/S-86/F03.jpg",
-        "r2Url": "media/sujets/S-86/F03.jpg",
-        "code": "S-86 F03",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 03 (Mecanisme Action)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 03 (Mecanisme Action)"
+        "driveId": "media/sujets/S-86/S86-03-forteresse-louisbourg-hiver-scene-histoi.jpg",
+        "r2Url": "media/sujets/S-86/S86-03-forteresse-louisbourg-hiver-scene-histoi.jpg",
+        "code": "03 · Forteresse de Louis.",
+        "fileName": "S86-03-forteresse-louisbourg-hiver-scene-histoi.jpg",
+        "labelFr": "La forteresse de Louisbourg en hiver · Scene Histoire",
+        "labelEn": "La forteresse de Louisbourg en hiver · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-86/F04.jpg",
-        "r2Url": "media/sujets/S-86/F04.jpg",
-        "code": "S-86 F04",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 04 (Scene Histoire)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 04 (Scene Histoire)"
+        "driveId": "media/sujets/S-86/S86-04-charpentiers-marine-reparant-neige-chalo.jpg",
+        "r2Url": "media/sujets/S-86/S86-04-charpentiers-marine-reparant-neige-chalo.jpg",
+        "code": "04 · Charpentiers de mar.",
+        "fileName": "S86-04-charpentiers-marine-reparant-neige-chalo.jpg",
+        "labelFr": "Charpentiers de marine reparant sous la neige les chaloupes morutieres tirees au sec pour l'hiver a Louisbourg",
+        "labelEn": "Charpentiers de marine reparant sous la neige les chaloupes morutieres tirees au sec pour l'hiver a Louisbourg"
       },
       {
-        "driveId": "media/sujets/S-86/F05.jpg",
-        "r2Url": "media/sujets/S-86/F05.jpg",
-        "code": "S-86 F05",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 05 (Transport Routes)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 05 (Transport Routes)"
+        "driveId": "media/sujets/S-86/S86-05-hiver-1740-louisbourg-famille-autour-atr.jpg",
+        "r2Url": "media/sujets/S-86/S86-05-hiver-1740-louisbourg-famille-autour-atr.jpg",
+        "code": "05 · Hiver 1740",
+        "fileName": "S86-05-hiver-1740-louisbourg-famille-autour-atr.jpg",
+        "labelFr": "Hiver 1740 a Louisbourg : famille autour de l'atre de pierre, vieux pecheur, mere enceinte, bebe et morue salee",
+        "labelEn": "Hiver 1740 a Louisbourg : famille autour de l'atre de pierre, vieux pecheur, mere enceinte, bebe et morue salee"
       },
       {
-        "driveId": "media/sujets/S-86/F06.jpg",
-        "r2Url": "media/sujets/S-86/F06.jpg",
-        "code": "S-86 F06",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 06 (Vie Alimentation)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 06 (Vie Alimentation)"
+        "driveId": "media/sujets/S-86/S86-06-officier-compagnies-franches-commis-roi.jpg",
+        "r2Url": "media/sujets/S-86/S86-06-officier-compagnies-franches-commis-roi.jpg",
+        "code": "06 · Officier des Compag.",
+        "fileName": "S86-06-officier-compagnies-franches-commis-roi.jpg",
+        "labelFr": "Officier des Compagnies franches et commis du Roi face aux soldats et journaliers deblayant le quai gele",
+        "labelEn": "Officier des Compagnies franches et commis du Roi face aux soldats et journaliers deblayant le quai gele"
       },
       {
-        "driveId": "media/sujets/S-86/F07.jpg",
-        "r2Url": "media/sujets/S-86/F07.jpg",
-        "code": "S-86 F07",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 07 (Vie Alimentation)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 07 (Vie Alimentation)"
+        "driveId": "media/sujets/S-86/S86-07-reserves-hivernage-magasin-roi-louisbour.jpg",
+        "r2Url": "media/sujets/S-86/S86-07-reserves-hivernage-magasin-roi-louisbour.jpg",
+        "code": "07 · Barriques de farine,",
+        "fileName": "S86-07-reserves-hivernage-magasin-roi-louisbour.jpg",
+        "labelFr": "Reserves d'hivernage au Magasin du Roi de Louisbourg : barriques de farine, morue seche, raquettes et haches",
+        "labelEn": "Reserves d'hivernage au Magasin du Roi de Louisbourg : barriques de farine, morue seche, raquettes et haches"
       },
       {
-        "driveId": "media/sujets/S-86/F08.jpg",
-        "r2Url": "media/sujets/S-86/F08.jpg",
-        "code": "S-86 F08",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 08 (Vie Alimentation)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 08 (Vie Alimentation)"
+        "driveId": "media/sujets/S-86/S86-08-table-hiver-louisbourg-1740-soupe-pois.jpg",
+        "r2Url": "media/sujets/S-86/S86-08-table-hiver-louisbourg-1740-soupe-pois.jpg",
+        "code": "08 · Table d'hiver",
+        "fileName": "S86-08-table-hiver-louisbourg-1740-soupe-pois.jpg",
+        "labelFr": "Table d'hiver a Louisbourg (1740) : soupe aux pois et lard sale, morue pochee, pain de munition et biere d'epinette",
+        "labelEn": "Table d'hiver a Louisbourg (1740) : soupe aux pois et lard sale, morue pochee, pain de munition et biere d'epinette"
       },
       {
-        "driveId": "media/sujets/S-86/F09.jpg",
-        "r2Url": "media/sujets/S-86/F09.jpg",
-        "code": "S-86 F09",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 09 (Generations Famille)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 09 (Generations Famille)"
+        "driveId": "media/sujets/S-86/S86-09-boulangers-roi-enfournant-pelle-bois-mic.jpg",
+        "r2Url": "media/sujets/S-86/S86-09-boulangers-roi-enfournant-pelle-bois-mic.jpg",
+        "code": "09 · Boulangers du Roi",
+        "fileName": "S86-09-boulangers-roi-enfournant-pelle-bois-mic.jpg",
+        "labelFr": "Boulangers du Roi enfournant a la pelle de bois les miches de trois livres pour la garnison de Louisbourg",
+        "labelEn": "Boulangers du Roi enfournant a la pelle de bois les miches de trois livres pour la garnison de Louisbourg"
       },
       {
-        "driveId": "media/sujets/S-86/F10.jpg",
-        "r2Url": "media/sujets/S-86/F10.jpg",
-        "code": "S-86 F10",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 10 (Strates Tournant)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 10 (Strates Tournant)"
+        "driveId": "media/sujets/S-86/S86-10-chasseurs-femmes-mi-kmaq-raquettes-appor.jpg",
+        "r2Url": "media/sujets/S-86/S86-10-chasseurs-femmes-mi-kmaq-raquettes-appor.jpg",
+        "code": "10 · Chasseurs et femmes",
+        "fileName": "S86-10-chasseurs-femmes-mi-kmaq-raquettes-appor.jpg",
+        "labelFr": "Chasseurs et femmes Mi'kmaq en raquettes apportant venaison et fourrures sur toboggan de bouleau a Louisbourg",
+        "labelEn": "Chasseurs et femmes Mi'kmaq en raquettes apportant venaison et fourrures sur toboggan de bouleau a Louisbourg"
       }
     ],
     "code": "S-86",
@@ -4212,74 +4569,84 @@ const EXTRA_PLACES = [
     "keywords": "shibam yemen hadramaout terre crue gratte ciel desert brique soleil chaux architecture",
     "shots": [
       {
-        "driveId": "media/sujets/S-80/F01.jpg",
-        "r2Url": "media/sujets/S-80/F01.jpg",
-        "code": "S-80 F01",
-        "labelFr": "Shibam - Plan 01 (Lieu Territoire)",
-        "labelEn": "Shibam - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-80/S80-01-artisans-polissant-enduit-etanche-chaux.jpg",
+        "r2Url": "media/sujets/S-80/S80-01-artisans-polissant-enduit-etanche-chaux.jpg",
+        "code": "01 · Artisans polissant.",
+        "fileName": "S80-01-artisans-polissant-enduit-etanche-chaux.jpg",
+        "labelFr": "Artisans polissant l'enduit etanche a la chaux blanche (noora) au sommet des maisons-tours de Shibam",
+        "labelEn": "Artisans polissant l'enduit etanche a la chaux blanche (noora) au sommet des maisons-tours de Shibam"
       },
       {
-        "driveId": "media/sujets/S-80/F03.jpg",
-        "r2Url": "media/sujets/S-80/F03.jpg",
-        "code": "S-80 F02",
-        "labelFr": "Shibam - Plan 02 (Chantier Metiers)",
-        "labelEn": "Shibam - Plan 02 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-80/F05.jpg",
-        "r2Url": "media/sujets/S-80/F05.jpg",
-        "code": "S-80 F03",
-        "labelFr": "Shibam - Plan 03 (Chantier Metiers)",
-        "labelEn": "Shibam - Plan 03 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-80/F06.jpg",
-        "r2Url": "media/sujets/S-80/F06.jpg",
-        "code": "S-80 F03",
-        "labelFr": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh",
-        "labelEn": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh"
-      },
-      {
-        "driveId": "media/sujets/S-80/F07.jpg",
-        "r2Url": "media/sujets/S-80/F07.jpg",
-        "code": "S-80 F04",
-        "labelFr": "Shibam - Plan 04 (Scene Histoire)",
-        "labelEn": "Shibam - Plan 04 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-80/F08.jpg",
-        "r2Url": "media/sujets/S-80/F08.jpg",
-        "code": "S-80 F04",
-        "labelFr": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam",
-        "labelEn": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam"
-      },
-      {
-        "driveId": "media/sujets/S-80/F09.jpg",
-        "r2Url": "media/sujets/S-80/F09.jpg",
-        "code": "S-80 F05",
-        "labelFr": "Shibam - Plan 05 (Scene Histoire)",
-        "labelEn": "Shibam - Plan 05 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-80/F10.jpg",
-        "r2Url": "media/sujets/S-80/F10.jpg",
-        "code": "S-80 F05",
+        "driveId": "media/sujets/S-80/S80-02-maitre-macon-mu-allim-marchand-hadrami.jpg",
+        "r2Url": "media/sujets/S-80/S80-02-maitre-macon-mu-allim-marchand-hadrami.jpg",
+        "code": "02 · Maitre macon",
+        "fileName": "S80-02-maitre-macon-mu-allim-marchand-hadrami.jpg",
         "labelFr": "Maitre macon (mu'allim) et marchand hadrami face aux porteurs d'eau dans une ruelle ombragee de Shibam",
         "labelEn": "Maitre macon (mu'allim) et marchand hadrami face aux porteurs d'eau dans une ruelle ombragee de Shibam"
       },
       {
-        "driveId": "media/sujets/S-80/F11.jpg",
-        "r2Url": "media/sujets/S-80/F11.jpg",
-        "code": "S-80 F06",
+        "driveId": "media/sujets/S-80/S80-03-caravane-dromadaires-anes-livrant-poutre.jpg",
+        "r2Url": "media/sujets/S-80/S80-03-caravane-dromadaires-anes-livrant-poutre.jpg",
+        "code": "03 · Caravane de dromada.",
+        "fileName": "S80-03-caravane-dromadaires-anes-livrant-poutre.jpg",
+        "labelFr": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam",
+        "labelEn": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-04-canaux-derivation-crues-saisonnieres-nou.jpg",
+        "r2Url": "media/sujets/S-80/S80-04-canaux-derivation-crues-saisonnieres-nou.jpg",
+        "code": "04 · Canaux de derivation",
+        "fileName": "S80-04-canaux-derivation-crues-saisonnieres-nou.jpg",
+        "labelFr": "Canaux de derivation des crues saisonnieres nourrissant les palmeraies et champs de sorgho sous Shibam",
+        "labelEn": "Canaux de derivation des crues saisonnieres nourrissant les palmeraies et champs de sorgho sous Shibam"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-05-vie-familiale-etage-frais-maison-tour.jpg",
+        "r2Url": "media/sujets/S-80/S80-05-vie-familiale-etage-frais-maison-tour.jpg",
+        "code": "05 · Aine, mere enceinte,",
+        "fileName": "S80-05-vie-familiale-etage-frais-maison-tour.jpg",
+        "labelFr": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh",
+        "labelEn": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-06-shibam-scene-histoire.jpg",
+        "r2Url": "media/sujets/S-80/S80-06-shibam-scene-histoire.jpg",
+        "code": "06 · Shibam · Scene",
+        "fileName": "S80-06-shibam-scene-histoire.jpg",
+        "labelFr": "Shibam · Scene Histoire",
+        "labelEn": "Shibam · Scene Histoire"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-07-moulage-sol-briques-terre-crue-paille.jpg",
+        "r2Url": "media/sujets/S-80/S80-07-moulage-sol-briques-terre-crue-paille.jpg",
+        "code": "07 · Moulage au sol",
+        "fileName": "S80-07-moulage-sol-briques-terre-crue-paille.jpg",
+        "labelFr": "Moulage au sol des briques de terre crue et paille (madar) au pied des remparts de Shibam (XVIe s.)",
+        "labelEn": "Moulage au sol des briques de terre crue et paille (madar) au pied des remparts de Shibam (XVIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-08-menuisiers-hadramis-sculptant-moucharabi.jpg",
+        "r2Url": "media/sujets/S-80/S80-08-menuisiers-hadramis-sculptant-moucharabi.jpg",
+        "code": "08 · Menuisiers hadramis.",
+        "fileName": "S80-08-menuisiers-hadramis-sculptant-moucharabi.jpg",
+        "labelFr": "Menuisiers hadramis sculptant moucharabiehs et serrures a chevilles en bois dur d'ilb a Shibam",
+        "labelEn": "Menuisiers hadramis sculptant moucharabiehs et serrures a chevilles en bois dur d'ilb a Shibam"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-09-cuisine-domestique-shibam-xvie-s-pain.jpg",
+        "r2Url": "media/sujets/S-80/S80-09-cuisine-domestique-shibam-xvie-s-pain.jpg",
+        "code": "09 · Pain plat",
+        "fileName": "S80-09-cuisine-domestique-shibam-xvie-s-pain.jpg",
         "labelFr": "Cuisine domestique a Shibam (XVIe s.) : pain plat au four d'argile tannour, dattes et miel de jujubier",
         "labelEn": "Cuisine domestique a Shibam (XVIe s.) : pain plat au four d'argile tannour, dattes et miel de jujubier"
       },
       {
-        "driveId": "media/sujets/S-80/F12.jpg",
-        "r2Url": "media/sujets/S-80/F12.jpg",
-        "code": "S-80 F06",
-        "labelFr": "Shibam - Plan 06 (Scene Histoire)",
-        "labelEn": "Shibam - Plan 06 (Scene Histoire)"
+        "driveId": "media/sujets/S-80/S80-10-puisage-eau-poulie-bois-remplissage-outr.jpg",
+        "r2Url": "media/sujets/S-80/S80-10-puisage-eau-poulie-bois-remplissage-outr.jpg",
+        "code": "10 · Puisage de l'eau",
+        "fileName": "S80-10-puisage-eau-poulie-bois-remplissage-outr.jpg",
+        "labelFr": "Puisage de l'eau a la poulie de bois et remplissage des outres en peau de chevre au pied des tours de Shibam",
+        "labelEn": "Puisage de l'eau a la poulie de bois et remplissage des outres en peau de chevre au pied des tours de Shibam"
       }
     ],
     "fr": {
@@ -4470,74 +4837,84 @@ const EXTRA_PLACES = [
     "keywords": "red bay labrador baleine basque baril huile eclairage europe tonnellerie galion detroit belle isle",
     "shots": [
       {
-        "driveId": "media/sujets/PE-RB-001/F01.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F01.jpg",
-        "code": "PE-RB-001 F01",
-        "labelFr": "Red Bay · La lumière en baril - Plan 01 (Chantier Metiers)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 01 (Chantier Metiers)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-01-chaloupes-baleinieres-basques-txalupak-r.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-01-chaloupes-baleinieres-basques-txalupak-r.jpg",
+        "code": "01 · Chaloupes baleinièr.",
+        "fileName": "PERB001-01-chaloupes-baleinieres-basques-txalupak-r.jpg",
+        "labelFr": "Chaloupes baleinières basques (txalupak) et roulage des barriques vers le galion dans la baie",
+        "labelEn": "Chaloupes baleinières basques (txalupak) et roulage des barriques vers le galion dans la baie"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F02.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F02.jpg",
-        "code": "PE-RB-001 F02",
-        "labelFr": "Red Bay · La lumière en baril - Plan 02 (Scene Histoire)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 02 (Scene Histoire)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-02-red-bay-lumiere-baril-scene-histoire.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-02-red-bay-lumiere-baril-scene-histoire.jpg",
+        "code": "02 · Red Bay ·",
+        "fileName": "PERB001-02-red-bay-lumiere-baril-scene-histoire.jpg",
+        "labelFr": "Red Bay · La lumière en baril · Scene Histoire",
+        "labelEn": "Red Bay · La lumière en baril · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F03.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F03.jpg",
-        "code": "PE-RB-001 F03",
-        "labelFr": "Red Bay · La lumière en baril - Plan 03 (Scene Histoire)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 03 (Scene Histoire)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-03-red-bay-lumiere-baril-perspective-temps.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-03-red-bay-lumiere-baril-perspective-temps.jpg",
+        "code": "03 · Red Bay ·",
+        "fileName": "PERB001-03-red-bay-lumiere-baril-perspective-temps.jpg",
+        "labelFr": "Red Bay · La lumière en baril · Perspective Temps",
+        "labelEn": "Red Bay · La lumière en baril · Perspective Temps"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F04.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F04.jpg",
-        "code": "PE-RB-001 F04",
-        "labelFr": "Red Bay · La lumière en baril - Plan 04 (Transport Routes)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 04 (Transport Routes)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-04-fours-fonte-basques-saddle-island-chauff.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-04-fours-fonte-basques-saddle-island-chauff.jpg",
+        "code": "04 · Chauffe des chaudro.",
+        "fileName": "PERB001-04-fours-fonte-basques-saddle-island-chauff.jpg",
+        "labelFr": "Fours de fonte basques sur Saddle Island : chauffe des chaudrons de cuivre sous abri de tuiles rouges (v. 1565)",
+        "labelEn": "Fours de fonte basques sur Saddle Island : chauffe des chaudrons de cuivre sous abri de tuiles rouges (v. 1565)"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F05.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F05.jpg",
-        "code": "PE-RB-001 F05",
-        "labelFr": "Red Bay · La lumière en baril - Plan 05 (Transport Routes)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 05 (Transport Routes)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-05-maitres-tonneliers-basques-jeunes-appren.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-05-maitres-tonneliers-basques-jeunes-appren.jpg",
+        "code": "05 · Maîtres tonneliers.",
+        "fileName": "PERB001-05-maitres-tonneliers-basques-jeunes-appren.jpg",
+        "labelFr": "Maîtres tonneliers basques et jeunes apprentis assemblant les barriques de chêne (barrikak) à Red Bay",
+        "labelEn": "Maîtres tonneliers basques et jeunes apprentis assemblant les barriques de chêne (barrikak) à Red Bay"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F06.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F06.jpg",
-        "code": "PE-RB-001 F06",
-        "labelFr": "Red Bay · La lumière en baril - Plan 06 (Vie Alimentation)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 06 (Vie Alimentation)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-06-armateur-basque-ecrivain-bord-comptant-b.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-06-armateur-basque-ecrivain-bord-comptant-b.jpg",
+        "code": "06 · Armateur basque",
+        "fileName": "PERB001-06-armateur-basque-ecrivain-bord-comptant-b.jpg",
+        "labelFr": "Armateur basque et écrivain de bord comptant les barriques d'huile face aux charpentiers et dépeceurs",
+        "labelEn": "Armateur basque et écrivain de bord comptant les barriques d'huile face aux charpentiers et dépeceurs"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F07.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F07.jpg",
-        "code": "PE-RB-001 F07",
-        "labelFr": "Red Bay · La lumière en baril - Plan 07 (Generations Famille)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 07 (Generations Famille)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-07-red-bay-lumiere-baril-chantier-metiers.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-07-red-bay-lumiere-baril-chantier-metiers.jpg",
+        "code": "07 · Red Bay ·",
+        "fileName": "PERB001-07-red-bay-lumiere-baril-chantier-metiers.jpg",
+        "labelFr": "Red Bay · La lumière en baril · Chantier Metiers",
+        "labelEn": "Red Bay · La lumière en baril · Chantier Metiers"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F08.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F08.jpg",
-        "code": "PE-RB-001 F08",
-        "labelFr": "Red Bay · La lumière en baril - Plan 08 (Generations Famille)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 08 (Generations Famille)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-08-red-bay-lumiere-baril-transport-routes.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-08-red-bay-lumiere-baril-transport-routes.jpg",
+        "code": "08 · Red Bay ·",
+        "fileName": "PERB001-08-red-bay-lumiere-baril-transport-routes.jpg",
+        "labelFr": "Red Bay · La lumière en baril · Transport Routes",
+        "labelEn": "Red Bay · La lumière en baril · Transport Routes"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F09.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F09.jpg",
-        "code": "PE-RB-001 F09",
-        "labelFr": "Red Bay · La lumière en baril - Plan 09 (Strates Tournant)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 09 (Strates Tournant)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-09-transmission-entre-generations-red-bay-v.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-09-transmission-entre-generations-red-bay-v.jpg",
+        "code": "09 · Vieux calfat basque",
+        "fileName": "PERB001-09-transmission-entre-generations-red-bay-v.jpg",
+        "labelFr": "Transmission entre générations à Red Bay : vieux calfat basque formant les jeunes mousses (mutilak)",
+        "labelEn": "Transmission entre générations à Red Bay : vieux calfat basque formant les jeunes mousses (mutilak)"
       },
       {
-        "driveId": "media/sujets/PE-RB-001/F10.jpg",
-        "r2Url": "media/sujets/PE-RB-001/F10.jpg",
-        "code": "PE-RB-001 F10",
-        "labelFr": "Red Bay · La lumière en baril - Plan 10 (Perspective Temps)",
-        "labelEn": "Red Bay · La lumière en baril - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/PE-RB-001/PERB001-10-red-bay-lumiere-baril-generations-famill.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-10-red-bay-lumiere-baril-generations-famill.jpg",
+        "code": "10 · Red Bay ·",
+        "fileName": "PERB001-10-red-bay-lumiere-baril-generations-famill.jpg",
+        "labelFr": "Red Bay · La lumière en baril · Generations Famille",
+        "labelEn": "Red Bay · La lumière en baril · Generations Famille"
       }
     ],
     "fr": {
@@ -4728,74 +5105,84 @@ const EXTRA_PLACES = [
     "keywords": "grand pre acadie aboiteau digue maree baie fundy clapet terres agricoles sel eau douce nouvelle ecosse",
     "shots": [
       {
-        "driveId": "media/sujets/S-82/F01.jpg",
-        "r2Url": "media/sujets/S-82/F01.jpg",
-        "code": "S-82 F01",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 01 (Lieu Territoire)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-82/S82-01-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "r2Url": "media/sujets/S-82/S82-01-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "code": "01 · Aboiteaux acadiens",
+        "fileName": "S82-01-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Lieu Territoire",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Lieu Territoire"
       },
       {
-        "driveId": "media/sujets/S-82/F02.jpg",
-        "r2Url": "media/sujets/S-82/F02.jpg",
-        "code": "S-82 F02",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 02 (Lieu Territoire)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 02 (Lieu Territoire)"
+        "driveId": "media/sujets/S-82/S82-02-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "r2Url": "media/sujets/S-82/S82-02-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "code": "02 · Aboiteaux acadiens",
+        "fileName": "S82-02-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Lieu Territoire",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Lieu Territoire"
       },
       {
-        "driveId": "media/sujets/S-82/F03.jpg",
-        "r2Url": "media/sujets/S-82/F03.jpg",
-        "code": "S-82 F03",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 03 (Chantier Metiers)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 03 (Chantier Metiers)"
+        "driveId": "media/sujets/S-82/S82-03-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "r2Url": "media/sujets/S-82/S82-03-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "code": "03 · Aboiteaux acadiens",
+        "fileName": "S82-03-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-82/F04.jpg",
-        "r2Url": "media/sujets/S-82/F04.jpg",
-        "code": "S-82 F04",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 04 (Chantier Metiers)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 04 (Chantier Metiers)"
+        "driveId": "media/sujets/S-82/S82-04-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "r2Url": "media/sujets/S-82/S82-04-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "code": "04 · Aboiteaux acadiens",
+        "fileName": "S82-04-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-82/F05.jpg",
-        "r2Url": "media/sujets/S-82/F05.jpg",
-        "code": "S-82 F05",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 05 (Scene Histoire)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 05 (Scene Histoire)"
+        "driveId": "media/sujets/S-82/S82-05-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "r2Url": "media/sujets/S-82/S82-05-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "code": "05 · Aboiteaux acadiens",
+        "fileName": "S82-05-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-82/F06.jpg",
-        "r2Url": "media/sujets/S-82/F06.jpg",
-        "code": "S-82 F06",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 06 (Scene Histoire)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 06 (Scene Histoire)"
+        "driveId": "media/sujets/S-82/S82-06-aboiteaux-acadiens-grand-pre-perspective.jpg",
+        "r2Url": "media/sujets/S-82/S82-06-aboiteaux-acadiens-grand-pre-perspective.jpg",
+        "code": "06 · Aboiteaux acadiens",
+        "fileName": "S82-06-aboiteaux-acadiens-grand-pre-perspective.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Perspective Temps",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Perspective Temps"
       },
       {
-        "driveId": "media/sujets/S-82/F07.jpg",
-        "r2Url": "media/sujets/S-82/F07.jpg",
-        "code": "S-82 F07",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 07 (Scene Histoire)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 07 (Scene Histoire)"
+        "driveId": "media/sujets/S-82/S82-07-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "r2Url": "media/sujets/S-82/S82-07-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "code": "07 · Aboiteaux acadiens",
+        "fileName": "S82-07-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Chantier Metiers",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Chantier Metiers"
       },
       {
-        "driveId": "media/sujets/S-82/F08.jpg",
-        "r2Url": "media/sujets/S-82/F08.jpg",
-        "code": "S-82 F08",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 08 (Transport Routes)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 08 (Transport Routes)"
+        "driveId": "media/sujets/S-82/S82-08-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "r2Url": "media/sujets/S-82/S82-08-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "code": "08 · Aboiteaux acadiens",
+        "fileName": "S82-08-aboiteaux-acadiens-grand-pre-chantier-me.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Chantier Metiers",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Chantier Metiers"
       },
       {
-        "driveId": "media/sujets/S-82/F09.jpg",
-        "r2Url": "media/sujets/S-82/F09.jpg",
-        "code": "S-82 F09",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 09 (Generations Famille)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 09 (Generations Famille)"
+        "driveId": "media/sujets/S-82/S82-09-aboiteaux-acadiens-grand-pre-transport-r.jpg",
+        "r2Url": "media/sujets/S-82/S82-09-aboiteaux-acadiens-grand-pre-transport-r.jpg",
+        "code": "09 · Aboiteaux acadiens",
+        "fileName": "S82-09-aboiteaux-acadiens-grand-pre-transport-r.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Transport Routes",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Transport Routes"
       },
       {
-        "driveId": "media/sujets/S-82/F10.jpg",
-        "r2Url": "media/sujets/S-82/F10.jpg",
-        "code": "S-82 F10",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré - Plan 10 (Perspective Temps)",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/S-82/S82-10-aboiteaux-acadiens-grand-pre-generations.jpg",
+        "r2Url": "media/sujets/S-82/S82-10-aboiteaux-acadiens-grand-pre-generations.jpg",
+        "code": "10 · Aboiteaux acadiens",
+        "fileName": "S82-10-aboiteaux-acadiens-grand-pre-generations.jpg",
+        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Generations Famille",
+        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Generations Famille"
       }
     ],
     "fr": {
@@ -4986,72 +5373,82 @@ const EXTRA_PLACES = [
     "keywords": "grand zimbabwe granit pierre seche sans mortier enclos tour conique afrique australe shona or commerce",
     "shots": [
       {
-        "driveId": "media/sujets/S-83/F01.jpg",
-        "r2Url": "media/sujets/S-83/F01.jpg",
-        "code": "S-83 F01",
-        "labelFr": "Grand Zimbabwe - Plan 01 (Outillage Savoir)",
-        "labelEn": "Grand Zimbabwe - Plan 01 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-83/F03.jpg",
-        "r2Url": "media/sujets/S-83/F03.jpg",
-        "code": "S-83 F02",
+        "driveId": "media/sujets/S-83/S83-01-maitres-macons-shona-elevant-mortier-fri.jpg",
+        "r2Url": "media/sujets/S-83/S83-01-maitres-macons-shona-elevant-mortier-fri.jpg",
+        "code": "01 · Maitres macons Shona",
+        "fileName": "S83-01-maitres-macons-shona-elevant-mortier-fri.jpg",
         "labelFr": "Maitres macons Shona elevant sans mortier la frise en chevrons de la Grande Enceinte de Grand Zimbabwe",
         "labelEn": "Maitres macons Shona elevant sans mortier la frise en chevrons de la Grande Enceinte de Grand Zimbabwe"
       },
       {
-        "driveId": "media/sujets/S-83/F05.jpg",
-        "r2Url": "media/sujets/S-83/F05.jpg",
-        "code": "S-83 F03",
-        "labelFr": "Grand Zimbabwe - Plan 03 (Chantier Metiers)",
-        "labelEn": "Grand Zimbabwe - Plan 03 (Chantier Metiers)"
-      },
-      {
-        "driveId": "media/sujets/S-83/F06.jpg",
-        "r2Url": "media/sujets/S-83/F06.jpg",
-        "code": "S-83 F03",
-        "labelFr": "Famille Shona devant les maisons circulaires en argile dhaka polie au coeur de Grand Zimbabwe (XIVe s.)",
-        "labelEn": "Famille Shona devant les maisons circulaires en argile dhaka polie au coeur de Grand Zimbabwe (XIVe s.)"
-      },
-      {
-        "driveId": "media/sujets/S-83/F07.jpg",
-        "r2Url": "media/sujets/S-83/F07.jpg",
-        "code": "S-83 F04",
-        "labelFr": "Grand Zimbabwe - Plan 04 (Scene Histoire)",
-        "labelEn": "Grand Zimbabwe - Plan 04 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-83/F08.jpg",
-        "r2Url": "media/sujets/S-83/F08.jpg",
-        "code": "S-83 F04",
+        "driveId": "media/sujets/S-83/S83-02-dignitaires-cour-royale-tour-conique-por.jpg",
+        "r2Url": "media/sujets/S-83/S83-02-dignitaires-cour-royale-tour-conique-por.jpg",
+        "code": "02 · Dignitaires",
+        "fileName": "S83-02-dignitaires-cour-royale-tour-conique-por.jpg",
         "labelFr": "Dignitaires de la cour royale pres de la Tour Conique et porteurs de granit dans le couloir de pierre",
         "labelEn": "Dignitaires de la cour royale pres de la Tour Conique et porteurs de granit dans le couloir de pierre"
       },
       {
-        "driveId": "media/sujets/S-83/F09.jpg",
-        "r2Url": "media/sujets/S-83/F09.jpg",
-        "code": "S-83 F05",
-        "labelFr": "Grand Zimbabwe - Plan 05 (Scene Histoire)",
-        "labelEn": "Grand Zimbabwe - Plan 05 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-83/F10.jpg",
-        "r2Url": "media/sujets/S-83/F10.jpg",
-        "code": "S-83 F05",
+        "driveId": "media/sujets/S-83/S83-03-boeufs-sanga-porteurs-acheminant-vivres.jpg",
+        "r2Url": "media/sujets/S-83/S83-03-boeufs-sanga-porteurs-acheminant-vivres.jpg",
+        "code": "03 · Boeufs Sanga",
+        "fileName": "S83-03-boeufs-sanga-porteurs-acheminant-vivres.jpg",
         "labelFr": "Boeufs Sanga et porteurs acheminant vivres et blocs de granit vers le complexe de la Colline",
         "labelEn": "Boeufs Sanga et porteurs acheminant vivres et blocs de granit vers le complexe de la Colline"
       },
       {
-        "driveId": "media/sujets/S-83/F11.jpg",
-        "r2Url": "media/sujets/S-83/F11.jpg",
-        "code": "S-83 F06",
+        "driveId": "media/sujets/S-83/S83-04-commerce-ocean-indien-grand-zimbabwe-per.jpg",
+        "r2Url": "media/sujets/S-83/S83-04-commerce-ocean-indien-grand-zimbabwe-per.jpg",
+        "code": "04 · Perles de verre,",
+        "fileName": "S83-04-commerce-ocean-indien-grand-zimbabwe-per.jpg",
+        "labelFr": "Commerce de l'ocean Indien a Grand Zimbabwe : perles de verre, cotonnades et celadon chinois contre or",
+        "labelEn": "Commerce de l'ocean Indien a Grand Zimbabwe : perles de verre, cotonnades et celadon chinois contre or"
+      },
+      {
+        "driveId": "media/sujets/S-83/S83-05-grand-zimbabwe-scene-histoire.jpg",
+        "r2Url": "media/sujets/S-83/S83-05-grand-zimbabwe-scene-histoire.jpg",
+        "code": "05 · Grand Zimbabwe ·",
+        "fileName": "S83-05-grand-zimbabwe-scene-histoire.jpg",
+        "labelFr": "Grand Zimbabwe · Scene Histoire",
+        "labelEn": "Grand Zimbabwe · Scene Histoire"
+      },
+      {
+        "driveId": "media/sujets/S-83/S83-06-sculpteur-royal-faconnant-steatite-oisea.jpg",
+        "r2Url": "media/sujets/S-83/S83-06-sculpteur-royal-faconnant-steatite-oisea.jpg",
+        "code": "06 · Sculpteur royal fac.",
+        "fileName": "S83-06-sculpteur-royal-faconnant-steatite-oisea.jpg",
+        "labelFr": "Sculpteur royal faconnant dans la steatite un oiseau emblematique sur monolithe a Grand Zimbabwe",
+        "labelEn": "Sculpteur royal faconnant dans la steatite un oiseau emblematique sur monolithe a Grand Zimbabwe"
+      },
+      {
+        "driveId": "media/sujets/S-83/S83-07-famille-shona-devant-maisons-circulaires.jpg",
+        "r2Url": "media/sujets/S-83/S83-07-famille-shona-devant-maisons-circulaires.jpg",
+        "code": "07 · Famille Shona devant",
+        "fileName": "S83-07-famille-shona-devant-maisons-circulaires.jpg",
+        "labelFr": "Famille Shona devant les maisons circulaires en argile dhaka polie au coeur de Grand Zimbabwe (XIVe s.)",
+        "labelEn": "Famille Shona devant les maisons circulaires en argile dhaka polie au coeur de Grand Zimbabwe (XIVe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-83/S83-08-cuisine-quotidienne-grand-zimbabwe-xive.jpg",
+        "r2Url": "media/sujets/S-83/S83-08-cuisine-quotidienne-grand-zimbabwe-xive.jpg",
+        "code": "08 · Bouillie de mil",
+        "fileName": "S83-08-cuisine-quotidienne-grand-zimbabwe-xive.jpg",
         "labelFr": "Cuisine quotidienne a Grand Zimbabwe (XIVe s.) : bouillie de mil et sorgho en poterie noire et lait caille",
         "labelEn": "Cuisine quotidienne a Grand Zimbabwe (XIVe s.) : bouillie de mil et sorgho en poterie noire et lait caille"
       },
       {
-        "driveId": "media/sujets/S-83/F13.jpg",
-        "r2Url": "media/sujets/S-83/F13.jpg",
-        "code": "S-83 F07",
+        "driveId": "media/sujets/S-83/S83-09-extraction-thermique-granit-taille-percu.jpg",
+        "r2Url": "media/sujets/S-83/S83-09-extraction-thermique-granit-taille-percu.jpg",
+        "code": "09 · Extraction thermique",
+        "fileName": "S83-09-extraction-thermique-granit-taille-percu.jpg",
+        "labelFr": "Extraction thermique du granit et taille aux percuteurs de dolerite par les carriers Shona (XIVe s.)",
+        "labelEn": "Extraction thermique du granit et taille aux percuteurs de dolerite par les carriers Shona (XIVe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-83/S83-10-maitres-forgerons-shona-actionnant-souff.jpg",
+        "r2Url": "media/sujets/S-83/S83-10-maitres-forgerons-shona-actionnant-souff.jpg",
+        "code": "10 · Maitres forgerons S.",
+        "fileName": "S83-10-maitres-forgerons-shona-actionnant-souff.jpg",
         "labelFr": "Maitres forgerons Shona actionnant les soufflets en peau de chevre pour forger houes de fer et parures",
         "labelEn": "Maitres forgerons Shona actionnant les soufflets en peau de chevre pour forger houes de fer et parures"
       }
@@ -5222,74 +5619,84 @@ const EXTRA_PLACES = [
     "keywords": "zigong sichuan chine sel puits forage bambou gaz naturel saumure shenhai treuil",
     "shots": [
       {
-        "driveId": "media/sujets/S-84/F01.jpg",
-        "r2Url": "media/sujets/S-84/F01.jpg",
-        "code": "S-84 F01",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 01 (Outillage Savoir)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 01 (Outillage Savoir)"
+        "driveId": "media/sujets/S-84/S84-01-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "r2Url": "media/sujets/S-84/S84-01-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "code": "01 · Foreurs du Sichuan",
+        "fileName": "S84-01-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "labelFr": "Foreurs du Sichuan actionnant au pied le balancier sous le derrick en sapin ligature de Zigong (1835)",
+        "labelEn": "Foreurs du Sichuan actionnant au pied le balancier sous le derrick en sapin ligature de Zigong (1835)"
       },
       {
-        "driveId": "media/sujets/S-84/F02.jpg",
-        "r2Url": "media/sujets/S-84/F02.jpg",
-        "code": "S-84 F02",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 02 (Outillage Savoir)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 02 (Outillage Savoir)"
+        "driveId": "media/sujets/S-84/S84-02-grand-tambour-treuil-tire-buffles-eau.jpg",
+        "r2Url": "media/sujets/S-84/S84-02-grand-tambour-treuil-tire-buffles-eau.jpg",
+        "code": "02 · Grand tambour",
+        "fileName": "S84-02-grand-tambour-treuil-tire-buffles-eau.jpg",
+        "labelFr": "Grand tambour de treuil tire par buffles d'eau et reseau de pipelines en bambou sur chevalets a Zigong",
+        "labelEn": "Grand tambour de treuil tire par buffles d'eau et reseau de pipelines en bambou sur chevalets a Zigong"
       },
       {
-        "driveId": "media/sujets/S-84/F03.jpg",
-        "r2Url": "media/sujets/S-84/F03.jpg",
-        "code": "S-84 F03",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 03 (Chantier Metiers)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 03 (Chantier Metiers)"
+        "driveId": "media/sujets/S-84/S84-03-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "r2Url": "media/sujets/S-84/S84-03-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "code": "03 · Marchand de sel",
+        "fileName": "S84-03-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "labelFr": "Marchand de sel du Sichuan et commis au boulier inspectant les sauniers et porteurs de paniers a Zigong",
+        "labelEn": "Marchand de sel du Sichuan et commis au boulier inspectant les sauniers et porteurs de paniers a Zigong"
       },
       {
-        "driveId": "media/sujets/S-84/F04.jpg",
-        "r2Url": "media/sujets/S-84/F04.jpg",
-        "code": "S-84 F04",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 04 (Chantier Metiers)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 04 (Chantier Metiers)"
+        "driveId": "media/sujets/S-84/S84-04-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "r2Url": "media/sujets/S-84/S84-04-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "code": "04 · Chargement des pani.",
+        "fileName": "S84-04-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "labelFr": "Chargement des paniers de sel blanc sur les jonques en bois de la riviere Fuxi au pied des derricks de Zigong",
+        "labelEn": "Chargement des paniers de sel blanc sur les jonques en bois de la riviere Fuxi au pied des derricks de Zigong"
       },
       {
-        "driveId": "media/sujets/S-84/F05.jpg",
-        "r2Url": "media/sujets/S-84/F05.jpg",
-        "code": "S-84 F05",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 05 (Mecanisme Action)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 05 (Mecanisme Action)"
+        "driveId": "media/sujets/S-84/S84-05-artisans-bambou-zigong-ligaturant-calfan.jpg",
+        "r2Url": "media/sujets/S-84/S84-05-artisans-bambou-zigong-ligaturant-calfan.jpg",
+        "code": "05 · Artisans du bambou",
+        "fileName": "S84-05-artisans-bambou-zigong-ligaturant-calfan.jpg",
+        "labelFr": "Artisans du bambou de Zigong ligaturant et calfant un pipeline au mastic d'huile de tung et chaux",
+        "labelEn": "Artisans du bambou de Zigong ligaturant et calfant un pipeline au mastic d'huile de tung et chaux"
       },
       {
-        "driveId": "media/sujets/S-84/F06.jpg",
-        "r2Url": "media/sujets/S-84/F06.jpg",
-        "code": "S-84 F06",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 06 (Scene Histoire)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 06 (Scene Histoire)"
+        "driveId": "media/sujets/S-84/S84-06-repas-foreurs-sauniers-zigong-v-1840.jpg",
+        "r2Url": "media/sujets/S-84/S84-06-repas-foreurs-sauniers-zigong-v-1840.jpg",
+        "code": "06 · Bols de riz",
+        "fileName": "S84-06-repas-foreurs-sauniers-zigong-v-1840.jpg",
+        "labelFr": "Repas des foreurs et sauniers de Zigong (v. 1840) : bols de riz fumant, legumes saumures, tofu et the en bambou",
+        "labelEn": "Repas des foreurs et sauniers de Zigong (v. 1840) : bols de riz fumant, legumes saumures, tofu et the en bambou"
       },
       {
-        "driveId": "media/sujets/S-84/F07.jpg",
-        "r2Url": "media/sujets/S-84/F07.jpg",
-        "code": "S-84 F07",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 07 (Scene Histoire)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 07 (Scene Histoire)"
+        "driveId": "media/sujets/S-84/S84-07-forgerons-zigong-martelant-longs-trepans.jpg",
+        "r2Url": "media/sujets/S-84/S84-07-forgerons-zigong-martelant-longs-trepans.jpg",
+        "code": "07 · Forgerons de Zigong",
+        "fileName": "S84-07-forgerons-zigong-martelant-longs-trepans.jpg",
+        "labelFr": "Forgerons de Zigong martelant les longs trepans de forage en fer et griffes de repechage souterrain",
+        "labelEn": "Forgerons de Zigong martelant les longs trepans de forage en fer et griffes de repechage souterrain"
       },
       {
-        "driveId": "media/sujets/S-84/F08.jpg",
-        "r2Url": "media/sujets/S-84/F08.jpg",
-        "code": "S-84 F08",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 08 (Transport Routes)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 08 (Transport Routes)"
+        "driveId": "media/sujets/S-84/S84-08-tube-puisage-bambou-geant-clapet-cuir.jpg",
+        "r2Url": "media/sujets/S-84/S84-08-tube-puisage-bambou-geant-clapet-cuir.jpg",
+        "code": "08 · Tube de puisage",
+        "fileName": "S84-08-tube-puisage-bambou-geant-clapet-cuir.jpg",
+        "labelFr": "Tube de puisage en bambou geant a clapet de cuir deversant la saumure profonde dans le canal de decantation",
+        "labelEn": "Tube de puisage en bambou geant a clapet de cuir deversant la saumure profonde dans le canal de decantation"
       },
       {
-        "driveId": "media/sujets/S-84/F09.jpg",
-        "r2Url": "media/sujets/S-84/F09.jpg",
-        "code": "S-84 F09",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 09 (Generations Famille)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 09 (Generations Famille)"
+        "driveId": "media/sujets/S-84/S84-09-puits-sel-pipelines-bambou-zigong-scene.jpg",
+        "r2Url": "media/sujets/S-84/S84-09-puits-sel-pipelines-bambou-zigong-scene.jpg",
+        "code": "09 · Puits de sel",
+        "fileName": "S84-09-puits-sel-pipelines-bambou-zigong-scene.jpg",
+        "labelFr": "Puits de sel et pipelines en bambou de Zigong · Scene Histoire",
+        "labelEn": "Puits de sel et pipelines en bambou de Zigong · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-84/F10.jpg",
-        "r2Url": "media/sujets/S-84/F10.jpg",
-        "code": "S-84 F10",
-        "labelFr": "Puits de sel et pipelines en bambou de Zigong - Plan 10 (Strates Tournant)",
-        "labelEn": "Puits de sel et pipelines en bambou de Zigong - Plan 10 (Strates Tournant)"
+        "driveId": "media/sujets/S-84/S84-10-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "r2Url": "media/sujets/S-84/S84-10-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "code": "10 · Aine, mere",
+        "fileName": "S84-10-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "labelFr": "Famille de sauniers de Zigong devant la halle d'evaporation chauffee au gaz de bambou : aine, mere et enfants",
+        "labelEn": "Famille de sauniers de Zigong devant la halle d'evaporation chauffee au gaz de bambou : aine, mere et enfants"
       }
     ],
     "fr": {
@@ -5480,74 +5887,84 @@ const EXTRA_PLACES = [
     "keywords": "al jazari horloge elephant automate eau flotteur 1206 diyarbakir mecanique engrenage dragon scribe",
     "shots": [
       {
-        "driveId": "media/sujets/S-85/F01.jpg",
-        "r2Url": "media/sujets/S-85/F01.jpg",
-        "code": "S-85 F01",
-        "labelFr": "Al-Jazari et ses apprentis calibrant le bol flotteur perce (tarjahar) dans le bassin de l'elephant a Amid (1206)",
-        "labelEn": "Al-Jazari et ses apprentis calibrant le bol flotteur perce (tarjahar) dans le bassin de l'elephant a Amid (1206)"
-      },
-      {
-        "driveId": "media/sujets/S-85/F02.jpg",
-        "r2Url": "media/sujets/S-85/F02.jpg",
-        "code": "S-85 F02",
-        "labelFr": "Etabli d'horloger hydraulique a Diyarbakir (1206) : serpents de laiton, billes de bronze, poulies et manuscrit",
-        "labelEn": "Etabli d'horloger hydraulique a Diyarbakir (1206) : serpents de laiton, billes de bronze, poulies et manuscrit"
-      },
-      {
-        "driveId": "media/sujets/S-85/F03.jpg",
-        "r2Url": "media/sujets/S-85/F03.jpg",
-        "code": "S-85 F03",
+        "driveId": "media/sujets/S-85/S85-01-demonstration-horloge-elephant-devant-so.jpg",
+        "r2Url": "media/sujets/S-85/S85-01-demonstration-horloge-elephant-devant-so.jpg",
+        "code": "01 · Demonstration de l.",
+        "fileName": "S85-01-demonstration-horloge-elephant-devant-so.jpg",
         "labelFr": "Demonstration de l'horloge a elephant devant le souverain artuqide a Amid et les artisans chaudronniers (1206)",
         "labelEn": "Demonstration de l'horloge a elephant devant le souverain artuqide a Amid et les artisans chaudronniers (1206)"
       },
       {
-        "driveId": "media/sujets/S-85/F04.jpg",
-        "r2Url": "media/sujets/S-85/F04.jpg",
-        "code": "S-85 F04",
-        "labelFr": "Vie quotidienne dans le quartier des dinandiers de basalte noir d'Amid (1206) : aine, mere enceinte et enfants",
-        "labelEn": "Vie quotidienne dans le quartier des dinandiers de basalte noir d'Amid (1206) : aine, mere enceinte et enfants"
-      },
-      {
-        "driveId": "media/sujets/S-85/F05.jpg",
-        "r2Url": "media/sujets/S-85/F05.jpg",
-        "code": "S-85 F05",
-        "labelFr": "Acheminement sur charrette a bras et mules du corps d'elephant en cuivre martele sous les portes d'Amid",
-        "labelEn": "Acheminement sur charrette a bras et mules du corps d'elephant en cuivre martele sous les portes d'Amid"
-      },
-      {
-        "driveId": "media/sujets/S-85/F06.jpg",
-        "r2Url": "media/sujets/S-85/F06.jpg",
-        "code": "S-85 F06",
-        "labelFr": "Repas d'atelier a Amid (1206) : pain plat au sesame, ragout de lentilles, grenades, pistaches et aiguiere de cuivre",
-        "labelEn": "Repas d'atelier a Amid (1206) : pain plat au sesame, ragout de lentilles, grenades, pistaches et aiguiere de cuivre"
-      },
-      {
-        "driveId": "media/sujets/S-85/F07.jpg",
-        "r2Url": "media/sujets/S-85/F07.jpg",
-        "code": "S-85 F07",
+        "driveId": "media/sujets/S-85/S85-02-al-jazari-tracant-calame-pigments-minera.jpg",
+        "r2Url": "media/sujets/S-85/S85-02-al-jazari-tracant-calame-pigments-minera.jpg",
+        "code": "02 · Al-Jazari tracant",
+        "fileName": "S85-02-al-jazari-tracant-calame-pigments-minera.jpg",
         "labelFr": "Al-Jazari tracant au calame et aux pigments mineraux le plan de l'horloge a elephant dans son traite de 1206",
         "labelEn": "Al-Jazari tracant au calame et aux pigments mineraux le plan de l'horloge a elephant dans son traite de 1206"
       },
       {
-        "driveId": "media/sujets/S-85/F08.jpg",
-        "r2Url": "media/sujets/S-85/F08.jpg",
-        "code": "S-85 F08",
-        "labelFr": "Reglage du sifflet pneumatique hydraulique faisant chanter et pivoter le phenix au sommet de l'horloge",
-        "labelEn": "Reglage du sifflet pneumatique hydraulique faisant chanter et pivoter le phenix au sommet de l'horloge"
+        "driveId": "media/sujets/S-85/S85-03-lhorloge-elephant-dal-jazari-scene-histo.jpg",
+        "r2Url": "media/sujets/S-85/S85-03-lhorloge-elephant-dal-jazari-scene-histo.jpg",
+        "code": "03 · Horloge à éléphant",
+        "fileName": "S85-03-lhorloge-elephant-dal-jazari-scene-histo.jpg",
+        "labelFr": "L’horloge à éléphant d’Al-Jazari · Scene Histoire",
+        "labelEn": "L’horloge à éléphant d’Al-Jazari · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-85/F09.jpg",
-        "r2Url": "media/sujets/S-85/F09.jpg",
-        "code": "S-85 F09",
+        "driveId": "media/sujets/S-85/S85-04-remparts-monumentaux-basalte-noir-amid-d.jpg",
+        "r2Url": "media/sujets/S-85/S85-04-remparts-monumentaux-basalte-noir-amid-d.jpg",
+        "code": "04 · Remparts monumentaux",
+        "fileName": "S85-04-remparts-monumentaux-basalte-noir-amid-d.jpg",
         "labelFr": "Les remparts monumentaux en basalte noir d'Amid dominant la vallee du Tigre au debut du XIIIe siecle",
         "labelEn": "Les remparts monumentaux en basalte noir d'Amid dominant la vallee du Tigre au debut du XIIIe siecle"
       },
       {
-        "driveId": "media/sujets/S-85/F17.jpg",
-        "r2Url": "media/sujets/S-85/F17.jpg",
-        "code": "S-85 F08",
-        "labelFr": "L’horloge à éléphant d’Al-Jazari - Plan 08 (Scene Histoire)",
-        "labelEn": "L’horloge à éléphant d’Al-Jazari - Plan 08 (Scene Histoire)"
+        "driveId": "media/sujets/S-85/S85-05-vie-quotidienne-quartier-dinandiers-basa.jpg",
+        "r2Url": "media/sujets/S-85/S85-05-vie-quotidienne-quartier-dinandiers-basa.jpg",
+        "code": "05 · Aine, mere enceinte",
+        "fileName": "S85-05-vie-quotidienne-quartier-dinandiers-basa.jpg",
+        "labelFr": "Vie quotidienne dans le quartier des dinandiers de basalte noir d'Amid (1206) : aine, mere enceinte et enfants",
+        "labelEn": "Vie quotidienne dans le quartier des dinandiers de basalte noir d'Amid (1206) : aine, mere enceinte et enfants"
+      },
+      {
+        "driveId": "media/sujets/S-85/S85-06-al-jazari-ses-apprentis-calibrant-bol.jpg",
+        "r2Url": "media/sujets/S-85/S85-06-al-jazari-ses-apprentis-calibrant-bol.jpg",
+        "code": "06 · Al-Jazari et ses",
+        "fileName": "S85-06-al-jazari-ses-apprentis-calibrant-bol.jpg",
+        "labelFr": "Al-Jazari et ses apprentis calibrant le bol flotteur perce (tarjahar) dans le bassin de l'elephant a Amid (1206)",
+        "labelEn": "Al-Jazari et ses apprentis calibrant le bol flotteur perce (tarjahar) dans le bassin de l'elephant a Amid (1206)"
+      },
+      {
+        "driveId": "media/sujets/S-85/S85-07-etabli-horloger-hydraulique-diyarbakir-1.jpg",
+        "r2Url": "media/sujets/S-85/S85-07-etabli-horloger-hydraulique-diyarbakir-1.jpg",
+        "code": "07 · Serpents de laiton,",
+        "fileName": "S85-07-etabli-horloger-hydraulique-diyarbakir-1.jpg",
+        "labelFr": "Etabli d'horloger hydraulique a Diyarbakir (1206) : serpents de laiton, billes de bronze, poulies et manuscrit",
+        "labelEn": "Etabli d'horloger hydraulique a Diyarbakir (1206) : serpents de laiton, billes de bronze, poulies et manuscrit"
+      },
+      {
+        "driveId": "media/sujets/S-85/S85-08-acheminement-charrette-bras-mules-corps.jpg",
+        "r2Url": "media/sujets/S-85/S85-08-acheminement-charrette-bras-mules-corps.jpg",
+        "code": "08 · Acheminement sur ch.",
+        "fileName": "S85-08-acheminement-charrette-bras-mules-corps.jpg",
+        "labelFr": "Acheminement sur charrette a bras et mules du corps d'elephant en cuivre martele sous les portes d'Amid",
+        "labelEn": "Acheminement sur charrette a bras et mules du corps d'elephant en cuivre martele sous les portes d'Amid"
+      },
+      {
+        "driveId": "media/sujets/S-85/S85-09-reglage-sifflet-pneumatique-hydraulique.jpg",
+        "r2Url": "media/sujets/S-85/S85-09-reglage-sifflet-pneumatique-hydraulique.jpg",
+        "code": "09 · Reglage du sifflet",
+        "fileName": "S85-09-reglage-sifflet-pneumatique-hydraulique.jpg",
+        "labelFr": "Reglage du sifflet pneumatique hydraulique faisant chanter et pivoter le phenix au sommet de l'horloge",
+        "labelEn": "Reglage du sifflet pneumatique hydraulique faisant chanter et pivoter le phenix au sommet de l'horloge"
+      },
+      {
+        "driveId": "media/sujets/S-85/S85-10-repas-atelier-amid-1206-pain-plat.jpg",
+        "r2Url": "media/sujets/S-85/S85-10-repas-atelier-amid-1206-pain-plat.jpg",
+        "code": "10 · Repas d'atelier",
+        "fileName": "S85-10-repas-atelier-amid-1206-pain-plat.jpg",
+        "labelFr": "Repas d'atelier a Amid (1206) : pain plat au sesame, ragout de lentilles, grenades, pistaches et aiguiere de cuivre",
+        "labelEn": "Repas d'atelier a Amid (1206) : pain plat au sesame, ragout de lentilles, grenades, pistaches et aiguiere de cuivre"
       }
     ],
     "fr": {
@@ -5738,74 +6155,84 @@ const EXTRA_PLACES = [
     "keywords": "louisbourg hiver cap breton ile royale nouvelle france 1740 four pain cheminee neige garnison port",
     "shots": [
       {
-        "driveId": "media/sujets/S-86/F01.jpg",
-        "r2Url": "media/sujets/S-86/F01.jpg",
-        "code": "S-86 F01",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 01 (Lieu Territoire)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-86/S86-01-hauteur-yeux-sentinelle-remparts-glaces.jpg",
+        "r2Url": "media/sujets/S-86/S86-01-hauteur-yeux-sentinelle-remparts-glaces.jpg",
+        "code": "01 · Les remparts glaces",
+        "fileName": "S86-01-hauteur-yeux-sentinelle-remparts-glaces.jpg",
+        "labelFr": "A hauteur d'yeux d'une sentinelle sur les remparts glaces de Louisbourg coupee de l'Europe par la banquise",
+        "labelEn": "A hauteur d'yeux d'une sentinelle sur les remparts glaces de Louisbourg coupee de l'Europe par la banquise"
       },
       {
-        "driveId": "media/sujets/S-86/F02.jpg",
-        "r2Url": "media/sujets/S-86/F02.jpg",
-        "code": "S-86 F02",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 02 (Outillage Savoir)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 02 (Outillage Savoir)"
+        "driveId": "media/sujets/S-86/S86-02-traineau-boeufs-livrant-cordes-bois-chau.jpg",
+        "r2Url": "media/sujets/S-86/S86-02-traineau-boeufs-livrant-cordes-bois-chau.jpg",
+        "code": "02 · Traineau a boeufs",
+        "fileName": "S86-02-traineau-boeufs-livrant-cordes-bois-chau.jpg",
+        "labelFr": "Traineau a boeufs livrant les cordes de bois de chauffage dans les rues enneigees de Louisbourg (v. 1740)",
+        "labelEn": "Traineau a boeufs livrant les cordes de bois de chauffage dans les rues enneigees de Louisbourg (v. 1740)"
       },
       {
-        "driveId": "media/sujets/S-86/F03.jpg",
-        "r2Url": "media/sujets/S-86/F03.jpg",
-        "code": "S-86 F03",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 03 (Mecanisme Action)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 03 (Mecanisme Action)"
+        "driveId": "media/sujets/S-86/S86-03-forteresse-louisbourg-hiver-scene-histoi.jpg",
+        "r2Url": "media/sujets/S-86/S86-03-forteresse-louisbourg-hiver-scene-histoi.jpg",
+        "code": "03 · Forteresse de Louis.",
+        "fileName": "S86-03-forteresse-louisbourg-hiver-scene-histoi.jpg",
+        "labelFr": "La forteresse de Louisbourg en hiver · Scene Histoire",
+        "labelEn": "La forteresse de Louisbourg en hiver · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-86/F04.jpg",
-        "r2Url": "media/sujets/S-86/F04.jpg",
-        "code": "S-86 F04",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 04 (Scene Histoire)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 04 (Scene Histoire)"
+        "driveId": "media/sujets/S-86/S86-04-charpentiers-marine-reparant-neige-chalo.jpg",
+        "r2Url": "media/sujets/S-86/S86-04-charpentiers-marine-reparant-neige-chalo.jpg",
+        "code": "04 · Charpentiers de mar.",
+        "fileName": "S86-04-charpentiers-marine-reparant-neige-chalo.jpg",
+        "labelFr": "Charpentiers de marine reparant sous la neige les chaloupes morutieres tirees au sec pour l'hiver a Louisbourg",
+        "labelEn": "Charpentiers de marine reparant sous la neige les chaloupes morutieres tirees au sec pour l'hiver a Louisbourg"
       },
       {
-        "driveId": "media/sujets/S-86/F05.jpg",
-        "r2Url": "media/sujets/S-86/F05.jpg",
-        "code": "S-86 F05",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 05 (Transport Routes)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 05 (Transport Routes)"
+        "driveId": "media/sujets/S-86/S86-05-hiver-1740-louisbourg-famille-autour-atr.jpg",
+        "r2Url": "media/sujets/S-86/S86-05-hiver-1740-louisbourg-famille-autour-atr.jpg",
+        "code": "05 · Hiver 1740",
+        "fileName": "S86-05-hiver-1740-louisbourg-famille-autour-atr.jpg",
+        "labelFr": "Hiver 1740 a Louisbourg : famille autour de l'atre de pierre, vieux pecheur, mere enceinte, bebe et morue salee",
+        "labelEn": "Hiver 1740 a Louisbourg : famille autour de l'atre de pierre, vieux pecheur, mere enceinte, bebe et morue salee"
       },
       {
-        "driveId": "media/sujets/S-86/F06.jpg",
-        "r2Url": "media/sujets/S-86/F06.jpg",
-        "code": "S-86 F06",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 06 (Vie Alimentation)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 06 (Vie Alimentation)"
+        "driveId": "media/sujets/S-86/S86-06-officier-compagnies-franches-commis-roi.jpg",
+        "r2Url": "media/sujets/S-86/S86-06-officier-compagnies-franches-commis-roi.jpg",
+        "code": "06 · Officier des Compag.",
+        "fileName": "S86-06-officier-compagnies-franches-commis-roi.jpg",
+        "labelFr": "Officier des Compagnies franches et commis du Roi face aux soldats et journaliers deblayant le quai gele",
+        "labelEn": "Officier des Compagnies franches et commis du Roi face aux soldats et journaliers deblayant le quai gele"
       },
       {
-        "driveId": "media/sujets/S-86/F07.jpg",
-        "r2Url": "media/sujets/S-86/F07.jpg",
-        "code": "S-86 F07",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 07 (Vie Alimentation)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 07 (Vie Alimentation)"
+        "driveId": "media/sujets/S-86/S86-07-reserves-hivernage-magasin-roi-louisbour.jpg",
+        "r2Url": "media/sujets/S-86/S86-07-reserves-hivernage-magasin-roi-louisbour.jpg",
+        "code": "07 · Barriques de farine,",
+        "fileName": "S86-07-reserves-hivernage-magasin-roi-louisbour.jpg",
+        "labelFr": "Reserves d'hivernage au Magasin du Roi de Louisbourg : barriques de farine, morue seche, raquettes et haches",
+        "labelEn": "Reserves d'hivernage au Magasin du Roi de Louisbourg : barriques de farine, morue seche, raquettes et haches"
       },
       {
-        "driveId": "media/sujets/S-86/F08.jpg",
-        "r2Url": "media/sujets/S-86/F08.jpg",
-        "code": "S-86 F08",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 08 (Vie Alimentation)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 08 (Vie Alimentation)"
+        "driveId": "media/sujets/S-86/S86-08-table-hiver-louisbourg-1740-soupe-pois.jpg",
+        "r2Url": "media/sujets/S-86/S86-08-table-hiver-louisbourg-1740-soupe-pois.jpg",
+        "code": "08 · Table d'hiver",
+        "fileName": "S86-08-table-hiver-louisbourg-1740-soupe-pois.jpg",
+        "labelFr": "Table d'hiver a Louisbourg (1740) : soupe aux pois et lard sale, morue pochee, pain de munition et biere d'epinette",
+        "labelEn": "Table d'hiver a Louisbourg (1740) : soupe aux pois et lard sale, morue pochee, pain de munition et biere d'epinette"
       },
       {
-        "driveId": "media/sujets/S-86/F09.jpg",
-        "r2Url": "media/sujets/S-86/F09.jpg",
-        "code": "S-86 F09",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 09 (Generations Famille)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 09 (Generations Famille)"
+        "driveId": "media/sujets/S-86/S86-09-boulangers-roi-enfournant-pelle-bois-mic.jpg",
+        "r2Url": "media/sujets/S-86/S86-09-boulangers-roi-enfournant-pelle-bois-mic.jpg",
+        "code": "09 · Boulangers du Roi",
+        "fileName": "S86-09-boulangers-roi-enfournant-pelle-bois-mic.jpg",
+        "labelFr": "Boulangers du Roi enfournant a la pelle de bois les miches de trois livres pour la garnison de Louisbourg",
+        "labelEn": "Boulangers du Roi enfournant a la pelle de bois les miches de trois livres pour la garnison de Louisbourg"
       },
       {
-        "driveId": "media/sujets/S-86/F10.jpg",
-        "r2Url": "media/sujets/S-86/F10.jpg",
-        "code": "S-86 F10",
-        "labelFr": "La forteresse de Louisbourg en hiver - Plan 10 (Strates Tournant)",
-        "labelEn": "La forteresse de Louisbourg en hiver - Plan 10 (Strates Tournant)"
+        "driveId": "media/sujets/S-86/S86-10-chasseurs-femmes-mi-kmaq-raquettes-appor.jpg",
+        "r2Url": "media/sujets/S-86/S86-10-chasseurs-femmes-mi-kmaq-raquettes-appor.jpg",
+        "code": "10 · Chasseurs et femmes",
+        "fileName": "S86-10-chasseurs-femmes-mi-kmaq-raquettes-appor.jpg",
+        "labelFr": "Chasseurs et femmes Mi'kmaq en raquettes apportant venaison et fourrures sur toboggan de bouleau a Louisbourg",
+        "labelEn": "Chasseurs et femmes Mi'kmaq en raquettes apportant venaison et fourrures sur toboggan de bouleau a Louisbourg"
       }
     ],
     "fr": {
@@ -5974,74 +6401,84 @@ const EXTRA_PLACES = [
     "keywords": "tevennec phare bretagne raz de sein ile rocher gardien tempete automatisation 1910",
     "shots": [
       {
-        "driveId": "media/sujets/S-06/F01.jpg",
-        "r2Url": "media/sujets/S-06/F01.jpg",
-        "code": "S-06 F01",
-        "labelFr": "Le phare de Tévennec - Plan 01 (Outillage Savoir)",
-        "labelEn": "Le phare de Tévennec - Plan 01 (Outillage Savoir)"
+        "driveId": "media/sujets/S-06/S06-01-tempete-equinoxe-raz-sein-lames-atlantiq.jpg",
+        "r2Url": "media/sujets/S-06/S06-01-tempete-equinoxe-raz-sein-lames-atlantiq.jpg",
+        "code": "01 · Lames atlantiques e.",
+        "fileName": "S06-01-tempete-equinoxe-raz-sein-lames-atlantiq.jpg",
+        "labelFr": "Tempête d'équinoxe sur le raz de Sein : lames atlantiques explosant en gerbes d'écume contre le pignon de Tévennec",
+        "labelEn": "Tempête d'équinoxe sur le raz de Sein : lames atlantiques explosant en gerbes d'écume contre le pignon de Tévennec"
       },
       {
-        "driveId": "media/sujets/S-06/F02.jpg",
-        "r2Url": "media/sujets/S-06/F02.jpg",
-        "code": "S-06 F02",
-        "labelFr": "Le phare de Tévennec - Plan 02 (Chantier Metiers)",
-        "labelEn": "Le phare de Tévennec - Plan 02 (Chantier Metiers)"
+        "driveId": "media/sujets/S-06/S06-02-veille-solitaire-petit-matin-depuis-gale.jpg",
+        "r2Url": "media/sujets/S-06/S06-02-veille-solitaire-petit-matin-depuis-gale.jpg",
+        "code": "02 · Veille solitaire",
+        "fileName": "S06-02-veille-solitaire-petit-matin-depuis-gale.jpg",
+        "labelFr": "Veille solitaire au petit matin depuis la galerie de Tévennec face aux courants croisant vers l'île de Sein (v. 1890)",
+        "labelEn": "Veille solitaire au petit matin depuis la galerie de Tévennec face aux courants croisant vers l'île de Sein (v. 1890)"
       },
       {
-        "driveId": "media/sujets/S-06/F03.jpg",
-        "r2Url": "media/sujets/S-06/F03.jpg",
-        "code": "S-06 F03",
-        "labelFr": "Le phare de Tévennec - Plan 03 (Scene Histoire)",
-        "labelEn": "Le phare de Tévennec - Plan 03 (Scene Histoire)"
+        "driveId": "media/sujets/S-06/S06-03-entree-caverne-marine-traversant-rocher.jpg",
+        "r2Url": "media/sujets/S-06/S06-03-entree-caverne-marine-traversant-rocher.jpg",
+        "code": "03 · Entrée",
+        "fileName": "S06-03-entree-caverne-marine-traversant-rocher.jpg",
+        "labelFr": "L'entrée de la caverne sous-marine traversant le rocher de Tévennec où la houle comprime l'air en grondements sourds",
+        "labelEn": "L'entrée de la caverne sous-marine traversant le rocher de Tévennec où la houle comprime l'air en grondements sourds"
       },
       {
-        "driveId": "media/sujets/S-06/F04.jpg",
-        "r2Url": "media/sujets/S-06/F04.jpg",
-        "code": "S-06 F04",
-        "labelFr": "Le phare de Tévennec - Plan 04 (Mecanisme Action)",
-        "labelEn": "Le phare de Tévennec - Plan 04 (Mecanisme Action)"
+        "driveId": "media/sujets/S-06/S06-04-gardien-tevennec-polissant-prismes-crist.jpg",
+        "r2Url": "media/sujets/S-06/S06-04-gardien-tevennec-polissant-prismes-crist.jpg",
+        "code": "04 · Gardien de Tévennec",
+        "fileName": "S06-04-gardien-tevennec-polissant-prismes-crist.jpg",
+        "labelFr": "Gardien de Tévennec polissant les prismes de cristal de l'optique de Fresnel et remontant le mouvement à poids (v. 1885)",
+        "labelEn": "Gardien de Tévennec polissant les prismes de cristal de l'optique de Fresnel et remontant le mouvement à poids (v. 1885)"
       },
       {
-        "driveId": "media/sujets/S-06/F05.jpg",
-        "r2Url": "media/sujets/S-06/F05.jpg",
-        "code": "S-06 F05",
-        "labelFr": "Le phare de Tévennec - Plan 05 (Transport Routes)",
-        "labelEn": "Le phare de Tévennec - Plan 05 (Transport Routes)"
+        "driveId": "media/sujets/S-06/S06-05-chaloupe-phares-balises-ravitaillant-tev.jpg",
+        "r2Url": "media/sujets/S-06/S06-05-chaloupe-phares-balises-ravitaillant-tev.jpg",
+        "code": "05 · Chaloupe des Phares",
+        "fileName": "S06-05-chaloupe-phares-balises-ravitaillant-tev.jpg",
+        "labelFr": "Chaloupe des Phares et Balises ravitaillant Tévennec au palan entre deux lames dans le raz de Sein (v. 1885)",
+        "labelEn": "Chaloupe des Phares et Balises ravitaillant Tévennec au palan entre deux lames dans le raz de Sein (v. 1885)"
       },
       {
-        "driveId": "media/sujets/S-06/F06.jpg",
-        "r2Url": "media/sujets/S-06/F06.jpg",
-        "code": "S-06 F06",
-        "labelFr": "Le phare de Tévennec - Plan 06 (Vie Alimentation)",
-        "labelEn": "Le phare de Tévennec - Plan 06 (Vie Alimentation)"
+        "driveId": "media/sujets/S-06/S06-06-macons-bretons-profitant-etale-ecueil-te.jpg",
+        "r2Url": "media/sujets/S-06/S06-06-macons-bretons-profitant-etale-ecueil-te.jpg",
+        "code": "06 · Maçons bretons prof.",
+        "fileName": "S06-06-macons-bretons-profitant-etale-ecueil-te.jpg",
+        "labelFr": "Maçons bretons profitant de l'étale sur l'écueil de Tévennec pour sceller au fer les premières assises de granit (1872)",
+        "labelEn": "Maçons bretons profitant de l'étale sur l'écueil de Tévennec pour sceller au fer les premières assises de granit (1872)"
       },
       {
-        "driveId": "media/sujets/S-06/F07.jpg",
-        "r2Url": "media/sujets/S-06/F07.jpg",
-        "code": "S-06 F07",
-        "labelFr": "Le phare de Tévennec - Plan 07 (Generations Famille)",
-        "labelEn": "Le phare de Tévennec - Plan 07 (Generations Famille)"
+        "driveId": "media/sujets/S-06/S06-07-cuisine-exigue-tevennec-pendant-tempete.jpg",
+        "r2Url": "media/sujets/S-06/S06-07-cuisine-exigue-tevennec-pendant-tempete.jpg",
+        "code": "07 · Poêle en fonte,",
+        "fileName": "S06-07-cuisine-exigue-tevennec-pendant-tempete.jpg",
+        "labelFr": "Cuisine exiguë de Tévennec pendant une tempête d'hiver : poêle en fonte, soupe au lard salé, biscuit de mer et eau de pluie",
+        "labelEn": "Cuisine exiguë de Tévennec pendant une tempête d'hiver : poêle en fonte, soupe au lard salé, biscuit de mer et eau de pluie"
       },
       {
-        "driveId": "media/sujets/S-06/F08.jpg",
-        "r2Url": "media/sujets/S-06/F08.jpg",
-        "code": "S-06 F08",
-        "labelFr": "Le phare de Tévennec - Plan 08 (Strates Tournant)",
-        "labelEn": "Le phare de Tévennec - Plan 08 (Strates Tournant)"
+        "driveId": "media/sujets/S-06/S06-08-vie-famille-ecueil-v-1895-gardien.jpg",
+        "r2Url": "media/sujets/S-06/S06-08-vie-famille-ecueil-v-1895-gardien.jpg",
+        "code": "08 · Le gardien Quéméneu.",
+        "fileName": "S06-08-vie-famille-ecueil-v-1895-gardien.jpg",
+        "labelFr": "La vie de famille sur l'écueil (v. 1895) : le gardien Quéméneur, son épouse en coiffe bretonne et leurs enfants par mer calme",
+        "labelEn": "La vie de famille sur l'écueil (v. 1895) : le gardien Quéméneur, son épouse en coiffe bretonne et leurs enfants par mer calme"
       },
       {
-        "driveId": "media/sujets/S-06/F09.jpg",
-        "r2Url": "media/sujets/S-06/F09.jpg",
-        "code": "S-06 F09",
-        "labelFr": "Le phare de Tévennec - Plan 09 (Strates Tournant)",
-        "labelEn": "Le phare de Tévennec - Plan 09 (Strates Tournant)"
+        "driveId": "media/sujets/S-06/S06-09-inspection-annuelle-ingenieur-ponts-chau.jpg",
+        "r2Url": "media/sujets/S-06/S06-09-inspection-annuelle-ingenieur-ponts-chau.jpg",
+        "code": "09 · Inspection annuelle",
+        "fileName": "S06-09-inspection-annuelle-ingenieur-ponts-chau.jpg",
+        "labelFr": "Inspection annuelle de l'ingénieur des Ponts et Chaussées vérifiant le registre de veille avec le gardien de Tévennec",
+        "labelEn": "Inspection annuelle de l'ingénieur des Ponts et Chaussées vérifiant le registre de veille avec le gardien de Tévennec"
       },
       {
-        "driveId": "media/sujets/S-06/F10.jpg",
-        "r2Url": "media/sujets/S-06/F10.jpg",
-        "code": "S-06 F10",
-        "labelFr": "Le phare de Tévennec - Plan 10 (Strates Tournant)",
-        "labelEn": "Le phare de Tévennec - Plan 10 (Strates Tournant)"
+        "driveId": "media/sujets/S-06/S06-10-fevrier-1910-tevennec-techniciens-phares.jpg",
+        "r2Url": "media/sujets/S-06/S06-10-fevrier-1910-tevennec-techniciens-phares.jpg",
+        "code": "10 · Février 1910",
+        "fileName": "S06-10-fevrier-1910-tevennec-techniciens-phares.jpg",
+        "labelFr": "Février 1910 à Tévennec : techniciens des Phares installant les cuves de gaz comprimé du premier feu permanent sans gardien",
+        "labelEn": "Février 1910 à Tévennec : techniciens des Phares installant les cuves de gaz comprimé du premier feu permanent sans gardien"
       }
     ],
     "fr": {
@@ -6208,74 +6645,84 @@ const EXTRA_PLACES = [
     "keywords": "delphes oracle apollon pythie grece antique mont parnasse voie sacree omphalos sanctuaire",
     "shots": [
       {
-        "driveId": "media/sujets/S-51/F01.jpg",
-        "r2Url": "media/sujets/S-51/F01.jpg",
-        "code": "S-51 F01",
-        "labelFr": "Maçons grecs ajustant au fil à plomb les blocs courbes sans mortier du grand mur polygonal parasismique de Delphes (VIe s. av. J.-C.)",
-        "labelEn": "Maçons grecs ajustant au fil à plomb les blocs courbes sans mortier du grand mur polygonal parasismique de Delphes (VIe s. av. J.-C.)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F02.jpg",
-        "r2Url": "media/sujets/S-51/F02.jpg",
-        "code": "S-51 F01",
-        "labelFr": "Oracle de Delphes - Plan 01 (Outillage Savoir)",
-        "labelEn": "Oracle de Delphes - Plan 01 (Outillage Savoir)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F03.jpg",
-        "r2Url": "media/sujets/S-51/F03.jpg",
-        "code": "S-51 F02",
-        "labelFr": "Dans l'adyton du temple d'Apollon à Delphes : la Pythie sur le haut trépied de bronze, rameau de laurier et prêtres (Ve s. av. J.-C.)",
-        "labelEn": "Dans l'adyton du temple d'Apollon à Delphes : la Pythie sur le haut trépied de bronze, rameau de laurier et prêtres (Ve s. av. J.-C.)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F05.jpg",
-        "r2Url": "media/sujets/S-51/F05.jpg",
-        "code": "S-51 F03",
-        "labelFr": "Oracle de Delphes - Plan 03 (Scene Histoire)",
-        "labelEn": "Oracle de Delphes - Plan 03 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F07.jpg",
-        "r2Url": "media/sujets/S-51/F07.jpg",
-        "code": "S-51 F04",
-        "labelFr": "Halte des pèlerins sous les oliviers de Delphes : galettes d'orge maza, fromage de chèvre, figues, miel et amphores",
-        "labelEn": "Halte des pèlerins sous les oliviers de Delphes : galettes d'orge maza, fromage de chèvre, figues, miel et amphores"
-      },
-      {
-        "driveId": "media/sujets/S-51/F08.jpg",
-        "r2Url": "media/sujets/S-51/F08.jpg",
-        "code": "S-51 F04",
-        "labelFr": "Oracle de Delphes - Plan 04 (Scene Histoire)",
-        "labelEn": "Oracle de Delphes - Plan 04 (Scene Histoire)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F10.jpg",
-        "r2Url": "media/sujets/S-51/F10.jpg",
-        "code": "S-51 F05",
-        "labelFr": "Oracle de Delphes - Plan 05 (Transport Routes)",
-        "labelEn": "Oracle de Delphes - Plan 05 (Transport Routes)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F13.jpg",
-        "r2Url": "media/sujets/S-51/F13.jpg",
-        "code": "S-51 F07",
-        "labelFr": "Oracle de Delphes - Plan 07 (Generations Famille)",
-        "labelEn": "Oracle de Delphes - Plan 07 (Generations Famille)"
-      },
-      {
-        "driveId": "media/sujets/S-51/F14.jpg",
-        "r2Url": "media/sujets/S-51/F14.jpg",
-        "code": "S-51 F07",
+        "driveId": "media/sujets/S-51/S51-01-vue-plongeante-hauteur-yeux-depuis-gradi.jpg",
+        "r2Url": "media/sujets/S-51/S51-01-vue-plongeante-hauteur-yeux-depuis-gradi.jpg",
+        "code": "01 · Vue plongeante",
+        "fileName": "S51-01-vue-plongeante-hauteur-yeux-depuis-gradi.jpg",
         "labelFr": "Vue plongeante à hauteur d'yeux depuis les gradins calcaires du théâtre de Delphes sur le temple d'Apollon en couleurs",
         "labelEn": "Vue plongeante à hauteur d'yeux depuis les gradins calcaires du théâtre de Delphes sur le temple d'Apollon en couleurs"
       },
       {
-        "driveId": "media/sujets/S-51/F17.jpg",
-        "r2Url": "media/sujets/S-51/F17.jpg",
-        "code": "S-51 F09",
+        "driveId": "media/sujets/S-51/S51-02-lumiere-aube-pronaos-dorique-temple-apol.jpg",
+        "r2Url": "media/sujets/S-51/S51-02-lumiere-aube-pronaos-dorique-temple-apol.jpg",
+        "code": "02 · Lumière de l'aube",
+        "fileName": "S51-02-lumiere-aube-pronaos-dorique-temple-apol.jpg",
         "labelFr": "Lumière de l'aube sur le pronaos dorique du temple d'Apollon et l'autel de Chios au cœur du sanctuaire de Delphes",
         "labelEn": "Lumière de l'aube sur le pronaos dorique du temple d'Apollon et l'autel de Chios au cœur du sanctuaire de Delphes"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-03-stade-superieur-delphes-falaises-prepara.jpg",
+        "r2Url": "media/sujets/S-51/S51-03-stade-superieur-delphes-falaises-prepara.jpg",
+        "code": "03 · Préparation",
+        "fileName": "S51-03-stade-superieur-delphes-falaises-prepara.jpg",
+        "labelFr": "Au stade supérieur de Delphes sous les falaises : préparation de la piste en terre battue pour les Jeux Pythiques",
+        "labelEn": "Au stade supérieur de Delphes sous les falaises : préparation de la piste en terre battue pour les Jeux Pythiques"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-04-ablutions-rituelles-fontaine-castalie-ta.jpg",
+        "r2Url": "media/sujets/S-51/S51-04-ablutions-rituelles-fontaine-castalie-ta.jpg",
+        "code": "04 · Aîné, mère",
+        "fileName": "S51-04-ablutions-rituelles-fontaine-castalie-ta.jpg",
+        "labelFr": "Ablutions rituelles à la fontaine Castalie taillée dans la gorge rocheuse de Delphes : aîné, mère et enfants",
+        "labelEn": "Ablutions rituelles à la fontaine Castalie taillée dans la gorge rocheuse de Delphes : aîné, mère et enfants"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-05-halte-pelerins-oliviers-delphes-galettes.jpg",
+        "r2Url": "media/sujets/S-51/S51-05-halte-pelerins-oliviers-delphes-galettes.jpg",
+        "code": "05 · Galettes d'orge maz.",
+        "fileName": "S51-05-halte-pelerins-oliviers-delphes-galettes.jpg",
+        "labelFr": "Halte des pèlerins sous les oliviers de Delphes : galettes d'orge maza, fromage de chèvre, figues, miel et amphores",
+        "labelEn": "Halte des pèlerins sous les oliviers de Delphes : galettes d'orge maza, fromage de chèvre, figues, miel et amphores"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-06-bronziers-grecs-ciselant-assemblant-trep.jpg",
+        "r2Url": "media/sujets/S-51/S51-06-bronziers-grecs-ciselant-assemblant-trep.jpg",
+        "code": "06 · Bronziers grecs cis.",
+        "fileName": "S51-06-bronziers-grecs-ciselant-assemblant-trep.jpg",
+        "labelFr": "Bronziers grecs ciselant et assemblant un trépied votif et l'Omphalos sculpté dans un atelier de Delphes",
+        "labelEn": "Bronziers grecs ciselant et assemblant un trépied votif et l'Omphalos sculpté dans un atelier de Delphes"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-07-macons-grecs-ajustant-fil-plomb-blocs.jpg",
+        "r2Url": "media/sujets/S-51/S51-07-macons-grecs-ajustant-fil-plomb-blocs.jpg",
+        "code": "07 · Maçons grecs ajusta.",
+        "fileName": "S51-07-macons-grecs-ajustant-fil-plomb-blocs.jpg",
+        "labelFr": "Maçons grecs ajustant au fil à plomb les blocs courbes sans mortier du grand mur polygonal parasismique de Delphes (VIe s. av. J.-C.)",
+        "labelEn": "Maçons grecs ajustant au fil à plomb les blocs courbes sans mortier du grand mur polygonal parasismique de Delphes (VIe s. av. J.-C.)"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-08-caravane-mules-charrettes-bufs-montant-p.jpg",
+        "r2Url": "media/sujets/S-51/S51-08-caravane-mules-charrettes-bufs-montant-p.jpg",
+        "code": "08 · Caravane de mules",
+        "fileName": "S51-08-caravane-mules-charrettes-bufs-montant-p.jpg",
+        "labelFr": "Caravane de mules et de charrettes à bœufs montant du port de Kirrha à travers la mer d'oliviers vers Delphes",
+        "labelEn": "Caravane de mules et de charrettes à bœufs montant du port de Kirrha à travers la mer d'oliviers vers Delphes"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-09-adyton-temple-apollon-delphes-pythie-hau.jpg",
+        "r2Url": "media/sujets/S-51/S51-09-adyton-temple-apollon-delphes-pythie-hau.jpg",
+        "code": "09 · La Pythie",
+        "fileName": "S51-09-adyton-temple-apollon-delphes-pythie-hau.jpg",
+        "labelFr": "Dans l'adyton du temple d'Apollon à Delphes : la Pythie sur le haut trépied de bronze, rameau de laurier et prêtres (Ve s. av. J.-C.)",
+        "labelEn": "Dans l'adyton du temple d'Apollon à Delphes : la Pythie sur le haut trépied de bronze, rameau de laurier et prêtres (Ve s. av. J.-C.)"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-10-procession-diplomatique-gravissant-voie.jpg",
+        "r2Url": "media/sujets/S-51/S51-10-procession-diplomatique-gravissant-voie.jpg",
+        "code": "10 · Procession diplomat.",
+        "fileName": "S51-10-procession-diplomatique-gravissant-voie.jpg",
+        "labelFr": "Procession diplomatique gravissant la Voie Sacrée pavée devant le Trésor des Athéniens et les ex-voto de bronze",
+        "labelEn": "Procession diplomatique gravissant la Voie Sacrée pavée devant le Trésor des Athéniens et les ex-voto de bronze"
       }
     ],
     "fr": {
@@ -6466,74 +6913,84 @@ const EXTRA_PLACES = [
     "keywords": "constantinople 1453 murailles theodosiennes corne or chaine canon bosphore tournant histoire",
     "shots": [
       {
-        "driveId": "media/sujets/S-30/F01.jpg",
-        "r2Url": "media/sujets/S-30/F01.jpg",
-        "code": "S-30 F01",
-        "labelFr": "Chute de Constantinople - Plan 01 (Lieu Territoire)",
-        "labelEn": "Chute de Constantinople - Plan 01 (Lieu Territoire)"
+        "driveId": "media/sujets/S-30/S30-01-coupe-vivante-triple-enceinte-theodosien.jpg",
+        "r2Url": "media/sujets/S-30/S30-01-coupe-vivante-triple-enceinte-theodosien.jpg",
+        "code": "01 · Fossé, avant-mur",
+        "fileName": "S30-01-coupe-vivante-triple-enceinte-theodosien.jpg",
+        "labelFr": "Coupe vivante de la triple enceinte théodosienne de Constantinople (1453) : fossé, avant-mur et chaînages de brique rouge",
+        "labelEn": "Coupe vivante de la triple enceinte théodosienne de Constantinople (1453) : fossé, avant-mur et chaînages de brique rouge"
       },
       {
-        "driveId": "media/sujets/S-30/F02.jpg",
-        "r2Url": "media/sujets/S-30/F02.jpg",
-        "code": "S-30 F02",
-        "labelFr": "Chute de Constantinople - Plan 02 (Lieu Territoire)",
-        "labelEn": "Chute de Constantinople - Plan 02 (Lieu Territoire)"
+        "driveId": "media/sujets/S-30/S30-02-grande-chaine-fer-forge-soutenue-radeaux.jpg",
+        "r2Url": "media/sujets/S-30/S30-02-grande-chaine-fer-forge-soutenue-radeaux.jpg",
+        "code": "02 · Grande chaîne",
+        "fileName": "S30-02-grande-chaine-fer-forge-soutenue-radeaux.jpg",
+        "labelFr": "La grande chaîne en fer forgé soutenue par des radeaux de bois verrouillant l'entrée de la Corne d'Or (avril 1453)",
+        "labelEn": "La grande chaîne en fer forgé soutenue par des radeaux de bois verrouillant l'entrée de la Corne d'Or (avril 1453)"
       },
       {
-        "driveId": "media/sujets/S-30/F03.jpg",
-        "r2Url": "media/sujets/S-30/F03.jpg",
-        "code": "S-30 F03",
-        "labelFr": "Chute de Constantinople - Plan 03 (Outillage Savoir)",
-        "labelEn": "Chute de Constantinople - Plan 03 (Outillage Savoir)"
+        "driveId": "media/sujets/S-30/S30-03-forteresse-rumeli-hisari-controlant-goul.jpg",
+        "r2Url": "media/sujets/S-30/S30-03-forteresse-rumeli-hisari-controlant-goul.jpg",
+        "code": "03 · Forteresse de Rumeli",
+        "fileName": "S30-03-forteresse-rumeli-hisari-controlant-goul.jpg",
+        "labelFr": "La forteresse de Rumeli Hisari contrôlant le goulet le plus étroit du Bosphore entre l'Asie et l'Europe (1452--1453)",
+        "labelEn": "La forteresse de Rumeli Hisari contrôlant le goulet le plus étroit du Bosphore entre l'Asie et l'Europe (1452--1453)"
       },
       {
-        "driveId": "media/sujets/S-30/F04.jpg",
-        "r2Url": "media/sujets/S-30/F04.jpg",
-        "code": "S-30 F04",
-        "labelFr": "Chute de Constantinople - Plan 04 (Chantier Metiers)",
-        "labelEn": "Chute de Constantinople - Plan 04 (Chantier Metiers)"
+        "driveId": "media/sujets/S-30/S30-04-chemin-ronde-saint-romain-constantin-xi.jpg",
+        "r2Url": "media/sujets/S-30/S30-04-chemin-ronde-saint-romain-constantin-xi.jpg",
+        "code": "04 · Constantin XI, capi.",
+        "fileName": "S30-04-chemin-ronde-saint-romain-constantin-xi.jpg",
+        "labelFr": "Sur le chemin de ronde de Saint-Romain : Constantin XI, capitaines génois en armure milanaise et artisans volontaires",
+        "labelEn": "Sur le chemin de ronde de Saint-Romain : Constantin XI, capitaines génois en armure milanaise et artisans volontaires"
       },
       {
-        "driveId": "media/sujets/S-30/F05.jpg",
-        "r2Url": "media/sujets/S-30/F05.jpg",
-        "code": "S-30 F05",
-        "labelFr": "Chute de Constantinople - Plan 05 (Scene Histoire)",
-        "labelEn": "Chute de Constantinople - Plan 05 (Scene Histoire)"
+        "driveId": "media/sujets/S-30/S30-05-aube-22-avril-1453-bufs-marins.jpg",
+        "r2Url": "media/sujets/S-30/S30-05-aube-22-avril-1453-bufs-marins.jpg",
+        "code": "05 · Aube du 22",
+        "fileName": "S30-05-aube-22-avril-1453-bufs-marins.jpg",
+        "labelFr": "Aube du 22 avril 1453 : bœufs et marins ottomans hissant les fustes sur une voie de madriers graissés par-dessus Galata",
+        "labelEn": "Aube du 22 avril 1453 : bœufs et marins ottomans hissant les fustes sur une voie de madriers graissés par-dessus Galata"
       },
       {
-        "driveId": "media/sujets/S-30/F06.jpg",
-        "r2Url": "media/sujets/S-30/F06.jpg",
-        "code": "S-30 F06",
-        "labelFr": "Chute de Constantinople - Plan 06 (Transport Routes)",
-        "labelEn": "Chute de Constantinople - Plan 06 (Transport Routes)"
+        "driveId": "media/sujets/S-30/S30-06-artilleurs-fondeurs-calant-gigantesque-b.jpg",
+        "r2Url": "media/sujets/S-30/S30-06-artilleurs-fondeurs-calant-gigantesque-b.jpg",
+        "code": "06 · Artilleurs et fonde.",
+        "fileName": "S30-06-artilleurs-fondeurs-calant-gigantesque-b.jpg",
+        "labelFr": "Artilleurs et fondeurs calant la gigantesque bombarde de bronze d'Orban et ses boulets de granit face à la porte Saint-Romain",
+        "labelEn": "Artilleurs et fondeurs calant la gigantesque bombarde de bronze d'Orban et ses boulets de granit face à la porte Saint-Romain"
       },
       {
-        "driveId": "media/sujets/S-30/F07.jpg",
-        "r2Url": "media/sujets/S-30/F07.jpg",
-        "code": "S-30 F07",
-        "labelFr": "Chute de Constantinople - Plan 07 (Transport Routes)",
-        "labelEn": "Chute de Constantinople - Plan 07 (Transport Routes)"
+        "driveId": "media/sujets/S-30/S30-07-tailleurs-pierre-calibrant-gabarit-bois.jpg",
+        "r2Url": "media/sujets/S-30/S30-07-tailleurs-pierre-calibrant-gabarit-bois.jpg",
+        "code": "07 · Tailleurs de pierre",
+        "fileName": "S30-07-tailleurs-pierre-calibrant-gabarit-bois.jpg",
+        "labelFr": "Tailleurs de pierre calibrant au gabarit de bois les grands boulets sphériques en granit pour les bombardes de 1453",
+        "labelEn": "Tailleurs de pierre calibrant au gabarit de bois les grands boulets sphériques en granit pour les bombardes de 1453"
       },
       {
-        "driveId": "media/sujets/S-30/F08.jpg",
-        "r2Url": "media/sujets/S-30/F08.jpg",
-        "code": "S-30 F08",
-        "labelFr": "Chute de Constantinople - Plan 08 (Vie Alimentation)",
-        "labelEn": "Chute de Constantinople - Plan 08 (Vie Alimentation)"
+        "driveId": "media/sujets/S-30/S30-08-ravitaillement-famille-constantinople-pe.jpg",
+        "r2Url": "media/sujets/S-30/S30-08-ravitaillement-famille-constantinople-pe.jpg",
+        "code": "08 · Puisage en citerne",
+        "fileName": "S30-08-ravitaillement-famille-constantinople-pe.jpg",
+        "labelFr": "Ravitaillement d'une famille de Constantinople pendant le siège : puisage en citerne voûtée, pain d'orge, olives et poisson salé",
+        "labelEn": "Ravitaillement d'une famille de Constantinople pendant le siège : puisage en citerne voûtée, pain d'orge, olives et poisson salé"
       },
       {
-        "driveId": "media/sujets/S-30/F09.jpg",
-        "r2Url": "media/sujets/S-30/F09.jpg",
-        "code": "S-30 F09",
-        "labelFr": "Chute de Constantinople - Plan 09 (Generations Famille)",
-        "labelEn": "Chute de Constantinople - Plan 09 (Generations Famille)"
+        "driveId": "media/sujets/S-30/S30-09-familles-toutes-generations-reunies-port.jpg",
+        "r2Url": "media/sujets/S-30/S30-09-familles-toutes-generations-reunies-port.jpg",
+        "code": "09 · Familles toutes gén.",
+        "fileName": "S30-09-familles-toutes-generations-reunies-port.jpg",
+        "labelFr": "Familles toutes générations réunies sous les portiques de marbre et de brique de Constantinople au printemps 1453",
+        "labelEn": "Familles toutes générations réunies sous les portiques de marbre et de brique de Constantinople au printemps 1453"
       },
       {
-        "driveId": "media/sujets/S-30/F10.jpg",
-        "r2Url": "media/sujets/S-30/F10.jpg",
-        "code": "S-30 F10",
-        "labelFr": "Chute de Constantinople - Plan 10 (Perspective Temps)",
-        "labelEn": "Chute de Constantinople - Plan 10 (Perspective Temps)"
+        "driveId": "media/sujets/S-30/S30-10-nuit-breche-lycus-mai-1453-habitants.jpg",
+        "r2Url": "media/sujets/S-30/S30-10-nuit-breche-lycus-mai-1453-habitants.jpg",
+        "code": "10 · Habitants, femmes",
+        "fileName": "S30-10-nuit-breche-lycus-mai-1453-habitants.jpg",
+        "labelFr": "Nuit sur la brèche du Lycus (mai 1453) : habitants, femmes et soldats rebouchant le rempart avec des tonneaux de terre",
+        "labelEn": "Nuit sur la brèche du Lycus (mai 1453) : habitants, femmes et soldats rebouchant le rempart avec des tonneaux de terre"
       }
     ],
     "fr": {
@@ -6693,581 +7150,582 @@ const EXTRA_PLACES = [
 const EXTRA_SHOTS = {
   "rani-ki-vav": [
     {
-      "driveId": "media/sujets/EP-02/F01.jpg",
-      "r2Url": "media/sujets/EP-02/F01.jpg",
-      "code": "EP-02 F01",
-      "labelFr": "Famille du Gujarat sur les marches fraîches de Rani-ki-Vav : aîné, femme enceinte, bébé et cruches (v. 1065)",
-      "labelEn": "Famille du Gujarat sur les marches fraîches de Rani-ki-Vav : aîné, femme enceinte, bébé et cruches (v. 1065)"
-    },
-    {
-      "driveId": "media/sujets/EP-02/F02.jpg",
-      "r2Url": "media/sujets/EP-02/F02.jpg",
-      "code": "EP-02 F02",
-      "labelFr": "La reine Udayamati et le maître architecte sthapati inspectant les tailleurs de grès (v. 1063)",
-      "labelEn": "La reine Udayamati et le maître architecte sthapati inspectant les tailleurs de grès (v. 1063)"
-    },
-    {
-      "driveId": "media/sujets/EP-02/F03.jpg",
-      "r2Url": "media/sujets/EP-02/F03.jpg",
-      "code": "EP-02 F03",
-      "labelFr": "Sculpteurs du XIe siècle taillant les reliefs de grès au maillet de bois dur et ciseau forgé",
-      "labelEn": "Sculpteurs du XIe siècle taillant les reliefs de grès au maillet de bois dur et ciseau forgé"
-    },
-    {
-      "driveId": "media/sujets/EP-02/F04.jpg",
-      "r2Url": "media/sujets/EP-02/F04.jpg",
-      "code": "EP-02 F04",
-      "labelFr": "Charrette à zébus et rouleaux de bois livrant les blocs de grès sur le chantier de Patan",
-      "labelEn": "Charrette à zébus et rouleaux de bois livrant les blocs de grès sur le chantier de Patan"
-    },
-    {
-      "driveId": "media/sujets/EP-02/F05.jpg",
-      "r2Url": "media/sujets/EP-02/F05.jpg",
-      "code": "EP-02 F05",
+      "driveId": "media/sujets/EP-02/EP02-01-mise-eau-septieme-palier-profond-rani.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-01-mise-eau-septieme-palier-profond-rani.jpg",
+      "code": "01 · Mise en eau",
+      "fileName": "EP02-01-mise-eau-septieme-palier-profond-rani.jpg",
       "labelFr": "Mise en eau du septième palier profond de Rani-ki-Vav devant les puisatiers du XIe siècle",
       "labelEn": "Mise en eau du septième palier profond de Rani-ki-Vav devant les puisatiers du XIe siècle"
     },
     {
-      "driveId": "media/sujets/EP-02/J06.jpg",
-      "r2Url": "media/sujets/EP-02/J06.jpg",
-      "code": "R5-Chantier",
-      "labelFr": "Chantier des tailleurs de grès au XIe siècle",
-      "labelEn": "Chantier des tailleurs de grès au XIe siècle"
-    },
-    {
-      "driveId": "media/sujets/EP-02/J07.jpg",
-      "r2Url": "media/sujets/EP-02/J07.jpg",
-      "code": "rani-famille",
+      "driveId": "media/sujets/EP-02/EP02-02-puisage-quotidien-degres-xie-siecle.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-02-puisage-quotidien-degres-xie-siecle.jpg",
+      "code": "02 · Puisage quotidien",
+      "fileName": "EP02-02-puisage-quotidien-degres-xie-siecle.jpg",
       "labelFr": "Puisage quotidien sur les degrés au XIe siècle",
       "labelEn": "Puisage quotidien sur les degrés au XIe siècle"
     },
     {
-      "driveId": "media/sujets/EP-02/J08.jpg",
-      "r2Url": "media/sujets/EP-02/J08.jpg",
-      "code": "rani-patronage",
-      "labelFr": "Mécénat hydraulique de la reine Udayamati",
-      "labelEn": "Mécénat hydraulique de la reine Udayamati"
-    },
-    {
-      "driveId": "media/sujets/EP-02/J09.jpg",
-      "r2Url": "media/sujets/EP-02/J09.jpg",
-      "code": "r8-context",
+      "driveId": "media/sujets/EP-02/EP02-03-coupe-souterraine-descente-nappe.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-03-coupe-souterraine-descente-nappe.jpg",
+      "code": "03 · Coupe souterraine",
+      "fileName": "EP02-03-coupe-souterraine-descente-nappe.jpg",
       "labelFr": "Coupe souterraine de la descente vers la nappe",
       "labelEn": "Coupe souterraine de la descente vers la nappe"
     },
     {
-      "driveId": "media/sujets/EP-02/J10.jpg",
-      "r2Url": "media/sujets/EP-02/J10.jpg",
-      "code": "r8-archive",
+      "driveId": "media/sujets/EP-02/EP02-04-chantier-tailleurs-gres-xie-siecle.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-04-chantier-tailleurs-gres-xie-siecle.jpg",
+      "code": "04 · Chantier des taille.",
+      "fileName": "EP02-04-chantier-tailleurs-gres-xie-siecle.jpg",
+      "labelFr": "Chantier des tailleurs de grès au XIe siècle",
+      "labelEn": "Chantier des tailleurs de grès au XIe siècle"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-05-reine-udayamati-maitre-architecte-sthapa.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-05-reine-udayamati-maitre-architecte-sthapa.jpg",
+      "code": "05 · Reine Udayamati",
+      "fileName": "EP02-05-reine-udayamati-maitre-architecte-sthapa.jpg",
+      "labelFr": "La reine Udayamati et le maître architecte sthapati inspectant les tailleurs de grès (v. 1063)",
+      "labelEn": "La reine Udayamati et le maître architecte sthapati inspectant les tailleurs de grès (v. 1063)"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-06-sculpteurs-xie-siecle-taillant-reliefs-g.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-06-sculpteurs-xie-siecle-taillant-reliefs-g.jpg",
+      "code": "06 · Sculpteurs du XIe",
+      "fileName": "EP02-06-sculpteurs-xie-siecle-taillant-reliefs-g.jpg",
+      "labelFr": "Sculpteurs du XIe siècle taillant les reliefs de grès au maillet de bois dur et ciseau forgé",
+      "labelEn": "Sculpteurs du XIe siècle taillant les reliefs de grès au maillet de bois dur et ciseau forgé"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-07-charrette-zebus-rouleaux-bois-livrant-bl.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-07-charrette-zebus-rouleaux-bois-livrant-bl.jpg",
+      "code": "07 · Charrette à zébus",
+      "fileName": "EP02-07-charrette-zebus-rouleaux-bois-livrant-bl.jpg",
+      "labelFr": "Charrette à zébus et rouleaux de bois livrant les blocs de grès sur le chantier de Patan",
+      "labelEn": "Charrette à zébus et rouleaux de bois livrant les blocs de grès sur le chantier de Patan"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-08-mecenat-hydraulique-reine-udayamati.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-08-mecenat-hydraulique-reine-udayamati.jpg",
+      "code": "08 · Mécénat hydraulique",
+      "fileName": "EP02-08-mecenat-hydraulique-reine-udayamati.jpg",
+      "labelFr": "Mécénat hydraulique de la reine Udayamati",
+      "labelEn": "Mécénat hydraulique de la reine Udayamati"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-09-famille-gujarat-marches-fraiches-rani-ki.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-09-famille-gujarat-marches-fraiches-rani-ki.jpg",
+      "code": "09 · Aîné, femme enceint.",
+      "fileName": "EP02-09-famille-gujarat-marches-fraiches-rani-ki.jpg",
+      "labelFr": "Famille du Gujarat sur les marches fraîches de Rani-ki-Vav : aîné, femme enceinte, bébé et cruches (v. 1065)",
+      "labelEn": "Famille du Gujarat sur les marches fraîches de Rani-ki-Vav : aîné, femme enceinte, bébé et cruches (v. 1065)"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-10-carte-historique-gujarat-1896.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-10-carte-historique-gujarat-1896.jpg",
+      "code": "10 · Carte historique",
+      "fileName": "EP02-10-carte-historique-gujarat-1896.jpg",
       "labelFr": "Carte historique du Gujarat (1896)",
       "labelEn": "Carte historique du Gujarat (1896)"
-    },
-    {
-      "driveId": "media/sujets/EP-02/J11.jpg",
-      "r2Url": "media/sujets/EP-02/J11.jpg",
-      "code": "rani-ki-vav-1C6Nlh",
-      "labelFr": "Rani-ki-Vav",
-      "labelEn": "Rani-ki-Vav"
-    },
-    {
-      "driveId": "media/sujets/EP-02/J12.jpg",
-      "r2Url": "media/sujets/EP-02/J12.jpg",
-      "code": "rani-ki-vav-1R4vcr",
-      "labelFr": "Rani-ki-Vav",
-      "labelEn": "Rani-ki-Vav"
-    },
-    {
-      "driveId": "media/sujets/EP-02/J13.jpg",
-      "r2Url": "media/sujets/EP-02/J13.jpg",
-      "code": "rani-ki-vav-1K9K4u",
-      "labelFr": "Rani-ki-Vav",
-      "labelEn": "Rani-ki-Vav"
-    },
-    {
-      "driveId": "media/sujets/EP-02/J14.jpg",
-      "r2Url": "media/sujets/EP-02/J14.jpg",
-      "code": "rani-ki-vav-11imXe",
-      "labelFr": "Rani-ki-Vav",
-      "labelEn": "Rani-ki-Vav"
-    },
-    {
-      "driveId": "media/sujets/EP-02/J15.jpg",
-      "r2Url": "media/sujets/EP-02/J15.jpg",
-      "code": "rani-ki-vav-16gfMy",
-      "labelFr": "Rani-ki-Vav",
-      "labelEn": "Rani-ki-Vav"
     }
   ],
   "nan-madol": [
     {
-      "driveId": "media/sujets/S-04/F01.jpg",
-      "r2Url": "media/sujets/S-04/F01.jpg",
-      "code": "S-04 F01",
-      "labelFr": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants",
-      "labelEn": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants"
-    },
-    {
-      "driveId": "media/sujets/S-04/F02.jpg",
-      "r2Url": "media/sujets/S-04/F02.jpg",
-      "code": "S-04 F01",
-      "labelFr": "Nan Madol - Plan 01 (Lieu Territoire)",
-      "labelEn": "Nan Madol - Plan 01 (Lieu Territoire)"
-    },
-    {
-      "driveId": "media/sujets/S-04/F03.jpg",
-      "r2Url": "media/sujets/S-04/F03.jpg",
-      "code": "S-04 F02",
-      "labelFr": "Nan Madol - Plan 02 (Outillage Savoir)",
-      "labelEn": "Nan Madol - Plan 02 (Outillage Savoir)"
-    },
-    {
-      "driveId": "media/sujets/S-04/F06.jpg",
-      "r2Url": "media/sujets/S-04/F06.jpg",
-      "code": "S-04 F03",
-      "labelFr": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal",
-      "labelEn": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal"
-    },
-    {
-      "driveId": "media/sujets/S-04/F09.jpg",
-      "r2Url": "media/sujets/S-04/F09.jpg",
-      "code": "S-04 F05",
-      "labelFr": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)",
-      "labelEn": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)"
-    },
-    {
-      "driveId": "media/sujets/S-04/F11.jpg",
-      "r2Url": "media/sujets/S-04/F11.jpg",
-      "code": "S-04 F06",
-      "labelFr": "Nan Madol - Plan 06 (Perspective Temps)",
-      "labelEn": "Nan Madol - Plan 06 (Perspective Temps)"
-    },
-    {
-      "driveId": "media/sujets/S-04/F13.jpg",
-      "r2Url": "media/sujets/S-04/F13.jpg",
-      "code": "S-04 F07",
-      "labelFr": "Nan Madol - Plan 07 (Scene Histoire)",
-      "labelEn": "Nan Madol - Plan 07 (Scene Histoire)"
-    },
-    {
-      "driveId": "media/sujets/S-04/F14.jpg",
-      "r2Url": "media/sujets/S-04/F14.jpg",
-      "code": "S-04 F08",
-      "labelFr": "Nan Madol - Plan 08 (Scene Histoire)",
-      "labelEn": "Nan Madol - Plan 08 (Scene Histoire)"
-    },
-    {
-      "driveId": "media/sujets/S-04/F15.jpg",
-      "r2Url": "media/sujets/S-04/F15.jpg",
-      "code": "S-04 F09",
-      "labelFr": "Nan Madol - Plan 09 (Scene Histoire)",
-      "labelEn": "Nan Madol - Plan 09 (Scene Histoire)"
-    },
-    {
-      "driveId": "media/sujets/S-04/F16.jpg",
-      "r2Url": "media/sujets/S-04/F16.jpg",
-      "code": "S-04 F10",
-      "labelFr": "Nan Madol - Plan 10 (Scene Histoire)",
-      "labelEn": "Nan Madol - Plan 10 (Scene Histoire)"
-    },
-    {
-      "driveId": "media/sujets/S-04/J17.jpg",
-      "r2Url": "media/sujets/S-04/J17.jpg",
-      "code": "nm-ensemble-epoque",
+      "driveId": "media/sujets/S-04/S04-01-nan-madol-recif-epoque-saudeleur-v.jpg",
+      "r2Url": "media/sujets/S-04/S04-01-nan-madol-recif-epoque-saudeleur-v.jpg",
+      "code": "01 · Nan Madol",
+      "fileName": "S04-01-nan-madol-recif-epoque-saudeleur-v.jpg",
       "labelFr": "Nan Madol sur le récif à l'époque des Saudeleur (v. 1200–1500)",
       "labelEn": "Nan Madol sur le récif à l'époque des Saudeleur (v. 1200–1500)"
     },
     {
-      "driveId": "media/sujets/S-04/J18.jpg",
-      "r2Url": "media/sujets/S-04/J18.jpg",
-      "code": "nm-ilots",
-      "labelFr": "Coupe d'un îlot artificiel en basalte et corail",
-      "labelEn": "Coupe d'un îlot artificiel en basalte et corail"
+      "driveId": "media/sujets/S-04/S04-02-arrivee-fleur-eau-depuis-recif-temwen.jpg",
+      "r2Url": "media/sujets/S-04/S04-02-arrivee-fleur-eau-depuis-recif-temwen.jpg",
+      "code": "02 · Arrivée à fleur",
+      "fileName": "S04-02-arrivee-fleur-eau-depuis-recif-temwen.jpg",
+      "labelFr": "Arrivée à fleur d'eau depuis le récif de Temwen vers la cité lacustre habitée (XIVe siècle)",
+      "labelEn": "Arrivée à fleur d'eau depuis le récif de Temwen vers la cité lacustre habitée (XIVe siècle)"
     },
     {
-      "driveId": "media/sujets/S-04/J19.jpg",
-      "r2Url": "media/sujets/S-04/J19.jpg",
-      "code": "nm-recif",
+      "driveId": "media/sujets/S-04/S04-03-plateforme-recifale-canaux-maree-pohnpei.jpg",
+      "r2Url": "media/sujets/S-04/S04-03-plateforme-recifale-canaux-maree-pohnpei.jpg",
+      "code": "03 · Plateforme récifale",
+      "fileName": "S04-03-plateforme-recifale-canaux-maree-pohnpei.jpg",
       "labelFr": "Plateforme récifale et canaux de marée à Pohnpei",
       "labelEn": "Plateforme récifale et canaux de marée à Pohnpei"
     },
     {
-      "driveId": "media/sujets/S-04/J20.jpg",
-      "r2Url": "media/sujets/S-04/J20.jpg",
-      "code": "nm-archive",
+      "driveId": "media/sujets/S-04/S04-04-vie-familiale-nan-madol-saudeleur-aine.jpg",
+      "r2Url": "media/sujets/S-04/S04-04-vie-familiale-nan-madol-saudeleur-aine.jpg",
+      "code": "04 · Aîné tressant",
+      "fileName": "S04-04-vie-familiale-nan-madol-saudeleur-aine.jpg",
+      "labelFr": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants",
+      "labelEn": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-05-nan-madol-scene-histoire.jpg",
+      "r2Url": "media/sujets/S-04/S04-05-nan-madol-scene-histoire.jpg",
+      "code": "05 · Nan Madol ·",
+      "fileName": "S04-05-nan-madol-scene-histoire.jpg",
+      "labelFr": "Nan Madol · Scene Histoire",
+      "labelEn": "Nan Madol · Scene Histoire"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-06-nan-madol-scene-histoire.jpg",
+      "r2Url": "media/sujets/S-04/S04-06-nan-madol-scene-histoire.jpg",
+      "code": "06 · Nan Madol ·",
+      "fileName": "S04-06-nan-madol-scene-histoire.jpg",
+      "labelFr": "Nan Madol · Scene Histoire",
+      "labelEn": "Nan Madol · Scene Histoire"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-07-nan-madol-scene-histoire.jpg",
+      "r2Url": "media/sujets/S-04/S04-07-nan-madol-scene-histoire.jpg",
+      "code": "07 · Nan Madol ·",
+      "fileName": "S04-07-nan-madol-scene-histoire.jpg",
+      "labelFr": "Nan Madol · Scene Histoire",
+      "labelEn": "Nan Madol · Scene Histoire"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-08-nan-madol-scene-histoire.jpg",
+      "r2Url": "media/sujets/S-04/S04-08-nan-madol-scene-histoire.jpg",
+      "code": "08 · Nan Madol ·",
+      "fileName": "S04-08-nan-madol-scene-histoire.jpg",
+      "labelFr": "Nan Madol · Scene Histoire",
+      "labelEn": "Nan Madol · Scene Histoire"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-09-coupe-ilot-artificiel-basalte-corail.jpg",
+      "r2Url": "media/sujets/S-04/S04-09-coupe-ilot-artificiel-basalte-corail.jpg",
+      "code": "09 · Coupe d'un îlot",
+      "fileName": "S04-09-coupe-ilot-artificiel-basalte-corail.jpg",
+      "labelFr": "Coupe d'un îlot artificiel en basalte et corail",
+      "labelEn": "Coupe d'un îlot artificiel en basalte et corail"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-10-pirogues-balancier-naviguant-maree-haute.jpg",
+      "r2Url": "media/sujets/S-04/S04-10-pirogues-balancier-naviguant-maree-haute.jpg",
+      "code": "10 · Pirogues à balancier",
+      "fileName": "S04-10-pirogues-balancier-naviguant-maree-haute.jpg",
+      "labelFr": "Pirogues à balancier naviguant à marée haute entre les murailles de basalte de Nan Madol",
+      "labelEn": "Pirogues à balancier naviguant à marée haute entre les murailles de basalte de Nan Madol"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-11-calage-prisme-basalte-rondins-palmier-mo.jpg",
+      "r2Url": "media/sujets/S-04/S04-11-calage-prisme-basalte-rondins-palmier-mo.jpg",
+      "code": "11 · Calage d'un prisme",
+      "fileName": "S04-11-calage-prisme-basalte-rondins-palmier-mo.jpg",
+      "labelFr": "Calage d'un prisme de basalte sur rondins de palmier au moyen de leviers de bois dur et cordes sennit",
+      "labelEn": "Calage d'un prisme de basalte sur rondins de palmier au moyen de leviers de bois dur et cordes sennit"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-12-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+      "r2Url": "media/sujets/S-04/S04-12-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+      "code": "12 · Dignitaires Saudele.",
+      "fileName": "S04-12-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+      "labelFr": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal",
+      "labelEn": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-13-releve-archeologique-historique-paul-ham.jpg",
+      "r2Url": "media/sujets/S-04/S04-13-releve-archeologique-historique-paul-ham.jpg",
+      "code": "13 · Relevé archéologiqu.",
+      "fileName": "S04-13-releve-archeologique-historique-paul-ham.jpg",
       "labelFr": "Relevé archéologique historique de Paul Hambruch (1910)",
       "labelEn": "Relevé archéologique historique de Paul Hambruch (1910)"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-14-releve-archeologique-paul-hambruch-ses-g.jpg",
+      "r2Url": "media/sujets/S-04/S04-14-releve-archeologique-paul-hambruch-ses-g.jpg",
+      "code": "14 · Relevé archéologique",
+      "fileName": "S04-14-releve-archeologique-paul-hambruch-ses-g.jpg",
+      "labelFr": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)",
+      "labelEn": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)"
     }
   ],
   "skara-brae": [
     {
-      "driveId": "media/sujets/S-14/F01.jpg",
-      "r2Url": "media/sujets/S-14/F01.jpg",
-      "code": "S-14 F01",
-      "labelFr": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)",
-      "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
+      "driveId": "media/sujets/S-14/S14-01-village-neolithique-skara-brae-orcades.jpg",
+      "r2Url": "media/sujets/S-14/S14-01-village-neolithique-skara-brae-orcades.jpg",
+      "code": "01 · Village néolithique",
+      "fileName": "S14-01-village-neolithique-skara-brae-orcades.jpg",
+      "labelFr": "Le village néolithique de Skara Brae aux Orcades",
+      "labelEn": "Le village néolithique de Skara Brae aux Orcades"
     },
     {
-      "driveId": "media/sujets/S-14/F02.jpg",
-      "r2Url": "media/sujets/S-14/F02.jpg",
-      "code": "S-14 F01",
-      "labelFr": "Skara Brae - Plan 01 (Outillage Savoir)",
-      "labelEn": "Skara Brae - Plan 01 (Outillage Savoir)"
-    },
-    {
-      "driveId": "media/sujets/S-14/F04.jpg",
-      "r2Url": "media/sujets/S-14/F04.jpg",
-      "code": "S-14 F02",
-      "labelFr": "Skara Brae - Plan 02 (Scene Histoire)",
-      "labelEn": "Skara Brae - Plan 02 (Scene Histoire)"
-    },
-    {
-      "driveId": "media/sujets/S-14/F05.jpg",
-      "r2Url": "media/sujets/S-14/F05.jpg",
-      "code": "S-14 F03",
-      "labelFr": "Skara Brae - Plan 03 (Mecanisme Action)",
-      "labelEn": "Skara Brae - Plan 03 (Mecanisme Action)"
-    },
-    {
-      "driveId": "media/sujets/S-14/F08.jpg",
-      "r2Url": "media/sujets/S-14/F08.jpg",
-      "code": "S-14 F04",
-      "labelFr": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique",
-      "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
-    },
-    {
-      "driveId": "media/sujets/S-14/F09.jpg",
-      "r2Url": "media/sujets/S-14/F09.jpg",
-      "code": "S-14 F05",
-      "labelFr": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte",
-      "labelEn": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte"
-    },
-    {
-      "driveId": "media/sujets/S-14/F12.jpg",
-      "r2Url": "media/sujets/S-14/F12.jpg",
-      "code": "S-14 F07",
-      "labelFr": "Skara Brae - Plan 07 (Scene Histoire)",
-      "labelEn": "Skara Brae - Plan 07 (Scene Histoire)"
-    },
-    {
-      "driveId": "media/sujets/S-14/F13.jpg",
-      "r2Url": "media/sujets/S-14/F13.jpg",
-      "code": "S-14 F08",
-      "labelFr": "Skara Brae - Plan 08 (Scene Histoire)",
-      "labelEn": "Skara Brae - Plan 08 (Scene Histoire)"
-    },
-    {
-      "driveId": "media/sujets/S-14/J15.jpg",
-      "r2Url": "media/sujets/S-14/J15.jpg",
-      "code": "sb-baie",
-      "labelFr": "Le littoral de la baie de Skaill aux Orcades",
-      "labelEn": "Le littoral de la baie de Skaill aux Orcades"
-    },
-    {
-      "driveId": "media/sujets/S-14/J16.jpg",
-      "r2Url": "media/sujets/S-14/J16.jpg",
-      "code": "sb-ensemble-epoque",
+      "driveId": "media/sujets/S-14/S14-02-skara-brae-lac-v-31002500-av.jpg",
+      "r2Url": "media/sujets/S-14/S14-02-skara-brae-lac-v-31002500-av.jpg",
+      "code": "02 · Skara Brae",
+      "fileName": "S14-02-skara-brae-lac-v-31002500-av.jpg",
       "labelFr": "Skara Brae près du lac (v. 3100–2500 av. n. è.)",
       "labelEn": "Skara Brae près du lac (v. 3100–2500 av. n. è.)"
     },
     {
-      "driveId": "media/sujets/S-14/J17.jpg",
-      "r2Url": "media/sujets/S-14/J17.jpg",
-      "code": "sb-plan-maison",
+      "driveId": "media/sujets/S-14/S14-03-littoral-baie-skaill-orcades.jpg",
+      "r2Url": "media/sujets/S-14/S14-03-littoral-baie-skaill-orcades.jpg",
+      "code": "03 · Littoral",
+      "fileName": "S14-03-littoral-baie-skaill-orcades.jpg",
+      "labelFr": "Le littoral de la baie de Skaill aux Orcades",
+      "labelEn": "Le littoral de la baie de Skaill aux Orcades"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-04-traineau-bois-flotte-portage-lauzes-plat.jpg",
+      "r2Url": "media/sujets/S-14/S14-04-traineau-bois-flotte-portage-lauzes-plat.jpg",
+      "code": "04 · Traîneau de bois",
+      "fileName": "S14-04-traineau-bois-flotte-portage-lauzes-plat.jpg",
+      "labelFr": "Traîneau de bois flotté et portage de lauzes plates sur la dune côtière de la baie de Skaill",
+      "labelEn": "Traîneau de bois flotté et portage de lauzes plates sur la dune côtière de la baie de Skaill"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-05-skara-brae-scene-histoire.jpg",
+      "r2Url": "media/sujets/S-14/S14-05-skara-brae-scene-histoire.jpg",
+      "code": "05 · Skara Brae ·",
+      "fileName": "S14-05-skara-brae-scene-histoire.jpg",
+      "labelFr": "Skara Brae · Scene Histoire",
+      "labelEn": "Skara Brae · Scene Histoire"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-06-skara-brae-scene-histoire.jpg",
+      "r2Url": "media/sujets/S-14/S14-06-skara-brae-scene-histoire.jpg",
+      "code": "06 · Skara Brae ·",
+      "fileName": "S14-06-skara-brae-scene-histoire.jpg",
+      "labelFr": "Skara Brae · Scene Histoire",
+      "labelEn": "Skara Brae · Scene Histoire"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
+      "r2Url": "media/sujets/S-14/S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
+      "code": "07 · Une pièce, trois",
+      "fileName": "S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
       "labelFr": "Une pièce, trois usages : mobilier de pierre néolithique",
       "labelEn": "Une pièce, trois usages : mobilier de pierre néolithique"
     },
     {
-      "driveId": "media/sujets/S-14/J18.jpg",
-      "r2Url": "media/sujets/S-14/J18.jpg",
-      "code": "sb-carte",
+      "driveId": "media/sujets/S-14/S14-08-outillage-neolithique-orcades-pics-bois.jpg",
+      "r2Url": "media/sujets/S-14/S14-08-outillage-neolithique-orcades-pics-bois.jpg",
+      "code": "08 · Pics en bois",
+      "fileName": "S14-08-outillage-neolithique-orcades-pics-bois.jpg",
+      "labelFr": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie",
+      "labelEn": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-09-interieur-habite-skara-brae-autour-foyer.jpg",
+      "r2Url": "media/sujets/S-14/S14-09-interieur-habite-skara-brae-autour-foyer.jpg",
+      "code": "09 · Aîné, mère enceinte,",
+      "fileName": "S14-09-interieur-habite-skara-brae-autour-foyer.jpg",
+      "labelFr": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)",
+      "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-10-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "r2Url": "media/sujets/S-14/S14-10-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "code": "10 · Le passage couvert",
+      "fileName": "S14-10-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "labelFr": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique",
+      "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-11-carte-ancienne-orcades-joan-blaeu-1654.jpg",
+      "r2Url": "media/sujets/S-14/S14-11-carte-ancienne-orcades-joan-blaeu-1654.jpg",
+      "code": "11 · Carte ancienne",
+      "fileName": "S14-11-carte-ancienne-orcades-joan-blaeu-1654.jpg",
       "labelFr": "Carte ancienne des Orcades (Joan Blaeu, 1654)",
       "labelEn": "Carte ancienne des Orcades (Joan Blaeu, 1654)"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-12-lendemain-grande-tempete-hiver-1850-will.jpg",
+      "r2Url": "media/sujets/S-14/S14-12-lendemain-grande-tempete-hiver-1850-will.jpg",
+      "code": "12 · William Watt",
+      "fileName": "S14-12-lendemain-grande-tempete-hiver-1850-will.jpg",
+      "labelFr": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte",
+      "labelEn": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte"
     }
   ],
   "villa-deste": [
     {
-      "driveId": "media/sujets/EP-01/F01.jpg",
-      "r2Url": "media/sujets/EP-01/F01.jpg",
-      "code": "EP-01 F01",
-      "labelFr": "Terrassiers sabins et visite de Pirro Ligorio sur les terrasses en chantier (v. 1565)",
-      "labelEn": "Terrassiers sabins et visite de Pirro Ligorio sur les terrasses en chantier (v. 1565)"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J02.jpg",
-      "r2Url": "media/sujets/EP-01/J02.jpg",
-      "code": "v18-valle-gaudente-155",
-      "labelFr": "La Valle Gaudente à Tivoli avant les jardins (v. 1550)",
-      "labelEn": "La Valle Gaudente à Tivoli avant les jardins (v. 1550)"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J03.jpg",
-      "r2Url": "media/sujets/EP-01/J03.jpg",
-      "code": "v18-aniene-amont-mouli",
-      "labelFr": "L'Aniene en amont juste avant le saut des chutes (v. 1550)",
-      "labelEn": "L'Aniene en amont juste avant le saut des chutes (v. 1550)"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J04.jpg",
-      "r2Url": "media/sujets/EP-01/J04.jpg",
-      "code": "v18-ponte-lucano-port",
-      "labelFr": "Port fluvial de Ponte Lucano sur l'Aniene et métiers des barques (v. 1555)",
-      "labelEn": "Port fluvial de Ponte Lucano sur l'Aniene et métiers des barques (v. 1555)"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J05.jpg",
-      "r2Url": "media/sujets/EP-01/J05.jpg",
-      "code": "r36-tivoli-vue-haute",
-      "labelFr": "Le versant escarpé de Tivoli avant les jardins",
-      "labelEn": "Le versant escarpé de Tivoli avant les jardins"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J06.jpg",
-      "r2Url": "media/sujets/EP-01/J06.jpg",
-      "code": "r34-cardinal-falaise",
-      "labelFr": "Le Cardinal face au relief abrupt (1550)",
-      "labelEn": "Le Cardinal face au relief abrupt (1550)"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J07.jpg",
-      "r2Url": "media/sujets/EP-01/J07.jpg",
-      "code": "r36-allee-fontaines",
-      "labelFr": "L'Allée des Cent Fontaines à la Renaissance",
-      "labelEn": "L'Allée des Cent Fontaines à la Renaissance"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J08.jpg",
-      "r2Url": "media/sujets/EP-01/J08.jpg",
-      "code": "v18-jets",
+      "driveId": "media/sujets/EP-01/EP01-01-grands-jets-alimentes-seule-gravite.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-01-grands-jets-alimentes-seule-gravite.jpg",
+      "code": "01 · Grands jets aliment.",
+      "fileName": "EP01-01-grands-jets-alimentes-seule-gravite.jpg",
       "labelFr": "Les grands jets alimentés par seule gravité",
       "labelEn": "Les grands jets alimentés par seule gravité"
     },
     {
-      "driveId": "media/sujets/EP-01/J09.jpg",
-      "r2Url": "media/sujets/EP-01/J09.jpg",
-      "code": "r37-promenade-jardin",
+      "driveId": "media/sujets/EP-01/EP01-02-allee-cent-fontaines-renaissance.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-02-allee-cent-fontaines-renaissance.jpg",
+      "code": "02 · Allée des Cent",
+      "fileName": "EP01-02-allee-cent-fontaines-renaissance.jpg",
+      "labelFr": "L'Allée des Cent Fontaines à la Renaissance",
+      "labelEn": "L'Allée des Cent Fontaines à la Renaissance"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-03-promenade-cour-long-bassins.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-03-promenade-cour-long-bassins.jpg",
+      "code": "03 · Promenade de cour",
+      "fileName": "EP01-03-promenade-cour-long-bassins.jpg",
       "labelFr": "Promenade de cour le long des bassins",
       "labelEn": "Promenade de cour le long des bassins"
     },
     {
-      "driveId": "media/sujets/EP-01/J10.jpg",
-      "r2Url": "media/sujets/EP-01/J10.jpg",
-      "code": "r36-vie-teinturier",
-      "labelFr": "Atelier des teinturiers alimenté par l'eau",
-      "labelEn": "Atelier des teinturiers alimenté par l'eau"
+      "driveId": "media/sujets/EP-01/EP01-04-valle-gaudente-tivoli-avant-jardins-v.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-04-valle-gaudente-tivoli-avant-jardins-v.jpg",
+      "code": "04 · Valle Gaudente",
+      "fileName": "EP01-04-valle-gaudente-tivoli-avant-jardins-v.jpg",
+      "labelFr": "La Valle Gaudente à Tivoli avant les jardins (v. 1550)",
+      "labelEn": "La Valle Gaudente à Tivoli avant les jardins (v. 1550)"
     },
     {
-      "driveId": "media/sujets/EP-01/J11.jpg",
-      "r2Url": "media/sujets/EP-01/J11.jpg",
-      "code": "v18-ligorio",
-      "labelFr": "Gravure des jardins d'Étienne Dupérac (1573)",
-      "labelEn": "Gravure des jardins d'Étienne Dupérac (1573)"
+      "driveId": "media/sujets/EP-01/EP01-05-aniene-amont-juste-avant-saut-chutes.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-05-aniene-amont-juste-avant-saut-chutes.jpg",
+      "code": "05 · Aniene en amont",
+      "fileName": "EP01-05-aniene-amont-juste-avant-saut-chutes.jpg",
+      "labelFr": "L'Aniene en amont juste avant le saut des chutes (v. 1550)",
+      "labelEn": "L'Aniene en amont juste avant le saut des chutes (v. 1550)"
     },
     {
-      "driveId": "media/sujets/EP-01/J12.jpg",
-      "r2Url": "media/sujets/EP-01/J12.jpg",
-      "code": "v18-portrait-ligorio",
+      "driveId": "media/sujets/EP-01/EP01-06-port-fluvial-ponte-lucano-aniene-metiers.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-06-port-fluvial-ponte-lucano-aniene-metiers.jpg",
+      "code": "06 · Port fluvial",
+      "fileName": "EP01-06-port-fluvial-ponte-lucano-aniene-metiers.jpg",
+      "labelFr": "Port fluvial de Ponte Lucano sur l'Aniene et métiers des barques (v. 1555)",
+      "labelEn": "Port fluvial de Ponte Lucano sur l'Aniene et métiers des barques (v. 1555)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-07-versant-escarpe-tivoli-avant-jardins.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-07-versant-escarpe-tivoli-avant-jardins.jpg",
+      "code": "07 · Versant escarpé",
+      "fileName": "EP01-07-versant-escarpe-tivoli-avant-jardins.jpg",
+      "labelFr": "Le versant escarpé de Tivoli avant les jardins",
+      "labelEn": "Le versant escarpé de Tivoli avant les jardins"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-08-cardinal-face-relief-abrupt-1550.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-08-cardinal-face-relief-abrupt-1550.jpg",
+      "code": "08 · Cardinal face",
+      "fileName": "EP01-08-cardinal-face-relief-abrupt-1550.jpg",
+      "labelFr": "Le Cardinal face au relief abrupt (1550)",
+      "labelEn": "Le Cardinal face au relief abrupt (1550)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-09-pirro-ligorio-architecte-hydraulicien.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-09-pirro-ligorio-architecte-hydraulicien.jpg",
+      "code": "09 · Pirro Ligorio, arch.",
+      "fileName": "EP01-09-pirro-ligorio-architecte-hydraulicien.jpg",
       "labelFr": "Pirro Ligorio, architecte hydraulicien",
       "labelEn": "Pirro Ligorio, architecte hydraulicien"
     },
     {
-      "driveId": "media/sujets/EP-01/J13.jpg",
-      "r2Url": "media/sujets/EP-01/J13.jpg",
-      "code": "v18-montaigne",
+      "driveId": "media/sujets/EP-01/EP01-10-terrassiers-sabins-visite-pirro-ligorio.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-10-terrassiers-sabins-visite-pirro-ligorio.jpg",
+      "code": "10 · Terrassiers sabins",
+      "fileName": "EP01-10-terrassiers-sabins-visite-pirro-ligorio.jpg",
+      "labelFr": "Terrassiers sabins et visite de Pirro Ligorio sur les terrasses en chantier (v. 1565)",
+      "labelEn": "Terrassiers sabins et visite de Pirro Ligorio sur les terrasses en chantier (v. 1565)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-11-atelier-teinturiers-alimente-eau.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-11-atelier-teinturiers-alimente-eau.jpg",
+      "code": "11 · Atelier des teintur.",
+      "fileName": "EP01-11-atelier-teinturiers-alimente-eau.jpg",
+      "labelFr": "Atelier des teinturiers alimenté par l'eau",
+      "labelEn": "Atelier des teinturiers alimenté par l'eau"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-12-gravure-jardins-etienne-duperac-1573.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-12-gravure-jardins-etienne-duperac-1573.jpg",
+      "code": "12 · Gravure des jardins",
+      "fileName": "EP01-12-gravure-jardins-etienne-duperac-1573.jpg",
+      "labelFr": "Gravure des jardins d'Étienne Dupérac (1573)",
+      "labelEn": "Gravure des jardins d'Étienne Dupérac (1573)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-13-michel-montaigne-tivoli-1581.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-13-michel-montaigne-tivoli-1581.jpg",
+      "code": "13 · Michel de Montaigne",
+      "fileName": "EP01-13-michel-montaigne-tivoli-1581.jpg",
       "labelFr": "Michel de Montaigne à Tivoli (1581)",
       "labelEn": "Michel de Montaigne à Tivoli (1581)"
     },
     {
-      "driveId": "media/sujets/EP-01/J14.jpg",
-      "r2Url": "media/sujets/EP-01/J14.jpg",
-      "code": "v18-cardinal",
+      "driveId": "media/sujets/EP-01/EP01-14-medaille-hippolyte-ii-este-1538.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-14-medaille-hippolyte-ii-este-1538.jpg",
+      "code": "14 · Médaille d'Hippolyt.",
+      "fileName": "EP01-14-medaille-hippolyte-ii-este-1538.jpg",
       "labelFr": "Médaille d'Hippolyte II d'Este (1538)",
       "labelEn": "Médaille d'Hippolyte II d'Este (1538)"
     },
     {
-      "driveId": "media/sujets/EP-01/J15.jpg",
-      "r2Url": "media/sujets/EP-01/J15.jpg",
-      "code": "v18-archive",
+      "driveId": "media/sujets/EP-01/EP01-15-carte-ancienne-italie-ortelius-1579.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-15-carte-ancienne-italie-ortelius-1579.jpg",
+      "code": "15 · Carte ancienne d'It.",
+      "fileName": "EP01-15-carte-ancienne-italie-ortelius-1579.jpg",
       "labelFr": "Carte ancienne d'Italie (Ortelius, 1579)",
       "labelEn": "Carte ancienne d'Italie (Ortelius, 1579)"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J16.jpg",
-      "r2Url": "media/sujets/EP-01/J16.jpg",
-      "code": "villa-deste-1aF_pI",
-      "labelFr": "Villa d’Este",
-      "labelEn": "Villa d’Este"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J17.jpg",
-      "r2Url": "media/sujets/EP-01/J17.jpg",
-      "code": "villa-deste-10h1A5",
-      "labelFr": "Villa d’Este",
-      "labelEn": "Villa d’Este"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J18.jpg",
-      "r2Url": "media/sujets/EP-01/J18.jpg",
-      "code": "villa-deste-1H9wLp",
-      "labelFr": "Villa d’Este",
-      "labelEn": "Villa d’Este"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J19.jpg",
-      "r2Url": "media/sujets/EP-01/J19.jpg",
-      "code": "villa-deste-16PSFO",
-      "labelFr": "Villa d’Este",
-      "labelEn": "Villa d’Este"
-    },
-    {
-      "driveId": "media/sujets/EP-01/J20.jpg",
-      "r2Url": "media/sujets/EP-01/J20.jpg",
-      "code": "villa-deste-1Wu-hj",
-      "labelFr": "Villa d’Este",
-      "labelEn": "Villa d’Este"
     }
   ],
   "ani": [
     {
-      "driveId": "media/sujets/S-03/F01.jpg",
-      "r2Url": "media/sujets/S-03/F01.jpg",
-      "code": "S-03 F01",
-      "labelFr": "Ani - Plan 01 (Lieu Territoire)",
-      "labelEn": "Ani - Plan 01 (Lieu Territoire)"
+      "driveId": "media/sujets/S-03/S03-01-hauteur-yeux-grande-artere-pavee-ani.jpg",
+      "r2Url": "media/sujets/S-03/S03-01-hauteur-yeux-grande-artere-pavee-ani.jpg",
+      "code": "01 · Coupoles coniques",
+      "fileName": "S03-01-hauteur-yeux-grande-artere-pavee-ani.jpg",
+      "labelFr": "À hauteur d'yeux dans la grande artère pavée d'Ani en pleine vie : coupoles coniques de tuf, échoppes et fontaine",
+      "labelEn": "À hauteur d'yeux dans la grande artère pavée d'Ani en pleine vie : coupoles coniques de tuf, échoppes et fontaine"
     },
     {
-      "driveId": "media/sujets/S-03/F03.jpg",
-      "r2Url": "media/sujets/S-03/F03.jpg",
-      "code": "S-03 F02",
-      "labelFr": "L'architecte Trdat et les tailleurs arméniens élevant les piliers fasciculés et arcs brisés de la cathédrale d'Ani (1001)",
-      "labelEn": "L'architecte Trdat et les tailleurs arméniens élevant les piliers fasciculés et arcs brisés de la cathédrale d'Ani (1001)"
+      "driveId": "media/sujets/S-03/S03-02-grand-pont-medieval-arche-unique-franchi.jpg",
+      "r2Url": "media/sujets/S-03/S03-02-grand-pont-medieval-arche-unique-franchi.jpg",
+      "code": "02 · Grand pont médiéval",
+      "fileName": "S03-02-grand-pont-medieval-arche-unique-franchi.jpg",
+      "labelFr": "Le grand pont médiéval à arche unique franchissant le canyon de l'Akhourian au pied des falaises d'Ani",
+      "labelEn": "Le grand pont médiéval à arche unique franchissant le canyon de l'Akhourian au pied des falaises d'Ani"
     },
     {
-      "driveId": "media/sujets/S-03/F04.jpg",
-      "r2Url": "media/sujets/S-03/F04.jpg",
-      "code": "S-03 F02",
-      "labelFr": "Ani - Plan 02 (Contexte Origine)",
-      "labelEn": "Ani - Plan 02 (Contexte Origine)"
+      "driveId": "media/sujets/S-03/S03-03-caravane-chameaux-bactriane-franchissant.jpg",
+      "r2Url": "media/sujets/S-03/S03-03-caravane-chameaux-bactriane-franchissant.jpg",
+      "code": "03 · Caravane de chameaux",
+      "fileName": "S03-03-caravane-chameaux-bactriane-franchissant.jpg",
+      "labelFr": "Caravane de chameaux de Bactriane franchissant la Porte du Lion des doubles remparts de tuf d'Ani (v. 1020)",
+      "labelEn": "Caravane de chameaux de Bactriane franchissant la Porte du Lion des doubles remparts de tuf d'Ani (v. 1020)"
     },
     {
-      "driveId": "media/sujets/S-03/F06.jpg",
-      "r2Url": "media/sujets/S-03/F06.jpg",
-      "code": "S-03 F03",
-      "labelFr": "Ani - Plan 03 (Outillage Savoir)",
-      "labelEn": "Ani - Plan 03 (Outillage Savoir)"
-    },
-    {
-      "driveId": "media/sujets/S-03/F09.jpg",
-      "r2Url": "media/sujets/S-03/F09.jpg",
-      "code": "S-03 F05",
-      "labelFr": "Ani - Plan 05 (Scene Histoire)",
-      "labelEn": "Ani - Plan 05 (Scene Histoire)"
-    },
-    {
-      "driveId": "media/sujets/S-03/F10.jpg",
-      "r2Url": "media/sujets/S-03/F10.jpg",
-      "code": "S-03 F05",
-      "labelFr": "Marchands de soie persans et arméniens sous la voûte d'un caravansérail d'Ani face aux porteurs et muletiers",
-      "labelEn": "Marchands de soie persans et arméniens sous la voûte d'un caravansérail d'Ani face aux porteurs et muletiers"
-    },
-    {
-      "driveId": "media/sujets/S-03/F11.jpg",
-      "r2Url": "media/sujets/S-03/F11.jpg",
-      "code": "S-03 F06",
-      "labelFr": "Famille de tisserands d'Ani : grand-mère teignant la laine à la garance rouge, mère au métier vertical et enfants",
-      "labelEn": "Famille de tisserands d'Ani : grand-mère teignant la laine à la garance rouge, mère au métier vertical et enfants"
-    },
-    {
-      "driveId": "media/sujets/S-03/F12.jpg",
-      "r2Url": "media/sujets/S-03/F12.jpg",
-      "code": "S-03 F06",
-      "labelFr": "Ani - Plan 06 (Scene Histoire)",
-      "labelEn": "Ani - Plan 06 (Scene Histoire)"
-    },
-    {
-      "driveId": "media/sujets/S-03/F13.jpg",
-      "r2Url": "media/sujets/S-03/F13.jpg",
-      "code": "S-03 F07",
+      "driveId": "media/sujets/S-03/S03-04-galeries-souterraines-creusees-tuf-ani-p.jpg",
+      "r2Url": "media/sujets/S-03/S03-04-galeries-souterraines-creusees-tuf-ani-p.jpg",
+      "code": "04 · Pressoir à huile",
+      "fileName": "S03-04-galeries-souterraines-creusees-tuf-ani-p.jpg",
       "labelFr": "Galeries souterraines creusées dans le tuf sous Ani : pressoir à huile de lin, jarres à grain et citernes fraîches",
       "labelEn": "Galeries souterraines creusées dans le tuf sous Ani : pressoir à huile de lin, jarres à grain et citernes fraîches"
     },
     {
-      "driveId": "media/sujets/S-03/F19.jpg",
-      "r2Url": "media/sujets/S-03/F19.jpg",
-      "code": "S-03 F10",
-      "labelFr": "Ani - Plan 10 (Perspective Temps)",
-      "labelEn": "Ani - Plan 10 (Perspective Temps)"
+      "driveId": "media/sujets/S-03/S03-05-architecte-trdat-tailleurs-armeniens-ele.jpg",
+      "r2Url": "media/sujets/S-03/S03-05-architecte-trdat-tailleurs-armeniens-ele.jpg",
+      "code": "05 · Architecte Trdat",
+      "fileName": "S03-05-architecte-trdat-tailleurs-armeniens-ele.jpg",
+      "labelFr": "L'architecte Trdat et les tailleurs arméniens élevant les piliers fasciculés et arcs brisés de la cathédrale d'Ani (1001)",
+      "labelEn": "L'architecte Trdat et les tailleurs arméniens élevant les piliers fasciculés et arcs brisés de la cathédrale d'Ani (1001)"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-06-maitre-sculpteur-ani-ciselant-entrelacs.jpg",
+      "r2Url": "media/sujets/S-03/S03-06-maitre-sculpteur-ani-ciselant-entrelacs.jpg",
+      "code": "06 · Maître sculpteur d.",
+      "fileName": "S03-06-maitre-sculpteur-ani-ciselant-entrelacs.jpg",
+      "labelFr": "Maître sculpteur d'Ani ciselant un entrelacs géométrique dans une dalle de tuf orangé au maillet de bois",
+      "labelEn": "Maître sculpteur d'Ani ciselant un entrelacs géométrique dans une dalle de tuf orangé au maillet de bois"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-07-boulangerie-domestique-ani-xie-s-cuisson.jpg",
+      "r2Url": "media/sujets/S-03/S03-07-boulangerie-domestique-ani-xie-s-cuisson.jpg",
+      "code": "07 · Cuisson du pain",
+      "fileName": "S03-07-boulangerie-domestique-ani-xie-s-cuisson.jpg",
+      "labelFr": "Boulangerie domestique à Ani (XIe s.) : cuisson du pain plat lavash au four en terre enterré tonir, fromage et abricots",
+      "labelEn": "Boulangerie domestique à Ani (XIe s.) : cuisson du pain plat lavash au four en terre enterré tonir, fromage et abricots"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-08-marchands-soie-persans-armeniens-voute-c.jpg",
+      "r2Url": "media/sujets/S-03/S03-08-marchands-soie-persans-armeniens-voute-c.jpg",
+      "code": "08 · Marchands de soie",
+      "fileName": "S03-08-marchands-soie-persans-armeniens-voute-c.jpg",
+      "labelFr": "Marchands de soie persans et arméniens sous la voûte d'un caravansérail d'Ani face aux porteurs et muletiers",
+      "labelEn": "Marchands de soie persans et arméniens sous la voûte d'un caravansérail d'Ani face aux porteurs et muletiers"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-09-famille-tisserands-ani-grand-mere-teigna.jpg",
+      "r2Url": "media/sujets/S-03/S03-09-famille-tisserands-ani-grand-mere-teigna.jpg",
+      "code": "09 · Grand-mère teignant",
+      "fileName": "S03-09-famille-tisserands-ani-grand-mere-teigna.jpg",
+      "labelFr": "Famille de tisserands d'Ani : grand-mère teignant la laine à la garance rouge, mère au métier vertical et enfants",
+      "labelEn": "Famille de tisserands d'Ani : grand-mère teignant la laine à la garance rouge, mère au métier vertical et enfants"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-10-roi-gagik-ier-ses-maitres-uvre.jpg",
+      "r2Url": "media/sujets/S-03/S03-10-roi-gagik-ier-ses-maitres-uvre.jpg",
+      "code": "10 · Roi Gagik Ier",
+      "fileName": "S03-10-roi-gagik-ier-ses-maitres-uvre.jpg",
+      "labelFr": "Le roi Gagik Ier et ses maîtres d'œuvre examinant la maquette sculptée en pierre de la rotonde Saint-Grégoire (v. 1005)",
+      "labelEn": "Le roi Gagik Ier et ses maîtres d'œuvre examinant la maquette sculptée en pierre de la rotonde Saint-Grégoire (v. 1005)"
     }
   ],
   "cahokia": [
     {
-      "driveId": "media/sujets/S-05/F01.jpg",
-      "r2Url": "media/sujets/S-05/F01.jpg",
-      "code": "S-05 F01",
-      "labelFr": "Cahokia - Plan 01 (Outillage Savoir)",
-      "labelEn": "Cahokia - Plan 01 (Outillage Savoir)"
+      "driveId": "media/sujets/S-05/S05-01-vue-immersive-depuis-terrasse-superieure.jpg",
+      "r2Url": "media/sujets/S-05/S05-01-vue-immersive-depuis-terrasse-superieure.jpg",
+      "code": "01 · Vue immersive depuis",
+      "fileName": "S05-01-vue-immersive-depuis-terrasse-superieure.jpg",
+      "labelFr": "Vue immersive depuis la terrasse supérieure de Monks Mound sur les quartiers de chaume, places et tertres de Cahokia",
+      "labelEn": "Vue immersive depuis la terrasse supérieure de Monks Mound sur les quartiers de chaume, places et tertres de Cahokia"
     },
     {
-      "driveId": "media/sujets/S-05/F02.jpg",
-      "r2Url": "media/sujets/S-05/F02.jpg",
-      "code": "S-05 F01",
-      "labelFr": "Bâtisseurs de Cahokia tassant en paniers d'osier les couches alternées de sable drainant et d'argile sur Monks Mound (v. 1120)",
-      "labelEn": "Bâtisseurs de Cahokia tassant en paniers d'osier les couches alternées de sable drainant et d'argile sur Monks Mound (v. 1120)"
-    },
-    {
-      "driveId": "media/sujets/S-05/F03.jpg",
-      "r2Url": "media/sujets/S-05/F03.jpg",
-      "code": "S-05 F02",
-      "labelFr": "Cahokia - Plan 02 (Outillage Savoir)",
-      "labelEn": "Cahokia - Plan 02 (Outillage Savoir)"
-    },
-    {
-      "driveId": "media/sujets/S-05/F05.jpg",
-      "r2Url": "media/sujets/S-05/F05.jpg",
-      "code": "S-05 F03",
-      "labelFr": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé",
-      "labelEn": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé"
-    },
-    {
-      "driveId": "media/sujets/S-05/F06.jpg",
-      "r2Url": "media/sujets/S-05/F06.jpg",
-      "code": "S-05 F03",
-      "labelFr": "Cahokia - Plan 03 (Chantier Metiers)",
-      "labelEn": "Cahokia - Plan 03 (Chantier Metiers)"
-    },
-    {
-      "driveId": "media/sujets/S-05/F07.jpg",
-      "r2Url": "media/sujets/S-05/F07.jpg",
-      "code": "S-05 F04",
-      "labelFr": "À l'aube de l'équinoxe : les astronomes de Cahokia alignant le soleil levant depuis le cercle de cèdres de Woodhenge",
-      "labelEn": "À l'aube de l'équinoxe : les astronomes de Cahokia alignant le soleil levant depuis le cercle de cèdres de Woodhenge"
-    },
-    {
-      "driveId": "media/sujets/S-05/F08.jpg",
-      "r2Url": "media/sujets/S-05/F08.jpg",
-      "code": "S-05 F04",
-      "labelFr": "Cahokia - Plan 04 (Transport Routes)",
-      "labelEn": "Cahokia - Plan 04 (Transport Routes)"
-    },
-    {
-      "driveId": "media/sujets/S-05/F11.jpg",
-      "r2Url": "media/sujets/S-05/F11.jpg",
-      "code": "S-05 F06",
-      "labelFr": "Cahokia - Plan 06 (Generations Famille)",
-      "labelEn": "Cahokia - Plan 06 (Generations Famille)"
-    },
-    {
-      "driveId": "media/sujets/S-05/F14.jpg",
-      "r2Url": "media/sujets/S-05/F14.jpg",
-      "code": "S-05 F07",
+      "driveId": "media/sujets/S-05/S05-02-rassemblement-grand-plaza-nivelee-cahoki.jpg",
+      "r2Url": "media/sujets/S-05/S05-02-rassemblement-grand-plaza-nivelee-cahoki.jpg",
+      "code": "02 · Dignitaires",
+      "fileName": "S05-02-rassemblement-grand-plaza-nivelee-cahoki.jpg",
       "labelFr": "Rassemblement sur la Grand Plaza nivelée de Cahokia : dignitaires sur la terrasse haute et joueurs de disque en pierre chunkey",
       "labelEn": "Rassemblement sur la Grand Plaza nivelée de Cahokia : dignitaires sur la terrasse haute et joueurs de disque en pierre chunkey"
     },
     {
-      "driveId": "media/sujets/S-05/F19.jpg",
-      "r2Url": "media/sujets/S-05/F19.jpg",
-      "code": "S-05 F10",
-      "labelFr": "Cahokia - Plan 10 (Perspective Temps)",
-      "labelEn": "Cahokia - Plan 10 (Perspective Temps)"
+      "driveId": "media/sujets/S-05/S05-03-paysans-cahokia-travaillant-champs-mais.jpg",
+      "r2Url": "media/sujets/S-05/S05-03-paysans-cahokia-travaillant-champs-mais.jpg",
+      "code": "03 · Paysans de Cahokia",
+      "fileName": "S05-03-paysans-cahokia-travaillant-champs-mais.jpg",
+      "labelFr": "Paysans de Cahokia travaillant les champs de maïs, courges et tournesols avec de larges houes en silex poli (XIIe s.)",
+      "labelEn": "Paysans de Cahokia travaillant les champs de maïs, courges et tournesols avec de larges houes en silex poli (XIIe s.)"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-04-aube-equinoxe-astronomes-cahokia-alignan.jpg",
+      "r2Url": "media/sujets/S-05/S05-04-aube-equinoxe-astronomes-cahokia-alignan.jpg",
+      "code": "04 · À l'aube",
+      "fileName": "S05-04-aube-equinoxe-astronomes-cahokia-alignan.jpg",
+      "labelFr": "À l'aube de l'équinoxe : les astronomes de Cahokia alignant le soleil levant depuis le cercle de cèdres de Woodhenge",
+      "labelEn": "À l'aube de l'équinoxe : les astronomes de Cahokia alignant le soleil levant depuis le cercle de cèdres de Woodhenge"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-05-batisseurs-cahokia-tassant-paniers-osier.jpg",
+      "r2Url": "media/sujets/S-05/S05-05-batisseurs-cahokia-tassant-paniers-osier.jpg",
+      "code": "05 · Bâtisseurs de Cahok.",
+      "fileName": "S05-05-batisseurs-cahokia-tassant-paniers-osier.jpg",
+      "labelFr": "Bâtisseurs de Cahokia tassant en paniers d'osier les couches alternées de sable drainant et d'argile sur Monks Mound (v. 1120)",
+      "labelEn": "Bâtisseurs de Cahokia tassant en paniers d'osier les couches alternées de sable drainant et d'argile sur Monks Mound (v. 1120)"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-06-grandes-pirogues-monoxyles-cypres-accost.jpg",
+      "r2Url": "media/sujets/S-05/S05-06-grandes-pirogues-monoxyles-cypres-accost.jpg",
+      "code": "06 · Grandes pirogues mo.",
+      "fileName": "S05-06-grandes-pirogues-monoxyles-cypres-accost.jpg",
+      "labelFr": "Grandes pirogues monoxyles en cyprès accostant près de Cahokia avec coquillages marins, silex et cuivre martelé",
+      "labelEn": "Grandes pirogues monoxyles en cyprès accostant près de Cahokia avec coquillages marins, silex et cuivre martelé"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-07-erection-corde-leviers-troncs-chene-gran.jpg",
+      "r2Url": "media/sujets/S-05/S05-07-erection-corde-leviers-troncs-chene-gran.jpg",
+      "code": "07 · Érection",
+      "fileName": "S05-07-erection-corde-leviers-troncs-chene-gran.jpg",
+      "labelFr": "Érection à la corde et aux leviers des troncs de chêne de la grande palissade bastionnée entourant le cœur de Cahokia",
+      "labelEn": "Érection à la corde et aux leviers des troncs de chêne de la grande palissade bastionnée entourant le cœur de Cahokia"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+      "r2Url": "media/sujets/S-05/S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+      "code": "08 · Foyer domestique",
+      "fileName": "S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+      "labelFr": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé",
+      "labelEn": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-09-interieur-maison-chaume-cahokia-aine-tre.jpg",
+      "r2Url": "media/sujets/S-05/S05-09-interieur-maison-chaume-cahokia-aine-tre.jpg",
+      "code": "09 · Aîné tressant",
+      "fileName": "S05-09-interieur-maison-chaume-cahokia-aine-tre.jpg",
+      "labelFr": "Intérieur d'une maison de chaume à Cahokia : aîné tressant des nattes de roseau, mère enceinte, bébé sur planche-berceau et enfants",
+      "labelEn": "Intérieur d'une maison de chaume à Cahokia : aîné tressant des nattes de roseau, mère enceinte, bébé sur planche-berceau et enfants"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-10-artisans-cahokia-percant-perles-coquilla.jpg",
+      "r2Url": "media/sujets/S-05/S05-10-artisans-cahokia-percant-perles-coquilla.jpg",
+      "code": "10 · Artisans de Cahokia",
+      "fileName": "S05-10-artisans-cahokia-percant-perles-coquilla.jpg",
+      "labelFr": "Artisans de Cahokia perçant des perles de coquillage au foret à archet en silex et repoussant le cuivre natif à froid",
+      "labelEn": "Artisans de Cahokia perçant des perles de coquillage au foret à archet en silex et repoussant le cuivre natif à froid"
     }
   ]
 };
@@ -7882,6 +8340,18 @@ window.getDriveThumbUrl = function(driveId, width = 1400) {
   return `https://drive.google.com/thumbnail?id=${driveId}&sz=w${width}`;
 };
 
+function getPlaceNumericOrder(p) {
+  const m = String((p && p.code) || '').match(/(\d+)/);
+  return m ? parseInt(m[1], 10) : 999;
+}
+
+function getSubjectNumericOrder(s) {
+  const m = String((s && s.code) || '').match(/(\d+)/);
+  return m ? parseInt(m[1], 10) : 999;
+}
+
+PLACES.sort((a, b) => getPlaceNumericOrder(a) - getPlaceNumericOrder(b));
+
 window._bmActiveShotIdx = 0;
 window._bmCurrentShots = [];
 
@@ -7939,7 +8409,7 @@ window.openBanqueSubjectModal = function openBanqueSubjectModalHD(code) {
   window._bmActiveShotIdx = 0;
   if (shots.length > 0) {
     const thumbsHtml = shots.map((sh, i) =>
-      `<button type="button" onclick="setBanqueModalShot(${i})" class="bm-thumb-btn shrink-0 w-16 h-12 rounded-lg overflow-hidden border border-[#9e7330]/40 transition-all"><img src="${getDriveThumbUrl(sh.driveId, 240)}" alt="" class="w-full h-full object-cover" /></button>`
+      `<button type="button" onclick="setBanqueModalShot(${i})" title="${(sh.labelFr || '').replace(/"/g, '&quot;')}" class="bm-thumb-btn shrink-0 w-20 rounded-lg overflow-hidden border border-[#9e7330]/40 bg-[#eadec8] transition-all"><img src="${getDriveThumbUrl(sh.driveId, 240)}" alt="" class="w-full h-12 object-cover" /><div class="text-[9px] truncate px-1 py-0.5 font-bold text-[#23170e]">${sh.code || (i + 1)}</div></button>`
     ).join('');
     galBox.className = 'space-y-2';
     galBox.innerHTML = `
@@ -8031,14 +8501,18 @@ function renderIllustratedBanqueCard(s) {
   `;
 }
 
-renderEditorialDirectory = window.renderEditorialDirectory = function renderEditorialDirectoryBanqueHD() {
+renderEditorialDirectory = window.renderEditorialDirectory = function renderEditorialDirectoryOrdered() {
   const grid = document.getElementById('editorialDirectoryGrid');
   if (!grid) return;
   const qNorm = normalizeStr(directorySearchQuery);
   const countSpan = document.getElementById('banqueVisibleCount');
 
+  const sortedPlaces = PLACES.slice().sort((a, b) => getPlaceNumericOrder(a) - getPlaceNumericOrder(b));
+
   if (directoryScope === 'globe') {
-    const list = getFilteredPlaces().filter(p => {
+    const list = sortedPlaces.filter(p => {
+      if (activeEra !== 'all' && p.eraKey !== activeEra) return false;
+      if (activeTheme !== 'all' && p.themeKey !== activeTheme) return false;
       if (!qNorm) return true;
       return normalizeStr([p.code, p.subjectCode, p.fr.title, p.en.title, p.fr.location, p.keywords].join(' ')).includes(qNorm);
     });
@@ -8048,32 +8522,42 @@ renderEditorialDirectory = window.renderEditorialDirectory = function renderEdit
   }
 
   const cardsHtml = [];
-  ['villa-deste', 'rani-ki-vav'].forEach(pid => {
-    const p = PLACES.find(x => x.id === pid);
-    if (!p) return;
+
+  sortedPlaces.forEach(p => {
     if (activeTheme !== 'all' && p.themeKey !== activeTheme) return;
-    if (qNorm && !normalizeStr([p.code, p.fr.title, p.en.title, p.fr.location, p.keywords].join(' ')).includes(qNorm)) return;
+    if (qNorm && !normalizeStr([p.code, p.subjectCode, p.fr.title, p.en.title, p.fr.location, p.keywords].join(' ')).includes(qNorm)) return;
     cardsHtml.push(renderPlaceDirectoryCard(p));
   });
 
-  BANQUE_SUJETS.forEach(s => {
-    if (activeTheme !== 'all' && s.themeKey !== activeTheme) return;
+  const unlinkedBank = BANQUE_SUJETS.filter(s => {
+    if (s.linkedPlaceId && PLACES.some(p => p.id === s.linkedPlaceId)) return false;
+    if (activeTheme !== 'all' && s.themeKey !== activeTheme) return false;
     if (qNorm) {
       const hay = normalizeStr([s.code, s.title, s.collection, s.question, s.eraPlace, s.site, s.howTo].join(' '));
-      if (!hay.includes(qNorm)) return;
+      if (!hay.includes(qNorm)) return false;
     }
-    const linked = s.linkedPlaceId ? PLACES.find(x => x.id === s.linkedPlaceId) : null;
-    if (linked) {
-      cardsHtml.push(renderPlaceDirectoryCard(linked));
-    } else {
-      cardsHtml.push(renderIllustratedBanqueCard(s));
-    }
+    return true;
   });
+
+  const illustratedBank = unlinkedBank
+    .filter(s => s.shots && s.shots.length > 0)
+    .sort((a, b) => getSubjectNumericOrder(a) - getSubjectNumericOrder(b));
+
+  const queueBank = unlinkedBank
+    .filter(s => !s.shots || s.shots.length === 0)
+    .sort((a, b) => getSubjectNumericOrder(a) - getSubjectNumericOrder(b));
+
+  illustratedBank.forEach(s => cardsHtml.push(renderIllustratedBanqueCard(s)));
+  queueBank.forEach(s => cardsHtml.push(renderIllustratedBanqueCard(s)));
 
   if (countSpan) countSpan.textContent = `${cardsHtml.length} ${lang === 'fr' ? 'sujets affiches' : 'topics shown'}`;
   grid.innerHTML = cardsHtml.join('');
 };
 
 if (document.readyState !== 'loading') {
-  try { renderFilterPills(); renderEditorialDirectory(); } catch (e) {}
+  try {
+    renderFilterPills();
+    renderEditorialDirectory();
+    if (selectedPlaceId) selectPlace(selectedPlaceId, false);
+  } catch (e) {}
 }
