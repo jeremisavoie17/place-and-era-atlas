@@ -561,12 +561,12 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-77/S77-01-maison-mohenjo-daro-v-2400-av.jpg",
-        "r2Url": "media/sujets/S-77/S77-01-maison-mohenjo-daro-v-2400-av.jpg",
-        "code": "01 · Maison de Mohenjo-d.",
-        "fileName": "S77-01-maison-mohenjo-daro-v-2400-av.jpg",
-        "labelFr": "Maison de Mohenjo-daro (v. 2400 av. J.-C.) : puits prive en briques coniques, sol de bain etanche et conduite vers l'egout couvert",
-        "labelEn": "Maison de Mohenjo-daro (v. 2400 av. J.-C.) : puits prive en briques coniques, sol de bain etanche et conduite vers l'egout couvert"
+        "driveId": "media/sujets/S-77/S77-01-grand-bain-citadelle-mohenjo-daro-bassin.jpg",
+        "r2Url": "media/sujets/S-77/S77-01-grand-bain-citadelle-mohenjo-daro-bassin.jpg",
+        "code": "01 · Bassin de briques",
+        "fileName": "S77-01-grand-bain-citadelle-mohenjo-daro-bassin.jpg",
+        "labelFr": "Le Grand Bain de la citadelle de Mohenjo-daro : bassin de briques scellees au bitume naturel et galeries a piliers",
+        "labelEn": "Le Grand Bain de la citadelle de Mohenjo-daro : bassin de briques scellees au bitume naturel et galeries a piliers"
       },
       {
         "driveId": "media/sujets/S-77/S77-02-entretien-municipal-rue-rectiligne-mohen.jpg",
@@ -577,12 +577,12 @@ const BANQUE_SUJETS = [
         "labelEn": "Entretien municipal dans une rue rectiligne de Mohenjo-daro : soulevement des dalles de brique du collecteur d'egout"
       },
       {
-        "driveId": "media/sujets/S-77/S77-03-grand-bain-citadelle-mohenjo-daro-bassin.jpg",
-        "r2Url": "media/sujets/S-77/S77-03-grand-bain-citadelle-mohenjo-daro-bassin.jpg",
-        "code": "03 · Bassin de briques",
-        "fileName": "S77-03-grand-bain-citadelle-mohenjo-daro-bassin.jpg",
-        "labelFr": "Le Grand Bain de la citadelle de Mohenjo-daro : bassin de briques scellees au bitume naturel et galeries a piliers",
-        "labelEn": "Le Grand Bain de la citadelle de Mohenjo-daro : bassin de briques scellees au bitume naturel et galeries a piliers"
+        "driveId": "media/sujets/S-77/S77-03-maison-mohenjo-daro-v-2400-av.jpg",
+        "r2Url": "media/sujets/S-77/S77-03-maison-mohenjo-daro-v-2400-av.jpg",
+        "code": "03 · Maison de Mohenjo-d.",
+        "fileName": "S77-03-maison-mohenjo-daro-v-2400-av.jpg",
+        "labelFr": "Maison de Mohenjo-daro (v. 2400 av. J.-C.) : puits prive en briques coniques, sol de bain etanche et conduite vers l'egout couvert",
+        "labelEn": "Maison de Mohenjo-daro (v. 2400 av. J.-C.) : puits prive en briques coniques, sol de bain etanche et conduite vers l'egout couvert"
       },
       {
         "driveId": "media/sujets/S-77/S77-04-fondeurs-cuivre-bronze-indus-coulant-lam.jpg",
@@ -761,12 +761,12 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-79/S79-01-carriere-neolithique-preceramique-gobekl.jpg",
-        "r2Url": "media/sujets/S-79/S79-01-carriere-neolithique-preceramique-gobekl.jpg",
-        "code": "01 · Degagement d'un pil.",
-        "fileName": "S79-01-carriere-neolithique-preceramique-gobekl.jpg",
-        "labelFr": "Carriere neolithique preceramique de Gobekli Tepe (v. 9500 av. J.-C.) : degagement d'un pilier en T de 16 tonnes au pic de silex",
-        "labelEn": "Carriere neolithique preceramique de Gobekli Tepe (v. 9500 av. J.-C.) : degagement d'un pilier en T de 16 tonnes au pic de silex"
+        "driveId": "media/sujets/S-79/S79-01-vue-large-depuis-haute-crete-blanche.jpg",
+        "r2Url": "media/sujets/S-79/S79-01-vue-large-depuis-haute-crete-blanche.jpg",
+        "code": "01 · Vue large depuis",
+        "fileName": "S79-01-vue-large-depuis-haute-crete-blanche.jpg",
+        "labelFr": "Vue large depuis la haute crete blanche de Gobekli Tepe dominant l'immense plaine d'Harran parcourue de troupeaux de gazelles",
+        "labelEn": "Vue large depuis la haute crete blanche de Gobekli Tepe dominant l'immense plaine d'Harran parcourue de troupeaux de gazelles"
       },
       {
         "driveId": "media/sujets/S-79/S79-02-enceinte-achevee-son-sol-etanche-terrazz.jpg",
@@ -777,28 +777,28 @@ const BANQUE_SUJETS = [
         "labelEn": "L'Enceinte D achevee sur son sol etanche en terrazzo de chaux brulee polie autour des deux grands piliers anthropomorphes"
       },
       {
-        "driveId": "media/sujets/S-79/S79-03-campement-saisonnier-clans-reunis-gobekl.jpg",
-        "r2Url": "media/sujets/S-79/S79-03-campement-saisonnier-clans-reunis-gobekl.jpg",
-        "code": "03 · Aines, meres portant",
-        "fileName": "S79-03-campement-saisonnier-clans-reunis-gobekl.jpg",
+        "driveId": "media/sujets/S-79/S79-03-carriere-neolithique-preceramique-gobekl.jpg",
+        "r2Url": "media/sujets/S-79/S79-03-carriere-neolithique-preceramique-gobekl.jpg",
+        "code": "03 · Degagement d'un pil.",
+        "fileName": "S79-03-carriere-neolithique-preceramique-gobekl.jpg",
+        "labelFr": "Carriere neolithique preceramique de Gobekli Tepe (v. 9500 av. J.-C.) : degagement d'un pilier en T de 16 tonnes au pic de silex",
+        "labelEn": "Carriere neolithique preceramique de Gobekli Tepe (v. 9500 av. J.-C.) : degagement d'un pilier en T de 16 tonnes au pic de silex"
+      },
+      {
+        "driveId": "media/sujets/S-79/S79-04-campement-saisonnier-clans-reunis-gobekl.jpg",
+        "r2Url": "media/sujets/S-79/S79-04-campement-saisonnier-clans-reunis-gobekl.jpg",
+        "code": "04 · Aines, meres portant",
+        "fileName": "S79-04-campement-saisonnier-clans-reunis-gobekl.jpg",
         "labelFr": "Campement saisonnier des clans reunis sous Gobekli Tepe : aines, meres portant leurs bebes en peaux souples et enfants",
         "labelEn": "Campement saisonnier des clans reunis sous Gobekli Tepe : aines, meres portant leurs bebes en peaux souples et enfants"
       },
       {
-        "driveId": "media/sujets/S-79/S79-04-recolte-peuplements-denses-ble-engrain-s.jpg",
-        "r2Url": "media/sujets/S-79/S79-04-recolte-peuplements-denses-ble-engrain-s.jpg",
-        "code": "04 · Recolte des peuplem.",
-        "fileName": "S79-04-recolte-peuplements-denses-ble-engrain-s.jpg",
+        "driveId": "media/sujets/S-79/S79-05-recolte-peuplements-denses-ble-engrain-s.jpg",
+        "r2Url": "media/sujets/S-79/S79-05-recolte-peuplements-denses-ble-engrain-s.jpg",
+        "code": "05 · Recolte des peuplem.",
+        "fileName": "S79-05-recolte-peuplements-denses-ble-engrain-s.jpg",
         "labelFr": "Recolte des peuplements denses de ble engrain sauvage sur les pentes du Karacadag avec des faucilles en os garnies de silex",
         "labelEn": "Recolte des peuplements denses de ble engrain sauvage sur les pentes du Karacadag avec des faucilles en os garnies de silex"
-      },
-      {
-        "driveId": "media/sujets/S-79/S79-05-vue-large-depuis-haute-crete-blanche.jpg",
-        "r2Url": "media/sujets/S-79/S79-05-vue-large-depuis-haute-crete-blanche.jpg",
-        "code": "05 · Vue large depuis",
-        "fileName": "S79-05-vue-large-depuis-haute-crete-blanche.jpg",
-        "labelFr": "Vue large depuis la haute crete blanche de Gobekli Tepe dominant l'immense plaine d'Harran parcourue de troupeaux de gazelles",
-        "labelEn": "Vue large depuis la haute crete blanche de Gobekli Tepe dominant l'immense plaine d'Harran parcourue de troupeaux de gazelles"
       },
       {
         "driveId": "media/sujets/S-79/S79-06-centaines-chasseurs-cueilleurs-calant-hi.jpg",
@@ -961,20 +961,20 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-78/S78-01-tailleurs-nabateens-sculptant-facade-mon.jpg",
-        "r2Url": "media/sujets/S-78/S78-01-tailleurs-nabateens-sculptant-facade-mon.jpg",
-        "code": "01 · Tailleurs nabatéens.",
-        "fileName": "S78-01-tailleurs-nabateens-sculptant-facade-mon.jpg",
-        "labelFr": "Tailleurs nabatéens sculptant une façade monumentale du haut vers le bas sur des corniches rocheuses à Pétra",
-        "labelEn": "Tailleurs nabatéens sculptant une façade monumentale du haut vers le bas sur des corniches rocheuses à Pétra"
-      },
-      {
-        "driveId": "media/sujets/S-78/S78-02-vue-immersive-voyageur-ier-siecle-debouc.jpg",
-        "r2Url": "media/sujets/S-78/S78-02-vue-immersive-voyageur-ier-siecle-debouc.jpg",
-        "code": "02 · Vue immersive d'un",
-        "fileName": "S78-02-vue-immersive-voyageur-ier-siecle-debouc.jpg",
+        "driveId": "media/sujets/S-78/S78-01-vue-immersive-voyageur-ier-siecle-debouc.jpg",
+        "r2Url": "media/sujets/S-78/S78-01-vue-immersive-voyageur-ier-siecle-debouc.jpg",
+        "code": "01 · Vue immersive d'un",
+        "fileName": "S78-01-vue-immersive-voyageur-ier-siecle-debouc.jpg",
         "labelFr": "Vue immersive d'un voyageur du Ier siècle débouchant de l'ombre du Siq face à la Khazneh fraîchement sculptée",
         "labelEn": "Vue immersive d'un voyageur du Ier siècle débouchant de l'ombre du Siq face à la Khazneh fraîchement sculptée"
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-02-grand-jardin-bassin-plaisance-petra-pavi.jpg",
+        "r2Url": "media/sujets/S-78/S78-02-grand-jardin-bassin-plaisance-petra-pavi.jpg",
+        "code": "02 · Pavillon sur l'eau,",
+        "fileName": "S78-02-grand-jardin-bassin-plaisance-petra-pavi.jpg",
+        "labelFr": "Le Grand Jardin et Bassin de plaisance de Pétra : pavillon sur l'eau, vergers irrigués de grenadiers et dignitaires nabatéens",
+        "labelEn": "Le Grand Jardin et Bassin de plaisance de Pétra : pavillon sur l'eau, vergers irrigués de grenadiers et dignitaires nabatéens"
       },
       {
         "driveId": "media/sujets/S-78/S78-03-barrage-nabateen-pierre-taille-detournan.jpg",
@@ -1001,36 +1001,36 @@ const BANQUE_SUJETS = [
         "labelEn": "Agriculture de ruissellement autour de Pétra : murets de pierre retenant la crue hivernale pour les oliviers et l'orge"
       },
       {
-        "driveId": "media/sujets/S-78/S78-06-grande-caravane-dromadaires-charges-sacs.jpg",
-        "r2Url": "media/sujets/S-78/S78-06-grande-caravane-dromadaires-charges-sacs.jpg",
-        "code": "06 · Grande caravane",
-        "fileName": "S78-06-grande-caravane-dromadaires-charges-sacs.jpg",
+        "driveId": "media/sujets/S-78/S78-06-tailleurs-nabateens-sculptant-facade-mon.jpg",
+        "r2Url": "media/sujets/S-78/S78-06-tailleurs-nabateens-sculptant-facade-mon.jpg",
+        "code": "06 · Tailleurs nabatéens.",
+        "fileName": "S78-06-tailleurs-nabateens-sculptant-facade-mon.jpg",
+        "labelFr": "Tailleurs nabatéens sculptant une façade monumentale du haut vers le bas sur des corniches rocheuses à Pétra",
+        "labelEn": "Tailleurs nabatéens sculptant une façade monumentale du haut vers le bas sur des corniches rocheuses à Pétra"
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-07-grande-caravane-dromadaires-charges-sacs.jpg",
+        "r2Url": "media/sujets/S-78/S78-07-grande-caravane-dromadaires-charges-sacs.jpg",
+        "code": "07 · Grande caravane",
+        "fileName": "S78-07-grande-caravane-dromadaires-charges-sacs.jpg",
         "labelFr": "Grande caravane de dromadaires chargés de sacs d'encens d'Arabie du Sud débouchant sur la voie à colonnades de Pétra",
         "labelEn": "Grande caravane de dromadaires chargés de sacs d'encens d'Arabie du Sud débouchant sur la voie à colonnades de Pétra"
       },
       {
-        "driveId": "media/sujets/S-78/S78-07-hydrauliciens-nabateens-scellant-mortier.jpg",
-        "r2Url": "media/sujets/S-78/S78-07-hydrauliciens-nabateens-scellant-mortier.jpg",
-        "code": "07 · Hydrauliciens nabat.",
-        "fileName": "S78-07-hydrauliciens-nabateens-scellant-mortier.jpg",
+        "driveId": "media/sujets/S-78/S78-08-hydrauliciens-nabateens-scellant-mortier.jpg",
+        "r2Url": "media/sujets/S-78/S78-08-hydrauliciens-nabateens-scellant-mortier.jpg",
+        "code": "08 · Hydrauliciens nabat.",
+        "fileName": "S78-08-hydrauliciens-nabateens-scellant-mortier.jpg",
         "labelFr": "Hydrauliciens nabatéens scellant au mortier de chaux les conduites en terre cuite encastrées dans la paroi du Siq à Pétra (Ier s.)",
         "labelEn": "Hydrauliciens nabatéens scellant au mortier de chaux les conduites en terre cuite encastrées dans la paroi du Siq à Pétra (Ier s.)"
       },
       {
-        "driveId": "media/sujets/S-78/S78-08-repas-maison-cour-nabateenne-pain-plat.jpg",
-        "r2Url": "media/sujets/S-78/S78-08-repas-maison-cour-nabateenne-pain-plat.jpg",
-        "code": "08 · Pain plat d'orge",
-        "fileName": "S78-08-repas-maison-cour-nabateenne-pain-plat.jpg",
+        "driveId": "media/sujets/S-78/S78-09-repas-maison-cour-nabateenne-pain-plat.jpg",
+        "r2Url": "media/sujets/S-78/S78-09-repas-maison-cour-nabateenne-pain-plat.jpg",
+        "code": "09 · Pain plat d'orge",
+        "fileName": "S78-09-repas-maison-cour-nabateenne-pain-plat.jpg",
         "labelFr": "Repas dans une maison-cour nabatéenne : pain plat d'orge et de blé, ragoût de lentilles, dattes, olives et eau fraîche de citerne",
         "labelEn": "Repas dans une maison-cour nabatéenne : pain plat d'orge et de blé, ragoût de lentilles, dattes, olives et eau fraîche de citerne"
-      },
-      {
-        "driveId": "media/sujets/S-78/S78-09-grand-jardin-bassin-plaisance-petra-pavi.jpg",
-        "r2Url": "media/sujets/S-78/S78-09-grand-jardin-bassin-plaisance-petra-pavi.jpg",
-        "code": "09 · Pavillon sur l'eau,",
-        "fileName": "S78-09-grand-jardin-bassin-plaisance-petra-pavi.jpg",
-        "labelFr": "Le Grand Jardin et Bassin de plaisance de Pétra : pavillon sur l'eau, vergers irrigués de grenadiers et dignitaires nabatéens",
-        "labelEn": "Le Grand Jardin et Bassin de plaisance de Pétra : pavillon sur l'eau, vergers irrigués de grenadiers et dignitaires nabatéens"
       },
       {
         "driveId": "media/sujets/S-78/S78-10-famille-nabateenne-puisant-eau-arches-pi.jpg",
@@ -1269,44 +1269,44 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-13/S13-01-verrouillage-niveau-derinkuyu-ixe-s-deux.jpg",
-        "r2Url": "media/sujets/S-13/S13-01-verrouillage-niveau-derinkuyu-ixe-s-deux.jpg",
-        "code": "01 · Deux hommes roulant",
-        "fileName": "S13-01-verrouillage-niveau-derinkuyu-ixe-s-deux.jpg",
-        "labelFr": "Verrouillage d'un niveau de Derinkuyu (IXe s.) : deux hommes roulant la lourde porte-meule circulaire en tuf dans sa rainure",
-        "labelEn": "Verrouillage d'un niveau de Derinkuyu (IXe s.) : deux hommes roulant la lourde porte-meule circulaire en tuf dans sa rainure"
-      },
-      {
-        "driveId": "media/sujets/S-13/S13-02-chambre-provisions-pressoir-souterrain-d.jpg",
-        "r2Url": "media/sujets/S-13/S13-02-chambre-provisions-pressoir-souterrain-d.jpg",
-        "code": "02 · Jarres de blé",
-        "fileName": "S13-02-chambre-provisions-pressoir-souterrain-d.jpg",
-        "labelFr": "Chambre des provisions et du pressoir souterrain de Derinkuyu : jarres de blé scellées, fromage sec, raisins secs et vin",
-        "labelEn": "Chambre des provisions et du pressoir souterrain de Derinkuyu : jarres de blé scellées, fromage sec, raisins secs et vin"
-      },
-      {
-        "driveId": "media/sujets/S-13/S13-03-grande-salle-voutee-berceau-derinkuyu-an.jpg",
-        "r2Url": "media/sujets/S-13/S13-03-grande-salle-voutee-berceau-derinkuyu-an.jpg",
-        "code": "03 · Un ancien enseignant",
-        "fileName": "S13-03-grande-salle-voutee-berceau-derinkuyu-an.jpg",
+        "driveId": "media/sujets/S-13/S13-01-grande-salle-voutee-berceau-derinkuyu-an.jpg",
+        "r2Url": "media/sujets/S-13/S13-01-grande-salle-voutee-berceau-derinkuyu-an.jpg",
+        "code": "01 · Un ancien enseignant",
+        "fileName": "S13-01-grande-salle-voutee-berceau-derinkuyu-an.jpg",
         "labelFr": "La grande salle voûtée en berceau de Derinkuyu : un ancien enseignant la lecture aux enfants assis sur les banquettes de tuf",
         "labelEn": "La grande salle voûtée en berceau de Derinkuyu : un ancien enseignant la lecture aux enfants assis sur les banquettes de tuf"
       },
       {
-        "driveId": "media/sujets/S-13/S13-04-mineurs-tailleurs-cappadociens-excavant.jpg",
-        "r2Url": "media/sujets/S-13/S13-04-mineurs-tailleurs-cappadociens-excavant.jpg",
-        "code": "04 · Mineurs-tailleurs c.",
-        "fileName": "S13-04-mineurs-tailleurs-cappadociens-excavant.jpg",
-        "labelFr": "Mineurs-tailleurs cappadociens excavant une nouvelle chambre et ses niches à lampes dans le tuf tendre de Derinkuyu",
-        "labelEn": "Mineurs-tailleurs cappadociens excavant une nouvelle chambre et ses niches à lampes dans le tuf tendre de Derinkuyu"
-      },
-      {
-        "driveId": "media/sujets/S-13/S13-05-pied-grand-puits-vertical-55-metres.jpg",
-        "r2Url": "media/sujets/S-13/S13-05-pied-grand-puits-vertical-55-metres.jpg",
-        "code": "05 · Arrivée d'air frais",
-        "fileName": "S13-05-pied-grand-puits-vertical-55-metres.jpg",
+        "driveId": "media/sujets/S-13/S13-02-pied-grand-puits-vertical-55-metres.jpg",
+        "r2Url": "media/sujets/S-13/S13-02-pied-grand-puits-vertical-55-metres.jpg",
+        "code": "02 · Arrivée d'air frais",
+        "fileName": "S13-02-pied-grand-puits-vertical-55-metres.jpg",
         "labelFr": "Au pied du grand puits vertical de 55 mètres de Derinkuyu : arrivée d'air frais du jour et puisage dans la nappe souterraine",
         "labelEn": "Au pied du grand puits vertical de 55 mètres de Derinkuyu : arrivée d'air frais du jour et puisage dans la nappe souterraine"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-03-verrouillage-niveau-derinkuyu-ixe-s-deux.jpg",
+        "r2Url": "media/sujets/S-13/S13-03-verrouillage-niveau-derinkuyu-ixe-s-deux.jpg",
+        "code": "03 · Deux hommes roulant",
+        "fileName": "S13-03-verrouillage-niveau-derinkuyu-ixe-s-deux.jpg",
+        "labelFr": "Verrouillage d'un niveau de Derinkuyu (IXe s.) : deux hommes roulant la lourde porte-meule circulaire en tuf dans sa rainure",
+        "labelEn": "Verrouillage d'un niveau de Derinkuyu (IXe s.) : deux hommes roulant la lourde porte-meule circulaire en tuf dans sa rainure"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-04-chambre-provisions-pressoir-souterrain-d.jpg",
+        "r2Url": "media/sujets/S-13/S13-04-chambre-provisions-pressoir-souterrain-d.jpg",
+        "code": "04 · Jarres de blé",
+        "fileName": "S13-04-chambre-provisions-pressoir-souterrain-d.jpg",
+        "labelFr": "Chambre des provisions et du pressoir souterrain de Derinkuyu : jarres de blé scellées, fromage sec, raisins secs et vin",
+        "labelEn": "Chambre des provisions et du pressoir souterrain de Derinkuyu : jarres de blé scellées, fromage sec, raisins secs et vin"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-05-mineurs-tailleurs-cappadociens-excavant.jpg",
+        "r2Url": "media/sujets/S-13/S13-05-mineurs-tailleurs-cappadociens-excavant.jpg",
+        "code": "05 · Mineurs-tailleurs c.",
+        "fileName": "S13-05-mineurs-tailleurs-cappadociens-excavant.jpg",
+        "labelFr": "Mineurs-tailleurs cappadociens excavant une nouvelle chambre et ses niches à lampes dans le tuf tendre de Derinkuyu",
+        "labelEn": "Mineurs-tailleurs cappadociens excavant une nouvelle chambre et ses niches à lampes dans le tuf tendre de Derinkuyu"
       },
       {
         "driveId": "media/sujets/S-13/S13-06-premier-sol-derinkuyu-surface-etables-ta.jpg",
@@ -1569,36 +1569,36 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-57/S57-01-chantier-pont-gard-v-50-levage.jpg",
-        "r2Url": "media/sujets/S-57/S57-01-chantier-pont-gard-v-50-levage.jpg",
-        "code": "01 · Chantier du Pont",
-        "fileName": "S57-01-chantier-pont-gard-v-50-levage.jpg",
+        "driveId": "media/sujets/S-57/S57-01-vue-majestueuse-pont-gard-neuf-ier.jpg",
+        "r2Url": "media/sujets/S-57/S57-01-vue-majestueuse-pont-gard-neuf-ier.jpg",
+        "code": "01 · Pierres d'or",
+        "fileName": "S57-01-vue-majestueuse-pont-gard-neuf-ier.jpg",
+        "labelFr": "Vue majestueuse du Pont du Gard neuf au Ier siècle : pierres d'or aux bossages de chantier se reflétant dans le Gardon sauvage",
+        "labelEn": "Vue majestueuse du Pont du Gard neuf au Ier siècle : pierres d'or aux bossages de chantier se reflétant dans le Gardon sauvage"
+      },
+      {
+        "driveId": "media/sujets/S-57/S57-02-chantier-pont-gard-v-50-levage.jpg",
+        "r2Url": "media/sujets/S-57/S57-02-chantier-pont-gard-v-50-levage.jpg",
+        "code": "02 · Chantier du Pont",
+        "fileName": "S57-02-chantier-pont-gard-v-50-levage.jpg",
         "labelFr": "Chantier du Pont du Gard (v. 50) : levage d'un voussoir de six tonnes à la grue à cage d'écureuil sur les cintres de chêne",
         "labelEn": "Chantier du Pont du Gard (v. 50) : levage d'un voussoir de six tonnes à la grue à cage d'écureuil sur les cintres de chêne"
       },
       {
-        "driveId": "media/sujets/S-57/S57-02-acheminement-blocs-six-tonnes-depuis-car.jpg",
-        "r2Url": "media/sujets/S-57/S57-02-acheminement-blocs-six-tonnes-depuis-car.jpg",
-        "code": "02 · Acheminement des bl.",
-        "fileName": "S57-02-acheminement-blocs-six-tonnes-depuis-car.jpg",
+        "driveId": "media/sujets/S-57/S57-03-acheminement-blocs-six-tonnes-depuis-car.jpg",
+        "r2Url": "media/sujets/S-57/S57-03-acheminement-blocs-six-tonnes-depuis-car.jpg",
+        "code": "03 · Acheminement des bl.",
+        "fileName": "S57-03-acheminement-blocs-six-tonnes-depuis-car.jpg",
         "labelFr": "Acheminement des blocs de six tonnes depuis la carrière jusqu'aux piles du pont par chaland plat sur le Gardon et bœufs",
         "labelEn": "Acheminement des blocs de six tonnes depuis la carrière jusqu'aux piles du pont par chaland plat sur le Gardon et bœufs"
       },
       {
-        "driveId": "media/sujets/S-57/S57-03-pause-midi-tailleurs-pierre-pont-gard.jpg",
-        "r2Url": "media/sujets/S-57/S57-03-pause-midi-tailleurs-pierre-pont-gard.jpg",
-        "code": "03 · Pain d'épeautre, fr.",
-        "fileName": "S57-03-pause-midi-tailleurs-pierre-pont-gard.jpg",
+        "driveId": "media/sujets/S-57/S57-04-pause-midi-tailleurs-pierre-pont-gard.jpg",
+        "r2Url": "media/sujets/S-57/S57-04-pause-midi-tailleurs-pierre-pont-gard.jpg",
+        "code": "04 · Pain d'épeautre, fr.",
+        "fileName": "S57-04-pause-midi-tailleurs-pierre-pont-gard.jpg",
         "labelFr": "Pause de midi des tailleurs de pierre du Pont du Gard : pain d'épeautre, fromage de brebis, ail, olives et cruche de posca",
         "labelEn": "Pause de midi des tailleurs de pierre du Pont du Gard : pain d'épeautre, fromage de brebis, ail, olives et cruche de posca"
-      },
-      {
-        "driveId": "media/sujets/S-57/S57-04-vue-majestueuse-pont-gard-neuf-ier.jpg",
-        "r2Url": "media/sujets/S-57/S57-04-vue-majestueuse-pont-gard-neuf-ier.jpg",
-        "code": "04 · Pierres d'or",
-        "fileName": "S57-04-vue-majestueuse-pont-gard-neuf-ier.jpg",
-        "labelFr": "Vue majestueuse du Pont du Gard neuf au Ier siècle : pierres d'or aux bossages de chantier se reflétant dans le Gardon sauvage",
-        "labelEn": "Vue majestueuse du Pont du Gard neuf au Ier siècle : pierres d'or aux bossages de chantier se reflétant dans le Gardon sauvage"
       },
       {
         "driveId": "media/sujets/S-57/S57-05-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
@@ -1669,84 +1669,84 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-59/S59-01-sommet-murs-chartres-v-1210-deux.jpg",
-        "r2Url": "media/sujets/S-59/S59-01-sommet-murs-chartres-v-1210-deux.jpg",
-        "code": "01 · Deux ouvriers march.",
-        "fileName": "S59-01-sommet-murs-chartres-v-1210-deux.jpg",
-        "labelFr": "Au sommet des murs de Chartres (v. 1210) : deux ouvriers marchant dans la grande roue d'écureuil en chêne pour hisser les claveaux",
-        "labelEn": "Au sommet des murs de Chartres (v. 1210) : deux ouvriers marchant dans la grande roue d'écureuil en chêne pour hisser les claveaux"
+        "driveId": "media/sujets/S-59/S59-01-grande-nef-chartres-baignee-lumiere-bleu.jpg",
+        "r2Url": "media/sujets/S-59/S59-01-grande-nef-chartres-baignee-lumiere-bleu.jpg",
+        "code": "01 · Familles et pèlerins",
+        "fileName": "S59-01-grande-nef-chartres-baignee-lumiere-bleu.jpg",
+        "labelFr": "Dans la grande nef de Chartres baignée de lumière bleue et rubis : familles et pèlerins autour du grand labyrinthe dallé (v. 1225)",
+        "labelEn": "Dans la grande nef de Chartres baignée de lumière bleue et rubis : familles et pèlerins autour du grand labyrinthe dallé (v. 1225)"
       },
       {
-        "driveId": "media/sujets/S-59/S59-02-convoi-lourds-chariots-bufs-tirant-blocs.jpg",
-        "r2Url": "media/sujets/S-59/S59-02-convoi-lourds-chariots-bufs-tirant-blocs.jpg",
-        "code": "02 · Convoi de lourds",
-        "fileName": "S59-02-convoi-lourds-chariots-bufs-tirant-blocs.jpg",
-        "labelFr": "Convoi de lourds chariots à bœufs tirant les blocs des carrières de Berchères-les-Pierres à travers les blés de Beauce vers Chartres",
-        "labelEn": "Convoi de lourds chariots à bœufs tirant les blocs des carrières de Berchères-les-Pierres à travers les blés de Beauce vers Chartres"
-      },
-      {
-        "driveId": "media/sujets/S-59/S59-03-pose-doubles-arcs-boutants-rayons-ajoure.jpg",
-        "r2Url": "media/sujets/S-59/S59-03-pose-doubles-arcs-boutants-rayons-ajoure.jpg",
-        "code": "03 · Pose des doubles",
-        "fileName": "S59-03-pose-doubles-arcs-boutants-rayons-ajoure.jpg",
+        "driveId": "media/sujets/S-59/S59-02-pose-doubles-arcs-boutants-rayons-ajoure.jpg",
+        "r2Url": "media/sujets/S-59/S59-02-pose-doubles-arcs-boutants-rayons-ajoure.jpg",
+        "code": "02 · Pose des doubles",
+        "fileName": "S59-02-pose-doubles-arcs-boutants-rayons-ajoure.jpg",
         "labelFr": "Pose des doubles arcs-boutants à rayons ajourés enjambant le toit des bas-côtés pour contrebuter la haute nef de Chartres",
         "labelEn": "Pose des doubles arcs-boutants à rayons ajourés enjambant le toit des bas-côtés pour contrebuter la haute nef de Chartres"
       },
       {
-        "driveId": "media/sujets/S-59/S59-04-cintres-bois-37-metres-haut-macons.jpg",
-        "r2Url": "media/sujets/S-59/S59-04-cintres-bois-37-metres-haut-macons.jpg",
-        "code": "04 · Maçons posant",
-        "fileName": "S59-04-cintres-bois-37-metres-haut-macons.jpg",
+        "driveId": "media/sujets/S-59/S59-03-sommet-murs-chartres-v-1210-deux.jpg",
+        "r2Url": "media/sujets/S-59/S59-03-sommet-murs-chartres-v-1210-deux.jpg",
+        "code": "03 · Deux ouvriers march.",
+        "fileName": "S59-03-sommet-murs-chartres-v-1210-deux.jpg",
+        "labelFr": "Au sommet des murs de Chartres (v. 1210) : deux ouvriers marchant dans la grande roue d'écureuil en chêne pour hisser les claveaux",
+        "labelEn": "Au sommet des murs de Chartres (v. 1210) : deux ouvriers marchant dans la grande roue d'écureuil en chêne pour hisser les claveaux"
+      },
+      {
+        "driveId": "media/sujets/S-59/S59-04-convoi-lourds-chariots-bufs-tirant-blocs.jpg",
+        "r2Url": "media/sujets/S-59/S59-04-convoi-lourds-chariots-bufs-tirant-blocs.jpg",
+        "code": "04 · Convoi de lourds",
+        "fileName": "S59-04-convoi-lourds-chariots-bufs-tirant-blocs.jpg",
+        "labelFr": "Convoi de lourds chariots à bœufs tirant les blocs des carrières de Berchères-les-Pierres à travers les blés de Beauce vers Chartres",
+        "labelEn": "Convoi de lourds chariots à bœufs tirant les blocs des carrières de Berchères-les-Pierres à travers les blés de Beauce vers Chartres"
+      },
+      {
+        "driveId": "media/sujets/S-59/S59-05-cintres-bois-37-metres-haut-macons.jpg",
+        "r2Url": "media/sujets/S-59/S59-05-cintres-bois-37-metres-haut-macons.jpg",
+        "code": "05 · Maçons posant",
+        "fileName": "S59-05-cintres-bois-37-metres-haut-macons.jpg",
         "labelFr": "Sous les cintres de bois à 37 mètres de haut : maçons posant la clef de voûte sculptée d'une croisée d'ogives à Chartres",
         "labelEn": "Sous les cintres de bois à 37 mètres de haut : maçons posant la clef de voûte sculptée d'une croisée d'ogives à Chartres"
       },
       {
-        "driveId": "media/sujets/S-59/S59-05-loge-tailleurs-pierre-pied-chartres-mait.jpg",
-        "r2Url": "media/sujets/S-59/S59-05-loge-tailleurs-pierre-pied-chartres-mait.jpg",
-        "code": "05 · Maître d'œuvre",
-        "fileName": "S59-05-loge-tailleurs-pierre-pied-chartres-mait.jpg",
+        "driveId": "media/sujets/S-59/S59-06-loge-tailleurs-pierre-pied-chartres-mait.jpg",
+        "r2Url": "media/sujets/S-59/S59-06-loge-tailleurs-pierre-pied-chartres-mait.jpg",
+        "code": "06 · Maître d'œuvre",
+        "fileName": "S59-06-loge-tailleurs-pierre-pied-chartres-mait.jpg",
         "labelFr": "Dans la loge des tailleurs de pierre au pied de Chartres : maître d'œuvre au grand compas de fer, corde à treize nœuds et gabarits",
         "labelEn": "Dans la loge des tailleurs de pierre au pied de Chartres : maître d'œuvre au grand compas de fer, corde à treize nœuds et gabarits"
       },
       {
-        "driveId": "media/sujets/S-59/S59-06-atelier-maitres-verriers-chartres-v-1215.jpg",
-        "r2Url": "media/sujets/S-59/S59-06-atelier-maitres-verriers-chartres-v-1215.jpg",
-        "code": "06 · Coupe au fer",
-        "fileName": "S59-06-atelier-maitres-verriers-chartres-v-1215.jpg",
+        "driveId": "media/sujets/S-59/S59-07-atelier-maitres-verriers-chartres-v-1215.jpg",
+        "r2Url": "media/sujets/S-59/S59-07-atelier-maitres-verriers-chartres-v-1215.jpg",
+        "code": "07 · Coupe au fer",
+        "fileName": "S59-07-atelier-maitres-verriers-chartres-v-1215.jpg",
         "labelFr": "Atelier des maîtres verriers de Chartres (v. 1215) : coupe au fer chaud et sertissage au plomb du vitrail bleu de cobalt",
         "labelEn": "Atelier des maîtres verriers de Chartres (v. 1215) : coupe au fer chaud et sertissage au plomb du vitrail bleu de cobalt"
       },
       {
-        "driveId": "media/sujets/S-59/S59-07-foret-charpente-dessus-voutes-charpentie.jpg",
-        "r2Url": "media/sujets/S-59/S59-07-foret-charpente-dessus-voutes-charpentie.jpg",
-        "code": "07 · Charpentiers assemb.",
-        "fileName": "S59-07-foret-charpente-dessus-voutes-charpentie.jpg",
+        "driveId": "media/sujets/S-59/S59-08-foret-charpente-dessus-voutes-charpentie.jpg",
+        "r2Url": "media/sujets/S-59/S59-08-foret-charpente-dessus-voutes-charpentie.jpg",
+        "code": "08 · Charpentiers assemb.",
+        "fileName": "S59-08-foret-charpente-dessus-voutes-charpentie.jpg",
         "labelFr": "La Forêt de charpente au-dessus des voûtes : charpentiers assemblant à chevilles de bois les fermes en chêne vert",
         "labelEn": "La Forêt de charpente au-dessus des voûtes : charpentiers assemblant à chevilles de bois les fermes en chêne vert"
       },
       {
-        "driveId": "media/sujets/S-59/S59-08-repas-compagnons-parvis-chartres-pain-bi.jpg",
-        "r2Url": "media/sujets/S-59/S59-08-repas-compagnons-parvis-chartres-pain-bi.jpg",
-        "code": "08 · Pain bis",
-        "fileName": "S59-08-repas-compagnons-parvis-chartres-pain-bi.jpg",
+        "driveId": "media/sujets/S-59/S59-09-repas-compagnons-parvis-chartres-pain-bi.jpg",
+        "r2Url": "media/sujets/S-59/S59-09-repas-compagnons-parvis-chartres-pain-bi.jpg",
+        "code": "09 · Pain bis",
+        "fileName": "S59-09-repas-compagnons-parvis-chartres-pain-bi.jpg",
         "labelFr": "Repas des compagnons sur le parvis de Chartres : pain bis de seigle et froment, potage de fèves et pois au lard, fromage et cidre",
         "labelEn": "Repas des compagnons sur le parvis de Chartres : pain bis de seigle et froment, potage de fèves et pois au lard, fromage et cidre"
       },
       {
-        "driveId": "media/sujets/S-59/S59-09-financement-metiers-chartres-maitres-bou.jpg",
-        "r2Url": "media/sujets/S-59/S59-09-financement-metiers-chartres-maitres-bou.jpg",
-        "code": "09 · Maîtres boulangers",
-        "fileName": "S59-09-financement-metiers-chartres-maitres-bou.jpg",
+        "driveId": "media/sujets/S-59/S59-10-financement-metiers-chartres-maitres-bou.jpg",
+        "r2Url": "media/sujets/S-59/S59-10-financement-metiers-chartres-maitres-bou.jpg",
+        "code": "10 · Maîtres boulangers",
+        "fileName": "S59-10-financement-metiers-chartres-maitres-bou.jpg",
         "labelFr": "Financement par les métiers à Chartres : maîtres boulangers et drapiers présentant aux chanoines le carton de leur vitrail corporatif",
         "labelEn": "Financement par les métiers à Chartres : maîtres boulangers et drapiers présentant aux chanoines le carton de leur vitrail corporatif"
-      },
-      {
-        "driveId": "media/sujets/S-59/S59-10-grande-nef-chartres-baignee-lumiere-bleu.jpg",
-        "r2Url": "media/sujets/S-59/S59-10-grande-nef-chartres-baignee-lumiere-bleu.jpg",
-        "code": "10 · Familles et pèlerins",
-        "fileName": "S59-10-grande-nef-chartres-baignee-lumiere-bleu.jpg",
-        "labelFr": "Dans la grande nef de Chartres baignée de lumière bleue et rubis : familles et pèlerins autour du grand labyrinthe dallé (v. 1225)",
-        "labelEn": "Dans la grande nef de Chartres baignée de lumière bleue et rubis : familles et pèlerins autour du grand labyrinthe dallé (v. 1225)"
       }
     ],
     "code": "S-59",
@@ -1777,44 +1777,44 @@ const BANQUE_SUJETS = [
         "labelEn": "Batterie étagée de quatre moulins de drainage en chaume (molengang) relevant par paliers l'eau d'un lac hollandais (v. 1635)"
       },
       {
-        "driveId": "media/sujets/S-62/S62-02-plancher-moulin-polder-v-1640-grande.jpg",
-        "r2Url": "media/sujets/S-62/S62-02-plancher-moulin-polder-v-1640-grande.jpg",
-        "code": "02 · La grande vis",
-        "fileName": "S62-02-plancher-moulin-polder-v-1640-grande.jpg",
+        "driveId": "media/sujets/S-62/S62-02-perspective-paysage-invente-beemster-xvi.jpg",
+        "r2Url": "media/sujets/S-62/S62-02-perspective-paysage-invente-beemster-xvi.jpg",
+        "code": "02 · Allées rectilignes.",
+        "fileName": "S62-02-perspective-paysage-invente-beemster-xvi.jpg",
+        "labelFr": "Perspective du paysage inventé du Beemster au XVIIe siècle : allées rectilignes d'ormes, fossés drainants, vaches pie-noir et moulins",
+        "labelEn": "Perspective du paysage inventé du Beemster au XVIIe siècle : allées rectilignes d'ormes, fossés drainants, vaches pie-noir et moulins"
+      },
+      {
+        "driveId": "media/sujets/S-62/S62-03-plancher-moulin-polder-v-1640-grande.jpg",
+        "r2Url": "media/sujets/S-62/S62-03-plancher-moulin-polder-v-1640-grande.jpg",
+        "code": "03 · La grande vis",
+        "fileName": "S62-03-plancher-moulin-polder-v-1640-grande.jpg",
         "labelFr": "Sous le plancher d'un moulin de polder (v. 1640) : la grande vis d'Archimède en chêne (vijzel) remontant des torrents d'eau",
         "labelEn": "Sous le plancher d'un moulin de polder (v. 1640) : la grande vis d'Archimède en chêne (vijzel) remontant des torrents d'eau"
       },
       {
-        "driveId": "media/sujets/S-62/S62-03-meunier-hollandais-tournant-treuil-queue.jpg",
-        "r2Url": "media/sujets/S-62/S62-03-meunier-hollandais-tournant-treuil-queue.jpg",
-        "code": "03 · Meunier hollandais.",
-        "fileName": "S62-03-meunier-hollandais-tournant-treuil-queue.jpg",
+        "driveId": "media/sujets/S-62/S62-04-meunier-hollandais-tournant-treuil-queue.jpg",
+        "r2Url": "media/sujets/S-62/S62-04-meunier-hollandais-tournant-treuil-queue.jpg",
+        "code": "04 · Meunier hollandais.",
+        "fileName": "S62-04-meunier-hollandais-tournant-treuil-queue.jpg",
         "labelFr": "Meunier hollandais tournant le treuil à queue extérieur (kruiwiel) pour orienter la calotte du moulin face au vent tournant",
         "labelEn": "Meunier hollandais tournant le treuil à queue extérieur (kruiwiel) pour orienter la calotte du moulin face au vent tournant"
       },
       {
-        "driveId": "media/sujets/S-62/S62-04-navigation-canal-annulaire-sureleve-ring.jpg",
-        "r2Url": "media/sujets/S-62/S62-04-navigation-canal-annulaire-sureleve-ring.jpg",
-        "code": "04 · Barques plates char.",
-        "fileName": "S62-04-navigation-canal-annulaire-sureleve-ring.jpg",
+        "driveId": "media/sujets/S-62/S62-05-navigation-canal-annulaire-sureleve-ring.jpg",
+        "r2Url": "media/sujets/S-62/S62-05-navigation-canal-annulaire-sureleve-ring.jpg",
+        "code": "05 · Barques plates char.",
+        "fileName": "S62-05-navigation-canal-annulaire-sureleve-ring.jpg",
         "labelFr": "Navigation sur le canal annulaire surélevé (ringvaart) : barques plates chargées de meules de fromage dominant les prés en contrebas",
         "labelEn": "Navigation sur le canal annulaire surélevé (ringvaart) : barques plates chargées de meules de fromage dominant les prés en contrebas"
       },
       {
-        "driveId": "media/sujets/S-62/S62-05-code-visuel-moulins-waterschap-reglage-t.jpg",
-        "r2Url": "media/sujets/S-62/S62-05-code-visuel-moulins-waterschap-reglage-t.jpg",
-        "code": "05 · Réglage des toiles",
-        "fileName": "S62-05-code-visuel-moulins-waterschap-reglage-t.jpg",
+        "driveId": "media/sujets/S-62/S62-06-code-visuel-moulins-waterschap-reglage-t.jpg",
+        "r2Url": "media/sujets/S-62/S62-06-code-visuel-moulins-waterschap-reglage-t.jpg",
+        "code": "06 · Réglage des toiles",
+        "fileName": "S62-06-code-visuel-moulins-waterschap-reglage-t.jpg",
         "labelFr": "Code visuel des moulins du Waterschap : réglage des toiles de lin sur les ailes en bois pour signaler le pompage à toute la lignée",
         "labelEn": "Code visuel des moulins du Waterschap : réglage des toiles de lin sur les ailes en bois pour signaler le pompage à toute la lignée"
-      },
-      {
-        "driveId": "media/sujets/S-62/S62-06-perspective-paysage-invente-beemster-xvi.jpg",
-        "r2Url": "media/sujets/S-62/S62-06-perspective-paysage-invente-beemster-xvi.jpg",
-        "code": "06 · Allées rectilignes.",
-        "fileName": "S62-06-perspective-paysage-invente-beemster-xvi.jpg",
-        "labelFr": "Perspective du paysage inventé du Beemster au XVIIe siècle : allées rectilignes d'ormes, fossés drainants, vaches pie-noir et moulins",
-        "labelEn": "Perspective du paysage inventé du Beemster au XVIIe siècle : allées rectilignes d'ormes, fossés drainants, vaches pie-noir et moulins"
       },
       {
         "driveId": "media/sujets/S-62/S62-07-terrassiers-hollandais-dijkwerkers-renfo.jpg",
@@ -1869,60 +1869,60 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-56/S56-01-port-royal-crue-pied-gizeh-v.jpg",
-        "r2Url": "media/sujets/S-56/S56-01-port-royal-crue-pied-gizeh-v.jpg",
-        "code": "01 · L'inspecteur Merer.",
-        "fileName": "S56-01-port-royal-crue-pied-gizeh-v.jpg",
-        "labelFr": "Le port royal en crue au pied de Gizeh (v. 2560 av. J.-C.) : l'inspecteur Merer notant sur papyrus le déchargement du calcaire blanc de Tourah",
-        "labelEn": "Le port royal en crue au pied de Gizeh (v. 2560 av. J.-C.) : l'inspecteur Merer notant sur papyrus le déchargement du calcaire blanc de Tourah"
-      },
-      {
-        "driveId": "media/sujets/S-56/S56-02-ajustement-dixieme-millimetre-pierres-pa.jpg",
-        "r2Url": "media/sujets/S-56/S56-02-ajustement-dixieme-millimetre-pierres-pa.jpg",
-        "code": "02 · Ciseaux en cuivre",
-        "fileName": "S56-02-ajustement-dixieme-millimetre-pierres-pa.jpg",
-        "labelFr": "Ajustement au dixième de millimètre des pierres de parement : ciseaux en cuivre arsenical, percuteurs de dolérite et niveau en A",
-        "labelEn": "Ajustement au dixième de millimètre des pierres de parement : ciseaux en cuivre arsenical, percuteurs de dolérite et niveau en A"
-      },
-      {
-        "driveId": "media/sujets/S-56/S56-03-assouan-carriers-degageant-boules-doleri.jpg",
-        "r2Url": "media/sujets/S-56/S56-03-assouan-carriers-degageant-boules-doleri.jpg",
-        "code": "03 · À Assouan",
-        "fileName": "S56-03-assouan-carriers-degageant-boules-doleri.jpg",
-        "labelFr": "À Assouan : carriers dégageant aux boules de dolérite les poutres monolithiques de granit rose de 50 tonnes pour la Chambre du Roi",
-        "labelEn": "À Assouan : carriers dégageant aux boules de dolérite les poutres monolithiques de granit rose de 50 tonnes pour la Chambre du Roi"
-      },
-      {
-        "driveId": "media/sujets/S-56/S56-04-precision-astronomique-geometrique-nivel.jpg",
-        "r2Url": "media/sujets/S-56/S56-04-precision-astronomique-geometrique-nivel.jpg",
-        "code": "04 · Nivellement du plat.",
-        "fileName": "S56-04-precision-astronomique-geometrique-nivel.jpg",
-        "labelFr": "Précision astronomique et géométrique : nivellement du plateau rocheux par rigoles d'eau et visée nocturne du Nord vrai",
-        "labelEn": "Précision astronomique et géométrique : nivellement du plateau rocheux par rigoles d'eau et visée nocturne du Nord vrai"
-      },
-      {
-        "driveId": "media/sujets/S-56/S56-05-grande-pyramide-achevee-2550-av-j.jpg",
-        "r2Url": "media/sujets/S-56/S56-05-grande-pyramide-achevee-2550-av-j.jpg",
-        "code": "05 · Ses quatre faces",
-        "fileName": "S56-05-grande-pyramide-achevee-2550-av-j.jpg",
+        "driveId": "media/sujets/S-56/S56-01-grande-pyramide-achevee-2550-av-j.jpg",
+        "r2Url": "media/sujets/S-56/S56-01-grande-pyramide-achevee-2550-av-j.jpg",
+        "code": "01 · Ses quatre faces",
+        "fileName": "S56-01-grande-pyramide-achevee-2550-av-j.jpg",
         "labelFr": "La Grande Pyramide achevée vers 2550 av. J.-C. : ses quatre faces lisses en calcaire blanc de Tourah poli brillant au soleil d'Égypte",
         "labelEn": "La Grande Pyramide achevée vers 2550 av. J.-C. : ses quatre faces lisses en calcaire blanc de Tourah poli brillant au soleil d'Égypte"
       },
       {
-        "driveId": "media/sujets/S-56/S56-06-halage-bloc-2-5-tonnes-rampe.jpg",
-        "r2Url": "media/sujets/S-56/S56-06-halage-bloc-2-5-tonnes-rampe.jpg",
-        "code": "06 · Versement d'eau dev.",
-        "fileName": "S56-06-halage-bloc-2-5-tonnes-rampe.jpg",
-        "labelFr": "Halage d'un bloc de 2,5 tonnes sur la rampe de Gizeh : versement d'eau devant les patins du traîneau de bois pour diviser la friction par deux",
-        "labelEn": "Halage d'un bloc de 2,5 tonnes sur la rampe de Gizeh : versement d'eau devant les patins du traîneau de bois pour diviser la friction par deux"
-      },
-      {
-        "driveId": "media/sujets/S-56/S56-07-cite-batisseurs-heit-el-ghurab-gizeh.jpg",
-        "r2Url": "media/sujets/S-56/S56-07-cite-batisseurs-heit-el-ghurab-gizeh.jpg",
-        "code": "07 · Cuisson des lourds",
-        "fileName": "S56-07-cite-batisseurs-heit-el-ghurab-gizeh.jpg",
+        "driveId": "media/sujets/S-56/S56-02-cite-batisseurs-heit-el-ghurab-gizeh.jpg",
+        "r2Url": "media/sujets/S-56/S56-02-cite-batisseurs-heit-el-ghurab-gizeh.jpg",
+        "code": "02 · Cuisson des lourds",
+        "fileName": "S56-02-cite-batisseurs-heit-el-ghurab-gizeh.jpg",
         "labelFr": "Dans la cité des bâtisseurs (Heit el-Ghurab) à Gizeh : cuisson des lourds pains coniques en moules d'argile bedja, poisson, bœuf et bière",
         "labelEn": "Dans la cité des bâtisseurs (Heit el-Ghurab) à Gizeh : cuisson des lourds pains coniques en moules d'argile bedja, poisson, bœuf et bière"
+      },
+      {
+        "driveId": "media/sujets/S-56/S56-03-port-royal-crue-pied-gizeh-v.jpg",
+        "r2Url": "media/sujets/S-56/S56-03-port-royal-crue-pied-gizeh-v.jpg",
+        "code": "03 · L'inspecteur Merer.",
+        "fileName": "S56-03-port-royal-crue-pied-gizeh-v.jpg",
+        "labelFr": "Le port royal en crue au pied de Gizeh (v. 2560 av. J.-C.) : l'inspecteur Merer notant sur papyrus le déchargement du calcaire blanc de Tourah",
+        "labelEn": "Le port royal en crue au pied de Gizeh (v. 2560 av. J.-C.) : l'inspecteur Merer notant sur papyrus le déchargement du calcaire blanc de Tourah"
+      },
+      {
+        "driveId": "media/sujets/S-56/S56-04-ajustement-dixieme-millimetre-pierres-pa.jpg",
+        "r2Url": "media/sujets/S-56/S56-04-ajustement-dixieme-millimetre-pierres-pa.jpg",
+        "code": "04 · Ciseaux en cuivre",
+        "fileName": "S56-04-ajustement-dixieme-millimetre-pierres-pa.jpg",
+        "labelFr": "Ajustement au dixième de millimètre des pierres de parement : ciseaux en cuivre arsenical, percuteurs de dolérite et niveau en A",
+        "labelEn": "Ajustement au dixième de millimètre des pierres de parement : ciseaux en cuivre arsenical, percuteurs de dolérite et niveau en A"
+      },
+      {
+        "driveId": "media/sujets/S-56/S56-05-assouan-carriers-degageant-boules-doleri.jpg",
+        "r2Url": "media/sujets/S-56/S56-05-assouan-carriers-degageant-boules-doleri.jpg",
+        "code": "05 · À Assouan",
+        "fileName": "S56-05-assouan-carriers-degageant-boules-doleri.jpg",
+        "labelFr": "À Assouan : carriers dégageant aux boules de dolérite les poutres monolithiques de granit rose de 50 tonnes pour la Chambre du Roi",
+        "labelEn": "À Assouan : carriers dégageant aux boules de dolérite les poutres monolithiques de granit rose de 50 tonnes pour la Chambre du Roi"
+      },
+      {
+        "driveId": "media/sujets/S-56/S56-06-precision-astronomique-geometrique-nivel.jpg",
+        "r2Url": "media/sujets/S-56/S56-06-precision-astronomique-geometrique-nivel.jpg",
+        "code": "06 · Nivellement du plat.",
+        "fileName": "S56-06-precision-astronomique-geometrique-nivel.jpg",
+        "labelFr": "Précision astronomique et géométrique : nivellement du plateau rocheux par rigoles d'eau et visée nocturne du Nord vrai",
+        "labelEn": "Précision astronomique et géométrique : nivellement du plateau rocheux par rigoles d'eau et visée nocturne du Nord vrai"
+      },
+      {
+        "driveId": "media/sujets/S-56/S56-07-halage-bloc-2-5-tonnes-rampe.jpg",
+        "r2Url": "media/sujets/S-56/S56-07-halage-bloc-2-5-tonnes-rampe.jpg",
+        "code": "07 · Versement d'eau dev.",
+        "fileName": "S56-07-halage-bloc-2-5-tonnes-rampe.jpg",
+        "labelFr": "Halage d'un bloc de 2,5 tonnes sur la rampe de Gizeh : versement d'eau devant les patins du traîneau de bois pour diviser la friction par deux",
+        "labelEn": "Halage d'un bloc de 2,5 tonnes sur la rampe de Gizeh : versement d'eau devant les patins du traîneau de bois pour diviser la friction par deux"
       },
       {
         "driveId": "media/sujets/S-56/S56-08-direction-chantier-royal-vizir-maitre-tr.jpg",
@@ -2169,76 +2169,76 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-60/S60-01-moai-qui-marche-neke-neke-trois.jpg",
-        "r2Url": "media/sujets/S-60/S60-01-moai-qui-marche-neke-neke-trois.jpg",
-        "code": "01 · Moai qui marche",
-        "fileName": "S60-01-moai-qui-marche-neke-neke-trois.jpg",
+        "driveId": "media/sujets/S-60/S60-01-rassemblement-clanique-devant-quinze-moa.jpg",
+        "r2Url": "media/sujets/S-60/S60-01-rassemblement-clanique-devant-quinze-moa.jpg",
+        "code": "01 · L'Ariki Mau,",
+        "fileName": "S60-01-rassemblement-clanique-devant-quinze-moa.jpg",
+        "labelFr": "Rassemblement clanique devant les quinze moai dressés d'Ahu Tongariki : l'Ariki Mau, les maîtres sculpteurs et le peuple",
+        "labelEn": "Rassemblement clanique devant les quinze moai dressés d'Ahu Tongariki : l'Ariki Mau, les maîtres sculpteurs et le peuple"
+      },
+      {
+        "driveId": "media/sujets/S-60/S60-02-moai-qui-marche-neke-neke-trois.jpg",
+        "r2Url": "media/sujets/S-60/S60-02-moai-qui-marche-neke-neke-trois.jpg",
+        "code": "02 · Moai qui marche",
+        "fileName": "S60-02-moai-qui-marche-neke-neke-trois.jpg",
         "labelFr": "Le moai qui marche (neke-neke) : trois équipes de cordes en fibre d'hibiscus balançant la statue debout sur sa base arrondie",
         "labelEn": "Le moai qui marche (neke-neke) : trois équipes de cordes en fibre d'hibiscus balançant la statue debout sur sa base arrondie"
       },
       {
-        "driveId": "media/sujets/S-60/S60-02-ingenierie-agricole-face-vent-marin-jard.jpg",
-        "r2Url": "media/sujets/S-60/S60-02-ingenierie-agricole-face-vent-marin-jard.jpg",
-        "code": "02 · Jardins entourés",
-        "fileName": "S60-02-ingenierie-agricole-face-vent-marin-jard.jpg",
+        "driveId": "media/sujets/S-60/S60-03-ingenierie-agricole-face-vent-marin-jard.jpg",
+        "r2Url": "media/sujets/S-60/S60-03-ingenierie-agricole-face-vent-marin-jard.jpg",
+        "code": "03 · Jardins entourés",
+        "fileName": "S60-03-ingenierie-agricole-face-vent-marin-jard.jpg",
         "labelFr": "Ingénierie agricole face au vent marin : jardins entourés de murets circulaires (manavai) et paillage de pierres volcaniques",
         "labelEn": "Ingénierie agricole face au vent marin : jardins entourés de murets circulaires (manavai) et paillage de pierres volcaniques"
       },
       {
-        "driveId": "media/sujets/S-60/S60-03-devant-maison-bateau-chaume-hare-paenga.jpg",
-        "r2Url": "media/sujets/S-60/S60-03-devant-maison-bateau-chaume-hare-paenga.jpg",
-        "code": "03 · Aîné racontant",
-        "fileName": "S60-03-devant-maison-bateau-chaume-hare-paenga.jpg",
+        "driveId": "media/sujets/S-60/S60-04-devant-maison-bateau-chaume-hare-paenga.jpg",
+        "r2Url": "media/sujets/S-60/S60-04-devant-maison-bateau-chaume-hare-paenga.jpg",
+        "code": "04 · Aîné racontant",
+        "fileName": "S60-04-devant-maison-bateau-chaume-hare-paenga.jpg",
         "labelFr": "Devant une maison-bateau en chaume (hare paenga) : aîné racontant avec une figure de ficelle kai-kai, mère, bébé et enfants",
         "labelEn": "Devant une maison-bateau en chaume (hare paenga) : aîné racontant avec une figure de ficelle kai-kai, mère, bébé et enfants"
       },
       {
-        "driveId": "media/sujets/S-60/S60-04-depuis-petit-volcan-puna-pau-freinage.jpg",
-        "r2Url": "media/sujets/S-60/S60-04-depuis-petit-volcan-puna-pau-freinage.jpg",
-        "code": "04 · Freinage et roulage",
-        "fileName": "S60-04-depuis-petit-volcan-puna-pau-freinage.jpg",
+        "driveId": "media/sujets/S-60/S60-05-depuis-petit-volcan-puna-pau-freinage.jpg",
+        "r2Url": "media/sujets/S-60/S60-05-depuis-petit-volcan-puna-pau-freinage.jpg",
+        "code": "05 · Freinage et roulage",
+        "fileName": "S60-05-depuis-petit-volcan-puna-pau-freinage.jpg",
         "labelFr": "Depuis le petit volcan Puna Pau : freinage et roulage contrôlé d'un cylindre de scorie rouge (pukao) par encolure de cordes",
         "labelEn": "Depuis le petit volcan Puna Pau : freinage et roulage contrôlé d'un cylindre de scorie rouge (pukao) par encolure de cordes"
       },
       {
-        "driveId": "media/sujets/S-60/S60-05-pecheurs-rapa-nui-revenant-pirogue-balan.jpg",
-        "r2Url": "media/sujets/S-60/S60-05-pecheurs-rapa-nui-revenant-pirogue-balan.jpg",
-        "code": "05 · Pêcheurs de Rapa",
-        "fileName": "S60-05-pecheurs-rapa-nui-revenant-pirogue-balan.jpg",
+        "driveId": "media/sujets/S-60/S60-06-pecheurs-rapa-nui-revenant-pirogue-balan.jpg",
+        "r2Url": "media/sujets/S-60/S60-06-pecheurs-rapa-nui-revenant-pirogue-balan.jpg",
+        "code": "06 · Pêcheurs de Rapa",
+        "fileName": "S60-06-pecheurs-rapa-nui-revenant-pirogue-balan.jpg",
         "labelFr": "Pêcheurs de Rapa Nui revenant en pirogue à balancier cousue de cordes végétales avec des thons et hameçons en pierre et os",
         "labelEn": "Pêcheurs de Rapa Nui revenant en pirogue à balancier cousue de cordes végétales avec des thons et hameçons en pierre et os"
       },
       {
-        "driveId": "media/sujets/S-60/S60-06-cratere-rano-raraku-v-1400-sculpteurs.jpg",
-        "r2Url": "media/sujets/S-60/S60-06-cratere-rano-raraku-v-1400-sculpteurs.jpg",
-        "code": "06 · Sculpteurs polynési.",
-        "fileName": "S60-06-cratere-rano-raraku-v-1400-sculpteurs.jpg",
+        "driveId": "media/sujets/S-60/S60-07-cratere-rano-raraku-v-1400-sculpteurs.jpg",
+        "r2Url": "media/sujets/S-60/S60-07-cratere-rano-raraku-v-1400-sculpteurs.jpg",
+        "code": "07 · Sculpteurs polynési.",
+        "fileName": "S60-07-cratere-rano-raraku-v-1400-sculpteurs.jpg",
         "labelFr": "Dans le cratère de Rano Raraku (v. 1400) : sculpteurs polynésiens dégageant un moai couché dans le tuf avec des pics en basalte toki",
         "labelEn": "Dans le cratère de Rano Raraku (v. 1400) : sculpteurs polynésiens dégageant un moai couché dans le tuf avec des pics en basalte toki"
       },
       {
-        "driveId": "media/sujets/S-60/S60-07-savoir-faire-lithique-rapa-nui-affutage.jpg",
-        "r2Url": "media/sujets/S-60/S60-07-savoir-faire-lithique-rapa-nui-affutage.jpg",
-        "code": "07 · Affûtage des hermin.",
-        "fileName": "S60-07-savoir-faire-lithique-rapa-nui-affutage.jpg",
+        "driveId": "media/sujets/S-60/S60-08-savoir-faire-lithique-rapa-nui-affutage.jpg",
+        "r2Url": "media/sujets/S-60/S60-08-savoir-faire-lithique-rapa-nui-affutage.jpg",
+        "code": "08 · Affûtage des hermin.",
+        "fileName": "S60-08-savoir-faire-lithique-rapa-nui-affutage.jpg",
         "labelFr": "Savoir-faire lithique de Rapa Nui : affûtage des herminettes et pics en basalte toki, éclats d'obsidienne et tressage d'écorce hau",
         "labelEn": "Savoir-faire lithique de Rapa Nui : affûtage des herminettes et pics en basalte toki, éclats d'obsidienne et tressage d'écorce hau"
       },
       {
-        "driveId": "media/sujets/S-60/S60-08-erection-finale-plateforme-ahu-rampe-pie.jpg",
-        "r2Url": "media/sujets/S-60/S60-08-erection-finale-plateforme-ahu-rampe-pie.jpg",
-        "code": "08 · Rampe de pierres,",
-        "fileName": "S60-08-erection-finale-plateforme-ahu-rampe-pie.jpg",
+        "driveId": "media/sujets/S-60/S60-09-erection-finale-plateforme-ahu-rampe-pie.jpg",
+        "r2Url": "media/sujets/S-60/S60-09-erection-finale-plateforme-ahu-rampe-pie.jpg",
+        "code": "09 · Rampe de pierres,",
+        "fileName": "S60-09-erection-finale-plateforme-ahu-rampe-pie.jpg",
         "labelFr": "Érection finale sur la plateforme Ahu : rampe de pierres, chapeau de scorie rouge (pukao) et pose des yeux de corail blanc",
         "labelEn": "Érection finale sur la plateforme Ahu : rampe de pierres, chapeau de scorie rouge (pukao) et pose des yeux de corail blanc"
-      },
-      {
-        "driveId": "media/sujets/S-60/S60-09-rassemblement-clanique-devant-quinze-moa.jpg",
-        "r2Url": "media/sujets/S-60/S60-09-rassemblement-clanique-devant-quinze-moa.jpg",
-        "code": "09 · L'Ariki Mau,",
-        "fileName": "S60-09-rassemblement-clanique-devant-quinze-moa.jpg",
-        "labelFr": "Rassemblement clanique devant les quinze moai dressés d'Ahu Tongariki : l'Ariki Mau, les maîtres sculpteurs et le peuple",
-        "labelEn": "Rassemblement clanique devant les quinze moai dressés d'Ahu Tongariki : l'Ariki Mau, les maîtres sculpteurs et le peuple"
       },
       {
         "driveId": "media/sujets/S-60/S60-10-ouverture-four-polynesien-pierres-chaude.jpg",
