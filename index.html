@@ -25,6 +25,7 @@
 
   <!-- Feuille de style séparée -->
   <link rel="stylesheet" href="css/styles.css?v=10" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=13" /><!--PE_CSS_END-->
 </head>
 <body class="antialiased selection:bg-[#8b261d] selection:text-[#f7efe0]">
 
@@ -46,7 +47,9 @@
       <div class="flex items-center gap-5 sm:gap-7">
         <a href="#globeSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavGlobeText">Le Globe</span></a>
         <a href="#erasSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavErasText">Époques & Collections</span></a>
-        <a href="#gazetteSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavGazetteText">La Gazette</span></a>
+        <!--PE_NAV_START--><a href="#interactiveQuizSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#dfc17b] hover:text-[#fbf4e4] transition-colors"><span id="uiNavQuizText">Quiz</span></a>
+        <a href="#latestEpisodesSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavEpText">Épisodes</span></a>
+        <!--PE_NAV_END--><a href="#gazetteSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavGazetteText">La Gazette</span></a>
         <div class="inline-flex rounded bg-[#0c0806]/90 p-0.5 border border-[#dfc17b]/50 shadow-md" role="group">
           <button id="langBtnFr" onclick="setLanguage('fr')" class="px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold bg-[#dfc17b] text-[#140d08]">FR</button>
           <button id="langBtnEn" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold text-[#f5ecdc] hover:text-[#dfc17b]">EN</button>
@@ -603,6 +606,28 @@
         </div>
       </div>
     </section>
+    <!--PE_QUIZ_EP_START-->
+    <section id="interactiveQuizSection" class="pe-quiz-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
+      <div class="max-w-7xl mx-auto space-y-8">
+        <div class="max-w-3xl mx-auto text-center space-y-2.5">
+          <p id="uiQuizKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">Cartes d’Époque Interactives · École &amp; Homeschool</p>
+          <h2 id="uiQuizTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4]">Défiez Vos Repères Historiques</h2>
+          <p id="uiQuizDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">Choisissez un niveau, une région (Acadie, Premières Nations, Canada, Europe, Asie) ou une époque. Chaque carte possède son son, ses explications et son point exact sur le Globe 3D.</p>
+        </div>
+        <div id="peQuizAppMount"></div>
+      </div>
+    </section>
+    <section id="latestEpisodesSection" class="pe-episodes-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
+      <div class="max-w-7xl mx-auto space-y-8">
+        <div class="max-w-3xl mx-auto text-center space-y-2.5">
+          <p id="uiEpKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">Nouveautés Vidéo · Cinémathèque Verticale 9:16</p>
+          <h2 id="uiEpTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4]">Nos Derniers Épisodes</h2>
+          <p id="uiEpDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">Découvrez nos dernières capsules en format vertical 9:16 natif (plein écran sur mobile, galerie côte à côte sur ordinateur) et plongez directement à leur année sur le Globe.</p>
+        </div>
+        <div id="peEpisodesMount"></div>
+      </div>
+    </section>
+    <!--PE_QUIZ_EP_END-->
     <section id="gazetteSection" class="bg-[#120c08] border-t-2 border-[#a67c37]/60 py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
       <div class="max-w-7xl mx-auto space-y-16">
 
@@ -777,12 +802,18 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261211235402"></script>
-  <script src="js/app.js?v=20261211235402"></script>
-  <script src="js/banque-bridge.js?v=20261211235402"></script>
-  <script src="js/chrono-globe.js?v=20261211235402"></script>
-  <script src="js/book-strata.js?v=20261211235402"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261211235402"></script>
-<script src="js/pascaline-chrono.js?v=20261211235402"></script>
+  <script src="js/data.js?v=20261212132717"></script>
+  <script src="js/app.js?v=20261212132717"></script>
+  <script src="js/banque-bridge.js?v=20261212092717"></script>
+  <script src="js/chrono-globe.js?v=20261212132717"></script>
+  <script src="js/book-strata.js?v=20261212092717"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261212092717"></script>
+<script src="js/pascaline-chrono.js?v=20261212132717"></script>
+  <!--PE_JS_START-->
+  <script src="js/eras-ambiance.js?v=14"></script>
+  <script src="js/quiz-bank.js?v=13"></script>
+  <script src="js/quiz-engine.js?v=13"></script>
+  <script src="js/latest-episodes.js?v=13"></script>
+  <!--PE_JS_END-->
 </body>
 </html>

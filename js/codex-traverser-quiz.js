@@ -4381,7 +4381,7 @@ window.PLACE_ERA_TRAVERSER_DATA = {
     `;
   }
 
-  function renderTraverserCodexSection() {
+  function renderTraverserCodexSection() { if (window.PE_CUSTOM_ERAS_AMBIANCE) return;
     const bar = document.getElementById('eraPillsBar');
     if (!bar) return;
     bar.className = 'space-y-4';
