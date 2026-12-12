@@ -1266,6 +1266,33 @@ window.PLACE_ERA_BANK_CODEX = {
     updateBookNavRibbon();
   };
 
+  window.openStrataEraImage = function (imgUrl, capTxt) {
+    if (typeof openLightboxWithUrl === 'function') {
+      openLightboxWithUrl(imgUrl, capTxt || '');
+      return;
+    }
+    window.open(imgUrl, '_blank', 'noopener');
+  };
+
+  function syncStoryEraMedallion(place, prof) {
+    const badgeEl = document.getElementById('storyEraCodexBadge');
+    const subEl = document.getElementById('storyEraCodexSub');
+    if (!place) return;
+    const pData = place[lang] || place.fr || {};
+    const isEn = (typeof lang !== 'undefined' && lang === 'en');
+    const eraTxt = (prof ? (isEn ? prof.eraBadgeEn : prof.eraBadgeFr) : '') || pData.era || pData.eraBadge || '';
+    if (badgeEl) {
+      badgeEl.textContent = isEn
+        ? `${eraTxt} \u00b7 Explore Daily Life & Era \u203a`
+        : `${eraTxt} \u00b7 Explorer l'\u00c9poque & le Mode de Vie \u203a`;
+    }
+    if (subEl) {
+      subEl.textContent = isEn
+        ? 'Food, hearth & heating, hunting, tools, social strata & verified details'
+        : 'Table & alimentation, foyer & chauffage, chasse, outils & vie quotidienne';
+    }
+  }
+
   function renderStrataSpread() {
     const left = document.getElementById('strataLeftPage');
     const right = document.getElementById('strataRightPage');
@@ -1275,66 +1302,108 @@ window.PLACE_ERA_BANK_CODEX = {
     if (!place) return;
     const pData = place[lang] || place.fr;
     const prof = (window.PLACE_ERA_VERIFIED_CODEX || {})[place.id];
+    syncStoryEraMedallion(place, prof);
     if (!prof) return;
 
-    const eraSubTitle = (lang === 'en' && prof.eraTitleEn) ? prof.eraTitleEn : prof.eraTitleFr;
+    const isEn = (typeof lang !== 'undefined' && lang === 'en');
+    const eraSubTitle = (isEn && prof.eraTitleEn) ? prof.eraTitleEn : prof.eraTitleFr;
+
+    // Selection d'une planche visuelle dediee a la vie quotidienne / epoque
+    const shots = place.shots || [];
+    let eraShot = shots.length > 1 ? shots[Math.min(2, shots.length - 1)] : (shots[0] || null);
+    for (const sh of shots) {
+      const lbl = `${sh.labelFr || ''} ${sh.code || ''}`.toLowerCase();
+      if (/quotidien|foyer|famille|interieur|int\u00e9rieur|atelier|cuisine|repas|vie|village|artisan/.test(lbl)) {
+        eraShot = sh;
+        break;
+      }
+    }
+    let eraImgUrl = '';
+    let eraImgCap = '';
+    if (eraShot && eraShot.driveId && typeof getDriveDirectUrl === 'function') {
+      eraImgUrl = getDriveDirectUrl(eraShot.driveId, 1000);
+      eraImgCap = (isEn && eraShot.labelEn) ? eraShot.labelEn : (eraShot.labelFr || pData.title);
+    } else if (typeof getArtisticSceneDataUrl === 'function') {
+      eraImgUrl = getArtisticSceneDataUrl(place.id);
+      eraImgCap = pData.title;
+    }
+
+    const plateHtml = eraImgUrl ? `
+      <figure class="space-y-1.5">
+        <div class="mounted-archival-plate">
+          <div onclick="window.scrollTo({top: document.getElementById('manuscriptSection').offsetTop, behavior:'smooth'}); openStrataEraImage('${eraImgUrl.replace(/'/g, "\\'")}', '${String(eraImgCap || '').replace(/'/g, "\\'")}')"
+               class="relative aspect-[16/9] w-full overflow-hidden bg-[#1a120b] cursor-pointer group">
+            <img src="${eraImgUrl}" alt="${pData.title}" class="w-full h-full object-cover block group-hover:scale-[1.02] transition-transform duration-300" />
+            <span class="absolute bottom-2 right-2 px-2 py-0.5 bg-[#140d08]/85 text-[#dfc17b] border border-[#dfc17b]/50 text-[9px] font-engraved uppercase tracking-wider">
+              ${isEn ? 'Verified Era Scene \u2922' : 'Sc\u00e8ne d\u2019\u00c9poque V\u00e9rifi\u00e9e \u2922'}
+            </span>
+          </div>
+        </div>
+        <figcaption class="font-editorial italic text-xs text-[#4a3725]">${eraImgCap}</figcaption>
+      </figure>
+    ` : '';
 
     left.innerHTML = `
       <div class="border-b border-[#6e4e22]/35 pb-2">
         <div class="flex items-center justify-between gap-2 flex-wrap">
           <p class="text-[10px] uppercase tracking-[0.18em] text-[#8b261d] font-engraved font-bold">Codex Historique Certifi\u00e9 (${prof.code})</p>
-          <span class="px-2 py-0.5 rounded-xs bg-[#231912] text-[#dfc17b] font-engraved text-[9px] uppercase tracking-wider">Sheet V\u00e9rifi\u00e9 \u2713</span>
+          <span class="px-2 py-0.5 rounded-xs bg-[#231912] text-[#dfc17b] font-engraved text-[9px] uppercase tracking-wider">Archives V\u00e9rifi\u00e9es \u2713</span>
         </div>
         <h3 class="font-engraved text-xl sm:text-2xl font-bold text-[#1c1108] leading-tight mt-0.5">${pData.title} \u2014 ${pData.eraBadge}</h3>
         <p class="font-editorial italic text-sm text-[#4a3725] mt-0.5">${eraSubTitle}</p>
       </div>
-      <div class="space-y-2">
-        <p class="text-[10px] uppercase tracking-[0.16em] font-engraved font-bold text-[#523922]">Les 6 Strates Humaines R\u00e9elles sur ce Lieu :</p>
-        <div class="space-y-1.5">
+      ${plateHtml}
+      <div class="space-y-1.5">
+        <p class="text-[10px] uppercase tracking-[0.16em] font-engraved font-bold text-[#523922]">5. V\u00eatements, R\u00f4les &amp; 6 Strates Humaines sur ce Lieu :</p>
+        <div class="grid grid-cols-1 gap-1.5">
           ${prof.strata.map(s => `
             <div class="p-2 rounded-xs bg-[#efe1c2]/65 border border-[#8b6b3e]/30">
               <div class="font-engraved font-bold text-[10.5px] uppercase tracking-wider text-[#8b261d]">${s.role}</div>
-              <p class="font-editorial text-[13.5px] leading-snug text-[#1c1108] mt-0.5">${s.detail}</p>
+              <p class="font-editorial text-[13px] leading-snug text-[#1c1108] mt-0.5">${s.detail}</p>
             </div>
           `).join('')}
         </div>
       </div>
     `;
 
-    const rows = [
-      ['\ud83c\udfdb\ufe0f Architecture & Habitat', prof.daily.housing],
-      ['\ud83c\udf5e Alimentation r\u00e9elle', prof.daily.food],
-      ['\u2692\ufe0f Mat\u00e9riel & Outils attest\u00e9s', prof.daily.tools],
-      ['\u26f5 Moyens de transport', prof.daily.transport],
-      ['\u2699\ufe0f G\u00e9nie & Savoirs du lieu', prof.daily.discoveries],
-      ['\ud83d\udc64 Figures & T\u00e9moins', prof.daily.notables],
-      ['\u2696\ufe0f \u00c9conomie & \u00c9preuves', prof.daily.economy],
-      ['\ud83d\udde1\ufe0f Tensions & D\u00e9lits d\u2019\u00e9poque', prof.daily.crime],
-      ['\ud83c\udfb6 Vie sociale & Plaisirs', prof.daily.pleasures]
+    const pillars = [
+      ['1. Table & Alimentation r\u00e9elle', prof.daily.food],
+      ['2. Foyer, Chauffage, \u00c9clairage & Habitat', prof.daily.housing],
+      ['3. Chasse, P\u00eache, R\u00e9colte & Subsistance', `${prof.daily.economy || ''} ${prof.daily.pleasures ? '\u2014 ' + prof.daily.pleasures : ''}`],
+      ['4. Outils, Ing\u00e9nierie & Moyens de transport', `${prof.daily.tools || ''} \u00b7 Transport : ${prof.daily.transport || ''}`],
+      ['\u2726 Savoirs techniques & Figures attest\u00e9es', `${prof.daily.discoveries || ''} (${prof.daily.notables || ''})`]
     ];
 
     right.innerHTML = `
-      <div class="border-b border-[#6e4e22]/35 pb-2 flex items-center justify-between gap-2">
+      <div class="border-b border-[#6e4e22]/35 pb-2 flex items-center justify-between gap-2 flex-wrap">
         <div>
-          <p class="text-[10px] uppercase tracking-[0.2em] text-[#523922] font-engraved font-bold">Vie Mat\u00e9rielle & Rigueur Arch\u00e9ologique</p>
-          <h3 class="font-engraved text-lg sm:text-xl font-bold text-[#1c1108]">R\u00e9alit\u00e9s du Terrain (${pData.location})</h3>
+          <p class="text-[10px] uppercase tracking-[0.2em] text-[#523922] font-engraved font-bold">Codex de Vie Mat\u00e9rielle \u00b7 6 Piliers</p>
+          <h3 class="font-engraved text-lg sm:text-xl font-bold text-[#1c1108]">R\u00e9alit\u00e9s du Quotidien (${pData.location})</h3>
         </div>
-        <button type="button" onclick="switchDossierTab('story')" class="px-2.5 py-1 rounded-xs bg-[#231912] text-[#fbf4e4] font-engraved text-[9.5px] uppercase tracking-wider cursor-pointer shrink-0">\u2190 Retour au R\u00e9cit</button>
+        <div class="flex items-center gap-1.5">
+          <button type="button" onclick="switchDossierTab('quiz'); if(typeof setVisualFlashQuizMode==='function'){setVisualFlashQuizMode(true);}"
+            class="px-2.5 py-1 rounded-xs bg-[#8b261d] text-[#fbf4e4] border border-[#dfc17b]/60 font-engraved text-[9.5px] uppercase tracking-wider cursor-pointer hover:bg-[#6d1c15]">
+            &#128065; D\u00e9fi Coup d\u2019\u0152il (12 s) \u203a
+          </button>
+          <button type="button" onclick="switchDossierTab('story')" class="px-2.5 py-1 rounded-xs bg-[#231912] text-[#fbf4e4] font-engraved text-[9.5px] uppercase tracking-wider cursor-pointer">
+            \u2190 R\u00e9cit
+          </button>
+        </div>
       </div>
-      <div class="space-y-1.5">
-        ${rows.map(([k, v]) => `
-          <div class="border-b border-[#6e4e22]/20 pb-1">
-            <span class="font-engraved font-bold text-[10px] uppercase tracking-wider text-[#8b261d]">${k} :</span>
-            <span class="font-editorial text-[13.5px] leading-snug text-[#1c1108]"> ${v}</span>
+      <div class="space-y-2">
+        ${pillars.map(([k, v]) => `
+          <div class="p-2 rounded-xs bg-[#fbf7ef]/80 border border-[#6e4e22]/25">
+            <div class="font-engraved font-bold text-[10px] uppercase tracking-wider text-[#8b261d]">${k}</div>
+            <p class="font-editorial text-[13.5px] leading-snug text-[#1c1108] mt-0.5">${v}</p>
           </div>
         `).join('')}
       </div>
-      <div class="p-2 rounded-xs bg-[#231912]/90 text-[#f7efe0] border border-[#cfa458]/40 mt-1">
-        <div class="font-engraved font-bold text-[9.5px] uppercase tracking-wider text-[#dfc17b]">\ud83d\udee1\ufe0f Garde-fou anti-anachronismes (Studio & Visuels)</div>
+      <div class="p-2.5 rounded-xs bg-[#231912]/95 text-[#f7efe0] border border-[#cfa458]/50 mt-1">
+        <div class="font-engraved font-bold text-[9.5px] uppercase tracking-wider text-[#dfc17b]">6. Rep\u00e8res anti-anachronisme (Ce qui n\u2019existait pas encore)</div>
         <p class="font-editorial text-xs leading-snug text-[#efe3ce] mt-0.5">${formatCleanForbiddenForReader(prof.forbidden)}</p>
       </div>
       <div class="pt-0.5 text-[11px] font-editorial italic text-[#4a3725]">
-        <strong>Sources acad\u00e9miques v\u00e9rifi\u00e9es :</strong> ${prof.sources}
+        <strong>Sources historiques v\u00e9rifi\u00e9es :</strong> ${prof.sources}
       </div>
     `;
   }
@@ -1405,6 +1474,8 @@ window.PLACE_ERA_BANK_CODEX = {
   window.renderActivePlaceDossier = function () {
     if (_origRenderDossier) _origRenderDossier();
     updateBookNavRibbon();
+    const _cp = (typeof getCurrentPlace === 'function') ? getCurrentPlace() : null;
+    if (_cp) syncStoryEraMedallion(_cp, (window.PLACE_ERA_VERIFIED_CODEX || {})[_cp.id]);
     if (activeDossierTab === 'strata') renderStrataSpread();
     if (activeDossierTab === 'index') renderIndexSpread();
   };

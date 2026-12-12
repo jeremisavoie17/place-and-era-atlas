@@ -26,7 +26,7 @@ var EPS=[
     "id": "S-82",
     "slug": "grand-pre",
     "year": 1740,
-    "dur": "02:13",
+    "dur": "01:48",
     "hasEn": 0,
     "badgeFr": "Acadie · XVIIᵉ–XVIIIᵉ s.",
     "badgeEn": "Acadia · 17th–18th c.",
@@ -36,9 +36,9 @@ var EPS=[
     "titleEn": "Acadian Aboiteaux of Grand-Pré",
     "descFr": "Dans la baie de Fundy, les marées montent de plus de douze mètres deux fois par jour. Pour gagner des terres fertiles sur l'océan, les Acadiens dressent des digues d'argile percées d'un conduit en bois : l'aboi",
     "descEn": "In the Bay of Fundy, Acadian settlers engineered earthen dykes and wooden clapper valves that drained salt marshes at low tide while holding back giant ocean tides.",
-    "poster": "S-82/S82-07-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
+    "poster": "S-82/S82-05-acheminement-materiaux-moyens-transport.jpg",
     "slides": [
-      "S-82/S82-01-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+      "S-82/S82-02-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
       "S-82/S82-08-aboiteaux-acadiens-grand-pre-scene-histo.jpg"
     ]
   },
@@ -98,7 +98,7 @@ var EPS=[
     "descEn": "Facing Atlantic blizzards and sea ice, the fortified port of Louisbourg sustained garrison soldiers, shipwrights, and families behind monumental stone ramparts.",
     "poster": "S-86/S86-07-forteresse-louisbourg-hiver-vie-alimenta.jpg",
     "slides": [
-      "S-86/S86-01-forteresse-louisbourg-hiver-outillage-sa.jpg",
+      "S-86/S86-02-charpentiers-marine-reparant-neige-chalo.jpg",
       "S-86/S86-08-forteresse-louisbourg-hiver-vie-alimenta.jpg"
     ]
   },
@@ -116,9 +116,9 @@ var EPS=[
     "titleEn": "Ani: City of a Thousand Churches on the Silk Road",
     "descFr": "Au tournant de l'an mil, sur un plateau volcanique défendu par les gorges de l'Akhourian, les rois bagratides d'Arménie font d'Ani un carrefour caravanier rivalisant avec Constantinople et Bagdad.",
     "descEn": "At the turn of the year 1000, Bagratid rulers and architect Trdat raised seismic-resistant volcanic tuff vaults and double ramparts above a deep frontier canyon.",
-    "poster": "S-03/S03-07-ani-contexte-origine.jpg",
+    "poster": "S-03/S03-05-grand-pont-medieval-arche-unique-franchi.jpg",
     "slides": [
-      "S-03/S03-01-architecte-trdat-tailleurs-armeniens-ele.jpg",
+      "S-03/S03-02-roi-gagik-ier-ses-maitres-uvre.jpg",
       "S-03/S03-08-marchands-soie-persans-armeniens-voute-c.jpg"
     ]
   },
@@ -136,9 +136,9 @@ var EPS=[
     "titleEn": "Cahokia: Earth Pyramids Larger Than Giza’s Base",
     "descFr": "Au douzième siècle, face à la confluence du Mississippi et du Missouri, Cahokia rassemble jusqu'à vingt mille habitants autour d'immenses esplanades et de cent vingt tertres monumentaux.",
     "descEn": "Without wheels or draft animals, Mississippian builders carried 600,000 cubic meters of engineered clay and sand in woven baskets to raise Monks Mound.",
-    "poster": "S-05/S05-07-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+    "poster": "S-05/S05-05-erection-corde-leviers-troncs-chene-gran.jpg",
     "slides": [
-      "S-05/S05-01-aube-equinoxe-astronomes-cahokia-alignan.jpg",
+      "S-05/S05-02-cahokia-outillage-savoir.jpg",
       "S-05/S05-08-grandes-pirogues-monoxyles-cypres-accost.jpg"
     ]
   },
@@ -198,7 +198,7 @@ var EPS=[
     "descEn": "In the Hadramawt Valley, master masons raised five hundred seven-story sun-dried mudbrick tower houses sealed with gleaming white lime plaster.",
     "poster": "S-80/S80-07-puisage-eau-poulie-bois-remplissage-outr.jpg",
     "slides": [
-      "S-80/S80-01-moulage-sol-briques-terre-crue-paille.jpg",
+      "S-80/S80-02-menuisiers-hadramis-sculptant-moucharabi.jpg",
       "S-80/S80-08-maitre-macon-mu-allim-marchand-hadrami.jpg"
     ]
   },
@@ -236,10 +236,10 @@ var EPS=[
     "titleEn": "Zigong: Thousand-Meter Wells & Bamboo Pipelines",
     "descFr": "En dix-huit cent trente-cinq, à Zigong dans le Sichuan, le puits Shenhai franchit pour la première fois au monde le cap des mille mètres de profondeur sous un derrick de sapin ligaturé.",
     "descEn": "In 1835, Sichuan drillers reached brine and natural gas a kilometer underground using bamboo derricks and sealed bamboo pipelines.",
-    "poster": "S-84/S84-06-puits-sel-pipelines-bambou-zigong-scene.jpg",
+    "poster": "S-84/S84-05-tube-puisage-bambou-geant-clapet-cuir.jpg",
     "slides": [
-      "S-84/S84-01-puits-sel-pipelines-bambou-zigong-outill.jpg",
-      "S-84/S84-09-chargement-paniers-sel-blanc-jonques-boi.jpg"
+      "S-84/S84-02-puits-sel-pipelines-bambou-zigong-outill.jpg",
+      "S-84/S84-10-famille-sauniers-zigong-devant-halle-eva.jpg"
     ]
   },
   {
@@ -256,10 +256,10 @@ var EPS=[
     "titleEn": "Al-Jazari’s Elephant Water Clock",
     "descFr": "À Amid, en Haute-Mésopotamie, l'ingénieur Badi al-Zaman al-Jazari conçoit pour la cour artuqide un automate monumental réunissant éléphant indien, dragons chinois et phénix.",
     "descEn": "In 1206, engineer Al-Jazari united Indian, Greek, Egyptian, and Chinese traditions in a self-resetting hydraulic automaton clock.",
-    "poster": "S-85/S85-07-remparts-monumentaux-basalte-noir-amid-d.jpg",
+    "poster": "S-85/S85-04-acheminement-charrette-bras-mules-corps.jpg",
     "slides": [
       "S-85/S85-01-al-jazari-tracant-calame-pigments-minera.jpg",
-      "S-85/S85-08-vie-quotidienne-quartier-dinandiers-basa.jpg"
+      "S-85/S85-09-repas-atelier-amid-1206-pain-plat.jpg"
     ]
   },
   {
@@ -278,7 +278,7 @@ var EPS=[
     "descEn": "Perched on a wave-battered reef off Brittany, keepers endured isolation and towering equinox storms to guard one of Europe’s fiercest straits.",
     "poster": "S-06/S06-07-vie-famille-ecueil-v-1895-gardien.jpg",
     "slides": [
-      "S-06/S06-01-phare-tevennec-outillage-savoir.jpg",
+      "S-06/S06-02-macons-bretons-profitant-etale-ecueil-te.jpg",
       "S-06/S06-08-phare-tevennec-strates-tournant.jpg"
     ]
   },
@@ -296,7 +296,7 @@ var EPS=[
     "titleEn": "Sanctuary and Oracle of Delphi",
     "descFr": "Du sixième au quatrième siècle avant notre ère, cités rivales, marins et souverains gravissent la Voie Sacrée en lacets de Delphes, considérée comme l'Omphalos, le centre du monde.",
     "descEn": "Clinging to the slopes of Mount Parnassus, Greek architects terraced limestone retaining walls up to Apollo’s temple where the Pythia delivered her prophecies.",
-    "poster": "S-51/S51-07-procession-diplomatique-gravissant-voie.jpg",
+    "poster": "S-51/S51-04-caravane-mules-charrettes-bufs-montant-p.jpg",
     "slides": [
       "S-51/S51-01-adyton-temple-apollon-delphes-pythie-hau.jpg",
       "S-51/S51-08-halte-pelerins-oliviers-delphes-galettes.jpg"
@@ -316,10 +316,10 @@ var EPS=[
     "titleEn": "1453: The Walls of Constantinople",
     "descFr": "Bâties au cinquième siècle, les murailles théodosiennes alternent calcaire blanc et lits de briques rouges parasismiques sur trois lignes de défense, tandis qu'une lourde chaîne de fer verrouille la Corne d'Or.",
     "descEn": "For a thousand years, triple concentric land walls and harbour chains defended Constantinople until giant bronze siege bombards reshaped warfare in 1453.",
-    "poster": "S-30/S30-07-grande-chaine-fer-forge-soutenue-radeaux.jpg",
+    "poster": "S-30/S30-04-artilleurs-fondeurs-calant-gigantesque-b.jpg",
     "slides": [
       "S-30/S30-01-chemin-ronde-saint-romain-constantin-xi.jpg",
-      "S-30/S30-08-chute-constantinople-vie-alimentation.jpg"
+      "S-30/S30-09-familles-toutes-generations-reunies-port.jpg"
     ]
   }
 ];

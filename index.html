@@ -24,8 +24,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Feuille de style séparée -->
-  <link rel="stylesheet" href="css/styles.css?v=10" />
-<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=13" /><!--PE_CSS_END-->
+  <link rel="stylesheet" href="css/styles.css?v=20261212162722" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261212162722" /><!--PE_CSS_END-->
 </head>
 <body class="antialiased selection:bg-[#8b261d] selection:text-[#f7efe0]">
 
@@ -135,13 +135,15 @@
           <div>
             <p id="uiMapKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b] font-semibold">Acte I · Le Lieu & L'Année</p>
             <div class="flex flex-wrap items-center gap-3 mt-1">
-              <h2 id="uiMapTitle" class="font-engraved font-bold text-2xl sm:text-4xl tracking-wide text-[#fbf4e4]">Sphère Terrestre & Horloge des Siècles</h2>
+              <h2 id="uiMapTitle" class="font-engraved font-bold text-2xl sm:text-4xl tracking-wide text-[#fbf4e4]">Atlas des Continents & Horloge des Siècles</h2>
               <span id="mapModeBadge" class="px-2.5 py-0.5 bg-[#8b261d] border border-[#dfc17b]/50 text-[#f7efe0] text-[10px] uppercase tracking-widest font-engraved font-bold rounded-xs">Globe 3D</span>
               <span id="activeYearHeaderBadge" class="px-2.5 py-0.5 bg-[#231912] border border-[#dfc17b]/40 text-[#dfc17b] text-[10px] uppercase tracking-widest font-engraved font-bold rounded-xs">Toutes les époques</span>
             </div>
           </div>
-          <p id="uiMapHint" class="font-editorial italic text-base sm:text-lg text-[#cbbca4]">Tournez la roue des années à droite ou zoomez sur un continent pour révéler ses archives</p>
+          <p id="uiMapHint" class="font-editorial italic text-base sm:text-lg text-[#cbbca4]">Cliquez sur un continent pour ouvrir sa planche régionale, ou verrouillez une année à droite pour révéler ses archives</p>
         </div>
+
+        <div id="peAtlasContinentBar" class="flex flex-wrap items-center gap-1.5 pt-1"></div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           <div id="atlasViewport" class="lg:col-span-8 antique-globe-stage relative w-full h-[470px] sm:h-[580px] rounded-md overflow-hidden border border-[#dfc17b]/35 shadow-2xl">
@@ -404,6 +406,8 @@
                 <p class="font-editorial italic font-medium text-[14.5px] text-[#3d2b1b] mt-0.5 truncate">
                   <span id="dossierLocation"></span> — <span id="dossierEra"></span> · <span id="dossierCoords" class="text-xs"></span>
                 </p>
+              
+                <div class="pt-2"><button type="button" id="storyEraCodexCta" onclick="switchDossierTab('strata')" class="group w-full sm:w-auto inline-flex items-center justify-between gap-3 px-3.5 py-2 rounded-xs bg-gradient-to-r from-[#23170e] to-[#342012] hover:from-[#8b261d] hover:to-[#5e1711] text-[#fbf4e4] border-[1.5px] border-[#dfc17b]/85 shadow-md transition-all cursor-pointer"><span class="flex items-center gap-2.5 min-w-0"><span class="w-6 h-6 rounded-xs bg-[#140d08]/80 border border-[#dfc17b]/50 flex items-center justify-center text-[#dfc17b] text-xs shrink-0">&#9203;</span><span class="text-left leading-tight min-w-0"><span id="storyEraCodexBadge" class="block font-engraved font-bold text-[10.5px] uppercase tracking-[0.15em] text-[#dfc17b] group-hover:text-[#fbf4e4] truncate">Explorer l’Époque &amp; le Mode de Vie ›</span><span id="storyEraCodexSub" class="block font-editorial italic text-xs text-[#efe3ce] truncate">Table &amp; alimentation, foyer, chauffage, chasse, outils &amp; habitants</span></span></span></button></div>
               </header>
 
               <p id="storyNarrative" class="font-editorial font-medium text-[#1c1108] drop-cap"></p>
@@ -586,12 +590,11 @@
          ACTE III : LA GAZETTE PLACE & ERA & RÉPERTOIRE DES CHRONIQUES
          ====================================================================== -->
             <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
-      <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-65 pointer-events-none">
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/eras-loop.webm" type="video/webm" />
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/eras-loop.mp4" type="video/mp4" />
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/hero-book.webm" type="video/webm" />
+      <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/hearth-candle-loop.webm" type="video/webm" />
+        <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
       </video>
-      <div class="eras-video-vignette absolute inset-0 z-10 pointer-events-none"></div>
+      <div class="pe-hearth-backdrop absolute inset-0 z-10 pointer-events-none"></div>
 
       <div class="relative z-20 max-w-5xl mx-auto px-5 pt-14 pb-8 text-center space-y-3">
         <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.32em] text-[#dfc17b] font-semibold">Repères Chronologiques</p>
@@ -610,9 +613,9 @@
     <section id="interactiveQuizSection" class="pe-quiz-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
       <div class="max-w-7xl mx-auto space-y-8">
         <div class="max-w-3xl mx-auto text-center space-y-2.5">
-          <p id="uiQuizKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">Cartes d’Époque Interactives · École &amp; Homeschool</p>
+          <p id="uiCardsQuizKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">Cartes d’Époque Interactives · Mémoire &amp; Observation</p>
           <h2 id="uiQuizTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4]">Défiez Vos Repères Historiques</h2>
-          <p id="uiQuizDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">Choisissez un niveau, une région (Acadie, Premières Nations, Canada, Europe, Asie) ou une époque. Chaque carte possède son son, ses explications et son point exact sur le Globe 3D.</p>
+          <p id="uiQuizDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">Choisissez un palier d’observation, une région (Acadie, Premières Nations, Canada, Europe, Asie) ou une époque. Chaque carte possède son son, ses explications et son point exact sur le Globe 3D.</p>
         </div>
         <div id="peQuizAppMount"></div>
       </div>
@@ -802,18 +805,20 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261212132717"></script>
-  <script src="js/app.js?v=20261212132717"></script>
-  <script src="js/banque-bridge.js?v=20261212092717"></script>
-  <script src="js/chrono-globe.js?v=20261212132717"></script>
-  <script src="js/book-strata.js?v=20261212092717"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261212092717"></script>
-<script src="js/pascaline-chrono.js?v=20261212132717"></script>
+  <script src="js/data.js?v=20261212162722"></script>
+  <script src="js/app.js?v=20261212162722"></script>
+  <script src="js/banque-bridge.js?v=20261212162722"></script>
+  <script src="js/chrono-globe.js?v=20261212162722"></script>
+  <script src="js/book-strata.js?v=20261212162722"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261212162722"></script>
+<script src="js/pascaline-chrono.js?v=20261212162722"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=14"></script>
-  <script src="js/quiz-bank.js?v=13"></script>
-  <script src="js/quiz-engine.js?v=13"></script>
-  <script src="js/latest-episodes.js?v=13"></script>
+  <script src="js/eras-ambiance.js?v=20261212162722"></script>
+  <script src="js/quiz-bank.js?v=20261212162722"></script>
+  <script src="js/quiz-engine.js?v=20261212162722"></script>
+  <script src="js/latest-episodes.js?v=20261212162722"></script>
   <!--PE_JS_END-->
+  <script src="js/escale-slugs.js?v=20261212162722"></script>
+  <script src="js/escale-links.js?v=20261212162722"></script>
 </body>
 </html>

@@ -4472,6 +4472,283 @@ window.PLACE_ERA_TRAVERSER_DATA = {
     renderTraverserCodexSection();
   };
 
+  window.quizVisualFlashMode = false;
+  let flashPhase = 'ready'; // 'observe' | 'ask' | 'reveal'
+  let flashSecondsLeft = 12;
+  let flashTimerHandle = null;
+  let flashAnswers = {};
+  let flashPlaceId = null;
+
+  function clearFlashTimer() {
+    if (flashTimerHandle) {
+      clearInterval(flashTimerHandle);
+      flashTimerHandle = null;
+    }
+  }
+
+  function applyFlashImageCurtain(masked) {
+    const qImg = document.getElementById('quizSceneImg');
+    if (!qImg) return;
+    qImg.style.transition = 'filter 0.35s ease, opacity 0.35s ease';
+    if (masked) {
+      qImg.style.filter = 'blur(22px) brightness(0.22) sepia(0.4)';
+      qImg.style.pointerEvents = 'none';
+    } else {
+      qImg.style.filter = 'none';
+      qImg.style.pointerEvents = 'auto';
+    }
+  }
+
+  function firstClause(txt, maxLen) {
+    const raw = String(txt || '').split(/[.;\u2014]/)[0].trim();
+    if (raw.length <= maxLen) return raw;
+    return raw.slice(0, maxLen).replace(/\s+\S*$/, '') + '\u2026';
+  }
+
+  function buildFlashVisualQuestions(place) {
+    const prof = (window.PLACE_ERA_VERIFIED_CODEX || {})[place.id];
+    const allCodex = (DATA.globeCodex || []).filter(g => g.placeId !== place.id);
+    const pickDistractors = (fieldFn, truth) => {
+      const pool = [];
+      for (const other of allCodex) {
+        const val = firstClause(fieldFn(other), 92);
+        if (val && val !== truth && !pool.includes(val)) pool.push(val);
+      }
+      // Distracteurs tri?s de fa?on stable par rapport au place.id
+      const seed = place.id.split('').reduce((a, c) => a + c.charCodeAt(0), 0);
+      const d1 = pool[seed % Math.max(1, pool.length)] || 'Conserves industrielles en fer-blanc et pain blanc raffin\u00e9';
+      const d2 = pool[(seed + 5) % Math.max(1, pool.length)] || 'Radiateurs en fonte aliment\u00e9s au charbon min\u00e9ral et lampes au k\u00e9ros\u00e8ne';
+      return [d1, d2];
+    };
+
+    if (!prof || !prof.daily) {
+      const fallback = (DATA.quiz15[place.id] || ((place.fr || {}).quiz) || []).slice(0, 3);
+      return fallback;
+    }
+
+    const foodTruth = firstClause(prof.daily.food, 95);
+    const foodDist = pickDistractors(o => (o.daily || {}).food, foodTruth);
+
+    const homeTruth = firstClause(prof.daily.housing, 95);
+    const homeDist = pickDistractors(o => (o.daily || {}).housing, homeTruth);
+
+    const toolTruth = firstClause(prof.daily.tools, 95);
+    const toolDist = pickDistractors(o => (o.daily || {}).tools, toolTruth);
+
+    const forbRaw = String(prof.forbidden || '').replace(/ZERO\s+/gi, '').split(',')[0].trim();
+
+    const makeQ = (cat, q, truth, dists, exp, idxShift) => {
+      const opts = [truth, dists[0], dists[1]];
+      // Positionner la bonne reponse de maniere variee (0, 1 ou 2)
+      const targetPos = idxShift % 3;
+      const rotated = [...opts];
+      const tmp = rotated[targetPos];
+      rotated[targetPos] = truth;
+      rotated[0] = tmp;
+      return { category: cat, q, options: rotated, answer: targetPos, explain: exp };
+    };
+
+    return [
+      makeQ(
+        'Observation \u00b7 Table & Alimentation',
+        `Dans ce lieu et cette \u00e9poque (${prof.eraBadgeFr}), quelle alimentation r\u00e9elle se retrouve \u00e0 table ou dans les r\u00e9serves ?`,
+        foodTruth,
+        foodDist,
+        `Alimentation attest\u00e9e au Codex : ${prof.daily.food}`,
+        1
+      ),
+      makeQ(
+        'Observation \u00b7 Foyer, Chauffage & Habitat',
+        'Quel cadre b\u00e2ti, foyer ou abri correspond aux mat\u00e9riaux authentiques de la sc\u00e8ne ?',
+        homeTruth,
+        homeDist,
+        `Architecture & foyer attest\u00e9s : ${prof.daily.housing}`,
+        2
+      ),
+      makeQ(
+        'Anti-Anachronisme \u00b7 Outils & Mat\u00e9riaux',
+        `Quel \u00e9quipement ou mat\u00e9riau est historiquement exact ici (sans anachronisme comme : ${forbRaw || 'm\u00e9canique moderne'}) ?`,
+        toolTruth,
+        toolDist,
+        `Outils v\u00e9rifi\u00e9s : ${prof.daily.tools} \u2014 Garde-fou : ${cleanForbiddenText(prof.forbidden)}`,
+        0
+      )
+    ];
+  }
+
+  window.setVisualFlashQuizMode = function (enable) {
+    clearFlashTimer();
+    window.quizVisualFlashMode = !!enable;
+    const place = (typeof getCurrentPlace === 'function') ? getCurrentPlace() : null;
+    if (!enable) {
+      applyFlashImageCurtain(false);
+      if (place) renderQuizPanel(place);
+      return;
+    }
+    if (place) {
+      flashPlaceId = place.id;
+      flashAnswers = {};
+      startFlashObservation();
+    }
+  };
+
+  window.startFlashObservation = function () {
+    clearFlashTimer();
+    const place = (typeof getCurrentPlace === 'function') ? getCurrentPlace() : null;
+    if (!place) return;
+    flashPlaceId = place.id;
+    flashAnswers = {};
+    flashPhase = 'observe';
+    flashSecondsLeft = 12;
+    applyFlashImageCurtain(false);
+    renderQuizPanel(place);
+    flashTimerHandle = setInterval(() => {
+      flashSecondsLeft -= 1;
+      const lbl = document.getElementById('flashTimerCount');
+      const bar = document.getElementById('flashTimerBar');
+      if (lbl) lbl.textContent = `${Math.max(0, flashSecondsLeft)} s`;
+      if (bar) bar.style.width = `${Math.max(0, (flashSecondsLeft / 12) * 100)}%`;
+      if (flashSecondsLeft <= 0) {
+        window.maskFlashAndAsk();
+      }
+    }, 1000);
+  };
+
+  window.maskFlashAndAsk = function () {
+    clearFlashTimer();
+    flashPhase = 'ask';
+    applyFlashImageCurtain(true);
+    const place = (typeof getCurrentPlace === 'function') ? getCurrentPlace() : null;
+    if (place) renderQuizPanel(place);
+  };
+
+  window.answerFlashQuestion = function (qIdx, optIdx) {
+    if (flashAnswers[qIdx] !== undefined) return;
+    flashAnswers[qIdx] = optIdx;
+    const place = (typeof getCurrentPlace === 'function') ? getCurrentPlace() : null;
+    if (!place) return;
+    const qs = buildFlashVisualQuestions(place);
+    if (Object.keys(flashAnswers).length >= qs.length) {
+      flashPhase = 'reveal';
+      applyFlashImageCurtain(false);
+    }
+    renderQuizPanel(place);
+  };
+
+  function renderVisualFlashQuizPanel(place) {
+    const container = document.getElementById('quizQuestionsContainer');
+    const scoreBadge = document.getElementById('quizScoreBadge');
+    if (!container) return;
+
+    if (flashPlaceId !== place.id) {
+      flashPlaceId = place.id;
+      flashAnswers = {};
+      clearFlashTimer();
+      flashPhase = 'observe';
+      flashSecondsLeft = 12;
+      setTimeout(() => window.startFlashObservation(), 30);
+    }
+
+    // Choisir une scene riche en details materiels
+    const shots = place.shots || [];
+    const qImg = document.getElementById('quizSceneImg');
+    const qCap = document.getElementById('quizSceneCaption');
+    if (shots.length > 0) {
+      let sh = shots[Math.min(1, shots.length - 1)];
+      for (const cand of shots) {
+        if (/quotidien|foyer|atelier|interieur|int\u00e9rieur|chantier|famille|cuisine/.test(`${cand.labelFr || ''} ${cand.code || ''}`.toLowerCase())) {
+          sh = cand;
+          break;
+        }
+      }
+      if (qImg && flashPhase !== 'ask') {
+        qImg.src = getDriveDirectUrl(sh.driveId, 1100);
+      }
+      if (qCap) {
+        qCap.textContent = flashPhase === 'ask'
+          ? '\ud83d\udd12 Planche masqu\u00e9e \u2014 Faites appel \u00e0 votre m\u00e9moire visuelle & aux rep\u00e8res de l\u2019\u00e9poque !'
+          : `${sh.code || ''} \u2014 ${sh.labelFr || ''}`;
+      }
+    }
+    applyFlashImageCurtain(flashPhase === 'ask');
+
+    const qs = buildFlashVisualQuestions(place);
+    let score = 0;
+    qs.forEach((it, idx) => {
+      if (flashAnswers[idx] === it.answer) score++;
+    });
+    if (scoreBadge) scoreBadge.textContent = `Coup d'\u0152il : ${score} / ${qs.length}`;
+
+    const modeSwitchHtml = `
+      <div class="flex items-center justify-between gap-2 flex-wrap border-b border-[#6e4e22]/30 pb-2.5">
+        <span class="text-xs font-engraved font-bold text-[#8b261d] uppercase tracking-wider">&#128065; Mode Coup d\u2019\u0152il \u00b7 M\u00e9moire &amp; D\u00e9tails</span>
+        <div class="inline-flex rounded overflow-hidden border border-[#6e4e22]/45 text-[10px] font-engraved font-bold uppercase">
+          <button type="button" onclick="setVisualFlashQuizMode(false); setQuizLengthMode(10)" class="px-2 py-1 cursor-pointer bg-[#efe1c2] text-[#523922]">10 Q</button>
+          <button type="button" onclick="setVisualFlashQuizMode(false); setQuizLengthMode(15)" class="px-2 py-1 cursor-pointer bg-[#efe1c2] text-[#523922]">15 Q</button>
+          <button type="button" onclick="setVisualFlashQuizMode(true)" class="px-2.5 py-1 cursor-pointer bg-[#8b261d] text-[#fbf4e4]">&#128065; Coup d\u2019\u0152il</button>
+        </div>
+      </div>
+    `;
+
+    if (flashPhase === 'observe') {
+      container.innerHTML = modeSwitchHtml + `
+        <div class="p-4 rounded-xs bg-[#23170e] text-[#fbf4e4] border-2 border-[#dfc17b]/70 space-y-3 mt-2">
+          <div class="flex items-center justify-between">
+            <span class="font-engraved text-xs uppercase tracking-wider text-[#dfc17b]">1. Observez attentivement la sc\u00e8ne \u00e0 gauche</span>
+            <span id="flashTimerCount" class="px-2.5 py-0.5 rounded-xs bg-[#8b261d] text-[#fbf4e4] font-engraved font-bold text-sm">${flashSecondsLeft} s</span>
+          </div>
+          <div class="w-full h-2 bg-[#120b06] rounded overflow-hidden border border-[#dfc17b]/30">
+            <div id="flashTimerBar" class="h-full bg-[#dfc17b] transition-all duration-700" style="width:${(flashSecondsLeft / 12) * 100}%"></div>
+          </div>
+          <p class="font-editorial text-sm text-[#efe3ce] leading-relaxed">
+            Rep\u00e9rez les mat\u00e9riaux du b\u00e2ti, le mode de chauffage ou d\u2019\u00e9clairage, les outils, les v\u00eatements et les indices d\u2019alimentation avant que le rideau ne tombe.
+          </p>
+          <button type="button" onclick="maskFlashAndAsk()" class="w-full py-2 rounded-xs bg-[#dfc17b] text-[#140d08] font-engraved font-bold text-xs uppercase tracking-wider cursor-pointer hover:bg-[#f3d999]">
+            J\u2019ai m\u00e9moris\u00e9 \u2192 Masquer l\u2019image &amp; R\u00e9pondre
+          </button>
+        </div>
+      `;
+      return;
+    }
+
+    const qBlocks = qs.map((item, idx) => {
+      const chosen = flashAnswers[idx];
+      const answered = chosen !== undefined;
+      return `
+        <div class="p-3 rounded-xs bg-[#fbf7ef]/90 border border-[#6e4e22]/30 space-y-2">
+          <div class="text-[9.5px] font-engraved font-bold uppercase tracking-wider text-[#8b261d]">${item.category}</div>
+          <p class="font-display font-bold text-sm text-[#1c1108] leading-snug">${idx + 1}. ${item.q}</p>
+          <div class="space-y-1.5">
+            ${item.options.map((opt, oIdx) => {
+              let cls = 'bg-[#fffdf9] border-[#241b15]/25 text-[#241b15] hover:border-[#8b261d]';
+              if (answered) {
+                if (oIdx === item.answer) cls = 'bg-[#23170e] text-[#dfc17b] border-[#23170e] font-semibold';
+                else if (oIdx === chosen) cls = 'bg-[#8b261d] text-[#fbf7ef] border-[#8b261d]';
+                else cls = 'bg-[#fbf7ef]/50 text-[#786858] border-[#241b15]/10';
+              }
+              return `<button type="button" onclick="answerFlashQuestion(${idx},${oIdx})" class="w-full text-left px-3 py-1.5 rounded-xs border text-xs transition-all cursor-pointer ${cls}">
+                <span class="font-bold mr-1">${String.fromCharCode(65 + oIdx)}.</span>${opt}
+              </button>`;
+            }).join('')}
+          </div>
+          ${answered ? `<p class="text-xs font-editorial text-[#3b2818] bg-[#efe1c2]/65 p-2 rounded-xs border border-[#8b6b3e]/30">${item.explain}</p>` : ''}
+        </div>
+      `;
+    }).join('');
+
+    const footerBanner = flashPhase === 'reveal' ? `
+      <div class="p-3 rounded-xs bg-[#23170e] text-[#fbf4e4] border border-[#dfc17b]/60 flex items-center justify-between gap-2 flex-wrap">
+        <span class="text-xs font-editorial"><strong class="font-engraved text-[#dfc17b] uppercase">Image r\u00e9v\u00e9l\u00e9e \u00b7 Score ${score}/${qs.length}</strong> \u2014 Comparez les d\u00e9tails sur la planche \u00e0 gauche !</span>
+        <div class="flex items-center gap-1.5">
+          <button type="button" onclick="switchDossierTab('strata')" class="px-2.5 py-1 rounded-xs bg-[#dfc17b] text-[#140d08] font-engraved font-bold text-[10px] uppercase cursor-pointer">Codex de l\u2019\u00c9poque</button>
+          <button type="button" onclick="startFlashObservation()" class="px-2.5 py-1 rounded-xs bg-[#8b261d] text-[#fbf4e4] font-engraved font-bold text-[10px] uppercase cursor-pointer">Rejouer 12 s</button>
+        </div>
+      </div>
+    ` : '';
+
+    container.innerHTML = modeSwitchHtml + `<div class="space-y-2.5 pt-2 max-h-[540px] overflow-y-auto pr-1">${qBlocks}${footerBanner}</div>`;
+  }
+
   window.quizTargetLen = 10;
 
   window.setQuizLengthMode = function (n) {
@@ -4485,6 +4762,8 @@ window.PLACE_ERA_TRAVERSER_DATA = {
 
   window.renderQuizPanel = renderQuizPanel = function renderQuizPanelCodex15(place) {
     if (!place) return;
+    if (window.quizVisualFlashMode) { renderVisualFlashQuizPanel(place); return; }
+    applyFlashImageCurtain(false);
     if (lastQuizPlaceId !== place.id) {
       lastQuizPlaceId = place.id;
       activeQuizIdx = 0;
@@ -4568,7 +4847,7 @@ window.PLACE_ERA_TRAVERSER_DATA = {
             <div class="inline-flex rounded overflow-hidden border border-[#6e4e22]/45 text-[10px] font-engraved font-bold uppercase">
               <button type="button" onclick="setQuizLengthMode(10)" class="px-2.5 py-1 cursor-pointer ${window.quizTargetLen === 10 ? 'bg-[#23170e] text-[#dfc17b]' : 'bg-[#efe1c2] text-[#523922]'}">Parcours · 10 Q</button>
               <button type="button" onclick="setQuizLengthMode(15)" class="px-2.5 py-1 cursor-pointer ${window.quizTargetLen === 15 ? 'bg-[#8b261d] text-[#fbf4e4]' : 'bg-[#efe1c2] text-[#523922]'}">Grand Quiz · 15 Q</button>
-            </div>
+            <button type="button" onclick="setVisualFlashQuizMode(true)" class="px-2.5 py-1 cursor-pointer bg-[#efe1c2] text-[#8b261d] hover:bg-[#dfc17b]" title="Observer 12 s puis repondre de memoire">&#128065; Coup d&rsquo;&OElig;il 12s</button></div>
           ` : ''}
           <div class="flex items-center gap-1">
             <button type="button" onclick="goQuizStep(${qIdx - 1})" ${qIdx === 0 ? 'disabled' : ''} class="px-2 py-0.5 rounded-xs border border-[#6e4e22]/40 disabled:opacity-35 cursor-pointer">←</button>

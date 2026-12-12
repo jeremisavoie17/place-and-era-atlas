@@ -2,8 +2,8 @@
    PONT AUTOMATIQUE : BANQUE DE SUJETS (87) & AFFILIATION -> SITE PLACE & ERA
    Genere automatiquement par synchroniser_site_depuis_banque.py
    ========================================================================== */
-const BANQUE_META = {"syncedAt": "2026-12-11T19:25:08Z", "totalBanque": 87, "totalGlobe": 16};
-const JOURNAL_CDN_IDS = new Set(["1-42pUYH4eH8l79PVkavnqZKvLUnXVdp_", "1-GkFibR3H_sJkbcxsG62noRIjkVCq9ws", "1-YBg50E4jo4LnGZ-IRQAFjURF0yDB2G9", "1-ZtWSvhxj0Cr1eq5z5MnpoNmc5XZQCoc", "1-fsV2LlttcJQgDqjwGQoVFin_8L97tXF", "1080uGkOF65D9IGu6LJUBD8xjOYZnnTPe", "10A_0VyzhunhozW8M-OR1ehkrMwtcgLak", "10ElXJMxamSoaTu4YstatT9dmteabzm6F", "10T4o_gXuRaxEsRPmerucSzgTxeOlb1Q9", "10XiSDxcba-7zOTYdWVzzOWYOpZMU8V9p", "10ZnlJ31mGjFaxMbn3mbQNfyNzCg-1fAd", "10h1A587fXDmMAcGuqJpdpKsmRdV2gADR", "10l5fkpld1z3Ycd7sAlSxsfi_3QJmreFM", "10tooKSMtCIY3DyE0tGQJJNlDZyoGmMx_", "112GzAjr4-fUzrrb7FLa0YvfP5eFlpKr7", "11ISgCD9tpEFi_TnkEF0VvcjjqEzKdejo", "11Or6H5oI9mqFMylVYtgNEg1qpj7UxW3S", "11e1Rb7njBNX6stUB3UvcK7Us8eBbjfBj", "11imXeQPhRPc6PN1Ap0oOeG9R4DeZgBIC", "11weoqBVB2czjZ0mW1_62PXRt3WGIdRVA", "12Uifk35tgXGrRZQegCDwFlT05rKZ4jC9", "12crgjCau6J8mVkgpYmRgtW5PulU805he", "134A_1rNdNfiq3fOzPaIiKmKafVvKKTmK", "13SFv8YmhMLLIhdDH77ViyBDjSDO263AV", "14FDIS4wNHs2qwYs416JND7QIbOE6_1bY", "14KllfuieEQ1CoXGOSrnlbJol11tsRONo", "14NpbLk8cjMZl-u3gimlYNsvWq2OInRro", "14eg_fGvhJiiDuOgRgmsY8HF0X6nQdhWj", "14zTuxZG14OgWBS1PfbtF9k2yinQbmzqV", "158OMVlqLQeI9VrpHgYdQc0rjTD-wBXwt", "15BMvtSPs75zggrYnOMrtbpbWR1J3Ip79", "15DVz33cLLeGdc4FTImOEl74nT5zd2tZd", "15QhE0lPed_kK_AhIMH8YyDCPwZFyiUj1", "15vzWdow6hWWXooggCKGJ-VeArFDbkcf5", "163CPZhVjRrZHSZtT-BawKKQp1ZGn5Lz0", "164HzkMBcZq4E2OQjqdQXyEHWybi20pwo", "169GopoXXjgDs0JSZhjfjB6mu2mSoIlhT", "16O4ddTjOO7Q_zG_ZXrDBhSrb-7SfYP2m", "16PSFOKtOS5PhORhbJwRaagtiwNGduVGc", "16YvFqPhYJEHUk_WxGRYuSvq9Mu3R66RN", "16gfMyOAM8uPvl3Otq1HMqo4NlcN7fCtV", "16kOyaOUUCWWApkIHkTmxXoDa1hLVvC_z", "175_XbvLvzKg4tMYIZpNcqSnfsoxYeD1c", "17AD-_dNF0fpks9Hqe3918mQSKZVxjFv7", "17D8Wg8fgYvsDLAb_H5KVpvw6TVc8o7jD", "17THy-ojym03qQ-EC-u_6FOYkxEBvQETP", "17aTNePkyCEcvrWs0UlkrI3yIKITtxGxt", "17bNiBXN_UvP8WqNulp4jSral0PXRZ6en", "17hqAIavzlcJloqfOa3vk5YZO54lev40P", "17yHG96aIhQJotYriTfZBIKXXlPXON0w_", "183kmUmHZku95wagpWy6Y3H_MeW3ogpNL", "186kBxJkD5PZ-puR8tHC5OJML3YHkMbSU", "18UtOXYRe-Z2d5MToM3tRt2vCFc-Tk1Y1", "18xvMV9ctUQxPx4SNKQw_j-T-xkKvFpw_", "194ANhNhvWIiTovP5JHfWrDV_p-jCDf40", "195DdBIBZwq5OR-OA9iyflZKgVK2vtv6Y", "19HOHXg8aZDYcowXP7Yf4eDoLBSz8gm-T", "19Llv0ebV_vIt45gRZykzrTB5a_acAMI8", "19PgaLpQlapVH9uCD9XO_WDLLyfsmJoof", "19bt3R6LLBd5ZkFsGm7K_rPM3Fd1wRrgM", "19cXih3NII2964A_xBcmhnjCpalSSv_gH", "19tkjq4KSOHFLkNDzX_m_Ne1ORJoTTugG", "1A-0pbXcos-im6XiZtIICqtFoGL2mKop2", "1AKsSd8ZEwNzQq3_hlKpM-54XX6ylMSLa", "1AVK9I0TytGc-WLo_jbaOdbzjrnsmuT7m", "1Ap5qNKdUCk_mM_FbDE8-mKGEQzvTqii3", "1ApHMp38NBAHJKGs6um_Z1uv5oPGlDKFJ", "1AsVKMs4g5olNsD_pfY8XuMCC90Otk5mR", "1B7VSz3wd9RWx0AXCOuUglwLlQvAXks0U", "1BAhUa6c8mJqQKMQuEItYLN_UdWVMTgVZ", "1BiqkZze0BRiXP9bJ0rYqJwNOwkrfSc02", "1C6NlhLH5WX1Kh0MgrRv4wjmcxKpf7iDQ", "1CJWLR9dBzAkgkrEUEMR5E-iYM7eRkyYe", "1CbuRpOf0FOfK4R4Zx_umYlIos__vRMIk", "1Cfd-bbWbHxGGKKMr9UJ9u4a5fYoRa7GP", "1ClIRPcYquHaaDgLIn3DkZOUq_zoXH8VJ", "1CnUjEHUmWKwW8CTrFvMDZjH20URvGkAD", "1CqM18ngBlvhTLt3fSaPMRiqQVEbo3UiW", "1D3o717My8Qmn3NY5yvBrJnaeMYXYn6xe", "1DBCHXU5rLmM2M31z--oYq5176Zhts6Ze", "1DHi8-uFFCCSDEbOWScqNzXB8MTyybkOd", "1DOrnHeOFCN8gbOkRS3y-kSGQLK6IoaFz", "1DWIEkNITQUg97pPwVp13e8Nh3WIfOYF6", "1DiY7YcodsKwjpyDmvurzYwBbM29hR9HN", "1DtmfQ_Q4iq560_3J2Ecf-zBHgITjUyEm", "1DzCDc2rmHk87sUbXWbg4wkQN0ty2dkM1", "1E17wx0Pk-K0IVTRqQehAB6geXBqS7rET", "1EOL1hTBRegbdJmHKe9Um4beIHqaC0QN8", "1EcJfaLMY3IP9g0dG7e7mRs4gdTzElPwa", "1EdivpuwqgvQQGSW3KrYYYzaoIDjFgOF2", "1EemRdmfhXD6l_YGTvcfbX-a5UXUA3qVB", "1EtMAwgpxWIZnwekMlesjKSqnT9k-GaZX", "1EvJx5JIGqDqWKzBahiq3IzndNkAKQmgO", "1F6lrgZE_IUDhszibrzvk60PGCfpxNS4E", "1F9Z9ZdJqcQIsnpdUsN-LyO4n0upVufhM", "1FNlS7IdA1mrkem6xS5mLa0QDTS78Q508", "1FgDdj7JOU_ssK_mLEycZp5G77mkUBlzm", "1FgY5HgrH9jKfKzsMGGSNX-7BsVC1hhA2", "1Fj_fAmNC-cnFkUzIFRGJDt4dDtMPApiS", "1GLeFzvDObFvyRzrrVzCoOzKyTCoMevky", "1GT8A0RKhRFFuanb41JLqgECQhVPZtESV", "1G_pJVIcIZanWlzR2McAIrlfCWjuzcHHd", "1Gmh3iZ-e6yHjih7ixTlfBINRU10hRcX8", "1H3kkxlnIIzJjcejPoHAWFALeCIsP-Tem", "1H8EjWIqy8zvlgFD2nAHj6XOlLCUz_3NE", "1H970JS_B8gTA41kN3mo8Sruh8_0lqgpN", "1H9wLp_SQRNBWXcolApS-HSpt5aEx4CYM", "1HAJohfE_h8TJmKbY99PBHyosWBI-rDnJ", "1HovOabf6H0Kesrv0KlmZj_ZsqwKy9EoF", "1Hrb2Y5PRHM-jtMWvG0kQbDtDk4gU8KJE", "1I60OBT3mQReSm5k4YlUzlTFKzeiEd0RF", "1I9kSLb__QYNBZS-cEUmCDGDII-u900Ln", "1IFbFo39mmOpW8gavT_Id-erybhh01tSK", "1IMu4cO9hZXVFqgC9qIIKf0bFAYasidtm", "1ImHdtOAAY0rfQiXMfD9XBBsbJ8s_ckwS", "1Iz5Fex2X4fKd5BI7Qra5uyJ-7JfRBiuo", "1J08Hf3ll2Wg5Ss9Ixu1Z-DcBdnCxgX8h", "1JInZnQSYNohzRG2qB96RlPpmCo17KBwC", "1JTPrFHgFgWC1gHinEFaEikzK-D8VhHiq", "1JWL1up1ozLwvl2bj8EG_fvzDvZ1xcyPv", "1JiCTulI9oNyVt6pTTQhp4CZWHpvBaYyj", "1JouO7XNHXL3DKR2XoIu2C1sPWoApGxj-", "1JuewiRLnUNuufBa3jQT41QY5UIRVlkK_", "1K0Ipd7FGYS7Cds-jzLnKmb5TKKKVu57b", "1K9K4u_GsGYoUUPeL1fzsyCAfYALo__2K", "1KUIjk9V3m6h2pjAHDEEHeL4NpTRUWz4_", "1KWKMMm57ySeZzkY2tjkVl_RTbGueDxap", "1KhEqtvAu3-_oDlUxCZSVo-TMB8RQl3jv", "1LHkgiPQtEGjrft8vKgMVU_zB8sFlhh9x", "1LHrljCujiITqmKeTPSsErjvbOtOp0dbR", "1LITeRTmMwi97rd7ydBnr5ZQsQ9MnocZ4", "1LVjofQoQiBU_lzoubzyXUFe6KHyYdJ9M", "1M6f3qtxJkg0EUKLKQAYviKqegV0GIDB1", "1MC31ximGjj6PCw4ntX199aLKFlhlqQYj", "1MJg_En2FuvIodkPKxDAbSadqTsBeYyB9", "1MK_Y18WPJio6JY1fCaCoIm5i33scgr4Q", "1MYenZ33dkJTPMC4GviGIr0QNuXSJ_mcr", "1M_xPIfgqlYr895vFqp_I5jVdIRHwrwjc", "1MrH3bVkZm7ZrURWI58QKm_UXrzZ8WL0-", "1NMpRnlbYPslmvAIsMaszMZuU8vQnNILb", "1NfA4_qvxmCSMJAdOdw5Mvlfhxl4qkzB6", "1NnWm5exkhxzZFouBnS8oAbWliI6QHPWY", "1Og8LtBLdRZpn7er8NW0UDSCwSMFzIxUU", "1OgXzLiipuYL1Uan-y0jDd6F6i5PvrcKS", "1Ooa1uvYHWe4fjA465dcE-JwSxDQdsIcL", "1OqfNGHWY2okky3gq7wpYslzi4qaGEie3", "1P4XXPoosKC6l1TM79oH1ejTGVkzDQqda", "1P4eMC78_srK7DeYbKIZF5Io-aMcuSQjv", "1PBQs43p2Kr2R8rQR0ULJ1RNj4lqtztv7", "1PYF9ywEXITggUzC4e3rQyFQXhrZEpQLE", "1PoCuApiA5LCK5RSOsw91mD9HBjZFGeB2", "1QI-P3MAUGc52qTu67o0-IlhUgCZMiygL", "1QRERkck0F8aMtzJTn6kfv3fR_WgnBteO", "1QbeEdQJEbLNG43PvYr5DSBZ9BMkFkQx0", "1QhdlPzNQ_7QNPTTM7JZZ6AjIWukC1eJX", "1QnvdgiqNfCVisstnqmrHX4W63xWGfBkJ", "1QqJV3F6vYQYTi0z7F6pnYC6eSM1eNiNC", "1R4vcrz1dQs0RzhBdUaB5N1lgJc2ghXJ8", "1R6M_EFm_46wxKbI1zs7VQUY4IMzptj7Z", "1R9vNrchFX-YYxf2kV2wMumeOPMZ9OxTH", "1RA6BqnjL2GB9ZCbcsAvmphzwgTuS9fva", "1RCJmA4_jAi6i32jfecfNe5bZJbeND3s4", "1RCZ8gmafUTNeXgFtRF9jv2CiFp8P_LcJ", "1RIjya6mhPD56WRFVE4qU-10VwNpws5zr", "1RKg8ygKsy8g8lVPo6DwhWnS-RPX-TSRy", "1RNvLP5maymg5BlnJxTInlKD3enR6uS10", "1RRC4JanFcJ_vIjDhf-cI02pJl0Wy9lBw", "1R_j4vPbDlCpoJg7rpwht8-sb5HExzcVY", "1RildLsk6VAU1Jj5MxUDuI44g_R71e9qL", "1SWHxjQKKkS23MgdvC3LbJQf-wy1VGQyZ", "1SXoMw2F-tBInto6uwPlB4FcBP0NFh2UC", "1Sfs098WCH-w_I8JRx6UiGdu9IEVpAXBN", "1Shf6KhuS3VFbD1HkaR8Nhz3T3GsCsTIp", "1SjMu0Dz7E8xOsV-yB9qSc4lyBdrezgoh", "1SpxSJNWxKHCsgU7U2sYUBGghjycgBZTZ", "1SxC5wxRG4QIRfW2pCDGqYu9WmFWBegFz", "1Sy4uqJF_ldLS_jr41Ka9tNei1gmnJe7j", "1TY9_-ZDBjLXQ9LxcW9-a41cO4ljgc2UJ", "1UAItHXMe8MgGIMQyloDN7KLhyNlOAQKf", "1UDQvyhWbHagnpMCZlhj-bAxUiei3CWKX", "1UNllFpD8rIdpMoMLmZXR7eCdz-JoaN8p", "1UY4hP-cpmNfS1EvT0tA_MYeAk-MPhDor", "1UhjaHh8I9n4oPqzFHhikQeSS8PbHYaCN", "1Ukq376hdGJ0cY__R52FsKzzy5V6o_o8X", "1VAAJrpKlhUZ7aRENlom7kus677ZmpxpQ", "1VR2j-4iQ7vytR8vyL0LGENYVVN5bSYu7", "1VlD664cDYRWXaTnpTsNf9UKR86gNZ0Ws", "1WSF459ZqzyKWsSFtvbbV2t2Iv8hcN5ft", "1WXu6W9FlX_UI3cvbIA4Il59CYX2jA7TC", "1WpdJBb-bbNYjzciCIM9EPhaytTNWo5AP", "1Wpic-Px6oECUrmSN0nA-uX88mXpkio8q", "1Wu-hji50aQPdHQ5NcgWmIxWdCeetFLgW", "1WuC_3K8RNZniywU4re5I35QA0dj7qQO1", "1Wx-LUd1_Q8lnv5WvVYXY0OU2iYqFoTT1", "1X2QJeIH-d0xUAvH-PjtvnfvncnxrQPnD", "1XWijUTavbDotuY19NVPlt-72bBZoPiHJ", "1Xa26WzrG82Sr3tzBt4KSbVUo-SP9B9pe", "1Xce8hIgt6zSydbLCLOGWplLEE4EraKmd", "1XuTO2zu0ct4_I-tmlp-Y5JOUQRD7--fe", "1XwByu4VrQSrjZRpY2xc2sSpORZjOhV24", "1Y5vC9nsobUdrHKkN2PGlZhMdp6bCcgGu", "1YIS0YSuADrLxMEvOsHAOOnqPpnCQwzpI", "1YS25NaSusOhD14csx_X3o7pOLV7O94W0", "1YckIaq9izDodDdn0ZRJp22BHbwWyZuP9", "1Z2gUL1wiPJu_nO2iFFj7P3N8BSC4tvRK", "1Z657o90pTykl9XGzdool3CgnlhY73cKk", "1ZEv_2O2BLvpNptNfqeqVDwaPGtGc7rdO", "1ZHQ_BPJdw46eKylTVVZeEa_94DrQw3o6", "1ZvDDup2w6kEM7hpdJFWbTFn_OVS2w9jK", "1Zzsa3hw6O9y7u2RbQlb94TOoo7ODr0dg", "1_9sZzG2nmqAMvurejqCO2qUCgOYxVeUL", "1_ja16R7xsYs9hMN3zaMGTshCj_KYSyFl", "1_wDPamhnMuCJ9fHImCmtNk_m473uD30G", "1a2dpQfbJ8MB_CS4Q7bgjaPKHvovkZ7GK", "1a9xA8mJuWSALa1cRvlvoHKOLG3WoIf2o", "1aF_pI3nUf2mgkskxr7NbIZWOqB9-CK05", "1aIdXMfs9y3M0MmwiyMWXhKEhSn41JGPW", "1aK-onxi_GVSsn5bBe1EkQM-SYQn2jR_b", "1aNo0q3xtVE_nz_YNKCUWNQSIVii_25xO", "1b2qVJ3eULTBdX2zM5SoN1jJC54atOZ6k", "1b6JEsyCcNzDJolOR_80CfGZdoxO3PkcC", "1bBqUdGyYrH_2PlQqVrJZpwEByEqS8IzE", "1bLZjUN06GGnu8zo1oVTXjO6mJRva4QeX", "1b_5D6ShfRMcTddHBCG3lfI1XpYPHv6AN", "1c6EedPBAmMVfoSy2ZXHJSBK0fZwXtBei", "1cUcMiuElWXws6VKbIfOshsN46_WuS7rb", "1cbFiEyEJrw3xrtapCrN0Lp_F0qLGwZE-", "1chy1_thEH1YSpfXr4zP_c-mkXqacSV6R", "1cv5Qrg3GHRfsI96m5faNBIjH6Kl7WHk6", "1cxqUBL77WUeaxw9SEvWo07JI5XhvNdNi", "1dDD70VVKiqc5l7_E3UowEw-cKZrUxti8", "1dYgxC9zYILbYB8EBZ2E6c-U9e6SQxLay", "1dcxpUOMn8xJczU4vY0k6X8OAx40I77S0", "1dpaDzOSYWTizeZplJt896OExld96rcWu", "1ds91_1yGmxCXRyNthIu5yRsF6Es3ntGz", "1e0tqQiH3RlWFR1PKbaBHVKCcvOXCng0a", "1eCenZn0GnYo-E8Afl9rLZWfTIU71Z4Ww", "1eTRXCPu2IRpxeLmS1tE8KY5eifaduDB-", "1eeWoOkyiAcwEFfBMPJ6kIuD_lKrWbUYj", "1f30LX63-rZoQs7httm-ottcV9N6JkHzY", "1f4UzVIDQuMtqa0fCtr94EhRNbeUPDpak", "1fH9jATME9oJriZ1TQhUgQFEZ4byJJvR9", "1fTmbV1JWx5VdmmZmTanTUXUfVdP0Aptr", "1fTrdaeWO9UBsJQ3YG0qhQ9Ltvntv8dWK", "1fx1n9oYEZfH1Q3NEghntYFmlw-g6B1x8", "1fzlbGFAhisBozNTUohM2BJ7_DIUUIFxw", "1g0JluCwYDcvL5DbIlaB0NZrN_n4WIkfJ", "1g2jH-ff_xoQV0TmmWB4XLn31GLoRZa4u", "1g58kB4f-awCFIDn4I0zDDJ-JzuhJ0GzC", "1gKDyr9pPhZMERUz8HzM4F5BNVKgvqlhG", "1gUYY7UIWe_4joQIIgFtArR5D_VY7KR8Q", "1giIeYZ2TtXWJcO5OHCOj-b7XuZOsMeoV", "1gq0mC5gYy9pXzoyHL88qVS6gqyfnZ3dE", "1gqQ26v-Ed1nn--oBnlUVMheixPONEu81", "1h0X69PiH-KJ59Jt8FlNsoFirNehSlYGe", "1hAkOXhd47OQ0gWuoxnmIBe-wapxLNEHZ", "1hBi1aBpI_aYXEMvRGWsWBbEFNKCmnrZh", "1hHqJ58FUt3_66nKMoMRIRqi-KMYthLTb", "1hIo_tLPJZSwjrbRxW-kCjXE51cfNWVMn", "1hJQW57ORjbvq0r2-CDUzb8WE3XJ6aBSp", "1hRFklEHkwW3f4-iO-vP_vw58jwx2rNB9", "1hdLsOj1wAx1OVcU-A7tIhCJqtZSx3evH", "1hgedu2DujYwMfPXJoIMLv2SjAbG5g7Ab", "1hpnt_b4nIPhJ4w-5F7YhHjzlO147WI-7", "1hzdUaOHfBbfWRP-nhnZR553xcFkxjo89", "1iFwadvPm_Tlap-am99STgBzolPyFnAnY", "1iLifiyHwq8r9b1ZIHG_Z9s7kqcJ3HOKM", "1iLpLZ3eNCdmT0xwI4C7XudM1eC41NJ4R", "1iTgNeTnWDT0W2HZM5OLVei14pFp6DRNk", "1ijGN9wv62rWq0mYL8wuU9jCM9Y82GF0d", "1ioqbaCiVkjmwsPSCQZSexqJXdD5VC1UJ", "1irxH6V_AH5zP7XpY4VmcviRbEGtXzTQP", "1j55ZrqEjVkZG5vFgCBL69rV7-u1-N_hm", "1jH7atYzY_ae1yL443HRLjNm_Ie2DYFWH", "1jLAQMso-citcUcYThTlesGzbbh3XsKAm", "1jUcO2TPWn0UXAb66iktbTRPMyTB8AmPp", "1jx7RUdVcZpbrcBYBwJ-pztwZM3p0Rwjd", "1k3K1x9AzoaDyl91svPlWap_rkneLfOGK", "1kIprqz0mPuxwSp5FiSnvsutBiDjsFP3l", "1kenwxR0CZ1WDVV0ohMG8SBeYPnSS6J97", "1knSLjgtgeLG6vqB_8WKDnBN0L3Vwle_T", "1lFAnDRkVbIlemP1iAq3LKR5JHrbaK4p6", "1lN_5tUqrOfQ9OUYpMkq9-XIBFvXFsemT", "1lTami3Hn9NZWZe6CIYenuksK4o4T_EKP", "1lXw_cTBKTruZ0RkYJkej0HBDeabxhGk0", "1l_j6kviV7WPNZMqQWur4G-bvzK6yj21U", "1lmwEPCm3Gy0fhgD4zHLr748cz0SEIqC_", "1lnJU71OiGDbVhyv6nl-2jdS_egH5HWws", "1lsl-h6WnFD3Ce6w9f9b2mkXZ-MrlfUwF", "1lu-J9VE7HqwrDgofCq61rMnEuFCrfP_e", "1mH1D8lKbBKkN0abiVey01o3f5oOoXXSR", "1mJz02mmZOLtYSLvzVmzsFswX4OmWY9fk", "1mS6PltmSwoMb8KveGrWBsepod7mT2Uw7", "1mTbTpSLCMNOXiQdR-V9VsSZl15WAvI3q", "1mXLHJ8xIjKiXzl3MnXYtZHJ7en3_IiSg", "1mXoip1Lk4Ra9vGXFxJCXW50yFSIcEviJ", "1mf_sU5ilRPCCGgXNbnTlDWhRgM7Up1Dj", "1miHwZt7XBAL-eCaUvFdEMRXYslwU7XfS", "1mkGE8l85HbocGiU1PCZkcLB61jWPohPV", "1mxiL8B3MfCDVs_vJnQTi3z_13-I4m4q_", "1myhflnphVn7cHHbH9Z8mBHdhTzoLO9pl", "1n9CIO7PkUP-5xwooyycIops9P8348dTO", "1nEm1w1sng9ub5HA27aXoiCthh3ZszVHE", "1nHNsAeMHLUPNOBhVoWD3LwxCiHt0c4F8", "1nOfKyn4PiN2xpKUkftNYH6BnS8zVTEw8", "1nQMVSTz8W1tO1cY_AFlEHEiIgdcrxoac", "1nSu6-qu9Pl7n_YhOIswdlnTsFo8WHTC1", "1ncnGxjxeByQol1hGfQlLuxdCCGGIOdws", "1neEpG0_legDfB2eSK_X34FKhmb4nZDf_", "1njJL6KlE81oG0uLCJrudNJFlrXjv-3XL", "1norrbBiIYWimathc9yeqd8o9NVCIn2CS", "1nsy1wYi-XGeUFQXHtCDTwk5dIVLo2TGZ", "1nvAqkbUOTmsweH1FF7WeN0dk1BXoqbv2", "1ny7miTuix8AeUaajBFNjTiQ0xcUWEF8N", "1oBK3lYm2_0i8Un15D_bjzHeiZt7ylOpd", "1or_hvbwle07d6h1Gb7VNsotQAvJdIc93", "1osZ2Ao6HPrTlvQZzK5v6C4elfguANPEh", "1p9zj3pMZ-7siugmEdqBFcQ0qVTekwQ_E", "1pZ3MYb0TH1zot5jNtKpxY9sXOn-dP05Y", "1pj8k03u73PwmIgarq5X465WcXPtuxEu4", "1pkjNj-i-wvgTIEYHJ31oZZgdiKAdzCfl", "1pmNP0gmjr0nNW14HbXDxCz_Oc3KsWcsm", "1puzWfYr8Sj3O_jaJ7bmUOz8ngYcHojkJ", "1q-Uye6Is0LwbMXUS35XgjjHCp6cl1q1P", "1qBAI7SSxmMFRoVVQdUg_a8K-mCFgL2QN", "1qS-6B3CfoPvU3syu9DnkGPqaBt7YA5_N", "1qeNbf4R_fw5UJEAzWVx85q1rbCV35xfD", "1rLHm42AahT3oS0_77M81IMU3VoZeR1jp", "1rSWxOq3G-lAHnyM_wTB0eJ1-NO_3XRo4", "1rWIDz0sb00bOOhDWaMKN0CTND9e5j2xR", "1rhmDUSY9yuDVnABxLZEyfs7_tt7yFCKy", "1rlt6E_XWpAcha3BdAh8vkdcuD2fVkuOn", "1sFkYOubwkyb0B-UvZSZR39k_TNWwPFI2", "1sRovY-Zj9R6AJFfov-BlQEgViY7KWXQA", "1skuNJCM-i0-dHs1wSZh_08KvbTqPMsUe", "1soEbrH6RKurP-o-qqBeddQ2uDzzTM-xW", "1spohouart_D-78PI3rfc8VxmIgM_-Hm9", "1sqYlVXMWhkSM49PrzSu-2LnFBehfDjr_", "1t56uP2NZrG5xxefhDshIprr0GUTOAJ5U", "1tPjXQMObrZPeyEslWwux53OA_J_wL1Ms", "1tRuCVCjEGZJUvSaF-zcl7U1VrTPbUsLK", "1t_B38jkMCq3zhbU6HrwFFEJbNismX67d", "1tawGjV1MJVTKiksASOJBT2SFBD5-TAF9", "1trKgLEzUhd8NOxn6tIh6GS-gBBHCmSaR", "1twyqaTFTj3MS1QrJqgIWoh5ZRJk_HQ3w", "1tzNrliP6Fobh4mHMNHONfrCkRxB4L2T-", "1u1oj6Q_R9q8G5i1-bPIxcTrRQeAiQea2", "1u2TBrq8EIyz0B8Ey6zJcZbnaGcZBqZDv", "1u8vGaf4kgPeHCsVCuE6FbpLRolirqmBt", "1uO7fYhZuK3paGEUM7ndojeexhWI_Lek0", "1uQMkJgNXW53KIxuS3GpPS3QVe1hdqRE3", "1uUNV6PyRVrq7nuoVcO168x8300-30SPw", "1uYLqfgtRyPeGYYRzWXps614ly0JSssiH", "1uZKpGZh3H_HIGfFFdHxLfloVmZ9uNwee", "1uiWU-j--cy3n6SsS-eYCmjie1LVEzIFL", "1ulN4E193veSARk6pIjJHeqojvCxkvfP7", "1un0FcCTXLlCoaYDSpQT0UDTeF5CG4iWv", "1ut9VoSh99OU3pGaeCTKYWpW5s-PNI2pt", "1uuso9IHUdGVve58_m-egE0GbfhsZ0Q5_", "1vG0KW6LCe2c3kSG7UwgHMXT_1eyufW8n", "1vY_dllpaNMa9bMTCDdvb-fHv21Hv7Z94", "1vcVBHKpvuTpoXjPfRoV4E_dqrGFLB9wu", "1vztq1oB5IXFA8DAdIEib6A31wXcDdrK4", "1w46Ff4zQ0cdnxJ-GGX_TI1qFfZwH9ui0", "1wD7DkHOiDpszEY0QUG7dJDIXYwr9Rnmb", "1wDfT5x4x2rrGvtfwH_CAaLVN0KdBSgDc", "1wUCN16jF05Pmxcxx4WiYd24dXOoOqRZ4", "1wzyj8ooa4y6olp9Tw-Cfy71fMqkkLn0n", "1xE1ggJ_VQYn6PLkXgRuen4tEHVT3-BP_", "1xFOEH8CWZqnprGrDqXkHCsBuyi-fc68Q", "1xQeyAqXItide8AAslmW73D0xJhZeisC_", "1xj2JmrKLqI3LatWfBiIfrT5ExEj_ZrJB", "1xtKFBH6ZXY_g18bqgc0Tn8Ytt5SykVxg", "1y7spPA-RwEKvlSgl2CLW1vuSQuXG5nMG", "1yH0gd8i3SRI1hN9kna8HMpXen0VB_aJC", "1yK433c6LXS0FbqxoG7phu-uorduTqwvQ", "1yVpasj9y3YmYBNRd7tqnuKfSHXTJbfV5", "1y_abwsPmgqdCP-eg5lFlBg4-Ijao0GWh", "1ydHqyR6iCT5w-_U5PcyFaPhGOgotCMLq", "1yeHvvGlY3kXTTG6HDFZtYhdn11x0HR0B", "1yk_eza6ruOq6M1eCQv31TZUagJ1eL-tn", "1yt9lAyigqdrWYbRQglOCRz_zMlsF0XbE", "1yu511RSbO-ffNhG_JPpHo4Aal3c3dYdu", "1z4ZYtsf8VyEFMsYqv3B34CgKab_arOoi", "1z4sQXXJSemgD545Wptm0pIcia-TH3R2s", "1z5PPD2Nj9IRPPT7zTxtcic64yleYFg-X", "1zGVJEKU8JVQwAZB_HDLsyJQiQRK6ELnU", "1zIOl9J1-0ohN4fRnISCbxRY-nX80rGpQ", "1zIZzU2YXVtzFnjo21h4n0SlvfjYkxQB5", "1zSZz3TA7vnjbsPeB831kg9R3E3F4Uh-g", "1zXRb_ytdlPyyPog60Ujo5NPUIlVhgbVr", "1zgvH2k1M1Pfi6zl1cuxa8rq9KKJUhqRs"]);
+const BANQUE_META = {"syncedAt": "2026-12-12T13:25:14Z", "totalBanque": 99, "totalGlobe": 16};
+const JOURNAL_CDN_IDS = new Set(["1-42pUYH4eH8l79PVkavnqZKvLUnXVdp_", "1-GkFibR3H_sJkbcxsG62noRIjkVCq9ws", "1-YBg50E4jo4LnGZ-IRQAFjURF0yDB2G9", "1-ZtWSvhxj0Cr1eq5z5MnpoNmc5XZQCoc", "1-fsV2LlttcJQgDqjwGQoVFin_8L97tXF", "1080uGkOF65D9IGu6LJUBD8xjOYZnnTPe", "10A_0VyzhunhozW8M-OR1ehkrMwtcgLak", "10ElXJMxamSoaTu4YstatT9dmteabzm6F", "10T4o_gXuRaxEsRPmerucSzgTxeOlb1Q9", "10XiSDxcba-7zOTYdWVzzOWYOpZMU8V9p", "10ZnlJ31mGjFaxMbn3mbQNfyNzCg-1fAd", "10h1A587fXDmMAcGuqJpdpKsmRdV2gADR", "10l5fkpld1z3Ycd7sAlSxsfi_3QJmreFM", "10tooKSMtCIY3DyE0tGQJJNlDZyoGmMx_", "112GzAjr4-fUzrrb7FLa0YvfP5eFlpKr7", "11ISgCD9tpEFi_TnkEF0VvcjjqEzKdejo", "11Or6H5oI9mqFMylVYtgNEg1qpj7UxW3S", "11e1Rb7njBNX6stUB3UvcK7Us8eBbjfBj", "11imXeQPhRPc6PN1Ap0oOeG9R4DeZgBIC", "11weoqBVB2czjZ0mW1_62PXRt3WGIdRVA", "12Uifk35tgXGrRZQegCDwFlT05rKZ4jC9", "12crgjCau6J8mVkgpYmRgtW5PulU805he", "134A_1rNdNfiq3fOzPaIiKmKafVvKKTmK", "13SFv8YmhMLLIhdDH77ViyBDjSDO263AV", "14FDIS4wNHs2qwYs416JND7QIbOE6_1bY", "14KllfuieEQ1CoXGOSrnlbJol11tsRONo", "14NpbLk8cjMZl-u3gimlYNsvWq2OInRro", "14eg_fGvhJiiDuOgRgmsY8HF0X6nQdhWj", "14zTuxZG14OgWBS1PfbtF9k2yinQbmzqV", "158OMVlqLQeI9VrpHgYdQc0rjTD-wBXwt", "15BMvtSPs75zggrYnOMrtbpbWR1J3Ip79", "15DVz33cLLeGdc4FTImOEl74nT5zd2tZd", "15QhE0lPed_kK_AhIMH8YyDCPwZFyiUj1", "15cyospQyElojWNvCV0YS_pyxMFNDX29_", "15vzWdow6hWWXooggCKGJ-VeArFDbkcf5", "163CPZhVjRrZHSZtT-BawKKQp1ZGn5Lz0", "164HzkMBcZq4E2OQjqdQXyEHWybi20pwo", "167BaGjVnUR0wpIkGt1JNaLht8Cs7I5bT", "169GopoXXjgDs0JSZhjfjB6mu2mSoIlhT", "16O4ddTjOO7Q_zG_ZXrDBhSrb-7SfYP2m", "16PSFOKtOS5PhORhbJwRaagtiwNGduVGc", "16YvFqPhYJEHUk_WxGRYuSvq9Mu3R66RN", "16gfMyOAM8uPvl3Otq1HMqo4NlcN7fCtV", "16kOyaOUUCWWApkIHkTmxXoDa1hLVvC_z", "175_XbvLvzKg4tMYIZpNcqSnfsoxYeD1c", "17AD-_dNF0fpks9Hqe3918mQSKZVxjFv7", "17D8Wg8fgYvsDLAb_H5KVpvw6TVc8o7jD", "17THy-ojym03qQ-EC-u_6FOYkxEBvQETP", "17aTNePkyCEcvrWs0UlkrI3yIKITtxGxt", "17bNiBXN_UvP8WqNulp4jSral0PXRZ6en", "17hqAIavzlcJloqfOa3vk5YZO54lev40P", "17yHG96aIhQJotYriTfZBIKXXlPXON0w_", "183kmUmHZku95wagpWy6Y3H_MeW3ogpNL", "186kBxJkD5PZ-puR8tHC5OJML3YHkMbSU", "18UtOXYRe-Z2d5MToM3tRt2vCFc-Tk1Y1", "18xvMV9ctUQxPx4SNKQw_j-T-xkKvFpw_", "194ANhNhvWIiTovP5JHfWrDV_p-jCDf40", "195DdBIBZwq5OR-OA9iyflZKgVK2vtv6Y", "19HOHXg8aZDYcowXP7Yf4eDoLBSz8gm-T", "19Llv0ebV_vIt45gRZykzrTB5a_acAMI8", "19PgaLpQlapVH9uCD9XO_WDLLyfsmJoof", "19bt3R6LLBd5ZkFsGm7K_rPM3Fd1wRrgM", "19cXih3NII2964A_xBcmhnjCpalSSv_gH", "19tkjq4KSOHFLkNDzX_m_Ne1ORJoTTugG", "1A-0pbXcos-im6XiZtIICqtFoGL2mKop2", "1AKsSd8ZEwNzQq3_hlKpM-54XX6ylMSLa", "1AVK9I0TytGc-WLo_jbaOdbzjrnsmuT7m", "1Ap5qNKdUCk_mM_FbDE8-mKGEQzvTqii3", "1ApHMp38NBAHJKGs6um_Z1uv5oPGlDKFJ", "1AsVKMs4g5olNsD_pfY8XuMCC90Otk5mR", "1B7VSz3wd9RWx0AXCOuUglwLlQvAXks0U", "1BAhUa6c8mJqQKMQuEItYLN_UdWVMTgVZ", "1BiqkZze0BRiXP9bJ0rYqJwNOwkrfSc02", "1C6NlhLH5WX1Kh0MgrRv4wjmcxKpf7iDQ", "1CJWLR9dBzAkgkrEUEMR5E-iYM7eRkyYe", "1CbuRpOf0FOfK4R4Zx_umYlIos__vRMIk", "1Cfd-bbWbHxGGKKMr9UJ9u4a5fYoRa7GP", "1ClIRPcYquHaaDgLIn3DkZOUq_zoXH8VJ", "1CnUjEHUmWKwW8CTrFvMDZjH20URvGkAD", "1CqM18ngBlvhTLt3fSaPMRiqQVEbo3UiW", "1D3o717My8Qmn3NY5yvBrJnaeMYXYn6xe", "1DBCHXU5rLmM2M31z--oYq5176Zhts6Ze", "1DHi8-uFFCCSDEbOWScqNzXB8MTyybkOd", "1DOrnHeOFCN8gbOkRS3y-kSGQLK6IoaFz", "1DWIEkNITQUg97pPwVp13e8Nh3WIfOYF6", "1DiY7YcodsKwjpyDmvurzYwBbM29hR9HN", "1DtmfQ_Q4iq560_3J2Ecf-zBHgITjUyEm", "1DzCDc2rmHk87sUbXWbg4wkQN0ty2dkM1", "1E17wx0Pk-K0IVTRqQehAB6geXBqS7rET", "1EOL1hTBRegbdJmHKe9Um4beIHqaC0QN8", "1EcJfaLMY3IP9g0dG7e7mRs4gdTzElPwa", "1EdivpuwqgvQQGSW3KrYYYzaoIDjFgOF2", "1EemRdmfhXD6l_YGTvcfbX-a5UXUA3qVB", "1EtMAwgpxWIZnwekMlesjKSqnT9k-GaZX", "1EvJx5JIGqDqWKzBahiq3IzndNkAKQmgO", "1F6lrgZE_IUDhszibrzvk60PGCfpxNS4E", "1F9Z9ZdJqcQIsnpdUsN-LyO4n0upVufhM", "1FNlS7IdA1mrkem6xS5mLa0QDTS78Q508", "1FgDdj7JOU_ssK_mLEycZp5G77mkUBlzm", "1FgY5HgrH9jKfKzsMGGSNX-7BsVC1hhA2", "1Fj_fAmNC-cnFkUzIFRGJDt4dDtMPApiS", "1GLeFzvDObFvyRzrrVzCoOzKyTCoMevky", "1GT8A0RKhRFFuanb41JLqgECQhVPZtESV", "1G_pJVIcIZanWlzR2McAIrlfCWjuzcHHd", "1Gmh3iZ-e6yHjih7ixTlfBINRU10hRcX8", "1H3kkxlnIIzJjcejPoHAWFALeCIsP-Tem", "1H8EjWIqy8zvlgFD2nAHj6XOlLCUz_3NE", "1H970JS_B8gTA41kN3mo8Sruh8_0lqgpN", "1H9wLp_SQRNBWXcolApS-HSpt5aEx4CYM", "1HAJohfE_h8TJmKbY99PBHyosWBI-rDnJ", "1HovOabf6H0Kesrv0KlmZj_ZsqwKy9EoF", "1Hrb2Y5PRHM-jtMWvG0kQbDtDk4gU8KJE", "1I60OBT3mQReSm5k4YlUzlTFKzeiEd0RF", "1I9kSLb__QYNBZS-cEUmCDGDII-u900Ln", "1IFbFo39mmOpW8gavT_Id-erybhh01tSK", "1IINC0bA8l4BLvQTfoJ3g36yBs82jEGA6", "1IMu4cO9hZXVFqgC9qIIKf0bFAYasidtm", "1ImHdtOAAY0rfQiXMfD9XBBsbJ8s_ckwS", "1Iz5Fex2X4fKd5BI7Qra5uyJ-7JfRBiuo", "1J08Hf3ll2Wg5Ss9Ixu1Z-DcBdnCxgX8h", "1JInZnQSYNohzRG2qB96RlPpmCo17KBwC", "1JTPrFHgFgWC1gHinEFaEikzK-D8VhHiq", "1JWL1up1ozLwvl2bj8EG_fvzDvZ1xcyPv", "1JiCTulI9oNyVt6pTTQhp4CZWHpvBaYyj", "1JouO7XNHXL3DKR2XoIu2C1sPWoApGxj-", "1JuewiRLnUNuufBa3jQT41QY5UIRVlkK_", "1K0Ipd7FGYS7Cds-jzLnKmb5TKKKVu57b", "1K9K4u_GsGYoUUPeL1fzsyCAfYALo__2K", "1KUIjk9V3m6h2pjAHDEEHeL4NpTRUWz4_", "1KWKMMm57ySeZzkY2tjkVl_RTbGueDxap", "1KhEqtvAu3-_oDlUxCZSVo-TMB8RQl3jv", "1LHkgiPQtEGjrft8vKgMVU_zB8sFlhh9x", "1LHrljCujiITqmKeTPSsErjvbOtOp0dbR", "1LITeRTmMwi97rd7ydBnr5ZQsQ9MnocZ4", "1LVjofQoQiBU_lzoubzyXUFe6KHyYdJ9M", "1M6f3qtxJkg0EUKLKQAYviKqegV0GIDB1", "1MC31ximGjj6PCw4ntX199aLKFlhlqQYj", "1MJg_En2FuvIodkPKxDAbSadqTsBeYyB9", "1MK_Y18WPJio6JY1fCaCoIm5i33scgr4Q", "1MYenZ33dkJTPMC4GviGIr0QNuXSJ_mcr", "1M_xPIfgqlYr895vFqp_I5jVdIRHwrwjc", "1MrH3bVkZm7ZrURWI58QKm_UXrzZ8WL0-", "1NMpRnlbYPslmvAIsMaszMZuU8vQnNILb", "1NfA4_qvxmCSMJAdOdw5Mvlfhxl4qkzB6", "1NjqgYvVnJnbYu7ZbDGJP3_x9XaANuA5o", "1NnWm5exkhxzZFouBnS8oAbWliI6QHPWY", "1Og8LtBLdRZpn7er8NW0UDSCwSMFzIxUU", "1OgXzLiipuYL1Uan-y0jDd6F6i5PvrcKS", "1Ooa1uvYHWe4fjA465dcE-JwSxDQdsIcL", "1OqfNGHWY2okky3gq7wpYslzi4qaGEie3", "1P4XXPoosKC6l1TM79oH1ejTGVkzDQqda", "1P4eMC78_srK7DeYbKIZF5Io-aMcuSQjv", "1PBQs43p2Kr2R8rQR0ULJ1RNj4lqtztv7", "1PYF9ywEXITggUzC4e3rQyFQXhrZEpQLE", "1PoCuApiA5LCK5RSOsw91mD9HBjZFGeB2", "1QI-P3MAUGc52qTu67o0-IlhUgCZMiygL", "1QRERkck0F8aMtzJTn6kfv3fR_WgnBteO", "1QbeEdQJEbLNG43PvYr5DSBZ9BMkFkQx0", "1QhdlPzNQ_7QNPTTM7JZZ6AjIWukC1eJX", "1QnvdgiqNfCVisstnqmrHX4W63xWGfBkJ", "1QqJV3F6vYQYTi0z7F6pnYC6eSM1eNiNC", "1R4vcrz1dQs0RzhBdUaB5N1lgJc2ghXJ8", "1R6M_EFm_46wxKbI1zs7VQUY4IMzptj7Z", "1R9vNrchFX-YYxf2kV2wMumeOPMZ9OxTH", "1RA6BqnjL2GB9ZCbcsAvmphzwgTuS9fva", "1RCJmA4_jAi6i32jfecfNe5bZJbeND3s4", "1RCZ8gmafUTNeXgFtRF9jv2CiFp8P_LcJ", "1RIjya6mhPD56WRFVE4qU-10VwNpws5zr", "1RKg8ygKsy8g8lVPo6DwhWnS-RPX-TSRy", "1RNvLP5maymg5BlnJxTInlKD3enR6uS10", "1RRC4JanFcJ_vIjDhf-cI02pJl0Wy9lBw", "1R_j4vPbDlCpoJg7rpwht8-sb5HExzcVY", "1RildLsk6VAU1Jj5MxUDuI44g_R71e9qL", "1SWHxjQKKkS23MgdvC3LbJQf-wy1VGQyZ", "1SXoMw2F-tBInto6uwPlB4FcBP0NFh2UC", "1Sfs098WCH-w_I8JRx6UiGdu9IEVpAXBN", "1Shf6KhuS3VFbD1HkaR8Nhz3T3GsCsTIp", "1SjMu0Dz7E8xOsV-yB9qSc4lyBdrezgoh", "1SpxSJNWxKHCsgU7U2sYUBGghjycgBZTZ", "1SxC5wxRG4QIRfW2pCDGqYu9WmFWBegFz", "1Sy4uqJF_ldLS_jr41Ka9tNei1gmnJe7j", "1TY9_-ZDBjLXQ9LxcW9-a41cO4ljgc2UJ", "1UAItHXMe8MgGIMQyloDN7KLhyNlOAQKf", "1UDQvyhWbHagnpMCZlhj-bAxUiei3CWKX", "1UNllFpD8rIdpMoMLmZXR7eCdz-JoaN8p", "1UY4hP-cpmNfS1EvT0tA_MYeAk-MPhDor", "1UhjaHh8I9n4oPqzFHhikQeSS8PbHYaCN", "1Ukq376hdGJ0cY__R52FsKzzy5V6o_o8X", "1VAAJrpKlhUZ7aRENlom7kus677ZmpxpQ", "1VR2j-4iQ7vytR8vyL0LGENYVVN5bSYu7", "1VlD664cDYRWXaTnpTsNf9UKR86gNZ0Ws", "1WSF459ZqzyKWsSFtvbbV2t2Iv8hcN5ft", "1WXu6W9FlX_UI3cvbIA4Il59CYX2jA7TC", "1WpdJBb-bbNYjzciCIM9EPhaytTNWo5AP", "1Wpic-Px6oECUrmSN0nA-uX88mXpkio8q", "1Wu-hji50aQPdHQ5NcgWmIxWdCeetFLgW", "1WuC_3K8RNZniywU4re5I35QA0dj7qQO1", "1Wx-LUd1_Q8lnv5WvVYXY0OU2iYqFoTT1", "1X2QJeIH-d0xUAvH-PjtvnfvncnxrQPnD", "1XWijUTavbDotuY19NVPlt-72bBZoPiHJ", "1Xa26WzrG82Sr3tzBt4KSbVUo-SP9B9pe", "1Xce8hIgt6zSydbLCLOGWplLEE4EraKmd", "1XuTO2zu0ct4_I-tmlp-Y5JOUQRD7--fe", "1XwByu4VrQSrjZRpY2xc2sSpORZjOhV24", "1Y5vC9nsobUdrHKkN2PGlZhMdp6bCcgGu", "1YIS0YSuADrLxMEvOsHAOOnqPpnCQwzpI", "1YS25NaSusOhD14csx_X3o7pOLV7O94W0", "1YckIaq9izDodDdn0ZRJp22BHbwWyZuP9", "1Z2gUL1wiPJu_nO2iFFj7P3N8BSC4tvRK", "1Z657o90pTykl9XGzdool3CgnlhY73cKk", "1ZEv_2O2BLvpNptNfqeqVDwaPGtGc7rdO", "1ZHQ_BPJdw46eKylTVVZeEa_94DrQw3o6", "1ZvDDup2w6kEM7hpdJFWbTFn_OVS2w9jK", "1Zzsa3hw6O9y7u2RbQlb94TOoo7ODr0dg", "1_9sZzG2nmqAMvurejqCO2qUCgOYxVeUL", "1_ja16R7xsYs9hMN3zaMGTshCj_KYSyFl", "1_wDPamhnMuCJ9fHImCmtNk_m473uD30G", "1a2dpQfbJ8MB_CS4Q7bgjaPKHvovkZ7GK", "1a9xA8mJuWSALa1cRvlvoHKOLG3WoIf2o", "1aF_pI3nUf2mgkskxr7NbIZWOqB9-CK05", "1aIdXMfs9y3M0MmwiyMWXhKEhSn41JGPW", "1aK-onxi_GVSsn5bBe1EkQM-SYQn2jR_b", "1aNo0q3xtVE_nz_YNKCUWNQSIVii_25xO", "1b2qVJ3eULTBdX2zM5SoN1jJC54atOZ6k", "1b6JEsyCcNzDJolOR_80CfGZdoxO3PkcC", "1bBqUdGyYrH_2PlQqVrJZpwEByEqS8IzE", "1bLZjUN06GGnu8zo1oVTXjO6mJRva4QeX", "1b_5D6ShfRMcTddHBCG3lfI1XpYPHv6AN", "1c6EedPBAmMVfoSy2ZXHJSBK0fZwXtBei", "1cUcMiuElWXws6VKbIfOshsN46_WuS7rb", "1cbFiEyEJrw3xrtapCrN0Lp_F0qLGwZE-", "1chy1_thEH1YSpfXr4zP_c-mkXqacSV6R", "1cv5Qrg3GHRfsI96m5faNBIjH6Kl7WHk6", "1cxqUBL77WUeaxw9SEvWo07JI5XhvNdNi", "1dDD70VVKiqc5l7_E3UowEw-cKZrUxti8", "1dYgxC9zYILbYB8EBZ2E6c-U9e6SQxLay", "1dcxpUOMn8xJczU4vY0k6X8OAx40I77S0", "1dpaDzOSYWTizeZplJt896OExld96rcWu", "1ds91_1yGmxCXRyNthIu5yRsF6Es3ntGz", "1e0tqQiH3RlWFR1PKbaBHVKCcvOXCng0a", "1eCenZn0GnYo-E8Afl9rLZWfTIU71Z4Ww", "1eTRXCPu2IRpxeLmS1tE8KY5eifaduDB-", "1eeWoOkyiAcwEFfBMPJ6kIuD_lKrWbUYj", "1f30LX63-rZoQs7httm-ottcV9N6JkHzY", "1f4UzVIDQuMtqa0fCtr94EhRNbeUPDpak", "1fH9jATME9oJriZ1TQhUgQFEZ4byJJvR9", "1fTmbV1JWx5VdmmZmTanTUXUfVdP0Aptr", "1fTrdaeWO9UBsJQ3YG0qhQ9Ltvntv8dWK", "1fx1n9oYEZfH1Q3NEghntYFmlw-g6B1x8", "1fzlbGFAhisBozNTUohM2BJ7_DIUUIFxw", "1g0JluCwYDcvL5DbIlaB0NZrN_n4WIkfJ", "1g2jH-ff_xoQV0TmmWB4XLn31GLoRZa4u", "1g58kB4f-awCFIDn4I0zDDJ-JzuhJ0GzC", "1gKDyr9pPhZMERUz8HzM4F5BNVKgvqlhG", "1gUYY7UIWe_4joQIIgFtArR5D_VY7KR8Q", "1giIeYZ2TtXWJcO5OHCOj-b7XuZOsMeoV", "1gq0mC5gYy9pXzoyHL88qVS6gqyfnZ3dE", "1gqQ26v-Ed1nn--oBnlUVMheixPONEu81", "1h0X69PiH-KJ59Jt8FlNsoFirNehSlYGe", "1hAkOXhd47OQ0gWuoxnmIBe-wapxLNEHZ", "1hBi1aBpI_aYXEMvRGWsWBbEFNKCmnrZh", "1hHqJ58FUt3_66nKMoMRIRqi-KMYthLTb", "1hIo_tLPJZSwjrbRxW-kCjXE51cfNWVMn", "1hJQW57ORjbvq0r2-CDUzb8WE3XJ6aBSp", "1hRFklEHkwW3f4-iO-vP_vw58jwx2rNB9", "1hdLsOj1wAx1OVcU-A7tIhCJqtZSx3evH", "1hgedu2DujYwMfPXJoIMLv2SjAbG5g7Ab", "1hpnt_b4nIPhJ4w-5F7YhHjzlO147WI-7", "1hzdUaOHfBbfWRP-nhnZR553xcFkxjo89", "1iFwadvPm_Tlap-am99STgBzolPyFnAnY", "1iLifiyHwq8r9b1ZIHG_Z9s7kqcJ3HOKM", "1iLpLZ3eNCdmT0xwI4C7XudM1eC41NJ4R", "1iTgNeTnWDT0W2HZM5OLVei14pFp6DRNk", "1ijGN9wv62rWq0mYL8wuU9jCM9Y82GF0d", "1ioqbaCiVkjmwsPSCQZSexqJXdD5VC1UJ", "1irxH6V_AH5zP7XpY4VmcviRbEGtXzTQP", "1j55ZrqEjVkZG5vFgCBL69rV7-u1-N_hm", "1jH7atYzY_ae1yL443HRLjNm_Ie2DYFWH", "1jLAQMso-citcUcYThTlesGzbbh3XsKAm", "1jUcO2TPWn0UXAb66iktbTRPMyTB8AmPp", "1jx7RUdVcZpbrcBYBwJ-pztwZM3p0Rwjd", "1k3K1x9AzoaDyl91svPlWap_rkneLfOGK", "1kIprqz0mPuxwSp5FiSnvsutBiDjsFP3l", "1kenwxR0CZ1WDVV0ohMG8SBeYPnSS6J97", "1knSLjgtgeLG6vqB_8WKDnBN0L3Vwle_T", "1lFAnDRkVbIlemP1iAq3LKR5JHrbaK4p6", "1lN_5tUqrOfQ9OUYpMkq9-XIBFvXFsemT", "1lTami3Hn9NZWZe6CIYenuksK4o4T_EKP", "1lXw_cTBKTruZ0RkYJkej0HBDeabxhGk0", "1l_j6kviV7WPNZMqQWur4G-bvzK6yj21U", "1lmwEPCm3Gy0fhgD4zHLr748cz0SEIqC_", "1lnJU71OiGDbVhyv6nl-2jdS_egH5HWws", "1lsl-h6WnFD3Ce6w9f9b2mkXZ-MrlfUwF", "1lu-J9VE7HqwrDgofCq61rMnEuFCrfP_e", "1mH1D8lKbBKkN0abiVey01o3f5oOoXXSR", "1mJz02mmZOLtYSLvzVmzsFswX4OmWY9fk", "1mS6PltmSwoMb8KveGrWBsepod7mT2Uw7", "1mTbTpSLCMNOXiQdR-V9VsSZl15WAvI3q", "1mXLHJ8xIjKiXzl3MnXYtZHJ7en3_IiSg", "1mXoip1Lk4Ra9vGXFxJCXW50yFSIcEviJ", "1mf_sU5ilRPCCGgXNbnTlDWhRgM7Up1Dj", "1miHwZt7XBAL-eCaUvFdEMRXYslwU7XfS", "1mkGE8l85HbocGiU1PCZkcLB61jWPohPV", "1mxiL8B3MfCDVs_vJnQTi3z_13-I4m4q_", "1myhflnphVn7cHHbH9Z8mBHdhTzoLO9pl", "1n9CIO7PkUP-5xwooyycIops9P8348dTO", "1nEm1w1sng9ub5HA27aXoiCthh3ZszVHE", "1nHNsAeMHLUPNOBhVoWD3LwxCiHt0c4F8", "1nOfKyn4PiN2xpKUkftNYH6BnS8zVTEw8", "1nQMVSTz8W1tO1cY_AFlEHEiIgdcrxoac", "1nSu6-qu9Pl7n_YhOIswdlnTsFo8WHTC1", "1ncnGxjxeByQol1hGfQlLuxdCCGGIOdws", "1neEpG0_legDfB2eSK_X34FKhmb4nZDf_", "1njJL6KlE81oG0uLCJrudNJFlrXjv-3XL", "1norrbBiIYWimathc9yeqd8o9NVCIn2CS", "1nsy1wYi-XGeUFQXHtCDTwk5dIVLo2TGZ", "1nvAqkbUOTmsweH1FF7WeN0dk1BXoqbv2", "1ny7miTuix8AeUaajBFNjTiQ0xcUWEF8N", "1oBK3lYm2_0i8Un15D_bjzHeiZt7ylOpd", "1or_hvbwle07d6h1Gb7VNsotQAvJdIc93", "1osZ2Ao6HPrTlvQZzK5v6C4elfguANPEh", "1p9zj3pMZ-7siugmEdqBFcQ0qVTekwQ_E", "1pZ3MYb0TH1zot5jNtKpxY9sXOn-dP05Y", "1pj8k03u73PwmIgarq5X465WcXPtuxEu4", "1pkjNj-i-wvgTIEYHJ31oZZgdiKAdzCfl", "1pmNP0gmjr0nNW14HbXDxCz_Oc3KsWcsm", "1puzWfYr8Sj3O_jaJ7bmUOz8ngYcHojkJ", "1q-Uye6Is0LwbMXUS35XgjjHCp6cl1q1P", "1qBAI7SSxmMFRoVVQdUg_a8K-mCFgL2QN", "1qS-6B3CfoPvU3syu9DnkGPqaBt7YA5_N", "1qeNbf4R_fw5UJEAzWVx85q1rbCV35xfD", "1rLHm42AahT3oS0_77M81IMU3VoZeR1jp", "1rSWxOq3G-lAHnyM_wTB0eJ1-NO_3XRo4", "1rWIDz0sb00bOOhDWaMKN0CTND9e5j2xR", "1rhmDUSY9yuDVnABxLZEyfs7_tt7yFCKy", "1rlt6E_XWpAcha3BdAh8vkdcuD2fVkuOn", "1sFkYOubwkyb0B-UvZSZR39k_TNWwPFI2", "1sRovY-Zj9R6AJFfov-BlQEgViY7KWXQA", "1skuNJCM-i0-dHs1wSZh_08KvbTqPMsUe", "1soEbrH6RKurP-o-qqBeddQ2uDzzTM-xW", "1spohouart_D-78PI3rfc8VxmIgM_-Hm9", "1sqYlVXMWhkSM49PrzSu-2LnFBehfDjr_", "1t56uP2NZrG5xxefhDshIprr0GUTOAJ5U", "1tPjXQMObrZPeyEslWwux53OA_J_wL1Ms", "1tRuCVCjEGZJUvSaF-zcl7U1VrTPbUsLK", "1t_B38jkMCq3zhbU6HrwFFEJbNismX67d", "1tawGjV1MJVTKiksASOJBT2SFBD5-TAF9", "1trKgLEzUhd8NOxn6tIh6GS-gBBHCmSaR", "1twyqaTFTj3MS1QrJqgIWoh5ZRJk_HQ3w", "1tzNrliP6Fobh4mHMNHONfrCkRxB4L2T-", "1u1oj6Q_R9q8G5i1-bPIxcTrRQeAiQea2", "1u2TBrq8EIyz0B8Ey6zJcZbnaGcZBqZDv", "1u8vGaf4kgPeHCsVCuE6FbpLRolirqmBt", "1uO7fYhZuK3paGEUM7ndojeexhWI_Lek0", "1uQMkJgNXW53KIxuS3GpPS3QVe1hdqRE3", "1uUNV6PyRVrq7nuoVcO168x8300-30SPw", "1uYLqfgtRyPeGYYRzWXps614ly0JSssiH", "1uZKpGZh3H_HIGfFFdHxLfloVmZ9uNwee", "1uiWU-j--cy3n6SsS-eYCmjie1LVEzIFL", "1ulN4E193veSARk6pIjJHeqojvCxkvfP7", "1un0FcCTXLlCoaYDSpQT0UDTeF5CG4iWv", "1ut9VoSh99OU3pGaeCTKYWpW5s-PNI2pt", "1uuso9IHUdGVve58_m-egE0GbfhsZ0Q5_", "1vG0KW6LCe2c3kSG7UwgHMXT_1eyufW8n", "1vMRQaTPImJu9_Orfvp8yDDe-rpGWr192", "1vY_dllpaNMa9bMTCDdvb-fHv21Hv7Z94", "1vcVBHKpvuTpoXjPfRoV4E_dqrGFLB9wu", "1vztq1oB5IXFA8DAdIEib6A31wXcDdrK4", "1w46Ff4zQ0cdnxJ-GGX_TI1qFfZwH9ui0", "1wD7DkHOiDpszEY0QUG7dJDIXYwr9Rnmb", "1wDfT5x4x2rrGvtfwH_CAaLVN0KdBSgDc", "1wUCN16jF05Pmxcxx4WiYd24dXOoOqRZ4", "1wzyj8ooa4y6olp9Tw-Cfy71fMqkkLn0n", "1xE1ggJ_VQYn6PLkXgRuen4tEHVT3-BP_", "1xFOEH8CWZqnprGrDqXkHCsBuyi-fc68Q", "1xQeyAqXItide8AAslmW73D0xJhZeisC_", "1xj2JmrKLqI3LatWfBiIfrT5ExEj_ZrJB", "1xtKFBH6ZXY_g18bqgc0Tn8Ytt5SykVxg", "1y7spPA-RwEKvlSgl2CLW1vuSQuXG5nMG", "1yH0gd8i3SRI1hN9kna8HMpXen0VB_aJC", "1yK433c6LXS0FbqxoG7phu-uorduTqwvQ", "1yVpasj9y3YmYBNRd7tqnuKfSHXTJbfV5", "1y_abwsPmgqdCP-eg5lFlBg4-Ijao0GWh", "1ydHqyR6iCT5w-_U5PcyFaPhGOgotCMLq", "1yeHvvGlY3kXTTG6HDFZtYhdn11x0HR0B", "1yk_eza6ruOq6M1eCQv31TZUagJ1eL-tn", "1yt9lAyigqdrWYbRQglOCRz_zMlsF0XbE", "1yu511RSbO-ffNhG_JPpHo4Aal3c3dYdu", "1z4ZYtsf8VyEFMsYqv3B34CgKab_arOoi", "1z4sQXXJSemgD545Wptm0pIcia-TH3R2s", "1z5PPD2Nj9IRPPT7zTxtcic64yleYFg-X", "1zGVJEKU8JVQwAZB_HDLsyJQiQRK6ELnU", "1zIOl9J1-0ohN4fRnISCbxRY-nX80rGpQ", "1zIZzU2YXVtzFnjo21h4n0SlvfjYkxQB5", "1zSZz3TA7vnjbsPeB831kg9R3E3F4Uh-g", "1zXRb_ytdlPyyPog60Ujo5NPUIlVhgbVr", "1zgvH2k1M1Pfi6zl1cuxa8rq9KKJUhqRs"]);
 const _origGetDriveThumbUrl = typeof getDriveThumbUrl === 'function' ? getDriveThumbUrl : (id, w=1200) => `https://drive.google.com/thumbnail?id=${id}&sz=w${w}`;
 getDriveThumbUrl = window.getDriveThumbUrl = function(driveId, width = 1400) {
   if (driveId && JOURNAL_CDN_IDS.has(driveId)) return `https://journal.placeandera.com/media/${driveId}.jpg`;
@@ -588,6 +588,61 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte",
         "labelEn": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-13-traineau-bois-flotte-portage-lauzes-plat.jpg",
+        "r2Url": "media/sujets/S-14/S14-13-traineau-bois-flotte-portage-lauzes-plat.jpg",
+        "code": "13 · Traîneau de bois",
+        "fileName": "S14-13-traineau-bois-flotte-portage-lauzes-plat.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Traîneau de bois flotté et portage de lauzes plates sur la dune côtière de la baie de Skaill",
+        "labelEn": "Traîneau de bois flotté et portage de lauzes plates sur la dune côtière de la baie de Skaill"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-14-outillage-neolithique-orcades-pics-bois.jpg",
+        "r2Url": "media/sujets/S-14/S14-14-outillage-neolithique-orcades-pics-bois.jpg",
+        "code": "14 · Pics en bois",
+        "fileName": "S14-14-outillage-neolithique-orcades-pics-bois.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie",
+        "labelEn": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
+        "r2Url": "media/sujets/S-14/S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
+        "code": "15 · Collecte des patel.",
+        "fileName": "S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Collecte des patelles, poissons et bois flotté à marée basse par les anciens et enfants de Skara Brae",
+        "labelEn": "Collecte des patelles, poissons et bois flotté à marée basse par les anciens et enfants de Skara Brae"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-16-interieur-habite-skara-brae-autour-foyer.jpg",
+        "r2Url": "media/sujets/S-14/S14-16-interieur-habite-skara-brae-autour-foyer.jpg",
+        "code": "16 · Aîné, mère enceint.",
+        "fileName": "S14-16-interieur-habite-skara-brae-autour-foyer.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)",
+        "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-17-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "r2Url": "media/sujets/S-14/S14-17-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "code": "17 · Le passage couvert",
+        "fileName": "S14-17-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique",
+        "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
       }
     ],
     "code": "S-14",
@@ -5635,6 +5690,234 @@ const BANQUE_SUJETS = [
     "lon": -59.985,
     "linkedPlaceId": "louisbourg",
     "baseHearts": 28
+  },
+  {
+    "shots": [],
+    "code": "S-87",
+    "title": "Metepenagiag et les barrages à saumon mi'kmaq",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Comment une clôture de bois tressée dans le courant nourrissait-elle tout un village saison après saison pendant trois mille ans ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Vallée de la Miramichi (Mi'kma'ki), Nouveau-Brunswick, v. 500 av. n. è.–XVIe siècle",
+    "approach": "Ouvrir au ras de l'eau à la jonction des deux bras de la Miramichi, suivre l'entonnoir du barrage en pieux jusqu'aux claies de fumage et à l'intérieur du wigwam d'écorce.",
+    "site": "Metepenagiag (Red Bank), rivière Miramichi, Nouveau-Brunswick, Canada",
+    "mapPlan": "Golfe du Saint-Laurent → baie de Miramichi → confluence des rivières Petite Miramichi du Sud-Ouest et du Nord-Ouest (46.9422, -65.8086).",
+    "howTo": "Coupe hydraulique d'un barrage de pêche (fish weir) en V guidant la montaison du saumon vers la chambre de capture à marée descendante.",
+    "lat": 46.9422,
+    "lon": -65.8086,
+    "linkedPlaceId": null,
+    "baseHearts": 29
+  },
+  {
+    "shots": [],
+    "code": "S-88",
+    "title": "Les portages d'écorce du Wolastoq",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Comment un réseau de rivières et de sentiers forestiers reliait-il la baie de Fundy au Saint-Laurent grâce à une embarcation qu'un seul porteur pouvait hisser sur ses épaules ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Bassin du fleuve Wolastoq (Saint-Jean), Nouveau-Brunswick, v. 1500–1650",
+    "approach": "Partir de la récolte printanière de l'écorce de bouleau blanc, suivre la couture aux racines d'épinette, puis accompagner une famille franchissant le grand portage de Grand-Sault.",
+    "site": "Grand-Sault (Malabeam) et vallée du Wolastoq, Nouveau-Brunswick, Canada",
+    "mapPlan": "Baie de Fundy → fleuve Wolastoq → portage de Grand-Sault → rivière Madawaska et lac Témiscouata vers le Saint-Laurent (47.0508, -67.7419).",
+    "howTo": "Anatomie éclatée d'un canot d'écorce de bouleau : feuille unique d'écorce, varangues de cèdre blanc cintrées à l'eau chaude, couture watap et scellement à la résine.",
+    "lat": 47.0508,
+    "lon": -67.7419,
+    "linkedPlaceId": null,
+    "baseHearts": 30
+  },
+  {
+    "shots": [],
+    "code": "S-89",
+    "title": "L'Anse aux Meadows · La forge de tourbe",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Comment une expédition venue du Groenland a-t-elle fondu le premier fer d'Amérique dans un four d'argile en l'an 1021 à la pointe de Terre-Neuve ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Pointe nord de Terre-Neuve, détroit de Belle-Isle, vers 1021",
+    "approach": "Partir d'un rivet de fer rouillé et d'une noix de caryer retrouvés dans la tourbe, reconstruire les maisons de mottes herbeuses, puis montrer la coulée du fer des marais.",
+    "site": "L'Anse aux Meadows, péninsule Great Northern, Terre-Neuve-et-Labrador, Canada",
+    "mapPlan": "Atlantique Nord → Groenland → détroit de Belle-Isle → baie d'Épaves et terrasses de L'Anse aux Meadows (51.5956, -55.5333).",
+    "howTo": "Chaîne pyrotechnologique du fer des marais (bog iron) : récolte du minerai dans la tourbière, bas fourneau d'argile au charbon de bois et martelage des rivets navals.",
+    "lat": 51.5956,
+    "lon": -55.5333,
+    "linkedPlaceId": null,
+    "baseHearts": 16
+  },
+  {
+    "shots": [],
+    "code": "S-90",
+    "title": "Maisons-longues wendat et agronomie des Trois Sœurs",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Comment nourrir et loger mille cinq cents habitants dans un bourg palissadé sans charrue, sans bétail ni engrais animal ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Wendake (Huronie) et vallée laurentienne, Ontario / Québec, v. 1450–1600",
+    "approach": "Franchir la triple palissade de pieux, traverser l'allée centrale enfumée d'une maison-longue de trente-cinq mètres, puis sortir dans les champs de buttes des Trois Sœurs.",
+    "site": "Wendake (entre le lac Simcoe et la baie Georgienne), Ontario, Canada",
+    "mapPlan": "Grands Lacs → baie Georgienne → plateau agricole de Wendake et réseau de sentiers inter-villages (44.7336, -79.8453).",
+    "howTo": "Coupe symbiotique d'une butte agricole des Trois Sœurs (tuteur de maïs, fixation d'azote par le haricot, paillis vivant de courge) couplée à la coupe thermique d'une maison-longue.",
+    "lat": 44.7336,
+    "lon": -79.8453,
+    "linkedPlaceId": null,
+    "baseHearts": 17
+  },
+  {
+    "shots": [],
+    "code": "S-91",
+    "title": "L'Habitation de Québec face au premier hiver",
+    "collection": "Grands tournants & Révolutions",
+    "themeKey": "turning",
+    "question": "Comment un comptoir de bois serré au pied du cap Diamant a-t-il survécu au gel du fleuve et au scorbut grâce au remède d'arbre blanc transmis par les Autochtones ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Québec, vallée du Saint-Laurent, 1608–1635",
+    "approach": "Ouvrir sur la planche gravée par Champlain en 1613, entrer dans la cour fermée sous la tempête de janvier, puis suivre la préparation de la décoction salvatrice d'annedda.",
+    "site": "Place-Royale, Basse-Ville de Québec, Québec, Canada",
+    "mapPlan": "Golfe du Saint-Laurent → rétrécissement de Kébec au cap Diamant → pointe de la Basse-Ville (46.8128, -71.2025).",
+    "howTo": "Coupe de l'Habitation de 1608 (trois corps de logis en bois, galerie, magasin, pont-levis) et préparation de la décoction d'aiguilles et d'écorce d'annedda riche en vitamine C.",
+    "lat": 46.8128,
+    "lon": -71.2025,
+    "linkedPlaceId": null,
+    "baseHearts": 18
+  },
+  {
+    "shots": [],
+    "code": "S-92",
+    "title": "Les Forges du Saint-Maurice",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment un ruisseau gardé hors gel, du charbon d'érable et du fer de tourbière ont-ils produit les premiers poêles en fonte qui ont transformé l'hiver canadien ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Vallée du Saint-Maurice, près de Trois-Rivières, Nouvelle-France, v. 1738–1760",
+    "approach": "Suivre le minerai ramassé dans les marécages et le bois coupé en forêt jusqu'à la roue hydraulique abritée, puis assister à la coulée nocturne d'un poêle en fonte dans le sable.",
+    "site": "Forges du Saint-Maurice, Trois-Rivières, Québec, Canada",
+    "mapPlan": "Fleuve Saint-Laurent → rivière Saint-Maurice → ruisseau des Forges, tourbières ferrugineuses et forêts d'érables (46.4008, -72.6589).",
+    "howTo": "Coupe fonctionnelle du haut fourneau de 1738 : chargement par la passerelle supérieure, soufflets de cuir actionnés par roue hydraulique couverte et coulée en moules de sable.",
+    "lat": 46.4008,
+    "lon": -72.6589,
+    "linkedPlaceId": null,
+    "baseHearts": 19
+  },
+  {
+    "shots": [],
+    "code": "S-93",
+    "title": "Grand Portage et les canots de maître",
+    "collection": "Ressources & Routes du monde",
+    "themeKey": "resources",
+    "question": "Comment un canot d'écorce de onze mètres assemblé sans clou transportait-il quatre tonnes de cargaison à travers trois mille kilomètres de rapides vers l'Ouest ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Rive nord-ouest du lac Supérieur et Bouclier canadien, v. 1785–1820",
+    "approach": "Peser un ballot standard de quatre-vingt-dix livres, le charger dans un canot de maître de trente-six pieds, puis gravir à pied les quatorze kilomètres escarpés du Grand Portage.",
+    "site": "Grand Portage / rivière Pigeon, côte nord-ouest du lac Supérieur, frontière Ontario",
+    "mapPlan": "Montréal → rivière des Outaouais → baie Georgienne → lac Supérieur → sentier du Grand Portage vers le lac des Bois et l'Athabasca (48.0050, -89.5850).",
+    "howTo": "Schéma logistique du canot de maître (11 m) : répartition des 60 ballots de 90 lb, cadence de 45 coups de pagaie/minute et mécanique de portage au collier frontal.",
+    "lat": 48.005,
+    "lon": -89.585,
+    "linkedPlaceId": null,
+    "baseHearts": 20
+  },
+  {
+    "shots": [],
+    "code": "S-94",
+    "title": "Head-Smashed-In Buffalo Jump",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment les nations Niitsitapi guidaient-elles des centaines de bisons sur des kilomètres grâce au vent, au relief caché et à des lignes de pierres bien avant l'arrivée du cheval ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Piémont des Rocheuses (Porcupine Hills), Alberta, v. 1200–1700 (période pré-équestre)",
+    "approach": "Partir du bassin de pâturage à l'aube, suivre les coureurs à pied le long des couloirs de cairns jusqu'à la rupture invisible de la falaise, puis descendre au camp de fabrication du pemmican.",
+    "site": "Head-Smashed-In Buffalo Jump, près de Fort Macleod, Alberta, Canada",
+    "mapPlan": "Plaines de l'Ouest → contreforts des Rocheuses → plateau des Porcupine Hills et escarpement de grès (49.7061, -113.6244).",
+    "howTo": "Coupe topographique et éolienne de la chasse : bassin de rassemblement sous le vent, entonnoir de cairns sur 10 km, faux horizon masquant la chute de 11 m et chaîne du pemmican.",
+    "lat": 49.7061,
+    "lon": -113.6244,
+    "linkedPlaceId": null,
+    "baseHearts": 21
+  },
+  {
+    "shots": [],
+    "code": "S-95",
+    "title": "Áísínai'pi · Les falaises gravées Niitsitapi",
+    "collection": "Mythologies, Légendes & Sanctuaires",
+    "themeKey": "myths",
+    "question": "Pourquoi des générations d'aînés et de voyageurs Niitsitapi venaient-elles graver leurs visions et leurs récits dans les cheminées de grès de la rivière Milk ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Vallée de la rivière Milk (Writing-on-Stone), sud de l'Alberta, v. 1000–1750",
+    "approach": "Suivre le méandre encaissé bordé de cheminées de fée face aux collines Sweetgrass, puis approcher à quelques centimètres du grès tendre où la pointe d'os trace un grand bouclier sacré.",
+    "site": "Áísínai'pi (Writing-on-Stone), vallée de la rivière Milk, Alberta, Canada",
+    "mapPlan": "Prairies du Sud de l'Alberta → coulée de la rivière Milk → labyrinthe de hoodoos face aux collines Sweetgrass / Katoyissiks (49.0803, -111.6172).",
+    "howTo": "Lecture iconographique comparée d'une paroi de grès : technique d'incision et peinture à l'ocre, symbolique des boucliers protecteurs et préservation géologique sous surplomb.",
+    "lat": 49.0803,
+    "lon": -111.6172,
+    "linkedPlaceId": null,
+    "baseHearts": 22
+  },
+  {
+    "shots": [],
+    "code": "S-96",
+    "title": "Batoche et les charrettes de la rivière Rouge",
+    "collection": "Vie quotidienne & Métiers",
+    "themeKey": "daily",
+    "question": "Comment les familles métisses avaient-elles dessiné leurs terres en longs rubans riverains et conçu une charrette sans une seule pièce de fer réparable au milieu de la prairie ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Vallée de la rivière Saskatchewan Sud, Saskatchewan, v. 1875–1885",
+    "approach": "Partir de la rive de la Saskatchewan Sud pour lire l'alignement des lots riverains, entrer dans une maison en rondins blanchis à la chaux, puis démonter une roue en bois et cuir cru.",
+    "site": "Batoche, rivière Saskatchewan Sud, Saskatchewan, Canada",
+    "mapPlan": "Plaines centrales → rivière Rouge → piste Carlton → lots riverains étroits de Batoche sur la Saskatchewan Sud (52.7539, -106.1167).",
+    "howTo": "Double schéma : 1) Cadastre métis en longs rubans riverains (eau + bois + foin + voisinage) vs grille carrée ; 2) Roue évasée 100 % bois et cuir cru serré au séchage sans fer.",
+    "lat": 52.7539,
+    "lon": -106.1167,
+    "linkedPlaceId": null,
+    "baseHearts": 23
+  },
+  {
+    "shots": [],
+    "code": "S-97",
+    "title": "SGang Gwaay · Grandes maisons de cèdre haïdas",
+    "collection": "Cités & Civilisations anciennes",
+    "themeKey": "civilizations",
+    "question": "Comment les maîtres charpentiers haïdas fendaient-ils des cèdres géants pour ériger d'immenses demeures familiales sculptées face aux tempêtes du Pacifique sans scie d'acier ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Île Anthony (SGang Gwaay), archipel Haida Gwaii, Colombie-Britannique, v. 1750–1850",
+    "approach": "Arriver en pirogue de cèdre monoxyle dans l'anse abritée, longer la rangée monumentale de mâts et de pignons face à la mer, puis entrer autour du foyer encaissé un soir d'hiver.",
+    "site": "SGang Gwaay (Ninstints), sud de Haida Gwaii, Colombie-Britannique, Canada",
+    "mapPlan": "Océan Pacifique Nord → détroit d'Hécate → pointe sud de Haida Gwaii → anse abritée de SGang Gwaay (52.0986, -131.2219).",
+    "howTo": "Ingénierie du cèdre rouge géant : débitage de madriers avec coins en bois d'if et maillets de pierre, charpente à poutres massives emboîtées sans clous et pliage d'une boîte étanche à la vapeur.",
+    "lat": 52.0986,
+    "lon": -131.2219,
+    "linkedPlaceId": null,
+    "baseHearts": 24
+  },
+  {
+    "shots": [],
+    "code": "S-98",
+    "title": "Igloolik · Qarmaq, iglou et flamme du qulliq",
+    "collection": "Grandes prouesses & Ingénierie",
+    "themeKey": "prowess",
+    "question": "Comment garder une demeure lumineuse et tempérée par moins quarante degrés au-delà de la limite des arbres, grâce à la neige durcie par le vent, aux os de baleine et à une lampe de pierre ?",
+    "favoriteRank": "",
+    "addedToProd": false,
+    "eraPlace": "Île d'Igloolik, bassin de Foxe, Nunavut, v. 1300–1800",
+    "approach": "Passer de la nuit polaire balayée par le blizzard à la lueur dorée du qulliq à l'intérieur d'un qarmaq à charpente de baleine et d'un iglou de chasse, en suivant le flux de chaleur.",
+    "site": "Igloolik, bassin de Foxe, Nunavut, Canada",
+    "mapPlan": "Arctique canadien → détroit d'Hudson → bassin de Foxe et polynies libres de glace d'Igloolik (69.3761, -81.7997).",
+    "howTo": "Coupe thermodynamique d'un iglou et d'un qarmaq : dôme caténaire en spirale, tunnel d'entrée en siphon piégeant l'air froid en bas, glaçage isolant interne et bilan thermique du qulliq.",
+    "lat": 69.3761,
+    "lon": -81.7997,
+    "linkedPlaceId": null,
+    "baseHearts": 25
   }
 ];
 const EXTRA_PLACES = [
@@ -5763,7 +6046,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Grandes prouesses & Ingénierie",
-      "eraBadge": "Hadramaout · XVIᵉ s.",
+      "eraBadge": "XVIe siècle",
       "title": "Shibam",
       "location": "Vallée de l'Hadramaout · Yémen",
       "era": "Reconstruction fortifiée · v. 1532",
@@ -5785,7 +6068,6 @@ const EXTRA_PLACES = [
       "context": "Les murs diminuent d'épaisseur d'étage en étage pour alléger la charge : rez-de-chaussée aveugle pour le grain, salons ventilés par moucharabiehs au sommet et entretien régulier au lait de chaux.",
       "quiz": [
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel matériau principal compose les tours de sept étages de Shibam ?",
           "options": [
             "Le granit taillé",
@@ -5796,7 +6078,6 @@ const EXTRA_PLACES = [
           "explanation": "Le limon alluvial mêlé de paille séché au soleil offre une isolation thermique remarquable."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi le sommet des maisons-tours est-il blanchi à la chaux ?",
           "options": [
             "Pour réfléchir la lune",
@@ -5807,7 +6088,6 @@ const EXTRA_PLACES = [
           "explanation": "L'enduit de chaux imperméabilise les toitures et corniches exposées aux pluies saisonnières."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment la structure allège-t-elle son poids en montant ?",
           "options": [
             "Les murs s'affinent progressivement vers le haut",
@@ -5816,150 +6096,6 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "La réduction progressive de l'épaisseur des murs abaisse le centre de gravité de chaque tour."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "Quel événement de 1532–1533 a entraîné la reconstruction de la majorité des hautes maisons-tours actuelles de Shibam ?",
-          "options": [
-            "Une crue dévastatrice (*sayl*) dans le wadi, suivie d'une refondation fortifiée sous le sultan Badr Abu Tuwayriq",
-            "Un bombardement d'artillerie ottomane",
-            "La découverte d'un puits de sel à 1 000 m",
-            "Une éruption volcanique"
-          ],
-          "answer": 0,
-          "explanation": "Après la grande inondation de 1532–1533, la ville fut rebâtie de façon dense et surélevée derrière son rempart."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Pourquoi les habitants de Shibam ont-ils bâti des immeubles de 5 à 8 étages plutôt que d'étendre la ville dans la vallée ?",
-          "options": [
-            "Pour rester tous protégés sur une butte hors d'atteinte des crues et derrière un seul rempart contre les razzias bédouines",
-            "Pour capter la neige en hiver",
-            "Pour installer des ascenseurs hydrauliques",
-            "Parce que le terrain était une île volcanique entourée par l'océan"
-          ],
-          "answer": 0,
-          "explanation": "Se serrer sur un tertre surélevé fortifié protégeait à la fois des inondations soudaines du wadi, des pillages et du gaspillage des terres irriguées."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Comment appelle-t-on le maître-maçon traditionnel qui édifie ces tours de 30 mètres sans plan papier ?",
-          "options": [
-            "Le Sthapati",
-            "Le Mu'allim",
-            "Le Mambo",
-            "L'Upagile"
-          ],
-          "answer": 1,
-          "explanation": "Le *Mu'allim* maîtrise par tradition orale l'épaisseur dégressive des murs de terre crue et la répartition des charges."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Comment s'organisent verticalement les étages d'une maison-tour familiale à Shibam ?",
-          "options": [
-            "Un seul grand hall vide de 30 m de haut",
-            "Rez-de-chaussée sans fenêtres pour grains et bétail, étages médians pour les hôtes, étages supérieurs aérés pour la vie familiale et les femmes",
-            "Chaque étage appartient à une guilde militaire différente",
-            "Les animaux vivent sur le toit et la cuisine est à la cave"
-          ],
-          "answer": 1,
-          "explanation": "Cette hiérarchie verticale préserve la fraîcheur, la sécurité au sol et l'intimité lumineuse au sommet."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Quel bois local très dur et résistant aux termites sert aux poutres, colonnes et serrures sculptées de Shibam ?",
-          "options": [
-            "Le bois d'ilb (jujubier sauvage de l'Hadramaout) et le tronc de palmier",
-            "Le chêne de Normandie",
-            "Le sapin baumier d'Acadie",
-            "Le séquoia géant"
-          ],
-          "answer": 0,
-          "explanation": "Le jujubier (*Ziziphus spina-christi*, appelé *ilb*) offre un bois dense indispensable aux planchers, moucharabiehs et linteaux."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Grâce à quel aménagement architectural les femmes pouvaient-elles rendre visite à leurs voisines sans descendre dans la rue ?",
-          "options": [
-            "Un tunnel souterrain inondé",
-            "Des nacelles suspendues à des grues",
-            "Des barques sur un canal",
-            "Des passerelles et terrasses communicantes reliant le sommet de plusieurs maisons-tours"
-          ],
-          "answer": 3,
-          "explanation": "Les terrasses hautes blanchies à la chaux formaient un véritable réseau social aérien réservé aux femmes et aux familles."
-        },
-        {
-          "category": "Œil de l'Historien · Anachronismes",
-          "q": "Quel élément détruirait la fidélité historique d'une vue de Shibam au XVIe siècle ?",
-          "options": [
-            "Un bloc de béton armé gris, un climatiseur en façade ou des câbles électriques",
-            "Un artisan polissant un dôme blanc à la chaux",
-            "Un moucharabieh sculpté en bois d'ilb",
-            "Un âne chargé d'outres d'eau au pied d'un mur trapézoïdal"
-          ],
-          "answer": 0,
-          "explanation": "Toute l'unité architecturale de Shibam au XVIe siècle tient à la terre crue *madar*, à la chaux *nura* et au bois d'*ilb*."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Pourquoi les ruelles de Shibam sont-elles tracées de manière étroite, sinueuse et coudée ?",
-          "options": [
-            "Parce que les maçons n'avaient pas de cordeau",
-            "Pour projeter de l'ombre fraîche toute la journée et briser l'élan d'éventuels assaillants à cheval",
-            "Pour faire passer des galions",
-            "Pour suivre d'anciennes voies ferrées"
-          ],
-          "answer": 1,
-          "explanation": "L'étroitesse des passages maintient l'air frais au pied des tours en plein désert tout en facilitant la défense urbaine."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Comment l'enduit imperméable de chaux vive (*nura*) est-il rendu lisse et étanche sur les toitures ?",
-          "options": [
-            "Il est longuement battu puis poli à la main avec des galets lisses",
-            "Il est vitrifié au chalumeau",
-            "Il est peint à l'acrylique",
-            "Il est recouvert de goudron pétrolier"
-          ],
-          "answer": 0,
-          "explanation": "Ce polissage patient au galet referme les microfissures de la chaux et fait ruisseler les averses rares mais violentes."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Quel produit réputé de la région accompagne les pains plats au *tannur* et les dattes dans l'Hadramaout ?",
-          "options": [
-            "Le miel sauvage de fleurs de jujubier (*ilb*), célèbre dans toute la péninsule Arabique",
-            "L'huile de baleine",
-            "Le beurre de yak",
-            "Le sirop d'érable"
-          ],
-          "answer": 0,
-          "explanation": "Le miel d'*ilb* des vallées de l'Hadramaout est depuis des siècles l'un des plus prisés du Moyen-Orient."
-        },
-        {
-          "category": "Transports d'époque",
-          "q": "Quels animaux assuraient le transport des marchandises entre Shibam, le port de Mukalla et le désert ?",
-          "options": [
-            "Les caravanes de dromadaires et d'ânes",
-            "Les traîneaux à bœufs sur glace",
-            "Les pirogues à balancier",
-            "Les buffles d'eau"
-          ],
-          "answer": 0,
-          "explanation": "Les pistes chamelières reliaient la vallée intérieure de l'Hadramaout aux ports de l'océan Indien."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Que deviennent les matières organiques sèches grâce aux toilettes traditionnelles à séparation des tours de Shibam ?",
-          "options": [
-            "Elles sont jetées dans un fleuve permanent",
-            "Elles alimentent des machines à vapeur",
-            "Elles servent à fabriquer la chaux",
-            "Elles sèchent séparément des liquides et tombent dans un réceptacle au pied du mur pour servir d'engrais agricole"
-          ],
-          "answer": 3,
-          "explanation": "En climat hyper-aride, la séparation gravitaire immédiate des liquides et des solides permettait un recyclage agricole sans odeur."
         }
       ],
       "worksheet": {
@@ -5997,7 +6133,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Engineering Feats",
-      "eraBadge": "Hadhramaut · 16th c.",
+      "eraBadge": "16th Century",
       "title": "Shibam",
       "location": "Wadi Hadramawt · Yemen",
       "era": "Fortified Reconstruction · c. 1532",
@@ -6208,7 +6344,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Ressources & Routes du monde",
-      "eraBadge": "Labrador basque · XVIᵉ s.",
+      "eraBadge": "XVIe siècle",
       "title": "Red Bay · La lumière en baril",
       "location": "Détroit de Belle-Isle, Labrador · Canada",
       "era": "Saisons baleinières basques · v. 1550–1600",
@@ -6230,7 +6366,6 @@ const EXTRA_PLACES = [
       "context": "Plus brillante et moins fumeuse que le suif, l'huile de baleine du Labrador alimentait l'éclairage urbain, le savon et le traitement des draps en Europe de la Renaissance.",
       "quiz": [
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "À quoi servait principalement l'huile produite à Red Bay au XVIe siècle ?",
           "options": [
             "À éclairer les lampes d'Europe et traiter la laine",
@@ -6241,7 +6376,6 @@ const EXTRA_PLACES = [
           "explanation": "L'huile de baleine était le combustible d'éclairage le plus recherché d'Europe."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel indice archéologique couvre encore le rivage de Saddle Island ?",
           "options": [
             "Des tuiles rouges basques en terre cuite",
@@ -6252,7 +6386,6 @@ const EXTRA_PLACES = [
           "explanation": "Les baleiniers apportaient des tuiles rouges du Pays basque pour couvrir leurs fours et ateliers."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Quelle épave célèbre de 1565 a été fouillée sous l'eau glacée de Red Bay ?",
           "options": [
             "Le galion basque San Juan",
@@ -6261,150 +6394,6 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Coulé par une tempête en 1565, le San Juan a livré la charpente navale la mieux conservée du XVIe siècle."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "De quelle région d'Europe partaient chaque printemps les équipages qui exploitaient Red Bay au XVIe siècle ?",
-          "options": [
-            "Du Pays basque (ports de Pasaia, Saint-Jean-de-Luz, Orio, Saint-Sébastien)",
-            "De Venise et Tivoli",
-            "De Suède",
-            "Des Orcades écossaises"
-          ],
-          "answer": 0,
-          "explanation": "Forts d'un savoir-faire baleinier acquis dans le golfe de Gascogne, les marins basques traversaient l'Atlantique Nord jusqu'au Labrador."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Comment s'appelaient les fines chaloupes en chêne de 8 mètres lancées à l'aviron à la poursuite des baleines ?",
-          "options": [
-            "Les txalupak (chaloupes baleinières basques)",
-            "Les knarrs",
-            "Les jonques",
-            "Les gondoles"
-          ],
-          "answer": 0,
-          "explanation": "Quatre *txalupak* anciennes ont été retrouvées sous l'eau à Red Bay : rapides et légères, elles embarquaient un harponneur, un barreur et cinq rameurs."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Quel combustible gratuit permettait d'attiser le feu sous les chaudrons de cuivre sans épuiser tout le bois de la côte ?",
-          "options": [
-            "Du gaz naturel capté sous la mer",
-            "De la tourbe des Orcades",
-            "Les résidus de lard déjà frit (kretons / grattons) jetés directement dans le foyer",
-            "Du charbon importé du Pays de Galles"
-          ],
-          "answer": 2,
-          "explanation": "Une fois l'huile extraite, les morceaux de tissu adipeux grillés brûlaient avec une chaleur intense sous les chaudrons."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Comment les fondeurs purifiaient-ils l'huile bouillante avant de la mettre en barriques ?",
-          "options": [
-            "Avec des filtres chimiques en plastique",
-            "Par centrifugation électrique",
-            "En la gelant sur la banquise",
-            "En la versant dans des bacs remplis d'eau froide pour faire décanter toutes les impuretés au fond"
-          ],
-          "answer": 3,
-          "explanation": "Les impuretés coulaient dans l'eau tandis que l'huile pure flottait en surface, donnant une huile réputée pour brûler presque sans fumée noire."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quel métier spécialisé assemblait sur place les milliers de fûts étanches indispensables au voyage retour ?",
-          "options": [
-            "Les potiers d'amphores",
-            "Les souffleurs de verre",
-            "Les forgerons de chaudières",
-            "Les maîtres-tonneliers basques (upagileak) et leurs apprentis"
-          ],
-          "answer": 3,
-          "explanation": "Les douelles de chêne pré-façonnées arrivaient en bottes compactes à l'aller et étaient montées en barriques cerclées de coudrier sur Saddle Island."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Quelle boisson embarquée en grande quantité protégeait remarquablement les marins basques du scorbut ?",
-          "options": [
-            "Le cidre basque (sagarnoa), jusqu'à près de deux litres par homme et par jour",
-            "Le café sucré",
-            "Le lait frais de chamelle",
-            "L'eau distillée"
-          ],
-          "answer": 0,
-          "explanation": "Les contrats d'armement conservés dans les archives basques stipulent d'importantes rations quotidiennes de cidre naturel, source précieuse de vitamine C."
-        },
-        {
-          "category": "Œil de l'Historien · Anachronismes",
-          "q": "Quel équipement serait totalement anachronique sur une scène de chasse baleinière à Red Bay en 1565 ?",
-          "options": [
-            "Un harpon à main en fer forgé relié à une drogue en bois",
-            "Un canon-harpon explosif monté à l'étrave d'un navire à vapeur",
-            "Un four en pierres locales coiffé d'un toit en tuiles canal rouges",
-            "Une barrique de chêne cerclée de tiges de coudrier"
-          ],
-          "answer": 1,
-          "explanation": "Le canon-harpon industriel ne date que de la seconde moitié du XIXe siècle : au XVIe siècle, tout se jouait à l'aviron et au harpon lancé à la main."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "Quel document rédigé à Red Bay le 24 décembre 1584 est le plus ancien acte civil original conservé de l'histoire du Canada ?",
-          "options": [
-            "Le journal de Michel de Montaigne",
-            "Le testament du marin basque mourant Joanes de Echaniz",
-            "La charte de la Compagnie de la Baie d'Hudson",
-            "Le traité d'Utrecht"
-          ],
-          "answer": 1,
-          "explanation": "Conservé dans les archives notariales d'Oñati en Espagne, ce testament décrit avec émotion ses effets personnels, ses dettes et ses dons."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Pourquoi les archéologues retrouvent-ils tant de tuiles rouges méditerranéennes sur une île subarctique du Labrador ?",
-          "options": [
-            "Elles servaient de lest dans la cale des galions à l'aller, puis couvraient les toits des fours et ateliers contre le feu",
-            "Elles étaient moulées par les Inuits",
-            "Elles provenaient d'une villa romaine",
-            "Elles servaient d'assiettes jetables"
-          ],
-          "answer": 0,
-          "explanation": "À la fin de la saison, la place du lest de tuiles et de merrains dans la cale était remplacée par près de 1 000 barriques d'huile de baleine."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quelles espèces de baleines lentes et riches en épaisse graisse flottante chassaient les Basques dans le détroit ?",
-          "options": [
-            "La baleine franche de l'Atlantique Nord et la baleine boréale",
-            "Le cachalot des abysses tropicaux",
-            "Le rorqual bleu uniquement au canon",
-            "L'épaulard"
-          ],
-          "answer": 0,
-          "explanation": "Ces deux espèces nageaient près des côtes en migration d'automne et flottaient naturellement une fois harponnées."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Que se passait-il sur les stations de Red Bay après le départ des galions basques pour l'Europe à la fin de l'automne ?",
-          "options": [
-            "Des groupes autochtones Inuits et Innus fréquentaient les lieux et récupéraient clous de fer, outils et chaloupes",
-            "La station était démontée pierre par pierre",
-            "Des touristes venaient en paquebot",
-            "Une garnison suisse gardait les fours tout l'hiver"
-          ],
-          "answer": 0,
-          "explanation": "Les fouilles révèlent la présence régulière de campements inuits et innus réutilisant ingénieusement le métal et les matériaux laissés sur place."
-        },
-        {
-          "category": "Économie & Risques",
-          "q": "Quel danger majeur guettait les équipages qui restaient chasser la baleine boréale trop tard en novembre-décembre ?",
-          "options": [
-            "Être bloqués par la prise précoce des glaces de mer et contraints à un hivernage souvent mortel",
-            "La sécheresse des puits",
-            "Les attaques de cavalerie",
-            "La mousson tropicale"
-          ],
-          "answer": 0,
-          "explanation": "Plusieurs hivernages forcés par l'embâcle des glaces, comme en 1576–1577, ont été documentés par les archives notariales."
         }
       ],
       "worksheet": {
@@ -6442,7 +6431,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Resources & World Routes",
-      "eraBadge": "Basque Labrador · 16th c.",
+      "eraBadge": "16th Century",
       "title": "Red Bay · Light in a Barrel",
       "location": "Strait of Belle Isle, Labrador · Canada",
       "era": "Basque Whaling Seasons · c. 1550–1600",
@@ -6653,7 +6642,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Grandes prouesses & Ingénierie",
-      "eraBadge": "Acadie · XVIIᵉ–XVIIIᵉ s.",
+      "eraBadge": "XVIIe siècle",
       "title": "Les aboiteaux acadiens de Grand-Pré",
       "location": "Bassin des Mines, Acadie · Nouvelle-Écosse",
       "era": "Génie hydraulique acadien · v. 1680–1750",
@@ -6675,7 +6664,6 @@ const EXTRA_PLACES = [
       "context": "Après deux à trois ans de rinçage naturel par la pluie et la fonte des neiges, l'alluvion marine dessalée offrait des récoltes abondantes de blé, de pois et de foin sans épuiser le sol.",
       "quiz": [
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel est le rôle du clapet en bois caché dans le coffre de l'aboiteau ?",
           "options": [
             "Laisser sortir l'eau douce à marée basse et bloquer l'eau salée à marée haute",
@@ -6686,7 +6674,6 @@ const EXTRA_PLACES = [
           "explanation": "C'est une valve hydraulique automatique actionnée par la seule différence de pression de l'eau."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Qu'est-ce qui rendait les mottes de terre des digues si résistantes aux vagues ?",
           "options": [
             "Le ciment romain",
@@ -6697,7 +6684,6 @@ const EXTRA_PLACES = [
           "explanation": "Les racines entrelacées de la spartine armaient naturellement l'argile marine."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Combien de temps fallait-il à la pluie pour dessaler un nouveau pré endigué ?",
           "options": [
             "Deux à trois ans",
@@ -6706,150 +6692,6 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Deux à trois saisons de pluie et de fonte des neiges suffisaient à laver le sel du sol."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Quelle particularité naturelle de la baie de Fundy rendait le défi hydraulique des Acadiens unique au monde ?",
-          "options": [
-            "Les marées les plus hautes du monde (pouvant atteindre 14 à 16 mètres d'amplitude dans le Bassin des Mines)",
-            "Une eau bouillante volcanique",
-            "Des crues de fonte himalayennes",
-            "L'absence totale de marée"
-          ],
-          "answer": 0,
-          "explanation": "Les digues acadiennes devaient résister deux fois par jour à la poussée colossale des marées géantes de la baie de Fundy."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Pourquoi les Acadiens ont-ils préféré endiguer les marais salés plutôt que de défricher les collines forestières voisines ?",
-          "options": [
-            "Parce qu'il n'y avait aucune forêt en Nouvelle-Écosse",
-            "Pour élever des chameaux",
-            "Parce qu'il était interdit de couper un seul arbre",
-            "Une fois dessalées, les alluvions marines donnaient des terres profondes sans pierres ni souches, parmi les plus fertiles d'Amérique"
-          ],
-          "answer": 3,
-          "explanation": "Au lieu d'arracher des souches pendant une génération sur un sol acide et rocailleux, l'endiguement offrait en 2 à 3 ans un limon riche en blé."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Comment s'appelle la pelle étroite à lame ferrée tranchante conçue spécialement pour découper les briques de gazon de marais ?",
-          "options": [
-            "La chaquitaclla inca",
-            "La groma romaine",
-            "La ferre (pelle à marais / dyking spade)",
-            "Le trépan de Zigong"
-          ],
-          "answer": 2,
-          "explanation": "Sa lame longue et étroite tranchait net les racines entrelacées de spartine pour obtenir des mottes régulières qui s'imbriquaient comme des briques."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Comment était fabriqué le conduit souterrain (dalot) traversant la base de la digue de terre ?",
-          "options": [
-            "Avec un tuyau en fonte boulonné",
-            "Dans un gros tronc d'épinette ou de pruche évidé à l'herminette et refermé par des madriers chevillés en bois",
-            "En bambou géant",
-            "Avec une buse ronde en béton armé"
-          ],
-          "answer": 1,
-          "explanation": "Enfouis dans la glaise bleue privée d'oxygène, ces coffres en bois résineux se sont si bien conservés que des exemplaires du XVIIIe siècle ont été retrouvés intacts !"
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Qui organisait et bâtissait les grandes levées et les aboiteaux à Grand-Pré ?",
-          "options": [
-            "Des ingénieurs militaires venus de Rome",
-            "L'entraide volontaire des familles et voisins guidés par les anciens « maîtres d'aboiteaux », sans lourd système seigneurial",
-            "Une compagnie minière",
-            "Une armée d'esclaves impériaux"
-          ],
-          "answer": 1,
-          "explanation": "La solidarité communautaire acadienne mobilisait toute la paroisse aux grandes marées basses pour poser le coffre et fermer le chenal."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quel peuple autochtone entretenait des liens d'alliance, d'échanges et d'entraide étroits avec les Acadiens de Grand-Pré ?",
-          "options": [
-            "Les Mayas du Petén",
-            "La nation Mi'kmaq (sur son territoire ancestral du Mi'kma'ki)",
-            "Les Inuits du Groenland oriental",
-            "Les Shona du plateau"
-          ],
-          "answer": 1,
-          "explanation": "Les relations harmonieuses, commerciales et familiales entre Mi'kmaq et Acadiens ont marqué durablement toute l'histoire de l'Acadie."
-        },
-        {
-          "category": "Œil de l'Historien · Anachronismes",
-          "q": "Quel élément serait un anachronisme flagrant sur une reconstitution d'un chantier d'aboiteau en 1720 ?",
-          "options": [
-            "Une buse métallique ondulée, du béton gris ou une pelle mécanique",
-            "Des paysans découpant des mottes de spartine à la ferre",
-            "Des pieux et fascines de sapin stabilisant la vase",
-            "Un clapet en bois incliné se fermant sous la poussée de la marée montante"
-          ],
-          "answer": 0,
-          "explanation": "Toute l'ingéniosité acadienne reposait sur le bois local, l'argile bleue et l'armature végétale vivante de la spartine."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Quelles cultures et arbres fruitiers faisaient la renommée du paysage agricole de Grand-Pré dès le début du XVIIIe siècle ?",
-          "options": [
-            "Les oliviers et les orangers",
-            "Le riz inondé et le thé",
-            "Les dattiers et le sorgho",
-            "Le froment (blé), les pois, le lin, le chanvre et d'abondants vergers de pommiers à cidre"
-          ],
-          "answer": 3,
-          "explanation": "Les voyageurs comme Dièreville (1708) admiraient l'abondance des moissons de blé, des troupeaux et des pommiers en fleurs de Grand-Pré."
-        },
-        {
-          "category": "Transports d'époque",
-          "q": "Avec quels animaux et embarcations les familles acadiennes déplaçaient-elles le foin salé, la glaise et les récoltes ?",
-          "options": [
-            "Tracteurs à vapeur",
-            "Caravanes de chameaux",
-            "Éléphants de trait",
-            "Attelages de bœufs sous joug, charrettes à grandes roues de bois, civières à bras, canots d'écorce et barques côtières"
-          ],
-          "answer": 3,
-          "explanation": "Les bœufs tiraient les charrettes sur les chemins de digue tandis que les barques profitaient de la marée haute dans les rivières."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Où étaient implantées les maisons acadiennes en bois par rapport aux terres basses endiguées ?",
-          "options": [
-            "Sous terre à 50 mètres de profondeur",
-            "Sur les crêtes et rebords secs légèrement surélevés bordant le marais, à l'abri des plus hautes marées",
-            "En tours de huit étages",
-            "Au milieu de l'eau sur des îlots de basalte"
-          ],
-          "answer": 1,
-          "explanation": "Le village s'étirait en ruban sur la lisière haute (d'où le nom de Grand-Pré face à l'immense prairie gagnée sur l'eau)."
-        },
-        {
-          "category": "Économie & Histoire",
-          "q": "Vers quelles destinations les surplus de blé et de bétail du Bassin des Mines étaient-ils souvent expédiés par mer ?",
-          "options": [
-            "Vers le Japon",
-            "Vers la forteresse française de Louisbourg (Île Royale) ainsi que vers Boston et la Nouvelle-Angleterre",
-            "Vers l'Égypte",
-            "Vers le Pérou"
-          ],
-          "answer": 1,
-          "explanation": "Véritable grenier maritime, Grand-Pré commerçait sur les côtes atlantiques malgré les interdictions croissantes entre empires rivaux."
-        },
-        {
-          "category": "Œil de l'Historien · Sources",
-          "q": "Quel chercheur a démontré par l'archéologie de terrain toute la finesse technique des digues acadiennes dans *Sods, Soil, and Spades* ?",
-          "options": [
-            "J. Sherman Bleakney (complété par les fouilles de Jonathan Fowler)",
-            "Donald R. Hill",
-            "Tony Freeth",
-            "Klaus Schmidt"
-          ],
-          "answer": 0,
-          "explanation": "L'ouvrage *Sods, Soil, and Spades: The Acadians at Grand-Pré* a documenté scientifiquement l'anatomie exacte des aboiteaux anciens."
         }
       ],
       "worksheet": {
@@ -6887,7 +6729,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Engineering Feats",
-      "eraBadge": "Acadia · 17th–18th c.",
+      "eraBadge": "17th Century",
       "title": "Acadian Aboiteaux of Grand-Pré",
       "location": "Minas Basin, Acadia · Nova Scotia",
       "era": "Acadian Hydraulic Engineering · c. 1680–1750",
@@ -7098,7 +6940,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Cités & Civilisations anciennes",
-      "eraBadge": "Royaume shona · XIIIᵉ–XVᵉ s.",
+      "eraBadge": "XIIe – XVe s.",
       "title": "Grand Zimbabwe",
       "location": "Plateau de Masvingo · Zimbabwe",
       "era": "Apogée du royaume · XIIIe–XVe siècle",
@@ -7120,7 +6962,6 @@ const EXTRA_PLACES = [
       "context": "Sans angle droit rigide, la courbure continue des murs et leur léger fruit vers l'intérieur absorbent les tassements du sol tout en laissant filtrer les pluies tropicales entre les joints secs.",
       "quiz": [
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel liant maintient ensemble les blocs du Grand Enclos ?",
           "options": [
             "Aucun mortier : seul l'ajustement par gravité et le fruit du mur",
@@ -7131,7 +6972,6 @@ const EXTRA_PLACES = [
           "explanation": "La maçonnerie en pierre sèche repose sur le calibrage des blocs et l'inclinaison interne des parois."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment les carriers obtenaient-ils des dalles régulières dans les collines de granit ?",
           "options": [
             "Par choc thermique (feu puis eau) suivant l'exfoliation naturelle de la roche",
@@ -7142,7 +6982,6 @@ const EXTRA_PLACES = [
           "explanation": "Le chauffage au feu suivi d'eau détachait des feuillets réguliers sur les dômes granitiques."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "À quel grand réseau commercial Grand Zimbabwe était-il relié ?",
           "options": [
             "Aux ports de la côte swahilie et de l'océan Indien",
@@ -7151,150 +6990,6 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "On y a retrouvé perles de verre, céladon chinois et faïences persanes échangés via Kilwa et Sofala."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "Que signifie l'expression shona *dzimba dza mabwe* qui a donné son nom au Zimbabwe ?",
-          "options": [
-            "« Le port des galions »",
-            "« Le puits souterrain »",
-            "« La montagne de neige »",
-            "« Les maisons de pierre » (demeures royales et sacrées en granit)"
-          ],
-          "answer": 3,
-          "explanation": "Le nom moderne du pays vient directement des enceintes monumentales en pierre bâties par les ancêtres du peuple Shona."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Quelle structure pleine de 10 mètres de haut s'élève à l'intérieur de la Grande Enceinte comme symbole du pouvoir nourricier du roi ?",
-          "options": [
-            "La grande Tour Conique en blocs de granit appareillés à sec",
-            "Un obélisque d'une seule pierre",
-            "Un derrick en bambou",
-            "Un phare à lentille de Fresnel"
-          ],
-          "answer": 0,
-          "explanation": "La Tour Conique pleine évoque la forme des greniers à grains traditionnels, symbolisant la prospérité et la générosité royale du *Mambo*."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Quel motif géométrique décore le sommet extérieur du grand mur courbe de la Grande Enceinte ?",
-          "options": [
-            "Une double frise régulière de pierres disposées en chevrons (zigzag)",
-            "Des hiéroglyphes peints",
-            "Des tuiles vernissées bleues",
-            "Des gargouilles gothiques"
-          ],
-          "answer": 0,
-          "explanation": "La célèbre frise en double chevron couronne le mur principal sur plus de 70 mètres de longueur."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Dans quel type d'habitations vivaient réellement les familles et dignitaires à l'intérieur et autour des enclos de pierre ?",
-          "options": [
-            "Des tentes en toile de voile",
-            "Des maisons circulaires aux murs épais et polis de terre rouge-ocre (*daga*) coiffées de toits coniques en chaume",
-            "Des immeubles de huit étages",
-            "Des grottes creusées dans la glace"
-          ],
-          "answer": 1,
-          "explanation": "Les murs de granit formaient des écrans de prestige et des cours autour d'élégantes maisons rondes en terre *daga* soigneusement lissée."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Dans quelle pierre tendre ont été sculptés les huit célèbres Oiseaux emblématiques de Grand Zimbabwe ?",
-          "options": [
-            "La stéatite (pierre à savon)",
-            "L'obsidienne volcanique",
-            "Le marbre de Carrare",
-            "Le diamant brut"
-          ],
-          "answer": 0,
-          "explanation": "Perchés sur des monolithes, ces oiseaux en stéatite (*Shiri ya Mwari*) incarnaient le lien spirituel entre les ancêtres royaux et le ciel."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Sur quelles trois ressources complémentaires reposait la richesse du souverain (*Mambo*) de Grand Zimbabwe ?",
-          "options": [
-            "La chasse à la baleine, le cidre et la morue",
-            "Les tulipes, les moulins à vent et le hareng",
-            "L'argent du Mexique et la canne à sucre",
-            "Les grands troupeaux de bœufs Sanga, l'agriculture (sorgho/millet) et le contrôle du commerce de l'or et de l'ivoire"
-          ],
-          "answer": 3,
-          "explanation": "L'élevage bovin assurait le pouvoir local tandis que l'or orpaillé ou extrait sur le plateau alimentait le grand commerce maritime."
-        },
-        {
-          "category": "Œil de l'Historien · Anachronismes",
-          "q": "Quel mensonge colonial du XIXe siècle l'archéologie scientifique (Gertrude Caton-Thompson, Peter Garlake, Innocent Pikirayi) a-t-elle définitivement réfuté ?",
-          "options": [
-            "L'existence de la Tour Conique",
-            "La présence de granit sur le plateau",
-            "Le mythe selon lequel la cité aurait été bâtie par des étrangers phéniciens ou méditerranéens : elle est 100 % africaine et shona",
-            "Le commerce avec la côte swahilie"
-          ],
-          "answer": 2,
-          "explanation": "La stratigraphie, la langue, la céramique, l'architecture en *daga* et la métallurgie prouvent sans l'ombre d'un doute son origine locale shona."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quels objets lointains retrouvés par les archéologues à Grand Zimbabwe prouvent son intégration au commerce mondial du XIVe siècle ?",
-          "options": [
-            "Porcelaines céladon de Chine, faïences persanes et dizaines de milliers de perles de verre de l'océan Indien",
-            "Vases mayas de Tikal",
-            "Horloges suisses",
-            "Monnaies vikings du Groenland"
-          ],
-          "answer": 0,
-          "explanation": "Via les ports swahilis de Sofala et Kilwa sur la côte est-africaine, Grand Zimbabwe échangeait avec la Perse, l'Inde et la Chine."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Comment les forgerons shona attisaient-ils le feu de leurs bas-fourneaux pour travailler le fer, le cuivre et l'or ?",
-          "options": [
-            "Avec des soufflets doubles en peau de chèvre reliés à des tuyères en argile cuite",
-            "Avec des ventilateurs électriques",
-            "Avec une trompe hydraulique de chute d'eau",
-            "Avec du gaz naturel en pipeline"
-          ],
-          "answer": 0,
-          "explanation": "La métallurgie shona produisait houes agricoles, fers de lance, gongs doubles cérémoniels et fines feuilles d'or martelé."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Quelles céréales locales formaient la base des bouillies et de la bière communautaire sur le plateau ?",
-          "options": [
-            "Le blé tendre de Beauce et l'avoine",
-            "Le maïs américain et la pomme de terre",
-            "Le sorgho, l'éleusine (finger millet) et le millet perlé",
-            "Le fruit à pain"
-          ],
-          "answer": 2,
-          "explanation": "Ces céréales africaines bien adaptées aux pluies saisonnières du plateau nourrissaient les 10 000 à 18 000 habitants de la cité."
-        },
-        {
-          "category": "Transports d'époque",
-          "q": "Comment les marchandises d'or, d'ivoire et de tissus franchissaient-elles les 400 km séparant le plateau de la côte de l'océan Indien ?",
-          "options": [
-            "Par colonnes de porteurs organisés et bœufs de bât Sanga (sans charrettes à roues)",
-            "Par train à vapeur",
-            "Par galions remontant jusqu'au sommet du plateau",
-            "Par traîneaux à chiens"
-          ],
-          "answer": 0,
-          "explanation": "Les pistes marchandes suivaient les vallées fluviales comme le Save jusqu'au comptoir côtier de Sofala."
-        },
-        {
-          "category": "Œil de l'Historien · Anachronismes",
-          "q": "Quel détail visuel serait une erreur technique majeure sur les murs de Grand Zimbabwe au XIVe siècle ?",
-          "options": [
-            "Un mur s'inclinant légèrement vers l'intérieur en montant",
-            "Une maison ronde à toit de chaume à l'intérieur d'un enclos",
-            "Une frise de pierres en chevrons au sommet du mur",
-            "Des joints de mortier ou de ciment gris entre les pierres de granit"
-          ],
-          "answer": 3,
-          "explanation": "Le million de blocs de la Grande Enceinte tient uniquement par la gravité, la friction et le soin extrême de l'appareillage à sec."
         }
       ],
       "worksheet": {
@@ -7321,7 +7016,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Ancient Cities",
-      "eraBadge": "Shona Kingdom · 13th–15th c.",
+      "eraBadge": "12th – 15th C.",
       "title": "Great Zimbabwe",
       "location": "Masvingo Plateau · Zimbabwe",
       "era": "Kingdom Flourishing · 13th–15th Century",
@@ -7521,7 +7216,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Grandes prouesses & Ingénierie",
-      "eraBadge": "Chine des Qing · 1835",
+      "eraBadge": "XVIIIe – XIXe s.",
       "title": "Puits de sel et bambou de Zigong",
       "location": "Zigong, Sichuan · Chine",
       "era": "Premier forage à 1 000 m · 1835",
@@ -7543,7 +7238,6 @@ const EXTRA_PLACES = [
       "context": "Plus résistant à la traction dans l'eau salée que le chanvre et insensible à la rouille, le bambou formait un réseau intégré de forage, de pompage par buffles et de transport de gaz et de saumure.",
       "quiz": [
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel record mondial le puits Shenhai de Zigong a-t-il franchi en 1835 ?",
           "options": [
             "Premier forage humain dépassant 1 000 mètres de profondeur",
@@ -7554,7 +7248,6 @@ const EXTRA_PLACES = [
           "explanation": "Le puits Shenhai a atteint 1 001,42 mètres en 1835 par forage à percussion."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Quelle énergie chauffait les poêles d'évaporation de la saumure à Zigong ?",
           "options": [
             "Le gaz naturel capté dans les puits et conduit par bambou",
@@ -7565,7 +7258,6 @@ const EXTRA_PLACES = [
           "explanation": "Les sauniers captaient le gaz naturel souterrain pour faire bouillir la saumure."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment étanchait-on les joints des pipelines en bambou ?",
           "options": [
             "Avec de l'étoupe de chanvre, de la chaux et de l'huile de tung",
@@ -7574,150 +7266,6 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Le mastic traditionnel d'huile de tung et de chaux rendait les raccords parfaitement étanches."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "Combien d'années d'efforts continus a-t-il fallu aux foreurs de Zigong pour atteindre 1 001 mètres au puits Shenhai en 1835 ?",
-          "options": [
-            "Trois jours avec une foreuse électrique",
-            "Environ 13 ans de forage patient à percussion",
-            "Deux cents ans",
-            "Six semaines"
-          ],
-          "answer": 1,
-          "explanation": "Commencé sous l'empereur Daoguang en 1823, le puits *Shenhai* franchit le cap historique du kilomètre de profondeur en 1835."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Comment le lourd trépan en fer forgé creusait-il la roche dure à un kilomètre sous les pieds des ouvriers ?",
-          "options": [
-            "Par rotation d'un moteur diesel",
-            "Par percussion répétée : une équipe d'ouvriers sautait en cadence sur un balancier en bois pour soulever et lâcher le trépan",
-            "À l'explosif dynamique",
-            "Par jet d'eau sous pression"
-          ],
-          "answer": 1,
-          "explanation": "Trente fois par minute, les sauteurs faisaient retomber le trépan suspendu à un souple ruban de bambou refendu qui pulvérisait le roc."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Pourquoi utilisait-on des lanières de bambou assemblées plutôt qu'une chaîne de fer de 1 000 mètres pour suspendre le trépan ?",
-          "options": [
-            "Parce que le fer était inconnu en Chine",
-            "Une chaîne de fer d'un kilomètre aurait cassé sous son propre poids : le bambou offre une résistance à la traction exceptionnelle pour un poids plume",
-            "Pour flotter dans l'air",
-            "Parce que le bambou fondait la roche"
-          ],
-          "answer": 1,
-          "explanation": "À résistance égale, la fibre externe du bambou *Nan* est légère, souple et élastique, idéale pour le forage profond à percussion."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Une fois la roche broyée et la saumure atteinte, comment remontait-on le liquide depuis un trou large comme un bol (12 cm) ?",
-          "options": [
-            "Avec une pompe électrique immergée",
-            "Avec des seaux portés par des mineurs descendant à l'échelle",
-            "Par évaporation souterraine",
-            "Avec un long tube en bambou évidé de 20 m muni à sa base d'un clapet anti-retour en cuir de buffle"
-          ],
-          "answer": 3,
-          "explanation": "En touchant le fond, le clapet de cuir s'ouvrait pour remplir le tube de bambou, puis se refermait sous le poids de la colonne de saumure à la remontée."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quelle force animale actionnait l'immense tambour vertical en bois de 5 mètres pour remonter le tube de saumure ?",
-          "options": [
-            "Des chevaux de course",
-            "Des buffles d'eau robustes tournant par relais autour du manège",
-            "Des éléphants",
-            "Des chiens de traîneau"
-          ],
-          "answer": 1,
-          "explanation": "Il fallait de puissants buffles d'eau (*Bubalus bubalis*) se relayant jour et nuit pour enrouler un kilomètre de câble de bambou."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "En quels matériaux étaient construits les hauts derricks de 30 à 50 mètres dominant le paysage de Zigong ?",
-          "options": [
-            "En troncs de sapin chinois emboîtés et puissamment ligaturés en faisceaux",
-            "En poutrelles d'acier rivetées",
-            "En béton précontraint",
-            "En briques crues"
-          ],
-          "answer": 0,
-          "explanation": "Ligaturer des dizaines de troncs de sapin permettait d'ériger des chevalements géants capables d'encaisser plusieurs tonnes de traction."
-        },
-        {
-          "category": "Œil de l'Historien · Anachronismes",
-          "q": "Quel élément serait anachronique sur une vue du puits Shenhai de Zigong en 1835 ?",
-          "options": [
-            "Un derrick métallique en acier soudé ou des tuyaux bleus en plastique PVC",
-            "Un chevalement géant en troncs de sapin ligaturés",
-            "Des buffles d'eau faisant tourner un grand tambour de treuil en bois",
-            "Des tuyaux en bambou cerclés et calfatés à l'huile de tung et à la chaux"
-          ],
-          "answer": 0,
-          "explanation": "Tout le système industriel de Zigong en 1835 est un triomphe organique du bois de sapin, du bambou, du fer forgé artisanal et de l'énergie hydraulique/animale."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quel génie démontraient les maîtres-foreurs (*Shanjiang*) lorsqu'un outil en fer ou un câble cassait à 800 mètres sous terre ?",
-          "options": [
-            "Ils abandonnaient toujours le puits",
-            "Ils forgeaient sur mesure des dizaines de pinces et cloches de repêchage mécaniques capables d'agripper la pièce à l'aveugle",
-            "Ils envoyaient un plongeur en scaphandre",
-            "Ils utilisaient un électro-aimant"
-          ],
-          "answer": 1,
-          "explanation": "Le musée du sel de Zigong conserve une collection fascinante d'outils de repêchage en fer forgé inventés pour sauver des années de travail."
-        },
-        {
-          "category": "Transports d'époque",
-          "q": "Quelle longueur totale pouvait atteindre le réseau de pipelines en bambou transportant saumure et gaz à travers collines et rivières ?",
-          "options": [
-            "Deux mètres par atelier",
-            "Aucun pipeline : uniquement des brouettes",
-            "Plus de 100 kilomètres de conduites sur chevalets et en tranchées",
-            "Seulement 15 mètres"
-          ],
-          "answer": 2,
-          "explanation": "Des tours de relevage intermédiaires permettaient même aux pipelines en bambou de franchir les reliefs de Zigong avant de redescendre par gravité."
-        },
-        {
-          "category": "Économie & Société",
-          "q": "Pourquoi l'État impérial des Qing surveillait-il de si près les marchands et les jonques de sel de Zigong ?",
-          "options": [
-            "Parce que la taxe sur le monopole du sel (gabelle impériale) était l'une des recettes fiscales majeures de l'Empire",
-            "Pour interdire la cuisine épicée",
-            "Par crainte des volcans",
-            "Parce que le sel servait de monnaie officielle en Europe"
-          ],
-          "answer": 0,
-          "explanation": "Denrée vitale pour des dizaines de millions d'habitants de Chine intérieure, le sel du Sichuan générait d'immenses fortunes marchandes et fiscales."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Que mangeaient les équipes de foreurs et de sauniers lors des pauses entre leurs quarts épuisants ?",
-          "options": [
-            "Riz vapeur, légumes saumurés, tofu, porc sauté au poivre du Sichuan (*huajiao*) et thé chaud",
-            "Pain de seigle et morue basque",
-            "Fruit à pain et kava",
-            "Galettes d'avoine écossaises"
-          ],
-          "answer": 0,
-          "explanation": "La cuisine relevée et les légumes conservés au sel de Zigong soutenaient l'effort physique intense dans la vapeur chaude des halles."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Quel double avantage unique offrait le puits Shenhai par rapport à une saline côtière ?",
-          "options": [
-            "Il donnait du pétrole lampant pour Londres",
-            "Le même forage fournissait à la fois la saumure salée profonde ET le gaz naturel qui la faisait bouillir gratuitement",
-            "Il fonctionnait uniquement l'été",
-            "Il produisait de l'eau douce glacée"
-          ],
-          "answer": 1,
-          "explanation": "Capter ensemble la saumure et le gaz évitait d'avoir à déboiser des montagnes entières pour chauffer les centaines de poêles en fonte."
         }
       ],
       "worksheet": {
@@ -7755,7 +7303,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Engineering Feats",
-      "eraBadge": "Qing China · 1835",
+      "eraBadge": "18th – 19th C.",
       "title": "Salt Wells & Bamboo Pipelines of Zigong",
       "location": "Zigong, Sichuan · China",
       "era": "First 1,000 m Borehole · 1835",
@@ -7966,7 +7514,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Grandes prouesses & Ingénierie",
-      "eraBadge": "Anatolie artuqide · 1206",
+      "eraBadge": "Moyen Âge · 1206",
       "title": "L’horloge à éléphant d’Al-Jazari",
       "location": "Diyarbakır (ancienne Amid) · Anatolie",
       "era": "Traité des procédés mécaniques · 1206",
@@ -7988,7 +7536,6 @@ const EXTRA_PLACES = [
       "context": "Ce cycle à rétroaction mécanique (le dragon qui bascule sous le poids de la bille relève lui-même le flotteur vide) préfigure de plusieurs siècles l'automatique et la robotique programmée.",
       "quiz": [
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel organe caché mesure exactement les trente minutes dans l'horloge ?",
           "options": [
             "Un bol de cuivre percé d'un orifice calibré (tarjahar) qui coule lentement",
@@ -7999,7 +7546,6 @@ const EXTRA_PLACES = [
           "explanation": "Le bol tarjahar met exactement 30 minutes à se remplir et couler au fond du réservoir caché."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment le bol vide remonte-t-il à la surface toutes les demi-heures ?",
           "options": [
             "La bille de bronze fait basculer le dragon dont la chaîne relève le bol",
@@ -8010,7 +7556,6 @@ const EXTRA_PLACES = [
           "explanation": "Le poids de la bille entraîne le dragon vers le bas, tirant la chaîne qui vide et relève le flotteur."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi Al-Jazari a-t-il réuni éléphant, dragons et phénix sur une même machine ?",
           "options": [
             "Pour rendre hommage aux savoirs de l'Inde, de la Chine, de l'Égypte et du monde islamique",
@@ -8019,150 +7564,6 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Chaque élément symbolise les grandes civilisations qui ont contribué à la mesure du temps."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "Dans quelle cité fortifiée aux remparts de basalte noir Al-Jazari a-t-il conçu l'Horloge à éléphant en 1206 ?",
-          "options": [
-            "Le Caire",
-            "Amid (aujourd'hui Diyarbakır, en Anatolie / Haute-Mésopotamie)",
-            "Cordoue",
-            "Tivoli"
-          ],
-          "answer": 1,
-          "explanation": "Al-Jazari servait la dynastie des princes Artuqides dans leur palais d'Amid, sur le haut fleuve Tigre."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Pourquoi l'orifice minuscule percé au fond du bol flottant (*tarjahar*) était-il serti d'une pierre dure (onyx ou agate) ?",
-          "options": [
-            "Pour filtrer le sel de mer",
-            "Pour produire des étincelles",
-            "Pour que le frottement de l'eau n'élargisse jamais le trou avec les années et ne dérègle pas les 30 minutes exactes",
-            "Uniquement pour cacher un trésor royal"
-          ],
-          "answer": 2,
-          "explanation": "Une tôle de cuivre mince se serait usée ou oxydée, faussant le débit : une gemme percée conservait un calibre invariable."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Quelle réaction en chaîne se déclenche à la seconde précise où le bol rempli d'eau finit par couler ?",
-          "options": [
-            "De la vapeur soulève le toit",
-            "Un serviteur caché doit pousser un levier à la main",
-            "Un ressort électrique sonne une cloche",
-            "Il tire une cordelette qui libère une bille de bronze au sommet : l'oiseau siffle, le faucon pivote, le dragon bascule et relève le bol vide !"
-          ],
-          "answer": 3,
-          "explanation": "C'est une véritable boucle mécanique autonome : la chute de la bille dans la gueule du dragon fait contrepoids, vide et remonte le bol pour le cycle suivant."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Comment l'automate produisait-il le chant de l'oiseau au sommet du château toutes les demi-heures ?",
-          "options": [
-            "L'eau brusquement vidée chassait l'air d'une chambre close à travers un sifflet pneumatique",
-            "Par une boîte à musique à lames d'acier",
-            "Avec un vrai oiseau vivant enfermé",
-            "Par un orgue électrique"
-          ],
-          "answer": 0,
-          "explanation": "Héritier créatif des pneumatiques antiques (Philon, Héron) et des frères Banu Musa, Al-Jazari maîtrisait les siphons et sifflets à air déplacé par l'eau."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quelle était l'intention remarquable d'Al-Jazari en rédigeant son livre illustré de 1206 ?",
-          "options": [
-            "Écrire un poème épique sans dessin",
-            "Fournir pour la première fois des plans cotés et instructions d'atelier si précis que tout artisan puisse refabriquer chaque machine",
-            "Vendre des montres de poche",
-            "Garder ses secrets indéchiffrables en écrivant en code"
-          ],
-          "answer": 1,
-          "explanation": "Contrairement à bien des traités théoriques anciens, Al-Jazari décrit pas à pas l'épaisseur du cuivre, le calibrage, le montage et la peinture."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Quels artisans du bazar d'Amid collaboraient à la fabrication d'un chef-d'œuvre comme l'Horloge à éléphant ?",
-          "options": [
-            "Dinandiers (marteleurs de cuivre/laiton), fondeurs de bronze, menuisiers-ébénistes et peintres-doreurs",
-            "Souffleurs de béton et soudeurs à l'arc",
-            "Tailleurs de silex néolithiques",
-            "Tonneliers baleiniers"
-          ],
-          "answer": 0,
-          "explanation": "L'éléphant était façonné en feuilles de cuivre martelées et brasées, les mécanismes en bronze coulé et le pavillon supérieur en bois peint."
-        },
-        {
-          "category": "Œil de l'Historien · Anachronismes",
-          "q": "Quel mécanisme serait un anachronisme total s'il était dessiné à l'intérieur de l'horloge d'Al-Jazari en 1206 ?",
-          "options": [
-            "Un réservoir d'eau caché dans le ventre de l'éléphant",
-            "Des billes de bronze roulant dans un canal incliné",
-            "Un balancier à pendule de Huygens (XVIIe s.), un ressort spiral d'acier ou une pile",
-            "Un flotteur relié à des poulies et chaînettes"
-          ],
-          "answer": 2,
-          "explanation": "En 1206, la régulation de précision repose entièrement sur l'écoulement calibré de l'eau, les flotteurs et la gravité des billes de bronze."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Quelles quatre cultures du monde connu Al-Jazari a-t-il volontairement associées dans le décor de cette horloge ?",
-          "options": [
-            "L'éléphant d'Inde, les dragons de Chine, le phénix d'Égypte antique et les figures enturbannées/tapis du monde islamique",
-            "La Grèce, la Gaule, la Bretagne et l'Écosse",
-            "Uniquement la Perse",
-            "Rome, les Vikings, les Incas et l'Australie"
-          ],
-          "answer": 0,
-          "explanation": "Au carrefour des routes commerciales, l'horloge célébrait l'universalité des savoirs scientifiques de son temps."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Quelles autres inventions mécaniques majeures figurent aussi dans le traité d'Al-Jazari de 1206 ?",
-          "options": [
-            "La boussole GPS",
-            "L'imprimerie à caractères mobiles en plomb",
-            "La locomotive à vapeur et le télégraphe",
-            "Des pompes élévatrices d'eau à système bielle-manivelle, arbres à cames, soupapes coniques rodées et serrures à combinaison"
-          ],
-          "answer": 3,
-          "explanation": "Ses pompes hydrauliques convertissant le mouvement rotatif d'une roue à eau en mouvement linéaire de pistons marquent un jalon majeur de l'histoire des techniques."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Dans quel cadre urbain caractéristique vivaient les habitants d'Amid (Diyarbakır) au début du XIIIe siècle ?",
-          "options": [
-            "Dans des maisons sur pilotis en bambou",
-            "Derrière d'immenses remparts de basalte noir dominant le Tigre, dans des maisons à cour rafraîchies par des bassins",
-            "Dans des huttes de tourbe sans arbres",
-            "Sous des tentes de banquise"
-          ],
-          "answer": 1,
-          "explanation": "Les remparts monumentaux en basalte noir d'Amid protégeaient une ville multiculturelle riche en vergers irrigués, souks et ateliers métallurgiques."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Quels aliments composaient un repas typique d'artisans et de citadins en Haute-Mésopotamie vers 1206 ?",
-          "options": [
-            "Morue séchée et bière d'épinette",
-            "Pain plat au sésame, boulgour, pois chiches, agneau, grenades, pistaches, miel et laitages",
-            "Fruit à pain fermenté",
-            "Pommes de terre, maïs et chocolat"
-          ],
-          "answer": 1,
-          "explanation": "Le blé dur (*boulgour*), les légumineuses, les vergers de grenadiers et pistachiers du haut Tigre nourrissaient la cité."
-        },
-        {
-          "category": "Œil de l'Historien · Sources",
-          "q": "Quel historien et ingénieur moderne a traduit intégralement le manuscrit d'Al-Jazari et reconstruit fonctionnellement ses mécanismes en 1974 ?",
-          "options": [
-            "Robert Grenier",
-            "Donald R. Hill",
-            "Sherman Bleakney",
-            "V. Gordon Childe"
-          ],
-          "answer": 1,
-          "explanation": "La traduction technique de Donald R. Hill (1974) a démontré que toutes les machines décrites par Al-Jazari fonctionnaient réellement au millimètre près."
         }
       ],
       "worksheet": {
@@ -8200,7 +7601,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Engineering Feats",
-      "eraBadge": "Artuqid Anatolia · 1206",
+      "eraBadge": "Middle Ages · 1206",
       "title": "Al-Jazari's Elephant Clock",
       "location": "Diyarbakır (Ancient Amid) · Anatolia",
       "era": "Book of Ingenious Mechanical Devices · 1206",
@@ -8411,7 +7812,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Vie quotidienne & Métiers",
-      "eraBadge": "Île Royale · Hiver 1740",
+      "eraBadge": "XVIIIe s. · v. 1740",
       "title": "La forteresse de Louisbourg en hiver",
       "location": "Île Royale (Cap-Breton) · Nouvelle-Écosse",
       "era": "Port fortifié de l'Atlantique · v. 1740",
@@ -8433,7 +7834,6 @@ const EXTRA_PLACES = [
       "context": "Tout reposait sur l'anticipation maritime : farine de France, pois du Canada, mélasse des Antilles et morue séchée sur place permettaient de tenir jusqu'au dégel du printemps.",
       "quiz": [
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel défi quotidien mobilisait le plus d'efforts à Louisbourg en plein hiver ?",
           "options": [
             "L'approvisionnement en milliers de cordes de bois de chauffage",
@@ -8444,7 +7844,6 @@ const EXTRA_PLACES = [
           "explanation": "Chauffer les casernes de pierre humides et les fours exigeait d'immenses corvées de bois en forêt."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi le port de Louisbourg avait-il été établi à cet endroit précis du Cap-Breton ?",
           "options": [
             "Sa rade profonde restait généralement libre de banquise côtière",
@@ -8455,7 +7854,6 @@ const EXTRA_PLACES = [
           "explanation": "Contrairement au fleuve Saint-Laurent pris dans les glaces, le havre de Louisbourg restait accessible sur l'Atlantique."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "D'où venaient les vivres stockés dans les magasins du Roi avant l'hiver ?",
           "options": [
             "D'un commerce triangulaire reliant France, Nouvelle-France, Acadie et Antilles",
@@ -8464,150 +7862,6 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Louisbourg échangeait sa morue séchée contre farine, pois, sel et denrées coloniales."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "Pourquoi la France a-t-elle bâti à grands frais la forteresse de Louisbourg sur l'Île Royale après 1713 ?",
-          "options": [
-            "Pour cultiver la canne à sucre",
-            "Pour chasser l'éléphant",
-            "Pour exploiter des mines d'or tropicales",
-            "Pour défendre l'entrée du golfe du Saint-Laurent et abriter sa grande flotte de pêche à la morue après la perte de Terre-Neuve et de l'Acadie péninsulaire"
-          ],
-          "answer": 3,
-          "explanation": "Louisbourg devint à la fois le verrou maritime de la Nouvelle-France et une plaque tournante de l'exportation de morue séchée."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Combien de bois de chauffage un seul foyer de Louisbourg devait-il brûler environ pour traverser un hiver complet ?",
-          "options": [
-            "Aucun bois : tout était chauffé au charbon de Pennsylvanie",
-            "Uniquement de la tourbe",
-            "À peine trois bûches par mois",
-            "Entre 15 et 25 cordes de bois par maison !"
-          ],
-          "answer": 3,
-          "explanation": "La corvée de coupe en forêt et le charroi des cordes de bois en traîneau à bœufs mobilisaient la garnison et les habitants dès l'automne."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Pourquoi de nombreux habitants de Louisbourg préféraient-ils vivre dans des maisons à charpente de bois (*piquet*) plutôt qu'en pierre ?",
-          "options": [
-            "Parce que le roi interdisait la pierre",
-            "Pour pouvoir déplacer la maison en bateau",
-            "Parce qu'il n'y avait aucune pierre au Cap-Breton",
-            "La maçonnerie humide suintait le givre et gardait le froid salin, tandis que les maisons de bois doublées de planches se chauffaient beaucoup mieux"
-          ],
-          "answer": 3,
-          "explanation": "L'ingénieur Étienne Verrier dut même tapisser de lambris de bois l'intérieur des casernes en pierre tant le gel marin dégradait le mortier de chaux."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quelles troupes composaient l'essentiel de la garnison montant la garde sur les remparts verglacés vers 1740 ?",
-          "options": [
-            "Des légionnaires romains",
-            "Des Habits rouges britanniques (avant 1745)",
-            "Les Compagnies franches de la Marine (uniforme gris-blanc et bleu) et les soldats suisses du régiment de Karrer",
-            "Les mousquetaires à cheval de la Garde"
-          ],
-          "answer": 2,
-          "explanation": "Les gardes aux guérites exposées au blizzard atlantique devaient être relevées fréquemment pour éviter les engelures graves."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quel rôle précieux jouaient les chasseurs et familles Mi'kmaq auprès de Louisbourg en plein hiver ?",
-          "options": [
-            "Ils forgeaient les canons en bronze",
-            "Seuls maîtres des déplacements rapides en raquettes, ils apportaient gibier frais (caribou, lièvre) et anguilles à la ville isolée",
-            "Ils dirigeaient la boulangerie royale",
-            "Ils livraient des oranges d'Espagne"
-          ],
-          "answer": 1,
-          "explanation": "Alliés militaires et partenaires d'échanges, les Mi'kmaq rompaient la monotonie des rations salées grâce à la chasse hivernale."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Quelle boisson locale brassée avec des aiguilles de conifère aidait les habitants et soldats à prévenir le scorbut l'hiver ?",
-          "options": [
-            "Le sakau",
-            "Le jus de citron frais cueilli au Cap-Breton",
-            "Le lait de chamelle",
-            "La bière d'épinette (sapinette)"
-          ],
-          "answer": 3,
-          "explanation": "Riche en vitamine C, la bière d'épinette fermentée avec un peu de mélasse des Antilles était un remède hivernal classique en Nouvelle-France."
-        },
-        {
-          "category": "Œil de l'Historien · Anachronismes",
-          "q": "Quel élément visuel serait anachronique dans une rue de Louisbourg pendant l'hiver français de 1740 ?",
-          "options": [
-            "Un soldat des Compagnies franches en justaucorps gris-blanc et guêtres",
-            "Des soldats britanniques en tunique rouge tenant garnison (avant le premier siège de 1745) ou un chasse-neige mécanique",
-            "De la fumée de cheminée s'élevant de maisons bardées de planches",
-            "Un traîneau tiré par des bœufs livrant des cordes de bois"
-          ],
-          "answer": 1,
-          "explanation": "En 1740, Louisbourg est en pleine période française ; le premier siège anglo-américain n'aura lieu qu'au printemps 1745."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Quel plat chaud constituait la base quotidienne de la ration hivernale des soldats et pêcheurs de Louisbourg ?",
-          "options": [
-            "La soupe épaisse aux pois jaunes secs avec du lard salé et le pain bis de la boulangerie du Roi",
-            "Les galettes de millet et ghee",
-            "Le maïs nixtamalisé et poisson-chat",
-            "Le riz au poivre du Sichuan"
-          ],
-          "answer": 0,
-          "explanation": "Les barils de pois secs, de farine et de lard salé stockés au Magasin du Roi permettaient de tenir jusqu'au retour des navires au printemps."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quel fait économique montre la place active de certaines femmes dans la société portuaire de Louisbourg ?",
-          "options": [
-            "Les femmes vivaient uniquement enfermées dans la citadelle",
-            "Elles n'avaient pas le droit de signer un contrat",
-            "Des veuves et marchandes (comme Marie-Anne Peré) dirigeaient elles-mêmes des entreprises de pêche à la morue, des auberges et des navires",
-            "Aucune femme ne résidait dans la ville"
-          ],
-          "answer": 2,
-          "explanation": "Les archives notariales de l'Île Royale attestent le dynamisme commercial remarquable de plusieurs femmes entrepreneures et aubergistes."
-        },
-        {
-          "category": "Économie & Crises",
-          "q": "Que risquait toute la population de 2 000 à 3 000 âmes si les derniers navires de vivres d'automne faisaient naufrage ?",
-          "options": [
-            "Un ravitaillement par chemin de fer",
-            "Une disette hivernale sévère forçant le gouverneur à rationner strictement le pain et les pois jusqu'en mai",
-            "L'évacuation immédiate à pied vers Paris",
-            "Rien, car le blé mûrissait en janvier au Cap-Breton"
-          ],
-          "answer": 1,
-          "explanation": "Le climat brumeux et pierreux du Cap-Breton ne permettant qu'une agriculture minuscule, Louisbourg dépendait vitalement du ravitaillement maritime."
-        },
-        {
-          "category": "Transports d'époque",
-          "q": "Quels trois pôles reliait le commerce maritime intense du port de Louisbourg dès la fonte des glaces ?",
-          "options": [
-            "La France métropolitaine, les Antilles françaises (sucre, mélasse, rhum) et l'Acadie / Nouvelle-Angleterre",
-            "La Chine, l'Inde et la Perse",
-            "La Méditerranée, la mer Noire et le Nil",
-            "L'Antarctique et Tahiti"
-          ],
-          "answer": 0,
-          "explanation": "Plus de 150 navires marchands faisaient escale chaque été à Louisbourg, échangeant morue séchée contre vin, farines, bois et guildive (rhum)."
-        },
-        {
-          "category": "Tensions d'époque",
-          "q": "Pourquoi une mutinerie éclata-t-elle dans la garnison de Louisbourg à la fin décembre 1744 ?",
-          "options": [
-            "Les soldats protestaient contre des légumes et vivres pourris distribués en plein hiver et contre les retenues abusives sur leur solde",
-            "Ils voulaient partir chercher de l'or en Californie",
-            "Ils réclamaient l'électricité",
-            "Ils refusaient de porter des casques à cornes"
-          ],
-          "answer": 0,
-          "explanation": "L'épisode bien documenté de décembre 1744 illustre la rudesse matérielle extrême de l'hivernage lorsque l'intendance livrait des rations avariées."
         }
       ],
       "worksheet": {
@@ -8634,7 +7888,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Daily Life & Crafts",
-      "eraBadge": "Île Royale · Winter 1740",
+      "eraBadge": "18th C. · c. 1740",
       "title": "Fortress of Louisbourg in Winter",
       "location": "Île Royale (Cape Breton) · Nova Scotia",
       "era": "Atlantic Walled Port · c. 1740",
@@ -8834,7 +8088,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Lieux oubliés & Villages abandonnés",
-      "eraBadge": "Bretagne · 1875–1910",
+      "eraBadge": "XIXe s. · 1875",
       "title": "Le phare de Tévennec",
       "location": "Raz de Sein, Finistère · Bretagne",
       "era": "Maison-phare isolée · 1875–1910",
@@ -8856,7 +8110,6 @@ const EXTRA_PLACES = [
       "context": "Face à l'isolement extrême, les ingénieurs y installèrent dès 1910 un feu permanent au gaz sans gardien, transformant la maison habitée en silhouette inhabitée.",
       "quiz": [
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Dans quel passage maritime redouté se dresse le rocher de Tévennec ?",
           "options": [
             "Le raz de Sein, en Bretagne",
@@ -8867,7 +8120,6 @@ const EXTRA_PLACES = [
           "explanation": "Tévennec balise l'entrée nord du raz de Sein face à la pointe du Raz."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi aucun gardien n'y habite plus depuis 1910 ?",
           "options": [
             "Le feu a été automatisé très tôt à cause des difficultés extrêmes de relève",
@@ -8878,7 +8130,6 @@ const EXTRA_PLACES = [
           "explanation": "Dès 1910, un brûleur automatique permit d'éviter d'exposer des gardiens sur l'écueil."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "D'où provenaient les sons sourds qui ont nourri les légendes autour du rocher ?",
           "options": [
             "De l'air et des vagues engouffrés dans une grotte sous-marine traversant l'îlot",
@@ -8887,150 +8138,6 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Une faille sous-marine comprime l'air sous les coups de houle et fait gronder le rocher."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "En quelle année le feu de la maison-phare de Tévennec s'est-il allumé pour la première fois ?",
-          "options": [
-            "En 1962",
-            "En 1740",
-            "Le 15 mars 1875",
-            "En 1550"
-          ],
-          "answer": 2,
-          "explanation": "Après cinq années de travaux acharnés sur la roche battue par la houle (1869–1874), le feu entra en service le 15 mars 1875."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Avec quel autre grand phare en mer Tévennec croisait-il ses secteurs lumineux blanc et rouge pour sécuriser le Raz de Sein ?",
-          "options": [
-            "Le phare de Cordouan en Gironde",
-            "Le phare de la Vieille (complété au large par Ar-Men sur la chaussée de Sein)",
-            "La tour de Galata",
-            "Le phare d'Alexandrie"
-          ],
-          "answer": 1,
-          "explanation": "L'alignement et les secteurs colorés de Tévennec et de la Vieille guidaient les navires entre les brisants et les courants de 8 nœuds du Raz."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Quelle invention optique française démultipliait la portée de la flamme au sommet de la tour de Tévennec ?",
-          "options": [
-            "Une ampoule halogène alimentée au nucléaire",
-            "La lentille à échelons de cristal d'Augustin Fresnel",
-            "Un simple feu de bois à ciel ouvert",
-            "Un miroir en obsidienne polie"
-          ],
-          "answer": 1,
-          "explanation": "Les prismes concentriques en verre taillé de Fresnel concentraient presque toute la lumière de la lampe en un faisceau horizontal puissant."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Comment l'administration des Phares & Balises a-t-elle stabilisé le poste en 1897 après l'épuisement moral des premiers gardiens solitaires ?",
-          "options": [
-            "En y envoyant un régiment de cent soldats",
-            "En confiant le phare à un couple marié vivant sur le rocher (dont la famille de Louis et Marie-Jeanne Quéméré !)",
-            "En remplaçant le phare par un bateau",
-            "En fermant le phare pendant cinquante ans"
-          ],
-          "answer": 1,
-          "explanation": "Contrairement à la légende noire, des couples bretons courageux comme les Quéméré y vécurent cinq ans en famille avec une résilience admirable !"
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quel événement familial extraordinaire s'est réellement produit dans la maison-phare sous la garde du couple Quéméré ?",
-          "options": [
-            "Marie-Jeanne Quéméré y a élevé leurs enfants et y a même accouché sur le rocher pendant une tempête empêchant tout bateau d'accoster",
-            "Ils y cultivaient un verger de pommiers",
-            "Ils recevaient le train chaque dimanche",
-            "Ils y ont ouvert une école de cent élèves"
-          ],
-          "answer": 0,
-          "explanation": "Isolés par la mer déchaînée, Louis et Marie-Jeanne Quéméré mirent eux-mêmes leur enfant au monde dans la petite maison de granit."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "D'où provenait l'eau douce utilisée chaque jour par le gardien et sa famille sur cet écueil rocheux sans source ?",
-          "options": [
-            "D'un aqueduc romain venant du continent",
-            "De l'eau de pluie ruisselant sur la toiture et recueillie dans une citerne maçonnée sous la cour",
-            "De la fonte d'icebergs",
-            "D'un puits foré à 1 000 m dans l'océan"
-          ],
-          "answer": 1,
-          "explanation": "Encore fallait-il boucher la descente de gouttière lors des grosses tempêtes pour éviter que les embruns salés passant par-dessus le toit ne salent la citerne !"
-        },
-        {
-          "category": "Œil de l'Historien · Anachronismes",
-          "q": "Quel élément serait un anachronisme complet sur une scène de relève à Tévennec en 1895 ?",
-          "options": [
-            "Une chaloupe en bois bordée à franc-bord manœuvrée à l'aviron",
-            "Un hélicoptère, un canot pneumatique à moteur hors-bord ou un panneau solaire sur la galerie",
-            "Une optique en cristal de Fresnel dans la lanterne",
-            "Une cuisine étroite lambrissée de bois avec poêle en fonte"
-          ],
-          "answer": 1,
-          "explanation": "En 1895, tout repose sur la marine à voile et à aviron, le granit, l'optique de Fresnel et la lampe à huile minérale."
-        },
-        {
-          "category": "Transports d'époque",
-          "q": "Comment la chaloupe des Phares & Balises ravitaillait-elle Tévennec lorsque le ressac interdisait d'accoster contre la roche ?",
-          "options": [
-            "La chaloupe restait à distance sur ses avirons et l'on transbordait hommes, barils de pétrole et sacs de vivres suspendus à un mât de charge (bossoir)",
-            "Par hélicoptère",
-            "Par un pont-levis relié à la pointe du Van",
-            "Par sous-marin"
-          ],
-          "answer": 0,
-          "explanation": "La relève au filin au-dessus des brisants du Raz de Sein exigeait un sang-froid absolu des marins d'Audierne et de l'Île-de-Sein."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Quelle tâche minutieuse le gardien accomplissait-il chaque matin dès l'extinction de la lampe ?",
-          "options": [
-            "Tailler de nouveaux blocs de granit",
-            "Tondre les moutons sur l'écueil",
-            "Polir les prismes de cristal à la peau de chamois, tailler la mèche, remonter le contrepoids et tirer les rideaux contre le soleil",
-            "Pêcher la baleine au harpon"
-          ],
-          "answer": 2,
-          "explanation": "Sans rideaux de lin le jour, les lentilles de Fresnel auraient agi comme une loupe géante au soleil et enflammé le brûleur de pétrole !"
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Dans quelle roche bretonne ultra-résistante la maison-phare a-t-elle été ancrée au ciment prompt de Portland ?",
-          "options": [
-            "En brique de terre crue *madar*",
-            "En bois d'épinette uniquement",
-            "En blocs de granit de Bretagne cramponnés à la roche vive",
-            "En tuffeau tendre de Loire"
-          ],
-          "answer": 2,
-          "explanation": "Seul le granit breton scellé et goujonné dans le socle rocheux pouvait encaisser les lames d'équinoxe déferlant contre la façade."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "Quelle technologie innovante a permis dès février 1910 de laisser le feu de Tévennec fonctionner sans gardien permanent ?",
-          "options": [
-            "Une liaison par satellite",
-            "Un câble haute tension sous-marin moderne",
-            "Une alimentation automatique par réservoirs de gaz Pintsch sous pression",
-            "Des panneaux photovoltaïques"
-          ],
-          "answer": 2,
-          "explanation": "Des techniciens venaient périodiquement par mer recharger en gaz comprimé les cuves métalliques installées au phare."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "De quoi se composait le garde-manger de réserve d'un phare en mer vers 1895 quand la tempête retardait la relève de trois semaines ?",
-          "options": [
-            "Maïs frais et laitages du jour",
-            "Viande de caribou livrée en raquettes",
-            "Fruits frais cueillis sur place chaque matin",
-            "Biscuit de mer, lard et bœuf salés, pommes de terre, haricots secs, conserves appertisées et café"
-          ],
-          "answer": 3,
-          "explanation": "Chaque gardien devait maintenir une réserve réglementaire de vivres secs et salés pour faire face aux semaines d'isolement hivernal."
         }
       ],
       "worksheet": {
@@ -9056,7 +8163,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Forgotten Places",
-      "eraBadge": "Brittany · 1875–1910",
+      "eraBadge": "19th C. · 1875",
       "title": "Tévennec Lighthouse",
       "location": "Raz de Sein, Brittany · France",
       "era": "Offshore Keeper's Rock · 1875–1910",
@@ -9255,7 +8362,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Mythologies, Légendes & Sanctuaires",
-      "eraBadge": "Grèce classique · VIᵉ–IVᵉ s. av. J.-C.",
+      "eraBadge": "Antiquité · VIe–IVe s. av. n. è.",
       "title": "Sanctuaire et Oracle de Delphes",
       "location": "Mont Parnasse, Phocide · Grèce",
       "era": "Grèce classique · VIe–IVe s. av. J.-C.",
@@ -9277,7 +8384,6 @@ const EXTRA_PLACES = [
       "context": "Maintenu par d'admirables murs de soutènement à joints polygonaux parasismiques, le sanctuaire servait aussi de carrefour d'information où se croisaient navigateurs et ambassadeurs de toute la Méditerranée.",
       "quiz": [
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment les Grecs appelaient-ils la pierre marquant à Delphes le « centre du monde » ?",
           "options": [
             "L'Omphalos",
@@ -9288,7 +8394,6 @@ const EXTRA_PLACES = [
           "explanation": "L'Omphalos (« nombril ») marquait symboliquement le centre de la Terre dans le sanctuaire."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi les murs de soutènement de Delphes utilisent-ils des pierres polygonales emboîtées ?",
           "options": [
             "Pour mieux résister aux séismes fréquents du mont Parnasse",
@@ -9299,7 +8404,6 @@ const EXTRA_PLACES = [
           "explanation": "Les joints courbes et polygonaux dissipent les secousses sismiques sans se fissurer en ligne droite."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel rôle concret Delphes jouait-il avant la fondation d'une nouvelle colonie grecque ?",
           "options": [
             "Carrefour d'arbitrage et de renseignements géographiques entre marins et cités",
@@ -9308,150 +8412,6 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Les délégations venues de toute la Méditerranée faisaient du sanctuaire un centre d'information unique."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Qui était réellement la Pythie chargée de délivrer les oracles d'Apollon à l'époque classique ?",
-          "options": [
-            "Une statue mécanique parlante",
-            "Un collège de sénateurs romains",
-            "Une femme citoyenne de Delphes (souvent d'âge mûr, choisie pour sa vie irréprochable), assise sur le trépied de bronze de l'adyton",
-            "Un roi guerrier spartiate"
-          ],
-          "answer": 2,
-          "explanation": "Plutarque, qui fut lui-même prêtre à Delphes, précise qu'à l'époque classique la Pythie était une femme respectée de Delphes consacrée à Apollon."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "Combien de fois par an, à l'origine puis à l'époque classique, pouvait-on consulter officiellement la Pythie ?",
-          "options": [
-            "24 heures sur 24 toute l'année",
-            "Seulement une fois par siècle",
-            "Uniquement neuf jours par an : le 7 de chaque mois, sauf pendant les trois mois d'hiver où Apollon était réputé absent",
-            "Uniquement les nuits de pleine lune d'hiver"
-          ],
-          "answer": 2,
-          "explanation": "La rareté des jours fastes (neuf jours annuels !) expliquait les longues files d'ambassadeurs (*théores*) et de pèlerins sur la Voie Sacrée."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Dans quelle source sacrée jaillissant des falaises Phédriades la Pythie et les pèlerins devaient-ils se purifier avant d'entrer au sanctuaire ?",
-          "options": [
-            "La rivière Aniene",
-            "La fontaine Castalie",
-            "La nappe de la Saraswati",
-            "Le fleuve Tigre"
-          ],
-          "answer": 1,
-          "explanation": "Les ablutions à l'eau pure de la fontaine Castalie étaient une étape rituelle obligatoire avant de gravir la Voie Sacrée."
-        },
-        {
-          "category": "Outils & Matériaux",
-          "q": "Comment les architectes grecs reliaient-ils intérieurement les tambours des colonnes doriques contre les séismes du Parnasse ?",
-          "options": [
-            "Avec de la colle de poisson",
-            "Par des goujons de bronze ou de bois dur scellés au plomb fondu au centre des tambours",
-            "Avec des cordes de coco tressées",
-            "Avec des tiges de béton armé moderne"
-          ],
-          "answer": 1,
-          "explanation": "Le plomb coulé autour des scellements métalliques absorbait les chocs sismiques sans faire éclater le calcaire."
-        },
-        {
-          "category": "Œil de l'Historien · Anachronismes",
-          "q": "Quel aspect visuel avait réellement le sanctuaire de Delphes au IVe siècle av. J.-C., contrairement à ses ruines actuelles ?",
-          "options": [
-            "Tous les bâtiments étaient peints en noir mat",
-            "Les temples avaient leur charpente et leur toit complets, un stuc blanc éclatant rehaussé de polychromie rouge et bleue, et des centaines de statues de bronze doré",
-            "Les temples étaient couverts de coupoles en verre",
-            "C'étaient déjà des colonnes brisées grises envahies d'herbes"
-          ],
-          "answer": 1,
-          "explanation": "Représenter Delphes en ruines grises à l'époque classique serait un anachronisme : le sanctuaire resplendissait de couleurs, de toitures en marbre/terre cuite et d'offrandes de bronze."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quelle compétition célèbre, née à Delphes tous les quatre ans, plaçait à l'origine la musique et la poésie au-dessus même du sport ?",
-          "options": [
-            "Les régates de galions",
-            "Les joutes de chevaliers médiévaux",
-            "Les Jeux Pythiques (ouverts par le grand concours d'hymne à Apollon accompagné à la cithare, puis courses au stade et chars)",
-            "Les tournois de Chunkey"
-          ],
-          "answer": 2,
-          "explanation": "Apollon étant le dieu des arts et de la lyre, le concours musical au théâtre de Delphes était l'épreuve reine des Jeux Pythiques, récompensée d'une couronne de laurier."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quel acte juridique humain et concret est gravé à plus de mille exemplaires sur le grand mur polygonal de Delphes ?",
-          "options": [
-            "Des horaires de navires à vapeur",
-            "Des actes d'affranchissement d'esclaves rachetant leur liberté sous la garantie inviolable du dieu Apollon",
-            "Des plans d'horloges hydrauliques",
-            "Des recettes de cuisine"
-          ],
-          "answer": 1,
-          "explanation": "L'esclave confiait son pécule au sanctuaire sous forme d'une « vente » fictive au dieu Apollon, devenant ainsi juridiquement libre et intouchable."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Que construisaient les cités rivales (Athènes, Siphnos, Thèbes...) le long de la Voie Sacrée pour abriter leurs offrandes ?",
-          "options": [
-            "Des maisons-tours de sept étages en boue",
-            "De petits édifices votifs appelés « Trésors » rivalisant d'élégance sculptée",
-            "Des pyramides de terre",
-            "Des phares maritimes"
-          ],
-          "answer": 1,
-          "explanation": "Le Trésor des Athéniens ou celui des Siphniens servaient à la fois d'écrins aux offrandes civiques et de vitrines diplomatiques panhelléniques."
-        },
-        {
-          "category": "Transports d'époque",
-          "q": "Par quel itinéraire arrivaient les pèlerins venus par mer de tout le monde méditerranéen ?",
-          "options": [
-            "Les trières remontaient directement jusqu'au temple à 570 m d'altitude",
-            "À dos de chameau à travers les dunes",
-            "En traîneau sur la banquise",
-            "Ils débarquaient au port de Kirrha sur le golfe de Corinthe puis gravissaient à pied ou à dos de mule les pentes du mont Parnasse"
-          ],
-          "answer": 3,
-          "explanation": "Delphes domine la vallée du Pleistos à près de 600 m d'altitude : la montée depuis la mer à travers la plaine d'oliviers faisait partie du pèlerinage."
-        },
-        {
-          "category": "Vie, Repas & Outils",
-          "q": "Quelles offrandes et aliments partageait-on lors d'une journée de consultation à Delphes ?",
-          "options": [
-            "Gâteaux sacrés d'orge et de miel (*pelanos*), olives, fromage de chèvre, vin coupé d'eau et viande rôtie du sacrifice civique",
-            "Thé du Sichuan et tofu",
-            "Morue basque et bière d'épinette",
-            "Maïs, pommes de terre et chocolat"
-          ],
-          "answer": 0,
-          "explanation": "Avant d'entrer, chaque consultant acquittait le *pelanos* (gâteau rituel ou son équivalent) et vérifiait l'auspice favorable d'une chèvre aspergée d'eau froide."
-        },
-        {
-          "category": "Économie & Diplomatie",
-          "q": "Comment s'appelait le conseil religieux inter-cités chargé d'administrer et de protéger la neutralité du sanctuaire de Delphes ?",
-          "options": [
-            "La Ligue hanséatique",
-            "La Compagnie des Indes",
-            "Le Sénat de Venise",
-            "L'Amphictyonie delphique"
-          ],
-          "answer": 3,
-          "explanation": "L'Amphictyonie réunissait douze peuples grecs chargés de veiller sur le sanctuaire, la plaine sacrée et la trêve des Jeux Pythiques."
-        },
-        {
-          "category": "Œil de l'Historien · Sources",
-          "q": "Quels deux auteurs antiques majeurs nous ont laissé les descriptions les plus directes du fonctionnement et des monuments de Delphes ?",
-          "options": [
-            "Plutarque (lui-même prêtre d'Apollon à Delphes) et le voyageur Pausanias",
-            "Al-Jazari et Merutunga",
-            "Ernest Shackleton et Robert Grenier",
-            "Michel de Montaigne et Jules Verne"
-          ],
-          "answer": 0,
-          "explanation": "Les *Dialogues pythiques* de Plutarque et le livre X de Pausanias ont guidé les archéologues de l'École française d'Athènes sur chaque terrasse."
         }
       ],
       "worksheet": {
@@ -9489,7 +8449,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Myths & Sanctuaries",
-      "eraBadge": "Classical Greece · 6th–4th c. BCE",
+      "eraBadge": "Antiquity · 6th–4th C. BCE",
       "title": "Sanctuary & Oracle of Delphi",
       "location": "Mount Parnassus, Phocis · Greece",
       "era": "Classical Greece · 6th–4th C. BCE",
@@ -9700,7 +8660,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Grands tournants & Révolutions",
-      "eraBadge": "Basculement · Printemps 1453",
+      "eraBadge": "Tournant · 1453",
       "title": "Les Murailles de Constantinople",
       "location": "Corne d'Or & Bosphore · Istanbul",
       "era": "Le grand basculement · Printemps 1453",
@@ -9722,7 +8682,6 @@ const EXTRA_PLACES = [
       "context": "Ce tournant de 1453 marque le passage des hautes courtines verticales médiévales aux fortifications basses bastionnées et redessine les routes commerciales entre Europe et Asie.",
       "quiz": [
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Pourquoi les murailles de Théodose alternent-elles pierre blanche et bandes de brique rouge ?",
           "options": [
             "Ces chaînages souples de brique et mortier absorbent les séismes et les chocs",
@@ -9733,7 +8692,6 @@ const EXTRA_PLACES = [
           "explanation": "Les lits de briques liés au mortier de tuileau amortissaient les tremblements de terre."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Quel obstacle bloquait l'entrée maritime de la Corne d'Or ?",
           "options": [
             "Une gigantesque chaîne de fer soutenue par des radeaux de bois",
@@ -9744,7 +8702,6 @@ const EXTRA_PLACES = [
           "explanation": "La grande chaîne tendue entre Eugéniou et Galata interdisait l'accès au port intérieur."
         },
         {
-          "category": "Énigme & Génie de l'Épisode",
           "q": "Comment l'architecture défensive a-t-elle évolué après 1453 ?",
           "options": [
             "Les hauts murs fins ont cédé la place à des remparts bas, épais et bastionnés",
@@ -9753,150 +8710,6 @@ const EXTRA_PLACES = [
           ],
           "answer": 0,
           "explanation": "Face au canon de siège, les ingénieurs de la Renaissance ont inventé le tracé à l'italienne bas et taluté."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "Quelle forteresse Mehmed II fit-il bâtir en quatre mois dès 1452 sur la rive étroite du Bosphore pour couper le ravitaillement de Constantinople ?",
-          "options": [
-            "La forteresse de Louisbourg",
-            "Nan Douwas",
-            "Rumeli Hisarı (« le château coupe-gorge » du détroit)",
-            "Krak des Chevaliers"
-          ],
-          "answer": 2,
-          "explanation": "Croisant ses tirs de canons avec Anadolu Hisarı sur la rive asiatique, Rumeli Hisarı verrouilla l'arrivée des navires de blé de la mer Noire."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Qui était Orban, l'ingénieur dont le savoir-faire bouleversa le siège du printemps 1453 ?",
-          "options": [
-            "L'architecte de la cathédrale d'Ani",
-            "Un maître-fondeur d'origine hongroise qui coula en bronze la gigantesque bombarde de Mehmed II après avoir d'abord proposé ses services à Byzance",
-            "Un moine copiste grec",
-            "L'amiral de la flotte vénitienne"
-          ],
-          "answer": 1,
-          "explanation": "Faute de moyens financiers chez Constantin XI pour payer le bronze et son salaire, Orban entra au service de Mehmed II à Andrinople."
-        },
-        {
-          "category": "Transports d'époque",
-          "q": "Comment l'immense bombarde de bronze d'Orban fut-elle acheminée sur les 200 km séparant Andrinople des murailles de Constantinople ?",
-          "options": [
-            "Transportée sur une seule galère rapide",
-            "Tirée pendant deux mois par un attelage géant de 30 à 60 paires de bœufs, précédée de centaines de pionniers nivelant ponts et chemins",
-            "Par voie ferrée",
-            "Démontée à dos de chameaux de course"
-          ],
-          "answer": 1,
-          "explanation": "Ses boulets de pierre pesaient jusqu'à un demi-tonne et ne pouvaient être tirés qu'environ sept fois par jour à cause de l'échauffement du bronze."
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Comment les défenseurs dirigés par Giustiniani réparaient-ils chaque nuit les brèches ouvertes le jour par les boulets géants ?",
-          "options": [
-            "Avec des plaques de blindage en acier",
-            "En inondant la colline",
-            "Avec des palissades de poutres, de la terre meuble tassée, des fascines et des tonneaux remplis de terre qui amortissaient l'impact des boulets mieux que la pierre dure !",
-            "Avec du béton à prise rapide"
-          ],
-          "answer": 2,
-          "explanation": "Alors que la maçonnerie rigide volait en éclats sous le choc, le remblai souple de terre et de bois absorbait l'énergie cinétique des boulets de pierre."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "Par quelle manœuvre audacieuse Mehmed II contourna-t-il le 22 avril 1453 la grande chaîne en fer forgé qui fermait la Corne d'Or ?",
-          "options": [
-            "Il fit fondre la chaîne avec un sous-marin",
-            "Il fit haler environ 70 navires sur une voie de rondins graissés par-dessus la colline terrestre de Galata, derrière les lignes génoises",
-            "Il assécha entièrement la Corne d'Or",
-            "Il attendit que la mer gèle"
-          ],
-          "answer": 1,
-          "explanation": "Tirés par des bœufs et des centaines d'hommes, les navires glissèrent sur des berceaux suiffés et apparurent au matin derrière la chaîne intacte !"
-        },
-        {
-          "category": "Énigme & Génie",
-          "q": "Comment l'ingénieur écossais/allemand Johannes Grant repérait-il les galeries de mine souterraines creusées sous les remparts ?",
-          "options": [
-            "Avec un sismographe électronique",
-            "En posant des récipients remplis d'eau le long du mur pour observer les ridules de vibration des coups de pioche souterrains",
-            "Avec des pigeons voyageurs",
-            "En écoutant le télégraphe"
-          ],
-          "answer": 1,
-          "explanation": "Dès que l'eau frémissait à la surface d'un baquet, les défenseurs creusaient une contre-mine pour intercepter et neutraliser la galerie ennemie."
-        },
-        {
-          "category": "Œil de l'Historien · Anachronismes",
-          "q": "Quel détail architectural très fréquent dans les mauvaises illustrations est pourtant anachronique sur une vue du siège en avril–mai 1453 ?",
-          "options": [
-            "Montrer une chaîne flottant sur des radeaux en bois dans la Corne d'Or",
-            "Montrer de gros boulets ronds en pierre",
-            "Montrer les quatre minarets autour de Sainte-Sophie pendant les combats du siège (ils ne furent édifiés qu'après la conquête ottomane !)",
-            "Montrer des lits de briques rouges dans les murs de Théodose"
-          ],
-          "answer": 2,
-          "explanation": "Avant le 29 mai 1453, la silhouette de Sainte-Sophie se dressait avec sa grande coupole byzantine sans aucun minaret périphérique."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Quel était le rapport de forces approximatif au printemps 1453 le long des 22 kilomètres de remparts ?",
-          "options": [
-            "Deux armées égales de 200 000 soldats",
-            "Seulement 50 chevaliers contre 200 archers",
-            "À peine 7 000 à 8 000 défenseurs grecs, génois et vénitiens (aidés de toute la population civile) face à une armée ottomane d'environ 60 000 à 80 000 hommes",
-            "Une ville surpeuplée d'un million de soldats"
-          ],
-          "answer": 2,
-          "explanation": "Dépeuplée depuis la Peste noire et la IVe croisade de 1204, Constantinople comptait de vastes jardins et terrains vagues entre ses quartiers."
-        },
-        {
-          "category": "Les Gens & Strates",
-          "q": "Que firent les habitants civils — femmes, vieillards, enfants et religieux — tout au long des 53 jours de siège ?",
-          "options": [
-            "Ils assistaient à des courses de chars à l'Hippodrome",
-            "Ils construisaient un nouveau palais",
-            "Ils charriaient nuit et jour pierres, terre, bois, eau et pain vers les brèches de la vallée du Lycus sous les tirs",
-            "Ils avaient tous quitté la ville en janvier"
-          ],
-          "answer": 2,
-          "explanation": "Les journaux oculaires soulignent la participation incessante des familles entières à la réfection nocturne du mur extérieur."
-        },
-        {
-          "category": "Économie & Culture",
-          "q": "Quel transfert culturel majeur vers l'Italie s'accéléra avec l'exil des érudits byzantins autour de 1453 ?",
-          "options": [
-            "La sauvegarde et la diffusion en Occident de centaines de manuscrits grecs antiques (Platon, Homère, mathématiques), nourrissant l'humanisme de la Renaissance",
-            "L'importation de la pomme de terre",
-            "L'invention de l'horloge à éléphant",
-            "L'abandon de l'imprimerie"
-          ],
-          "answer": 0,
-          "explanation": "Des lettrés grecs comme Bessarion ou Jean Argyropoulos transmirent en Italie bibliothèques et enseignement du grec ancien."
-        },
-        {
-          "category": "Événements & Époque",
-          "q": "Quel événement maritime du 20 avril 1453 redonna brièvement espoir aux assiégés massés sur les remparts ?",
-          "options": [
-            "Une tempête de neige gelant le Bosphore",
-            "Quatre hauts navires génois et impériaux chargés de blé forcèrent le blocus naval ottoman grâce au vent qui reprit au dernier instant",
-            "L'explosion accidentelle de tous les canons",
-            "L'arrivée d'une flotte de cent galions espagnols"
-          ],
-          "answer": 1,
-          "explanation": "Leurs hauts châteaux de bois permirent aux quatre caraques de dominer les bâtiments plus bas qui tentaient de les aborder avant de franchir la chaîne ouverte pour eux."
-        },
-        {
-          "category": "Œil de l'Historien · Sources",
-          "q": "Quel médecin vénitien présent dans la ville assiégée a tenu jour par jour le journal oculaire le plus précis du siège de 1453 ?",
-          "options": [
-            "Nicolò Barbaro",
-            "Pausanias",
-            "Frank Hurley",
-            "Michel de Montaigne"
-          ],
-          "answer": 0,
-          "explanation": "Le *Giornale dell'assedio di Costantinopoli* de Nicolò Barbaro consigne au jour le jour tirs de bombardes, sorties navales et réparations nocturnes."
         }
       ],
       "worksheet": {
@@ -9923,7 +8736,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Turning Points",
-      "eraBadge": "Turning Point · Spring 1453",
+      "eraBadge": "Turning Point · 1453",
       "title": "Walls of Constantinople",
       "location": "Golden Horn & Bosphorus · Istanbul",
       "era": "The Great Pivot · Spring 1453",
@@ -10411,6 +9224,61 @@ const EXTRA_SHOTS = {
       "pixelType": "Reconstitution HD",
       "labelFr": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte",
       "labelEn": "Au lendemain de la grande tempête de l'hiver 1850 : William Watt et les habitants devant la dune ouverte"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-13-traineau-bois-flotte-portage-lauzes-plat.jpg",
+      "r2Url": "media/sujets/S-14/S14-13-traineau-bois-flotte-portage-lauzes-plat.jpg",
+      "code": "13 · Traîneau de bois",
+      "fileName": "S14-13-traineau-bois-flotte-portage-lauzes-plat.jpg",
+      "featured": false,
+      "stage": "1 - Carte & Site au depart",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Traîneau de bois flotté et portage de lauzes plates sur la dune côtière de la baie de Skaill",
+      "labelEn": "Traîneau de bois flotté et portage de lauzes plates sur la dune côtière de la baie de Skaill"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-14-outillage-neolithique-orcades-pics-bois.jpg",
+      "r2Url": "media/sujets/S-14/S14-14-outillage-neolithique-orcades-pics-bois.jpg",
+      "code": "14 · Pics en bois",
+      "fileName": "S14-14-outillage-neolithique-orcades-pics-bois.jpg",
+      "featured": false,
+      "stage": "3 - Construction & Ingenierie",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie",
+      "labelEn": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
+      "r2Url": "media/sujets/S-14/S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
+      "code": "15 · Collecte des patel.",
+      "fileName": "S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Collecte des patelles, poissons et bois flotté à marée basse par les anciens et enfants de Skara Brae",
+      "labelEn": "Collecte des patelles, poissons et bois flotté à marée basse par les anciens et enfants de Skara Brae"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-16-interieur-habite-skara-brae-autour-foyer.jpg",
+      "r2Url": "media/sujets/S-14/S14-16-interieur-habite-skara-brae-autour-foyer.jpg",
+      "code": "16 · Aîné, mère enceint.",
+      "fileName": "S14-16-interieur-habite-skara-brae-autour-foyer.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)",
+      "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-17-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "r2Url": "media/sujets/S-14/S14-17-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "code": "17 · Le passage couvert",
+      "fileName": "S14-17-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique",
+      "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
     }
   ],
   "villa-deste": [
@@ -10870,7 +9738,14 @@ let directorySearchQuery = '';
     if (origThemeFix[p.id]) p.themeKey = origThemeFix[p.id];
     if (origSubjCode[p.id]) p.subjectCode = origSubjCode[p.id];
     if (EXTRA_SHOTS[p.id] && EXTRA_SHOTS[p.id].length > 0) {
-      p.shots = EXTRA_SHOTS[p.id].slice();
+      const existingIds = new Set((p.shots || []).map(s => s.driveId));
+      p.shots = p.shots || [];
+      EXTRA_SHOTS[p.id].forEach(s => {
+        if (!existingIds.has(s.driveId)) {
+          p.shots.push(s);
+          existingIds.add(s.driveId);
+        }
+      });
     }
     const aff = AFFILIATE_BY_PLACE[p.id];
     if (aff) {

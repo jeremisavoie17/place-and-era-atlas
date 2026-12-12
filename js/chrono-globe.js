@@ -1,230 +1,639 @@
+/* ==========================================================================
+   PLACE & ERA ? ATLAS CARTOGRAPHIQUE PAR CONTINENT (SANS FRONTIERES MODERNES)
+   Vue 1 : Mappemonde d'Archive -> Clic Continent -> Vue 2 : Planche du Continent
+   Chaque sujet est separe anti-collision et 100 % cliquable + Bouton Retour
+   ========================================================================== */
 (function () {
-  let chronoSelectedYear = null, chronoGearAngle = 0;
+  let chronoSelectedYear = null;
+  let chronoGearAngle = 0;
+  let activeContinent = null; // null = Mappemonde, sinon cle continent
+  let contZoom = 1.0;
+  let contPan = [0, 0];
+  let hoveredUid = null;
+  let pureLandGeo = null;
+  let landLoading = false;
+  let dragState = null;
+
+  // Couper definitivement la rotation 60fps de l'ancien globe dans app.js
+  if (typeof globeAutoSpin !== 'undefined') globeAutoSpin = false;
+  window.flyGlobeToPlace = function () {};
+  window.updateMapModeChrome = function () {};
+
   const CONTINENTS = [
-    { key: 'europe', fr: 'EUROPE', en: 'EUROPE', lon: 14, lat: 49 },
-    { key: 'asia', fr: 'ASIE & PROCHE-ORIENT', en: 'ASIA & NEAR EAST', lon: 68, lat: 33 },
-    { key: 'africa', fr: 'AFRIQUE', en: 'AFRICA', lon: 20, lat: 7 },
-    { key: 'namerica', fr: 'AMÉRIQUE DU NORD', en: 'NORTH AMERICA', lon: -98, lat: 40 },
-    { key: 'samerica', fr: 'AMÉRIQUE DU SUD', en: 'SOUTH AMERICA', lon: -61, lat: -16 },
-    { key: 'oceania', fr: 'OCÉANIE & PACIFIQUE', en: 'OCEANIA & PACIFIC', lon: 148, lat: -16 },
-    { key: 'antarctica', fr: 'ANTARCTIQUE', en: 'ANTARCTICA', lon: -52, lat: -68 }
+    { key: 'namerica', fr: 'Am\u00e9rique du Nord & Arctique', shortFr: 'Am\u00e9rique du Nord', en: 'North America & Arctic', shortEn: 'North America', lon: -96, lat: 47, scale: 390, pinLon: -98, pinLat: 46 },
+    { key: 'samerica', fr: 'Am\u00e9rique Latine & Andes', shortFr: 'Am\u00e9rique Latine', en: 'Latin America & Andes', shortEn: 'Latin America', lon: -62, lat: -15, scale: 390, pinLon: -60, pinLat: -16 },
+    { key: 'europe', fr: 'Europe & Atlantique Nord', shortFr: 'Europe', en: 'Europe & North Atlantic', shortEn: 'Europe', lon: 13, lat: 48.5, scale: 690, pinLon: 14, pinLat: 49 },
+    { key: 'africa', fr: 'Afrique & Vall\u00e9e du Nil', shortFr: 'Afrique', en: 'Africa & Nile Valley', shortEn: 'Africa', lon: 20, lat: 3, scale: 360, pinLon: 20, pinLat: 5 },
+    { key: 'asia', fr: 'Asie & Proche-Orient', shortFr: 'Asie & Orient', en: 'Asia & Near East', shortEn: 'Asia & Near East', lon: 78, lat: 31, scale: 320, pinLon: 78, pinLat: 34 },
+    { key: 'oceania', fr: 'Oc\u00e9anie, Pacifique & P\u00f4les', shortFr: 'Oc\u00e9anie & P\u00f4les', en: 'Oceania, Pacific & Poles', shortEn: 'Oceania & Poles', lon: 145, lat: -18, scale: 300, pinLon: 148, pinLat: -18 }
   ];
-  const COUNTRY_FR = {"France":"France","Italy":"Italie","Spain":"Espagne","Portugal":"Portugal","United Kingdom":"Royaume-Uni","Ireland":"Irlande","Germany":"Allemagne","Switzerland":"Suisse","Greece":"Grèce","Turkey":"Türkiye","Egypt":"Égypte","Morocco":"Maroc","Algeria":"Algérie","Tunisia":"Tunisie","Mali":"Mali","Ethiopia":"Éthiopie","Zimbabwe":"Zimbabwe","South Africa":"Afrique du Sud","Jordan":"Jordanie","Syria":"Syrie","Iraq":"Irak","Iran":"Iran","Saudi Arabia":"Arabie","India":"Inde","China":"Chine","Mongolia":"Mongolie","Japan":"Japon","Cambodia":"Cambodge","Indonesia":"Indonésie","Russia":"Russie","Norway":"Norvège","Sweden":"Suède","Denmark":"Danemark","Iceland":"Islande","Greenland":"Groenland","Canada":"Canada","United States of America":"États-Unis","Mexico":"Mexique","Guatemala":"Guatemala","Honduras":"Honduras","Colombia":"Colombie","Ecuador":"Équateur","Peru":"Pérou","Bolivia":"Bolivie","Brazil":"Brésil","Chile":"Chili","Argentina":"Argentine","Australia":"Australie","New Zealand":"Nouvelle-Zélande","Armenia":"Arménie","Sudan":"Soudan","Libya":"Libye","Madagascar":"Madagascar","Pakistan":"Pakistan","Afghanistan":"Afghanistan"};
-  const KNOWN_YEARS = {"villa-deste":[1550,1585,1560],"ani":[961,1064,1001],"cahokia":[1050,1350,1150],"nan-madol":[1180,1500,1280],"skara-brae":[-3180,-2500,-2900],"rani-ki-vav":[1063,1100,1063],"S-79":[-9500,-8000,-9000],"S-11":[60,79,79],"S-16":[1914,1916,1915],"S-13":[-700,900,600],"S-78":[-300,106,-50],"S-74":[250,950,750],"S-76":[985,1450,1150],"S-06":[1869,1910,1875]};
-  const ROMAN = {"XXI":21,"XX":20,"XIX":19,"XVIII":18,"XVII":17,"XVI":16,"XV":15,"XIV":14,"XIII":13,"XII":12,"XI":11,"X":10,"IX":9,"VIII":8,"VII":7,"VI":6,"V":5,"IV":4,"III":3,"II":2,"I":1};
+
+  const KNOWN_YEARS = {
+    "villa-deste": [1550, 1585, 1560], "ani": [961, 1064, 1001], "cahokia": [1050, 1350, 1150],
+    "nan-madol": [1180, 1500, 1280], "skara-brae": [-3180, -2500, -2900], "rani-ki-vav": [1040, 1085, 1063],
+    "shibam": [1520, 1600, 1532], "red-bay": [1540, 1600, 1565], "grand-pre": [1680, 1755, 1710],
+    "grand-zimbabwe": [1250, 1450, 1350], "zigong": [1815, 1860, 1835], "al-jazari": [1180, 1215, 1206],
+    "louisbourg": [1713, 1758, 1740], "phare-tevennec": [1875, 1910, 1895], "oracle-delphes": [-600, -300, -450],
+    "constantinople-1453": [1440, 1460, 1453],
+    "S-87": [-1000, 1550, -500], "S-88": [1450, 1650, 1550], "S-89": [1000, 1035, 1021],
+    "S-90": [1400, 1600, 1500], "S-91": [1608, 1635, 1608], "S-92": [1730, 1765, 1738],
+    "S-93": [1780, 1821, 1795], "S-94": [1100, 1700, 1400], "S-95": [1000, 1750, 1450],
+    "S-96": [1870, 1885, 1880], "S-97": [1750, 1850, 1790], "S-98": [1300, 1800, 1500]
+  };
+  const ROMAN = { XXI:21,XX:20,XIX:19,XVIII:18,XVII:17,XVI:16,XV:15,XIV:14,XIII:13,XII:12,XI:11,X:10,IX:9,VIII:8,VII:7,VI:6,V:5,IV:4,III:3,II:2,I:1 };
+
+  function ensurePureLandGeo() {
+    if (pureLandGeo || landLoading) return;
+    landLoading = true;
+    fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json')
+      .then(r => r.json())
+      .then(topo => {
+        if (typeof topojson !== 'undefined' && topo && topo.objects && topo.objects.land) {
+          pureLandGeo = topojson.feature(topo, topo.objects.land);
+          renderAtlasMap();
+        }
+      })
+      .catch(() => {})
+      .finally(() => { landLoading = false; });
+  }
 
   function getCont(lat, lon) {
-    if (lat < -58) return 'antarctica';
-    if (lon >= -170 && lon <= -30) return lat >= 12 ? 'namerica' : 'samerica';
-    if ((lon > 105 && lat < 12) || (lon > 135 && lat < 25) || (lon < -120 && lat < 25)) return 'oceania';
-    if (lat >= 35 && lon >= -28 && lon <= 40) return 'europe';
-    if (lat < 35 && lon >= -25 && lon <= 52 && !(lat > 28 && lon > 34)) return 'africa';
+    if (lat < -55) return 'oceania';
+    if (lon >= -172 && lon <= -30) return lat >= 14 ? 'namerica' : 'samerica';
+    if ((lon > 108 && lat < 8) || (lon > 132 && lat < 22) || (lon < -120 && lat < 25)) return 'oceania';
+    if (lat >= 35.5 && lon >= -28 && lon <= 38) return 'europe';
+    if (lat < 35.5 && lon >= -25 && lon <= 35) return 'africa';
+    if (lat < 12 && lon >= 35 && lon <= 53) return 'africa';
     return 'asia';
   }
+
   function inferYears(raw, eraKey, id) {
     if (KNOWN_YEARS[id]) return KNOWN_YEARS[id];
-    const t = String(raw || ''), bc = /av\.\s*J|av\.\s*n|BC|BCE|avant notre/i.test(t);
-    const rm = t.match(/(\d{3,4})\s*[–\-]\s*(\d{3,4})/);
-    if (rm) { let a = +rm[1], b = +rm[2]; if (bc) { a = -a; b = -b; } return [Math.min(a,b), Math.max(a,b), Math.round((a+b)/2)]; }
+    const t = String(raw || '');
+    const bc = /av\.\s*J|av\.\s*n|BC|BCE|avant notre/i.test(t);
+    const rm = t.match(/(\d{3,4})\s*[\u2013\-]\s*(\d{3,4})/);
+    if (rm) {
+      let a = +rm[1], b = +rm[2];
+      if (bc) { a = -a; b = -b; }
+      return [Math.min(a, b), Math.max(a, b), Math.round((a + b) / 2)];
+    }
     const nm = t.match(/\b(\d{3,4})\b/);
-    if (nm) { let y = +nm[1]; if (bc) y = -y; return [y-35, y+35, y]; }
+    if (nm) {
+      let y = +nm[1];
+      if (bc) y = -y;
+      return [y - 35, y + 35, y];
+    }
     const cm = t.match(/\b(XXI|XX|XIX|XVIII|XVII|XVI|XV|XIV|XIII|XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)(?:er|e)?\s*s/i);
-    if (cm) { const c = ROMAN[cm[1].toUpperCase()] || 15; return bc ? [-c*100, -(c-1)*100, -c*100+50] : [(c-1)*100, c*100, (c-1)*100+50]; }
-    if (/n[ée]olithique|pr[ée]histoire|m[ée]galith/i.test(t)) return [-4500,-1800,-2800];
-    if (/bronze/i.test(t)) return [-2200,-1100,-1300];
-    if (/antiquit[ée]|romain|grec|[ée]gypt|perse/i.test(t) || eraKey === 'antiquity') return [-600,476,50];
-    if (/m[ée]di[ée]val|moyen\s*[âa]ge|viking|byzant/i.test(t) || eraKey === 'medieval') return [500,1450,1100];
-    if (/renaissance/i.test(t) || eraKey === 'renaissance') return [1450,1650,1550];
-    if (/industriel|moderne|xixe|xxe/i.test(t) || eraKey === 'modern') return [1750,1960,1880];
-    return [-500,1900,1200];
+    if (cm) {
+      const c = ROMAN[cm[1].toUpperCase()] || 15;
+      return bc ? [-c * 100, -(c - 1) * 100, -c * 100 + 50] : [(c - 1) * 100, c * 100, (c - 1) * 100 + 50];
+    }
+    if (/n.olithique|pr.histoire|m.galith/i.test(t)) return [-4500, -1800, -2800];
+    if (/bronze/i.test(t)) return [-2200, -1100, -1300];
+    if (/antiquit|romain|grec|.gypt|perse/i.test(t) || eraKey === 'antiquity') return [-600, 476, 50];
+    if (/m.di.val|moyen\s*.ge|viking|byzant/i.test(t) || eraKey === 'medieval') return [500, 1450, 1100];
+    if (/renaissance/i.test(t) || eraKey === 'renaissance') return [1450, 1780, 1600];
+    if (/industriel|moderne|xixe|xxe/i.test(t) || eraKey === 'modern') return [1780, 1960, 1880];
+    return [-500, 1900, 1200];
   }
-  const fmtY = y => (y === null || y === undefined || Number.isNaN(y)) ? (lang === 'fr' ? 'Toutes' : 'All') : (y < 0 ? `${Math.abs(y)} av. J.-C.` : (y === 0 ? 'An 1' : `${y}`));
-  const subY = y => y === null ? 'Mode' : (y < -1200 ? 'Préhistoire & Bronze' : (y < 476 ? 'Antiquité' : (y < 1450 ? 'Moyen Âge' : (y < 1780 ? 'Renaissance & Temps modernes' : 'Ère industrielle'))));
+
+  function isEnLang() {
+    return typeof lang !== 'undefined' && lang === 'en';
+  }
+
+  function fmtY(y) {
+    if (y === null || y === undefined || Number.isNaN(y)) return isEnLang() ? 'All' : 'Toutes';
+    if (y < 0) return `${Math.abs(y)} ${isEnLang() ? 'BCE' : 'av. J.-C.'}`;
+    return `${y}`;
+  }
+
+  function subY(y) {
+    if (y === null) return isEnLang() ? 'All Archives' : 'Toutes les Archives';
+    if (y < -1100) return isEnLang() ? 'Prehistory & Bronze' : 'Pr\u00e9histoire & Bronze';
+    if (y < 500) return isEnLang() ? 'Antiquity' : 'Antiquit\u00e9';
+    if (y < 1450) return isEnLang() ? 'Middle Ages & Ancient Worlds' : 'Moyen \u00c2ge & Mondes Anciens';
+    if (y < 1780) return isEnLang() ? 'Renaissance & Early Modern' : 'Renaissance & Temps Modernes';
+    return isEnLang() ? 'Industrial & Modern Era' : '\u00c8re Moderne & Contemporaine';
+  }
+
+  function slugifySubject(raw) {
+    return String(raw || '').toLowerCase()
+      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
 
   function allSubjects() {
     const out = [], seen = new Set();
-    if (typeof PLACES !== 'undefined') PLACES.forEach(p => {
-      seen.add(p.id);
-      const [yStart, yEnd, yMid] = inferYears(`${(p.fr||{}).era||''} ${(p.fr||{}).eraBadge||''}`, p.eraKey, p.id);
-      out.push({ uid: p.id, isMain: true, placeId: p.id, code: p.code, title: (p[lang]||p.fr).title, eraLabel: (p[lang]||p.fr).era || fmtY(yMid), lat: p.lat, lon: p.lon, themeKey: p.themeKey||'all', eraKey: p.eraKey||'all', yStart, yEnd, yMid, cont: getCont(p.lat, p.lon) });
-    });
-    if (typeof BANQUE_SUJETS !== 'undefined') BANQUE_SUJETS.forEach(s => {
-      if ((s.linkedPlaceId && seen.has(s.linkedPlaceId)) || typeof s.lat !== 'number') return;
-      const [yStart, yEnd, yMid] = inferYears(`${s.eraPlace||''} ${s.question||''}`, '', s.code);
-      out.push({ uid: s.code, isMain: false, code: s.code, title: s.title, eraLabel: s.eraPlace || fmtY(yMid), lat: s.lat, lon: s.lon, themeKey: s.themeKey||'all', eraKey: 'all', yStart, yEnd, yMid, cont: getCont(s.lat, s.lon) });
-    });
+    if (typeof PLACES !== 'undefined') {
+      PLACES.forEach(p => {
+        seen.add(p.id);
+        const [yStart, yEnd, yMid] = inferYears(`${(p.fr || {}).era || ''} ${(p.fr || {}).eraBadge || ''}`, p.eraKey, p.id);
+        const slug = p.id || slugifySubject((p.fr || {}).title);
+        out.push({
+          uid: p.id, isMain: true, placeId: p.id, code: p.subjectCode || p.code,
+          slug, url: `escales/${slug}/`,
+          title: ((p[isEnLang() ? 'en' : 'fr']) || p.fr).title,
+          eraLabel: ((p[isEnLang() ? 'en' : 'fr']) || p.fr).eraBadge || fmtY(yMid),
+          lat: p.lat, lon: p.lon, themeKey: p.themeKey || 'prowess', eraKey: p.eraKey || 'all',
+          cont: getCont(p.lat, p.lon), yStart, yEnd, yMid
+        });
+      });
+    }
+    if (typeof BANQUE_SUJETS !== 'undefined') {
+      BANQUE_SUJETS.forEach(s => {
+        if ((s.linkedPlaceId && seen.has(s.linkedPlaceId)) || typeof s.lat !== 'number') return;
+        if (seen.has(s.code)) return;
+        seen.add(s.code);
+        const [yStart, yEnd, yMid] = inferYears(`${s.eraPlace || ''} ${s.question || ''}`, '', s.code);
+        const slug = s.slug || `${String(s.code).toLowerCase()}-${slugifySubject(s.title).slice(0, 38)}`;
+        out.push({
+          uid: s.code, isMain: false, code: s.code,
+          slug, url: `escales/${slug}/`,
+          title: s.title, eraLabel: s.eraPlace || fmtY(yMid),
+          lat: s.lat, lon: s.lon, themeKey: s.themeKey || 'prowess', eraKey: 'all',
+          cont: getCont(s.lat, s.lon), yStart, yEnd, yMid
+        });
+      });
+    }
     return out;
   }
+
   function filteredSubjects() {
-    const all = allSubjects().filter(i => (activeTheme === 'all' || i.themeKey === activeTheme) && (activeEra === 'all' || i.eraKey === 'all' || i.eraKey === activeEra));
+    const th = (typeof activeTheme !== 'undefined') ? activeTheme : 'all';
+    const er = (typeof activeEra !== 'undefined') ? activeEra : 'all';
+    const all = allSubjects().filter(i =>
+      (th === 'all' || i.themeKey === th) &&
+      (er === 'all' || i.eraKey === 'all' || i.eraKey === er)
+    );
     if (chronoSelectedYear === null) return { list: all, fb: false };
-    const ay = Math.abs(chronoSelectedYear), tol = ay >= 2000 ? 550 : (ay >= 800 ? 220 : (chronoSelectedYear >= 1800 ? 45 : (chronoSelectedYear >= 1400 ? 85 : 160)));
+    const ay = Math.abs(chronoSelectedYear);
+    const tol = ay >= 2000 ? 550 : (ay >= 800 ? 220 : (chronoSelectedYear >= 1800 ? 55 : (chronoSelectedYear >= 1400 ? 95 : 180)));
     const ex = all.filter(i => chronoSelectedYear >= i.yStart - tol && chronoSelectedYear <= i.yEnd + tol);
-    if (ex.length) return { list: ex.sort((a,b) => Math.abs(a.yMid - chronoSelectedYear) - Math.abs(b.yMid - chronoSelectedYear)), fb: false };
-    return { list: [...all].sort((a,b) => Math.abs(a.yMid - chronoSelectedYear) - Math.abs(b.yMid - chronoSelectedYear)).slice(0, 6), fb: true };
+    if (ex.length) {
+      return { list: ex.sort((a, b) => Math.abs(a.yMid - chronoSelectedYear) - Math.abs(b.yMid - chronoSelectedYear)), fb: false };
+    }
+    return { list: [...all].sort((a, b) => Math.abs(a.yMid - chronoSelectedYear) - Math.abs(b.yMid - chronoSelectedYear)).slice(0, 8), fb: true };
   }
+
+  function renderContinentTabsBar(visList) {
+    const bar = document.getElementById('peAtlasContinentBar');
+    if (!bar) return;
+    const en = isEnLang();
+    const worldActive = (activeContinent === null);
+    let html = `<button type="button" onclick="switchToGlobeMode()" class="px-3 py-1.5 rounded-xs font-engraved text-[10.5px] font-bold uppercase tracking-wider border transition-all cursor-pointer ${
+      worldActive
+        ? 'bg-[#8b261d] text-[#fbf4e4] border-[#f0d28a] shadow-md'
+        : 'bg-[#170f0a] text-[#dfc17b] border-[#dfc17b]/35 hover:border-[#dfc17b]'
+    }">&#129517; ${en ? 'World Map' : 'Mappemonde'} (${visList.length})</button>`;
+
+    CONTINENTS.forEach(c => {
+      const cnt = visList.filter(i => i.cont === c.key).length;
+      const on = (activeContinent === c.key);
+      html += `<button type="button" onclick="openAtlasContinent('${c.key}')" class="px-3 py-1.5 rounded-xs font-engraved text-[10.5px] font-bold uppercase tracking-wider border transition-all cursor-pointer ${
+        on
+          ? 'bg-[#8b261d] text-[#fbf4e4] border-[#f0d28a] shadow-md'
+          : 'bg-[#170f0a]/90 text-[#e8dcc8] border-[#dfc17b]/25 hover:border-[#dfc17b]/75'
+      }">${en ? c.shortEn : c.shortFr} <span class="text-[#dfc17b]">(${cnt})</span></button>`;
+    });
+    bar.innerHTML = html;
+  }
+
   function syncUI() {
-    const { list, fb } = filteredSubjects();
-    const g = document.getElementById('chronoOuterGear'); if (g) g.style.transform = `rotate(${chronoGearAngle}deg)`;
-    const r = document.getElementById('chronoYearReadout'), s = document.getElementById('chronoEraSubLabel'), h = document.getElementById('chronoWindowHint'), hb = document.getElementById('activeYearHeaderBadge');
+    const { list } = filteredSubjects();
+    renderContinentTabsBar(list);
+    const scopeList = activeContinent ? list.filter(i => i.cont === activeContinent) : list;
+    const cObj = CONTINENTS.find(c => c.key === activeContinent);
+
+    const modeBadge = document.getElementById('mapModeBadge');
+    if (modeBadge) {
+      modeBadge.textContent = cObj
+        ? (isEnLang() ? cObj.shortEn : cObj.shortFr)
+        : (isEnLang() ? 'Archival World Map' : 'Mappemonde d\u2019Archive');
+    }
+
+    const backBtn = document.getElementById('backToGlobeBtn');
+    if (backBtn) {
+      backBtn.classList.toggle('hidden', !activeContinent);
+      backBtn.textContent = isEnLang() ? '\u2190 World Map' : '\u2190 Mappemonde';
+    }
+
+    const togBtn = document.getElementById('toggleRegionalBtn');
+    if (togBtn) {
+      togBtn.textContent = activeContinent
+        ? (isEnLang() ? '\u2190 Back to Continents' : '\u2190 Tous les Continents')
+        : (isEnLang() ? 'Click a Continent \u203a' : 'Cliquez sur un Continent \u203a');
+      togBtn.onclick = function () {
+        if (activeContinent) window.switchToGlobeMode();
+        else window.openAtlasContinent('namerica');
+      };
+    }
+
+    const s = document.getElementById('chronoEraSubLabel');
+    const h = document.getElementById('chronoWindowHint');
     if (chronoSelectedYear === null) {
-      if (r) r.textContent = lang === 'fr' ? 'Toutes' : 'All'; if (s) s.textContent = 'Époques'; if (h) h.textContent = `${list.length} sujets sur Terre`; if (hb) hb.textContent = 'Toutes les époques';
+      if (s) s.textContent = isEnLang() ? 'All Archives' : 'Toutes les Archives';
+      if (h) h.textContent = cObj
+        ? `${scopeList.length} ${isEnLang() ? 'stops in' : 'escales en'} ${isEnLang() ? cObj.shortEn : cObj.shortFr}`
+        : `${list.length} ${isEnLang() ? 'historical stops in Atlas' : 'escales historiques dans l\u2019Atlas'}`;
     } else {
-      const ty = fmtY(chronoSelectedYear); if (r) r.textContent = ty; if (s) s.textContent = subY(chronoSelectedYear); if (h) h.textContent = fb ? `${list.length} sujets proches` : `${list.length} sujet(s) à cette époque`; if (hb) hb.textContent = `Année · ${ty}`;
+      if (s) s.textContent = subY(chronoSelectedYear);
+      if (h) h.textContent = `${scopeList.length} ${isEnLang() ? 'stops near' : 'escales vers'} ${fmtY(chronoSelectedYear)}`;
     }
-    const ce = document.getElementById('globeStopsCount'); if (ce) ce.textContent = `${list.length} sujet(s)`;
+
+    const ce = document.getElementById('globeStopsCount');
+    if (ce) ce.textContent = `${scopeList.length} ${isEnLang() ? 'stop(s)' : 'escale(s)'}`;
+
     const sb = document.getElementById('globeCollectionStops');
-    if (sb) sb.innerHTML = list.slice(0, 40).map(it => `<button type="button" onclick="openUnifiedSubject('${it.uid}',${it.isMain})" class="w-full text-left px-3 py-2 rounded-xs border transition-all flex items-center justify-between gap-2 cursor-pointer ${(it.isMain && it.placeId===selectedPlaceId)?'bg-[#8b261d]/90 border-[#dfc17b] text-[#fbf4e4]':'bg-[#1a120b]/85 border-[#dfc17b]/20 hover:border-[#dfc17b]/60 text-[#e8dcc8]'}"><div class="min-w-0"><div class="font-engraved font-bold text-xs truncate">${it.title}</div><div class="font-editorial italic text-[11.5px] text-[#cbbca4] truncate">${it.eraLabel}</div></div><span class="shrink-0 px-1.5 py-0.5 rounded-xs text-[9px] font-engraved uppercase bg-[#120c08]/80 border border-[#dfc17b]/35 text-[#dfc17b]">${it.isMain?'Manuscrit':it.code}</span></button>`).join('');
+    if (sb) {
+      sb.innerHTML = scopeList.slice(0, 60).map(it => {
+        const isSel = it.isMain && typeof selectedPlaceId !== 'undefined' && it.placeId === selectedPlaceId;
+        return `<a href="${it.url}" onclick="if(!event.ctrlKey&&!event.metaKey&&event.button===0){event.preventDefault();openUnifiedSubject('${it.uid}',${it.isMain});}" class="w-full text-left px-3 py-2 rounded-xs border transition-all flex items-center justify-between gap-2 cursor-pointer no-underline ${
+          isSel
+            ? 'bg-[#8b261d]/90 border-[#dfc17b] text-[#fbf4e4]'
+            : 'bg-[#1a120b]/85 border-[#dfc17b]/20 hover:border-[#dfc17b]/60 text-[#e8dcc8]'
+        }"><div class="min-w-0"><div class="font-engraved font-bold text-xs truncate">${it.title}</div><div class="font-editorial italic text-[11.5px] text-[#cbbca4] truncate">${it.eraLabel}</div></div><span class="shrink-0 px-1.5 py-0.5 rounded-xs text-[9px] font-engraved uppercase bg-[#120c08]/80 border border-[#dfc17b]/35 text-[#dfc17b]">${it.isMain ? 'Manuscrit' : it.code}</span></a>`;
+      }).join('');
+    }
   }
-  function flyTo(lon, lat, z) {
-    globeAutoSpin = false; isRegional2D = false; updateMapModeChrome();
-    const sr = [...globeRotation], er = [-lon, -lat, 0], sz = globeZoomFactor, ir = d3.interpolate(sr, er), iz = d3.interpolateNumber(sz, z), t0 = performance.now();
-    (function tick(now) { const k = Math.min(1, (now - t0) / 700), e = 1 - Math.pow(1 - k, 3); globeRotation = ir(e); globeZoomFactor = iz(e); renderAtlasMap(); if (k < 1) requestAnimationFrame(tick); })(t0);
-  }
+
+  window.openAtlasContinent = function (contKey) {
+    activeContinent = contKey;
+    contZoom = 1.0;
+    contPan = [0, 0];
+    syncUI();
+    renderAtlasMap();
+  };
+
+  window.switchToGlobeMode = window.resetGlobeOverview = function () {
+    activeContinent = null;
+    contZoom = 1.0;
+    contPan = [0, 0];
+    syncUI();
+    renderAtlasMap();
+  };
+
+  window.toggleRegional2DView = function () {
+    if (activeContinent) window.switchToGlobeMode();
+    else window.openAtlasContinent('namerica');
+  };
+
+  window.adjustAtlasZoom = function (factor) {
+    if (!activeContinent) {
+      window.openAtlasContinent('namerica');
+      return;
+    }
+    contZoom = Math.max(0.8, Math.min(4.2, contZoom * factor));
+    renderAtlasMap();
+  };
+
   window.openUnifiedSubject = function (uid, isMain) {
-    const t = allSubjects().find(x => x.uid === uid);
-    if (t) { flyTo(t.lon, t.lat, Math.max(globeZoomFactor, 1.95)); const b = document.getElementById('mapActiveBadge'); if (b) b.textContent = `${t.title} · ${fmtY(t.yMid)}`; }
-    if (isMain) selectPlaceAndOpenManuscript(uid); else if (typeof openBanqueSubjectModal === 'function') openBanqueSubjectModal(uid);
+    const t = allSubjects().find(x => x.uid === uid || x.code === uid || x.placeId === uid);
+    if (t) {
+      activeContinent = t.cont;
+      const b = document.getElementById('mapActiveBadge');
+      if (b) b.textContent = `${t.title} \u00b7 ${fmtY(t.yMid)}`;
+      syncUI();
+      renderAtlasMap();
+    }
+    if (isMain && typeof selectPlaceAndOpenManuscript === 'function') {
+      selectPlaceAndOpenManuscript(t ? t.placeId : uid);
+    } else if (typeof openBanqueSubjectModal === 'function') {
+      openBanqueSubjectModal(t ? t.code : uid);
+    }
   };
-  window.resetGlobeOverview = () => { isRegional2D = false; globeZoomFactor = 1.0; updateMapModeChrome(); renderAtlasMap(); };
-  window.adjustAtlasZoom = f => { globeAutoSpin = false; globeZoomFactor = Math.max(0.85, Math.min(3.8, globeZoomFactor * f)); renderAtlasMap(); };
-  window.onChronoSliderInput = v => { const y = parseInt(v,10); chronoSelectedYear = y; chronoGearAngle = (y+3200)*0.22; const i = document.getElementById('chronoYearInput'); if (i) i.value = y; globeAutoSpin = false; syncUI(); renderAtlasMap(); };
-  window.applyTypedYear = v => { if (v===''||v===null) return; const y = Math.max(-10000, Math.min(2025, parseInt(v,10))); if (Number.isNaN(y)) return; chronoSelectedYear = y; chronoGearAngle += 65; const s = document.getElementById('chronoYearSlider'); if (s) s.value = Math.max(-3200, Math.min(1950, y)); globeAutoSpin = false; syncUI(); renderAtlasMap(); };
-  window.stepChronoYear = d => { const n = Math.max(-9500, Math.min(2025, (chronoSelectedYear===null?1550:chronoSelectedYear)+d)); const i = document.getElementById('chronoYearInput'); if (i) i.value = n; window.applyTypedYear(n); };
-  window.clearYearFilter = () => { chronoSelectedYear = null; chronoGearAngle = 0; const i = document.getElementById('chronoYearInput'); if (i) i.value = ''; syncUI(); renderAtlasMap(); };
+
+  window.onChronoSliderInput = v => {
+    const y = parseInt(v, 10);
+    chronoSelectedYear = y;
+    chronoGearAngle = (y + 3200) * 0.22;
+    syncUI();
+    renderAtlasMap();
+  };
+
+  window.applyTypedYear = v => {
+    if (v === '' || v === null) return;
+    const y = Math.max(-10000, Math.min(2025, parseInt(v, 10)));
+    if (Number.isNaN(y)) return;
+    chronoSelectedYear = y;
+    chronoGearAngle = (y + 3200) * 0.22;
+    syncUI();
+    renderAtlasMap();
+  };
+
+  window.stepChronoYear = d => {
+    const n = Math.max(-9500, Math.min(2025, (chronoSelectedYear === null ? 1550 : chronoSelectedYear) + d));
+    window.applyTypedYear(n);
+  };
+
+  window.clearYearFilter = () => {
+    chronoSelectedYear = null;
+    chronoGearAngle = 0;
+    syncUI();
+    renderAtlasMap();
+  };
+
   window.spinRandomYearAndPlace = () => {
-    const all = allSubjects(); if (!all.length) return; const p = all[Math.floor(Math.random()*all.length)];
-    chronoSelectedYear = p.yMid; chronoGearAngle += 360 + Math.round(Math.random()*180);
-    const i = document.getElementById('chronoYearInput'); if (i) i.value = p.yMid;
-    const s = document.getElementById('chronoYearSlider'); if (s) s.value = Math.max(-3200, Math.min(1950, p.yMid));
-    syncUI(); flyTo(p.lon, p.lat, 1.95); const b = document.getElementById('mapActiveBadge'); if (b) b.textContent = `${p.title} · ${fmtY(p.yMid)}`;
-    if (typeof showToast === 'function') showToast(`🎲 ${fmtY(p.yMid)} — ${p.title}`);
+    const all = allSubjects();
+    if (!all.length) return;
+    const p = all[Math.floor(Math.random() * all.length)];
+    chronoSelectedYear = p.yMid;
+    activeContinent = p.cont;
+    contZoom = 1.0;
+    contPan = [0, 0];
+    const inp = document.getElementById('chronoYearInput');
+    if (inp) inp.value = p.yMid;
+    syncUI();
+    renderAtlasMap();
+    const b = document.getElementById('mapActiveBadge');
+    if (b) b.textContent = `${p.title} \u00b7 ${fmtY(p.yMid)}`;
+    if (typeof showToast === 'function') showToast(`\ud83e\udded ${fmtY(p.yMid)} \u00b7 ${p.title}`);
   };
-  const _ft = window.filterByTheme; window.filterByTheme = k => { if (_ft) _ft(k); syncUI(); renderAtlasMap(); };
-  const _fe = window.filterByEra; window.filterByEra = k => { if (_fe) _fe(k); syncUI(); renderAtlasMap(); };
 
-  globeBaseScale = 212;
-  window.renderAtlasMap = function () {
-    const svg = d3.select('#atlasSvg'); if (svg.empty()) return; svg.selectAll('*').remove();
-    const w = 760, h = 500, { list: vis } = filteredSubjects(), cp = getCurrentPlace(), zoomed = isRegional2D || globeZoomFactor >= 1.38;
-    const hp = document.getElementById('globeZoomHintPill'); if (hp) hp.textContent = zoomed ? 'Vue Détaillée · Pays & Sujets actifs (cliquez « Vue Monde » pour dézoomer)' : 'Vue Continentale · Cliquez sur un chiffre pour explorer le continent';
-    const defs = svg.append('defs'), sg = defs.append('radialGradient').attr('id','antiqueSphereVellum').attr('cx','38%').attr('cy','32%').attr('r','68%');
-    sg.append('stop').attr('offset','0%').attr('stop-color','#f4e7cb'); sg.append('stop').attr('offset','60%').attr('stop-color','#dec99f'); sg.append('stop').attr('offset','100%').attr('stop-color','#b3986b');
-    const proj = !isRegional2D ? d3.geoOrthographic().scale(globeBaseScale*globeZoomFactor).translate([w/2,h/2]).clipAngle(90).rotate(globeRotation) : d3.geoNaturalEarth1().center([cp.lon,cp.lat]).scale(780*globeZoomFactor).translate([w/2,h/2]);
-    const path = d3.geoPath().projection(proj);
-    if (!isRegional2D) {
-      svg.append('circle').attr('cx',w/2).attr('cy',h/2).attr('r',globeBaseScale*globeZoomFactor+8).attr('fill','none').attr('stroke','#7a5824').attr('stroke-width',2).attr('stroke-dasharray','4,2');
-      svg.append('path').datum({type:'Sphere'}).attr('d',path).attr('fill','url(#antiqueSphereVellum)').attr('stroke','#261d17').attr('stroke-width',2);
-    } else svg.append('rect').attr('width',w).attr('height',h).attr('fill','#e5d5b3');
-    svg.append('path').datum(d3.geoGraticule().step(isRegional2D?[10,10]:[20,20])()).attr('d',path).attr('fill','none').attr('stroke','#3b2c1e').attr('stroke-opacity',0.18).attr('stroke-width',0.65);
-    if (worldCountriesGeo) svg.append('g').selectAll('path').data(worldCountriesGeo.features).join('path').attr('d',path).attr('fill','#c8af82').attr('stroke','#261d17').attr('stroke-width',zoomed?0.85:0.6);
+  const _ft = window.filterByTheme;
+  window.filterByTheme = k => { if (_ft) _ft(k); syncUI(); renderAtlasMap(); };
+  const _fe = window.filterByEra;
+  window.filterByEra = k => { if (_fe) _fe(k); syncUI(); renderAtlasMap(); };
 
-    const gl = svg.append('g').attr('pointer-events','none');
-    if (zoomed && worldCountriesGeo) {
-      CONTINENTS.forEach(c => { if (!isRegional2D && d3.geoDistance([c.lon,c.lat],[-globeRotation[0],-globeRotation[1]])>1.35) return; const p = proj([c.lon,c.lat]); if (p) gl.append('text').attr('x',p[0]).attr('y',p[1]).attr('text-anchor','middle').attr('font-family','Cinzel, serif').attr('font-size','11').attr('font-weight','700').attr('letter-spacing','0.22em').attr('fill','#5a3921').attr('opacity',0.55).text(lang==='fr'?c.fr:c.en); });
-      worldCountriesGeo.features.forEach(f => {
-        const nm = (f.properties&&f.properties.name)||''; if (!nm) return; const ar = d3.geoArea(f);
-        if ((ar < 0.0016 && !COUNTRY_FR[nm]) || (ar < 0.0008 && globeZoomFactor < 1.85)) return;
-        const c = d3.geoCentroid(f); if (!isRegional2D && d3.geoDistance(c,[-globeRotation[0],-globeRotation[1]])>1.28) return;
-        const xy = proj(c); if (xy) gl.append('text').attr('x',xy[0]).attr('y',xy[1]).attr('text-anchor','middle').attr('font-family','Cormorant Garamond, serif').attr('font-style','italic').attr('font-weight','700').attr('font-size',globeZoomFactor>=2?'11.5':'9.5').attr('fill','#2b1d12').attr('stroke','#f4e7cb').attr('stroke-width',2.2).attr('paint-order','stroke').text(lang==='fr'?(COUNTRY_FR[nm]||nm):nm);
-      });
-    }
-    const pl = svg.append('g');
-    if (!zoomed) {
-      vis.forEach(it => { if (d3.geoDistance([it.lon,it.lat],[-globeRotation[0],-globeRotation[1]])>1.52) return; const xy = proj([it.lon,it.lat]); if (xy) pl.append('circle').attr('cx',xy[0]).attr('cy',xy[1]).attr('r',2.5).attr('fill','#8b261d').attr('opacity',0.55); });
-      CONTINENTS.forEach(c => {
-        const grp = vis.filter(i => i.cont === c.key); if (!grp.length || d3.geoDistance([c.lon,c.lat],[-globeRotation[0],-globeRotation[1]])>1.49) return;
-        const xy = proj([c.lon,c.lat]); if (!xy) return;
-        const g = pl.append('g').attr('class','continent-cluster-badge').attr('transform',`translate(${xy[0].toFixed(1)},${xy[1].toFixed(1)})`).on('click',ev=>{ev.stopPropagation();flyTo(c.lon,c.lat,1.85);});
-        g.append('circle').attr('r',24).attr('fill','#8b261d').attr('fill-opacity',0.18);
-        g.append('circle').attr('class','cluster-main').attr('r',17.5).attr('fill','#6b1912').attr('stroke','#dfc17b').attr('stroke-width',2);
-        g.append('text').attr('y',5).attr('text-anchor','middle').attr('font-family','Cinzel, serif').attr('font-size','13.5').attr('font-weight','700').attr('fill','#fbf4e4').text(grp.length);
-        const lb = (lang==='fr'?c.fr:c.en).split(' ')[0], pw = Math.max(58, lb.length*6.5+14);
-        g.append('rect').attr('x',-pw/2).attr('y',21).attr('width',pw).attr('height',14).attr('rx',3).attr('fill','#1c1209').attr('stroke','#c89d51').attr('stroke-width',1.1);
-        g.append('text').attr('y',31).attr('text-anchor','middle').attr('font-family','Cinzel, serif').attr('font-size','8').attr('font-weight','700').attr('fill','#f3dfb1').text(lb);
-      });
-    } else {
-      const projected = [];
-      vis.forEach(it => {
-        if (!isRegional2D && d3.geoDistance([it.lon, it.lat], [-globeRotation[0], -globeRotation[1]]) > 1.53) return;
-        const xy = proj([it.lon, it.lat]);
-        if (xy) projected.push({ x: xy[0], y: xy[1], it });
-      });
-      const clusterRadius = globeZoomFactor >= 3.1 ? 30 : (globeZoomFactor >= 2.25 ? 50 : 78);
-      const used = new Array(projected.length).fill(false);
-      const clusters = [];
-      for (let i = 0; i < projected.length; i++) {
-        if (used[i]) continue;
-        used[i] = true;
-        const members = [projected[i]];
-        let sx = projected[i].x, sy = projected[i].y, added = true;
-        while (added) {
-          added = false;
-          const cx = sx / members.length, cy = sy / members.length;
-          for (let j = 0; j < projected.length; j++) {
-            if (used[j]) continue;
-            if (Math.hypot(projected[j].x - cx, projected[j].y - cy) <= clusterRadius) {
-              used[j] = true;
-              members.push(projected[j]);
-              sx += projected[j].x;
-              sy += projected[j].y;
-              added = true;
-            }
+  function drawArchivalFrameAndCompass(svg, w, h, subtitleTxt) {
+    // Double filet de gravure d'atlas ancien
+    svg.append('rect').attr('x', 8).attr('y', 8).attr('width', w - 16).attr('height', h - 16)
+      .attr('fill', 'none').attr('stroke', '#5c4122').attr('stroke-width', 1.6).attr('stroke-opacity', 0.65).attr('pointer-events', 'none');
+    svg.append('rect').attr('x', 13).attr('y', 13).attr('width', w - 26).attr('height', h - 26)
+      .attr('fill', 'none').attr('stroke', '#7a582e').attr('stroke-width', 0.7).attr('stroke-opacity', 0.45).attr('pointer-events', 'none');
+
+    // Rose des vents sobre en bas a droite
+    const cg = svg.append('g').attr('transform', `translate(${w - 48}, ${h - 56})`).attr('pointer-events', 'none').attr('opacity', 0.62);
+    cg.append('circle').attr('r', 20).attr('fill', 'none').attr('stroke', '#5c4122').attr('stroke-width', 1);
+    cg.append('circle').attr('r', 15).attr('fill', 'none').attr('stroke', '#5c4122').attr('stroke-width', 0.5).attr('stroke-dasharray', '2,2');
+    cg.append('path').attr('d', 'M0,-22 L4,-4 L22,0 L4,4 L0,22 L-4,4 L-22,0 L-4,-4 Z').attr('fill', '#6b1912').attr('fill-opacity', 0.35).attr('stroke', '#4a3319').attr('stroke-width', 0.9);
+    cg.append('text').attr('y', -25).attr('text-anchor', 'middle').attr('font-family', 'Cinzel, serif').attr('font-size', '8').attr('font-weight', '700').attr('fill', '#4a3319').text('N');
+
+    svg.append('text').attr('x', w / 2).attr('y', h - 18).attr('text-anchor', 'middle')
+      .attr('font-family', 'Cormorant Garamond, Georgia, serif').attr('font-style', 'italic').attr('font-size', '11.5')
+      .attr('fill', '#523920').attr('pointer-events', 'none').text(subtitleTxt);
+  }
+
+  function spreadPinPositions(items) {
+    // Anti-collision deterministe pour que 100 % des points d'un continent soient cliquables individuellement
+    const minDist = 20;
+    const nodes = items.map(it => ({ origX: it.x, origY: it.y, x: it.x, y: it.y, data: it.data }));
+    for (let iter = 0; iter < 28; iter++) {
+      for (let i = 0; i < nodes.length; i++) {
+        for (let j = i + 1; j < nodes.length; j++) {
+          let dx = nodes[j].x - nodes[i].x;
+          let dy = nodes[j].y - nodes[i].y;
+          let d = Math.hypot(dx, dy);
+          if (d < 0.01) { dx = (j - i) * 0.5; dy = ((j % 2) ? 1 : -1) * 0.5; d = Math.hypot(dx, dy); }
+          if (d < minDist) {
+            const push = (minDist - d) * 0.52;
+            const ux = dx / d, uy = dy / d;
+            nodes[i].x -= ux * push; nodes[i].y -= uy * push;
+            nodes[j].x += ux * push; nodes[j].y += uy * push;
           }
         }
-        const avgLon = members.reduce((a, m) => a + m.it.lon, 0) / members.length;
-        const avgLat = members.reduce((a, m) => a + m.it.lat, 0) / members.length;
-        clusters.push({ x: sx / members.length, y: sy / members.length, avgLon, avgLat, members });
       }
-      const occupiedBoxes = clusters.filter(c => c.members.length >= 2).map(c => ({ x: c.x, y: c.y, w: 42, h: 42 }));
-      clusters.forEach(cl => {
-        if (cl.members.length >= 2) {
-          const cnt = cl.members.length;
-          const rMain = Math.min(20, 14 + Math.log2(cnt) * 2.2);
-          const g = pl.append('g')
-            .attr('class', 'continent-cluster-badge')
-            .attr('transform', `translate(${cl.x.toFixed(1)},${cl.y.toFixed(1)})`)
-            .on('click', ev => {
-              ev.stopPropagation();
-              if (globeZoomFactor < 3.55 && !isRegional2D) {
-                flyTo(cl.avgLon, cl.avgLat, Math.min(3.75, globeZoomFactor * 1.55));
-              } else {
-                const sb = document.getElementById('globeCollectionStops');
-                const ce = document.getElementById('globeStopsCount');
-                if (ce) ce.textContent = `${cnt} sujet(s) ici`;
-                if (sb) {
-                  sb.innerHTML = cl.members.map(m => m.it).map(it => `<button type="button" onclick="openUnifiedSubject('${it.uid}',${it.isMain})" class="w-full text-left px-3 py-2 rounded-xs border transition-all flex items-center justify-between gap-2 cursor-pointer bg-[#1a120b]/90 border-[#dfc17b]/45 hover:border-[#dfc17b] text-[#fbf4e4]"><div class="min-w-0"><div class="font-engraved font-bold text-xs truncate">${it.title}</div><div class="font-editorial italic text-[11.5px] text-[#cbbca4] truncate">${it.eraLabel}</div></div><span class="shrink-0 px-1.5 py-0.5 rounded-xs text-[9px] font-engraved uppercase bg-[#120c08]/80 border border-[#dfc17b]/35 text-[#dfc17b]">${it.isMain ? 'Manuscrit' : it.code}</span></button>`).join('');
-                }
-              }
-            });
-          g.append('circle').attr('r', rMain + 5).attr('fill', '#8b261d').attr('fill-opacity', 0.22);
-          g.append('circle').attr('class', 'cluster-main').attr('r', rMain).attr('fill', '#6b1912').attr('stroke', '#dfc17b').attr('stroke-width', 2);
-          g.append('text').attr('y', 4.5).attr('text-anchor', 'middle').attr('font-family', 'Cinzel, serif').attr('font-size', '12.5').attr('font-weight', '700').attr('fill', '#fbf4e4').text(cnt);
-        } else {
-          const it = cl.members[0].it;
-          const px = cl.x, py = cl.y;
-          const sel = it.isMain && it.placeId === selectedPlaceId;
-          const g = pl.append('g').attr('class', 'cursor-pointer').attr('transform', `translate(${px.toFixed(1)},${py.toFixed(1)})`).on('click', ev => { ev.stopPropagation(); window.openUnifiedSubject(it.uid, it.isMain); });
-          if (sel) g.append('circle').attr('r', 14).attr('fill', '#8b2e24').attr('opacity', 0.35);
-          g.append('circle').attr('r', sel ? 8 : (it.isMain ? 6.5 : 5.2)).attr('fill', sel ? '#8b2e24' : (it.isMain ? '#261d17' : '#52341e')).attr('stroke', '#f9f3e6').attr('stroke-width', 1.8);
-          g.append('circle').attr('r', 2).attr('fill', '#dfc17b');
-          const st = it.title.length > 20 ? it.title.slice(0, 19) + '…' : it.title;
-          const tw = Math.min(148, Math.max(72, st.length * 6.2 + 16));
-          const labelY = py - 21;
-          const collides = occupiedBoxes.some(b => Math.abs(b.x - px) < (b.w / 2 + tw / 2 + 8) && Math.abs(b.y - labelY) < (b.h / 2 + 11));
-          if (!collides || sel) {
-            const tg = g.append('g').attr('transform', 'translate(0,-13)');
-            tg.append('rect').attr('x', -tw / 2).attr('y', -13).attr('width', tw).attr('height', 15.5).attr('rx', 6).attr('fill', sel ? '#8b2e24' : '#f9f3e6').attr('stroke', '#261d17').attr('stroke-width', 0.9);
-            tg.append('text').attr('y', -2.5).attr('text-anchor', 'middle').attr('font-family', 'Plus Jakarta Sans, sans-serif').attr('font-size', '8.5').attr('font-weight', '700').attr('fill', sel ? '#fbf4e4' : '#1c120c').text(st);
-            occupiedBoxes.push({ x: px, y: labelY, w: tw, h: 18 });
-          }
-        }
+      nodes.forEach(n => {
+        n.x = Math.max(28, Math.min(732, n.x));
+        n.y = Math.max(36, Math.min(460, n.y));
       });
     }
+    return nodes;
+  }
+
+  window.renderAtlasMap = function () {
+    ensurePureLandGeo();
+    if (typeof d3 === 'undefined') return;
+    const svg = d3.select('#atlasSvg');
+    if (svg.empty()) return;
+    svg.selectAll('*').remove();
+
+    const w = 760, h = 500;
+    const en = isEnLang();
+    const { list: vis } = filteredSubjects();
+    const contObj = CONTINENTS.find(c => c.key === activeContinent) || null;
+
+    const hp = document.getElementById('globeZoomHintPill');
+    if (hp) {
+      hp.textContent = contObj
+        ? (en ? `${contObj.en} \u00b7 Drag map or click any stop` : `${contObj.fr} \u00b7 Glissez la carte ou cliquez sur une escale`)
+        : (en ? 'Archival World Map \u00b7 Click a Continent to open its chart' : 'Mappemonde d\u2019Archive \u00b7 Cliquez sur un continent pour ouvrir sa planche');
+    }
+
+    // Fond velin parchemin ancien (zero frontiere moderne)
+    const defs = svg.append('defs');
+    const bgGrad = defs.append('radialGradient').attr('id', 'peVellumChartBg').attr('cx', '48%').attr('cy', '44%').attr('r', '72%');
+    bgGrad.append('stop').attr('offset', '0%').attr('stop-color', '#efe1c1');
+    bgGrad.append('stop').attr('offset', '68%').attr('stop-color', '#dcc59a');
+    bgGrad.append('stop').attr('offset', '100%').attr('stop-color', '#c3a673');
+
+    svg.append('rect').attr('width', w).attr('height', h).attr('fill', 'url(#peVellumChartBg)')
+      .style('cursor', contObj ? 'grab' : 'default')
+      .on('mousedown', function (ev) {
+        if (!contObj) return;
+        dragState = { x0: ev.clientX, y0: ev.clientY, p0: [...contPan] };
+      });
+
+    let proj;
+    if (!contObj) {
+      proj = d3.geoNaturalEarth1().scale(142).translate([w / 2, h / 2 + 6]);
+    } else {
+      proj = d3.geoAzimuthalEqualArea()
+        .rotate([-contObj.lon, -contObj.lat])
+        .scale(contObj.scale * contZoom)
+        .translate([w / 2 + contPan[0], h / 2 + contPan[1]])
+        .clipAngle(88);
+    }
+    const path = d3.geoPath().projection(proj);
+
+    // Graticule de navigation ancienne
+    svg.append('path')
+      .datum(d3.geoGraticule().step(contObj ? [10, 10] : [20, 20])())
+      .attr('d', path).attr('fill', 'none').attr('stroke', '#5c4122').attr('stroke-width', 0.45).attr('stroke-opacity', 0.24)
+      .attr('pointer-events', 'none');
+
+    // Terres : priorite absolue a pureLandGeo (cotes naturelles pures, ZERO frontiere politique moderne)
+    const landLayer = svg.append('g');
+    if (pureLandGeo) {
+      // Double trait de cote grave (ombre cotiere + terre)
+      landLayer.append('path').datum(pureLandGeo).attr('d', path)
+        .attr('fill', 'none').attr('stroke', '#8c6b3f').attr('stroke-width', contObj ? 3.2 : 2.2).attr('stroke-opacity', 0.28)
+        .attr('pointer-events', 'none');
+      landLayer.append('path').datum(pureLandGeo).attr('d', path)
+        .attr('fill', '#c8ad7d').attr('stroke', '#4d351b').attr('stroke-width', contObj ? 1.05 : 0.75)
+        .style('cursor', !contObj ? 'pointer' : 'grab')
+        .on('click', function (ev) {
+          if (contObj || !proj.invert) return;
+          const pt = d3.pointer(ev, svg.node());
+          const ll = proj.invert(pt);
+          if (ll) window.openAtlasContinent(getCont(ll[1], ll[0]));
+        });
+    } else if (typeof worldCountriesGeo !== 'undefined' && worldCountriesGeo) {
+      // Fallback temporaire pendant les 40ms de chargement : meme couleur de trait et fond pour masquer les frontieres
+      landLayer.selectAll('path').data(worldCountriesGeo.features).join('path')
+        .attr('d', path).attr('fill', '#c8ad7d').attr('stroke', '#c8ad7d').attr('stroke-width', 0.6);
+    }
+
+    drawArchivalFrameAndCompass(
+      svg, w, h,
+      contObj
+        ? `Tabula Regionalis \u00b7 ${en ? contObj.en : contObj.fr} \u00b7 PLACE & ERA`
+        : 'Orbis Terrarum \u00b7 Tabula Historica Sine Finibus Modernis \u00b7 PLACE & ERA'
+    );
+
+    const pinsLayer = svg.append('g');
+
+    // VUE 1 : MAPPEMONDE -> Reperes discrets + 6 Grands Cartouches de Continents
+    if (!contObj) {
+      vis.forEach(it => {
+        const xy = proj([it.lon, it.lat]);
+        if (!xy) return;
+        pinsLayer.append('circle')
+          .attr('cx', xy[0]).attr('cy', xy[1]).attr('r', it.isMain ? 3.4 : 2.3)
+          .attr('fill', it.isMain ? '#8b261d' : '#3a2514').attr('stroke', '#f7efe0').attr('stroke-width', 0.7)
+          .attr('opacity', 0.82).style('cursor', 'pointer')
+          .on('click', () => window.openAtlasContinent(it.cont));
+      });
+
+      CONTINENTS.forEach(c => {
+        const grp = vis.filter(i => i.cont === c.key);
+        const xy = proj([c.pinLon, c.pinLat]);
+        if (!xy) return;
+        const label = en ? c.shortEn : c.shortFr;
+        const boxW = Math.max(114, label.length * 6.8 + 38);
+        const cg = pinsLayer.append('g')
+          .attr('transform', `translate(${xy[0].toFixed(1)},${xy[1].toFixed(1)})`)
+          .style('cursor', 'pointer')
+          .on('click', ev => { ev.stopPropagation(); window.openAtlasContinent(c.key); });
+
+        cg.append('rect')
+          .attr('x', -boxW / 2).attr('y', -16).attr('width', boxW).attr('height', 32).attr('rx', 5)
+          .attr('fill', '#1c1209').attr('fill-opacity', 0.92).attr('stroke', '#dfc17b').attr('stroke-width', 1.6);
+        cg.append('text')
+          .attr('x', -8).attr('y', -1).attr('text-anchor', 'middle')
+          .attr('font-family', 'Cinzel, serif').attr('font-size', '9.5').attr('font-weight', '700').attr('fill', '#fbf4e4')
+          .text(label.toUpperCase());
+        cg.append('text')
+          .attr('x', -8).attr('y', 10.5).attr('text-anchor', 'middle')
+          .attr('font-family', 'Cormorant Garamond, Georgia, serif').attr('font-style', 'italic').attr('font-size', '10.5').attr('fill', '#dfc17b')
+          .text(en ? `Open chart (${grp.length}) \u203a` : `Ouvrir la carte (${grp.length}) \u203a`);
+        // Sceau rouge du compteur a droite du cartouche
+        cg.append('circle').attr('cx', boxW / 2 - 15).attr('cy', 0).attr('r', 10.5).attr('fill', '#8b261d').attr('stroke', '#f0d28a').attr('stroke-width', 1.1);
+        cg.append('text').attr('x', boxW / 2 - 15).attr('y', 3.5).attr('text-anchor', 'middle')
+          .attr('font-family', 'Cinzel, serif').attr('font-size', '9.5').attr('font-weight', '700').attr('fill', '#fbf4e4')
+          .text(grp.length);
+      });
+      return;
+    }
+
+    // VUE 2 : PLANCHE DU CONTINENT -> 100 % des sujets individuels cliquables (ZERO cluster rouge bloque !)
+    const contItems = vis.filter(i => i.cont === contObj.key);
+    const rawPts = [];
+    contItems.forEach(it => {
+      const xy = proj([it.lon, it.lat]);
+      if (xy && xy[0] >= -40 && xy[0] <= w + 40 && xy[1] >= -40 && xy[1] <= h + 40) {
+        rawPts.push({ x: xy[0], y: xy[1], data: it });
+      }
+    });
+
+    const spreadNodes = spreadPinPositions(rawPts);
+    const labelBoxes = [];
+
+    // Lignes d'attache fines si un point a ete legerement decale pour eviter une superposition
+    spreadNodes.forEach(n => {
+      if (Math.hypot(n.x - n.origX, n.y - n.origY) > 4.5) {
+        pinsLayer.append('line')
+          .attr('x1', n.origX).attr('y1', n.origY).attr('x2', n.x).attr('y2', n.y)
+          .attr('stroke', '#4a3319').attr('stroke-width', 0.85).attr('stroke-dasharray', '2,1.5').attr('opacity', 0.7)
+          .attr('pointer-events', 'none');
+        pinsLayer.append('circle').attr('cx', n.origX).attr('cy', n.origY).attr('r', 1.8).attr('fill', '#4a3319').attr('pointer-events', 'none');
+      }
+    });
+
+    // Trier pour afficher les Manuscrits principaux et le point survole au premier plan
+    spreadNodes.sort((a, b) => {
+      const ah = a.data.uid === hoveredUid ? 10 : (a.data.isMain ? 2 : 0);
+      const bh = b.data.uid === hoveredUid ? 10 : (b.data.isMain ? 2 : 0);
+      return ah - bh;
+    });
+
+    spreadNodes.forEach(n => {
+      const it = n.data;
+      const isSel = (it.isMain && typeof selectedPlaceId !== 'undefined' && it.placeId === selectedPlaceId);
+      const isHov = (hoveredUid === it.uid);
+
+      // Vrai lien SVG <a href="escales/<slug>/"> permettant le clic droit -> Ouvrir dans un nouvel onglet !
+      const linkG = pinsLayer.append('a')
+        .attr('href', it.url)
+        .attr('transform', `translate(${n.x.toFixed(1)},${n.y.toFixed(1)})`)
+        .style('cursor', 'pointer')
+        .on('mouseenter', () => {
+          hoveredUid = it.uid;
+          const b = document.getElementById('mapActiveBadge');
+          if (b) b.textContent = `${it.title} \u00b7 ${it.eraLabel}`;
+          renderAtlasMap();
+        })
+        .on('mouseleave', () => {
+          if (hoveredUid === it.uid) { hoveredUid = null; renderAtlasMap(); }
+        })
+        .on('click', ev => {
+          if (ev.ctrlKey || ev.metaKey || ev.button === 1) return; // Laisser le nouvel onglet s'ouvrir
+          ev.preventDefault();
+          ev.stopPropagation();
+          window.openUnifiedSubject(it.uid, it.isMain);
+        });
+
+      if (isSel || isHov) {
+        linkG.append('circle').attr('r', 14).attr('fill', '#8b261d').attr('opacity', 0.28);
+      }
+      linkG.append('circle')
+        .attr('r', isHov ? 8.5 : (isSel ? 8 : (it.isMain ? 6.8 : 5.6)))
+        .attr('fill', (isSel || isHov) ? '#8b261d' : (it.isMain ? '#1e130b' : '#5a3921'))
+        .attr('stroke', '#f6e2b3').attr('stroke-width', isHov || isSel ? 2.1 : 1.4);
+      linkG.append('circle').attr('r', 2.1).attr('fill', '#dfc17b');
+
+      // Affichage de l'etiquette (toujours visible si survole/selectionne ou s'il y a la place)
+      const shortTxt = it.title.length > 26 ? it.title.slice(0, 25) + '\u2026' : it.title;
+      const tw = Math.min(186, Math.max(76, shortTxt.length * 6.1 + 18));
+      const lx = n.x, ly = n.y - 19;
+      const overlaps = labelBoxes.some(b => Math.abs(b.x - lx) < (b.w / 2 + tw / 2 + 4) && Math.abs(b.y - ly) < 15);
+
+      if (isHov || isSel || !overlaps) {
+        const tg = linkG.append('g').attr('transform', 'translate(0,-13)');
+        tg.append('rect')
+          .attr('x', -tw / 2).attr('y', -14).attr('width', tw).attr('height', 16.5).attr('rx', 3.5)
+          .attr('fill', (isHov || isSel) ? '#8b261d' : '#1b120b').attr('fill-opacity', 0.94)
+          .attr('stroke', '#dfc17b').attr('stroke-width', (isHov || isSel) ? 1.4 : 0.8);
+        tg.append('text')
+          .attr('y', -2.8).attr('text-anchor', 'middle')
+          .attr('font-family', 'Cinzel, serif').attr('font-size', '8.3').attr('font-weight', '700')
+          .attr('fill', '#fbf4e4').text(shortTxt);
+        labelBoxes.push({ x: lx, y: ly, w: tw });
+      }
+    });
   };
+
+  // Drag fluide sur la planche d'un continent
+  window.addEventListener('mousemove', function (ev) {
+    if (!dragState || !activeContinent) return;
+    contPan = [dragState.p0[0] + (ev.clientX - dragState.x0), dragState.p0[1] + (ev.clientY - dragState.y0)];
+    renderAtlasMap();
+  });
+  window.addEventListener('mouseup', function () { dragState = null; });
+
+  const _origSetLang = window.setLanguage;
+  if (typeof _origSetLang === 'function' && !_origSetLang._peAtlasCont) {
+    const wrapped = function (l) {
+      _origSetLang(l);
+      setTimeout(() => { syncUI(); renderAtlasMap(); }, 30);
+    };
+    wrapped._peAtlasCont = true;
+    window.setLanguage = wrapped;
+  }
+
   window.addEventListener('DOMContentLoaded', () => setTimeout(() => { syncUI(); renderAtlasMap(); }, 120));
-  setTimeout(() => { syncUI(); renderAtlasMap(); }, 250);
+  setTimeout(() => { syncUI(); renderAtlasMap(); }, 240);
 })();
+
 
 /* === EXTENSION CRYPTEX & SCEAUX DE CIRE === */
 (function() {
