@@ -666,7 +666,7 @@ const UI_STRINGS = {
       civilizations: 'Civilisations'
     },
     mapKicker: "Acte I · Cartographie d'Archive",
-    mapTitleGlobe: 'Sphère Terrestre Ancienne',
+    mapTitleGlobe: 'Atlas Historique Mondial',
     mapTitle2D: 'Feuillet Régional Déchiré',
     mapHintGlobe: 'Faites pivoter la sphère, filtrez par époque ou cliquez sur un sceau pour ouvrir son manuscrit',
     mapHint2D: 'Explorez la contrée · Cliquez « Globe 3D » pour revenir à la sphère',

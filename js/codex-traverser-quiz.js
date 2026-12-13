@@ -51,7 +51,7 @@ window.PLACE_ERA_TRAVERSER_DATA = {
       "yearMid": 1560,
       "macroEra": "earlymodern",
       "eventsFr": "1550 : Nomination du cardinal Hippolyte II d'Este comme gouverneur de Tivoli · 1560–1572 : Percement du canal souterrain sous Tivoli par Pirro Ligorio et Tommaso Chiruchi · v. 1568 : Mise en musique automatique de l'Orgue hydraulique par Claude Venard · Avril 1581 : Visite et témoignage célèbre de Michel de Montaigne.",
-      "videoUrl": "https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/episodes/villa-deste/film-fr.mp4"
+      "videoUrl": "https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/episodes/villa-deste/film-fr.mp4?v=20261212"
     },
     {
       "code": "S-14",

@@ -482,32 +482,7 @@
 
     const pinsLayer = svg.append('g');
 
-    // VUE 1 : GLOBE 3D ANTIQUE EN LAITON & PARCHEMIN
-    const gDefs = svg.append("defs");
-    const sGrad = gDefs.append("radialGradient").attr("id", "peSphere3D").attr("cx", "33%").attr("cy", "28%").attr("r", "70%");
-    sGrad.append("stop").attr("offset", "0%").attr("stop-color", "#fbf0d4");
-    sGrad.append("stop").attr("offset", "55%").attr("stop-color", "#d2b47c");
-    sGrad.append("stop").attr("offset", "100%").attr("stop-color", "#5c401d");
-    const rSphere = Math.min(w, h) * 0.39 * contZoom;
-    const cx = w * 0.5, cy = h * 0.5;
-    const rot = [globeRot[0], globeRot[1], 0];
-    const proj = d3.geoOrthographic().scale(rSphere).translate([cx, cy]).rotate(rot).clipAngle(90);
-    const path = d3.geoPath().projection(proj);
-    svg.append("ellipse").attr("cx", cx).attr("cy", cy + rSphere + 10).attr("rx", rSphere * 0.72).attr("ry", 10).attr("fill", "#000").attr("opacity", 0.45);
-    svg.append("circle").attr("cx", cx).attr("cy", cy).attr("r", rSphere + 7).attr("fill", "none").attr("stroke", "#9e7738").attr("stroke-width", 4);
-    svg.append("circle").attr("cx", cx).attr("cy", cy).attr("r", rSphere).attr("fill", "url(#peSphere3D)").attr("stroke", "#e3c27d").attr("stroke-width", 2);
-    svg.append("path").datum(d3.geoGraticule10()).attr("d", path).attr("fill", "none").attr("stroke", "#5a3e1e").attr("stroke-width", 0.5).attr("stroke-opacity", 0.25);
-    if (pureLandGeo) svg.append("path").datum(pureLandGeo).attr("d", path).attr("fill", "#b99356").attr("stroke", "#473016").attr("stroke-width", 1);
-    const gLayer = svg.append("g");
-    CONTINENTS.forEach(c => {
-      const pt = proj([c.pinLon, c.pinLat]);
-      if (!pt) return;
-      const cg = gLayer.append("g").attr("transform", "translate(" + pt[0] + "," + pt[1] + ")").style("cursor", "pointer").on("click", ev => { ev.stopPropagation(); window.openAtlasContinent(c.key); });
-      cg.append("rect").attr("x", -46).attr("y", -11).attr("width", 92).attr("height", 20).attr("rx", 3).attr("fill", "#1a110a").attr("stroke", "#dfc17b");
-      cg.append("text").attr("text-anchor", "middle").attr("y", 3).attr("fill", "#fbf4e4").attr("font-size", "9px").text(isEn ? c.shortEn : c.shortFr);
-    });
-    svg.on("mousedown", function (ev) { dragState = { x: ev.clientX, y: ev.clientY, r0: globeRot.slice() }; });
-    return;
+    if (!contObj) return;
     // VUE 2 : PLANCHE DU CONTINENT -> 100 % des sujets individuels cliquables (ZERO cluster rouge bloque !)
     const contItems = vis.filter(i => i.cont === contObj.key);
     const rawPts = [];

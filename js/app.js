@@ -461,7 +461,7 @@ async function loadWorldAtlasData() {
   renderAtlasMap();
 }
 
-function renderAtlasMap() {
+function renderAtlasMap() { if (window.__peCustomAtlas && window.renderAtlasMap !== renderAtlasMap) { return window.renderAtlasMap(); }
   const svg = d3.select('#atlasSvg');
   if (svg.empty()) return;
   svg.selectAll('*').remove();

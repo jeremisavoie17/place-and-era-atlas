@@ -6,7 +6,7 @@ var EPS=[
     "id": "EP-01",
     "slug": "villa-deste",
     "year": 1572,
-    "dur": "02:46",
+    "dur": "01:53",
     "hasEn": 0,
     "badgeFr": "Italie · XVIe siècle",
     "badgeEn": "Italy · 16th Century",
