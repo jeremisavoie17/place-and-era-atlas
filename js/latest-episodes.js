@@ -16,7 +16,7 @@ var EPS=[
     "titleEn": "Villa d'Este",
     "descFr": "À Tivoli en 1550, Pirro Ligorio capte l'Aniene en amont pour nourrir cinq cents fontaines par la seule gravité.",
     "descEn": "À Tivoli en 1550, Pirro Ligorio capte l'Aniene en amont pour nourrir cinq cents fontaines par la seule gravité.",
-    "poster": "EP-01/EP01-01-carte-ancienne-italie-ortelius-1579.jpg",
+    "poster": "EP-01/EP01-09-allee-cent-fontaines-renaissance.jpg",
     "slides": [
       "EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg",
       "EP-01/EP01-12-port-fluvial-ponte-lucano-aniene-metiers.jpg"
@@ -226,7 +226,7 @@ var EPS=[
     "id": "S-84",
     "slug": "zigong",
     "year": 1835,
-    "dur": "02:04",
+    "dur": "02:05",
     "hasEn": 0,
     "badgeFr": "Chine des Qing · 1835",
     "badgeEn": "Qing China · 1835",
@@ -256,7 +256,7 @@ var EPS=[
     "titleEn": "Al-Jazari’s Elephant Water Clock",
     "descFr": "À Amid, en Haute-Mésopotamie, l'ingénieur Badi al-Zaman al-Jazari conçoit pour la cour artuqide un automate monumental réunissant éléphant indien, dragons chinois et phénix.",
     "descEn": "In 1206, engineer Al-Jazari united Indian, Greek, Egyptian, and Chinese traditions in a self-resetting hydraulic automaton clock.",
-    "poster": "S-85/S85-01-al-jazari-tracant-calame-pigments-minera.jpg",
+    "poster": "S-85/S85-06-demonstration-horloge-elephant-devant-so.jpg",
     "slides": [
       "S-85/S85-01-al-jazari-tracant-calame-pigments-minera.jpg",
       "S-85/S85-09-repas-atelier-amid-1206-pain-plat.jpg"
@@ -326,7 +326,7 @@ var EPS=[
 window.PE_LATEST_EPISODES=EPS;
 function isEn(){return typeof lang!=='undefined'&&lang==='en';}
 function fmtYr(y,en){return y<0?(Math.abs(y)+(en?' BCE':' av. J.-C.')):String(y);}
-function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261213c';}
+function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261213e';}
 function byId(id){return document.getElementById(id);}
 function syncHeaders(){
   var epS=byId('latestEpisodesSection'),qzS=byId('interactiveQuizSection');
