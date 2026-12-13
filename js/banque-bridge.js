@@ -4588,7 +4588,7 @@ const BANQUE_SUJETS = [
     "approach": "Comparer deux emplois du temps à partir de registres et de cahiers.",
     "site": "Villages ruraux et villes manufacturières françaises, XIXe siècle",
     "mapPlan": "France rurale vs bassins textiles du Nord et de Normandie",
-    "howTo": "Emploi du temps saisonnier de l'enfant : fréquentation scolaire intermittente en hiver, garde des troupeaux et moissons en été avant les lois Ferry de 1881–1882",
+    "howTo": "Emploi du temps saisonnier de l'enfant : fréquentation d’instruction intermittente en hiver, garde des troupeaux et moissons en été avant les lois Ferry de 1881–1882",
     "lat": 45.764,
     "lon": 4.835,
     "linkedPlaceId": null,
