@@ -12,15 +12,15 @@ const PLACES = [
     eraKey: 'renaissance',
     baseHearts: 64,
     keywords: 'eau fontaine pompe gravite tivoli italie renaissance orgue hydraulique pression tunnel aniene water fountain pump gravity organ',
-    map2dDriveId: '1OStmoyfb-zRgNYf65K-UXylzP5XNY_0C',
-    relief3dDriveId: '1QS380mk6TGnlp1hpu92IMHsolpuA4XGF',
+    map2dDriveId: 'media/sujets/EP-01/EP01-01-carte-ancienne-italie-ortelius-1579.jpg',
+    relief3dDriveId: 'media/sujets/EP-01/EP01-10-grands-jets-alimentes-seule-gravite.jpg',
     shots: [
-      { driveId: '1a4IKvMgJ3MJFB_A53nHPggeQIaXuyEAP', code: 'Tivoli · Panorama', labelFr: 'Les terrasses & cyprès de Tivoli', labelEn: 'Terraces & Cypresses of Tivoli' },
-      { driveId: '1OStmoyfb-zRgNYf65K-UXylzP5XNY_0C', code: 'Carte · 1579', labelFr: "Carte ancienne d'Italie (1579)", labelEn: 'Antique Map of Italy (1579)' },
-      { driveId: '11OcAeJ28zvZ2QiJfXyltRn2gxS5YOdBQ', code: 'Le Cardinal', labelFr: 'Le Cardinal face au relief abrupt', labelEn: 'The Cardinal Facing the Steep Slope' },
-      { driveId: '1fQodU0x6Au9z1mPdf87VVYoE44AVG_xE', code: 'Cento Fontane', labelFr: "L'Allée des Cent Fontaines", labelEn: 'Alley of a Hundred Fountains' },
-      { driveId: '1QS380mk6TGnlp1hpu92IMHsolpuA4XGF', code: 'Les Jets', labelFr: 'Jaillissement & brume fraîche', labelEn: 'Rising Jets & Cool Mist' },
-      { driveId: '1iCKHrSthLOOrWoPl8KngNooFIBOYsW25', code: 'Les Jardins', labelFr: 'Promenade sous les frondaisons', labelEn: 'Stroll Beneath the Canopy' }
+      { driveId: 'media/sujets/EP-01/EP01-04-versant-escarpe-tivoli-avant-jardins.jpg', code: 'Tivoli · Relief', labelFr: 'Le versant escarpé de Tivoli (1550)', labelEn: 'Steep Slope of Tivoli (1550)' },
+      { driveId: 'media/sujets/EP-01/EP01-01-carte-ancienne-italie-ortelius-1579.jpg', code: 'Carte · 1579', labelFr: "Carte ancienne d'Italie (Ortelius, 1579)", labelEn: 'Antique Map of Italy (Ortelius, 1579)' },
+      { driveId: 'media/sujets/EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg', code: 'Le Cardinal', labelFr: 'Hippolyte II d’Este face au relief abrupt', labelEn: 'Cardinal Ippolito II Facing the Slope' },
+      { driveId: 'media/sujets/EP-01/EP01-09-allee-cent-fontaines-renaissance.jpg', code: 'Cento Fontane', labelFr: "L'Allée des Cent Fontaines", labelEn: 'Alley of a Hundred Fountains' },
+      { driveId: 'media/sujets/EP-01/EP01-10-grands-jets-alimentes-seule-gravite.jpg', code: 'Gravité · Sans pompe', labelFr: 'Grands jets alimentés par la seule gravité', labelEn: 'Grand Jets Powered by Gravity Alone' },
+      { driveId: 'media/sujets/EP-01/EP01-15-michel-montaigne-tivoli-1581.jpg', code: 'Montaigne · 1581', labelFr: 'Michel de Montaigne à Tivoli (1581)', labelEn: 'Michel de Montaigne in Tivoli (1581)' }
     ],
     fr: {
       collection: 'Grandes prouesses humaines',
