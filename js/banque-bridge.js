@@ -6169,7 +6169,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 28
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-87/S87-01-chantier-riviere-miramichi-plantation-pi.jpg",
+        "r2Url": "media/sujets/S-87/S87-01-chantier-riviere-miramichi-plantation-pi.jpg",
+        "code": "01 · Plantation des pie.",
+        "fileName": "S87-01-chantier-riviere-miramichi-plantation-pi.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier dans la riviere Miramichi : plantation des pieux en bois dur et tressage des claies de bouleau du barrage en V",
+        "labelEn": "Chantier dans la riviere Miramichi : plantation des pieux en bois dur et tressage des claies de bouleau du barrage en V"
+      },
+      {
+        "driveId": "media/sujets/S-87/S87-02-outillage-peche-mi-kmaq-foene-trois.jpg",
+        "r2Url": "media/sujets/S-87/S87-02-outillage-peche-mi-kmaq-foene-trois.jpg",
+        "code": "02 · Outillage de peche",
+        "fileName": "S87-02-outillage-peche-mi-kmaq-foene-trois.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Outillage de peche Mi'kmaq : foene a trois branches en bois dur et pointe d'os (leister), racines d'epinette et paniers",
+        "labelEn": "Outillage de peche Mi'kmaq : foene a trois branches en bois dur et pointe d'os (leister), racines d'epinette et paniers"
+      },
+      {
+        "driveId": "media/sujets/S-87/S87-03-vue-ensemble-vivante-metepenagiag-grand.jpg",
+        "r2Url": "media/sujets/S-87/S87-03-vue-ensemble-vivante-metepenagiag-grand.jpg",
+        "code": "03 · ★ Grand barrage",
+        "fileName": "S87-03-vue-ensemble-vivante-metepenagiag-grand.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vue d'ensemble vivante de Metepenagiag : grand barrage a saumon en V sur la Miramichi et village de wigwams en ecorce de bouleau",
+        "labelEn": "Vue d'ensemble vivante de Metepenagiag : grand barrage a saumon en V sur la Miramichi et village de wigwams en ecorce de bouleau"
+      },
+      {
+        "driveId": "media/sujets/S-87/S87-04-site-naturel-metepenagiag-confluent-deux.jpg",
+        "r2Url": "media/sujets/S-87/S87-04-site-naturel-metepenagiag-confluent-deux.jpg",
+        "code": "04 · Site naturel",
+        "fileName": "S87-04-site-naturel-metepenagiag-confluent-deux.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Site naturel de Metepenagiag au confluent des deux branches de la Miramichi avant la montee du saumon (v. 500 av. n. e.)",
+        "labelEn": "Site naturel de Metepenagiag au confluent des deux branches de la Miramichi avant la montee du saumon (v. 500 av. n. e.)"
+      },
+      {
+        "driveId": "media/sujets/S-87/S87-05-aines-maitres-peche-mi-kmaq-observant.jpg",
+        "r2Url": "media/sujets/S-87/S87-05-aines-maitres-peche-mi-kmaq-observant.jpg",
+        "code": "05 · Aines et maitres",
+        "fileName": "S87-05-aines-maitres-peche-mi-kmaq-observant.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Aines et maitres de peche Mi'kmaq observant la maree et le courant de la Miramichi pour tracer le barrage a saumon",
+        "labelEn": "Aines et maitres de peche Mi'kmaq observant la maree et le courant de la Miramichi pour tracer le barrage a saumon"
+      },
+      {
+        "driveId": "media/sujets/S-87/S87-06-recolte-abondante-saumon-atlantique-nass.jpg",
+        "r2Url": "media/sujets/S-87/S87-06-recolte-abondante-saumon-atlantique-nass.jpg",
+        "code": "06 · Recolte abondante",
+        "fileName": "S87-06-recolte-abondante-saumon-atlantique-nass.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Recolte abondante du saumon atlantique dans la nasse centrale du barrage de Metepenagiag depuis un canot d'ecorce",
+        "labelEn": "Recolte abondante du saumon atlantique dans la nasse centrale du barrage de Metepenagiag depuis un canot d'ecorce"
+      },
+      {
+        "driveId": "media/sujets/S-87/S87-07-conservation-hiver-metepenagiag-filets-s.jpg",
+        "r2Url": "media/sujets/S-87/S87-07-conservation-hiver-metepenagiag-filets-s.jpg",
+        "code": "07 · Filets de saumon",
+        "fileName": "S87-07-conservation-hiver-metepenagiag-filets-s.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Conservation pour l'hiver a Metepenagiag : filets de saumon et d'esturgeon fumes doucement sur claies de bois au-dessus de braises d'aulne",
+        "labelEn": "Conservation pour l'hiver a Metepenagiag : filets de saumon et d'esturgeon fumes doucement sur claies de bois au-dessus de braises d'aulne"
+      },
+      {
+        "driveId": "media/sujets/S-87/S87-08-vie-familiale-wigwam-ecorce-bouleau-mete.jpg",
+        "r2Url": "media/sujets/S-87/S87-08-vie-familiale-wigwam-ecorce-bouleau-mete.jpg",
+        "code": "08 · Aine, mere, bebe",
+        "fileName": "S87-08-vie-familiale-wigwam-ecorce-bouleau-mete.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vie familiale sous le wigwam d'ecorce de bouleau a Metepenagiag : aine, mere, bebe en porte-bebe de bois sculpte et enfants",
+        "labelEn": "Vie familiale sous le wigwam d'ecorce de bouleau a Metepenagiag : aine, mere, bebe en porte-bebe de bois sculpte et enfants"
+      },
+      {
+        "driveId": "media/sujets/S-87/S87-09-carrefour-fluvial-mi-kma-ki-canots.jpg",
+        "r2Url": "media/sujets/S-87/S87-09-carrefour-fluvial-mi-kma-ki-canots.jpg",
+        "code": "09 · Canots d'ecorce ac.",
+        "fileName": "S87-09-carrefour-fluvial-mi-kma-ki-canots.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Carrefour fluvial de Mi'kma'ki : canots d'ecorce accostant a Metepenagiag pour les grands rassemblements d'ete et d'automne",
+        "labelEn": "Carrefour fluvial de Mi'kma'ki : canots d'ecorce accostant a Metepenagiag pour les grands rassemblements d'ete et d'automne"
+      },
+      {
+        "driveId": "media/sujets/S-87/S87-10-trois-mille-ans-presence-continue-haute.jpg",
+        "r2Url": "media/sujets/S-87/S87-10-trois-mille-ans-presence-continue-haute.jpg",
+        "code": "10 · La haute terrasse",
+        "fileName": "S87-10-trois-mille-ans-presence-continue-haute.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Trois mille ans de presence continue : la haute terrasse boisee de Metepenagiag veillant sur le confluent paisible de la Miramichi",
+        "labelEn": "Trois mille ans de presence continue : la haute terrasse boisee de Metepenagiag veillant sur le confluent paisible de la Miramichi"
+      }
+    ],
     "code": "S-87",
     "title": "Metepenagiag et les barrages à saumon mi'kmaq",
     "collection": "Vie quotidienne & Métiers",
@@ -6188,7 +6299,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 29
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-88/S88-01-chantier-canot-wolastoq-mise-forme-ecorc.jpg",
+        "r2Url": "media/sujets/S-88/S88-01-chantier-canot-wolastoq-mise-forme-ecorc.jpg",
+        "code": "01 · Mise en forme",
+        "fileName": "S88-01-chantier-canot-wolastoq-mise-forme-ecorc.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier d'un canot du Wolastoq : mise en forme de l'ecorce dans le lit de pieux, membrures de cedre cintrées a l'eau chaude et gomme d'epinette",
+        "labelEn": "Chantier d'un canot du Wolastoq : mise en forme de l'ecorce dans le lit de pieux, membrures de cedre cintrées a l'eau chaude et gomme d'epinette"
+      },
+      {
+        "driveId": "media/sujets/S-88/S88-02-transmission-village-ete-meductic-grand.jpg",
+        "r2Url": "media/sujets/S-88/S88-02-transmission-village-ete-meductic-grand.jpg",
+        "code": "02 · ★ Grand-mere tress.",
+        "fileName": "S88-02-transmission-village-ete-meductic-grand.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Transmission au village d'ete de Meductic : grand-mere tressant les éclisses de frene noir, mere, bebe et enfants gravant l'ecorce",
+        "labelEn": "Transmission au village d'ete de Meductic : grand-mere tressant les éclisses de frene noir, mere, bebe et enfants gravant l'ecorce"
+      },
+      {
+        "driveId": "media/sujets/S-88/S88-03-grande-autoroute-fluviale-wolastoq-fleuv.jpg",
+        "r2Url": "media/sujets/S-88/S88-03-grande-autoroute-fluviale-wolastoq-fleuv.jpg",
+        "code": "03 · Grande autoroute f.",
+        "fileName": "S88-03-grande-autoroute-fluviale-wolastoq-fleuv.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "La grande autoroute fluviale du Wolastoq (fleuve Saint-Jean) et ses rapides rocheux imposant l'art du portage (v. 1550)",
+        "labelEn": "La grande autoroute fluviale du Wolastoq (fleuve Saint-Jean) et ses rapides rocheux imposant l'art du portage (v. 1550)"
+      },
+      {
+        "driveId": "media/sujets/S-88/S88-04-maitre-facteur-canot-wolastoqiyik-choisi.jpg",
+        "r2Url": "media/sujets/S-88/S88-04-maitre-facteur-canot-wolastoqiyik-choisi.jpg",
+        "code": "04 · Maitre facteur",
+        "fileName": "S88-04-maitre-facteur-canot-wolastoqiyik-choisi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maitre facteur de canot Wolastoqiyik choisissant en foret un grand bouleau blanc sans noeud pour lever une seule feuille d'ecorce",
+        "labelEn": "Maitre facteur de canot Wolastoqiyik choisissant en foret un grand bouleau blanc sans noeud pour lever une seule feuille d'ecorce"
+      },
+      {
+        "driveId": "media/sujets/S-88/S88-05-trousse-reparation-portage-wolastoqiyik.jpg",
+        "r2Url": "media/sujets/S-88/S88-05-trousse-reparation-portage-wolastoqiyik.jpg",
+        "code": "05 · Rouleau d'ecorce.",
+        "fileName": "S88-05-trousse-reparation-portage-wolastoqiyik.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Trousse de reparation de portage Wolastoqiyik : rouleau d'ecorce, racines d'epinette fendues, poix de resine noire et alene en os",
+        "labelEn": "Trousse de reparation de portage Wolastoqiyik : rouleau d'ecorce, racines d'epinette fendues, poix de resine noire et alene en os"
+      },
+      {
+        "driveId": "media/sujets/S-88/S88-06-fleuve-lumineux-wolastoq-canots-ecorce-w.jpg",
+        "r2Url": "media/sujets/S-88/S88-06-fleuve-lumineux-wolastoq-canots-ecorce-w.jpg",
+        "code": "06 · Canots d'ecorce Wo.",
+        "fileName": "S88-06-fleuve-lumineux-wolastoq-canots-ecorce-w.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sur le fleuve lumineux Wolastoq : canots d'ecorce Wolastoqiyik aux proues relevees glissant entre les iles fertiles (v. 1580)",
+        "labelEn": "Sur le fleuve lumineux Wolastoq : canots d'ecorce Wolastoqiyik aux proues relevees glissant entre les iles fertiles (v. 1580)"
+      },
+      {
+        "driveId": "media/sujets/S-88/S88-07-genie-legerete-sentier-portage-seul-homm.jpg",
+        "r2Url": "media/sujets/S-88/S88-07-genie-legerete-sentier-portage-seul-homm.jpg",
+        "code": "07 · Un seul homme",
+        "fileName": "S88-07-genie-legerete-sentier-portage-seul-homm.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le genie de la legerete sur le sentier de portage : un seul homme portant sur ses epaules le canot d'ecorce retourne a travers la foret",
+        "labelEn": "Le genie de la legerete sur le sentier de portage : un seul homme portant sur ses epaules le canot d'ecorce retourne a travers la foret"
+      },
+      {
+        "driveId": "media/sujets/S-88/S88-08-halte-nourriciere-bord-wolastoq-crosses.jpg",
+        "r2Url": "media/sujets/S-88/S88-08-halte-nourriciere-bord-wolastoq-crosses.jpg",
+        "code": "08 · Crosses de fougere",
+        "fileName": "S88-08-halte-nourriciere-bord-wolastoq-crosses.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Halte nourriciere au bord du Wolastoq : crosses de fougere a l'autruche (fiddleheads), omble grille, mais et gateau de sucre d'erable",
+        "labelEn": "Halte nourriciere au bord du Wolastoq : crosses de fougere a l'autruche (fiddleheads), omble grille, mais et gateau de sucre d'erable"
+      },
+      {
+        "driveId": "media/sujets/S-88/S88-09-croisee-bassins-versants-rencontre-diplo.jpg",
+        "r2Url": "media/sujets/S-88/S88-09-croisee-bassins-versants-rencontre-diplo.jpg",
+        "code": "09 · Rencontre diplomat.",
+        "fileName": "S88-09-croisee-bassins-versants-rencontre-diplo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "A la croisee des bassins versants : rencontre diplomatique et echanges de fourrures, wampum et silex entre nations alliees Wabanaki",
+        "labelEn": "A la croisee des bassins versants : rencontre diplomatique et echanges de fourrures, wampum et silex entre nations alliees Wabanaki"
+      },
+      {
+        "driveId": "media/sujets/S-88/S88-10-memoire-vivante-wolastokuk-sillon-millen.jpg",
+        "r2Url": "media/sujets/S-88/S88-10-memoire-vivante-wolastokuk-sillon-millen.jpg",
+        "code": "10 · Le sillon millenai.",
+        "fileName": "S88-10-memoire-vivante-wolastokuk-sillon-millen.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Memoire vivante du Wolastokuk : le sillon millenaire d'un sentier de portage bordé de grands bouleaux blancs dominant le fleuve",
+        "labelEn": "Memoire vivante du Wolastokuk : le sillon millenaire d'un sentier de portage bordé de grands bouleaux blancs dominant le fleuve"
+      }
+    ],
     "code": "S-88",
     "title": "Les portages d'écorce du Wolastoq",
     "collection": "Ressources & Routes du monde",
