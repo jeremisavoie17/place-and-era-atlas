@@ -14,9 +14,9 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Orkney \u00b7 Mi\u2019kma\u2019ki \u00b7 Indus",
       tagFr: "Premiers foyers de pierre, barrages de p\u00eache et cit\u00e9s de brique",
       tagEn: "Stone hearths, woven river weirs, and Bronze Age cities",
-      poster: "media/sujets/S-14/S14-07-interieur-habite-skara-brae-autour-foyer.jpg",
+      poster: "media/sujets/S-14/S14-09-interieur-habite-skara-brae-autour-foyer.jpg",
       imgs: [
-        "media/sujets/S-14/S14-07-interieur-habite-skara-brae-autour-foyer.jpg",
+        "media/sujets/S-14/S14-09-interieur-habite-skara-brae-autour-foyer.jpg",
         "media/sujets/S-77/S77-08-famille-harappeenne-fraicheur-cour-briqu.jpg",
         "media/sujets/S-73/S73-04-atelier-palatial-age-bronze-pesee-exacte.jpg"
       ],
@@ -122,11 +122,11 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Acadia \u00b7 New France \u00b7 Europe",
       tagFr: "Aboiteaux de Grand-Pr\u00e9, portages d\u2019\u00e9corce, forges et g\u00e9nie hydraulique",
       tagEn: "Acadian aboiteaux, birchbark portages, ironworks, and gravity gardens",
-      poster: "media/sujets/S-82/S82-10-generations-reunies-aboiteaux-acadiens-g.jpg",
+      poster: "media/sujets/S-82/S82-09-generations-reunies-aboiteaux-acadiens-g.jpg",
       imgs: [
-        "media/sujets/S-82/S82-10-generations-reunies-aboiteaux-acadiens-g.jpg",
+        "media/sujets/S-82/S82-09-generations-reunies-aboiteaux-acadiens-g.jpg",
         "media/sujets/S-86/S86-09-hiver-1740-louisbourg-famille-autour-atr.jpg",
-        "media/sujets/EP-01/EP01-12-port-fluvial-ponte-lucano-aniene-metiers.jpg"
+        "media/sujets/EP-01/EP01-13-port-fluvial-ponte-lucano-aniene-metiers.jpg"
       ],
       introFr: "Sur la baie de Fundy, le Wolastoq et le Saint-Laurent, alliances autochtones, digues \u00e0 aboiteaux, havres baleiniers basques et premi\u00e8res forges fa\u00e7onnent un mode de vie r\u00e9silient face aux hivers et aux mar\u00e9es.",
       introEn: "Along the Bay of Fundy, the Wolastoq, and the St. Lawrence, Indigenous alliances, tidal aboiteaux dykes, Basque whaling stations, and charcoal ironworks shaped resilient winter societies.",

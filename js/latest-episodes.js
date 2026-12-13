@@ -9,17 +9,16 @@ var EPS=[
     "dur": "01:54",
     "hasEn": 0,
     "badgeFr": "Renaissance · XVIᵉ s.",
-    "badgeEn": "Renaissance · XVIᵉ s.",
+    "badgeEn": "Renaissance · 16th c.",
     "placeFr": "Tivoli",
-    "placeEn": "Tivoli",
-    "titleFr": "Villa d’Este : cent fontaines sans aucune pompe",
-    "titleEn": "Villa d'Este",
+    "placeEn": "Tivoli, near Rome",
+    "titleFr": "Villa d'Este",
+    "titleEn": "Villa d’Este: A Hundred Fountains Without a Single Pump",
     "descFr": "À Tivoli en 1550, Pirro Ligorio capte l'Aniene en amont pour nourrir cinq cents fontaines par la seule gravité.",
-    "descEn": "À Tivoli en 1550, Pirro Ligorio capte l'Aniene en amont pour nourrir cinq cents fontaines par la seule gravité.",
-    "poster": "EP-01/EP01-09-allee-cent-fontaines-renaissance.jpg",
+    "descEn": "In 1550s Tivoli, Pirro Ligorio channeled the Aniene River underground to power five hundred fountains and a water organ by gravity alone.",
+    "poster": "EP-01/EP01-10-grands-jets-alimentes-seule-gravite.jpg",
     "slides": [
-      "EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg",
-      "EP-01/EP01-12-port-fluvial-ponte-lucano-aniene-metiers.jpg"
+      "EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg"
     ]
   },
   {
@@ -34,12 +33,12 @@ var EPS=[
     "placeEn": "Grand-Pré, Nova Scotia",
     "titleFr": "Les aboiteaux acadiens de Grand-Pré",
     "titleEn": "Acadian Aboiteaux of Grand-Pré",
-    "descFr": "Dans la baie de Fundy, les marées montent de plus de douze mètres deux fois par jour. Pour gagner des terres fertiles sur l'océan, les Acadiens dressent des digues d'argile percées d'un conduit en bois : l'aboi",
+    "descFr": "Dans la baie de Fundy, les marées montent de plus de douze mètres deux fois par jour. Pour gagner des terres fertiles sur l’océan, les Acadiens dressent des digues d’argile percées d’un conduit en bois à clapet battant : l’aboiteau.",
     "descEn": "In the Bay of Fundy, Acadian settlers engineered earthen dykes and wooden clapper valves that drained salt marshes at low tide while holding back giant ocean tides.",
-    "poster": "S-82/S82-01-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+    "poster": "S-82/S82-05-acheminement-materiaux-moyens-transport.jpg",
     "slides": [
-      "S-82/S82-02-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
-      "S-82/S82-08-aboiteaux-acadiens-grand-pre-scene-histo.jpg"
+      "S-82/S82-01-aboiteaux-acadiens-grand-pre-lieu-territ.jpg",
+      "S-82/S82-01-aboiteaux-acadiens-grand-pre-lieu-territ.jpg"
     ]
   },
   {
@@ -56,7 +55,7 @@ var EPS=[
     "titleEn": "Rani-ki-Vav: The Seven-Story Underground Water Palace",
     "descFr": "Au Gujarat au XIe siècle, la reine Udayamati fait creuser un puits à degrés monumental de 27 mètres de profondeur dont les galeries sculptées offrent ombre et fraîcheur toute l’année.",
     "descEn": "In 11th-century Gujarat, Queen Udayamati commissioned a 27-meter subterranean stepwell whose carved galleries sheltered cool water year-round.",
-    "poster": "EP-02/EP02-09-famille-gujarat-marches-fraiches-rani-ki.jpg",
+    "poster": "EP-02/EP02-11-famille-gujarat-marches-fraiches-rani-ki.jpg",
     "slides": [
       "EP-02/EP02-02-reine-udayamati-maitre-architecte-sthapa.jpg",
       "EP-02/EP02-07-chantier-tailleurs-gres-xie-siecle.jpg"
@@ -76,7 +75,7 @@ var EPS=[
     "titleEn": "Red Bay: Whale Oil Across the Atlantic",
     "descFr": "Chaque été vers quinze cent soixante-cinq, des centaines de marins basques traversent l'Atlantique Nord sur leurs galions pour chasser la baleine boréale dans le détroit de Belle-Isle.",
     "descEn": "Every summer around 1565, Basque mariners crossed the North Atlantic to render whale oil in stone ovens along the icy Strait of Belle Isle.",
-    "poster": "PE-RB-001/PERB001-02-maitres-tonneliers-basques-jeunes-appren.jpg",
+    "poster": "PE-RB-001/PERB001-06-red-bay-lumiere-baril-scene-histoire.jpg",
     "slides": [
       "PE-RB-001/PERB001-01-artisans-batisseurs-uvre-red-bay-lumiere.jpg",
       "PE-RB-001/PERB001-08-transmission-entre-generations-red-bay-v.jpg"
@@ -96,10 +95,10 @@ var EPS=[
     "titleEn": "Fortress of Louisbourg in Winter",
     "descFr": "Vers dix-sept cent quarante, sur l'Île Royale au Cap-Breton, la banquise referme le port de Louisbourg pendant des mois, isolant pêcheurs, marchands et soldats des Compagnies franches.",
     "descEn": "Facing Atlantic blizzards and sea ice, the fortified port of Louisbourg sustained garrison soldiers, shipwrights, and families behind monumental stone ramparts.",
-    "poster": "S-86/S86-07-forteresse-louisbourg-hiver-vie-alimenta.jpg",
+    "poster": "S-86/S86-01-forteresse-louisbourg-hiver-outillage-sa.jpg",
     "slides": [
       "S-86/S86-02-charpentiers-marine-reparant-neige-chalo.jpg",
-      "S-86/S86-08-forteresse-louisbourg-hiver-vie-alimenta.jpg"
+      "S-86/S86-01-forteresse-louisbourg-hiver-outillage-sa.jpg"
     ]
   },
   {
@@ -149,17 +148,16 @@ var EPS=[
     "dur": "01:58",
     "hasEn": 0,
     "badgeFr": "Dynastie Saudeleur · XIIIᵉ s.",
-    "badgeEn": "Dynastie Saudeleur · XIIIᵉ s.",
+    "badgeEn": "Micronesia · 13th c.",
     "placeFr": "Nan Madol",
-    "placeEn": "Nan Madol",
-    "titleFr": "Nan Madol : bâtir cent îlots de basalte au milieu de l’océan",
-    "titleEn": "Nan Madol",
+    "placeEn": "Pohnpei Reef, Pacific",
+    "titleFr": "Nan Madol",
+    "titleEn": "Nan Madol: A Hundred Basalt Islets Upon a Coral Reef",
     "descFr": "Au large de Pohnpei, entre le douzième et le quinzième siècle, la dynastie Saudeleur érige Nan Madol directement sur un récif corallien parcouru par les marées.",
-    "descEn": "Au large de Pohnpei, entre le douzième et le quinzième siècle, la dynastie Saudeleur érige Nan Madol directement sur un récif corallien parcouru par les marées.",
+    "descEn": "Along Pohnpei’s coral reef, Saudeleur builders stacked monumental prismatic basalt columns to raise a lagoon city linked by tidal canals.",
     "poster": "S-04/S04-06-arrivee-fleur-eau-depuis-recif-temwen.jpg",
     "slides": [
-      "S-04/S04-02-plateforme-recifale-canaux-maree-pohnpei.jpg",
-      "S-04/S04-08-pirogues-balancier-naviguant-maree-haute.jpg"
+      "S-04/S04-02-plateforme-recifale-canaux-maree-pohnpei.jpg"
     ]
   },
   {
@@ -169,17 +167,16 @@ var EPS=[
     "dur": "01:58",
     "hasEn": 0,
     "badgeFr": "Néolithique · v. 3180 av. J.-C.",
-    "badgeEn": "Néolithique · v. 3180 av. J.-C.",
+    "badgeEn": "Scotland · Neolithic",
     "placeFr": "Skara Brae",
-    "placeEn": "Skara Brae",
-    "titleFr": "Skara Brae : cinq mille ans à l’abri des tempêtes du Nord",
-    "titleEn": "Skara Brae",
+    "placeEn": "Bay of Skaill, Orkney",
+    "titleFr": "Skara Brae",
+    "titleEn": "Skara Brae: Five Thousand Years Sheltered From Northern Gales",
     "descFr": "Aux Orcades, vers trois mille avant notre ère, les familles néolithiques de Skara Brae encastrent leurs maisons de dalles sèches sous un tertre isolant de tourbe et de cendres.",
-    "descEn": "Aux Orcades, vers trois mille avant notre ère, les familles néolithiques de Skara Brae encastrent leurs maisons de dalles sèches sous un tertre isolant de tourbe et de cendres.",
-    "poster": "S-14/S14-01-skara-brae-lac-v-31002500-av.jpg",
+    "descEn": "Older than the Great Pyramids, this Orkney Neolithic village linked sunken stone homes via roofed passages complete with stone beds and hearths.",
+    "poster": "S-14/S14-03-littoral-baie-skaill-orcades.jpg",
     "slides": [
-      "S-14/S14-02-carte-ancienne-orcades-joan-blaeu-1654.jpg",
-      "S-14/S14-08-skara-brae-mecanisme-action.jpg"
+      "S-14/S14-02-carte-ancienne-orcades-joan-blaeu-1654.jpg"
     ]
   },
   {
@@ -236,9 +233,9 @@ var EPS=[
     "titleEn": "Zigong: Thousand-Meter Wells & Bamboo Pipelines",
     "descFr": "En dix-huit cent trente-cinq, à Zigong dans le Sichuan, le puits Shenhai franchit pour la première fois au monde le cap des mille mètres de profondeur sous un derrick de sapin ligaturé.",
     "descEn": "In 1835, Sichuan drillers reached brine and natural gas a kilometer underground using bamboo derricks and sealed bamboo pipelines.",
-    "poster": "S-84/S84-01-puits-sel-pipelines-bambou-zigong-outill.jpg",
+    "poster": "S-84/S84-05-tube-puisage-bambou-geant-clapet-cuir.jpg",
     "slides": [
-      "S-84/S84-02-puits-sel-pipelines-bambou-zigong-outill.jpg",
+      "S-84/S84-01-puits-sel-pipelines-bambou-zigong-outill.jpg",
       "S-84/S84-10-famille-sauniers-zigong-devant-halle-eva.jpg"
     ]
   },
@@ -256,7 +253,7 @@ var EPS=[
     "titleEn": "Al-Jazari’s Elephant Water Clock",
     "descFr": "À Amid, en Haute-Mésopotamie, l'ingénieur Badi al-Zaman al-Jazari conçoit pour la cour artuqide un automate monumental réunissant éléphant indien, dragons chinois et phénix.",
     "descEn": "In 1206, engineer Al-Jazari united Indian, Greek, Egyptian, and Chinese traditions in a self-resetting hydraulic automaton clock.",
-    "poster": "S-85/S85-06-demonstration-horloge-elephant-devant-so.jpg",
+    "poster": "S-85/S85-04-acheminement-charrette-bras-mules-corps.jpg",
     "slides": [
       "S-85/S85-01-al-jazari-tracant-calame-pigments-minera.jpg",
       "S-85/S85-09-repas-atelier-amid-1206-pain-plat.jpg"
@@ -296,7 +293,7 @@ var EPS=[
     "titleEn": "Sanctuary and Oracle of Delphi",
     "descFr": "Du sixième au quatrième siècle avant notre ère, cités rivales, marins et souverains gravissent la Voie Sacrée en lacets de Delphes, considérée comme l'Omphalos, le centre du monde.",
     "descEn": "Clinging to the slopes of Mount Parnassus, Greek architects terraced limestone retaining walls up to Apollo’s temple where the Pythia delivered her prophecies.",
-    "poster": "S-51/S51-01-adyton-temple-apollon-delphes-pythie-hau.jpg",
+    "poster": "S-51/S51-04-caravane-mules-charrettes-bufs-montant-p.jpg",
     "slides": [
       "S-51/S51-01-adyton-temple-apollon-delphes-pythie-hau.jpg",
       "S-51/S51-08-halte-pelerins-oliviers-delphes-galettes.jpg"
@@ -318,15 +315,14 @@ var EPS=[
     "descEn": "For a thousand years, triple concentric land walls and harbour chains defended Constantinople until giant bronze siege bombards reshaped warfare in 1453.",
     "poster": "S-30/S30-04-artilleurs-fondeurs-calant-gigantesque-b.jpg",
     "slides": [
-      "S-30/S30-01-chemin-ronde-saint-romain-constantin-xi.jpg",
-      "S-30/S30-09-familles-toutes-generations-reunies-port.jpg"
+      "S-30/S30-01-chemin-ronde-saint-romain-constantin-xi.jpg"
     ]
   }
 ];
 window.PE_LATEST_EPISODES=EPS;
 function isEn(){return typeof lang!=='undefined'&&lang==='en';}
 function fmtYr(y,en){return y<0?(Math.abs(y)+(en?' BCE':' av. J.-C.')):String(y);}
-function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261213e';}
+function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261213c';}
 function byId(id){return document.getElementById(id);}
 function syncHeaders(){
   var epS=byId('latestEpisodesSection'),qzS=byId('interactiveQuizSection');
