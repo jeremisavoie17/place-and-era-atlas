@@ -436,6 +436,28 @@ const BANQUE_SUJETS = [
         "pixelType": "Archive >100 ans",
         "labelFr": "Relevé archéologique historique de Paul Hambruch (1910)",
         "labelEn": "Relevé archéologique historique de Paul Hambruch (1910)"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-16-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+        "r2Url": "media/sujets/S-04/S04-16-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+        "code": "16 · Vue aérienne",
+        "fileName": "S04-16-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vue aérienne des îlots artificiels en basalte et des canaux de marée à Nan Madol (XIIIe s.)",
+        "labelEn": "Vue aérienne des îlots artificiels en basalte et des canaux de marée à Nan Madol (XIIIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-17-canal-lagunaire-murailles-prismes-basalt.jpg",
+        "r2Url": "media/sujets/S-04/S04-17-canal-lagunaire-murailles-prismes-basalt.jpg",
+        "code": "17 · Canal lagunaire",
+        "fileName": "S04-17-canal-lagunaire-murailles-prismes-basalt.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Canal lagunaire et murailles de prismes de basalte à Nan Madol (XIIIe–XVe s.)",
+        "labelEn": "Canal lagunaire et murailles de prismes de basalte à Nan Madol (XIIIe–XVe s.)"
       }
     ],
     "code": "S-04",
@@ -1293,6 +1315,61 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Citerne domestique souterraine en forme de bouteille (chultun) creusee dans le calcaire sous une cour d'habitation maya",
         "labelEn": "Citerne domestique souterraine en forme de bouteille (chultun) creusee dans le calcaire sous une cour d'habitation maya"
+      },
+      {
+        "driveId": "media/sujets/S-74/S74-11-carriere-calcaire-taillee-pierre-metal-a.jpg",
+        "r2Url": "media/sujets/S-74/S74-11-carriere-calcaire-taillee-pierre-metal-a.jpg",
+        "code": "11 · Carrière de calcai.",
+        "fileName": "S74-11-carriere-calcaire-taillee-pierre-metal-a.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Carrière de calcaire taillée à la pierre sans métal et aménagée en réservoir d'eau à Tikal (VIIIe s.)",
+        "labelEn": "Carrière de calcaire taillée à la pierre sans métal et aménagée en réservoir d'eau à Tikal (VIIIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-74/S74-12-four-chaux-plein-air-calera-preparer.jpg",
+        "r2Url": "media/sujets/S-74/S74-12-four-chaux-plein-air-calera-preparer.jpg",
+        "code": "12 · Four à chaux",
+        "fileName": "S74-12-four-chaux-plein-air-calera-preparer.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Four à chaux en plein air (calera) pour préparer l'enduit de stuc imperméable des places de Tikal (VIIIe s.)",
+        "labelEn": "Four à chaux en plein air (calera) pour préparer l'enduit de stuc imperméable des places de Tikal (VIIIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-74/S74-13-marche-echanges-portiques-tikal-feves-ca.jpg",
+        "r2Url": "media/sujets/S-74/S74-13-marche-echanges-portiques-tikal-feves-ca.jpg",
+        "code": "13 · Fèves de cacao,",
+        "fileName": "S74-13-marche-echanges-portiques-tikal-feves-ca.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Marché d'échanges sous les portiques de Tikal : fèves de cacao, sel marin, obsidienne et jade (VIIIe s.)",
+        "labelEn": "Marché d'échanges sous les portiques de Tikal : fèves de cacao, sel marin, obsidienne et jade (VIIIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-74/S74-14-atelier-familial-potiers-mayas-montage-c.jpg",
+        "r2Url": "media/sujets/S-74/S74-14-atelier-familial-potiers-mayas-montage-c.jpg",
+        "code": "14 · Montage au colombin",
+        "fileName": "S74-14-atelier-familial-potiers-mayas-montage-c.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier familial de potiers mayas : montage au colombin sans tour et décor polychrome (VIIIe s.)",
+        "labelEn": "Atelier familial de potiers mayas : montage au colombin sans tour et décor polychrome (VIIIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-74/S74-15-grande-secheresse-fin-ixe-siecle-tikal.jpg",
+        "r2Url": "media/sujets/S-74/S74-15-grande-secheresse-fin-ixe-siecle-tikal.jpg",
+        "code": "15 · Puisage au fond",
+        "fileName": "S74-15-grande-secheresse-fin-ixe-siecle-tikal.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grande sécheresse de la fin du IXe siècle à Tikal : puisage au fond d'un réservoir aguada craquelé (v. 870)",
+        "labelEn": "Grande sécheresse de la fin du IXe siècle à Tikal : puisage au fond d'un réservoir aguada craquelé (v. 870)"
       }
     ],
     "code": "S-74",
@@ -1824,6 +1901,61 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Redécouverte historique de 1963 en Cappadoce : un habitant abattant un muret de cave et révélant le couloir menant à Derinkuyu",
         "labelEn": "Redécouverte historique de 1963 en Cappadoce : un habitant abattant un muret de cave et révélant le couloir menant à Derinkuyu"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-11-coupe-geologique-architecturale-derinkuy.jpg",
+        "r2Url": "media/sujets/S-13/S13-11-coupe-geologique-architecturale-derinkuy.jpg",
+        "code": "11 · Dix-huit niveaux.",
+        "fileName": "S13-11-coupe-geologique-architecturale-derinkuy.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Coupe géologique et architecturale de Derinkuyu : dix-huit niveaux, portes-meules et puits jusqu'à la nappe",
+        "labelEn": "Coupe géologique et architecturale de Derinkuyu : dix-huit niveaux, portes-meules et puits jusqu'à la nappe"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-12-chapelle-cruciforme-byzantine-taillee-tu.jpg",
+        "r2Url": "media/sujets/S-13/S13-12-chapelle-cruciforme-byzantine-taillee-tu.jpg",
+        "code": "12 · Chapelle cruciform.",
+        "fileName": "S13-12-chapelle-cruciforme-byzantine-taillee-tu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chapelle cruciforme byzantine taillée dans le tuf volcanique aux niveaux profonds de Derinkuyu (IXe s.)",
+        "labelEn": "Chapelle cruciforme byzantine taillée dans le tuf volcanique aux niveaux profonds de Derinkuyu (IXe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-13-cuisine-communautaire-souterraine-cuisso.jpg",
+        "r2Url": "media/sujets/S-13/S13-13-cuisine-communautaire-souterraine-cuisso.jpg",
+        "code": "13 · Cuisine communauta.",
+        "fileName": "S13-13-cuisine-communautaire-souterraine-cuisso.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cuisine communautaire souterraine et cuisson du pain plat au four tandir relié à un conduit d'air (IXe s.)",
+        "labelEn": "Cuisine communautaire souterraine et cuisson du pain plat au four tandir relié à un conduit d'air (IXe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-14-veilleur-byzantin-observant-couloir-exte.jpg",
+        "r2Url": "media/sujets/S-13/S13-14-veilleur-byzantin-observant-couloir-exte.jpg",
+        "code": "14 · Veilleur byzantin.",
+        "fileName": "S13-14-veilleur-byzantin-observant-couloir-exte.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Veilleur byzantin observant le couloir extérieur par l'œilleton central d'une porte-meule en tuf (IXe s.)",
+        "labelEn": "Veilleur byzantin observant le couloir extérieur par l'œilleton central d'une porte-meule en tuf (IXe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-13/S13-15-village-byzantin-cappadoce-crepuscule-bo.jpg",
+        "r2Url": "media/sujets/S-13/S13-15-village-byzantin-cappadoce-crepuscule-bo.jpg",
+        "code": "15 · Village byzantin",
+        "fileName": "S13-15-village-byzantin-cappadoce-crepuscule-bo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Village byzantin de Cappadoce au crépuscule et bouches d'aération en pierre dissimulées sur le plateau (IXe s.)",
+        "labelEn": "Village byzantin de Cappadoce au crépuscule et bouches d'aération en pierre dissimulées sur le plateau (IXe s.)"
       }
     ],
     "code": "S-13",
@@ -2474,6 +2606,61 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Polders néerlandais · Vie Alimentation",
         "labelEn": "Polders néerlandais · Vie Alimentation"
+      },
+      {
+        "driveId": "media/sujets/S-62/S62-11-vue-aerienne-damier-geometrique-parcelle.jpg",
+        "r2Url": "media/sujets/S-62/S62-11-vue-aerienne-damier-geometrique-parcelle.jpg",
+        "code": "11 · Vue aérienne",
+        "fileName": "S62-11-vue-aerienne-damier-geometrique-parcelle.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vue aérienne du damier géométrique des parcelles et canaux du polder du Beemster (v. 1640)",
+        "labelEn": "Vue aérienne du damier géométrique des parcelles et canaux du polder du Beemster (v. 1640)"
+      },
+      {
+        "driveId": "media/sujets/S-62/S62-12-batterie-etagee-moulins-exhaure-molengan.jpg",
+        "r2Url": "media/sujets/S-62/S62-12-batterie-etagee-moulins-exhaure-molengan.jpg",
+        "code": "12 · Batterie étagée",
+        "fileName": "S62-12-batterie-etagee-moulins-exhaure-molengan.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Batterie étagée de moulins d'exhaure (molengang) asséchant le lac du Beemster (1612)",
+        "labelEn": "Batterie étagée de moulins d'exhaure (molengang) asséchant le lac du Beemster (1612)"
+      },
+      {
+        "driveId": "media/sujets/S-62/S62-13-meunier-hollandais-manuvrant-treuil-exte.jpg",
+        "r2Url": "media/sujets/S-62/S62-13-meunier-hollandais-manuvrant-treuil-exte.jpg",
+        "code": "13 · Meunier hollandais.",
+        "fileName": "S62-13-meunier-hollandais-manuvrant-treuil-exte.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Meunier hollandais manœuvrant le treuil extérieur (kruiwiel) d'une calotte en chaume (XVIIe s.)",
+        "labelEn": "Meunier hollandais manœuvrant le treuil extérieur (kruiwiel) d'une calotte en chaume (XVIIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-62/S62-14-roue-aubes-chene-scheprad-engrenages-boi.jpg",
+        "r2Url": "media/sujets/S-62/S62-14-roue-aubes-chene-scheprad-engrenages-boi.jpg",
+        "code": "14 · Roue à aubes",
+        "fileName": "S62-14-roue-aubes-chene-scheprad-engrenages-boi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Roue à aubes en chêne (scheprad) et engrenages de bois élevant l'eau d'un polder",
+        "labelEn": "Roue à aubes en chêne (scheprad) et engrenages de bois élevant l'eau d'un polder"
+      },
+      {
+        "driveId": "media/sujets/S-62/S62-15-ferme-beemster-chargement-meules-fromage.jpg",
+        "r2Url": "media/sujets/S-62/S62-15-ferme-beemster-chargement-meules-fromage.jpg",
+        "code": "15 · Ferme du Beemster",
+        "fileName": "S62-15-ferme-beemster-chargement-meules-fromage.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ferme du Beemster et chargement de meules de fromage sur une barque plate (XVIIe s.)",
+        "labelEn": "Ferme du Beemster et chargement de meules de fromage sur une barque plate (XVIIe s.)"
       }
     ],
     "code": "S-62",
@@ -3461,7 +3648,63 @@ const BANQUE_SUJETS = [
     "baseHearts": 29
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-20/S20-01-message-adieu-villageois-epingle-porche.jpg",
+        "r2Url": "media/sujets/S-20/S20-01-message-adieu-villageois-epingle-porche.jpg",
+        "code": "01 · ★ Message d'adieu",
+        "fileName": "S20-01-message-adieu-villageois-epingle-porche.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le message d'adieu des villageois épinglé sur le porche en chêne de l'église St Mary (décembre 1943)",
+        "labelEn": "Le message d'adieu des villageois épinglé sur le porche en chêne de l'église St Mary (décembre 1943)"
+      },
+      {
+        "driveId": "media/sujets/S-20/S20-02-salle-classe-ecole-tyneham-restee-intact.jpg",
+        "r2Url": "media/sujets/S-20/S20-02-salle-classe-ecole-tyneham-restee-intact.jpg",
+        "code": "02 · Salle de classe",
+        "fileName": "S20-02-salle-classe-ecole-tyneham-restee-intact.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "La salle de classe de l'école de Tyneham restée intacte au lendemain du départ (décembre 1943)",
+        "labelEn": "La salle de classe de l'école de Tyneham restée intacte au lendemain du départ (décembre 1943)"
+      },
+      {
+        "driveId": "media/sujets/S-20/S20-03-pecheurs-tyneham-tirant-leur-barque-gale.jpg",
+        "r2Url": "media/sujets/S-20/S20-03-pecheurs-tyneham-tirant-leur-barque-gale.jpg",
+        "code": "03 · Pêcheurs de Tyneham",
+        "fileName": "S20-03-pecheurs-tyneham-tirant-leur-barque-gale.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pêcheurs de Tyneham tirant leur barque sur les galets de Worbarrow Bay avant la réquisition (1943)",
+        "labelEn": "Pêcheurs de Tyneham tirant leur barque sur les galets de Worbarrow Bay avant la réquisition (1943)"
+      },
+      {
+        "driveId": "media/sujets/S-20/S20-04-cottages-pierre-toiture-vallon-silencieu.jpg",
+        "r2Url": "media/sujets/S-20/S20-04-cottages-pierre-toiture-vallon-silencieu.jpg",
+        "code": "04 · Cottages en pierre",
+        "fileName": "S20-04-cottages-pierre-toiture-vallon-silencieu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les cottages en pierre sans toiture dans le vallon silencieux de Tyneham préservé depuis 1943",
+        "labelEn": "Les cottages en pierre sans toiture dans le vallon silencieux de Tyneham préservé depuis 1943"
+      },
+      {
+        "driveId": "media/sujets/S-20/S20-05-depart-familles-cottages-pierre-purbeck.jpg",
+        "r2Url": "media/sujets/S-20/S20-05-depart-familles-cottages-pierre-purbeck.jpg",
+        "code": "05 · Départ des familles",
+        "fileName": "S20-05-depart-familles-cottages-pierre-purbeck.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Départ des familles des cottages en pierre de Purbeck lors de l'évacuation de Tyneham (décembre 1943)",
+        "labelEn": "Départ des familles des cottages en pierre de Purbeck lors de l'évacuation de Tyneham (décembre 1943)"
+      }
+    ],
     "code": "S-20",
     "title": "Le village de Tyneham",
     "collection": "Lieux oubliés & Villages abandonnés",
@@ -3933,7 +4176,63 @@ const BANQUE_SUJETS = [
     "baseHearts": 18
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-41/S41-01-coupe-glace-nathaniel-wyeth-tire-deux.jpg",
+        "r2Url": "media/sujets/S-41/S41-01-coupe-glace-nathaniel-wyeth-tire-deux.jpg",
+        "code": "01 · ★ Coupe-glace de N.",
+        "fileName": "S41-01-coupe-glace-nathaniel-wyeth-tire-deux.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Coupe-glace de Nathaniel Wyeth tiré par deux chevaux sur l'étang gelé de Fresh Pond (v. 1845)",
+        "labelEn": "Coupe-glace de Nathaniel Wyeth tiré par deux chevaux sur l'étang gelé de Fresh Pond (v. 1845)"
+      },
+      {
+        "driveId": "media/sujets/S-41/S41-02-sciage-main-flottage-blocs-glace-rampe.jpg",
+        "r2Url": "media/sujets/S-41/S41-02-sciage-main-flottage-blocs-glace-rampe.jpg",
+        "code": "02 · Sciage à main",
+        "fileName": "S41-02-sciage-main-flottage-blocs-glace-rampe.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sciage à main et flottage des blocs de glace vers la rampe en bois d'une glacière (v. 1845)",
+        "labelEn": "Sciage à main et flottage des blocs de glace vers la rampe en bois d'une glacière (v. 1845)"
+      },
+      {
+        "driveId": "media/sujets/S-41/S41-03-empilage-blocs-pince-fer-isolation-sciur.jpg",
+        "r2Url": "media/sujets/S-41/S41-03-empilage-blocs-pince-fer-isolation-sciur.jpg",
+        "code": "03 · Empilage des blocs",
+        "fileName": "S41-03-empilage-blocs-pince-fer-isolation-sciur.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Empilage des blocs à la pince de fer et isolation à la sciure de pin à Charlestown (v. 1845)",
+        "labelEn": "Empilage des blocs à la pince de fer et isolation à la sciure de pin à Charlestown (v. 1845)"
+      },
+      {
+        "driveId": "media/sujets/S-41/S41-04-chargement-blocs-glace-isoles-sciure-cal.jpg",
+        "r2Url": "media/sujets/S-41/S41-04-chargement-blocs-glace-isoles-sciure-cal.jpg",
+        "code": "04 · Chargement des blo.",
+        "fileName": "S41-04-chargement-blocs-glace-isoles-sciure-cal.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chargement des blocs de glace isolés de sciure dans la cale d'un brick marchand à Boston (v. 1845)",
+        "labelEn": "Chargement des blocs de glace isolés de sciure dans la cale d'un brick marchand à Boston (v. 1845)"
+      },
+      {
+        "driveId": "media/sujets/S-41/S41-05-debarquement-glace-nouvelle-angleterre-e.jpg",
+        "r2Url": "media/sujets/S-41/S41-05-debarquement-glace-nouvelle-angleterre-e.jpg",
+        "code": "05 · Débarquement",
+        "fileName": "S41-05-debarquement-glace-nouvelle-angleterre-e.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Débarquement de la glace de Nouvelle-Angleterre vers l'entrepôt Tudor d'un port tropical (v. 1845)",
+        "labelEn": "Débarquement de la glace de Nouvelle-Angleterre vers l'entrepôt Tudor d'un port tropical (v. 1845)"
+      }
+    ],
     "code": "S-41",
     "title": "Glace naturelle",
     "collection": "Ressources & Routes du monde",
@@ -4233,6 +4532,61 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Nuit sur la brèche du Lycus (mai 1453) : habitants, femmes et soldats rebouchant le rempart avec des tonneaux de terre",
         "labelEn": "Nuit sur la brèche du Lycus (mai 1453) : habitants, femmes et soldats rebouchant le rempart avec des tonneaux de terre"
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-11-fonderie-campagne-ottomane-coulee-bronze.jpg",
+        "r2Url": "media/sujets/S-30/S30-11-fonderie-campagne-ottomane-coulee-bronze.jpg",
+        "code": "11 · Coulée du bronze",
+        "fileName": "S30-11-fonderie-campagne-ottomane-coulee-bronze.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Fonderie de campagne ottomane : coulée du bronze en fusion d'une grande bombarde de siège (printemps 1453)",
+        "labelEn": "Fonderie de campagne ottomane : coulée du bronze en fusion d'une grande bombarde de siège (printemps 1453)"
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-12-assemblage-pont-flottant-tonneaux-bois-f.jpg",
+        "r2Url": "media/sujets/S-30/S30-12-assemblage-pont-flottant-tonneaux-bois-f.jpg",
+        "code": "12 · Assemblage du pont",
+        "fileName": "S30-12-assemblage-pont-flottant-tonneaux-bois-f.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Assemblage du pont flottant sur tonneaux de bois franchissant la Corne d'Or face aux Blachernes (mai 1453)",
+        "labelEn": "Assemblage du pont flottant sur tonneaux de bois franchissant la Corne d'Or face aux Blachernes (mai 1453)"
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-13-campement-ottoman-deploye-face-triple-en.jpg",
+        "r2Url": "media/sujets/S-30/S30-13-campement-ottoman-deploye-face-triple-en.jpg",
+        "code": "13 · Campement ottoman.",
+        "fileName": "S30-13-campement-ottoman-deploye-face-triple-en.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Campement ottoman déployé face à la triple enceinte théodosienne au lever du jour (avril 1453)",
+        "labelEn": "Campement ottoman déployé face à la triple enceinte théodosienne au lever du jour (avril 1453)"
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-14-mineurs-serbes-novo-brdo-etayant-galerie.jpg",
+        "r2Url": "media/sujets/S-30/S30-14-mineurs-serbes-novo-brdo-etayant-galerie.jpg",
+        "code": "14 · Mineurs serbes",
+        "fileName": "S30-14-mineurs-serbes-novo-brdo-etayant-galerie.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mineurs serbes de Novo Brdo étayant une galerie de sape souterraine sous les Blachernes (mai 1453)",
+        "labelEn": "Mineurs serbes de Novo Brdo étayant une galerie de sape souterraine sous les Blachernes (mai 1453)"
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-15-caraques-genoises-imperiales-forcant-blo.jpg",
+        "r2Url": "media/sujets/S-30/S30-15-caraques-genoises-imperiales-forcant-blo.jpg",
+        "code": "15 · Caraques génoises",
+        "fileName": "S30-15-caraques-genoises-imperiales-forcant-blo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Caraques génoises et impériales forçant le blocus des fustes ottomanes en mer de Marmara (20 avril 1453)",
+        "labelEn": "Caraques génoises et impériales forçant le blocus des fustes ottomanes en mer de Marmara (20 avril 1453)"
       }
     ],
     "code": "S-30",
@@ -4519,7 +4873,63 @@ const BANQUE_SUJETS = [
     "baseHearts": 28
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-65/S65-01-coupe-architecturale-comparee-deperditio.jpg",
+        "r2Url": "media/sujets/S-65/S65-01-coupe-architecturale-comparee-deperditio.jpg",
+        "code": "01 · Déperdition d'un â.",
+        "fileName": "S65-01-coupe-architecturale-comparee-deperditio.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Coupe architecturale comparée : déperdition d'un âtre ouvert médiéval face aux chicanes d'un Kachelofen",
+        "labelEn": "Coupe architecturale comparée : déperdition d'un âtre ouvert médiéval face aux chicanes d'un Kachelofen"
+      },
+      {
+        "driveId": "media/sujets/S-65/S65-02-abattage-fendage-coin-fer-charroi-steres.jpg",
+        "r2Url": "media/sujets/S-65/S65-02-abattage-fendage-coin-fer-charroi-steres.jpg",
+        "code": "02 · ★ Abattage, fendage",
+        "fileName": "S65-02-abattage-fendage-coin-fer-charroi-steres.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Abattage, fendage au coin de fer et charroi des stères de bois sur traîneau à bœufs (XVe s.)",
+        "labelEn": "Abattage, fendage au coin de fer et charroi des stères de bois sur traîneau à bœufs (XVe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-65/S65-03-foyer-central-ouvert-cheminee-maison-hal.jpg",
+        "r2Url": "media/sujets/S-65/S65-03-foyer-central-ouvert-cheminee-maison-hal.jpg",
+        "code": "03 · Foyer central ouve.",
+        "fileName": "S65-03-foyer-central-ouvert-cheminee-maison-hal.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Foyer central ouvert sans cheminée dans une maison-halle à charpente de chêne (v. 1400)",
+        "labelEn": "Foyer central ouvert sans cheminée dans une maison-halle à charpente de chêne (v. 1400)"
+      },
+      {
+        "driveId": "media/sujets/S-65/S65-04-poele-masse-faience-verte-kachelofen-ban.jpg",
+        "r2Url": "media/sujets/S-65/S65-04-poele-masse-faience-verte-kachelofen-ban.jpg",
+        "code": "04 · Poêle de masse",
+        "fileName": "S65-04-poele-masse-faience-verte-kachelofen-ban.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Poêle de masse en faïence verte (Kachelofen) et banc chauffant dans une Stube sans fumée (XVIe s.)",
+        "labelEn": "Poêle de masse en faïence verte (Kachelofen) et banc chauffant dans une Stube sans fumée (XVIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-65/S65-05-ramoneur-herisson-cannes-livraison-bois.jpg",
+        "r2Url": "media/sujets/S-65/S65-05-ramoneur-herisson-cannes-livraison-bois.jpg",
+        "code": "05 · Ramoneur à hérisson",
+        "fileName": "S65-05-ramoneur-herisson-cannes-livraison-bois.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ramoneur à hérisson de cannes et livraison de bois et charbon dans une rue d'hiver (v. 1860)",
+        "labelEn": "Ramoneur à hérisson de cannes et livraison de bois et charbon dans une rue d'hiver (v. 1860)"
+      }
+    ],
     "code": "S-65",
     "title": "Chauffage",
     "collection": "Vie quotidienne & Métiers",
@@ -4538,7 +4948,63 @@ const BANQUE_SUJETS = [
     "baseHearts": 29
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-72/S72-01-peche-ligne-habillage-morue-pont-terre.jpg",
+        "r2Url": "media/sujets/S-72/S72-01-peche-ligne-habillage-morue-pont-terre.jpg",
+        "code": "01 · ★ Pêche",
+        "fileName": "S72-01-peche-ligne-habillage-morue-pont-terre.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pêche à la ligne et habillage de la morue sur le pont d'un terre-neuvas au Grand Banc (v. 1765)",
+        "labelEn": "Pêche à la ligne et habillage de la morue sur le pont d'un terre-neuvas au Grand Banc (v. 1765)"
+      },
+      {
+        "driveId": "media/sujets/S-72/S72-02-salage-vert-morue-lits-epais-sel.jpg",
+        "r2Url": "media/sujets/S-72/S72-02-salage-vert-morue-lits-epais-sel.jpg",
+        "code": "02 · Salage en vert",
+        "fileName": "S72-02-salage-vert-morue-lits-epais-sel.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Salage en vert de la morue par lits épais de sel marin dans la cale d'un navire morutier (XVIIIe s.)",
+        "labelEn": "Salage en vert de la morue par lits épais de sel marin dans la cale d'un navire morutier (XVIIIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-72/S72-03-sechage-vent-morue-salee-graves-galets.jpg",
+        "r2Url": "media/sujets/S-72/S72-03-sechage-vent-morue-salee-graves-galets.jpg",
+        "code": "03 · Séchage au vent",
+        "fileName": "S72-03-sechage-vent-morue-salee-graves-galets.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Séchage au vent de la morue salée sur les graves de galets et vigneaux de Terre-Neuve (v. 1770)",
+        "labelEn": "Séchage au vent de la morue salée sur les graves de galets et vigneaux de Terre-Neuve (v. 1770)"
+      },
+      {
+        "driveId": "media/sujets/S-72/S72-04-debarquement-balles-morue-seche-pesee-se.jpg",
+        "r2Url": "media/sujets/S-72/S72-04-debarquement-balles-morue-seche-pesee-se.jpg",
+        "code": "04 · Débarquement des b.",
+        "fileName": "S72-04-debarquement-balles-morue-seche-pesee-se.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Débarquement des balles de morue sèche et pesée du sel sur les quais de Saint-Malo (v. 1770)",
+        "labelEn": "Débarquement des balles de morue sèche et pesée du sel sur les quais de Saint-Malo (v. 1770)"
+      },
+      {
+        "driveId": "media/sujets/S-72/S72-05-mise-caisses-glacees-chambre-froide-port.jpg",
+        "r2Url": "media/sujets/S-72/S72-05-mise-caisses-glacees-chambre-froide-port.jpg",
+        "code": "05 · Mise en caisses",
+        "fileName": "S72-05-mise-caisses-glacees-chambre-froide-port.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mise en caisses glacées et chambre froide portuaire face à un chalutier de l'Atlantique Nord (v. 1955)",
+        "labelEn": "Mise en caisses glacées et chambre froide portuaire face à un chalutier de l'Atlantique Nord (v. 1955)"
+      }
+    ],
     "code": "S-72",
     "title": "Conservation des aliments",
     "collection": "Vie quotidienne & Métiers",
@@ -5132,21 +5598,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-82/S82-09-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
-        "r2Url": "media/sujets/S-82/S82-09-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
-        "code": "09 · Aboiteaux acadiens",
-        "fileName": "S82-09-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire"
-      },
-      {
-        "driveId": "media/sujets/S-82/S82-10-generations-reunies-aboiteaux-acadiens-g.jpg",
-        "r2Url": "media/sujets/S-82/S82-10-generations-reunies-aboiteaux-acadiens-g.jpg",
-        "code": "10 · Aîné, mère enceint.",
-        "fileName": "S82-10-generations-reunies-aboiteaux-acadiens-g.jpg",
+        "driveId": "media/sujets/S-82/S82-09-generations-reunies-aboiteaux-acadiens-g.jpg",
+        "r2Url": "media/sujets/S-82/S82-09-generations-reunies-aboiteaux-acadiens-g.jpg",
+        "code": "09 · Aîné, mère enceint.",
+        "fileName": "S82-09-generations-reunies-aboiteaux-acadiens-g.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -6618,21 +7073,10 @@ const EXTRA_PLACES = [
         "labelEn": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire"
       },
       {
-        "driveId": "media/sujets/S-82/S82-09-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
-        "r2Url": "media/sujets/S-82/S82-09-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
-        "code": "09 · Aboiteaux acadiens",
-        "fileName": "S82-09-aboiteaux-acadiens-grand-pre-scene-histo.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire",
-        "labelEn": "Les aboiteaux acadiens de Grand-Pré · Scene Histoire"
-      },
-      {
-        "driveId": "media/sujets/S-82/S82-10-generations-reunies-aboiteaux-acadiens-g.jpg",
-        "r2Url": "media/sujets/S-82/S82-10-generations-reunies-aboiteaux-acadiens-g.jpg",
-        "code": "10 · Aîné, mère enceint.",
-        "fileName": "S82-10-generations-reunies-aboiteaux-acadiens-g.jpg",
+        "driveId": "media/sujets/S-82/S82-09-generations-reunies-aboiteaux-acadiens-g.jpg",
+        "r2Url": "media/sujets/S-82/S82-09-generations-reunies-aboiteaux-acadiens-g.jpg",
+        "code": "09 · Aîné, mère enceint.",
+        "fileName": "S82-09-generations-reunies-aboiteaux-acadiens-g.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -8656,6 +9100,61 @@ const EXTRA_PLACES = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Nuit sur la brèche du Lycus (mai 1453) : habitants, femmes et soldats rebouchant le rempart avec des tonneaux de terre",
         "labelEn": "Nuit sur la brèche du Lycus (mai 1453) : habitants, femmes et soldats rebouchant le rempart avec des tonneaux de terre"
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-11-fonderie-campagne-ottomane-coulee-bronze.jpg",
+        "r2Url": "media/sujets/S-30/S30-11-fonderie-campagne-ottomane-coulee-bronze.jpg",
+        "code": "11 · Coulée du bronze",
+        "fileName": "S30-11-fonderie-campagne-ottomane-coulee-bronze.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Fonderie de campagne ottomane : coulée du bronze en fusion d'une grande bombarde de siège (printemps 1453)",
+        "labelEn": "Fonderie de campagne ottomane : coulée du bronze en fusion d'une grande bombarde de siège (printemps 1453)"
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-12-assemblage-pont-flottant-tonneaux-bois-f.jpg",
+        "r2Url": "media/sujets/S-30/S30-12-assemblage-pont-flottant-tonneaux-bois-f.jpg",
+        "code": "12 · Assemblage du pont",
+        "fileName": "S30-12-assemblage-pont-flottant-tonneaux-bois-f.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Assemblage du pont flottant sur tonneaux de bois franchissant la Corne d'Or face aux Blachernes (mai 1453)",
+        "labelEn": "Assemblage du pont flottant sur tonneaux de bois franchissant la Corne d'Or face aux Blachernes (mai 1453)"
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-13-campement-ottoman-deploye-face-triple-en.jpg",
+        "r2Url": "media/sujets/S-30/S30-13-campement-ottoman-deploye-face-triple-en.jpg",
+        "code": "13 · Campement ottoman.",
+        "fileName": "S30-13-campement-ottoman-deploye-face-triple-en.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Campement ottoman déployé face à la triple enceinte théodosienne au lever du jour (avril 1453)",
+        "labelEn": "Campement ottoman déployé face à la triple enceinte théodosienne au lever du jour (avril 1453)"
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-14-mineurs-serbes-novo-brdo-etayant-galerie.jpg",
+        "r2Url": "media/sujets/S-30/S30-14-mineurs-serbes-novo-brdo-etayant-galerie.jpg",
+        "code": "14 · Mineurs serbes",
+        "fileName": "S30-14-mineurs-serbes-novo-brdo-etayant-galerie.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mineurs serbes de Novo Brdo étayant une galerie de sape souterraine sous les Blachernes (mai 1453)",
+        "labelEn": "Mineurs serbes de Novo Brdo étayant une galerie de sape souterraine sous les Blachernes (mai 1453)"
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-15-caraques-genoises-imperiales-forcant-blo.jpg",
+        "r2Url": "media/sujets/S-30/S30-15-caraques-genoises-imperiales-forcant-blo.jpg",
+        "code": "15 · Caraques génoises",
+        "fileName": "S30-15-caraques-genoises-imperiales-forcant-blo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Caraques génoises et impériales forçant le blocus des fustes ottomanes en mer de Marmara (20 avril 1453)",
+        "labelEn": "Caraques génoises et impériales forçant le blocus des fustes ottomanes en mer de Marmara (20 avril 1453)"
       }
     ],
     "fr": {
@@ -8923,6 +9422,61 @@ const EXTRA_SHOTS = {
       "pixelType": "Reconstitution HD",
       "labelFr": "Puisage quotidien sur les degrés au XIe siècle",
       "labelEn": "Puisage quotidien sur les degrés au XIe siècle"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-11-coupe-architecturale-perspective-puits-d.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-11-coupe-architecturale-perspective-puits-d.jpg",
+      "code": "11 · Coupe architectura.",
+      "fileName": "EP02-11-coupe-architecturale-perspective-puits-d.jpg",
+      "featured": false,
+      "stage": "3 - Construction & Ingenierie",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Coupe architecturale en perspective du puits à degrés et du puits circulaire (30 m)",
+      "labelEn": "Coupe architecturale en perspective du puits à degrés et du puits circulaire (30 m)"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-12-sculpteurs-gujaratis-taillant-gres-maru.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-12-sculpteurs-gujaratis-taillant-gres-maru.jpg",
+      "code": "12 · Sculpteurs gujarat.",
+      "fileName": "EP02-12-sculpteurs-gujaratis-taillant-gres-maru.jpg",
+      "featured": false,
+      "stage": "3 - Construction & Ingenierie",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Sculpteurs gujaratis taillant le grès Maru-Gurjara sur échafaudage ligaturé (v. 1070)",
+      "labelEn": "Sculpteurs gujaratis taillant le grès Maru-Gurjara sur échafaudage ligaturé (v. 1070)"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-13-corridor-degres-quatre-pavillons-colonne.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-13-corridor-degres-quatre-pavillons-colonne.jpg",
+      "code": "13 · Corridor à degrés",
+      "fileName": "EP02-13-corridor-degres-quatre-pavillons-colonne.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Corridor à degrés et quatre pavillons à colonnes à Patan (XIe s.)",
+      "labelEn": "Corridor à degrés et quatre pavillons à colonnes à Patan (XIe s.)"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-14-galerie-souterraine-sculptee-niches-vish.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-14-galerie-souterraine-sculptee-niches-vish.jpg",
+      "code": "14 · Niches de Vishnou",
+      "fileName": "EP02-14-galerie-souterraine-sculptee-niches-vish.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Galerie souterraine sculptée : niches de Vishnou et lampes à huile (XIe s.)",
+      "labelEn": "Galerie souterraine sculptée : niches de Vishnou et lampes à huile (XIe s.)"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-15-puisage-eau-jarres-terre-cuite-bassin.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-15-puisage-eau-jarres-terre-cuite-bassin.jpg",
+      "code": "15 · Puisage de l'eau",
+      "fileName": "EP02-15-puisage-eau-jarres-terre-cuite-bassin.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Puisage de l'eau en jarres de terre cuite au bassin inférieur à 23 m (XIe s.)",
+      "labelEn": "Puisage de l'eau en jarres de terre cuite au bassin inférieur à 23 m (XIe s.)"
     }
   ],
   "nan-madol": [
@@ -9090,6 +9644,28 @@ const EXTRA_SHOTS = {
       "pixelType": "Archive >100 ans",
       "labelFr": "Relevé archéologique historique de Paul Hambruch (1910)",
       "labelEn": "Relevé archéologique historique de Paul Hambruch (1910)"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-16-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+      "r2Url": "media/sujets/S-04/S04-16-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+      "code": "16 · Vue aérienne",
+      "fileName": "S04-16-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+      "featured": false,
+      "stage": "4 - Resultat final acheve",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Vue aérienne des îlots artificiels en basalte et des canaux de marée à Nan Madol (XIIIe s.)",
+      "labelEn": "Vue aérienne des îlots artificiels en basalte et des canaux de marée à Nan Madol (XIIIe s.)"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-17-canal-lagunaire-murailles-prismes-basalt.jpg",
+      "r2Url": "media/sujets/S-04/S04-17-canal-lagunaire-murailles-prismes-basalt.jpg",
+      "code": "17 · Canal lagunaire",
+      "fileName": "S04-17-canal-lagunaire-murailles-prismes-basalt.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Canal lagunaire et murailles de prismes de basalte à Nan Madol (XIIIe–XVe s.)",
+      "labelEn": "Canal lagunaire et murailles de prismes de basalte à Nan Madol (XIIIe–XVe s.)"
     }
   ],
   "skara-brae": [
@@ -9446,6 +10022,61 @@ const EXTRA_SHOTS = {
       "pixelType": "Reconstitution HD",
       "labelFr": "Michel de Montaigne à Tivoli (1581)",
       "labelEn": "Michel de Montaigne à Tivoli (1581)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-16-pose-mascarons-allee-cent-fontaines-prem.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-16-pose-mascarons-allee-cent-fontaines-prem.jpg",
+      "code": "16 · Pose des mascarons",
+      "fileName": "EP01-16-pose-mascarons-allee-cent-fontaines-prem.jpg",
+      "featured": false,
+      "stage": "4 - Resultat final acheve",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Pose des mascarons de l'Allée des Cent Fontaines et premier essai des jets (1569)",
+      "labelEn": "Pose des mascarons de l'Allée des Cent Fontaines et premier essai des jets (1569)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-17-terrassement-valle-gaudente-ouvriers-sab.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-17-terrassement-valle-gaudente-ouvriers-sab.jpg",
+      "code": "17 · Terrassement",
+      "fileName": "EP01-17-terrassement-valle-gaudente-ouvriers-sab.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Terrassement de la Valle Gaudente par les ouvriers sabins (1563)",
+      "labelEn": "Terrassement de la Valle Gaudente par les ouvriers sabins (1563)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-18-percement-tunnel-souterrain-600-m-tivoli.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-18-percement-tunnel-souterrain-600-m-tivoli.jpg",
+      "code": "18 · Percement du tunnel",
+      "fileName": "EP01-18-percement-tunnel-souterrain-600-m-tivoli.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Percement du tunnel souterrain de 600 m sous Tivoli et contrôle au fil à plomb (1564)",
+      "labelEn": "Percement du tunnel souterrain de 600 m sous Tivoli et contrôle au fil à plomb (1564)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-19-pose-conduites-hydrauliques-terre-cuite.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-19-pose-conduites-hydrauliques-terre-cuite.jpg",
+      "code": "19 · Pose des conduites",
+      "fileName": "EP01-19-pose-conduites-hydrauliques-terre-cuite.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Pose des conduites hydrauliques en terre cuite et plomb sous Ligorio et Galvani (1565)",
+      "labelEn": "Pose des conduites hydrauliques en terre cuite et plomb sous Ligorio et Galvani (1565)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-20-grue-bois-cage-ecureuil-taille-blocs.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-20-grue-bois-cage-ecureuil-taille-blocs.jpg",
+      "code": "20 · Grue en bois",
+      "fileName": "EP01-20-grue-bois-cage-ecureuil-taille-blocs.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Grue en bois à cage d'écureuil et taille des blocs de travertin (1567)",
+      "labelEn": "Grue en bois à cage d'écureuil et taille des blocs de travertin (1567)"
     }
   ],
   "ani": [
