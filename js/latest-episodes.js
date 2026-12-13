@@ -75,7 +75,7 @@ var EPS=[
     "titleEn": "Red Bay: Whale Oil Across the Atlantic",
     "descFr": "Chaque été vers quinze cent soixante-cinq, des centaines de marins basques traversent l'Atlantique Nord sur leurs galions pour chasser la baleine boréale dans le détroit de Belle-Isle.",
     "descEn": "Every summer around 1565, Basque mariners crossed the North Atlantic to render whale oil in stone ovens along the icy Strait of Belle Isle.",
-    "poster": "PE-RB-001/PERB001-06-red-bay-lumiere-baril-scene-histoire.jpg",
+    "poster": "PE-RB-001/PERB001-01-artisans-batisseurs-uvre-red-bay-lumiere.jpg",
     "slides": [
       "PE-RB-001/PERB001-01-artisans-batisseurs-uvre-red-bay-lumiere.jpg",
       "PE-RB-001/PERB001-08-transmission-entre-generations-red-bay-v.jpg"
@@ -216,7 +216,7 @@ var EPS=[
     "poster": "S-83/S83-07-commerce-ocean-indien-grand-zimbabwe-per.jpg",
     "slides": [
       "S-83/S83-01-grand-zimbabwe-outillage-savoir.jpg",
-      "S-83/S83-08-grand-zimbabwe-scene-histoire.jpg"
+      "S-83/S83-01-grand-zimbabwe-outillage-savoir.jpg"
     ]
   },
   {
@@ -276,7 +276,7 @@ var EPS=[
     "poster": "S-06/S06-07-vie-famille-ecueil-v-1895-gardien.jpg",
     "slides": [
       "S-06/S06-02-macons-bretons-profitant-etale-ecueil-te.jpg",
-      "S-06/S06-08-phare-tevennec-strates-tournant.jpg"
+      "S-06/S06-01-phare-tevennec-outillage-savoir.jpg"
     ]
   },
   {
