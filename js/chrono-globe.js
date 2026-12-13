@@ -482,49 +482,32 @@
 
     const pinsLayer = svg.append('g');
 
-    // VUE 1 : MAPPEMONDE -> Reperes discrets + 6 Grands Cartouches de Continents
-    if (!contObj) {
-      vis.forEach(it => {
-        const xy = proj([it.lon, it.lat]);
-        if (!xy) return;
-        pinsLayer.append('circle')
-          .attr('cx', xy[0]).attr('cy', xy[1]).attr('r', it.isMain ? 3.4 : 2.3)
-          .attr('fill', it.isMain ? '#8b261d' : '#3a2514').attr('stroke', '#f7efe0').attr('stroke-width', 0.7)
-          .attr('opacity', 0.82).style('cursor', 'pointer')
-          .on('click', () => window.openAtlasContinent(it.cont));
-      });
-
-      CONTINENTS.forEach(c => {
-        const grp = vis.filter(i => i.cont === c.key);
-        const xy = proj([c.pinLon, c.pinLat]);
-        if (!xy) return;
-        const label = en ? c.shortEn : c.shortFr;
-        const boxW = Math.max(114, label.length * 6.8 + 38);
-        const cg = pinsLayer.append('g')
-          .attr('transform', `translate(${xy[0].toFixed(1)},${xy[1].toFixed(1)})`)
-          .style('cursor', 'pointer')
-          .on('click', ev => { ev.stopPropagation(); window.openAtlasContinent(c.key); });
-
-        cg.append('rect')
-          .attr('x', -boxW / 2).attr('y', -16).attr('width', boxW).attr('height', 32).attr('rx', 5)
-          .attr('fill', '#1c1209').attr('fill-opacity', 0.92).attr('stroke', '#dfc17b').attr('stroke-width', 1.6);
-        cg.append('text')
-          .attr('x', -8).attr('y', -1).attr('text-anchor', 'middle')
-          .attr('font-family', 'Cinzel, serif').attr('font-size', '9.5').attr('font-weight', '700').attr('fill', '#fbf4e4')
-          .text(label.toUpperCase());
-        cg.append('text')
-          .attr('x', -8).attr('y', 10.5).attr('text-anchor', 'middle')
-          .attr('font-family', 'Cormorant Garamond, Georgia, serif').attr('font-style', 'italic').attr('font-size', '10.5').attr('fill', '#dfc17b')
-          .text(en ? `Open chart (${grp.length}) \u203a` : `Ouvrir la carte (${grp.length}) \u203a`);
-        // Sceau rouge du compteur a droite du cartouche
-        cg.append('circle').attr('cx', boxW / 2 - 15).attr('cy', 0).attr('r', 10.5).attr('fill', '#8b261d').attr('stroke', '#f0d28a').attr('stroke-width', 1.1);
-        cg.append('text').attr('x', boxW / 2 - 15).attr('y', 3.5).attr('text-anchor', 'middle')
-          .attr('font-family', 'Cinzel, serif').attr('font-size', '9.5').attr('font-weight', '700').attr('fill', '#fbf4e4')
-          .text(grp.length);
-      });
-      return;
-    }
-
+    // VUE 1 : GLOBE 3D ANTIQUE EN LAITON & PARCHEMIN
+    const gDefs = svg.append("defs");
+    const sGrad = gDefs.append("radialGradient").attr("id", "peSphere3D").attr("cx", "33%").attr("cy", "28%").attr("r", "70%");
+    sGrad.append("stop").attr("offset", "0%").attr("stop-color", "#fbf0d4");
+    sGrad.append("stop").attr("offset", "55%").attr("stop-color", "#d2b47c");
+    sGrad.append("stop").attr("offset", "100%").attr("stop-color", "#5c401d");
+    const rSphere = Math.min(w, h) * 0.39 * contZoom;
+    const cx = w * 0.5, cy = h * 0.5;
+    const rot = [globeRot[0], globeRot[1], 0];
+    const proj = d3.geoOrthographic().scale(rSphere).translate([cx, cy]).rotate(rot).clipAngle(90);
+    const path = d3.geoPath().projection(proj);
+    svg.append("ellipse").attr("cx", cx).attr("cy", cy + rSphere + 10).attr("rx", rSphere * 0.72).attr("ry", 10).attr("fill", "#000").attr("opacity", 0.45);
+    svg.append("circle").attr("cx", cx).attr("cy", cy).attr("r", rSphere + 7).attr("fill", "none").attr("stroke", "#9e7738").attr("stroke-width", 4);
+    svg.append("circle").attr("cx", cx).attr("cy", cy).attr("r", rSphere).attr("fill", "url(#peSphere3D)").attr("stroke", "#e3c27d").attr("stroke-width", 2);
+    svg.append("path").datum(d3.geoGraticule10()).attr("d", path).attr("fill", "none").attr("stroke", "#5a3e1e").attr("stroke-width", 0.5).attr("stroke-opacity", 0.25);
+    if (pureLandGeo) svg.append("path").datum(pureLandGeo).attr("d", path).attr("fill", "#b99356").attr("stroke", "#473016").attr("stroke-width", 1);
+    const gLayer = svg.append("g");
+    CONTINENTS.forEach(c => {
+      const pt = proj([c.pinLon, c.pinLat]);
+      if (!pt) return;
+      const cg = gLayer.append("g").attr("transform", "translate(" + pt[0] + "," + pt[1] + ")").style("cursor", "pointer").on("click", ev => { ev.stopPropagation(); window.openAtlasContinent(c.key); });
+      cg.append("rect").attr("x", -46).attr("y", -11).attr("width", 92).attr("height", 20).attr("rx", 3).attr("fill", "#1a110a").attr("stroke", "#dfc17b");
+      cg.append("text").attr("text-anchor", "middle").attr("y", 3).attr("fill", "#fbf4e4").attr("font-size", "9px").text(isEn ? c.shortEn : c.shortFr);
+    });
+    svg.on("mousedown", function (ev) { dragState = { x: ev.clientX, y: ev.clientY, r0: globeRot.slice() }; });
+    return;
     // VUE 2 : PLANCHE DU CONTINENT -> 100 % des sujets individuels cliquables (ZERO cluster rouge bloque !)
     const contItems = vis.filter(i => i.cont === contObj.key);
     const rawPts = [];
@@ -590,6 +573,10 @@
         .attr('fill', (isSel || isHov) ? '#8b261d' : (it.isMain ? '#1e130b' : '#5a3921'))
         .attr('stroke', '#f6e2b3').attr('stroke-width', isHov || isSel ? 2.1 : 1.4);
       linkG.append('circle').attr('r', 2.1).attr('fill', '#dfc17b');
+      const ck = String(it.category || it.eraKey || '').toLowerCase();
+      if (ck.includes('cit') || ck.includes('civil')) { linkG.append('polygon').attr('points', '-3.5,-9 3.5,-9 0,-14').attr('fill', '#e05a47'); }
+      else if (ck.includes('proc') || ck.includes('tech') || ck.includes('met')) { linkG.append('circle').attr('r', 4.5).attr('fill', 'none').attr('stroke', '#dfc17b').attr('stroke-width', 1.1); }
+      else { linkG.append('rect').attr('x', -2.5).attr('y', -12.5).attr('width', 5).attr('height', 5).attr('transform', 'rotate(45 0 -10)').attr('fill', '#d89b3c'); }
 
       // Affichage de l'etiquette (toujours visible si survole/selectionne ou s'il y a la place)
       const shortTxt = it.title.length > 26 ? it.title.slice(0, 25) + '\u2026' : it.title;
@@ -597,7 +584,7 @@
       const lx = n.x, ly = n.y - 19;
       const overlaps = labelBoxes.some(b => Math.abs(b.x - lx) < (b.w / 2 + tw / 2 + 4) && Math.abs(b.y - ly) < 15);
 
-      if (isHov || isSel || !overlaps) {
+      if (isHov || isSel) {
         const tg = linkG.append('g').attr('transform', 'translate(0,-13)');
         tg.append('rect')
           .attr('x', -tw / 2).attr('y', -14).attr('width', tw).attr('height', 16.5).attr('rx', 3.5)

@@ -895,3 +895,9 @@ border-radius: 2px; cursor: pointer; }
 #bookTabBar>button{width:100%;display:flex;align-items:center;justify-content:center;white-space:nowrap;padding:9px 8px}
 /*V9_UX*/ a[href="#gazetteSection"],#mapActiveBadge{display:none!important}#tabBtnIndex{order:-1}
 /*V10C*/ .ix-r{width:100%;text-align:left;padding:9px 12px;border-radius:2px;border:1px solid rgba(139,107,62,.35);background:rgba(239,225,194,.65);color:#1c1108;display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;margin-top:7px}.ix-r:hover{background:#e5d2aa}.ix-on,.ix-on:hover{background:#8b261d;color:#fbf4e4;border-color:#8b261d}.ix-b{font-family:Cinzel,serif;font-size:11.5px;font-weight:700}.ix-s{font-style:italic;font-size:12px;color:#4a3725}.ix-on .ix-s{color:#f5ead2}.ix-n{font-family:Cinzel,serif;font-size:11px;font-weight:700;padding:2px 8px;border-radius:2px;background:rgba(218,197,156,.75);color:#3b2816}.ix-on .ix-n{background:rgba(28,17,8,.35);color:#dfc17b}
+/* Texture parchemin et relief d archive sur le globe */
+.antique-globe-stage::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(circle at 35% 30%, rgba(255,244,214,0.12), rgba(16,10,5,0.55) 75%);
+  mix-blend-mode: multiply;
+}
