@@ -158,6 +158,8 @@
     return out;
   }
 
+  window.peGetAllSubjects = allSubjects;
+  window.peGetFilteredSubjects = filteredSubjects;
   function filteredSubjects() {
     const th = (typeof activeTheme !== 'undefined') ? activeTheme : 'all';
     const er = (typeof activeEra !== 'undefined') ? activeEra : 'all';
