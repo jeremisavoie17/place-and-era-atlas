@@ -5,21 +5,21 @@ var EPS=[
   {
     "id": "EP-01",
     "slug": "villa-deste",
-    "year": 1572,
+    "year": 1550,
     "dur": "01:53",
     "hasEn": 0,
-    "badgeFr": "Italie · XVIe siècle",
-    "badgeEn": "Italy · 16th Century",
-    "placeFr": "Tivoli, près de Rome",
-    "placeEn": "Tivoli, near Rome",
-    "titleFr": "Villa d’Este : cent fontaines sans aucune pompe",
-    "titleEn": "Villa d’Este: A Hundred Fountains Without a Single Pump",
-    "descFr": "À Tivoli au XVIe siècle, Pirro Ligorio et les maîtres fontainiers détournent l’Aniene sous la ville pour animer jets monumentaux et orgue hydraulique par la seule force de la gravité.",
-    "descEn": "In 16th-century Tivoli, Pirro Ligorio channeled the Aniene River beneath the town to power monumental jets and a water organ by gravity alone.",
-    "poster": "EP-01/EP01-09-allee-cent-fontaines-renaissance.jpg",
+    "badgeFr": "Renaissance · XVIᵉ s.",
+    "badgeEn": "Renaissance · XVIᵉ s.",
+    "placeFr": "Tivoli",
+    "placeEn": "Tivoli",
+    "titleFr": "Villa d'Este",
+    "titleEn": "Villa d'Este",
+    "descFr": "À Tivoli en 1550, Pirro Ligorio capte l'Aniene en amont pour nourrir cinq cents fontaines par la seule gravité.",
+    "descEn": "À Tivoli en 1550, Pirro Ligorio capte l'Aniene en amont pour nourrir cinq cents fontaines par la seule gravité.",
+    "poster": "EP-01/EP01-10-grands-jets-alimentes-seule-gravite.jpg",
     "slides": [
       "EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg",
-      "EP-01/EP01-09-allee-cent-fontaines-renaissance.jpg"
+      "EP-01/EP01-12-port-fluvial-ponte-lucano-aniene-metiers.jpg"
     ]
   },
   {
