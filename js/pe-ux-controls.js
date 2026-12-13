@@ -13,7 +13,7 @@
       ".pe-ep-page-ind{font-family:Cinzel,Georgia,serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#dfc17b;min-width:110px;text-align:center;}",
       "/* Correctif Quiz : empecher tout texte/titre de passer sous l'image et cadrer proprement toutes les photos */",
       "#quizSection img{object-fit:cover;object-position:center 28%;width:100%;max-height:300px;display:block;border-radius:4px;}",
-      "#quizSection svg{max-height:110px;margin:12px auto;display:block;}"
+      ""
     ].join("\n");
     document.head.appendChild(st);
   }
@@ -131,3 +131,32 @@
   else boot();
   setTimeout(boot, 800);
 })();
+
+  (function wireManuscriptEarth() {
+    function mount() {
+      var watchBtn = document.getElementById("watchEpisodeBtn");
+      if (!watchBtn || !watchBtn.parentNode || document.getElementById("manuscriptEarthBtn")) return;
+      var eBtn = document.createElement("a");
+      eBtn.id = "manuscriptEarthBtn";
+      eBtn.target = "_blank";
+      eBtn.rel = "noopener noreferrer";
+      eBtn.className = "shrink-0 px-2.5 py-1 rounded-xs border border-[#8b6b3e]/50 bg-[#23170e] text-[#f3d999] hover:bg-[#8b261d] hover:text-white font-engraved text-[10px] uppercase tracking-wider transition-colors";
+      eBtn.textContent = "Vue Earth 3D";
+      watchBtn.parentNode.appendChild(eBtn);
+
+      function updateHref() {
+        var pid = typeof window.selectedPlaceId !== "undefined" ? window.selectedPlaceId : "villa-deste";
+        var pl = Array.isArray(window.PLACES) ? window.PLACES.find(function (x) { return x.id === pid; }) : null;
+        var lat = pl && typeof pl.lat === "number" ? pl.lat : 41.9633;
+        var lng = pl && typeof pl.lng === "number" ? pl.lng : 12.7958;
+        eBtn.href = "https://earth.google.com/web/@" + lat + "," + lng + ",120a,950d,35y,0h,45t,0r";
+        eBtn.title = (pl && pl.fr ? pl.fr.title : pid) + " ? Ouvrir la vraie vue satellite 3D Google Earth";
+      }
+      updateHref();
+      document.addEventListener("click", function () { setTimeout(updateHref, 120); });
+    }
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount);
+    else mount();
+    setTimeout(mount, 900);
+  })();
+

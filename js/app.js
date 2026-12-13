@@ -1686,7 +1686,22 @@ window.addEventListener('DOMContentLoaded', () => {
 
 /* === EPISODE-VIDEO-START === */
 const EPISODE_R2_FILMS = {
-  'villa-deste': { fr: 'episodes/villa-deste/film-fr.mp4?v=20261213c', en: 'episodes/villa-deste/film-fr.mp4?v=20261213c' }
+  'villa-deste': { fr: 'episodes/villa-deste/film-fr.mp4?v=20261213d', en: 'episodes/villa-deste/film-fr.mp4?v=20261213d' },
+  'grand-pre': { fr: 'episodes/grand-pre/film-fr.mp4?v=20261213d', en: 'episodes/grand-pre/film-fr.mp4?v=20261213d' },
+  'rani-ki-vav': { fr: 'episodes/rani-ki-vav/film-fr.mp4?v=20261213d', en: 'episodes/rani-ki-vav/film-en.mp4?v=20261213d' },
+  'red-bay': { fr: 'episodes/red-bay/film-fr.mp4?v=20261213d', en: 'episodes/red-bay/film-fr.mp4?v=20261213d' },
+  'louisbourg': { fr: 'episodes/louisbourg/film-fr.mp4?v=20261213d', en: 'episodes/louisbourg/film-fr.mp4?v=20261213d' },
+  'ani': { fr: 'episodes/ani/film-fr.mp4?v=20261213d', en: 'episodes/ani/film-fr.mp4?v=20261213d' },
+  'cahokia': { fr: 'episodes/cahokia/film-fr.mp4?v=20261213d', en: 'episodes/cahokia/film-fr.mp4?v=20261213d' },
+  'nan-madol': { fr: 'episodes/nan-madol/film-fr.mp4?v=20261213d', en: 'episodes/nan-madol/film-fr.mp4?v=20261213d' },
+  'skara-brae': { fr: 'episodes/skara-brae/film-fr.mp4?v=20261213d', en: 'episodes/skara-brae/film-fr.mp4?v=20261213d' },
+  'shibam': { fr: 'episodes/shibam/film-fr.mp4?v=20261213d', en: 'episodes/shibam/film-fr.mp4?v=20261213d' },
+  'grand-zimbabwe': { fr: 'episodes/grand-zimbabwe/film-fr.mp4?v=20261213d', en: 'episodes/grand-zimbabwe/film-fr.mp4?v=20261213d' },
+  'zigong': { fr: 'episodes/zigong/film-fr.mp4?v=20261213d', en: 'episodes/zigong/film-fr.mp4?v=20261213d' },
+  'al-jazari': { fr: 'episodes/al-jazari/film-fr.mp4?v=20261213d', en: 'episodes/al-jazari/film-fr.mp4?v=20261213d' },
+  'phare-tevennec': { fr: 'episodes/phare-tevennec/film-fr.mp4?v=20261213d', en: 'episodes/phare-tevennec/film-fr.mp4?v=20261213d' },
+  'oracle-delphes': { fr: 'episodes/oracle-delphes/film-fr.mp4?v=20261213d', en: 'episodes/oracle-delphes/film-fr.mp4?v=20261213d' },
+  'constantinople-1453': { fr: 'episodes/constantinople-1453/film-fr.mp4?v=20261213d', en: 'episodes/constantinople-1453/film-fr.mp4?v=20261213d' }
 };
 let isEpisodeVideoPlaying = false;
 
