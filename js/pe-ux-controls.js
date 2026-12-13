@@ -1,91 +1,133 @@
 (function () {
-  function wireCarouselArrows() {
-    if (document.getElementById("peLatestCarouselPrev")) return;
-    // Chercher le conteneur de cartes de Nos Derniers Episodes
-    var heading = Array.from(document.querySelectorAll("h1,h2,h3,div,span")).find(function (el) {
-      var t = (el.textContent || "").trim();
-      return t === "Nos Derniers \u00c9pisodes" || t === "Nos Derniers Episodes" || t === "Latest Episodes";
-    });
-    var section = heading ? heading.closest("section") : null;
-    if (!section) return;
-    var track = Array.from(section.querySelectorAll("div")).find(function (d) {
-      var cls = d.className || "";
-      return d.children.length >= 3 && (cls.includes("grid") || cls.includes("flex") || cls.includes("overflow"));
-    });
-    if (!track || !track.parentNode) return;
+  var epPage = 0;
+  var PAGE_SIZE = 4;
 
-    var prevBtn = document.createElement("button");
-    prevBtn.type = "button";
-    prevBtn.id = "peLatestCarouselPrev";
-    prevBtn.className = "pe-carousel-arrow";
-    prevBtn.setAttribute("aria-label", "Episodes precedents");
-    prevBtn.title = "Precedent";
-    prevBtn.textContent = "\u2039";
-
-    var nextBtn = document.createElement("button");
-    nextBtn.type = "button";
-    nextBtn.id = "peLatestCarouselNext";
-    nextBtn.className = "pe-carousel-arrow";
-    nextBtn.setAttribute("aria-label", "Episodes suivants");
-    nextBtn.title = "Suivant";
-    nextBtn.textContent = "\u203a";
-
-    var wrap = document.createElement("div");
-    wrap.className = "pe-latest-wrap";
-    track.parentNode.insertBefore(wrap, track);
-    wrap.appendChild(prevBtn);
-    wrap.appendChild(track);
-    wrap.appendChild(nextBtn);
-
-    prevBtn.addEventListener("click", function () {
-      var step = Math.max(260, track.clientWidth * 0.75);
-      if (track.scrollWidth > track.clientWidth + 12) {
-        track.scrollBy({ left: -step, behavior: "smooth" });
-      } else if (typeof window.stepBookChronicle === "function") {
-        window.stepBookChronicle(-1);
-      }
-    });
-    nextBtn.addEventListener("click", function () {
-      var step = Math.max(260, track.clientWidth * 0.75);
-      if (track.scrollWidth > track.clientWidth + 12) {
-        track.scrollBy({ left: step, behavior: "smooth" });
-      } else if (typeof window.stepBookChronicle === "function") {
-        window.stepBookChronicle(1);
-      }
-    });
+  function injectUxStyles() {
+    if (document.getElementById("pe-ux-v2-styles")) return;
+    var st = document.createElement("style");
+    st.id = "pe-ux-v2-styles";
+    st.textContent = [
+      ".pe-ep-nav-bar{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 18px auto;}",
+      ".pe-ep-arrow{width:42px;height:42px;border-radius:9999px;border:1px solid rgba(223,193,123,.5);background:rgba(20,14,10,.92);color:#f7efe0;font-size:22px;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:all .18s ease;box-shadow:0 4px 14px rgba(0,0,0,.45);}",
+      ".pe-ep-arrow:hover{background:#8b261d;border-color:#f3d999;transform:scale(1.05);}",
+      ".pe-ep-page-ind{font-family:Cinzel,Georgia,serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#dfc17b;min-width:110px;text-align:center;}",
+      "/* Correctif Quiz : empecher tout texte/titre de passer sous l'image et cadrer proprement toutes les photos */",
+      "#quizSection img{object-fit:cover;object-position:center 28%;width:100%;max-height:300px;display:block;border-radius:4px;}",
+      "#quizSection svg{max-height:110px;margin:12px auto;display:block;}"
+    ].join("\n");
+    document.head.appendChild(st);
   }
 
-  function wireGoogleEarthButton() {
+  function findEpisodesGrid() {
+    var grid = document.getElementById("peLatestGrid") || document.getElementById("latestEpisodesGrid");
+    if (grid) return grid;
+    var headings = Array.from(document.querySelectorAll("h2,h3"));
+    for (var i = 0; i < headings.length; i++) {
+      var t = (headings[i].textContent || "").toUpperCase();
+      if (t.indexOf("DERNIERS") !== -1 || t.indexOf("LATEST EPISODES") !== -1) {
+        var sec = headings[i].closest("section") || headings[i].parentElement.parentElement;
+        if (!sec) continue;
+        var cand = Array.from(sec.querySelectorAll("div")).find(function (d) {
+          return d.children.length >= 4 && /grid/.test(d.className || "");
+        });
+        if (cand) return cand;
+      }
+    }
+    return null;
+  }
+
+  function setupEpisodesCarousel() {
+    var grid = findEpisodesGrid();
+    if (!grid) return;
+    // Supprimer l'ancien wrapper si present
+    var oldPrev = document.getElementById("peLatestCarouselPrev");
+    if (oldPrev && oldPrev.classList.contains("pe-ep-arrow")) return;
+
+    // Cliquer automatiquement sur 'Voir les 16 episodes' en coulisses si seules 4 cartes sont dans le DOM, puis paginer proprement 4 par 4 !
+    var sec = grid.closest("section") || grid.parentElement;
+    var moreBtn = sec ? Array.from(sec.querySelectorAll("button")).find(function (b) {
+      var bt = (b.textContent || "").toLowerCase();
+      return (bt.indexOf("16") !== -1 || bt.indexOf("tous") !== -1 || bt.indexOf("all") !== -1) && !b.dataset.peExpanded;
+    }) : null;
+    if (moreBtn && grid.children.length <= 4) {
+      moreBtn.dataset.peExpanded = "1";
+      moreBtn.click();
+      moreBtn.style.display = "none";
+      grid = findEpisodesGrid() || grid;
+    }
+
+    var bar = document.createElement("div");
+    bar.className = "pe-ep-nav-bar";
+    var prev = document.createElement("button");
+    prev.type = "button"; prev.id = "peLatestCarouselPrev"; prev.className = "pe-ep-arrow";
+    prev.setAttribute("aria-label", "Episodes precedents"); prev.textContent = "\u2039";
+
+    var ind = document.createElement("span");
+    ind.id = "peLatestPageInd"; ind.className = "pe-ep-page-ind";
+
+    var next = document.createElement("button");
+    next.type = "button"; next.id = "peLatestCarouselNext"; next.className = "pe-ep-arrow";
+    next.setAttribute("aria-label", "Episodes suivants"); next.textContent = "\u203a";
+
+    bar.appendChild(prev); bar.appendChild(ind); bar.appendChild(next);
+    grid.parentNode.insertBefore(bar, grid);
+
+    function applyPage() {
+      var g = findEpisodesGrid() || grid;
+      var cards = Array.from(g.children);
+      var totalPages = Math.max(1, Math.ceil(cards.length / PAGE_SIZE));
+      if (epPage >= totalPages) epPage = 0;
+      if (epPage < 0) epPage = totalPages - 1;
+      var start = epPage * PAGE_SIZE;
+      cards.forEach(function (c, idx) {
+        c.style.display = (idx >= start && idx < start + PAGE_SIZE) ? "" : "none";
+      });
+      ind.textContent = (start + 1) + "\u2013" + Math.min(cards.length, start + PAGE_SIZE) + " / " + cards.length;
+    }
+
+    prev.addEventListener("click", function () { epPage--; applyPage(); });
+    next.addEventListener("click", function () { epPage++; applyPage(); });
+    applyPage();
+  }
+
+  function wireGoogleEarthBtn() {
     if (document.getElementById("peGoogleEarthBtn")) return;
-    var anchor = document.getElementById("backToGlobeBtn") || document.getElementById("bookNextBtn");
+    var anchor = document.getElementById("backToGlobeBtn");
     if (!anchor || !anchor.parentNode) return;
     var btn = document.createElement("a");
     btn.id = "peGoogleEarthBtn";
     btn.className = "pe-earth-direct-btn";
     btn.target = "_blank";
     btn.rel = "noopener noreferrer";
-    btn.href = "https://earth.google.com/web/@45.1072,-64.3164,120a,1800d,35y,0h,45t,0r";
-    btn.textContent = "Google Earth";
+    btn.href = "https://earth.google.com/web/@41.9633,12.7958,160a,900d,35y,0h,45t,0r";
+    btn.textContent = "\ud83c\udf0d Google Earth 3D";
     anchor.parentNode.insertBefore(btn, anchor.nextSibling);
 
-    document.addEventListener("click", function (ev) {
-      var card = ev.target && ev.target.closest ? ev.target.closest("[data-place-id], [data-slug]") : null;
-      var pid = card ? (card.getAttribute("data-place-id") || card.getAttribute("data-slug") || "") : "";
-      if (pid && Array.isArray(window.PLACES)) {
-        var pl = window.PLACES.find(function (x) { return x.id === pid; });
-        if (pl && typeof pl.lat === "number" && typeof pl.lng === "number") {
-          btn.href = "https://earth.google.com/web/@" + pl.lat + "," + pl.lng + ",120a,1600d,35y,0h,45t,0r";
-          btn.title = "Ouvrir " + (pl.fr && pl.fr.title ? pl.fr.title : pid) + " dans Google Earth";
-        }
+    function syncCoords(pid) {
+      if (!pid || !Array.isArray(window.PLACES)) return;
+      var pl = window.PLACES.find(function (x) { return x.id === pid; });
+      if (pl && typeof pl.lat === "number" && typeof pl.lng === "number") {
+        btn.href = "https://earth.google.com/web/@" + pl.lat + "," + pl.lng + ",140a,1100d,35y,0h,45t,0r";
       }
-    });
+    }
+    var origSel = window.selectPlace;
+    if (typeof origSel === "function" && !origSel._peWrapped) {
+      var wrapped = function (id, fromBook) {
+        var r = origSel.apply(this, arguments);
+        syncCoords(id);
+        return r;
+      };
+      wrapped._peWrapped = true;
+      window.selectPlace = wrapped;
+    }
   }
 
-  function init() {
-    wireCarouselArrows();
-    wireGoogleEarthButton();
+  function boot() {
+    injectUxStyles();
+    setupEpisodesCarousel();
+    wireGoogleEarthBtn();
   }
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
-  else init();
-  setTimeout(init, 900);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+  setTimeout(boot, 800);
 })();

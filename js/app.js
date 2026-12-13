@@ -1686,7 +1686,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
 /* === EPISODE-VIDEO-START === */
 const EPISODE_R2_FILMS = {
-  'villa-deste': { fr: 'episodes/villa-deste/film-fr.mp4', en: 'episodes/villa-deste/film-fr.mp4' }
+  'villa-deste': { fr: 'episodes/villa-deste/film-fr.mp4?v=20261213c', en: 'episodes/villa-deste/film-fr.mp4?v=20261213c' }
 };
 let isEpisodeVideoPlaying = false;
 

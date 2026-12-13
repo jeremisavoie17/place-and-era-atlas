@@ -301,4 +301,3 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
     setTimeout(boot, 60);
   }
 })();
-;(function(){function m(){var h=document.querySelector('.pe-hearth-backdrop');if(!h||h.querySelector('video'))return;var v=document.createElement('video');v.src='https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4';v.autoplay=true;v.loop=true;v.muted=true;v.playsInline=true;v.setAttribute('aria-hidden','true');v.style.cssText='position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.32;transform:scale(1.08);pointer-events:none;filter:brightness(0.65) contrast(1.08);';h.insertBefore(v,h.firstChild);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',m);else m();setTimeout(m,700);})();
