@@ -35,10 +35,10 @@ var EPS=[
     "titleEn": "Acadian Aboiteaux of Grand-Pré",
     "descFr": "Dans la baie de Fundy, les marées montent de plus de douze mètres deux fois par jour. Pour gagner des terres fertiles sur l’océan, les Acadiens dressent des digues d’argile percées d’un conduit en bois à clapet battant : l’aboiteau.",
     "descEn": "In the Bay of Fundy, Acadian settlers engineered earthen dykes and wooden clapper valves that drained salt marshes at low tide while holding back giant ocean tides.",
-    "poster": "S-82/S82-03-acheminement-materiaux-moyens-transport.jpg",
+    "poster": "S-82/S82-01-acheminement-materiaux-moyens-transport.jpg",
     "slides": [
-      "S-82/S82-03-acheminement-materiaux-moyens-transport.jpg",
-      "S-82/S82-03-acheminement-materiaux-moyens-transport.jpg"
+      "S-82/S82-01-acheminement-materiaux-moyens-transport.jpg",
+      "S-82/S82-01-acheminement-materiaux-moyens-transport.jpg"
     ]
   },
   {
@@ -55,10 +55,10 @@ var EPS=[
     "titleEn": "Rani-ki-Vav: The Seven-Story Underground Water Palace",
     "descFr": "Au Gujarat au XIe siècle, la reine Udayamati fait creuser un puits à degrés monumental de 27 mètres de profondeur dont les galeries sculptées offrent ombre et fraîcheur toute l’année.",
     "descEn": "In 11th-century Gujarat, Queen Udayamati commissioned a 27-meter subterranean stepwell whose carved galleries sheltered cool water year-round.",
-    "poster": "EP-02/EP02-09-coupe-architecturale-perspective-puits-d.jpg",
+    "poster": "EP-02/EP02-05-coupe-architecturale-perspective-puits-d.jpg",
     "slides": [
-      "EP-02/EP02-09-coupe-architecturale-perspective-puits-d.jpg",
-      "EP-02/EP02-09-coupe-architecturale-perspective-puits-d.jpg"
+      "EP-02/EP02-05-coupe-architecturale-perspective-puits-d.jpg",
+      "EP-02/EP02-05-coupe-architecturale-perspective-puits-d.jpg"
     ]
   },
   {
@@ -75,10 +75,10 @@ var EPS=[
     "titleEn": "Red Bay: Whale Oil Across the Atlantic",
     "descFr": "Chaque été vers quinze cent soixante-cinq, des centaines de marins basques traversent l'Atlantique Nord sur leurs galions pour chasser la baleine boréale dans le détroit de Belle-Isle.",
     "descEn": "Every summer around 1565, Basque mariners crossed the North Atlantic to render whale oil in stone ovens along the icy Strait of Belle Isle.",
-    "poster": "PE-RB-001/PERB001-05-acheminement-materiaux-moyens-transport.jpg",
+    "poster": "PE-RB-001/PERB001-03-acheminement-materiaux-moyens-transport.jpg",
     "slides": [
-      "PE-RB-001/PERB001-05-acheminement-materiaux-moyens-transport.jpg",
-      "PE-RB-001/PERB001-05-acheminement-materiaux-moyens-transport.jpg"
+      "PE-RB-001/PERB001-03-acheminement-materiaux-moyens-transport.jpg",
+      "PE-RB-001/PERB001-03-acheminement-materiaux-moyens-transport.jpg"
     ]
   },
   {
@@ -95,10 +95,10 @@ var EPS=[
     "titleEn": "Fortress of Louisbourg in Winter",
     "descFr": "Vers dix-sept cent quarante, sur l'Île Royale au Cap-Breton, la banquise referme le port de Louisbourg pendant des mois, isolant pêcheurs, marchands et soldats des Compagnies franches.",
     "descEn": "Facing Atlantic blizzards and sea ice, the fortified port of Louisbourg sustained garrison soldiers, shipwrights, and families behind monumental stone ramparts.",
-    "poster": "S-86/S86-03-charpentiers-marine-reparant-neige-chalo.jpg",
+    "poster": "S-86/S86-02-charpentiers-marine-reparant-neige-chalo.jpg",
     "slides": [
-      "S-86/S86-03-charpentiers-marine-reparant-neige-chalo.jpg",
-      "S-86/S86-03-charpentiers-marine-reparant-neige-chalo.jpg"
+      "S-86/S86-02-charpentiers-marine-reparant-neige-chalo.jpg",
+      "S-86/S86-02-charpentiers-marine-reparant-neige-chalo.jpg"
     ]
   },
   {
@@ -115,10 +115,10 @@ var EPS=[
     "titleEn": "Ani: City of a Thousand Churches on the Silk Road",
     "descFr": "Au tournant de l'an mil, sur un plateau volcanique défendu par les gorges de l'Akhourian, les rois bagratides d'Arménie font d'Ani un carrefour caravanier rivalisant avec Constantinople et Bagdad.",
     "descEn": "At the turn of the year 1000, Bagratid rulers and architect Trdat raised seismic-resistant volcanic tuff vaults and double ramparts above a deep frontier canyon.",
-    "poster": "S-03/S03-03-hauteur-yeux-grande-artere-pavee-ani.jpg",
+    "poster": "S-03/S03-06-marchands-soie-persans-armeniens-voute-c.jpg",
     "slides": [
-      "S-03/S03-03-hauteur-yeux-grande-artere-pavee-ani.jpg",
-      "S-03/S03-03-hauteur-yeux-grande-artere-pavee-ani.jpg"
+      "S-03/S03-06-marchands-soie-persans-armeniens-voute-c.jpg",
+      "S-03/S03-06-marchands-soie-persans-armeniens-voute-c.jpg"
     ]
   },
   {
@@ -135,10 +135,10 @@ var EPS=[
     "titleEn": "Cahokia: Earth Pyramids Larger Than Giza’s Base",
     "descFr": "Au douzième siècle, face à la confluence du Mississippi et du Missouri, Cahokia rassemble jusqu'à vingt mille habitants autour d'immenses esplanades et de cent vingt tertres monumentaux.",
     "descEn": "Without wheels or draft animals, Mississippian builders carried 600,000 cubic meters of engineered clay and sand in woven baskets to raise Monks Mound.",
-    "poster": "S-05/S05-07-vue-immersive-depuis-terrasse-superieure.jpg",
+    "poster": "S-05/S05-06-tertres-cahokia-transport-materiaux-voie.jpg",
     "slides": [
-      "S-05/S05-07-vue-immersive-depuis-terrasse-superieure.jpg",
-      "S-05/S05-07-vue-immersive-depuis-terrasse-superieure.jpg"
+      "S-05/S05-06-tertres-cahokia-transport-materiaux-voie.jpg",
+      "S-05/S05-06-tertres-cahokia-transport-materiaux-voie.jpg"
     ]
   },
   {
@@ -155,9 +155,9 @@ var EPS=[
     "titleEn": "Nan Madol: A Hundred Basalt Islets Upon a Coral Reef",
     "descFr": "Au large de Pohnpei, entre le douzième et le quinzième siècle, la dynastie Saudeleur érige Nan Madol directement sur un récif corallien parcouru par les marées.",
     "descEn": "Along Pohnpei’s coral reef, Saudeleur builders stacked monumental prismatic basalt columns to raise a lagoon city linked by tidal canals.",
-    "poster": "S-04/S04-06-releve-archeologique-historique-paul-ham.jpg",
+    "poster": "S-04/S04-16-releve-archeologique-paul-hambruch-ses-g.jpg",
     "slides": [
-      "S-04/S04-06-releve-archeologique-historique-paul-ham.jpg"
+      "S-04/S04-16-releve-archeologique-paul-hambruch-ses-g.jpg"
     ]
   },
   {
@@ -174,9 +174,9 @@ var EPS=[
     "titleEn": "Skara Brae: Five Thousand Years Sheltered From Northern Gales",
     "descFr": "Aux Orcades, vers trois mille avant notre ère, les familles néolithiques de Skara Brae encastrent leurs maisons de dalles sèches sous un tertre isolant de tourbe et de cendres.",
     "descEn": "Older than the Great Pyramids, this Orkney Neolithic village linked sunken stone homes via roofed passages complete with stone beds and hearths.",
-    "poster": "S-14/S14-07-carte-ancienne-orcades-joan-blaeu-1654.jpg",
+    "poster": "S-14/S14-02-carte-ancienne-orcades-joan-blaeu-1654.jpg",
     "slides": [
-      "S-14/S14-07-carte-ancienne-orcades-joan-blaeu-1654.jpg"
+      "S-14/S14-02-carte-ancienne-orcades-joan-blaeu-1654.jpg"
     ]
   },
   {
@@ -233,10 +233,10 @@ var EPS=[
     "titleEn": "Zigong: Thousand-Meter Wells & Bamboo Pipelines",
     "descFr": "En dix-huit cent trente-cinq, à Zigong dans le Sichuan, le puits Shenhai franchit pour la première fois au monde le cap des mille mètres de profondeur sous un derrick de sapin ligaturé.",
     "descEn": "In 1835, Sichuan drillers reached brine and natural gas a kilometer underground using bamboo derricks and sealed bamboo pipelines.",
-    "poster": "S-84/S84-06-puits-sel-pipelines-bambou-zigong-outill.jpg",
+    "poster": "S-84/S84-06-foreurs-sichuan-actionnant-pied-balancie.jpg",
     "slides": [
-      "S-84/S84-06-puits-sel-pipelines-bambou-zigong-outill.jpg",
-      "S-84/S84-06-puits-sel-pipelines-bambou-zigong-outill.jpg"
+      "S-84/S84-06-foreurs-sichuan-actionnant-pied-balancie.jpg",
+      "S-84/S84-06-foreurs-sichuan-actionnant-pied-balancie.jpg"
     ]
   },
   {
@@ -253,10 +253,10 @@ var EPS=[
     "titleEn": "Al-Jazari’s Elephant Water Clock",
     "descFr": "À Amid, en Haute-Mésopotamie, l'ingénieur Badi al-Zaman al-Jazari conçoit pour la cour artuqide un automate monumental réunissant éléphant indien, dragons chinois et phénix.",
     "descEn": "In 1206, engineer Al-Jazari united Indian, Greek, Egyptian, and Chinese traditions in a self-resetting hydraulic automaton clock.",
-    "poster": "S-85/S85-06-vie-quotidienne-quartier-dinandiers-basa.jpg",
+    "poster": "S-85/S85-09-vie-quotidienne-quartier-dinandiers-basa.jpg",
     "slides": [
-      "S-85/S85-06-vie-quotidienne-quartier-dinandiers-basa.jpg",
-      "S-85/S85-06-vie-quotidienne-quartier-dinandiers-basa.jpg"
+      "S-85/S85-09-vie-quotidienne-quartier-dinandiers-basa.jpg",
+      "S-85/S85-09-vie-quotidienne-quartier-dinandiers-basa.jpg"
     ]
   },
   {
@@ -273,10 +273,10 @@ var EPS=[
     "titleEn": "Tévennec Lighthouse Amid Atlantic Gales",
     "descFr": "Allumé en dix-huit cent soixante-quinze au nord du redoutable raz de Sein, Tévennec se dresse sur un écueil sans arbre ni port où les tempêtes déferlent parfois par-dessus le toit.",
     "descEn": "Perched on a wave-battered reef off Brittany, keepers endured isolation and towering equinox storms to guard one of Europe’s fiercest straits.",
-    "poster": "S-06/S06-04-phare-tevennec-strates-tournant.jpg",
+    "poster": "S-06/S06-06-cuisine-exigue-tevennec-pendant-tempete.jpg",
     "slides": [
-      "S-06/S06-04-phare-tevennec-strates-tournant.jpg",
-      "S-06/S06-04-phare-tevennec-strates-tournant.jpg"
+      "S-06/S06-06-cuisine-exigue-tevennec-pendant-tempete.jpg",
+      "S-06/S06-06-cuisine-exigue-tevennec-pendant-tempete.jpg"
     ]
   },
   {
@@ -293,10 +293,10 @@ var EPS=[
     "titleEn": "Sanctuary and Oracle of Delphi",
     "descFr": "Du sixième au quatrième siècle avant notre ère, cités rivales, marins et souverains gravissent la Voie Sacrée en lacets de Delphes, considérée comme l'Omphalos, le centre du monde.",
     "descEn": "Clinging to the slopes of Mount Parnassus, Greek architects terraced limestone retaining walls up to Apollo’s temple where the Pythia delivered her prophecies.",
-    "poster": "S-51/S51-05-ablutions-rituelles-fontaine-castalie-ta.jpg",
+    "poster": "S-51/S51-06-lumiere-aube-pronaos-dorique-temple-apol.jpg",
     "slides": [
-      "S-51/S51-05-ablutions-rituelles-fontaine-castalie-ta.jpg",
-      "S-51/S51-05-ablutions-rituelles-fontaine-castalie-ta.jpg"
+      "S-51/S51-06-lumiere-aube-pronaos-dorique-temple-apol.jpg",
+      "S-51/S51-06-lumiere-aube-pronaos-dorique-temple-apol.jpg"
     ]
   },
   {
