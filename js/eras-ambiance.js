@@ -14,11 +14,11 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Orkney \u00b7 Mi\u2019kma\u2019ki \u00b7 Indus",
       tagFr: "Premiers foyers de pierre, barrages de p\u00eache et cit\u00e9s de brique",
       tagEn: "Stone hearths, woven river weirs, and Bronze Age cities",
-      poster: "media/sujets/S-14/S14-09-interieur-habite-skara-brae-autour-foyer.jpg",
+      poster: "media/sujets/S-14/S14-01-carte-ancienne-orcades-joan-blaeu-1654.jpg",
       imgs: [
-        "media/sujets/S-14/S14-09-interieur-habite-skara-brae-autour-foyer.jpg",
-        "media/sujets/S-77/S77-08-famille-harappeenne-fraicheur-cour-briqu.jpg",
-        "media/sujets/S-73/S73-04-atelier-palatial-age-bronze-pesee-exacte.jpg"
+        "media/sujets/S-14/S14-01-carte-ancienne-orcades-joan-blaeu-1654.jpg",
+        "media/sujets/S-77/S77-01-hauteur-yeux-toits-terrasses-terre-briqu.jpg",
+        "media/sujets/S-73/S73-01-dernieres-lettres-ougarit-v-1185-av.jpg"
       ],
       introFr: "Avant le fer forg\u00e9 et la monnaie frapp\u00e9e, les soci\u00e9t\u00e9s humaines ma\u00eetrisent d\u00e9j\u00e0 leur environnement : maisons semi-enterr\u00e9es des Orcades, barrages \u00e0 saumon mill\u00e9naires sur la Miramichi et cit\u00e9s drain\u00e9es de l\u2019Indus.",
       introEn: "Long before iron or coinage, communities engineered resilient worlds\u2014semi-subterranean Orkney homes, millennia-old Mi\u2019kmaq fish weirs, and brick-drained Indus cities.",
@@ -50,11 +50,11 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Mediterranean \u00b7 Gaul \u00b7 Near East",
       tagFr: "Aqueducs gravitaires, voies dall\u00e9es et ateliers civiques",
       tagEn: "Gravity aqueducts, paved highways, and civic workshops",
-      poster: "media/sujets/S-11/S11-05-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
+      poster: "media/sujets/S-11/S11-01-peintres-muralistes-pictores-appliquant.jpg",
       imgs: [
-        "media/sujets/S-11/S11-05-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
-        "media/sujets/S-61/S61-08-halte-repas-auberge-route-romaine-caupon.jpg",
-        "media/sujets/S-51/S51-08-halte-pelerins-oliviers-delphes-galettes.jpg"
+        "media/sujets/S-11/S11-01-peintres-muralistes-pictores-appliquant.jpg",
+        "media/sujets/S-61/S61-01-quand-montagne-barre-ligne-droite-galeri.jpg",
+        "media/sujets/S-51/S51-01-ablutions-rituelles-fontaine-castalie-ta.jpg"
       ],
       introFr: "La route dall\u00e9e, le port fluvial et l\u2019aqueduc \u00e0 pente millim\u00e9tr\u00e9e relient les cit\u00e9s. La vie quotidienne bat autour des comptoirs chauds de rue, des fours \u00e0 pain et des sanctuaires.",
       introEn: "Paved roads, river ports, and precision-graded aqueducts connected distant cities, centering daily life on street counters, bakeries, and sanctuaries.",
@@ -86,11 +86,11 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Americas \u00b7 India \u00b7 Eurasia",
       tagFr: "Maisons-longues, cit\u00e9s autochtones, puits sculpt\u00e9s et routes de la soie",
       tagEn: "Longhouses, Indigenous metropolises, stepwells, and Silk Roads",
-      poster: "media/sujets/S-05/S05-07-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+      poster: "media/sujets/S-05/S05-01-vue-immersive-depuis-terrasse-superieure.jpg",
       imgs: [
-        "media/sujets/S-05/S05-07-foyer-domestique-cahokia-mouture-mais-ni.jpg",
-        "media/sujets/S-59/S59-03-atelier-maitres-verriers-chartres-v-1215.jpg",
-        "media/sujets/S-03/S03-08-marchands-soie-persans-armeniens-voute-c.jpg"
+        "media/sujets/S-05/S05-01-vue-immersive-depuis-terrasse-superieure.jpg",
+        "media/sujets/S-59/S59-01-foret-charpente-dessus-voutes-charpentie.jpg",
+        "media/sujets/S-03/S03-01-hauteur-yeux-grande-artere-pavee-ani.jpg"
       ],
       introFr: "Simultan\u00e9ment sur tous les continents : cit\u00e9s agricoles autochtones (Cahokia, Wendake), chasse au bison des Plaines, qarmaq et qulliq dans l\u2019Arctique, palais d\u2019eau en Inde et chantiers gothiques.",
       introEn: "Across continents simultaneously: Indigenous cities at Cahokia and Wendake, Plains buffalo jumps, Arctic qulliq stone lamps, Indian stepwells, and Gothic vaults.",
@@ -122,11 +122,11 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Acadia \u00b7 New France \u00b7 Europe",
       tagFr: "Aboiteaux de Grand-Pr\u00e9, portages d\u2019\u00e9corce, forges et g\u00e9nie hydraulique",
       tagEn: "Acadian aboiteaux, birchbark portages, ironworks, and gravity gardens",
-      poster: "media/sujets/S-82/S82-09-generations-reunies-aboiteaux-acadiens-g.jpg",
+      poster: "media/sujets/S-82/S82-01-acheminement-materiaux-moyens-transport.jpg",
       imgs: [
-        "media/sujets/S-82/S82-09-generations-reunies-aboiteaux-acadiens-g.jpg",
-        "media/sujets/S-86/S86-09-hiver-1740-louisbourg-famille-autour-atr.jpg",
-        "media/sujets/EP-01/EP01-13-port-fluvial-ponte-lucano-aniene-metiers.jpg"
+        "media/sujets/S-82/S82-01-acheminement-materiaux-moyens-transport.jpg",
+        "media/sujets/S-86/S86-01-charpentiers-marine-reparant-neige-chalo.jpg",
+        "media/sujets/EP-01/EP01-01-pose-mascarons-allee-cent-fontaines-prem.jpg"
       ],
       introFr: "Sur la baie de Fundy, le Wolastoq et le Saint-Laurent, alliances autochtones, digues \u00e0 aboiteaux, havres baleiniers basques et premi\u00e8res forges fa\u00e7onnent un mode de vie r\u00e9silient face aux hivers et aux mar\u00e9es.",
       introEn: "Along the Bay of Fundy, the Wolastoq, and the St. Lawrence, Indigenous alliances, tidal aboiteaux dykes, Basque whaling stations, and charcoal ironworks shaped resilient winter societies.",
@@ -158,11 +158,11 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Prairies \u00b7 Haida Gwaii \u00b7 Atlantic",
       tagFr: "Grandes maisons ha\u00efdas, charrettes m\u00e9tisses, puits profonds et phares en mer",
       tagEn: "Haida cedar houses, M\u00e9tis river lots, deep brine wells, and rock lighthouses",
-      poster: "media/sujets/S-06/S06-07-vie-famille-ecueil-v-1895-gardien.jpg",
+      poster: "media/sujets/S-06/S06-01-phare-tevennec-strates-tournant.jpg",
       imgs: [
-        "media/sujets/S-06/S06-07-vie-famille-ecueil-v-1895-gardien.jpg",
-        "media/sujets/S-84/S84-10-famille-sauniers-zigong-devant-halle-eva.jpg",
-        "media/sujets/S-16/S16-05-frank-hurley-triant-soudant-boites-fer.jpg"
+        "media/sujets/S-06/S06-01-phare-tevennec-strates-tournant.jpg",
+        "media/sujets/S-84/S84-01-puits-sel-pipelines-bambou-zigong-outill.jpg",
+        "media/sujets/S-16/S16-01-mai-1916-shackleton-worsley-crean-franch.jpg"
       ],
       introFr: "Des lots riverains m\u00e9tis de Batoche et des grandes demeures de c\u00e8dre de Haida Gwaii jusqu\u2019aux forages de bambou de mille m\u00e8tres \u00e0 Zigong et aux phares battus par l\u2019oc\u00e9an.",
       introEn: "From M\u00e9tis river lots at Batoche and monumental Haida cedar houses to kilometer-deep bamboo wells in Zigong and wave-swept Atlantic lighthouses.",
