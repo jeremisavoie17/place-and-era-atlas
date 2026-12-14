@@ -7500,114 +7500,114 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-95/S95-01-artisans-batisseurs-uvre-aisinai-pi-fala.jpg",
-        "r2Url": "media/sujets/S-95/S95-01-artisans-batisseurs-uvre-aisinai-pi-fala.jpg",
-        "code": "01 · Artisans et bâtiss.",
-        "fileName": "S95-01-artisans-batisseurs-uvre-aisinai-pi-fala.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Artisans et bâtisseurs à l'œuvre sur Áísínai'pi · Les falaises gravées Niitsitapi selon les techniques d'époque",
-        "labelEn": "Artisans et bâtisseurs à l'œuvre sur Áísínai'pi · Les falaises gravées Niitsitapi selon les techniques d'époque"
-      },
-      {
-        "driveId": "media/sujets/S-95/S95-02-acheminement-materiaux-moyens-transport.jpg",
-        "r2Url": "media/sujets/S-95/S95-02-acheminement-materiaux-moyens-transport.jpg",
-        "code": "02 · Acheminement des m.",
-        "fileName": "S95-02-acheminement-materiaux-moyens-transport.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Acheminement des matériaux et moyens de transport d'époque autour de Áísínai'pi · Les falaises gravées Niitsitapi",
-        "labelEn": "Acheminement des matériaux et moyens de transport d'époque autour de Áísínai'pi · Les falaises gravées Niitsitapi"
-      },
-      {
-        "driveId": "media/sujets/S-95/S95-03-mains-artisans-outillage-authentique-mat.jpg",
-        "r2Url": "media/sujets/S-95/S95-03-mains-artisans-outillage-authentique-mat.jpg",
-        "code": "03 · Mains d'artisans.",
-        "fileName": "S95-03-mains-artisans-outillage-authentique-mat.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Mains d'artisans, outillage authentique et matière première de Áísínai'pi · Les falaises gravées Niitsitapi",
-        "labelEn": "Mains d'artisans, outillage authentique et matière première de Áísínai'pi · Les falaises gravées Niitsitapi"
-      },
-      {
-        "driveId": "media/sujets/S-95/S95-04-artisans-batisseurs-uvre-aisinai-pi-fala.jpg",
-        "r2Url": "media/sujets/S-95/S95-04-artisans-batisseurs-uvre-aisinai-pi-fala.jpg",
-        "code": "04 · Artisans et bâtiss.",
-        "fileName": "S95-04-artisans-batisseurs-uvre-aisinai-pi-fala.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Artisans et bâtisseurs à l'œuvre sur Áísínai'pi · Les falaises gravées Niitsitapi selon les techniques d'époque (10)",
-        "labelEn": "Artisans et bâtisseurs à l'œuvre sur Áísínai'pi · Les falaises gravées Niitsitapi selon les techniques d'époque (10)"
-      },
-      {
-        "driveId": "media/sujets/S-95/S95-05-hauteur-yeux-habitant-decouvrant-aisinai.jpg",
-        "r2Url": "media/sujets/S-95/S95-05-hauteur-yeux-habitant-decouvrant-aisinai.jpg",
-        "code": "05 · ★ Áísínai'pi ·",
-        "fileName": "S95-05-hauteur-yeux-habitant-decouvrant-aisinai.jpg",
+        "driveId": "media/sujets/S-95/S95-01-vallee-milk-river-aisinai-pi-cheminees.jpg",
+        "r2Url": "media/sujets/S-95/S95-01-vallee-milk-river-aisinai-pi-cheminees.jpg",
+        "code": "01 · ★ Cheminees de fee",
+        "fileName": "S95-01-vallee-milk-river-aisinai-pi-cheminees.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
-        "labelFr": "À hauteur d'yeux d'un habitant découvrant Áísínai'pi · Les falaises gravées Niitsitapi en pleine vie (Vallée de la rivière Milk (Writing-on-Stone), sud de l'Alberta, v. 1000–1750)",
-        "labelEn": "À hauteur d'yeux d'un habitant découvrant Áísínai'pi · Les falaises gravées Niitsitapi en pleine vie (Vallée de la rivière Milk (Writing-on-Stone), sud de l'Alberta, v. 1000–1750)"
+        "labelFr": "Vallee de la Milk River a Aisinai'pi : cheminees de fee hoodoos en gres ocre",
+        "labelEn": "Vallee de la Milk River a Aisinai'pi : cheminees de fee hoodoos en gres ocre"
       },
       {
-        "driveId": "media/sujets/S-95/S95-06-hauteur-yeux-habitant-decouvrant-aisinai.jpg",
-        "r2Url": "media/sujets/S-95/S95-06-hauteur-yeux-habitant-decouvrant-aisinai.jpg",
-        "code": "06 · Áísínai'pi ·",
-        "fileName": "S95-06-hauteur-yeux-habitant-decouvrant-aisinai.jpg",
-        "featured": false,
-        "stage": "4 - Resultat final acheve",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "À hauteur d'yeux d'un habitant découvrant Áísínai'pi · Les falaises gravées Niitsitapi en pleine vie (Vallée de la rivière Milk (Writing-on-Stone), sud de l'Alberta, v. 1000–1750) (8)",
-        "labelEn": "À hauteur d'yeux d'un habitant découvrant Áísínai'pi · Les falaises gravées Niitsitapi en pleine vie (Vallée de la rivière Milk (Writing-on-Stone), sud de l'Alberta, v. 1000–1750) (8)"
-      },
-      {
-        "driveId": "media/sujets/S-95/S95-07-generations-reunies-aisinai-pi-falaises.jpg",
-        "r2Url": "media/sujets/S-95/S95-07-generations-reunies-aisinai-pi-falaises.jpg",
-        "code": "07 · Aîné, mère enceint.",
-        "fileName": "S95-07-generations-reunies-aisinai-pi-falaises.jpg",
+        "driveId": "media/sujets/S-95/S95-02-aines-niitsitapi-devant-paroi-sacree-gre.jpg",
+        "r2Url": "media/sujets/S-95/S95-02-aines-niitsitapi-devant-paroi-sacree-gre.jpg",
+        "code": "02 · Aines Niitsitapi d.",
+        "fileName": "S95-02-aines-niitsitapi-devant-paroi-sacree-gre.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Générations réunies à Áísínai'pi · Les falaises gravées Niitsitapi : aîné, mère enceinte, bébé emmailloté et enfants",
-        "labelEn": "Générations réunies à Áísínai'pi · Les falaises gravées Niitsitapi : aîné, mère enceinte, bébé emmailloté et enfants"
+        "labelFr": "Aines Niitsitapi devant une paroi sacree de gres au lever du soleil",
+        "labelEn": "Aines Niitsitapi devant une paroi sacree de gres au lever du soleil"
       },
       {
-        "driveId": "media/sujets/S-95/S95-08-vie-sociale-strates-societe-autour-aisin.jpg",
-        "r2Url": "media/sujets/S-95/S95-08-vie-sociale-strates-societe-autour-aisin.jpg",
-        "code": "08 · Vie sociale",
-        "fileName": "S95-08-vie-sociale-strates-societe-autour-aisin.jpg",
+        "driveId": "media/sujets/S-95/S95-03-gravure-rupestre-piquetage-burin-pierre.jpg",
+        "r2Url": "media/sujets/S-95/S95-03-gravure-rupestre-piquetage-burin-pierre.jpg",
+        "code": "03 · Gravure rupestre",
+        "fileName": "S95-03-gravure-rupestre-piquetage-burin-pierre.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Vie sociale et strates de la société autour de Áísínai'pi · Les falaises gravées Niitsitapi (Vallée de la rivière Milk (Writing-on-Stone), sud de l'Alberta, v. 1000–1750)",
-        "labelEn": "Vie sociale et strates de la société autour de Áísínai'pi · Les falaises gravées Niitsitapi (Vallée de la rivière Milk (Writing-on-Stone), sud de l'Alberta, v. 1000–1750)"
+        "labelFr": "Gravure rupestre par piquetage au burin de pierre dure sur la falaise d'Aisinai'pi",
+        "labelEn": "Gravure rupestre par piquetage au burin de pierre dure sur la falaise d'Aisinai'pi"
       },
       {
-        "driveId": "media/sujets/S-95/S95-09-moment-decisif-mise-service-ou-observati.jpg",
-        "r2Url": "media/sujets/S-95/S95-09-moment-decisif-mise-service-ou-observati.jpg",
-        "code": "09 · Moment décisif",
-        "fileName": "S95-09-moment-decisif-mise-service-ou-observati.jpg",
+        "driveId": "media/sujets/S-95/S95-04-preparation-pigment-ocre-rouge-broye-mor.jpg",
+        "r2Url": "media/sujets/S-95/S95-04-preparation-pigment-ocre-rouge-broye-mor.jpg",
+        "code": "04 · Preparation du pig.",
+        "fileName": "S95-04-preparation-pigment-ocre-rouge-broye-mor.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Moment décisif de mise en service ou d'observation historique à Áísínai'pi · Les falaises gravées Niitsitapi",
-        "labelEn": "Moment décisif de mise en service ou d'observation historique à Áísínai'pi · Les falaises gravées Niitsitapi"
+        "labelFr": "Preparation du pigment d'ocre rouge broye au mortier de pierre avec graisse",
+        "labelEn": "Preparation du pigment d'ocre rouge broye au mortier de pierre avec graisse"
       },
       {
-        "driveId": "media/sujets/S-95/S95-10-generations-reunies-aisinai-pi-falaises.jpg",
-        "r2Url": "media/sujets/S-95/S95-10-generations-reunies-aisinai-pi-falaises.jpg",
-        "code": "10 · Aîné, mère enceint.",
-        "fileName": "S95-10-generations-reunies-aisinai-pi-falaises.jpg",
+        "driveId": "media/sujets/S-95/S95-05-grande-paroi-historiee-aisinai-pi-guerri.jpg",
+        "r2Url": "media/sujets/S-95/S95-05-grande-paroi-historiee-aisinai-pi-guerri.jpg",
+        "code": "05 · Guerriers a pied,",
+        "fileName": "S95-05-grande-paroi-historiee-aisinai-pi-guerri.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Générations réunies à Áísínai'pi · Les falaises gravées Niitsitapi : aîné, mère enceinte, bébé emmailloté et enfants (9)",
-        "labelEn": "Générations réunies à Áísínai'pi · Les falaises gravées Niitsitapi : aîné, mère enceinte, bébé emmailloté et enfants (9)"
+        "labelFr": "Grande paroi historiée d'Aisinai'pi : guerriers a pied, boucliers ronds et bisons",
+        "labelEn": "Grande paroi historiée d'Aisinai'pi : guerriers a pied, boucliers ronds et bisons"
+      },
+      {
+        "driveId": "media/sujets/S-95/S95-06-application-doigt-motifs-ocre-rouge-abri.jpg",
+        "r2Url": "media/sujets/S-95/S95-06-application-doigt-motifs-ocre-rouge-abri.jpg",
+        "code": "06 · Application au doi.",
+        "fileName": "S95-06-application-doigt-motifs-ocre-rouge-abri.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Application au doigt de motifs a l'ocre rouge sur l'abri sous roche",
+        "labelEn": "Application au doigt de motifs a l'ocre rouge sur l'abri sous roche"
+      },
+      {
+        "driveId": "media/sujets/S-95/S95-07-campement-niitsitapi-tipis-peaux-bison-c.jpg",
+        "r2Url": "media/sujets/S-95/S95-07-campement-niitsitapi-tipis-peaux-bison-c.jpg",
+        "code": "07 · Campement Niitsita.",
+        "fileName": "S95-07-campement-niitsitapi-tipis-peaux-bison-c.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Campement Niitsitapi de tipis en peaux de bison dans la coulee abritee",
+        "labelEn": "Campement Niitsitapi de tipis en peaux de bison dans la coulee abritee"
+      },
+      {
+        "driveId": "media/sujets/S-95/S95-08-transmission-orale-aine-expliquant-recit.jpg",
+        "r2Url": "media/sujets/S-95/S95-08-transmission-orale-aine-expliquant-recit.jpg",
+        "code": "08 · Transmission orale",
+        "fileName": "S95-08-transmission-orale-aine-expliquant-recit.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Transmission orale : aine expliquant les recits graves aux jeunes du clan",
+        "labelEn": "Transmission orale : aine expliquant les recits graves aux jeunes du clan"
+      },
+      {
+        "driveId": "media/sujets/S-95/S95-09-deplacement-saisonnier-long-milk-river-c.jpg",
+        "r2Url": "media/sujets/S-95/S95-09-deplacement-saisonnier-long-milk-river-c.jpg",
+        "code": "09 · Deplacement saison.",
+        "fileName": "S95-09-deplacement-saisonnier-long-milk-river-c.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Deplacement saisonnier le long de la Milk River avec chiens et travois de bois",
+        "labelEn": "Deplacement saisonnier le long de la Milk River avec chiens et travois de bois"
+      },
+      {
+        "driveId": "media/sujets/S-95/S95-10-memoire-millenaire-aisinai-pi-lumiere-do.jpg",
+        "r2Url": "media/sujets/S-95/S95-10-memoire-millenaire-aisinai-pi-lumiere-do.jpg",
+        "code": "10 · Lumiere dorée",
+        "fileName": "S95-10-memoire-millenaire-aisinai-pi-lumiere-do.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Memoire millenaire d'Aisinai'pi : lumiere dorée sur les hoodoos et les gravures",
+        "labelEn": "Memoire millenaire d'Aisinai'pi : lumiere dorée sur les hoodoos et les gravures"
       }
     ],
     "code": "S-95",
@@ -7630,103 +7630,103 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-96/S96-01-artisans-batisseurs-uvre-batoche-charret.jpg",
-        "r2Url": "media/sujets/S-96/S96-01-artisans-batisseurs-uvre-batoche-charret.jpg",
-        "code": "01 · Artisans et bâtiss.",
-        "fileName": "S96-01-artisans-batisseurs-uvre-batoche-charret.jpg",
+        "driveId": "media/sujets/S-96/S96-01-convoi-charrettes-riviere-rouge-tirees-b.jpg",
+        "r2Url": "media/sujets/S-96/S96-01-convoi-charrettes-riviere-rouge-tirees-b.jpg",
+        "code": "01 · Convoi de charrett.",
+        "fileName": "S96-01-convoi-charrettes-riviere-rouge-tirees-b.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Artisans et bâtisseurs à l'œuvre sur Batoche et les charrettes de la rivière Rouge selon les techniques d'époque",
-        "labelEn": "Artisans et bâtisseurs à l'œuvre sur Batoche et les charrettes de la rivière Rouge selon les techniques d'époque"
+        "labelFr": "Convoi de charrettes de la riviere Rouge tirees par des boeufs sur la piste",
+        "labelEn": "Convoi de charrettes de la riviere Rouge tirees par des boeufs sur la piste"
       },
       {
-        "driveId": "media/sujets/S-96/S96-02-acheminement-materiaux-moyens-transport.jpg",
-        "r2Url": "media/sujets/S-96/S96-02-acheminement-materiaux-moyens-transport.jpg",
-        "code": "02 · Acheminement des m.",
-        "fileName": "S96-02-acheminement-materiaux-moyens-transport.jpg",
+        "driveId": "media/sujets/S-96/S96-02-traversee-gue-riviere-roues-demontees-fl.jpg",
+        "r2Url": "media/sujets/S-96/S96-02-traversee-gue-riviere-roues-demontees-fl.jpg",
+        "code": "02 · Roues demontees fl.",
+        "fileName": "S96-02-traversee-gue-riviere-roues-demontees-fl.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Acheminement des matériaux et moyens de transport d'époque autour de Batoche et les charrettes de la rivière Rouge",
-        "labelEn": "Acheminement des matériaux et moyens de transport d'époque autour de Batoche et les charrettes de la rivière Rouge"
+        "labelFr": "Traversee a gue d'une riviere : roues demontees flottant sous la charrette en radeau",
+        "labelEn": "Traversee a gue d'une riviere : roues demontees flottant sous la charrette en radeau"
       },
       {
-        "driveId": "media/sujets/S-96/S96-03-mains-artisans-outillage-authentique-mat.jpg",
-        "r2Url": "media/sujets/S-96/S96-03-mains-artisans-outillage-authentique-mat.jpg",
-        "code": "03 · Mains d'artisans.",
-        "fileName": "S96-03-mains-artisans-outillage-authentique-mat.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Mains d'artisans, outillage authentique et matière première de Batoche et les charrettes de la rivière Rouge",
-        "labelEn": "Mains d'artisans, outillage authentique et matière première de Batoche et les charrettes de la rivière Rouge"
-      },
-      {
-        "driveId": "media/sujets/S-96/S96-04-vie-sociale-strates-societe-autour-batoc.jpg",
-        "r2Url": "media/sujets/S-96/S96-04-vie-sociale-strates-societe-autour-batoc.jpg",
-        "code": "04 · Vie sociale",
-        "fileName": "S96-04-vie-sociale-strates-societe-autour-batoc.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Vie sociale et strates de la société autour de Batoche et les charrettes de la rivière Rouge (Vallée de la rivière Saskatchewan Sud, Saskatchewan, v. 1875–1885)",
-        "labelEn": "Vie sociale et strates de la société autour de Batoche et les charrettes de la rivière Rouge (Vallée de la rivière Saskatchewan Sud, Saskatchewan, v. 1875–1885)"
-      },
-      {
-        "driveId": "media/sujets/S-96/S96-05-moment-decisif-mise-service-ou-observati.jpg",
-        "r2Url": "media/sujets/S-96/S96-05-moment-decisif-mise-service-ou-observati.jpg",
-        "code": "05 · Moment décisif",
-        "fileName": "S96-05-moment-decisif-mise-service-ou-observati.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Moment décisif de mise en service ou d'observation historique à Batoche et les charrettes de la rivière Rouge",
-        "labelEn": "Moment décisif de mise en service ou d'observation historique à Batoche et les charrettes de la rivière Rouge"
-      },
-      {
-        "driveId": "media/sujets/S-96/S96-06-hauteur-yeux-habitant-decouvrant-batoche.jpg",
-        "r2Url": "media/sujets/S-96/S96-06-hauteur-yeux-habitant-decouvrant-batoche.jpg",
-        "code": "06 · Batoche",
-        "fileName": "S96-06-hauteur-yeux-habitant-decouvrant-batoche.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "À hauteur d'yeux d'un habitant découvrant Batoche et les charrettes de la rivière Rouge en pleine vie (Vallée de la rivière Saskatchewan Sud, Saskatchewan, v. 1875–1885) (8)",
-        "labelEn": "À hauteur d'yeux d'un habitant découvrant Batoche et les charrettes de la rivière Rouge en pleine vie (Vallée de la rivière Saskatchewan Sud, Saskatchewan, v. 1875–1885) (8)"
-      },
-      {
-        "driveId": "media/sujets/S-96/S96-07-generations-reunies-batoche-charrettes-r.jpg",
-        "r2Url": "media/sujets/S-96/S96-07-generations-reunies-batoche-charrettes-r.jpg",
-        "code": "07 · Aîné, mère enceint.",
-        "fileName": "S96-07-generations-reunies-batoche-charrettes-r.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Générations réunies à Batoche et les charrettes de la rivière Rouge : aîné, mère enceinte, bébé emmailloté et enfants (9)",
-        "labelEn": "Générations réunies à Batoche et les charrettes de la rivière Rouge : aîné, mère enceinte, bébé emmailloté et enfants (9)"
-      },
-      {
-        "driveId": "media/sujets/S-96/S96-08-artisans-batisseurs-uvre-batoche-charret.jpg",
-        "r2Url": "media/sujets/S-96/S96-08-artisans-batisseurs-uvre-batoche-charret.jpg",
-        "code": "08 · Artisans et bâtiss.",
-        "fileName": "S96-08-artisans-batisseurs-uvre-batoche-charret.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Artisans et bâtisseurs à l'œuvre sur Batoche et les charrettes de la rivière Rouge selon les techniques d'époque (10)",
-        "labelEn": "Artisans et bâtisseurs à l'œuvre sur Batoche et les charrettes de la rivière Rouge selon les techniques d'époque (10)"
-      },
-      {
-        "driveId": "media/sujets/S-96/S96-09-generations-reunies-batoche-charrettes-r.jpg",
-        "r2Url": "media/sujets/S-96/S96-09-generations-reunies-batoche-charrettes-r.jpg",
-        "code": "09 · ★ Aîné, mère encei.",
-        "fileName": "S96-09-generations-reunies-batoche-charrettes-r.jpg",
+        "driveId": "media/sujets/S-96/S96-03-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
+        "r2Url": "media/sujets/S-96/S96-03-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
+        "code": "03 · ★ Lots riverains e.",
+        "fileName": "S96-03-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Générations réunies à Batoche et les charrettes de la rivière Rouge : aîné, mère enceinte, bébé emmailloté et enfants",
-        "labelEn": "Générations réunies à Batoche et les charrettes de la rivière Rouge : aîné, mère enceinte, bébé emmailloté et enfants"
+        "labelFr": "Riviere Saskatchewan Sud a Batoche (1880) : lots riverains etroits et prairie",
+        "labelEn": "Riviere Saskatchewan Sud a Batoche (1880) : lots riverains etroits et prairie"
+      },
+      {
+        "driveId": "media/sujets/S-96/S96-04-guides-familles-metis-capot-laine-ceintu.jpg",
+        "r2Url": "media/sujets/S-96/S96-04-guides-familles-metis-capot-laine-ceintu.jpg",
+        "code": "04 · Guides et familles",
+        "fileName": "S96-04-guides-familles-metis-capot-laine-ceintu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Guides et familles Metis en capot de laine et ceinture flechee a Batoche",
+        "labelEn": "Guides et familles Metis en capot de laine et ceinture flechee a Batoche"
+      },
+      {
+        "driveId": "media/sujets/S-96/S96-05-ligature-jantes-cuir-vert-bison-shaganap.jpg",
+        "r2Url": "media/sujets/S-96/S96-05-ligature-jantes-cuir-vert-bison-shaganap.jpg",
+        "code": "05 · Ligature des jantes",
+        "fileName": "S96-05-ligature-jantes-cuir-vert-bison-shaganap.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ligature des jantes en cuir vert de bison shaganappi et essieu de bois",
+        "labelEn": "Ligature des jantes en cuir vert de bison shaganappi et essieu de bois"
+      },
+      {
+        "driveId": "media/sujets/S-96/S96-06-maison-metisse-pieces-pieces-blanchie-ch.jpg",
+        "r2Url": "media/sujets/S-96/S96-06-maison-metisse-pieces-pieces-blanchie-ch.jpg",
+        "code": "06 · Maison Metisse",
+        "fileName": "S96-06-maison-metisse-pieces-pieces-blanchie-ch.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maison Metisse en pieces sur pieces blanchie a la chaux sur la rive de Batoche",
+        "labelEn": "Maison Metisse en pieces sur pieces blanchie a la chaux sur la rive de Batoche"
+      },
+      {
+        "driveId": "media/sujets/S-96/S96-07-cuisine-familiale-metisse-cuisson-banniq.jpg",
+        "r2Url": "media/sujets/S-96/S96-07-cuisine-familiale-metisse-cuisson-banniq.jpg",
+        "code": "07 · Cuisine familiale.",
+        "fileName": "S96-07-cuisine-familiale-metisse-cuisson-banniq.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cuisine familiale Metisse : cuisson de la bannique, pemmican et the autour du poele",
+        "labelEn": "Cuisine familiale Metisse : cuisson de la bannique, pemmican et the autour du poele"
+      },
+      {
+        "driveId": "media/sujets/S-96/S96-08-soiree-communautaire-batoche-violon-trad.jpg",
+        "r2Url": "media/sujets/S-96/S96-08-soiree-communautaire-batoche-violon-trad.jpg",
+        "code": "08 · Violon traditionnel",
+        "fileName": "S96-08-soiree-communautaire-batoche-violon-trad.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Soiree communautaire a Batoche : violon traditionnel et gigue de la riviere Rouge",
+        "labelEn": "Soiree communautaire a Batoche : violon traditionnel et gigue de la riviere Rouge"
+      },
+      {
+        "driveId": "media/sujets/S-96/S96-09-empreinte-historique-prairie-sillons-pro.jpg",
+        "r2Url": "media/sujets/S-96/S96-09-empreinte-historique-prairie-sillons-pro.jpg",
+        "code": "09 · Sillons profonds",
+        "fileName": "S96-09-empreinte-historique-prairie-sillons-pro.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Empreinte historique sur la prairie : sillons profonds de la piste de Carlton a l'aube",
+        "labelEn": "Empreinte historique sur la prairie : sillons profonds de la piste de Carlton a l'aube"
       }
     ],
     "code": "S-96",
@@ -7747,118 +7747,7 @@ const BANQUE_SUJETS = [
     "baseHearts": 23
   },
   {
-    "shots": [
-      {
-        "driveId": "media/sujets/S-97/S97-01-artisans-batisseurs-uvre-sgang-gwaay-gra.jpg",
-        "r2Url": "media/sujets/S-97/S97-01-artisans-batisseurs-uvre-sgang-gwaay-gra.jpg",
-        "code": "01 · Artisans et bâtiss.",
-        "fileName": "S97-01-artisans-batisseurs-uvre-sgang-gwaay-gra.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Artisans et bâtisseurs à l'œuvre sur SGang Gwaay · Grandes maisons de cèdre haïdas selon les techniques d'époque",
-        "labelEn": "Artisans et bâtisseurs à l'œuvre sur SGang Gwaay · Grandes maisons de cèdre haïdas selon les techniques d'époque"
-      },
-      {
-        "driveId": "media/sujets/S-97/S97-02-acheminement-materiaux-moyens-transport.jpg",
-        "r2Url": "media/sujets/S-97/S97-02-acheminement-materiaux-moyens-transport.jpg",
-        "code": "02 · Acheminement des m.",
-        "fileName": "S97-02-acheminement-materiaux-moyens-transport.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Acheminement des matériaux et moyens de transport d'époque autour de SGang Gwaay · Grandes maisons de cèdre haïdas",
-        "labelEn": "Acheminement des matériaux et moyens de transport d'époque autour de SGang Gwaay · Grandes maisons de cèdre haïdas"
-      },
-      {
-        "driveId": "media/sujets/S-97/S97-03-mains-artisans-outillage-authentique-mat.jpg",
-        "r2Url": "media/sujets/S-97/S97-03-mains-artisans-outillage-authentique-mat.jpg",
-        "code": "03 · Mains d'artisans.",
-        "fileName": "S97-03-mains-artisans-outillage-authentique-mat.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Mains d'artisans, outillage authentique et matière première de SGang Gwaay · Grandes maisons de cèdre haïdas",
-        "labelEn": "Mains d'artisans, outillage authentique et matière première de SGang Gwaay · Grandes maisons de cèdre haïdas"
-      },
-      {
-        "driveId": "media/sujets/S-97/S97-04-artisans-batisseurs-uvre-sgang-gwaay-gra.jpg",
-        "r2Url": "media/sujets/S-97/S97-04-artisans-batisseurs-uvre-sgang-gwaay-gra.jpg",
-        "code": "04 · Artisans et bâtiss.",
-        "fileName": "S97-04-artisans-batisseurs-uvre-sgang-gwaay-gra.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Artisans et bâtisseurs à l'œuvre sur SGang Gwaay · Grandes maisons de cèdre haïdas selon les techniques d'époque (10)",
-        "labelEn": "Artisans et bâtisseurs à l'œuvre sur SGang Gwaay · Grandes maisons de cèdre haïdas selon les techniques d'époque (10)"
-      },
-      {
-        "driveId": "media/sujets/S-97/S97-05-hauteur-yeux-habitant-decouvrant-sgang-g.jpg",
-        "r2Url": "media/sujets/S-97/S97-05-hauteur-yeux-habitant-decouvrant-sgang-g.jpg",
-        "code": "05 · ★ SGang Gwaay ·",
-        "fileName": "S97-05-hauteur-yeux-habitant-decouvrant-sgang-g.jpg",
-        "featured": true,
-        "stage": "4 - Resultat final acheve",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "À hauteur d'yeux d'un habitant découvrant SGang Gwaay · Grandes maisons de cèdre haïdas en pleine vie (Île Anthony (SGang Gwaay), archipel Haida Gwaii, Colombie-Britannique, v. 1750–1850)",
-        "labelEn": "À hauteur d'yeux d'un habitant découvrant SGang Gwaay · Grandes maisons de cèdre haïdas en pleine vie (Île Anthony (SGang Gwaay), archipel Haida Gwaii, Colombie-Britannique, v. 1750–1850)"
-      },
-      {
-        "driveId": "media/sujets/S-97/S97-06-hauteur-yeux-habitant-decouvrant-sgang-g.jpg",
-        "r2Url": "media/sujets/S-97/S97-06-hauteur-yeux-habitant-decouvrant-sgang-g.jpg",
-        "code": "06 · SGang Gwaay ·",
-        "fileName": "S97-06-hauteur-yeux-habitant-decouvrant-sgang-g.jpg",
-        "featured": false,
-        "stage": "4 - Resultat final acheve",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "À hauteur d'yeux d'un habitant découvrant SGang Gwaay · Grandes maisons de cèdre haïdas en pleine vie (Île Anthony (SGang Gwaay), archipel Haida Gwaii, Colombie-Britannique, v. 1750–1850) (8)",
-        "labelEn": "À hauteur d'yeux d'un habitant découvrant SGang Gwaay · Grandes maisons de cèdre haïdas en pleine vie (Île Anthony (SGang Gwaay), archipel Haida Gwaii, Colombie-Britannique, v. 1750–1850) (8)"
-      },
-      {
-        "driveId": "media/sujets/S-97/S97-07-generations-reunies-sgang-gwaay-grandes.jpg",
-        "r2Url": "media/sujets/S-97/S97-07-generations-reunies-sgang-gwaay-grandes.jpg",
-        "code": "07 · Aîné, mère enceint.",
-        "fileName": "S97-07-generations-reunies-sgang-gwaay-grandes.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Générations réunies à SGang Gwaay · Grandes maisons de cèdre haïdas : aîné, mère enceinte, bébé emmailloté et enfants",
-        "labelEn": "Générations réunies à SGang Gwaay · Grandes maisons de cèdre haïdas : aîné, mère enceinte, bébé emmailloté et enfants"
-      },
-      {
-        "driveId": "media/sujets/S-97/S97-08-vie-sociale-strates-societe-autour-sgang.jpg",
-        "r2Url": "media/sujets/S-97/S97-08-vie-sociale-strates-societe-autour-sgang.jpg",
-        "code": "08 · Vie sociale",
-        "fileName": "S97-08-vie-sociale-strates-societe-autour-sgang.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Vie sociale et strates de la société autour de SGang Gwaay · Grandes maisons de cèdre haïdas (Île Anthony (SGang Gwaay), archipel Haida Gwaii, Colombie-Britannique, v. 1750–1850)",
-        "labelEn": "Vie sociale et strates de la société autour de SGang Gwaay · Grandes maisons de cèdre haïdas (Île Anthony (SGang Gwaay), archipel Haida Gwaii, Colombie-Britannique, v. 1750–1850)"
-      },
-      {
-        "driveId": "media/sujets/S-97/S97-09-moment-decisif-mise-service-ou-observati.jpg",
-        "r2Url": "media/sujets/S-97/S97-09-moment-decisif-mise-service-ou-observati.jpg",
-        "code": "09 · Moment décisif",
-        "fileName": "S97-09-moment-decisif-mise-service-ou-observati.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Moment décisif de mise en service ou d'observation historique à SGang Gwaay · Grandes maisons de cèdre haïdas",
-        "labelEn": "Moment décisif de mise en service ou d'observation historique à SGang Gwaay · Grandes maisons de cèdre haïdas"
-      },
-      {
-        "driveId": "media/sujets/S-97/S97-10-generations-reunies-sgang-gwaay-grandes.jpg",
-        "r2Url": "media/sujets/S-97/S97-10-generations-reunies-sgang-gwaay-grandes.jpg",
-        "code": "10 · Aîné, mère enceint.",
-        "fileName": "S97-10-generations-reunies-sgang-gwaay-grandes.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Générations réunies à SGang Gwaay · Grandes maisons de cèdre haïdas : aîné, mère enceinte, bébé emmailloté et enfants (9)",
-        "labelEn": "Générations réunies à SGang Gwaay · Grandes maisons de cèdre haïdas : aîné, mère enceinte, bébé emmailloté et enfants (9)"
-      }
-    ],
+    "shots": [],
     "code": "S-97",
     "title": "SGang Gwaay · Grandes maisons de cèdre haïdas",
     "collection": "Cités & Civilisations anciennes",
@@ -7877,118 +7766,7 @@ const BANQUE_SUJETS = [
     "baseHearts": 24
   },
   {
-    "shots": [
-      {
-        "driveId": "media/sujets/S-98/S98-01-artisans-batisseurs-uvre-igloolik-qarmaq.jpg",
-        "r2Url": "media/sujets/S-98/S98-01-artisans-batisseurs-uvre-igloolik-qarmaq.jpg",
-        "code": "01 · Artisans et bâtiss.",
-        "fileName": "S98-01-artisans-batisseurs-uvre-igloolik-qarmaq.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Artisans et bâtisseurs à l'œuvre sur Igloolik · Qarmaq, iglou et flamme du qulliq selon les techniques d'époque",
-        "labelEn": "Artisans et bâtisseurs à l'œuvre sur Igloolik · Qarmaq, iglou et flamme du qulliq selon les techniques d'époque"
-      },
-      {
-        "driveId": "media/sujets/S-98/S98-02-acheminement-materiaux-moyens-transport.jpg",
-        "r2Url": "media/sujets/S-98/S98-02-acheminement-materiaux-moyens-transport.jpg",
-        "code": "02 · Acheminement des m.",
-        "fileName": "S98-02-acheminement-materiaux-moyens-transport.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Acheminement des matériaux et moyens de transport d'époque autour de Igloolik · Qarmaq, iglou et flamme du qulliq",
-        "labelEn": "Acheminement des matériaux et moyens de transport d'époque autour de Igloolik · Qarmaq, iglou et flamme du qulliq"
-      },
-      {
-        "driveId": "media/sujets/S-98/S98-03-mains-artisans-outillage-authentique-mat.jpg",
-        "r2Url": "media/sujets/S-98/S98-03-mains-artisans-outillage-authentique-mat.jpg",
-        "code": "03 · Mains d'artisans.",
-        "fileName": "S98-03-mains-artisans-outillage-authentique-mat.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Mains d'artisans, outillage authentique et matière première de Igloolik · Qarmaq, iglou et flamme du qulliq",
-        "labelEn": "Mains d'artisans, outillage authentique et matière première de Igloolik · Qarmaq, iglou et flamme du qulliq"
-      },
-      {
-        "driveId": "media/sujets/S-98/S98-04-artisans-batisseurs-uvre-igloolik-qarmaq.jpg",
-        "r2Url": "media/sujets/S-98/S98-04-artisans-batisseurs-uvre-igloolik-qarmaq.jpg",
-        "code": "04 · Artisans et bâtiss.",
-        "fileName": "S98-04-artisans-batisseurs-uvre-igloolik-qarmaq.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Artisans et bâtisseurs à l'œuvre sur Igloolik · Qarmaq, iglou et flamme du qulliq selon les techniques d'époque (10)",
-        "labelEn": "Artisans et bâtisseurs à l'œuvre sur Igloolik · Qarmaq, iglou et flamme du qulliq selon les techniques d'époque (10)"
-      },
-      {
-        "driveId": "media/sujets/S-98/S98-05-hauteur-yeux-habitant-decouvrant-iglooli.jpg",
-        "r2Url": "media/sujets/S-98/S98-05-hauteur-yeux-habitant-decouvrant-iglooli.jpg",
-        "code": "05 · ★ Igloolik · Qarma.",
-        "fileName": "S98-05-hauteur-yeux-habitant-decouvrant-iglooli.jpg",
-        "featured": true,
-        "stage": "4 - Resultat final acheve",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "À hauteur d'yeux d'un habitant découvrant Igloolik · Qarmaq, iglou et flamme du qulliq en pleine vie (Île d'Igloolik, bassin de Foxe, Nunavut, v. 1300–1800)",
-        "labelEn": "À hauteur d'yeux d'un habitant découvrant Igloolik · Qarmaq, iglou et flamme du qulliq en pleine vie (Île d'Igloolik, bassin de Foxe, Nunavut, v. 1300–1800)"
-      },
-      {
-        "driveId": "media/sujets/S-98/S98-06-hauteur-yeux-habitant-decouvrant-iglooli.jpg",
-        "r2Url": "media/sujets/S-98/S98-06-hauteur-yeux-habitant-decouvrant-iglooli.jpg",
-        "code": "06 · Igloolik · Qarmaq,",
-        "fileName": "S98-06-hauteur-yeux-habitant-decouvrant-iglooli.jpg",
-        "featured": false,
-        "stage": "4 - Resultat final acheve",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "À hauteur d'yeux d'un habitant découvrant Igloolik · Qarmaq, iglou et flamme du qulliq en pleine vie (Île d'Igloolik, bassin de Foxe, Nunavut, v. 1300–1800) (8)",
-        "labelEn": "À hauteur d'yeux d'un habitant découvrant Igloolik · Qarmaq, iglou et flamme du qulliq en pleine vie (Île d'Igloolik, bassin de Foxe, Nunavut, v. 1300–1800) (8)"
-      },
-      {
-        "driveId": "media/sujets/S-98/S98-07-generations-reunies-igloolik-qarmaq-iglo.jpg",
-        "r2Url": "media/sujets/S-98/S98-07-generations-reunies-igloolik-qarmaq-iglo.jpg",
-        "code": "07 · Aîné, mère enceint.",
-        "fileName": "S98-07-generations-reunies-igloolik-qarmaq-iglo.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Générations réunies à Igloolik · Qarmaq, iglou et flamme du qulliq : aîné, mère enceinte, bébé emmailloté et enfants",
-        "labelEn": "Générations réunies à Igloolik · Qarmaq, iglou et flamme du qulliq : aîné, mère enceinte, bébé emmailloté et enfants"
-      },
-      {
-        "driveId": "media/sujets/S-98/S98-08-vie-sociale-strates-societe-autour-igloo.jpg",
-        "r2Url": "media/sujets/S-98/S98-08-vie-sociale-strates-societe-autour-igloo.jpg",
-        "code": "08 · Vie sociale",
-        "fileName": "S98-08-vie-sociale-strates-societe-autour-igloo.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Vie sociale et strates de la société autour de Igloolik · Qarmaq, iglou et flamme du qulliq (Île d'Igloolik, bassin de Foxe, Nunavut, v. 1300–1800)",
-        "labelEn": "Vie sociale et strates de la société autour de Igloolik · Qarmaq, iglou et flamme du qulliq (Île d'Igloolik, bassin de Foxe, Nunavut, v. 1300–1800)"
-      },
-      {
-        "driveId": "media/sujets/S-98/S98-09-moment-decisif-mise-service-ou-observati.jpg",
-        "r2Url": "media/sujets/S-98/S98-09-moment-decisif-mise-service-ou-observati.jpg",
-        "code": "09 · Moment décisif",
-        "fileName": "S98-09-moment-decisif-mise-service-ou-observati.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Moment décisif de mise en service ou d'observation historique à Igloolik · Qarmaq, iglou et flamme du qulliq",
-        "labelEn": "Moment décisif de mise en service ou d'observation historique à Igloolik · Qarmaq, iglou et flamme du qulliq"
-      },
-      {
-        "driveId": "media/sujets/S-98/S98-10-generations-reunies-igloolik-qarmaq-iglo.jpg",
-        "r2Url": "media/sujets/S-98/S98-10-generations-reunies-igloolik-qarmaq-iglo.jpg",
-        "code": "10 · Aîné, mère enceint.",
-        "fileName": "S98-10-generations-reunies-igloolik-qarmaq-iglo.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Générations réunies à Igloolik · Qarmaq, iglou et flamme du qulliq : aîné, mère enceinte, bébé emmailloté et enfants (9)",
-        "labelEn": "Générations réunies à Igloolik · Qarmaq, iglou et flamme du qulliq : aîné, mère enceinte, bébé emmailloté et enfants (9)"
-      }
-    ],
+    "shots": [],
     "code": "S-98",
     "title": "Igloolik · Qarmaq, iglou et flamme du qulliq",
     "collection": "Grandes prouesses & Ingénierie",
