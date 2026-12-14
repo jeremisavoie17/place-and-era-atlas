@@ -4130,7 +4130,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 16
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-17/S17-01-menuisiers-macons-assyriens-amenageant-c.jpg",
+        "r2Url": "media/sujets/S-17/S17-01-menuisiers-macons-assyriens-amenageant-c.jpg",
+        "code": "01 · Menuisiers et maco.",
+        "fileName": "S17-01-menuisiers-macons-assyriens-amenageant-c.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Menuisiers et macons assyriens amenageant les casiers en cedre de la bibliotheque du Palais Nord",
+        "labelEn": "Menuisiers et macons assyriens amenageant les casiers en cedre de la bibliotheque du Palais Nord"
+      },
+      {
+        "driveId": "media/sujets/S-17/S17-02-outillage-scribe-assyrien-argile-fine-ti.jpg",
+        "r2Url": "media/sujets/S-17/S17-02-outillage-scribe-assyrien-argile-fine-ti.jpg",
+        "code": "02 · Argile fine",
+        "fileName": "S17-02-outillage-scribe-assyrien-argile-fine-ti.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Outillage du scribe assyrien : argile fine du Tigre et calame de roseau imprimant le cuneiforme",
+        "labelEn": "Outillage du scribe assyrien : argile fine du Tigre et calame de roseau imprimant le cuneiforme"
+      },
+      {
+        "driveId": "media/sujets/S-17/S17-03-site-ninive-650-av-n-e.jpg",
+        "r2Url": "media/sujets/S-17/S17-03-site-ninive-650-av-n-e.jpg",
+        "code": "03 · ★ Remparts en briq.",
+        "fileName": "S17-03-site-ninive-650-av-n-e.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Site de Ninive vers 650 av. n. e. : remparts en brique crue et tell de Kuyunjik au bord du Tigre",
+        "labelEn": "Site de Ninive vers 650 av. n. e. : remparts en brique crue et tell de Kuyunjik au bord du Tigre"
+      },
+      {
+        "driveId": "media/sujets/S-17/S17-04-grande-salle-archives-ashurbanipal-achev.jpg",
+        "r2Url": "media/sujets/S-17/S17-04-grande-salle-archives-ashurbanipal-achev.jpg",
+        "code": "04 · Milliers de tablet.",
+        "fileName": "S17-04-grande-salle-archives-ashurbanipal-achev.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grande salle d'archives d'Ashurbanipal achevee : milliers de tablettes classees par etiquettes",
+        "labelEn": "Grande salle d'archives d'Ashurbanipal achevee : milliers de tablettes classees par etiquettes"
+      },
+      {
+        "driveId": "media/sujets/S-17/S17-05-roi-ashurbanipal-son-chef-scribe-examina.jpg",
+        "r2Url": "media/sujets/S-17/S17-05-roi-ashurbanipal-son-chef-scribe-examina.jpg",
+        "code": "05 · Roi Ashurbanipal",
+        "fileName": "S17-05-roi-ashurbanipal-son-chef-scribe-examina.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le roi Ashurbanipal et son chef-scribe examinant une tablette d'argile fraiche en cuneiforme",
+        "labelEn": "Le roi Ashurbanipal et son chef-scribe examinant une tablette d'argile fraiche en cuneiforme"
+      },
+      {
+        "driveId": "media/sujets/S-17/S17-06-cuisson-tablettes-royales-argile-four-vo.jpg",
+        "r2Url": "media/sujets/S-17/S17-06-cuisson-tablettes-royales-argile-four-vo.jpg",
+        "code": "06 · Cuisson des tablet.",
+        "fileName": "S17-06-cuisson-tablettes-royales-argile-four-vo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cuisson des tablettes royales d'argile dans un four voute en briques a Ninive",
+        "labelEn": "Cuisson des tablettes royales d'argile dans un four voute en briques a Ninive"
+      },
+      {
+        "driveId": "media/sujets/S-17/S17-07-scribes-copiant-epopee-gilgamesh-presage.jpg",
+        "r2Url": "media/sujets/S-17/S17-07-scribes-copiant-epopee-gilgamesh-presage.jpg",
+        "code": "07 · Scribes copiant l.",
+        "fileName": "S17-07-scribes-copiant-epopee-gilgamesh-presage.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Scribes copiant l'Epopee de Gilgamesh et les presages astraux a la lampe a huile de sesame",
+        "labelEn": "Scribes copiant l'Epopee de Gilgamesh et les presages astraux a la lampe a huile de sesame"
+      },
+      {
+        "driveId": "media/sujets/S-17/S17-08-mules-bat-repos-livrant-palais-ninive.jpg",
+        "r2Url": "media/sujets/S-17/S17-08-mules-bat-repos-livrant-palais-ninive.jpg",
+        "code": "08 · Mules de bat",
+        "fileName": "S17-08-mules-bat-repos-livrant-palais-ninive.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mules de bat au repos livrant au palais de Ninive des paniers de tablettes venues de Babylone",
+        "labelEn": "Mules de bat au repos livrant au palais de Ninive des paniers de tablettes venues de Babylone"
+      },
+      {
+        "driveId": "media/sujets/S-17/S17-09-medecin-assyrien-consultant-tablettes-bo.jpg",
+        "r2Url": "media/sujets/S-17/S17-09-medecin-assyrien-consultant-tablettes-bo.jpg",
+        "code": "09 · Medecin assyrien c.",
+        "fileName": "S17-09-medecin-assyrien-consultant-tablettes-bo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Medecin assyrien consultant les tablettes botaniques devant plantes sechees et mortier de pierre",
+        "labelEn": "Medecin assyrien consultant les tablettes botaniques devant plantes sechees et mortier de pierre"
+      },
+      {
+        "driveId": "media/sujets/S-17/S17-10-redecouverte-kuyunjik-1853-degagement-ta.jpg",
+        "r2Url": "media/sujets/S-17/S17-10-redecouverte-kuyunjik-1853-degagement-ta.jpg",
+        "code": "10 · Redecouverte a Kuy.",
+        "fileName": "S17-10-redecouverte-kuyunjik-1853-degagement-ta.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Redecouverte a Kuyunjik (1853) : degagement des tablettes cuites dans la couche d'incendie",
+        "labelEn": "Redecouverte a Kuyunjik (1853) : degagement des tablettes cuites dans la couche d'incendie"
+      }
+    ],
     "code": "S-17",
     "title": "La bibliothèque d'Ashurbanipal",
     "collection": "Cités & Civilisations anciennes",
@@ -5221,7 +5332,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 23
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-19/S19-01-chantier-temple-bagan-voutes-brique-roug.jpg",
+        "r2Url": "media/sujets/S-19/S19-01-chantier-temple-bagan-voutes-brique-roug.jpg",
+        "code": "01 · Voutes en brique",
+        "fileName": "S19-01-chantier-temple-bagan-voutes-brique-roug.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier d'un temple de Bagan : voutes en brique rouge sur echafaudages de bambou ligature",
+        "labelEn": "Chantier d'un temple de Bagan : voutes en brique rouge sur echafaudages de bambou ligature"
+      },
+      {
+        "driveId": "media/sujets/S-19/S19-02-outillage-batisseurs-bagan-moulage-briqu.jpg",
+        "r2Url": "media/sujets/S-19/S19-02-outillage-batisseurs-bagan-moulage-briqu.jpg",
+        "code": "02 · Moulage des briques",
+        "fileName": "S19-02-outillage-batisseurs-bagan-moulage-briqu.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Outillage des batisseurs de Bagan : moulage des briques et ciselure du stuc de chaux frais",
+        "labelEn": "Outillage des batisseurs de Bagan : moulage des briques et ciselure du stuc de chaux frais"
+      },
+      {
+        "driveId": "media/sujets/S-19/S19-03-charrettes-zebus-repos-barques-teck-irra.jpg",
+        "r2Url": "media/sujets/S-19/S19-03-charrettes-zebus-repos-barques-teck-irra.jpg",
+        "code": "03 · Charrettes a zebus",
+        "fileName": "S19-03-charrettes-zebus-repos-barques-teck-irra.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Charrettes a zebus au repos et barques en teck sur l'Irrawaddy livrant briques et bois",
+        "labelEn": "Charrettes a zebus au repos et barques en teck sur l'Irrawaddy livrant briques et bois"
+      },
+      {
+        "driveId": "media/sujets/S-19/S19-04-boucle-fleuve-irrawaddy-plaine-semi-arid.jpg",
+        "r2Url": "media/sujets/S-19/S19-04-boucle-fleuve-irrawaddy-plaine-semi-arid.jpg",
+        "code": "04 · ★ Boucle du fleuve",
+        "fileName": "S19-04-boucle-fleuve-irrawaddy-plaine-semi-arid.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Boucle du fleuve Irrawaddy et plaine semi-aride de Bagan ponctuee de palmiers a sucre (XIIe s.)",
+        "labelEn": "Boucle du fleuve Irrawaddy et plaine semi-aride de Bagan ponctuee de palmiers a sucre (XIIe s.)"
+      },
+      {
+        "driveId": "media/sujets/S-19/S19-05-maitre-architecte-birman-moines-robe-ocr.jpg",
+        "r2Url": "media/sujets/S-19/S19-05-maitre-architecte-birman-moines-robe-ocr.jpg",
+        "code": "05 · Maitre architecte.",
+        "fileName": "S19-05-maitre-architecte-birman-moines-robe-ocr.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maitre architecte birman et moines en robe ocre consultant un plan sur feuilles de latanier",
+        "labelEn": "Maitre architecte birman et moines en robe ocre consultant un plan sur feuilles de latanier"
+      },
+      {
+        "driveId": "media/sujets/S-19/S19-06-pose-plaques-terre-cuite-vernissee-verte.jpg",
+        "r2Url": "media/sujets/S-19/S19-06-pose-plaques-terre-cuite-vernissee-verte.jpg",
+        "code": "06 · Pose des plaques",
+        "fileName": "S19-06-pose-plaques-terre-cuite-vernissee-verte.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pose des plaques de terre cuite vernissee verte des Jataka sur la terrasse d'un stupa",
+        "labelEn": "Pose des plaques de terre cuite vernissee verte des Jataka sur la terrasse d'un stupa"
+      },
+      {
+        "driveId": "media/sujets/S-19/S19-07-plaine-sacree-bagan-son-apogee-v.jpg",
+        "r2Url": "media/sujets/S-19/S19-07-plaine-sacree-bagan-son-apogee-v.jpg",
+        "code": "07 · Temples de brique",
+        "fileName": "S19-07-plaine-sacree-bagan-son-apogee-v.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Plaine sacree de Bagan a son apogee (v. 1200) : temples de brique rouge et stupas blancs",
+        "labelEn": "Plaine sacree de Bagan a son apogee (v. 1200) : temples de brique rouge et stupas blancs"
+      },
+      {
+        "driveId": "media/sujets/S-19/S19-08-paysans-bagan-entretenant-canaux-bassins.jpg",
+        "r2Url": "media/sujets/S-19/S19-08-paysans-bagan-entretenant-canaux-bassins.jpg",
+        "code": "08 · Paysans de Bagan",
+        "fileName": "S19-08-paysans-bagan-entretenant-canaux-bassins.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Paysans de Bagan entretenant les canaux et bassins de retenue des eaux de mousson",
+        "labelEn": "Paysans de Bagan entretenant les canaux et bassins de retenue des eaux de mousson"
+      },
+      {
+        "driveId": "media/sujets/S-19/S19-09-atelier-familial-laque-birmane-bambou-tr.jpg",
+        "r2Url": "media/sujets/S-19/S19-09-atelier-familial-laque-birmane-bambou-tr.jpg",
+        "code": "09 · Atelier familial",
+        "fileName": "S19-09-atelier-familial-laque-birmane-bambou-tr.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier familial de laque birmane sur bambou tresse au pied d'une maison sur pilotis",
+        "labelEn": "Atelier familial de laque birmane sur bambou tresse au pied d'une maison sur pilotis"
+      },
+      {
+        "driveId": "media/sujets/S-19/S19-10-aube-doree-brume-fluviale-fleches-ancien.jpg",
+        "r2Url": "media/sujets/S-19/S19-10-aube-doree-brume-fluviale-fleches-ancien.jpg",
+        "code": "10 · Aube doree",
+        "fileName": "S19-10-aube-doree-brume-fluviale-fleches-ancien.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Aube doree et brume fluviale sur les fleches anciennes en brique rouge de Bagan",
+        "labelEn": "Aube doree et brume fluviale sur les fleches anciennes en brique rouge de Bagan"
+      }
+    ],
     "code": "S-19",
     "title": "Bagan",
     "collection": "Mythologies, Légendes & Sanctuaires",
