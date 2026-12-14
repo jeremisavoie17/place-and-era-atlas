@@ -50,9 +50,9 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Mediterranean \u00b7 Gaul \u00b7 Near East",
       tagFr: "Aqueducs gravitaires, voies dall\u00e9es et ateliers civiques",
       tagEn: "Gravity aqueducts, paved highways, and civic workshops",
-      poster: "media/sujets/S-11/S11-06-pompei-avant-cendre-implantation-geograp.jpg",
+      poster: "media/sujets/S-11/S11-01-pompei-avant-cendre-savoir-faire-techniq.jpg",
       imgs: [
-        "media/sujets/S-11/S11-06-pompei-avant-cendre-implantation-geograp.jpg",
+        "media/sujets/S-11/S11-01-pompei-avant-cendre-savoir-faire-techniq.jpg",
         "media/sujets/S-61/S61-06-cour-relais-routier-imperial-mansio-char.jpg",
         "media/sujets/S-51/S51-06-lumiere-aube-pronaos-dorique-temple-apol.jpg"
       ],
@@ -86,11 +86,11 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Americas \u00b7 India \u00b7 Eurasia",
       tagFr: "Maisons-longues, cit\u00e9s autochtones, puits sculpt\u00e9s et routes de la soie",
       tagEn: "Longhouses, Indigenous metropolises, stepwells, and Silk Roads",
-      poster: "media/sujets/S-05/S05-06-tertres-cahokia-transport-materiaux-voie.jpg",
+      poster: "media/sujets/S-05/S05-02-tertres-cahokia-savoir-faire-technique-o.jpg",
       imgs: [
-        "media/sujets/S-05/S05-06-tertres-cahokia-transport-materiaux-voie.jpg",
+        "media/sujets/S-05/S05-02-tertres-cahokia-savoir-faire-technique-o.jpg",
         "media/sujets/S-59/S59-04-foret-charpente-dessus-voutes-charpentie.jpg",
-        "media/sujets/S-03/S03-06-marchands-soie-persans-armeniens-voute-c.jpg"
+        "media/sujets/S-03/S03-05-marchands-soie-persans-armeniens-voute-c.jpg"
       ],
       introFr: "Simultan\u00e9ment sur tous les continents : cit\u00e9s agricoles autochtones (Cahokia, Wendake), chasse au bison des Plaines, qarmaq et qulliq dans l\u2019Arctique, palais d\u2019eau en Inde et chantiers gothiques.",
       introEn: "Across continents simultaneously: Indigenous cities at Cahokia and Wendake, Plains buffalo jumps, Arctic qulliq stone lamps, Indian stepwells, and Gothic vaults.",

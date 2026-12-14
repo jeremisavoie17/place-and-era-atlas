@@ -4335,10 +4335,43 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-41/S41-01-coupe-glace-nathaniel-wyeth-tire-deux.jpg",
-        "r2Url": "media/sujets/S-41/S41-01-coupe-glace-nathaniel-wyeth-tire-deux.jpg",
-        "code": "01 · ★ Coupe-glace de N.",
-        "fileName": "S41-01-coupe-glace-nathaniel-wyeth-tire-deux.jpg",
+        "driveId": "media/sujets/S-41/S41-01-artisans-batisseurs-uvre-glace-naturelle.jpg",
+        "r2Url": "media/sujets/S-41/S41-01-artisans-batisseurs-uvre-glace-naturelle.jpg",
+        "code": "01 · Artisans et bâtiss.",
+        "fileName": "S41-01-artisans-batisseurs-uvre-glace-naturelle.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Artisans et bâtisseurs à l'œuvre sur Glace naturelle selon les techniques d'époque",
+        "labelEn": "Artisans et bâtisseurs à l'œuvre sur Glace naturelle selon les techniques d'époque"
+      },
+      {
+        "driveId": "media/sujets/S-41/S41-02-acheminement-materiaux-moyens-transport.jpg",
+        "r2Url": "media/sujets/S-41/S41-02-acheminement-materiaux-moyens-transport.jpg",
+        "code": "02 · Acheminement des m.",
+        "fileName": "S41-02-acheminement-materiaux-moyens-transport.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Acheminement des matériaux et moyens de transport d'époque autour de Glace naturelle",
+        "labelEn": "Acheminement des matériaux et moyens de transport d'époque autour de Glace naturelle"
+      },
+      {
+        "driveId": "media/sujets/S-41/S41-03-mains-artisans-outillage-authentique-mat.jpg",
+        "r2Url": "media/sujets/S-41/S41-03-mains-artisans-outillage-authentique-mat.jpg",
+        "code": "03 · Mains d'artisans.",
+        "fileName": "S41-03-mains-artisans-outillage-authentique-mat.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mains d'artisans, outillage authentique et matière première de Glace naturelle",
+        "labelEn": "Mains d'artisans, outillage authentique et matière première de Glace naturelle"
+      },
+      {
+        "driveId": "media/sujets/S-41/S41-04-coupe-glace-nathaniel-wyeth-tire-deux.jpg",
+        "r2Url": "media/sujets/S-41/S41-04-coupe-glace-nathaniel-wyeth-tire-deux.jpg",
+        "code": "04 · ★ Coupe-glace de N.",
+        "fileName": "S41-04-coupe-glace-nathaniel-wyeth-tire-deux.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -4346,10 +4379,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Coupe-glace de Nathaniel Wyeth tiré par deux chevaux sur l'étang gelé de Fresh Pond (v. 1845)"
       },
       {
-        "driveId": "media/sujets/S-41/S41-02-sciage-main-flottage-blocs-glace-rampe.jpg",
-        "r2Url": "media/sujets/S-41/S41-02-sciage-main-flottage-blocs-glace-rampe.jpg",
-        "code": "02 · Sciage à main",
-        "fileName": "S41-02-sciage-main-flottage-blocs-glace-rampe.jpg",
+        "driveId": "media/sujets/S-41/S41-05-hauteur-yeux-habitant-decouvrant-glace-n.jpg",
+        "r2Url": "media/sujets/S-41/S41-05-hauteur-yeux-habitant-decouvrant-glace-n.jpg",
+        "code": "05 · Glace naturelle",
+        "fileName": "S41-05-hauteur-yeux-habitant-decouvrant-glace-n.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "À hauteur d'yeux d'un habitant découvrant Glace naturelle en pleine vie (Nouvelle-Angleterre et marchés d’exportation, XIXe siècle)",
+        "labelEn": "À hauteur d'yeux d'un habitant découvrant Glace naturelle en pleine vie (Nouvelle-Angleterre et marchés d’exportation, XIXe siècle)"
+      },
+      {
+        "driveId": "media/sujets/S-41/S41-06-sciage-main-flottage-blocs-glace-rampe.jpg",
+        "r2Url": "media/sujets/S-41/S41-06-sciage-main-flottage-blocs-glace-rampe.jpg",
+        "code": "06 · Sciage à main",
+        "fileName": "S41-06-sciage-main-flottage-blocs-glace-rampe.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -4357,10 +4401,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Sciage à main et flottage des blocs de glace vers la rampe en bois d'une glacière (v. 1845)"
       },
       {
-        "driveId": "media/sujets/S-41/S41-03-empilage-blocs-pince-fer-isolation-sciur.jpg",
-        "r2Url": "media/sujets/S-41/S41-03-empilage-blocs-pince-fer-isolation-sciur.jpg",
-        "code": "03 · Empilage des blocs",
-        "fileName": "S41-03-empilage-blocs-pince-fer-isolation-sciur.jpg",
+        "driveId": "media/sujets/S-41/S41-07-empilage-blocs-pince-fer-isolation-sciur.jpg",
+        "r2Url": "media/sujets/S-41/S41-07-empilage-blocs-pince-fer-isolation-sciur.jpg",
+        "code": "07 · Empilage des blocs",
+        "fileName": "S41-07-empilage-blocs-pince-fer-isolation-sciur.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -4368,10 +4412,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Empilage des blocs à la pince de fer et isolation à la sciure de pin à Charlestown (v. 1845)"
       },
       {
-        "driveId": "media/sujets/S-41/S41-04-chargement-blocs-glace-isoles-sciure-cal.jpg",
-        "r2Url": "media/sujets/S-41/S41-04-chargement-blocs-glace-isoles-sciure-cal.jpg",
-        "code": "04 · Chargement des blo.",
-        "fileName": "S41-04-chargement-blocs-glace-isoles-sciure-cal.jpg",
+        "driveId": "media/sujets/S-41/S41-08-chargement-blocs-glace-isoles-sciure-cal.jpg",
+        "r2Url": "media/sujets/S-41/S41-08-chargement-blocs-glace-isoles-sciure-cal.jpg",
+        "code": "08 · Chargement des blo.",
+        "fileName": "S41-08-chargement-blocs-glace-isoles-sciure-cal.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -4379,15 +4423,26 @@ const BANQUE_SUJETS = [
         "labelEn": "Chargement des blocs de glace isolés de sciure dans la cale d'un brick marchand à Boston (v. 1845)"
       },
       {
-        "driveId": "media/sujets/S-41/S41-05-debarquement-glace-nouvelle-angleterre-e.jpg",
-        "r2Url": "media/sujets/S-41/S41-05-debarquement-glace-nouvelle-angleterre-e.jpg",
-        "code": "05 · Débarquement",
-        "fileName": "S41-05-debarquement-glace-nouvelle-angleterre-e.jpg",
+        "driveId": "media/sujets/S-41/S41-09-debarquement-glace-nouvelle-angleterre-e.jpg",
+        "r2Url": "media/sujets/S-41/S41-09-debarquement-glace-nouvelle-angleterre-e.jpg",
+        "code": "09 · Débarquement",
+        "fileName": "S41-09-debarquement-glace-nouvelle-angleterre-e.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Débarquement de la glace de Nouvelle-Angleterre vers l'entrepôt Tudor d'un port tropical (v. 1845)",
         "labelEn": "Débarquement de la glace de Nouvelle-Angleterre vers l'entrepôt Tudor d'un port tropical (v. 1845)"
+      },
+      {
+        "driveId": "media/sujets/S-41/S41-10-generations-reunies-glace-naturelle-aine.jpg",
+        "r2Url": "media/sujets/S-41/S41-10-generations-reunies-glace-naturelle-aine.jpg",
+        "code": "10 · Aîné, mère enceint.",
+        "fileName": "S41-10-generations-reunies-glace-naturelle-aine.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Générations réunies à Glace naturelle : aîné, mère enceinte, bébé emmailloté et enfants",
+        "labelEn": "Générations réunies à Glace naturelle : aîné, mère enceinte, bébé emmailloté et enfants"
       }
     ],
     "code": "S-41",
@@ -5043,10 +5098,43 @@ const BANQUE_SUJETS = [
         "labelEn": "Coupe architecturale comparée : déperdition d'un âtre ouvert médiéval face aux chicanes d'un Kachelofen"
       },
       {
-        "driveId": "media/sujets/S-65/S65-02-abattage-fendage-coin-fer-charroi-steres.jpg",
-        "r2Url": "media/sujets/S-65/S65-02-abattage-fendage-coin-fer-charroi-steres.jpg",
-        "code": "02 · ★ Abattage, fendage",
-        "fileName": "S65-02-abattage-fendage-coin-fer-charroi-steres.jpg",
+        "driveId": "media/sujets/S-65/S65-02-artisans-batisseurs-uvre-chauffage-selon.jpg",
+        "r2Url": "media/sujets/S-65/S65-02-artisans-batisseurs-uvre-chauffage-selon.jpg",
+        "code": "02 · Artisans et bâtiss.",
+        "fileName": "S65-02-artisans-batisseurs-uvre-chauffage-selon.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Artisans et bâtisseurs à l'œuvre sur Chauffage selon les techniques d'époque",
+        "labelEn": "Artisans et bâtisseurs à l'œuvre sur Chauffage selon les techniques d'époque"
+      },
+      {
+        "driveId": "media/sujets/S-65/S65-03-acheminement-materiaux-moyens-transport.jpg",
+        "r2Url": "media/sujets/S-65/S65-03-acheminement-materiaux-moyens-transport.jpg",
+        "code": "03 · Acheminement des m.",
+        "fileName": "S65-03-acheminement-materiaux-moyens-transport.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Acheminement des matériaux et moyens de transport d'époque autour de Chauffage",
+        "labelEn": "Acheminement des matériaux et moyens de transport d'époque autour de Chauffage"
+      },
+      {
+        "driveId": "media/sujets/S-65/S65-04-mains-artisans-outillage-authentique-mat.jpg",
+        "r2Url": "media/sujets/S-65/S65-04-mains-artisans-outillage-authentique-mat.jpg",
+        "code": "04 · Mains d'artisans.",
+        "fileName": "S65-04-mains-artisans-outillage-authentique-mat.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mains d'artisans, outillage authentique et matière première de Chauffage",
+        "labelEn": "Mains d'artisans, outillage authentique et matière première de Chauffage"
+      },
+      {
+        "driveId": "media/sujets/S-65/S65-05-abattage-fendage-coin-fer-charroi-steres.jpg",
+        "r2Url": "media/sujets/S-65/S65-05-abattage-fendage-coin-fer-charroi-steres.jpg",
+        "code": "05 · ★ Abattage, fendage",
+        "fileName": "S65-05-abattage-fendage-coin-fer-charroi-steres.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -5054,10 +5142,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Abattage, fendage au coin de fer et charroi des stères de bois sur traîneau à bœufs (XVe s.)"
       },
       {
-        "driveId": "media/sujets/S-65/S65-03-foyer-central-ouvert-cheminee-maison-hal.jpg",
-        "r2Url": "media/sujets/S-65/S65-03-foyer-central-ouvert-cheminee-maison-hal.jpg",
-        "code": "03 · Foyer central ouve.",
-        "fileName": "S65-03-foyer-central-ouvert-cheminee-maison-hal.jpg",
+        "driveId": "media/sujets/S-65/S65-06-hauteur-yeux-habitant-decouvrant-chauffa.jpg",
+        "r2Url": "media/sujets/S-65/S65-06-hauteur-yeux-habitant-decouvrant-chauffa.jpg",
+        "code": "06 · Chauffage en pleine",
+        "fileName": "S65-06-hauteur-yeux-habitant-decouvrant-chauffa.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "À hauteur d'yeux d'un habitant découvrant Chauffage en pleine vie (Europe du Nord, Moyen Âge et XIXe siècle)",
+        "labelEn": "À hauteur d'yeux d'un habitant découvrant Chauffage en pleine vie (Europe du Nord, Moyen Âge et XIXe siècle)"
+      },
+      {
+        "driveId": "media/sujets/S-65/S65-07-foyer-central-ouvert-cheminee-maison-hal.jpg",
+        "r2Url": "media/sujets/S-65/S65-07-foyer-central-ouvert-cheminee-maison-hal.jpg",
+        "code": "07 · Foyer central ouve.",
+        "fileName": "S65-07-foyer-central-ouvert-cheminee-maison-hal.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -5065,10 +5164,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Foyer central ouvert sans cheminée dans une maison-halle à charpente de chêne (v. 1400)"
       },
       {
-        "driveId": "media/sujets/S-65/S65-04-poele-masse-faience-verte-kachelofen-ban.jpg",
-        "r2Url": "media/sujets/S-65/S65-04-poele-masse-faience-verte-kachelofen-ban.jpg",
-        "code": "04 · Poêle de masse",
-        "fileName": "S65-04-poele-masse-faience-verte-kachelofen-ban.jpg",
+        "driveId": "media/sujets/S-65/S65-08-poele-masse-faience-verte-kachelofen-ban.jpg",
+        "r2Url": "media/sujets/S-65/S65-08-poele-masse-faience-verte-kachelofen-ban.jpg",
+        "code": "08 · Poêle de masse",
+        "fileName": "S65-08-poele-masse-faience-verte-kachelofen-ban.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -5076,15 +5175,26 @@ const BANQUE_SUJETS = [
         "labelEn": "Poêle de masse en faïence verte (Kachelofen) et banc chauffant dans une Stube sans fumée (XVIe s.)"
       },
       {
-        "driveId": "media/sujets/S-65/S65-05-ramoneur-herisson-cannes-livraison-bois.jpg",
-        "r2Url": "media/sujets/S-65/S65-05-ramoneur-herisson-cannes-livraison-bois.jpg",
-        "code": "05 · Ramoneur à hérisson",
-        "fileName": "S65-05-ramoneur-herisson-cannes-livraison-bois.jpg",
+        "driveId": "media/sujets/S-65/S65-09-ramoneur-herisson-cannes-livraison-bois.jpg",
+        "r2Url": "media/sujets/S-65/S65-09-ramoneur-herisson-cannes-livraison-bois.jpg",
+        "code": "09 · Ramoneur à hérisson",
+        "fileName": "S65-09-ramoneur-herisson-cannes-livraison-bois.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Ramoneur à hérisson de cannes et livraison de bois et charbon dans une rue d'hiver (v. 1860)",
         "labelEn": "Ramoneur à hérisson de cannes et livraison de bois et charbon dans une rue d'hiver (v. 1860)"
+      },
+      {
+        "driveId": "media/sujets/S-65/S65-10-generations-reunies-chauffage-aine-mere.jpg",
+        "r2Url": "media/sujets/S-65/S65-10-generations-reunies-chauffage-aine-mere.jpg",
+        "code": "10 · Aîné, mère enceint.",
+        "fileName": "S65-10-generations-reunies-chauffage-aine-mere.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Générations réunies à Chauffage : aîné, mère enceinte, bébé emmailloté et enfants",
+        "labelEn": "Générations réunies à Chauffage : aîné, mère enceinte, bébé emmailloté et enfants"
       }
     ],
     "code": "S-65",
@@ -5107,10 +5217,43 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-72/S72-01-peche-ligne-habillage-morue-pont-terre.jpg",
-        "r2Url": "media/sujets/S-72/S72-01-peche-ligne-habillage-morue-pont-terre.jpg",
-        "code": "01 · ★ Pêche",
-        "fileName": "S72-01-peche-ligne-habillage-morue-pont-terre.jpg",
+        "driveId": "media/sujets/S-72/S72-01-artisans-batisseurs-uvre-conservation-al.jpg",
+        "r2Url": "media/sujets/S-72/S72-01-artisans-batisseurs-uvre-conservation-al.jpg",
+        "code": "01 · Artisans et bâtiss.",
+        "fileName": "S72-01-artisans-batisseurs-uvre-conservation-al.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Artisans et bâtisseurs à l'œuvre sur Conservation des aliments selon les techniques d'époque",
+        "labelEn": "Artisans et bâtisseurs à l'œuvre sur Conservation des aliments selon les techniques d'époque"
+      },
+      {
+        "driveId": "media/sujets/S-72/S72-02-acheminement-materiaux-moyens-transport.jpg",
+        "r2Url": "media/sujets/S-72/S72-02-acheminement-materiaux-moyens-transport.jpg",
+        "code": "02 · Acheminement des m.",
+        "fileName": "S72-02-acheminement-materiaux-moyens-transport.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Acheminement des matériaux et moyens de transport d'époque autour de Conservation des aliments",
+        "labelEn": "Acheminement des matériaux et moyens de transport d'époque autour de Conservation des aliments"
+      },
+      {
+        "driveId": "media/sujets/S-72/S72-03-mains-artisans-outillage-authentique-mat.jpg",
+        "r2Url": "media/sujets/S-72/S72-03-mains-artisans-outillage-authentique-mat.jpg",
+        "code": "03 · Mains d'artisans.",
+        "fileName": "S72-03-mains-artisans-outillage-authentique-mat.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mains d'artisans, outillage authentique et matière première de Conservation des aliments",
+        "labelEn": "Mains d'artisans, outillage authentique et matière première de Conservation des aliments"
+      },
+      {
+        "driveId": "media/sujets/S-72/S72-04-peche-ligne-habillage-morue-pont-terre.jpg",
+        "r2Url": "media/sujets/S-72/S72-04-peche-ligne-habillage-morue-pont-terre.jpg",
+        "code": "04 · ★ Pêche",
+        "fileName": "S72-04-peche-ligne-habillage-morue-pont-terre.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -5118,10 +5261,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Pêche à la ligne et habillage de la morue sur le pont d'un terre-neuvas au Grand Banc (v. 1765)"
       },
       {
-        "driveId": "media/sujets/S-72/S72-02-salage-vert-morue-lits-epais-sel.jpg",
-        "r2Url": "media/sujets/S-72/S72-02-salage-vert-morue-lits-epais-sel.jpg",
-        "code": "02 · Salage en vert",
-        "fileName": "S72-02-salage-vert-morue-lits-epais-sel.jpg",
+        "driveId": "media/sujets/S-72/S72-05-hauteur-yeux-habitant-decouvrant-conserv.jpg",
+        "r2Url": "media/sujets/S-72/S72-05-hauteur-yeux-habitant-decouvrant-conserv.jpg",
+        "code": "05 · Conservation des a.",
+        "fileName": "S72-05-hauteur-yeux-habitant-decouvrant-conserv.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "À hauteur d'yeux d'un habitant découvrant Conservation des aliments en pleine vie (Atlantique nord, époque moderne et XXe siècle)",
+        "labelEn": "À hauteur d'yeux d'un habitant découvrant Conservation des aliments en pleine vie (Atlantique nord, époque moderne et XXe siècle)"
+      },
+      {
+        "driveId": "media/sujets/S-72/S72-06-salage-vert-morue-lits-epais-sel.jpg",
+        "r2Url": "media/sujets/S-72/S72-06-salage-vert-morue-lits-epais-sel.jpg",
+        "code": "06 · Salage en vert",
+        "fileName": "S72-06-salage-vert-morue-lits-epais-sel.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -5129,10 +5283,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Salage en vert de la morue par lits épais de sel marin dans la cale d'un navire morutier (XVIIIe s.)"
       },
       {
-        "driveId": "media/sujets/S-72/S72-03-sechage-vent-morue-salee-graves-galets.jpg",
-        "r2Url": "media/sujets/S-72/S72-03-sechage-vent-morue-salee-graves-galets.jpg",
-        "code": "03 · Séchage au vent",
-        "fileName": "S72-03-sechage-vent-morue-salee-graves-galets.jpg",
+        "driveId": "media/sujets/S-72/S72-07-sechage-vent-morue-salee-graves-galets.jpg",
+        "r2Url": "media/sujets/S-72/S72-07-sechage-vent-morue-salee-graves-galets.jpg",
+        "code": "07 · Séchage au vent",
+        "fileName": "S72-07-sechage-vent-morue-salee-graves-galets.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -5140,10 +5294,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Séchage au vent de la morue salée sur les graves de galets et vigneaux de Terre-Neuve (v. 1770)"
       },
       {
-        "driveId": "media/sujets/S-72/S72-04-debarquement-balles-morue-seche-pesee-se.jpg",
-        "r2Url": "media/sujets/S-72/S72-04-debarquement-balles-morue-seche-pesee-se.jpg",
-        "code": "04 · Débarquement des b.",
-        "fileName": "S72-04-debarquement-balles-morue-seche-pesee-se.jpg",
+        "driveId": "media/sujets/S-72/S72-08-debarquement-balles-morue-seche-pesee-se.jpg",
+        "r2Url": "media/sujets/S-72/S72-08-debarquement-balles-morue-seche-pesee-se.jpg",
+        "code": "08 · Débarquement des b.",
+        "fileName": "S72-08-debarquement-balles-morue-seche-pesee-se.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -5151,15 +5305,26 @@ const BANQUE_SUJETS = [
         "labelEn": "Débarquement des balles de morue sèche et pesée du sel sur les quais de Saint-Malo (v. 1770)"
       },
       {
-        "driveId": "media/sujets/S-72/S72-05-mise-caisses-glacees-chambre-froide-port.jpg",
-        "r2Url": "media/sujets/S-72/S72-05-mise-caisses-glacees-chambre-froide-port.jpg",
-        "code": "05 · Mise en caisses",
-        "fileName": "S72-05-mise-caisses-glacees-chambre-froide-port.jpg",
+        "driveId": "media/sujets/S-72/S72-09-mise-caisses-glacees-chambre-froide-port.jpg",
+        "r2Url": "media/sujets/S-72/S72-09-mise-caisses-glacees-chambre-froide-port.jpg",
+        "code": "09 · Mise en caisses",
+        "fileName": "S72-09-mise-caisses-glacees-chambre-froide-port.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Mise en caisses glacées et chambre froide portuaire face à un chalutier de l'Atlantique Nord (v. 1955)",
         "labelEn": "Mise en caisses glacées et chambre froide portuaire face à un chalutier de l'Atlantique Nord (v. 1955)"
+      },
+      {
+        "driveId": "media/sujets/S-72/S72-10-generations-reunies-conservation-aliment.jpg",
+        "r2Url": "media/sujets/S-72/S72-10-generations-reunies-conservation-aliment.jpg",
+        "code": "10 · Aîné, mère enceint.",
+        "fileName": "S72-10-generations-reunies-conservation-aliment.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Générations réunies à Conservation des aliments : aîné, mère enceinte, bébé emmailloté et enfants",
+        "labelEn": "Générations réunies à Conservation des aliments : aîné, mère enceinte, bébé emmailloté et enfants"
       }
     ],
     "code": "S-72",
@@ -6813,7 +6978,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 17
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-91/S91-01-samuel-champlain-ses-charpentiers-tracan.jpg",
+        "r2Url": "media/sujets/S-91/S91-01-samuel-champlain-ses-charpentiers-tracan.jpg",
+        "code": "01 · Samuel de Champlain",
+        "fileName": "S91-01-samuel-champlain-ses-charpentiers-tracan.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Samuel de Champlain et ses charpentiers tracant le plan de l'Habitation de Quebec (juillet 1608)",
+        "labelEn": "Samuel de Champlain et ses charpentiers tracant le plan de l'Habitation de Quebec (juillet 1608)"
+      },
+      {
+        "driveId": "media/sujets/S-91/S91-02-chantier-habitation-quebec-ete-1608-scia.jpg",
+        "r2Url": "media/sujets/S-91/S91-02-chantier-habitation-quebec-ete-1608-scia.jpg",
+        "code": "02 · Sciage de long,",
+        "fileName": "S91-02-chantier-habitation-quebec-ete-1608-scia.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier de l'Habitation de Quebec (ete 1608) : sciage de long, fosses et magasin en bois",
+        "labelEn": "Chantier de l'Habitation de Quebec (ete 1608) : sciage de long, fosses et magasin en bois"
+      },
+      {
+        "driveId": "media/sujets/S-91/S91-03-outillage-batisseurs-1608-doloire-scie-l.jpg",
+        "r2Url": "media/sujets/S-91/S91-03-outillage-batisseurs-1608-doloire-scie-l.jpg",
+        "code": "03 · Doloire, scie",
+        "fileName": "S91-03-outillage-batisseurs-1608-doloire-scie-l.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Outillage des batisseurs de 1608 : doloire, scie de long, boussole marine et herbes d'annedda",
+        "labelEn": "Outillage des batisseurs de 1608 : doloire, scie de long, boussole marine et herbes d'annedda"
+      },
+      {
+        "driveId": "media/sujets/S-91/S91-04-transport-fluvial-nouvelle-france-barque.jpg",
+        "r2Url": "media/sujets/S-91/S91-04-transport-fluvial-nouvelle-france-barque.jpg",
+        "code": "04 · Barque a voiles",
+        "fileName": "S91-04-transport-fluvial-nouvelle-france-barque.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Transport fluvial en Nouvelle-France : barque a voiles déchargeant barriques au quai de Quebec",
+        "labelEn": "Transport fluvial en Nouvelle-France : barque a voiles déchargeant barriques au quai de Quebec"
+      },
+      {
+        "driveId": "media/sujets/S-91/S91-05-vue-ensemble-habitation-quebec-achevee-n.jpg",
+        "r2Url": "media/sujets/S-91/S91-05-vue-ensemble-habitation-quebec-achevee-n.jpg",
+        "code": "05 · ★ Vue d'ensemble",
+        "fileName": "S91-05-vue-ensemble-habitation-quebec-achevee-n.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vue d'ensemble de l'Habitation de Quebec achevee sous la neige du premier hiver (1608-1609)",
+        "labelEn": "Vue d'ensemble de l'Habitation de Quebec achevee sous la neige du premier hiver (1608-1609)"
+      },
+      {
+        "driveId": "media/sujets/S-91/S91-06-site-naturel-kebec-juillet-1608-retrecis.jpg",
+        "r2Url": "media/sujets/S-91/S91-06-site-naturel-kebec-juillet-1608-retrecis.jpg",
+        "code": "06 · Retrecissement du.",
+        "fileName": "S91-06-site-naturel-kebec-juillet-1608-retrecis.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Site naturel de Kebec en juillet 1608 : retrecissement du Saint-Laurent au pied du Cap Diamant",
+        "labelEn": "Site naturel de Kebec en juillet 1608 : retrecissement du Saint-Laurent au pied du Cap Diamant"
+      },
+      {
+        "driveId": "media/sujets/S-91/S91-07-hiver-glacial-quebec-1609-tisane-epinett.jpg",
+        "r2Url": "media/sujets/S-91/S91-07-hiver-glacial-quebec-1609-tisane-epinett.jpg",
+        "code": "07 · Hiver glacial",
+        "fileName": "S91-07-hiver-glacial-quebec-1609-tisane-epinett.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Hiver glacial a Quebec (1609) : tisane d'epinette et de cedre blanc (annedda) contre le scorbut",
+        "labelEn": "Hiver glacial a Quebec (1609) : tisane d'epinette et de cedre blanc (annedda) contre le scorbut"
+      },
+      {
+        "driveId": "media/sujets/S-91/S91-08-printemps-saint-laurent-allies-innus-alg.jpg",
+        "r2Url": "media/sujets/S-91/S91-08-printemps-saint-laurent-allies-innus-alg.jpg",
+        "code": "08 · Allies Innus",
+        "fileName": "S91-08-printemps-saint-laurent-allies-innus-alg.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Printemps sur le Saint-Laurent : allies Innus et Algonquins accostant en canots d'ecorce a Quebec",
+        "labelEn": "Printemps sur le Saint-Laurent : allies Innus et Algonquins accostant en canots d'ecorce a Quebec"
+      },
+      {
+        "driveId": "media/sujets/S-91/S91-09-jardins-quebec-culture-ble-pois-choux.jpg",
+        "r2Url": "media/sujets/S-91/S91-09-jardins-quebec-culture-ble-pois-choux.jpg",
+        "code": "09 · Jardins de Quebec",
+        "fileName": "S91-09-jardins-quebec-culture-ble-pois-choux.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Jardins de Quebec : culture du ble, pois et choux au pied de la falaise du Cap Diamant",
+        "labelEn": "Jardins de Quebec : culture du ble, pois et choux au pied de la falaise du Cap Diamant"
+      },
+      {
+        "driveId": "media/sujets/S-91/S91-10-memoire-fondatrice-pied-cap-diamant-fleu.jpg",
+        "r2Url": "media/sujets/S-91/S91-10-memoire-fondatrice-pied-cap-diamant-fleu.jpg",
+        "code": "10 · Le fleuve Saint-La.",
+        "fileName": "S91-10-memoire-fondatrice-pied-cap-diamant-fleu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Memoire fondatrice au pied du Cap Diamant : le fleuve Saint-Laurent pris par les glaces a l'aube",
+        "labelEn": "Memoire fondatrice au pied du Cap Diamant : le fleuve Saint-Laurent pris par les glaces a l'aube"
+      }
+    ],
     "code": "S-91",
     "title": "L'Habitation de Québec face au premier hiver",
     "collection": "Grands tournants & Révolutions",
@@ -6832,7 +7108,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 18
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-92/S92-01-extraction-fer-marais-charbonniers-dress.jpg",
+        "r2Url": "media/sujets/S-92/S92-01-extraction-fer-marais-charbonniers-dress.jpg",
+        "code": "01 · Extraction du fer",
+        "fileName": "S92-01-extraction-fer-marais-charbonniers-dress.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Extraction du fer des marais et charbonniers dressant les meules de bois en Mauricie (v. 1740)",
+        "labelEn": "Extraction du fer des marais et charbonniers dressant les meules de bois en Mauricie (v. 1740)"
+      },
+      {
+        "driveId": "media/sujets/S-92/S92-02-moulage-sable-celebres-poeles-fonte-nouv.jpg",
+        "r2Url": "media/sujets/S-92/S92-02-moulage-sable-celebres-poeles-fonte-nouv.jpg",
+        "code": "02 · Moulage au sable",
+        "fileName": "S92-02-moulage-sable-celebres-poeles-fonte-nouv.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Moulage au sable des celebres poeles en fonte de Nouvelle-France et marmites (v. 1748)",
+        "labelEn": "Moulage au sable des celebres poeles en fonte de Nouvelle-France et marmites (v. 1748)"
+      },
+      {
+        "driveId": "media/sujets/S-92/S92-03-transport-hiver-traineaux-boeufs-chaland.jpg",
+        "r2Url": "media/sujets/S-92/S92-03-transport-hiver-traineaux-boeufs-chaland.jpg",
+        "code": "03 · Transport d'hiver",
+        "fileName": "S92-03-transport-hiver-traineaux-boeufs-chaland.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Transport d'hiver : traineaux a boeufs et chalands livrant les poeles vers Trois-Rivieres",
+        "labelEn": "Transport d'hiver : traineaux a boeufs et chalands livrant les poeles vers Trois-Rivieres"
+      },
+      {
+        "driveId": "media/sujets/S-92/S92-04-vue-ensemble-forges-saint-maurice-activi.jpg",
+        "r2Url": "media/sujets/S-92/S92-04-vue-ensemble-forges-saint-maurice-activi.jpg",
+        "code": "04 · ★ Haut fourneau",
+        "fileName": "S92-04-vue-ensemble-forges-saint-maurice-activi.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vue d'ensemble des Forges du Saint-Maurice en activite : haut fourneau en pierre et Grande Maison",
+        "labelEn": "Vue d'ensemble des Forges du Saint-Maurice en activite : haut fourneau en pierre et Grande Maison"
+      },
+      {
+        "driveId": "media/sujets/S-92/S92-05-site-naturel-vallee-saint-maurice-1736.jpg",
+        "r2Url": "media/sujets/S-92/S92-05-site-naturel-vallee-saint-maurice-1736.jpg",
+        "code": "05 · Ruisseau rapide, f.",
+        "fileName": "S92-05-site-naturel-vallee-saint-maurice-1736.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Site naturel de la vallee du Saint-Maurice (1736) : ruisseau rapide, foret et minerai des marais",
+        "labelEn": "Site naturel de la vallee du Saint-Maurice (1736) : ruisseau rapide, foret et minerai des marais"
+      },
+      {
+        "driveId": "media/sujets/S-92/S92-06-maitre-forges-pierre-francois-olivier-ve.jpg",
+        "r2Url": "media/sujets/S-92/S92-06-maitre-forges-pierre-francois-olivier-ve.jpg",
+        "code": "06 · Maitre de forges",
+        "fileName": "S92-06-maitre-forges-pierre-francois-olivier-ve.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maitre de forges Pierre-Francois Olivier de Vezin inspectant le minerai de fer limonite (1738)",
+        "labelEn": "Maitre de forges Pierre-Francois Olivier de Vezin inspectant le minerai de fer limonite (1738)"
+      },
+      {
+        "driveId": "media/sujets/S-92/S92-07-grande-roue-hydraulique-bois-abritee-sa.jpg",
+        "r2Url": "media/sujets/S-92/S92-07-grande-roue-hydraulique-bois-abritee-sa.jpg",
+        "code": "07 · Grande roue hydrau.",
+        "fileName": "S92-07-grande-roue-hydraulique-bois-abritee-sa.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "La grande roue hydraulique en bois abritee dans sa charpente contre le gel hivernal (1742)",
+        "labelEn": "La grande roue hydraulique en bois abritee dans sa charpente contre le gel hivernal (1742)"
+      },
+      {
+        "driveId": "media/sujets/S-92/S92-08-coulee-nocturne-fonte-fusion-pied-haut.jpg",
+        "r2Url": "media/sujets/S-92/S92-08-coulee-nocturne-fonte-fusion-pied-haut.jpg",
+        "code": "08 · Coulee nocturne",
+        "fileName": "S92-08-coulee-nocturne-fonte-fusion-pied-haut.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Coulee nocturne de la fonte en fusion au pied du haut fourneau en pierre du Saint-Maurice",
+        "labelEn": "Coulee nocturne de la fonte en fusion au pied du haut fourneau en pierre du Saint-Maurice"
+      },
+      {
+        "driveId": "media/sujets/S-92/S92-09-martinet-hydraulique-forge-basse-battage.jpg",
+        "r2Url": "media/sujets/S-92/S92-09-martinet-hydraulique-forge-basse-battage.jpg",
+        "code": "09 · Battage des barres",
+        "fileName": "S92-09-martinet-hydraulique-forge-basse-battage.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Martinet hydraulique de la forge basse : battage des barres de fer forge pour haches et clous",
+        "labelEn": "Martinet hydraulique de la forge basse : battage des barres de fer forge pour haches et clous"
+      },
+      {
+        "driveId": "media/sujets/S-92/S92-10-heritage-forges-saint-maurice-maconnerie.jpg",
+        "r2Url": "media/sujets/S-92/S92-10-heritage-forges-saint-maurice-maconnerie.jpg",
+        "code": "10 · Maconnerie de pier.",
+        "fileName": "S92-10-heritage-forges-saint-maurice-maconnerie.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Heritage des Forges du Saint-Maurice : maconnerie de pierre du haut fourneau dans la brume",
+        "labelEn": "Heritage des Forges du Saint-Maurice : maconnerie de pierre du haut fourneau dans la brume"
+      }
+    ],
     "code": "S-92",
     "title": "Les Forges du Saint-Maurice",
     "collection": "Grandes prouesses & Ingénierie",

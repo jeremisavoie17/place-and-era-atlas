@@ -115,10 +115,10 @@ var EPS=[
     "titleEn": "Ani: City of a Thousand Churches on the Silk Road",
     "descFr": "Au tournant de l'an mil, sur un plateau volcanique défendu par les gorges de l'Akhourian, les rois bagratides d'Arménie font d'Ani un carrefour caravanier rivalisant avec Constantinople et Bagdad.",
     "descEn": "At the turn of the year 1000, Bagratid rulers and architect Trdat raised seismic-resistant volcanic tuff vaults and double ramparts above a deep frontier canyon.",
-    "poster": "S-03/S03-06-marchands-soie-persans-armeniens-voute-c.jpg",
+    "poster": "S-03/S03-05-marchands-soie-persans-armeniens-voute-c.jpg",
     "slides": [
-      "S-03/S03-06-marchands-soie-persans-armeniens-voute-c.jpg",
-      "S-03/S03-06-marchands-soie-persans-armeniens-voute-c.jpg"
+      "S-03/S03-05-marchands-soie-persans-armeniens-voute-c.jpg",
+      "S-03/S03-05-marchands-soie-persans-armeniens-voute-c.jpg"
     ]
   },
   {
@@ -135,10 +135,10 @@ var EPS=[
     "titleEn": "Cahokia: Earth Pyramids Larger Than Giza’s Base",
     "descFr": "Au douzième siècle, face à la confluence du Mississippi et du Missouri, Cahokia rassemble jusqu'à vingt mille habitants autour d'immenses esplanades et de cent vingt tertres monumentaux.",
     "descEn": "Without wheels or draft animals, Mississippian builders carried 600,000 cubic meters of engineered clay and sand in woven baskets to raise Monks Mound.",
-    "poster": "S-05/S05-06-tertres-cahokia-transport-materiaux-voie.jpg",
+    "poster": "S-05/S05-02-tertres-cahokia-savoir-faire-technique-o.jpg",
     "slides": [
-      "S-05/S05-06-tertres-cahokia-transport-materiaux-voie.jpg",
-      "S-05/S05-06-tertres-cahokia-transport-materiaux-voie.jpg"
+      "S-05/S05-02-tertres-cahokia-savoir-faire-technique-o.jpg",
+      "S-05/S05-02-tertres-cahokia-savoir-faire-technique-o.jpg"
     ]
   },
   {
@@ -193,10 +193,10 @@ var EPS=[
     "titleEn": "Shibam: Mudbrick Skyscrapers of the Desert",
     "descFr": "Au seizième siècle, dans la vallée de l'Hadramaout au Yémen, la cité fortifiée de Shibam élève près de cinq cents maisons-tours pour protéger ses habitants des crues et des raids.",
     "descEn": "In the Hadramawt Valley, master masons raised five hundred seven-story sun-dried mudbrick tower houses sealed with gleaming white lime plaster.",
-    "poster": "S-80/S80-04-maitre-macon-mu-allim-marchand-hadrami.jpg",
+    "poster": "S-80/S80-03-maitre-macon-mu-allim-marchand-hadrami.jpg",
     "slides": [
-      "S-80/S80-04-maitre-macon-mu-allim-marchand-hadrami.jpg",
-      "S-80/S80-04-maitre-macon-mu-allim-marchand-hadrami.jpg"
+      "S-80/S80-03-maitre-macon-mu-allim-marchand-hadrami.jpg",
+      "S-80/S80-03-maitre-macon-mu-allim-marchand-hadrami.jpg"
     ]
   },
   {
