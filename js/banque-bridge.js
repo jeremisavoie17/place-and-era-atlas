@@ -7747,7 +7747,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 23
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-97/S97-01-maitre-sculpteur-haida-chef-cape-ecorce.jpg",
+        "r2Url": "media/sujets/S-97/S97-01-maitre-sculpteur-haida-chef-cape-ecorce.jpg",
+        "code": "01 · Maitre sculpteur H.",
+        "fileName": "S97-01-maitre-sculpteur-haida-chef-cape-ecorce.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maitre sculpteur Haida et chef en cape d'ecorce de cedre devant un tronc de thuya",
+        "labelEn": "Maitre sculpteur Haida et chef en cape d'ecorce de cedre devant un tronc de thuya"
+      },
+      {
+        "driveId": "media/sujets/S-97/S97-02-anse-abritee-sgang-gwaay-haida-gwaii.jpg",
+        "r2Url": "media/sujets/S-97/S97-02-anse-abritee-sgang-gwaay-haida-gwaii.jpg",
+        "code": "02 · ★ Plage, brume pac.",
+        "fileName": "S97-02-anse-abritee-sgang-gwaay-haida-gwaii.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Anse abritee de SGang Gwaay a Haida Gwaii : plage, brume pacifique et cedres geants",
+        "labelEn": "Anse abritee de SGang Gwaay a Haida Gwaii : plage, brume pacifique et cedres geants"
+      },
+      {
+        "driveId": "media/sujets/S-97/S97-03-sculpture-herminette-grand-mat-totemique.jpg",
+        "r2Url": "media/sujets/S-97/S97-03-sculpture-herminette-grand-mat-totemique.jpg",
+        "code": "03 · Sculpture a l'herm.",
+        "fileName": "S97-03-sculpture-herminette-grand-mat-totemique.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sculpture a l'herminette d'un grand mat totemique en cedre rouge sur la greve",
+        "labelEn": "Sculpture a l'herminette d'un grand mat totemique en cedre rouge sur la greve"
+      },
+      {
+        "driveId": "media/sujets/S-97/S97-04-levage-collectif-mat-frontal-sculpte-cab.jpg",
+        "r2Url": "media/sujets/S-97/S97-04-levage-collectif-mat-frontal-sculpte-cab.jpg",
+        "code": "04 · Levage collectif d.",
+        "fileName": "S97-04-levage-collectif-mat-frontal-sculpte-cab.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Levage collectif d'un mat frontal sculpte avec cables de cedre et etais cales",
+        "labelEn": "Levage collectif d'un mat frontal sculpte avec cables de cedre et etais cales"
+      },
+      {
+        "driveId": "media/sujets/S-97/S97-05-alignement-monumental-sgang-gwaay-face-o.jpg",
+        "r2Url": "media/sujets/S-97/S97-05-alignement-monumental-sgang-gwaay-face-o.jpg",
+        "code": "05 · Maisons en cedre",
+        "fileName": "S97-05-alignement-monumental-sgang-gwaay-face-o.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Alignement monumental de SGang Gwaay face a l'ocean : maisons en cedre et mats",
+        "labelEn": "Alignement monumental de SGang Gwaay face a l'ocean : maisons en cedre et mats"
+      },
+      {
+        "driveId": "media/sujets/S-97/S97-06-faconnage-vapeur-grande-pirogue-monoxyle.jpg",
+        "r2Url": "media/sujets/S-97/S97-06-faconnage-vapeur-grande-pirogue-monoxyle.jpg",
+        "code": "06 · Faconnage",
+        "fileName": "S97-06-faconnage-vapeur-grande-pirogue-monoxyle.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Faconnage a la vapeur d'une grande pirogue monoxyle Haida en cedre rouge",
+        "labelEn": "Faconnage a la vapeur d'une grande pirogue monoxyle Haida en cedre rouge"
+      },
+      {
+        "driveId": "media/sujets/S-97/S97-07-interieur-grande-maison-haida-fosse-grad.jpg",
+        "r2Url": "media/sujets/S-97/S97-07-interieur-grande-maison-haida-fosse-grad.jpg",
+        "code": "07 · Fosse a gradins,",
+        "fileName": "S97-07-interieur-grande-maison-haida-fosse-grad.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Interieur d'une grande maison Haida : fosse a gradins, foyer et coffres cintres",
+        "labelEn": "Interieur d'une grande maison Haida : fosse a gradins, foyer et coffres cintres"
+      },
+      {
+        "driveId": "media/sujets/S-97/S97-08-tissage-chapeaux-racines-epinette-fumage.jpg",
+        "r2Url": "media/sujets/S-97/S97-08-tissage-chapeaux-racines-epinette-fumage.jpg",
+        "code": "08 · Tissage de chapeaux",
+        "fileName": "S97-08-tissage-chapeaux-racines-epinette-fumage.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Tissage de chapeaux en racines d'epinette et fumage du saumon et du fletan",
+        "labelEn": "Tissage de chapeaux en racines d'epinette et fumage du saumon et du fletan"
+      },
+      {
+        "driveId": "media/sujets/S-97/S97-09-flottille-grandes-pirogues-haida-cedre-a.jpg",
+        "r2Url": "media/sujets/S-97/S97-09-flottille-grandes-pirogues-haida-cedre-a.jpg",
+        "code": "09 · Flottille de grand.",
+        "fileName": "S97-09-flottille-grandes-pirogues-haida-cedre-a.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Flottille de grandes pirogues Haida en cedre accostant a SGang Gwaay",
+        "labelEn": "Flottille de grandes pirogues Haida en cedre accostant a SGang Gwaay"
+      },
+      {
+        "driveId": "media/sujets/S-97/S97-10-memoire-millenaire-sgang-gwaay-mats-mort.jpg",
+        "r2Url": "media/sujets/S-97/S97-10-memoire-millenaire-sgang-gwaay-mats-mort.jpg",
+        "code": "10 · Mats mortuaires pa.",
+        "fileName": "S97-10-memoire-millenaire-sgang-gwaay-mats-mort.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Memoire millenaire de SGang Gwaay : mats mortuaires patines dans la brume",
+        "labelEn": "Memoire millenaire de SGang Gwaay : mats mortuaires patines dans la brume"
+      }
+    ],
     "code": "S-97",
     "title": "SGang Gwaay · Grandes maisons de cèdre haïdas",
     "collection": "Cités & Civilisations anciennes",
@@ -7766,7 +7877,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 24
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-98/S98-01-charpente-automne-qarmaq-cotes-baleine-b.jpg",
+        "r2Url": "media/sujets/S-98/S98-01-charpente-automne-qarmaq-cotes-baleine-b.jpg",
+        "code": "01 · Cotes de baleine",
+        "fileName": "S98-01-charpente-automne-qarmaq-cotes-baleine-b.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Schema/Carte 2D",
+        "labelFr": "Charpente d'automne d'un qarmaq : cotes de baleine boreale sur mur de pierre",
+        "labelEn": "Charpente d'automne d'un qarmaq : cotes de baleine boreale sur mur de pierre"
+      },
+      {
+        "driveId": "media/sujets/S-98/S98-02-decoupe-pose-spirale-blocs-neige-iglu.jpg",
+        "r2Url": "media/sujets/S-98/S98-02-decoupe-pose-spirale-blocs-neige-iglu.jpg",
+        "code": "02 · Decoupe et pose",
+        "fileName": "S98-02-decoupe-pose-spirale-blocs-neige-iglu.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Decoupe et pose en spirale des blocs de neige d'un iglu au couteau d'ivoire pana",
+        "labelEn": "Decoupe et pose en spirale des blocs de neige d'un iglu au couteau d'ivoire pana"
+      },
+      {
+        "driveId": "media/sujets/S-98/S98-03-assemblage-traineau-qamutiik-patins-reli.jpg",
+        "r2Url": "media/sujets/S-98/S98-03-assemblage-traineau-qamutiik-patins-reli.jpg",
+        "code": "03 · Patins relies",
+        "fileName": "S98-03-assemblage-traineau-qamutiik-patins-reli.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Assemblage d'un traineau qamutiik : patins relies par des lanieres de cuir",
+        "labelEn": "Assemblage d'un traineau qamutiik : patins relies par des lanieres de cuir"
+      },
+      {
+        "driveId": "media/sujets/S-98/S98-04-littoral-arctique-igloolik-nunavut-terra.jpg",
+        "r2Url": "media/sujets/S-98/S98-04-littoral-arctique-igloolik-nunavut-terra.jpg",
+        "code": "04 · ★ Terrasses de gra.",
+        "fileName": "S98-04-littoral-arctique-igloolik-nunavut-terra.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Littoral arctique d'Igloolik au Nunavut : terrasses de gravier et banquise",
+        "labelEn": "Littoral arctique d'Igloolik au Nunavut : terrasses de gravier et banquise"
+      },
+      {
+        "driveId": "media/sujets/S-98/S98-05-aines-inuit-igloolik-parkas-caribou-cous.jpg",
+        "r2Url": "media/sujets/S-98/S98-05-aines-inuit-igloolik-parkas-caribou-cous.jpg",
+        "code": "05 · Aines Inuit d'Iglo.",
+        "fileName": "S98-05-aines-inuit-igloolik-parkas-caribou-cous.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Aines Inuit d'Igloolik en parkas de caribou cousus au tendon face a la glace",
+        "labelEn": "Aines Inuit d'Igloolik en parkas de caribou cousus au tendon face a la glace"
+      },
+      {
+        "driveId": "media/sujets/S-98/S98-06-campement-hivernal-igloolik-crepuscule-p.jpg",
+        "r2Url": "media/sujets/S-98/S98-06-campement-hivernal-igloolik-crepuscule-p.jpg",
+        "code": "06 · Domes d'iglus lumi.",
+        "fileName": "S98-06-campement-hivernal-igloolik-crepuscule-p.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Campement hivernal d'Igloolik au crepuscule polaire : domes d'iglus lumineux",
+        "labelEn": "Campement hivernal d'Igloolik au crepuscule polaire : domes d'iglus lumineux"
+      },
+      {
+        "driveId": "media/sujets/S-98/S98-07-lampe-qulliq-steatite-flamme-huile-phoqu.jpg",
+        "r2Url": "media/sujets/S-98/S98-07-lampe-qulliq-steatite-flamme-huile-phoqu.jpg",
+        "code": "07 · Flamme d'huile",
+        "fileName": "S98-07-lampe-qulliq-steatite-flamme-huile-phoqu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "La lampe qulliq en steatite : flamme d'huile de phoque et meche de linaigrette",
+        "labelEn": "La lampe qulliq en steatite : flamme d'huile de phoque et meche de linaigrette"
+      },
+      {
+        "driveId": "media/sujets/S-98/S98-08-couture-etanche-bottes-kamik-peau-phoque.jpg",
+        "r2Url": "media/sujets/S-98/S98-08-couture-etanche-bottes-kamik-peau-phoque.jpg",
+        "code": "08 · Couture etanche",
+        "fileName": "S98-08-couture-etanche-bottes-kamik-peau-phoque.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Couture etanche des bottes kamik en peau de phoque a l'aiguille d'os",
+        "labelEn": "Couture etanche des bottes kamik en peau de phoque a l'aiguille d'os"
+      },
+      {
+        "driveId": "media/sujets/S-98/S98-09-attelage-eventail-chiens-inuit-repos-dev.jpg",
+        "r2Url": "media/sujets/S-98/S98-09-attelage-eventail-chiens-inuit-repos-dev.jpg",
+        "code": "09 · Attelage en eventa.",
+        "fileName": "S98-09-attelage-eventail-chiens-inuit-repos-dev.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Attelage en eventail de chiens Inuit au repos devant le qamutiik sur banquise",
+        "labelEn": "Attelage en eventail de chiens Inuit au repos devant le qamutiik sur banquise"
+      },
+      {
+        "driveId": "media/sujets/S-98/S98-10-quatre-millenaires-igloolik-cercles-pier.jpg",
+        "r2Url": "media/sujets/S-98/S98-10-quatre-millenaires-igloolik-cercles-pier.jpg",
+        "code": "10 · Cercles de pierres",
+        "fileName": "S98-10-quatre-millenaires-igloolik-cercles-pier.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Quatre millenaires a Igloolik : cercles de pierres et os de baleine au soleil bas",
+        "labelEn": "Quatre millenaires a Igloolik : cercles de pierres et os de baleine au soleil bas"
+      }
+    ],
     "code": "S-98",
     "title": "Igloolik · Qarmaq, iglou et flamme du qulliq",
     "collection": "Grandes prouesses & Ingénierie",
