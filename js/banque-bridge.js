@@ -99,6 +99,28 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Galeries souterraines creusées dans le tuf sous Ani : pressoir à huile de lin, jarres à grain et citernes fraîches",
         "labelEn": "Galeries souterraines creusées dans le tuf sous Ani : pressoir à huile de lin, jarres à grain et citernes fraîches"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-09-ruines-ani-vie-materielle-gestes-quotidi.jpg",
+        "r2Url": "media/sujets/S-03/S03-09-ruines-ani-vie-materielle-gestes-quotidi.jpg",
+        "code": "09 · Ruines d'Ani",
+        "fileName": "S03-09-ruines-ani-vie-materielle-gestes-quotidi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les Ruines d'Ani : Vie matérielle, gestes quotidiens et architecture habitée à l'époque",
+        "labelEn": "Les Ruines d'Ani : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-10-ruines-ani-reconstitution-documentaire-f.jpg",
+        "r2Url": "media/sujets/S-03/S03-10-ruines-ani-reconstitution-documentaire-f.jpg",
+        "code": "10 · Ruines d'Ani",
+        "fileName": "S03-10-ruines-ani-reconstitution-documentaire-f.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les Ruines d'Ani : Reconstitution documentaire fidèle aux sources archéologiques",
+        "labelEn": "Les Ruines d'Ani : Reconstitution documentaire fidèle aux sources archéologiques"
       }
     ],
     "code": "S-03",
@@ -176,10 +198,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Les Tertres de Cahokia : Transport des matériaux et voies d'acheminement traditionnelles"
       },
       {
-        "driveId": "media/sujets/S-05/S05-06-rassemblement-grand-plaza-nivelee-cahoki.jpg",
-        "r2Url": "media/sujets/S-05/S05-06-rassemblement-grand-plaza-nivelee-cahoki.jpg",
-        "code": "06 · ★ Dignitaires",
-        "fileName": "S05-06-rassemblement-grand-plaza-nivelee-cahoki.jpg",
+        "driveId": "media/sujets/S-05/S05-06-tertres-cahokia-savoir-faire-technique-o.jpg",
+        "r2Url": "media/sujets/S-05/S05-06-tertres-cahokia-savoir-faire-technique-o.jpg",
+        "code": "06 · Tertres de Cahokia",
+        "fileName": "S05-06-tertres-cahokia-savoir-faire-technique-o.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les Tertres de Cahokia : Savoir-faire technique et outillage historique attesté",
+        "labelEn": "Les Tertres de Cahokia : Savoir-faire technique et outillage historique attesté"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-07-rassemblement-grand-plaza-nivelee-cahoki.jpg",
+        "r2Url": "media/sujets/S-05/S05-07-rassemblement-grand-plaza-nivelee-cahoki.jpg",
+        "code": "07 · ★ Dignitaires",
+        "fileName": "S05-07-rassemblement-grand-plaza-nivelee-cahoki.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -187,10 +220,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Rassemblement sur la Grand Plaza nivelée de Cahokia : dignitaires sur la terrasse haute et joueurs de disque en pierre chunkey"
       },
       {
-        "driveId": "media/sujets/S-05/S05-07-foyer-domestique-cahokia-mouture-mais-ni.jpg",
-        "r2Url": "media/sujets/S-05/S05-07-foyer-domestique-cahokia-mouture-mais-ni.jpg",
-        "code": "07 · Foyer domestique",
-        "fileName": "S05-07-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+        "driveId": "media/sujets/S-05/S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+        "r2Url": "media/sujets/S-05/S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+        "code": "08 · Foyer domestique",
+        "fileName": "S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -198,10 +231,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé"
       },
       {
-        "driveId": "media/sujets/S-05/S05-08-tertres-cahokia-vie-familiale-intergener.jpg",
-        "r2Url": "media/sujets/S-05/S05-08-tertres-cahokia-vie-familiale-intergener.jpg",
-        "code": "08 · Tertres de Cahokia",
-        "fileName": "S05-08-tertres-cahokia-vie-familiale-intergener.jpg",
+        "driveId": "media/sujets/S-05/S05-09-tertres-cahokia-vie-familiale-intergener.jpg",
+        "r2Url": "media/sujets/S-05/S05-09-tertres-cahokia-vie-familiale-intergener.jpg",
+        "code": "09 · Tertres de Cahokia",
+        "fileName": "S05-09-tertres-cahokia-vie-familiale-intergener.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -209,10 +242,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Les Tertres de Cahokia : Vie familiale intergénérationnelle dans le cadre authentique d'époque"
       },
       {
-        "driveId": "media/sujets/S-05/S05-09-tertres-cahokia-reconstitution-documenta.jpg",
-        "r2Url": "media/sujets/S-05/S05-09-tertres-cahokia-reconstitution-documenta.jpg",
-        "code": "09 · Tertres de Cahokia",
-        "fileName": "S05-09-tertres-cahokia-reconstitution-documenta.jpg",
+        "driveId": "media/sujets/S-05/S05-10-tertres-cahokia-reconstitution-documenta.jpg",
+        "r2Url": "media/sujets/S-05/S05-10-tertres-cahokia-reconstitution-documenta.jpg",
+        "code": "10 · Tertres de Cahokia",
+        "fileName": "S05-10-tertres-cahokia-reconstitution-documenta.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -590,10 +623,43 @@ const BANQUE_SUJETS = [
         "labelEn": "Collecte des patelles, poissons et bois flotté à marée basse par les anciens et enfants de Skara Brae"
       },
       {
-        "driveId": "media/sujets/S-14/S14-14-lendemain-grande-tempete-hiver-1850-will.jpg",
-        "r2Url": "media/sujets/S-14/S14-14-lendemain-grande-tempete-hiver-1850-will.jpg",
-        "code": "14 · William Watt",
-        "fileName": "S14-14-lendemain-grande-tempete-hiver-1850-will.jpg",
+        "driveId": "media/sujets/S-14/S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
+        "r2Url": "media/sujets/S-14/S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
+        "code": "14 · Vie matérielle, ge.",
+        "fileName": "S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Skara Brae : Vie matérielle, gestes quotidiens et architecture habitée à l'époque",
+        "labelEn": "Skara Brae : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
+        "r2Url": "media/sujets/S-14/S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
+        "code": "15 · Aîné, mère enceint.",
+        "fileName": "S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)",
+        "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "r2Url": "media/sujets/S-14/S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "code": "16 · Le passage couvert",
+        "fileName": "S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique",
+        "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
+        "r2Url": "media/sujets/S-14/S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
+        "code": "17 · William Watt",
+        "fileName": "S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
         "pixelType": "Reconstitution HD",
@@ -654,10 +720,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Angkor et l'empire hydraulique khmer : Transport des matériaux et voies d'acheminement traditionnelles"
       },
       {
-        "driveId": "media/sujets/S-75/S75-04-cortege-dignitaire-khmer-parasol-soie-cr.jpg",
-        "r2Url": "media/sujets/S-75/S75-04-cortege-dignitaire-khmer-parasol-soie-cr.jpg",
-        "code": "04 · ★ Cortege d'un dig.",
-        "fileName": "S75-04-cortege-dignitaire-khmer-parasol-soie-cr.jpg",
+        "driveId": "media/sujets/S-75/S75-04-angkor-empire-hydraulique-khmer-savoir-f.jpg",
+        "r2Url": "media/sujets/S-75/S75-04-angkor-empire-hydraulique-khmer-savoir-f.jpg",
+        "code": "04 · Savoir-faire techn.",
+        "fileName": "S75-04-angkor-empire-hydraulique-khmer-savoir-f.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Angkor et l'empire hydraulique khmer : Savoir-faire technique et outillage historique attesté",
+        "labelEn": "Angkor et l'empire hydraulique khmer : Savoir-faire technique et outillage historique attesté"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-05-cortege-dignitaire-khmer-parasol-soie-cr.jpg",
+        "r2Url": "media/sujets/S-75/S75-05-cortege-dignitaire-khmer-parasol-soie-cr.jpg",
+        "code": "05 · ★ Cortege d'un dig.",
+        "fileName": "S75-05-cortege-dignitaire-khmer-parasol-soie-cr.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -665,10 +742,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Cortege d'un dignitaire khmer sous parasol de soie croisant les porteurs de paniers sur une chaussee a balustrade Naga"
       },
       {
-        "driveId": "media/sujets/S-75/S75-05-ingenieurs-ouvriers-khmers-reglant-dever.jpg",
-        "r2Url": "media/sujets/S-75/S75-05-ingenieurs-ouvriers-khmers-reglant-dever.jpg",
-        "code": "05 · Ingenieurs et ouvr.",
-        "fileName": "S75-05-ingenieurs-ouvriers-khmers-reglant-dever.jpg",
+        "driveId": "media/sujets/S-75/S75-06-ingenieurs-ouvriers-khmers-reglant-dever.jpg",
+        "r2Url": "media/sujets/S-75/S75-06-ingenieurs-ouvriers-khmers-reglant-dever.jpg",
+        "code": "06 · Ingenieurs et ouvr.",
+        "fileName": "S75-06-ingenieurs-ouvriers-khmers-reglant-dever.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -676,10 +753,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Ingenieurs et ouvriers khmers reglant un deversoir en laterite du grand Baray occidental d'Angkor (XIIe s.)"
       },
       {
-        "driveId": "media/sujets/S-75/S75-06-angkor-empire-hydraulique-khmer-implanta.jpg",
-        "r2Url": "media/sujets/S-75/S75-06-angkor-empire-hydraulique-khmer-implanta.jpg",
-        "code": "06 · Implantation géogr.",
-        "fileName": "S75-06-angkor-empire-hydraulique-khmer-implanta.jpg",
+        "driveId": "media/sujets/S-75/S75-07-angkor-empire-hydraulique-khmer-implanta.jpg",
+        "r2Url": "media/sujets/S-75/S75-07-angkor-empire-hydraulique-khmer-implanta.jpg",
+        "code": "07 · Implantation géogr.",
+        "fileName": "S75-07-angkor-empire-hydraulique-khmer-implanta.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -687,10 +764,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Angkor et l'empire hydraulique khmer : Implantation géographique, relief naturel et environnement d'époque"
       },
       {
-        "driveId": "media/sujets/S-75/S75-07-flottage-bloc-gres-carrieres-monts-kulen.jpg",
-        "r2Url": "media/sujets/S-75/S75-07-flottage-bloc-gres-carrieres-monts-kulen.jpg",
-        "code": "07 · Flottage d'un bloc",
-        "fileName": "S75-07-flottage-bloc-gres-carrieres-monts-kulen.jpg",
+        "driveId": "media/sujets/S-75/S75-08-flottage-bloc-gres-carrieres-monts-kulen.jpg",
+        "r2Url": "media/sujets/S-75/S75-08-flottage-bloc-gres-carrieres-monts-kulen.jpg",
+        "code": "08 · Flottage d'un bloc",
+        "fileName": "S75-08-flottage-bloc-gres-carrieres-monts-kulen.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -698,10 +775,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Flottage d'un bloc de gres des carrieres des monts Kulen sur un radeau de bambou le long d'un canal d'Angkor"
       },
       {
-        "driveId": "media/sujets/S-75/S75-08-repas-familial-khmer-maison-pilotis-angk.jpg",
-        "r2Url": "media/sujets/S-75/S75-08-repas-familial-khmer-maison-pilotis-angk.jpg",
-        "code": "08 · Riz gluant",
-        "fileName": "S75-08-repas-familial-khmer-maison-pilotis-angk.jpg",
+        "driveId": "media/sujets/S-75/S75-09-repas-familial-khmer-maison-pilotis-angk.jpg",
+        "r2Url": "media/sujets/S-75/S75-09-repas-familial-khmer-maison-pilotis-angk.jpg",
+        "code": "09 · Riz gluant",
+        "fileName": "S75-09-repas-familial-khmer-maison-pilotis-angk.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -709,10 +786,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Repas familial khmer sous une maison sur pilotis a Angkor : riz gluant en bambou, poisson grille du Tonle Sap et sucre de palme"
       },
       {
-        "driveId": "media/sujets/S-75/S75-09-famille-khmere-repiquant-riz-parcelle-ir.jpg",
-        "r2Url": "media/sujets/S-75/S75-09-famille-khmere-repiquant-riz-parcelle-ir.jpg",
-        "code": "09 · Aine, mere, bebe",
-        "fileName": "S75-09-famille-khmere-repiquant-riz-parcelle-ir.jpg",
+        "driveId": "media/sujets/S-75/S75-10-famille-khmere-repiquant-riz-parcelle-ir.jpg",
+        "r2Url": "media/sujets/S-75/S75-10-famille-khmere-repiquant-riz-parcelle-ir.jpg",
+        "code": "10 · Aine, mere, bebe",
+        "fileName": "S75-10-famille-khmere-repiquant-riz-parcelle-ir.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1044,10 +1121,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Göbekli Tepe · Avant l'agriculture ? : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés"
       },
       {
-        "driveId": "media/sujets/S-79/S79-05-vue-large-depuis-haute-crete-blanche.jpg",
-        "r2Url": "media/sujets/S-79/S79-05-vue-large-depuis-haute-crete-blanche.jpg",
-        "code": "05 · ★ Vue large depuis",
-        "fileName": "S79-05-vue-large-depuis-haute-crete-blanche.jpg",
+        "driveId": "media/sujets/S-79/S79-05-gobekli-tepe-avant-agriculture-artisans.jpg",
+        "r2Url": "media/sujets/S-79/S79-05-gobekli-tepe-avant-agriculture-artisans.jpg",
+        "code": "05 · Artisans et bâtiss.",
+        "fileName": "S79-05-gobekli-tepe-avant-agriculture-artisans.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Göbekli Tepe · Avant l'agriculture ? : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés",
+        "labelEn": "Göbekli Tepe · Avant l'agriculture ? : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés"
+      },
+      {
+        "driveId": "media/sujets/S-79/S79-06-vue-large-depuis-haute-crete-blanche.jpg",
+        "r2Url": "media/sujets/S-79/S79-06-vue-large-depuis-haute-crete-blanche.jpg",
+        "code": "06 · ★ Vue large depuis",
+        "fileName": "S79-06-vue-large-depuis-haute-crete-blanche.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -1055,10 +1143,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Vue large depuis la haute crete blanche de Gobekli Tepe dominant l'immense plaine d'Harran parcourue de troupeaux de gazelles"
       },
       {
-        "driveId": "media/sujets/S-79/S79-06-enceinte-achevee-son-sol-etanche-terrazz.jpg",
-        "r2Url": "media/sujets/S-79/S79-06-enceinte-achevee-son-sol-etanche-terrazz.jpg",
-        "code": "06 · Enceinte D achevee",
-        "fileName": "S79-06-enceinte-achevee-son-sol-etanche-terrazz.jpg",
+        "driveId": "media/sujets/S-79/S79-07-enceinte-achevee-son-sol-etanche-terrazz.jpg",
+        "r2Url": "media/sujets/S-79/S79-07-enceinte-achevee-son-sol-etanche-terrazz.jpg",
+        "code": "07 · Enceinte D achevee",
+        "fileName": "S79-07-enceinte-achevee-son-sol-etanche-terrazz.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -1066,10 +1154,10 @@ const BANQUE_SUJETS = [
         "labelEn": "L'Enceinte D achevee sur son sol etanche en terrazzo de chaux brulee polie autour des deux grands piliers anthropomorphes"
       },
       {
-        "driveId": "media/sujets/S-79/S79-07-carriere-neolithique-preceramique-gobekl.jpg",
-        "r2Url": "media/sujets/S-79/S79-07-carriere-neolithique-preceramique-gobekl.jpg",
-        "code": "07 · Degagement d'un pi.",
-        "fileName": "S79-07-carriere-neolithique-preceramique-gobekl.jpg",
+        "driveId": "media/sujets/S-79/S79-08-carriere-neolithique-preceramique-gobekl.jpg",
+        "r2Url": "media/sujets/S-79/S79-08-carriere-neolithique-preceramique-gobekl.jpg",
+        "code": "08 · Degagement d'un pi.",
+        "fileName": "S79-08-carriere-neolithique-preceramique-gobekl.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1077,10 +1165,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Carriere neolithique preceramique de Gobekli Tepe (v. 9500 av. J.-C.) : degagement d'un pilier en T de 16 tonnes au pic de silex"
       },
       {
-        "driveId": "media/sujets/S-79/S79-08-campement-saisonnier-clans-reunis-gobekl.jpg",
-        "r2Url": "media/sujets/S-79/S79-08-campement-saisonnier-clans-reunis-gobekl.jpg",
-        "code": "08 · Aines, meres porta.",
-        "fileName": "S79-08-campement-saisonnier-clans-reunis-gobekl.jpg",
+        "driveId": "media/sujets/S-79/S79-09-campement-saisonnier-clans-reunis-gobekl.jpg",
+        "r2Url": "media/sujets/S-79/S79-09-campement-saisonnier-clans-reunis-gobekl.jpg",
+        "code": "09 · Aines, meres porta.",
+        "fileName": "S79-09-campement-saisonnier-clans-reunis-gobekl.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1088,10 +1176,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Campement saisonnier des clans reunis sous Gobekli Tepe : aines, meres portant leurs bebes en peaux souples et enfants"
       },
       {
-        "driveId": "media/sujets/S-79/S79-09-gobekli-tepe-avant-agriculture-reconstit.jpg",
-        "r2Url": "media/sujets/S-79/S79-09-gobekli-tepe-avant-agriculture-reconstit.jpg",
-        "code": "09 · Reconstitution doc.",
-        "fileName": "S79-09-gobekli-tepe-avant-agriculture-reconstit.jpg",
+        "driveId": "media/sujets/S-79/S79-10-gobekli-tepe-avant-agriculture-reconstit.jpg",
+        "r2Url": "media/sujets/S-79/S79-10-gobekli-tepe-avant-agriculture-reconstit.jpg",
+        "code": "10 · Reconstitution doc.",
+        "fileName": "S79-10-gobekli-tepe-avant-agriculture-reconstit.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1271,6 +1359,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Grande sécheresse de la fin du IXe siècle à Tikal : puisage au fond d'un réservoir aguada craquelé (v. 870)",
         "labelEn": "Grande sécheresse de la fin du IXe siècle à Tikal : puisage au fond d'un réservoir aguada craquelé (v. 870)"
+      },
+      {
+        "driveId": "media/sujets/S-74/S74-15-mayas-maitrise-eau-reconstitution-docume.jpg",
+        "r2Url": "media/sujets/S-74/S74-15-mayas-maitrise-eau-reconstitution-docume.jpg",
+        "code": "15 · Reconstitution doc.",
+        "fileName": "S74-15-mayas-maitrise-eau-reconstitution-docume.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les Mayas et la maîtrise de l'eau : Reconstitution documentaire fidèle aux sources archéologiques",
+        "labelEn": "Les Mayas et la maîtrise de l'eau : Reconstitution documentaire fidèle aux sources archéologiques"
       }
     ],
     "code": "S-74",
@@ -1467,10 +1566,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Au port fluvial de Pompéi sur le Sarno : déchargement des navires marchands à voile carrée vers les charrettes à mules"
       },
       {
-        "driveId": "media/sujets/S-11/S11-04-vie-familiale-atrium-peristyle-domus-pom.jpg",
-        "r2Url": "media/sujets/S-11/S11-04-vie-familiale-atrium-peristyle-domus-pom.jpg",
-        "code": "04 · ★ Grand-père, mère.",
-        "fileName": "S11-04-vie-familiale-atrium-peristyle-domus-pom.jpg",
+        "driveId": "media/sujets/S-11/S11-04-pompei-avant-cendre-artisans-batisseurs.jpg",
+        "r2Url": "media/sujets/S-11/S11-04-pompei-avant-cendre-artisans-batisseurs.jpg",
+        "code": "04 · Pompéi · Avant",
+        "fileName": "S11-04-pompei-avant-cendre-artisans-batisseurs.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pompéi · Avant la cendre : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés",
+        "labelEn": "Pompéi · Avant la cendre : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés"
+      },
+      {
+        "driveId": "media/sujets/S-11/S11-05-vie-familiale-atrium-peristyle-domus-pom.jpg",
+        "r2Url": "media/sujets/S-11/S11-05-vie-familiale-atrium-peristyle-domus-pom.jpg",
+        "code": "05 · ★ Grand-père, mère.",
+        "fileName": "S11-05-vie-familiale-atrium-peristyle-domus-pom.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -1478,10 +1588,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Vie familiale dans l'atrium et le péristyle d'une domus de Pompéi : grand-père, mère enceinte, nourrice avec bébé et enfants"
       },
       {
-        "driveId": "media/sujets/S-11/S11-05-pompei-avant-cendre-implantation-geograp.jpg",
-        "r2Url": "media/sujets/S-11/S11-05-pompei-avant-cendre-implantation-geograp.jpg",
-        "code": "05 · Pompéi · Avant",
-        "fileName": "S11-05-pompei-avant-cendre-implantation-geograp.jpg",
+        "driveId": "media/sujets/S-11/S11-06-pompei-avant-cendre-implantation-geograp.jpg",
+        "r2Url": "media/sujets/S-11/S11-06-pompei-avant-cendre-implantation-geograp.jpg",
+        "code": "06 · Pompéi · Avant",
+        "fileName": "S11-06-pompei-avant-cendre-implantation-geograp.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1489,10 +1599,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Pompéi · Avant la cendre : Implantation géographique, relief naturel et environnement d'époque"
       },
       {
-        "driveId": "media/sujets/S-11/S11-06-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
-        "r2Url": "media/sujets/S-11/S11-06-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
-        "code": "06 · Jarres dolia encas.",
-        "fileName": "S11-06-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
+        "driveId": "media/sujets/S-11/S11-07-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
+        "r2Url": "media/sujets/S-11/S11-07-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
+        "code": "07 · Jarres dolia encas.",
+        "fileName": "S11-07-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1500,10 +1610,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Comptoir de rue chaud (thermopolium) à Pompéi en 78 : jarres dolia encastrées, lentilles, poisson au garum, olives et vin"
       },
       {
-        "driveId": "media/sujets/S-11/S11-07-boulangerie-romaine-pistrinum-pompei-meu.jpg",
-        "r2Url": "media/sujets/S-11/S11-07-boulangerie-romaine-pistrinum-pompei-meu.jpg",
-        "code": "07 · Meules sablier",
-        "fileName": "S11-07-boulangerie-romaine-pistrinum-pompei-meu.jpg",
+        "driveId": "media/sujets/S-11/S11-08-boulangerie-romaine-pistrinum-pompei-meu.jpg",
+        "r2Url": "media/sujets/S-11/S11-08-boulangerie-romaine-pistrinum-pompei-meu.jpg",
+        "code": "08 · Meules sablier",
+        "fileName": "S11-08-boulangerie-romaine-pistrinum-pompei-meu.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1511,10 +1621,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Boulangerie romaine (pistrinum) à Pompéi : meules sablier en lave tournées par un âne et enfournement des miches panis quadratus"
       },
       {
-        "driveId": "media/sujets/S-11/S11-08-interieur-chateau-eau-castellum-aquae-po.jpg",
-        "r2Url": "media/sujets/S-11/S11-08-interieur-chateau-eau-castellum-aquae-po.jpg",
-        "code": "08 · Grilles de filtrage",
-        "fileName": "S11-08-interieur-chateau-eau-castellum-aquae-po.jpg",
+        "driveId": "media/sujets/S-11/S11-09-interieur-chateau-eau-castellum-aquae-po.jpg",
+        "r2Url": "media/sujets/S-11/S11-09-interieur-chateau-eau-castellum-aquae-po.jpg",
+        "code": "09 · Grilles de filtrage",
+        "fileName": "S11-09-interieur-chateau-eau-castellum-aquae-po.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1522,10 +1632,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Intérieur du château d'eau (Castellum Aquae) de Pompéi : grilles de filtrage en bronze et trois conduites maîtresses en plomb"
       },
       {
-        "driveId": "media/sujets/S-11/S11-09-pompei-avant-cendre-reconstitution-docum.jpg",
-        "r2Url": "media/sujets/S-11/S11-09-pompei-avant-cendre-reconstitution-docum.jpg",
-        "code": "09 · Pompéi · Avant",
-        "fileName": "S11-09-pompei-avant-cendre-reconstitution-docum.jpg",
+        "driveId": "media/sujets/S-11/S11-10-pompei-avant-cendre-reconstitution-docum.jpg",
+        "r2Url": "media/sujets/S-11/S11-10-pompei-avant-cendre-reconstitution-docum.jpg",
+        "code": "10 · Pompéi · Avant",
+        "fileName": "S11-10-pompei-avant-cendre-reconstitution-docum.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1965,6 +2075,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "S16-Le-Naufrage-De-L-E-F10-Survie-Banquise",
         "labelEn": "S16-Le-Naufrage-De-L-E-F10-Survie-Banquise"
+      },
+      {
+        "driveId": "media/sujets/S-16/S16-10-traversee-georgie-sud-mai-1916-frank.jpg",
+        "r2Url": "media/sujets/S-16/S16-10-traversee-georgie-sud-mai-1916-frank.jpg",
+        "code": "10 · Frank Worsley visa.",
+        "fileName": "S16-10-traversee-georgie-sud-mai-1916-frank.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Traversée vers la Géorgie du Sud (mai 1916) : Frank Worsley visant une éclaircie au sextant depuis le canot James Caird",
+        "labelEn": "Traversée vers la Géorgie du Sud (mai 1916) : Frank Worsley visant une éclaircie au sextant depuis le canot James Caird"
       }
     ],
     "code": "S-16",
@@ -2150,10 +2271,43 @@ const BANQUE_SUJETS = [
         "labelEn": "Pause de midi des tailleurs de pierre du Pont du Gard : pain d'épeautre, fromage de brebis, ail, olives et cruche de posca"
       },
       {
-        "driveId": "media/sujets/S-57/S57-04-arrivee-triomphale-nimes-castellum-divis.jpg",
-        "r2Url": "media/sujets/S-57/S57-04-arrivee-triomphale-nimes-castellum-divis.jpg",
-        "code": "04 · ★ Bassin rond",
-        "fileName": "S57-04-arrivee-triomphale-nimes-castellum-divis.jpg",
+        "driveId": "media/sujets/S-57/S57-04-aqueducs-romains-artisans-batisseurs-uvr.jpg",
+        "r2Url": "media/sujets/S-57/S57-04-aqueducs-romains-artisans-batisseurs-uvr.jpg",
+        "code": "04 · Artisans et bâtiss.",
+        "fileName": "S57-04-aqueducs-romains-artisans-batisseurs-uvr.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Aqueducs romains : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés",
+        "labelEn": "Aqueducs romains : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés"
+      },
+      {
+        "driveId": "media/sujets/S-57/S57-05-aqueducs-romains-artisans-batisseurs-uvr.jpg",
+        "r2Url": "media/sujets/S-57/S57-05-aqueducs-romains-artisans-batisseurs-uvr.jpg",
+        "code": "05 · Artisans et bâtiss.",
+        "fileName": "S57-05-aqueducs-romains-artisans-batisseurs-uvr.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Aqueducs romains : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés",
+        "labelEn": "Aqueducs romains : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés"
+      },
+      {
+        "driveId": "media/sujets/S-57/S57-06-aqueducs-romains-artisans-batisseurs-uvr.jpg",
+        "r2Url": "media/sujets/S-57/S57-06-aqueducs-romains-artisans-batisseurs-uvr.jpg",
+        "code": "06 · Artisans et bâtiss.",
+        "fileName": "S57-06-aqueducs-romains-artisans-batisseurs-uvr.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Aqueducs romains : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés",
+        "labelEn": "Aqueducs romains : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés"
+      },
+      {
+        "driveId": "media/sujets/S-57/S57-07-arrivee-triomphale-nimes-castellum-divis.jpg",
+        "r2Url": "media/sujets/S-57/S57-07-arrivee-triomphale-nimes-castellum-divis.jpg",
+        "code": "07 · ★ Bassin rond",
+        "fileName": "S57-07-arrivee-triomphale-nimes-castellum-divis.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -2161,10 +2315,10 @@ const BANQUE_SUJETS = [
         "labelEn": "L'arrivée triomphale à Nîmes (Castellum Divisorium) : bassin rond en pierre distribuant l'eau vive par dix bouches de plomb"
       },
       {
-        "driveId": "media/sujets/S-57/S57-05-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
-        "r2Url": "media/sujets/S-57/S57-05-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
-        "code": "05 · Ingénieurs arpente.",
-        "fileName": "S57-05-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
+        "driveId": "media/sujets/S-57/S57-08-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
+        "r2Url": "media/sujets/S-57/S57-08-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
+        "code": "08 · Ingénieurs arpente.",
+        "fileName": "S57-08-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2172,10 +2326,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Ingénieurs arpenteurs romains réglant la pente millimétrique de l'aqueduc de Nîmes avec le grand niveau à eau (chorobate)"
       },
       {
-        "driveId": "media/sujets/S-57/S57-06-deux-siecles-usage-ouvriers-aquarii-desc.jpg",
-        "r2Url": "media/sujets/S-57/S57-06-deux-siecles-usage-ouvriers-aquarii-desc.jpg",
-        "code": "06 · Deux siècles d'usa.",
-        "fileName": "S57-06-deux-siecles-usage-ouvriers-aquarii-desc.jpg",
+        "driveId": "media/sujets/S-57/S57-09-deux-siecles-usage-ouvriers-aquarii-desc.jpg",
+        "r2Url": "media/sujets/S-57/S57-09-deux-siecles-usage-ouvriers-aquarii-desc.jpg",
+        "code": "09 · Deux siècles d'usa.",
+        "fileName": "S57-09-deux-siecles-usage-ouvriers-aquarii-desc.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2183,10 +2337,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Deux siècles d'usage : ouvriers aquarii descendant par un regard pour décroûter au ciseau le dépôt de tuf calcaire dans la galerie"
       },
       {
-        "driveId": "media/sujets/S-57/S57-07-quartier-nemausus-famille-gallo-romaine.jpg",
-        "r2Url": "media/sujets/S-57/S57-07-quartier-nemausus-famille-gallo-romaine.jpg",
-        "code": "07 · Famille gallo-roma.",
-        "fileName": "S57-07-quartier-nemausus-famille-gallo-romaine.jpg",
+        "driveId": "media/sujets/S-57/S57-10-quartier-nemausus-famille-gallo-romaine.jpg",
+        "r2Url": "media/sujets/S-57/S57-10-quartier-nemausus-famille-gallo-romaine.jpg",
+        "code": "10 · Famille gallo-roma.",
+        "fileName": "S57-10-quartier-nemausus-famille-gallo-romaine.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2672,8 +2826,19 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-63/S63-02-qanats-persans-savoir-faire-technique-ou.jpg",
         "r2Url": "media/sujets/S-63/S63-02-qanats-persans-savoir-faire-technique-ou.jpg",
-        "code": "02 · ★ Qanats persans",
+        "code": "02 · Qanats persans",
         "fileName": "S63-02-qanats-persans-savoir-faire-technique-ou.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les qanats persans : Savoir-faire technique et outillage historique attesté",
+        "labelEn": "Les qanats persans : Savoir-faire technique et outillage historique attesté"
+      },
+      {
+        "driveId": "media/sujets/S-63/S63-03-qanats-persans-savoir-faire-technique-ou.jpg",
+        "r2Url": "media/sujets/S-63/S63-03-qanats-persans-savoir-faire-technique-ou.jpg",
+        "code": "03 · ★ Qanats persans",
+        "fileName": "S63-03-qanats-persans-savoir-faire-technique-ou.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -2681,10 +2846,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Les qanats persans : Savoir-faire technique et outillage historique attesté"
       },
       {
-        "driveId": "media/sujets/S-63/S63-03-galerie-souterraine-qanat-persan-maitre.jpg",
-        "r2Url": "media/sujets/S-63/S63-03-galerie-souterraine-qanat-persan-maitre.jpg",
-        "code": "03 · Maître muqanni vér.",
-        "fileName": "S63-03-galerie-souterraine-qanat-persan-maitre.jpg",
+        "driveId": "media/sujets/S-63/S63-04-galerie-souterraine-qanat-persan-maitre.jpg",
+        "r2Url": "media/sujets/S-63/S63-04-galerie-souterraine-qanat-persan-maitre.jpg",
+        "code": "04 · Maître muqanni vér.",
+        "fileName": "S63-04-galerie-souterraine-qanat-persan-maitre.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2692,10 +2857,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Dans la galerie souterraine d'un qanat persan : maître muqanni vérifiant la pente et posant des anneaux ovales en terre cuite"
       },
       {
-        "driveId": "media/sujets/S-63/S63-04-climatisation-naturelle-yazd-eau-glacee.jpg",
-        "r2Url": "media/sujets/S-63/S63-04-climatisation-naturelle-yazd-eau-glacee.jpg",
-        "code": "04 · L'eau glacée",
-        "fileName": "S63-04-climatisation-naturelle-yazd-eau-glacee.jpg",
+        "driveId": "media/sujets/S-63/S63-05-climatisation-naturelle-yazd-eau-glacee.jpg",
+        "r2Url": "media/sujets/S-63/S63-05-climatisation-naturelle-yazd-eau-glacee.jpg",
+        "code": "05 · L'eau glacée",
+        "fileName": "S63-05-climatisation-naturelle-yazd-eau-glacee.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2703,10 +2868,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Climatisation naturelle à Yazd : l'eau glacée du qanat traversant le bassin d'une cave voûtée (sardab) sous une tour à vent"
       },
       {
-        "driveId": "media/sujets/S-63/S63-05-bouche-qanat-mazhar-gardien-eau-mirab.jpg",
-        "r2Url": "media/sujets/S-63/S63-05-bouche-qanat-mazhar-gardien-eau-mirab.jpg",
-        "code": "05 · À la bouche",
-        "fileName": "S63-05-bouche-qanat-mazhar-gardien-eau-mirab.jpg",
+        "driveId": "media/sujets/S-63/S63-06-bouche-qanat-mazhar-gardien-eau-mirab.jpg",
+        "r2Url": "media/sujets/S-63/S63-06-bouche-qanat-mazhar-gardien-eau-mirab.jpg",
+        "code": "06 · À la bouche",
+        "fileName": "S63-06-bouche-qanat-mazhar-gardien-eau-mirab.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2714,10 +2879,10 @@ const BANQUE_SUJETS = [
         "labelEn": "À la bouche du qanat (mazhar) : le gardien de l'eau (mirab) chronométrant les parts d'irrigation au bol percé en cuivre (fenjaan)"
       },
       {
-        "driveId": "media/sujets/S-63/S63-06-repas-familial-verger-irrigue-qanat-pain.jpg",
-        "r2Url": "media/sujets/S-63/S63-06-repas-familial-verger-irrigue-qanat-pain.jpg",
-        "code": "06 · Pain plat",
-        "fileName": "S63-06-repas-familial-verger-irrigue-qanat-pain.jpg",
+        "driveId": "media/sujets/S-63/S63-07-repas-familial-verger-irrigue-qanat-pain.jpg",
+        "r2Url": "media/sujets/S-63/S63-07-repas-familial-verger-irrigue-qanat-pain.jpg",
+        "code": "07 · Pain plat",
+        "fileName": "S63-07-repas-familial-verger-irrigue-qanat-pain.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2725,10 +2890,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Repas familial dans un verger irrigué par le qanat : pain plat aux cailloux sangak, grenades, pistaches, herbes et fromage"
       },
       {
-        "driveId": "media/sujets/S-63/S63-07-qanats-persans-vie-familiale-intergenera.jpg",
-        "r2Url": "media/sujets/S-63/S63-07-qanats-persans-vie-familiale-intergenera.jpg",
-        "code": "07 · Qanats persans",
-        "fileName": "S63-07-qanats-persans-vie-familiale-intergenera.jpg",
+        "driveId": "media/sujets/S-63/S63-08-qanats-persans-vie-familiale-intergenera.jpg",
+        "r2Url": "media/sujets/S-63/S63-08-qanats-persans-vie-familiale-intergenera.jpg",
+        "code": "08 · Qanats persans",
+        "fileName": "S63-08-qanats-persans-vie-familiale-intergenera.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2736,10 +2901,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Les qanats persans : Vie familiale intergénérationnelle dans le cadre authentique d'époque"
       },
       {
-        "driveId": "media/sujets/S-63/S63-08-qanats-persans-reconstitution-documentai.jpg",
-        "r2Url": "media/sujets/S-63/S63-08-qanats-persans-reconstitution-documentai.jpg",
-        "code": "08 · Qanats persans",
-        "fileName": "S63-08-qanats-persans-reconstitution-documentai.jpg",
+        "driveId": "media/sujets/S-63/S63-09-qanats-persans-reconstitution-documentai.jpg",
+        "r2Url": "media/sujets/S-63/S63-09-qanats-persans-reconstitution-documentai.jpg",
+        "code": "09 · Qanats persans",
+        "fileName": "S63-09-qanats-persans-reconstitution-documentai.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les qanats persans : Reconstitution documentaire fidèle aux sources archéologiques",
+        "labelEn": "Les qanats persans : Reconstitution documentaire fidèle aux sources archéologiques"
+      },
+      {
+        "driveId": "media/sujets/S-63/S63-10-qanats-persans-reconstitution-documentai.jpg",
+        "r2Url": "media/sujets/S-63/S63-10-qanats-persans-reconstitution-documentai.jpg",
+        "code": "10 · Qanats persans",
+        "fileName": "S63-10-qanats-persans-reconstitution-documentai.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2848,6 +3024,28 @@ const BANQUE_SUJETS = [
         "r2Url": "media/sujets/S-61/S61-08-routes-romaines-vie-familiale-intergener.jpg",
         "code": "08 · Routes romaines",
         "fileName": "S61-08-routes-romaines-vie-familiale-intergener.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les routes romaines : Vie familiale intergénérationnelle dans le cadre authentique d'époque",
+        "labelEn": "Les routes romaines : Vie familiale intergénérationnelle dans le cadre authentique d'époque"
+      },
+      {
+        "driveId": "media/sujets/S-61/S61-09-routes-romaines-vie-familiale-intergener.jpg",
+        "r2Url": "media/sujets/S-61/S61-09-routes-romaines-vie-familiale-intergener.jpg",
+        "code": "09 · Routes romaines",
+        "fileName": "S61-09-routes-romaines-vie-familiale-intergener.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les routes romaines : Vie familiale intergénérationnelle dans le cadre authentique d'époque",
+        "labelEn": "Les routes romaines : Vie familiale intergénérationnelle dans le cadre authentique d'époque"
+      },
+      {
+        "driveId": "media/sujets/S-61/S61-10-routes-romaines-vie-familiale-intergener.jpg",
+        "r2Url": "media/sujets/S-61/S61-10-routes-romaines-vie-familiale-intergener.jpg",
+        "code": "10 · Routes romaines",
+        "fileName": "S61-10-routes-romaines-vie-familiale-intergener.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -3351,6 +3549,28 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Fermeture définitive de la Route 61 à Centralia (1993) : l'asphalte soulevé et fendu par l'affaissement des galeries consumées",
         "labelEn": "Fermeture définitive de la Route 61 à Centralia (1993) : l'asphalte soulevé et fendu par l'affaissement des galeries consumées"
+      },
+      {
+        "driveId": "media/sujets/S-07/S07-09-centralia-implantation-geographique-reli.jpg",
+        "r2Url": "media/sujets/S-07/S07-09-centralia-implantation-geographique-reli.jpg",
+        "code": "09 · Implantation géogr.",
+        "fileName": "S07-09-centralia-implantation-geographique-reli.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Centralia : Implantation géographique, relief naturel et environnement d'époque",
+        "labelEn": "Centralia : Implantation géographique, relief naturel et environnement d'époque"
+      },
+      {
+        "driveId": "media/sujets/S-07/S07-10-centralia-vie-familiale-intergenerationn.jpg",
+        "r2Url": "media/sujets/S-07/S07-10-centralia-vie-familiale-intergenerationn.jpg",
+        "code": "10 · Vie familiale inte.",
+        "fileName": "S07-10-centralia-vie-familiale-intergenerationn.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Centralia : Vie familiale intergénérationnelle dans le cadre authentique d'époque",
+        "labelEn": "Centralia : Vie familiale intergénérationnelle dans le cadre authentique d'époque"
       }
     ],
     "code": "S-07",
@@ -4218,6 +4438,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Sanctuaire et Oracle de Delphes : Vie familiale intergénérationnelle dans le cadre authentique d'époque",
         "labelEn": "Sanctuaire et Oracle de Delphes : Vie familiale intergénérationnelle dans le cadre authentique d'époque"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-10-sanctuaire-oracle-delphes-vie-materielle.jpg",
+        "r2Url": "media/sujets/S-51/S51-10-sanctuaire-oracle-delphes-vie-materielle.jpg",
+        "code": "10 · Vie matérielle, ge.",
+        "fileName": "S51-10-sanctuaire-oracle-delphes-vie-materielle.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sanctuaire et Oracle de Delphes : Vie matérielle, gestes quotidiens et architecture habitée à l'époque",
+        "labelEn": "Sanctuaire et Oracle de Delphes : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
       }
     ],
     "code": "S-51",
@@ -5464,10 +5695,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam"
       },
       {
-        "driveId": "media/sujets/S-80/S80-03-maitre-macon-mu-allim-marchand-hadrami.jpg",
-        "r2Url": "media/sujets/S-80/S80-03-maitre-macon-mu-allim-marchand-hadrami.jpg",
-        "code": "03 · ★ Maitre macon",
-        "fileName": "S80-03-maitre-macon-mu-allim-marchand-hadrami.jpg",
+        "driveId": "media/sujets/S-80/S80-03-shibam-artisans-batisseurs-uvre-materiau.jpg",
+        "r2Url": "media/sujets/S-80/S80-03-shibam-artisans-batisseurs-uvre-materiau.jpg",
+        "code": "03 · Artisans et bâtiss.",
+        "fileName": "S80-03-shibam-artisans-batisseurs-uvre-materiau.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Shibam : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés",
+        "labelEn": "Shibam : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-04-maitre-macon-mu-allim-marchand-hadrami.jpg",
+        "r2Url": "media/sujets/S-80/S80-04-maitre-macon-mu-allim-marchand-hadrami.jpg",
+        "code": "04 · ★ Maitre macon",
+        "fileName": "S80-04-maitre-macon-mu-allim-marchand-hadrami.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -5475,10 +5717,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Maitre macon (mu'allim) et marchand hadrami face aux porteurs d'eau dans une ruelle ombragee de Shibam"
       },
       {
-        "driveId": "media/sujets/S-80/S80-04-shibam-implantation-geographique-relief.jpg",
-        "r2Url": "media/sujets/S-80/S80-04-shibam-implantation-geographique-relief.jpg",
-        "code": "04 · Implantation géogr.",
-        "fileName": "S80-04-shibam-implantation-geographique-relief.jpg",
+        "driveId": "media/sujets/S-80/S80-05-shibam-implantation-geographique-relief.jpg",
+        "r2Url": "media/sujets/S-80/S80-05-shibam-implantation-geographique-relief.jpg",
+        "code": "05 · Implantation géogr.",
+        "fileName": "S80-05-shibam-implantation-geographique-relief.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -5486,10 +5728,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Shibam : Implantation géographique, relief naturel et environnement d'époque"
       },
       {
-        "driveId": "media/sujets/S-80/S80-05-vie-familiale-etage-frais-maison-tour.jpg",
-        "r2Url": "media/sujets/S-80/S80-05-vie-familiale-etage-frais-maison-tour.jpg",
-        "code": "05 · Aine, mere enceint.",
-        "fileName": "S80-05-vie-familiale-etage-frais-maison-tour.jpg",
+        "driveId": "media/sujets/S-80/S80-06-vie-familiale-etage-frais-maison-tour.jpg",
+        "r2Url": "media/sujets/S-80/S80-06-vie-familiale-etage-frais-maison-tour.jpg",
+        "code": "06 · Aine, mere enceint.",
+        "fileName": "S80-06-vie-familiale-etage-frais-maison-tour.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -5497,10 +5739,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh"
       },
       {
-        "driveId": "media/sujets/S-80/S80-06-shibam-vie-materielle-gestes-quotidiens.jpg",
-        "r2Url": "media/sujets/S-80/S80-06-shibam-vie-materielle-gestes-quotidiens.jpg",
-        "code": "06 · Vie matérielle, ge.",
-        "fileName": "S80-06-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "driveId": "media/sujets/S-80/S80-07-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "r2Url": "media/sujets/S-80/S80-07-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "code": "07 · Vie matérielle, ge.",
+        "fileName": "S80-07-shibam-vie-materielle-gestes-quotidiens.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -5508,10 +5750,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Shibam : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
       },
       {
-        "driveId": "media/sujets/S-80/S80-07-cuisine-domestique-shibam-xvie-s-pain.jpg",
-        "r2Url": "media/sujets/S-80/S80-07-cuisine-domestique-shibam-xvie-s-pain.jpg",
-        "code": "07 · Pain plat",
-        "fileName": "S80-07-cuisine-domestique-shibam-xvie-s-pain.jpg",
+        "driveId": "media/sujets/S-80/S80-08-cuisine-domestique-shibam-xvie-s-pain.jpg",
+        "r2Url": "media/sujets/S-80/S80-08-cuisine-domestique-shibam-xvie-s-pain.jpg",
+        "code": "08 · Pain plat",
+        "fileName": "S80-08-cuisine-domestique-shibam-xvie-s-pain.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -5519,15 +5761,26 @@ const BANQUE_SUJETS = [
         "labelEn": "Cuisine domestique a Shibam (XVIe s.) : pain plat au four d'argile tannour, dattes et miel de jujubier"
       },
       {
-        "driveId": "media/sujets/S-80/S80-08-s-80-scene-vie-materielle-activite.jpg",
-        "r2Url": "media/sujets/S-80/S80-08-s-80-scene-vie-materielle-activite.jpg",
-        "code": "08 · S-80",
-        "fileName": "S80-08-s-80-scene-vie-materielle-activite.jpg",
+        "driveId": "media/sujets/S-80/S80-09-s-80-scene-vie-materielle-activite.jpg",
+        "r2Url": "media/sujets/S-80/S80-09-s-80-scene-vie-materielle-activite.jpg",
+        "code": "09 · S-80",
+        "fileName": "S80-09-s-80-scene-vie-materielle-activite.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "S-80 : Scene de vie materielle et d'activite quotidienne reconstituee a l'epoque",
         "labelEn": "S-80 : Scene de vie materielle et d'activite quotidienne reconstituee a l'epoque"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-10-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "r2Url": "media/sujets/S-80/S80-10-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "code": "10 · Vie matérielle, ge.",
+        "fileName": "S80-10-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Shibam : Vie matérielle, gestes quotidiens et architecture habitée à l'époque",
+        "labelEn": "Shibam : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
       }
     ],
     "code": "S-80",
@@ -5647,6 +5900,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Pueblo Bonito : Vie familiale intergénérationnelle dans le cadre authentique d'époque",
         "labelEn": "Pueblo Bonito : Vie familiale intergénérationnelle dans le cadre authentique d'époque"
+      },
+      {
+        "driveId": "media/sujets/S-81/S81-10-pueblo-bonito-reconstitution-documentair.jpg",
+        "r2Url": "media/sujets/S-81/S81-10-pueblo-bonito-reconstitution-documentair.jpg",
+        "code": "10 · Reconstitution doc.",
+        "fileName": "S81-10-pueblo-bonito-reconstitution-documentair.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pueblo Bonito : Reconstitution documentaire fidèle aux sources archéologiques",
+        "labelEn": "Pueblo Bonito : Reconstitution documentaire fidèle aux sources archéologiques"
       }
     ],
     "code": "S-81",
@@ -8282,10 +8546,21 @@ const EXTRA_PLACES = [
         "labelEn": "Caravane de dromadaires et d'anes livrant poutres d'ilb et chaux devant la porte fortifiee de Shibam"
       },
       {
-        "driveId": "media/sujets/S-80/S80-03-maitre-macon-mu-allim-marchand-hadrami.jpg",
-        "r2Url": "media/sujets/S-80/S80-03-maitre-macon-mu-allim-marchand-hadrami.jpg",
-        "code": "03 · ★ Maitre macon",
-        "fileName": "S80-03-maitre-macon-mu-allim-marchand-hadrami.jpg",
+        "driveId": "media/sujets/S-80/S80-03-shibam-artisans-batisseurs-uvre-materiau.jpg",
+        "r2Url": "media/sujets/S-80/S80-03-shibam-artisans-batisseurs-uvre-materiau.jpg",
+        "code": "03 · Artisans et bâtiss.",
+        "fileName": "S80-03-shibam-artisans-batisseurs-uvre-materiau.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Shibam : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés",
+        "labelEn": "Shibam : Artisans et bâtisseurs à l'œuvre avec les matériaux et outils attestés"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-04-maitre-macon-mu-allim-marchand-hadrami.jpg",
+        "r2Url": "media/sujets/S-80/S80-04-maitre-macon-mu-allim-marchand-hadrami.jpg",
+        "code": "04 · ★ Maitre macon",
+        "fileName": "S80-04-maitre-macon-mu-allim-marchand-hadrami.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -8293,10 +8568,10 @@ const EXTRA_PLACES = [
         "labelEn": "Maitre macon (mu'allim) et marchand hadrami face aux porteurs d'eau dans une ruelle ombragee de Shibam"
       },
       {
-        "driveId": "media/sujets/S-80/S80-04-shibam-implantation-geographique-relief.jpg",
-        "r2Url": "media/sujets/S-80/S80-04-shibam-implantation-geographique-relief.jpg",
-        "code": "04 · Implantation géogr.",
-        "fileName": "S80-04-shibam-implantation-geographique-relief.jpg",
+        "driveId": "media/sujets/S-80/S80-05-shibam-implantation-geographique-relief.jpg",
+        "r2Url": "media/sujets/S-80/S80-05-shibam-implantation-geographique-relief.jpg",
+        "code": "05 · Implantation géogr.",
+        "fileName": "S80-05-shibam-implantation-geographique-relief.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -8304,10 +8579,10 @@ const EXTRA_PLACES = [
         "labelEn": "Shibam : Implantation géographique, relief naturel et environnement d'époque"
       },
       {
-        "driveId": "media/sujets/S-80/S80-05-vie-familiale-etage-frais-maison-tour.jpg",
-        "r2Url": "media/sujets/S-80/S80-05-vie-familiale-etage-frais-maison-tour.jpg",
-        "code": "05 · Aine, mere enceint.",
-        "fileName": "S80-05-vie-familiale-etage-frais-maison-tour.jpg",
+        "driveId": "media/sujets/S-80/S80-06-vie-familiale-etage-frais-maison-tour.jpg",
+        "r2Url": "media/sujets/S-80/S80-06-vie-familiale-etage-frais-maison-tour.jpg",
+        "code": "06 · Aine, mere enceint.",
+        "fileName": "S80-06-vie-familiale-etage-frais-maison-tour.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -8315,10 +8590,10 @@ const EXTRA_PLACES = [
         "labelEn": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh"
       },
       {
-        "driveId": "media/sujets/S-80/S80-06-shibam-vie-materielle-gestes-quotidiens.jpg",
-        "r2Url": "media/sujets/S-80/S80-06-shibam-vie-materielle-gestes-quotidiens.jpg",
-        "code": "06 · Vie matérielle, ge.",
-        "fileName": "S80-06-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "driveId": "media/sujets/S-80/S80-07-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "r2Url": "media/sujets/S-80/S80-07-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "code": "07 · Vie matérielle, ge.",
+        "fileName": "S80-07-shibam-vie-materielle-gestes-quotidiens.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -8326,10 +8601,10 @@ const EXTRA_PLACES = [
         "labelEn": "Shibam : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
       },
       {
-        "driveId": "media/sujets/S-80/S80-07-cuisine-domestique-shibam-xvie-s-pain.jpg",
-        "r2Url": "media/sujets/S-80/S80-07-cuisine-domestique-shibam-xvie-s-pain.jpg",
-        "code": "07 · Pain plat",
-        "fileName": "S80-07-cuisine-domestique-shibam-xvie-s-pain.jpg",
+        "driveId": "media/sujets/S-80/S80-08-cuisine-domestique-shibam-xvie-s-pain.jpg",
+        "r2Url": "media/sujets/S-80/S80-08-cuisine-domestique-shibam-xvie-s-pain.jpg",
+        "code": "08 · Pain plat",
+        "fileName": "S80-08-cuisine-domestique-shibam-xvie-s-pain.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -8337,15 +8612,26 @@ const EXTRA_PLACES = [
         "labelEn": "Cuisine domestique a Shibam (XVIe s.) : pain plat au four d'argile tannour, dattes et miel de jujubier"
       },
       {
-        "driveId": "media/sujets/S-80/S80-08-s-80-scene-vie-materielle-activite.jpg",
-        "r2Url": "media/sujets/S-80/S80-08-s-80-scene-vie-materielle-activite.jpg",
-        "code": "08 · S-80",
-        "fileName": "S80-08-s-80-scene-vie-materielle-activite.jpg",
+        "driveId": "media/sujets/S-80/S80-09-s-80-scene-vie-materielle-activite.jpg",
+        "r2Url": "media/sujets/S-80/S80-09-s-80-scene-vie-materielle-activite.jpg",
+        "code": "09 · S-80",
+        "fileName": "S80-09-s-80-scene-vie-materielle-activite.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "S-80 : Scene de vie materielle et d'activite quotidienne reconstituee a l'epoque",
         "labelEn": "S-80 : Scene de vie materielle et d'activite quotidienne reconstituee a l'epoque"
+      },
+      {
+        "driveId": "media/sujets/S-80/S80-10-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "r2Url": "media/sujets/S-80/S80-10-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "code": "10 · Vie matérielle, ge.",
+        "fileName": "S80-10-shibam-vie-materielle-gestes-quotidiens.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Shibam : Vie matérielle, gestes quotidiens et architecture habitée à l'époque",
+        "labelEn": "Shibam : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
       }
     ],
     "fr": {
@@ -10662,6 +10948,17 @@ const EXTRA_PLACES = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Sanctuaire et Oracle de Delphes : Vie familiale intergénérationnelle dans le cadre authentique d'époque",
         "labelEn": "Sanctuaire et Oracle de Delphes : Vie familiale intergénérationnelle dans le cadre authentique d'époque"
+      },
+      {
+        "driveId": "media/sujets/S-51/S51-10-sanctuaire-oracle-delphes-vie-materielle.jpg",
+        "r2Url": "media/sujets/S-51/S51-10-sanctuaire-oracle-delphes-vie-materielle.jpg",
+        "code": "10 · Vie matérielle, ge.",
+        "fileName": "S51-10-sanctuaire-oracle-delphes-vie-materielle.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sanctuaire et Oracle de Delphes : Vie matérielle, gestes quotidiens et architecture habitée à l'époque",
+        "labelEn": "Sanctuaire et Oracle de Delphes : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
       }
     ],
     "fr": {
@@ -11673,10 +11970,43 @@ const EXTRA_SHOTS = {
       "labelEn": "Collecte des patelles, poissons et bois flotté à marée basse par les anciens et enfants de Skara Brae"
     },
     {
-      "driveId": "media/sujets/S-14/S14-14-lendemain-grande-tempete-hiver-1850-will.jpg",
-      "r2Url": "media/sujets/S-14/S14-14-lendemain-grande-tempete-hiver-1850-will.jpg",
-      "code": "14 · William Watt",
-      "fileName": "S14-14-lendemain-grande-tempete-hiver-1850-will.jpg",
+      "driveId": "media/sujets/S-14/S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
+      "r2Url": "media/sujets/S-14/S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
+      "code": "14 · Vie matérielle, ge.",
+      "fileName": "S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Skara Brae : Vie matérielle, gestes quotidiens et architecture habitée à l'époque",
+      "labelEn": "Skara Brae : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
+      "r2Url": "media/sujets/S-14/S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
+      "code": "15 · Aîné, mère enceint.",
+      "fileName": "S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)",
+      "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "r2Url": "media/sujets/S-14/S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "code": "16 · Le passage couvert",
+      "fileName": "S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique",
+      "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
+      "r2Url": "media/sujets/S-14/S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
+      "code": "17 · William Watt",
+      "fileName": "S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
       "featured": false,
       "stage": "6 - Archives & Heritage",
       "pixelType": "Reconstitution HD",
@@ -11994,6 +12324,28 @@ const EXTRA_SHOTS = {
       "pixelType": "Reconstitution HD",
       "labelFr": "Galeries souterraines creusées dans le tuf sous Ani : pressoir à huile de lin, jarres à grain et citernes fraîches",
       "labelEn": "Galeries souterraines creusées dans le tuf sous Ani : pressoir à huile de lin, jarres à grain et citernes fraîches"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-09-ruines-ani-vie-materielle-gestes-quotidi.jpg",
+      "r2Url": "media/sujets/S-03/S03-09-ruines-ani-vie-materielle-gestes-quotidi.jpg",
+      "code": "09 · Ruines d'Ani",
+      "fileName": "S03-09-ruines-ani-vie-materielle-gestes-quotidi.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Les Ruines d'Ani : Vie matérielle, gestes quotidiens et architecture habitée à l'époque",
+      "labelEn": "Les Ruines d'Ani : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-10-ruines-ani-reconstitution-documentaire-f.jpg",
+      "r2Url": "media/sujets/S-03/S03-10-ruines-ani-reconstitution-documentaire-f.jpg",
+      "code": "10 · Ruines d'Ani",
+      "fileName": "S03-10-ruines-ani-reconstitution-documentaire-f.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Les Ruines d'Ani : Reconstitution documentaire fidèle aux sources archéologiques",
+      "labelEn": "Les Ruines d'Ani : Reconstitution documentaire fidèle aux sources archéologiques"
     }
   ],
   "cahokia": [
@@ -12053,10 +12405,21 @@ const EXTRA_SHOTS = {
       "labelEn": "Les Tertres de Cahokia : Transport des matériaux et voies d'acheminement traditionnelles"
     },
     {
-      "driveId": "media/sujets/S-05/S05-06-rassemblement-grand-plaza-nivelee-cahoki.jpg",
-      "r2Url": "media/sujets/S-05/S05-06-rassemblement-grand-plaza-nivelee-cahoki.jpg",
-      "code": "06 · ★ Dignitaires",
-      "fileName": "S05-06-rassemblement-grand-plaza-nivelee-cahoki.jpg",
+      "driveId": "media/sujets/S-05/S05-06-tertres-cahokia-savoir-faire-technique-o.jpg",
+      "r2Url": "media/sujets/S-05/S05-06-tertres-cahokia-savoir-faire-technique-o.jpg",
+      "code": "06 · Tertres de Cahokia",
+      "fileName": "S05-06-tertres-cahokia-savoir-faire-technique-o.jpg",
+      "featured": false,
+      "stage": "3 - Construction & Ingenierie",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Les Tertres de Cahokia : Savoir-faire technique et outillage historique attesté",
+      "labelEn": "Les Tertres de Cahokia : Savoir-faire technique et outillage historique attesté"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-07-rassemblement-grand-plaza-nivelee-cahoki.jpg",
+      "r2Url": "media/sujets/S-05/S05-07-rassemblement-grand-plaza-nivelee-cahoki.jpg",
+      "code": "07 · ★ Dignitaires",
+      "fileName": "S05-07-rassemblement-grand-plaza-nivelee-cahoki.jpg",
       "featured": true,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -12064,10 +12427,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Rassemblement sur la Grand Plaza nivelée de Cahokia : dignitaires sur la terrasse haute et joueurs de disque en pierre chunkey"
     },
     {
-      "driveId": "media/sujets/S-05/S05-07-foyer-domestique-cahokia-mouture-mais-ni.jpg",
-      "r2Url": "media/sujets/S-05/S05-07-foyer-domestique-cahokia-mouture-mais-ni.jpg",
-      "code": "07 · Foyer domestique",
-      "fileName": "S05-07-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+      "driveId": "media/sujets/S-05/S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+      "r2Url": "media/sujets/S-05/S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
+      "code": "08 · Foyer domestique",
+      "fileName": "S05-08-foyer-domestique-cahokia-mouture-mais-ni.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -12075,10 +12438,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Foyer domestique à Cahokia : mouture du maïs nixtamalisé, courges rôties, graines de tournesol et poisson-chat fumé"
     },
     {
-      "driveId": "media/sujets/S-05/S05-08-tertres-cahokia-vie-familiale-intergener.jpg",
-      "r2Url": "media/sujets/S-05/S05-08-tertres-cahokia-vie-familiale-intergener.jpg",
-      "code": "08 · Tertres de Cahokia",
-      "fileName": "S05-08-tertres-cahokia-vie-familiale-intergener.jpg",
+      "driveId": "media/sujets/S-05/S05-09-tertres-cahokia-vie-familiale-intergener.jpg",
+      "r2Url": "media/sujets/S-05/S05-09-tertres-cahokia-vie-familiale-intergener.jpg",
+      "code": "09 · Tertres de Cahokia",
+      "fileName": "S05-09-tertres-cahokia-vie-familiale-intergener.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -12086,10 +12449,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Les Tertres de Cahokia : Vie familiale intergénérationnelle dans le cadre authentique d'époque"
     },
     {
-      "driveId": "media/sujets/S-05/S05-09-tertres-cahokia-reconstitution-documenta.jpg",
-      "r2Url": "media/sujets/S-05/S05-09-tertres-cahokia-reconstitution-documenta.jpg",
-      "code": "09 · Tertres de Cahokia",
-      "fileName": "S05-09-tertres-cahokia-reconstitution-documenta.jpg",
+      "driveId": "media/sujets/S-05/S05-10-tertres-cahokia-reconstitution-documenta.jpg",
+      "r2Url": "media/sujets/S-05/S05-10-tertres-cahokia-reconstitution-documenta.jpg",
+      "code": "10 · Tertres de Cahokia",
+      "fileName": "S05-10-tertres-cahokia-reconstitution-documenta.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
