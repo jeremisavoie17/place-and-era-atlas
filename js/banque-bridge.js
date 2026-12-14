@@ -7652,10 +7652,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Traversee a gue d'une riviere : roues demontees flottant sous la charrette en radeau"
       },
       {
-        "driveId": "media/sujets/S-96/S96-03-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
-        "r2Url": "media/sujets/S-96/S96-03-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
-        "code": "03 · ★ Lots riverains e.",
-        "fileName": "S96-03-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
+        "driveId": "media/sujets/S-96/S96-03-charron-metis-assemblant-roue-charrette.jpg",
+        "r2Url": "media/sujets/S-96/S96-03-charron-metis-assemblant-roue-charrette.jpg",
+        "code": "03 · Charron Metis asse.",
+        "fileName": "S96-03-charron-metis-assemblant-roue-charrette.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Charron Metis assemblant une roue de charrette en chene cheville sans aucun fer",
+        "labelEn": "Charron Metis assemblant une roue de charrette en chene cheville sans aucun fer"
+      },
+      {
+        "driveId": "media/sujets/S-96/S96-04-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
+        "r2Url": "media/sujets/S-96/S96-04-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
+        "code": "04 · ★ Lots riverains e.",
+        "fileName": "S96-04-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -7663,10 +7674,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Riviere Saskatchewan Sud a Batoche (1880) : lots riverains etroits et prairie"
       },
       {
-        "driveId": "media/sujets/S-96/S96-04-guides-familles-metis-capot-laine-ceintu.jpg",
-        "r2Url": "media/sujets/S-96/S96-04-guides-familles-metis-capot-laine-ceintu.jpg",
-        "code": "04 · Guides et familles",
-        "fileName": "S96-04-guides-familles-metis-capot-laine-ceintu.jpg",
+        "driveId": "media/sujets/S-96/S96-05-guides-familles-metis-capot-laine-ceintu.jpg",
+        "r2Url": "media/sujets/S-96/S96-05-guides-familles-metis-capot-laine-ceintu.jpg",
+        "code": "05 · Guides et familles",
+        "fileName": "S96-05-guides-familles-metis-capot-laine-ceintu.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7674,10 +7685,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Guides et familles Metis en capot de laine et ceinture flechee a Batoche"
       },
       {
-        "driveId": "media/sujets/S-96/S96-05-ligature-jantes-cuir-vert-bison-shaganap.jpg",
-        "r2Url": "media/sujets/S-96/S96-05-ligature-jantes-cuir-vert-bison-shaganap.jpg",
-        "code": "05 · Ligature des jantes",
-        "fileName": "S96-05-ligature-jantes-cuir-vert-bison-shaganap.jpg",
+        "driveId": "media/sujets/S-96/S96-06-ligature-jantes-cuir-vert-bison-shaganap.jpg",
+        "r2Url": "media/sujets/S-96/S96-06-ligature-jantes-cuir-vert-bison-shaganap.jpg",
+        "code": "06 · Ligature des jantes",
+        "fileName": "S96-06-ligature-jantes-cuir-vert-bison-shaganap.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7685,10 +7696,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Ligature des jantes en cuir vert de bison shaganappi et essieu de bois"
       },
       {
-        "driveId": "media/sujets/S-96/S96-06-maison-metisse-pieces-pieces-blanchie-ch.jpg",
-        "r2Url": "media/sujets/S-96/S96-06-maison-metisse-pieces-pieces-blanchie-ch.jpg",
-        "code": "06 · Maison Metisse",
-        "fileName": "S96-06-maison-metisse-pieces-pieces-blanchie-ch.jpg",
+        "driveId": "media/sujets/S-96/S96-07-maison-metisse-pieces-pieces-blanchie-ch.jpg",
+        "r2Url": "media/sujets/S-96/S96-07-maison-metisse-pieces-pieces-blanchie-ch.jpg",
+        "code": "07 · Maison Metisse",
+        "fileName": "S96-07-maison-metisse-pieces-pieces-blanchie-ch.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7696,10 +7707,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Maison Metisse en pieces sur pieces blanchie a la chaux sur la rive de Batoche"
       },
       {
-        "driveId": "media/sujets/S-96/S96-07-cuisine-familiale-metisse-cuisson-banniq.jpg",
-        "r2Url": "media/sujets/S-96/S96-07-cuisine-familiale-metisse-cuisson-banniq.jpg",
-        "code": "07 · Cuisine familiale.",
-        "fileName": "S96-07-cuisine-familiale-metisse-cuisson-banniq.jpg",
+        "driveId": "media/sujets/S-96/S96-08-cuisine-familiale-metisse-cuisson-banniq.jpg",
+        "r2Url": "media/sujets/S-96/S96-08-cuisine-familiale-metisse-cuisson-banniq.jpg",
+        "code": "08 · Cuisine familiale.",
+        "fileName": "S96-08-cuisine-familiale-metisse-cuisson-banniq.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7707,10 +7718,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Cuisine familiale Metisse : cuisson de la bannique, pemmican et the autour du poele"
       },
       {
-        "driveId": "media/sujets/S-96/S96-08-soiree-communautaire-batoche-violon-trad.jpg",
-        "r2Url": "media/sujets/S-96/S96-08-soiree-communautaire-batoche-violon-trad.jpg",
-        "code": "08 · Violon traditionnel",
-        "fileName": "S96-08-soiree-communautaire-batoche-violon-trad.jpg",
+        "driveId": "media/sujets/S-96/S96-09-soiree-communautaire-batoche-violon-trad.jpg",
+        "r2Url": "media/sujets/S-96/S96-09-soiree-communautaire-batoche-violon-trad.jpg",
+        "code": "09 · Violon traditionnel",
+        "fileName": "S96-09-soiree-communautaire-batoche-violon-trad.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7718,10 +7729,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Soiree communautaire a Batoche : violon traditionnel et gigue de la riviere Rouge"
       },
       {
-        "driveId": "media/sujets/S-96/S96-09-empreinte-historique-prairie-sillons-pro.jpg",
-        "r2Url": "media/sujets/S-96/S96-09-empreinte-historique-prairie-sillons-pro.jpg",
-        "code": "09 · Sillons profonds",
-        "fileName": "S96-09-empreinte-historique-prairie-sillons-pro.jpg",
+        "driveId": "media/sujets/S-96/S96-10-empreinte-historique-prairie-sillons-pro.jpg",
+        "r2Url": "media/sujets/S-96/S96-10-empreinte-historique-prairie-sillons-pro.jpg",
+        "code": "10 · Sillons profonds",
+        "fileName": "S96-10-empreinte-historique-prairie-sillons-pro.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
