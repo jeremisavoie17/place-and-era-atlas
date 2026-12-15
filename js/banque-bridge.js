@@ -7265,7 +7265,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 26
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-68/S68-01-meules-foin-rotation-triennale-champs-au.jpg",
+        "r2Url": "media/sujets/S-68/S68-01-meules-foin-rotation-triennale-champs-au.jpg",
+        "code": "01 · ★ Meules de foin",
+        "fileName": "S68-01-meules-foin-rotation-triennale-champs-au.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Meules de foin et rotation triennale des champs autour du village",
+        "labelEn": "Meules de foin et rotation triennale des champs autour du village"
+      },
+      {
+        "driveId": "media/sujets/S-68/S68-02-crue-fertile-nil-deposant-limon-noir.jpg",
+        "r2Url": "media/sujets/S-68/S68-02-crue-fertile-nil-deposant-limon-noir.jpg",
+        "code": "02 · Crue fertile",
+        "fileName": "S68-02-crue-fertile-nil-deposant-limon-noir.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Crue fertile du Nil deposant le limon noir sur les parcelles endiguees",
+        "labelEn": "Crue fertile du Nil deposant le limon noir sur les parcelles endiguees"
+      },
+      {
+        "driveId": "media/sujets/S-68/S68-03-laboureur-egyptien-guidant-araire-bois-t.jpg",
+        "r2Url": "media/sujets/S-68/S68-03-laboureur-egyptien-guidant-araire-bois-t.jpg",
+        "code": "03 · Laboureur egyptien.",
+        "fileName": "S68-03-laboureur-egyptien-guidant-araire-bois-t.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Laboureur egyptien guidant un araire en bois tire par deux vaches",
+        "labelEn": "Laboureur egyptien guidant un araire en bois tire par deux vaches"
+      },
+      {
+        "driveId": "media/sujets/S-68/S68-04-moisson-orge-egypte-antique-faucille-boi.jpg",
+        "r2Url": "media/sujets/S-68/S68-04-moisson-orge-egypte-antique-faucille-boi.jpg",
+        "code": "04 · Moisson de l'orge",
+        "fileName": "S68-04-moisson-orge-egypte-antique-faucille-boi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Moisson de l'orge en Egypte antique a la faucille de bois garnie de silex",
+        "labelEn": "Moisson de l'orge en Egypte antique a la faucille de bois garnie de silex"
+      },
+      {
+        "driveId": "media/sujets/S-68/S68-05-laboureur-medieval-ouvrant-sol-lourd-cha.jpg",
+        "r2Url": "media/sujets/S-68/S68-05-laboureur-medieval-ouvrant-sol-lourd-cha.jpg",
+        "code": "05 · Laboureur medieval.",
+        "fileName": "S68-05-laboureur-medieval-ouvrant-sol-lourd-cha.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Laboureur medieval ouvrant un sol lourd a la charrue a roues et versoir",
+        "labelEn": "Laboureur medieval ouvrant un sol lourd a la charrue a roues et versoir"
+      },
+      {
+        "driveId": "media/sujets/S-68/S68-06-semailles-volee-depuis-tablier-lin-sillo.jpg",
+        "r2Url": "media/sujets/S-68/S68-06-semailles-volee-depuis-tablier-lin-sillo.jpg",
+        "code": "06 · Semailles",
+        "fileName": "S68-06-semailles-volee-depuis-tablier-lin-sillo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Semailles a la volee depuis un tablier de lin sur les sillons frais",
+        "labelEn": "Semailles a la volee depuis un tablier de lin sur les sillons frais"
+      },
+      {
+        "driveId": "media/sujets/S-68/S68-07-fauchage-bles-ete-faucille-fer-liage.jpg",
+        "r2Url": "media/sujets/S-68/S68-07-fauchage-bles-ete-faucille-fer-liage.jpg",
+        "code": "07 · Fauchage des bles",
+        "fileName": "S68-07-fauchage-bles-ete-faucille-fer-liage.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Fauchage des bles d'ete a la faucille de fer et liage des gerbes",
+        "labelEn": "Fauchage des bles d'ete a la faucille de fer et liage des gerbes"
+      },
+      {
+        "driveId": "media/sujets/S-68/S68-08-battage-gerbes-fleau-articule-bois-aire.jpg",
+        "r2Url": "media/sujets/S-68/S68-08-battage-gerbes-fleau-articule-bois-aire.jpg",
+        "code": "08 · Battage des gerbes",
+        "fileName": "S68-08-battage-gerbes-fleau-articule-bois-aire.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Battage des gerbes au fleau articule en bois sur l'aire de la grange",
+        "labelEn": "Battage des gerbes au fleau articule en bois sur l'aire de la grange"
+      },
+      {
+        "driveId": "media/sujets/S-68/S68-09-vannage-grain-grand-van-osier-courant.jpg",
+        "r2Url": "media/sujets/S-68/S68-09-vannage-grain-grand-van-osier-courant.jpg",
+        "code": "09 · Vannage du grain",
+        "fileName": "S68-09-vannage-grain-grand-van-osier-courant.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vannage du grain au grand van d'osier dans le courant d'air",
+        "labelEn": "Vannage du grain au grand van d'osier dans le courant d'air"
+      },
+      {
+        "driveId": "media/sujets/S-68/S68-10-soc-fer-forge-faucille-fleau-bois.jpg",
+        "r2Url": "media/sujets/S-68/S68-10-soc-fer-forge-faucille-fleau-bois.jpg",
+        "code": "10 · Soc en fer",
+        "fileName": "S68-10-soc-fer-forge-faucille-fleau-bois.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Soc en fer forge, faucille, fleau en bois et gerbe de ble ancien",
+        "labelEn": "Soc en fer forge, faucille, fleau en bois et gerbe de ble ancien"
+      }
+    ],
     "code": "S-68",
     "title": "Agriculture",
     "collection": "Vie quotidienne & Métiers",
@@ -7804,7 +7915,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 16
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-69/S69-01-jeune-apprenti-menuisier-apprenant-rabot.jpg",
+        "r2Url": "media/sujets/S-69/S69-01-jeune-apprenti-menuisier-apprenant-rabot.jpg",
+        "code": "01 · Jeune apprenti men.",
+        "fileName": "S69-01-jeune-apprenti-menuisier-apprenant-rabot.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Jeune apprenti menuisier apprenant le rabot a main a l'etabli",
+        "labelEn": "Jeune apprenti menuisier apprenant le rabot a main a l'etabli"
+      },
+      {
+        "driveId": "media/sujets/S-69/S69-02-chemin-ecole-villageois-pierre-1820-enfa.jpg",
+        "r2Url": "media/sujets/S-69/S69-02-chemin-ecole-villageois-pierre-1820-enfa.jpg",
+        "code": "02 · ★ Enfants en sabots",
+        "fileName": "S69-02-chemin-ecole-villageois-pierre-1820-enfa.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chemin d'ecole villageois en pierre vers 1820 : enfants en sabots",
+        "labelEn": "Chemin d'ecole villageois en pierre vers 1820 : enfants en sabots"
+      },
+      {
+        "driveId": "media/sujets/S-69/S69-03-maitre-ecole-taillant-plume-oie-canif.jpg",
+        "r2Url": "media/sujets/S-69/S69-03-maitre-ecole-taillant-plume-oie-canif.jpg",
+        "code": "03 · Maitre d'ecole tai.",
+        "fileName": "S69-03-maitre-ecole-taillant-plume-oie-canif.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maitre d'ecole taillant une plume d'oie au canif devant son pupitre",
+        "labelEn": "Maitre d'ecole taillant une plume d'oie au canif devant son pupitre"
+      },
+      {
+        "driveId": "media/sujets/S-69/S69-04-bancs-chene-petite-ecole-rurale-ecriture.jpg",
+        "r2Url": "media/sujets/S-69/S69-04-bancs-chene-petite-ecole-rurale-ecriture.jpg",
+        "code": "04 · Ecriture sur ardoi.",
+        "fileName": "S69-04-bancs-chene-petite-ecole-rurale-ecriture.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Bancs de chene d'une petite ecole rurale : ecriture sur ardoises",
+        "labelEn": "Bancs de chene d'une petite ecole rurale : ecriture sur ardoises"
+      },
+      {
+        "driveId": "media/sujets/S-69/S69-05-gros-plan-abecedaire-imprime-papier-chif.jpg",
+        "r2Url": "media/sujets/S-69/S69-05-gros-plan-abecedaire-imprime-papier-chif.jpg",
+        "code": "05 · Gros plan",
+        "fileName": "S69-05-gros-plan-abecedaire-imprime-papier-chif.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Gros plan : abecedaire imprime sur papier chiffon, plume et encrier",
+        "labelEn": "Gros plan : abecedaire imprime sur papier chiffon, plume et encrier"
+      },
+      {
+        "driveId": "media/sujets/S-69/S69-06-tableau-noir-chevalet-boulier-bois-calcu.jpg",
+        "r2Url": "media/sujets/S-69/S69-06-tableau-noir-chevalet-boulier-bois-calcu.jpg",
+        "code": "06 · Tableau noir",
+        "fileName": "S69-06-tableau-noir-chevalet-boulier-bois-calcu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Tableau noir sur chevalet et boulier en bois pour le calcul",
+        "labelEn": "Tableau noir sur chevalet et boulier en bois pour le calcul"
+      },
+      {
+        "driveId": "media/sujets/S-69/S69-07-jeune-fille-apprenant-rouet-couture-lin.jpg",
+        "r2Url": "media/sujets/S-69/S69-07-jeune-fille-apprenant-rouet-couture-lin.jpg",
+        "code": "07 · Jeune fille appren.",
+        "fileName": "S69-07-jeune-fille-apprenant-rouet-couture-lin.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Jeune fille apprenant le rouet et la couture du lin a la lumiere du jour",
+        "labelEn": "Jeune fille apprenant le rouet et la couture du lin a la lumiere du jour"
+      },
+      {
+        "driveId": "media/sujets/S-69/S69-08-jeux-enfants-cour-terre-battue-cerceaux.jpg",
+        "r2Url": "media/sujets/S-69/S69-08-jeux-enfants-cour-terre-battue-cerceaux.jpg",
+        "code": "08 · Cerceaux de bois",
+        "fileName": "S69-08-jeux-enfants-cour-terre-battue-cerceaux.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Jeux d'enfants dans la cour en terre battue : cerceaux de bois et billes",
+        "labelEn": "Jeux d'enfants dans la cour en terre battue : cerceaux de bois et billes"
+      },
+      {
+        "driveId": "media/sujets/S-69/S69-09-lecture-familiale-soir-autour-almanach-c.jpg",
+        "r2Url": "media/sujets/S-69/S69-09-lecture-familiale-soir-autour-almanach-c.jpg",
+        "code": "09 · Lecture familiale",
+        "fileName": "S69-09-lecture-familiale-soir-autour-almanach-c.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lecture familiale du soir autour d'un almanach colporte pres de l'atre",
+        "labelEn": "Lecture familiale du soir autour d'un almanach colporte pres de l'atre"
+      },
+      {
+        "driveId": "media/sujets/S-69/S69-10-pupitre-bois-patine-ardoise-craie-cahier.jpg",
+        "r2Url": "media/sujets/S-69/S69-10-pupitre-bois-patine-ardoise-craie-cahier.jpg",
+        "code": "10 · Pupitre en bois",
+        "fileName": "S69-10-pupitre-bois-patine-ardoise-craie-cahier.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pupitre en bois patine, ardoise a craie et cahier calligraphie a la plume",
+        "labelEn": "Pupitre en bois patine, ardoise a craie et cahier calligraphie a la plume"
+      }
+    ],
     "code": "S-69",
     "title": "Enfance et éducation",
     "collection": "Vie quotidienne & Métiers",
