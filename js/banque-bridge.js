@@ -7674,7 +7674,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 30
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-66/S66-01-allumeur-reverberes-tricorne-hissant-sa.jpg",
+        "r2Url": "media/sujets/S-66/S66-01-allumeur-reverberes-tricorne-hissant-sa.jpg",
+        "code": "01 · Allumeur de reverb.",
+        "fileName": "S66-01-allumeur-reverberes-tricorne-hissant-sa.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Allumeur de reverberes en tricorne hissant sa lanterne au crepuscule",
+        "labelEn": "Allumeur de reverberes en tricorne hissant sa lanterne au crepuscule"
+      },
+      {
+        "driveId": "media/sujets/S-66/S66-02-atelier-romain-moulant-lampes-huile-terr.jpg",
+        "r2Url": "media/sujets/S-66/S66-02-atelier-romain-moulant-lampes-huile-terr.jpg",
+        "code": "02 · ★ Atelier romain m.",
+        "fileName": "S66-02-atelier-romain-moulant-lampes-huile-terr.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier romain moulant des lampes a huile en terre cuite a bec",
+        "labelEn": "Atelier romain moulant des lampes a huile en terre cuite a bec"
+      },
+      {
+        "driveId": "media/sujets/S-66/S66-03-remplissage-lampe-bronze-huile-olive-mec.jpg",
+        "r2Url": "media/sujets/S-66/S66-03-remplissage-lampe-bronze-huile-olive-mec.jpg",
+        "code": "03 · Remplissage d'une.",
+        "fileName": "S66-03-remplissage-lampe-bronze-huile-olive-mec.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Remplissage d'une lampe en bronze a l'huile d'olive et meche de lin",
+        "labelEn": "Remplissage d'une lampe en bronze a l'huile d'olive et meche de lin"
+      },
+      {
+        "driveId": "media/sujets/S-66/S66-04-torche-resineuse-fer-forge-eclairant-cou.jpg",
+        "r2Url": "media/sujets/S-66/S66-04-torche-resineuse-fer-forge-eclairant-cou.jpg",
+        "code": "04 · Torche resineuse",
+        "fileName": "S66-04-torche-resineuse-fer-forge-eclairant-cou.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Torche resineuse en fer forge eclairant une cour de pierre medievale",
+        "labelEn": "Torche resineuse en fer forge eclairant une cour de pierre medievale"
+      },
+      {
+        "driveId": "media/sujets/S-66/S66-05-artisan-chandelier-trempant-meches-coton.jpg",
+        "r2Url": "media/sujets/S-66/S66-05-artisan-chandelier-trempant-meches-coton.jpg",
+        "code": "05 · Artisan chandelier.",
+        "fileName": "S66-05-artisan-chandelier-trempant-meches-coton.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Artisan chandelier trempant des meches de coton dans le suif fondu",
+        "labelEn": "Artisan chandelier trempant des meches de coton dans le suif fondu"
+      },
+      {
+        "driveId": "media/sujets/S-66/S66-06-cire-abeille-coulee-cuillere-cierges-ate.jpg",
+        "r2Url": "media/sujets/S-66/S66-06-cire-abeille-coulee-cuillere-cierges-ate.jpg",
+        "code": "06 · Cire d'abeille cou.",
+        "fileName": "S66-06-cire-abeille-coulee-cuillere-cierges-ate.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cire d'abeille coulee a la cuillere sur des cierges dans un atelier",
+        "labelEn": "Cire d'abeille coulee a la cuillere sur des cierges dans un atelier"
+      },
+      {
+        "driveId": "media/sujets/S-66/S66-07-lecture-soir-chandelle-mouchettes-laiton.jpg",
+        "r2Url": "media/sujets/S-66/S66-07-lecture-soir-chandelle-mouchettes-laiton.jpg",
+        "code": "07 · Lecture du soir",
+        "fileName": "S66-07-lecture-soir-chandelle-mouchettes-laiton.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lecture du soir a la chandelle avec mouchettes en laiton sur bureau",
+        "labelEn": "Lecture du soir a la chandelle avec mouchettes en laiton sur bureau"
+      },
+      {
+        "driveId": "media/sujets/S-66/S66-08-installation-reverbere-huile-reflecteur.jpg",
+        "r2Url": "media/sujets/S-66/S66-08-installation-reverbere-huile-reflecteur.jpg",
+        "code": "08 · Installation d'un.",
+        "fileName": "S66-08-installation-reverbere-huile-reflecteur.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Installation d'un reverbere a huile et reflecteur argente a Paris (1765)",
+        "labelEn": "Installation d'un reverbere a huile et reflecteur argente a Paris (1765)"
+      },
+      {
+        "driveId": "media/sujets/S-66/S66-09-veillee-paysanne-coin-atre-eclairee-lamp.jpg",
+        "r2Url": "media/sujets/S-66/S66-09-veillee-paysanne-coin-atre-eclairee-lamp.jpg",
+        "code": "09 · Veillee paysanne",
+        "fileName": "S66-09-veillee-paysanne-coin-atre-eclairee-lamp.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Veillee paysanne au coin de l'atre eclairee d'une lampe a graisse",
+        "labelEn": "Veillee paysanne au coin de l'atre eclairee d'une lampe a graisse"
+      },
+      {
+        "driveId": "media/sujets/S-66/S66-10-evolution-table-bois-lampe-argile-bougeo.jpg",
+        "r2Url": "media/sujets/S-66/S66-10-evolution-table-bois-lampe-argile-bougeo.jpg",
+        "code": "10 · Lampe en argile,",
+        "fileName": "S66-10-evolution-table-bois-lampe-argile-bougeo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Evolution sur table de bois : lampe en argile, bougeoir et lanterne",
+        "labelEn": "Evolution sur table de bois : lampe en argile, bougeoir et lanterne"
+      }
+    ],
     "code": "S-66",
     "title": "Éclairage",
     "collection": "Vie quotidienne & Métiers",
@@ -7712,7 +7823,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 17
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-67/S67-01-etuve-urbaine-medievale-baquets-cercles.jpg",
+        "r2Url": "media/sujets/S-67/S67-01-etuve-urbaine-medievale-baquets-cercles.jpg",
+        "code": "01 · ★ Etuve urbaine me.",
+        "fileName": "S67-01-etuve-urbaine-medievale-baquets-cercles.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Etuve urbaine medievale : baquets cercles en chene et vapeur d'herbes",
+        "labelEn": "Etuve urbaine medievale : baquets cercles en chene et vapeur d'herbes"
+      },
+      {
+        "driveId": "media/sujets/S-67/S67-02-sol-hypocauste-romain-pilettes-briques-c.jpg",
+        "r2Url": "media/sujets/S-67/S67-02-sol-hypocauste-romain-pilettes-briques-c.jpg",
+        "code": "02 · Pilettes de briques",
+        "fileName": "S67-02-sol-hypocauste-romain-pilettes-briques-c.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sous-sol d'hypocauste romain : pilettes de briques chauffant les thermes",
+        "labelEn": "Sous-sol d'hypocauste romain : pilettes de briques chauffant les thermes"
+      },
+      {
+        "driveId": "media/sujets/S-67/S67-03-salle-tiede-tepidarium-voutes-enduites-b.jpg",
+        "r2Url": "media/sujets/S-67/S67-03-salle-tiede-tepidarium-voutes-enduites-b.jpg",
+        "code": "03 · Salle tiede tepida.",
+        "fileName": "S67-03-salle-tiede-tepidarium-voutes-enduites-b.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Salle tiede tepidarium aux voutes enduites et bassins de marbre",
+        "labelEn": "Salle tiede tepidarium aux voutes enduites et bassins de marbre"
+      },
+      {
+        "driveId": "media/sujets/S-67/S67-04-usage-strigile-courbe-bronze-fiole-huile.jpg",
+        "r2Url": "media/sujets/S-67/S67-04-usage-strigile-courbe-bronze-fiole-huile.jpg",
+        "code": "04 · Usage du strigile",
+        "fileName": "S67-04-usage-strigile-courbe-bronze-fiole-huile.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Usage du strigile courbé en bronze et fiole d'huile d'olive aryballos",
+        "labelEn": "Usage du strigile courbé en bronze et fiole d'huile d'olive aryballos"
+      },
+      {
+        "driveId": "media/sujets/S-67/S67-05-latrines-publiques-romaines-pierre-rigol.jpg",
+        "r2Url": "media/sujets/S-67/S67-05-latrines-publiques-romaines-pierre-rigol.jpg",
+        "code": "05 · Latrines publiques.",
+        "fileName": "S67-05-latrines-publiques-romaines-pierre-rigol.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Latrines publiques romaines en pierre avec rigole d'eau vive",
+        "labelEn": "Latrines publiques romaines en pierre avec rigole d'eau vive"
+      },
+      {
+        "driveId": "media/sujets/S-67/S67-06-cuisson-savon-huile-olive-soude-vegetale.jpg",
+        "r2Url": "media/sujets/S-67/S67-06-cuisson-savon-huile-olive-soude-vegetale.jpg",
+        "code": "06 · Cuisson du savon",
+        "fileName": "S67-06-cuisson-savon-huile-olive-soude-vegetale.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cuisson du savon a l'huile d'olive et soude vegetale en chaudron",
+        "labelEn": "Cuisson du savon a l'huile d'olive et soude vegetale en chaudron"
+      },
+      {
+        "driveId": "media/sujets/S-67/S67-07-coulage-lessive-cuvier-bois-travers-drap.jpg",
+        "r2Url": "media/sujets/S-67/S67-07-coulage-lessive-cuvier-bois-travers-drap.jpg",
+        "code": "07 · Coulage",
+        "fileName": "S67-07-coulage-lessive-cuvier-bois-travers-drap.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Coulage de la lessive au cuvier de bois a travers un drap de cendre",
+        "labelEn": "Coulage de la lessive au cuvier de bois a travers un drap de cendre"
+      },
+      {
+        "driveId": "media/sujets/S-67/S67-08-lavandieres-agenouillees-lavoir-pierre-b.jpg",
+        "r2Url": "media/sujets/S-67/S67-08-lavandieres-agenouillees-lavoir-pierre-b.jpg",
+        "code": "08 · Lavandieres agenou.",
+        "fileName": "S67-08-lavandieres-agenouillees-lavoir-pierre-b.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lavandieres agenouillees au lavoir de pierre avec battoirs en bois (1750)",
+        "labelEn": "Lavandieres agenouillees au lavoir de pierre avec battoirs en bois (1750)"
+      },
+      {
+        "driveId": "media/sujets/S-67/S67-09-sechage-draps-lin-blanc-bord-riviere.jpg",
+        "r2Url": "media/sujets/S-67/S67-09-sechage-draps-lin-blanc-bord-riviere.jpg",
+        "code": "09 · Sechage des draps",
+        "fileName": "S67-09-sechage-draps-lin-blanc-bord-riviere.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sechage des draps de lin blanc sur les pres au bord de la riviere",
+        "labelEn": "Sechage des draps de lin blanc sur les pres au bord de la riviere"
+      },
+      {
+        "driveId": "media/sujets/S-67/S67-10-broc-bassin-aiguiere-etain-pain-savon.jpg",
+        "r2Url": "media/sujets/S-67/S67-10-broc-bassin-aiguiere-etain-pain-savon.jpg",
+        "code": "10 · Broc et bassin",
+        "fileName": "S67-10-broc-bassin-aiguiere-etain-pain-savon.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Broc et bassin d'aiguiere en etain avec pain de savon sur coffre",
+        "labelEn": "Broc et bassin d'aiguiere en etain avec pain de savon sur coffre"
+      }
+    ],
     "code": "S-67",
     "title": "Hygiène",
     "collection": "Vie quotidienne & Métiers",
