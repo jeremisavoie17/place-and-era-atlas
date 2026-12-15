@@ -5034,7 +5034,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 24
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-32/S32-01-extraction-ciseau-fer-sacs-cuir-galerie.jpg",
+        "r2Url": "media/sujets/S-32/S32-01-extraction-ciseau-fer-sacs-cuir-galerie.jpg",
+        "code": "01 · Extraction au cise.",
+        "fileName": "S32-01-extraction-ciseau-fer-sacs-cuir-galerie.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Extraction au ciseau de fer et sacs de cuir dans une galerie du Cerro Rico",
+        "labelEn": "Extraction au ciseau de fer et sacs de cuir dans une galerie du Cerro Rico"
+      },
+      {
+        "driveId": "media/sujets/S-32/S32-02-vue-ensemble-potosi-1600-pied-montagne.jpg",
+        "r2Url": "media/sujets/S-32/S32-02-vue-ensemble-potosi-1600-pied-montagne.jpg",
+        "code": "02 · ★ Vue d'ensemble",
+        "fileName": "S32-02-vue-ensemble-potosi-1600-pied-montagne.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vue d'ensemble de Potosi vers 1600 au pied de la montagne d'argent",
+        "labelEn": "Vue d'ensemble de Potosi vers 1600 au pied de la montagne d'argent"
+      },
+      {
+        "driveId": "media/sujets/S-32/S32-03-cone-ocre-rouge-cerro-rico-dominant.jpg",
+        "r2Url": "media/sujets/S-32/S32-03-cone-ocre-rouge-cerro-rico-dominant.jpg",
+        "code": "03 · Cône ocre-rouge",
+        "fileName": "S32-03-cone-ocre-rouge-cerro-rico-dominant.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cône ocre-rouge du Cerro Rico dominant le haut plateau andin a 4 000 m",
+        "labelEn": "Cône ocre-rouge du Cerro Rico dominant le haut plateau andin a 4 000 m"
+      },
+      {
+        "driveId": "media/sujets/S-32/S32-04-mineurs-andins-mitayos-ponchos-laine-dev.jpg",
+        "r2Url": "media/sujets/S-32/S32-04-mineurs-andins-mitayos-ponchos-laine-dev.jpg",
+        "code": "04 · Mineurs andins mit.",
+        "fileName": "S32-04-mineurs-andins-mitayos-ponchos-laine-dev.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mineurs andins mitayos en ponchos de laine devant l'entree d'un boyau",
+        "labelEn": "Mineurs andins mitayos en ponchos de laine devant l'entree d'un boyau"
+      },
+      {
+        "driveId": "media/sujets/S-32/S32-05-moulins-hydrauliques-pierre-ribera-broya.jpg",
+        "r2Url": "media/sujets/S-32/S32-05-moulins-hydrauliques-pierre-ribera-broya.jpg",
+        "code": "05 · Moulins hydrauliqu.",
+        "fileName": "S32-05-moulins-hydrauliques-pierre-ribera-broya.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Moulins hydrauliques en pierre de la Ribera broyant le minerai d'argent",
+        "labelEn": "Moulins hydrauliques en pierre de la Ribera broyant le minerai d'argent"
+      },
+      {
+        "driveId": "media/sujets/S-32/S32-06-foulage-amalgamation-argent-bassins-dall.jpg",
+        "r2Url": "media/sujets/S-32/S32-06-foulage-amalgamation-argent-bassins-dall.jpg",
+        "code": "06 · Foulage et amalgam.",
+        "fileName": "S32-06-foulage-amalgamation-argent-bassins-dall.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Foulage et amalgamation de l'argent dans les bassins dalles d'un ingenio",
+        "labelEn": "Foulage et amalgamation de l'argent dans les bassins dalles d'un ingenio"
+      },
+      {
+        "driveId": "media/sujets/S-32/S32-07-fonte-barres-argent-frappe-marteau-piece.jpg",
+        "r2Url": "media/sujets/S-32/S32-07-fonte-barres-argent-frappe-marteau-piece.jpg",
+        "code": "07 · Fonte des barres",
+        "fileName": "S32-07-fonte-barres-argent-frappe-marteau-piece.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Fonte des barres d'argent et frappe au marteau des pieces de huit reales",
+        "labelEn": "Fonte des barres d'argent et frappe au marteau des pieces de huit reales"
+      },
+      {
+        "driveId": "media/sujets/S-32/S32-08-marche-andin-potosi-femmes-quechuas-pomm.jpg",
+        "r2Url": "media/sujets/S-32/S32-08-marche-andin-potosi-femmes-quechuas-pomm.jpg",
+        "code": "08 · Marche andin",
+        "fileName": "S32-08-marche-andin-potosi-femmes-quechuas-pomm.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Marche andin de Potosi : femmes quechuas, pommes de terre chuño et tissages",
+        "labelEn": "Marche andin de Potosi : femmes quechuas, pommes de terre chuño et tissages"
+      },
+      {
+        "driveId": "media/sujets/S-32/S32-09-caravane-centaines-lamas-repos-charges-b.jpg",
+        "r2Url": "media/sujets/S-32/S32-09-caravane-centaines-lamas-repos-charges-b.jpg",
+        "code": "09 · Caravane de centai.",
+        "fileName": "S32-09-caravane-centaines-lamas-repos-charges-b.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Caravane de centaines de lamas au repos charges de barres d'argent vers Arica",
+        "labelEn": "Caravane de centaines de lamas au repos charges de barres d'argent vers Arica"
+      },
+      {
+        "driveId": "media/sujets/S-32/S32-10-crepuscule-lagunes-artificielles-kari-ka.jpg",
+        "r2Url": "media/sujets/S-32/S32-10-crepuscule-lagunes-artificielles-kari-ka.jpg",
+        "code": "10 · Crepuscule",
+        "fileName": "S32-10-crepuscule-lagunes-artificielles-kari-ka.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Crepuscule sur les lagunes artificielles kari-kari et le sommet du Cerro Rico",
+        "labelEn": "Crepuscule sur les lagunes artificielles kari-kari et le sommet du Cerro Rico"
+      }
+    ],
     "code": "S-32",
     "title": "Mines d’argent de Potosí",
     "collection": "Ressources & Routes du monde",
@@ -5053,7 +5164,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 25
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-31/S31-01-outillage-minier-romain-pics-fer-forge.jpg",
+        "r2Url": "media/sujets/S-31/S31-01-outillage-minier-romain-pics-fer-forge.jpg",
+        "code": "01 · Outillage minier r.",
+        "fileName": "S31-01-outillage-minier-romain-pics-fer-forge.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Outillage minier romain : pics en fer forge, battées en bois et lampes",
+        "labelEn": "Outillage minier romain : pics en fer forge, battées en bois et lampes"
+      },
+      {
+        "driveId": "media/sujets/S-31/S31-02-montagnes-alluvions-rouges-bierzo-avant.jpg",
+        "r2Url": "media/sujets/S-31/S31-02-montagnes-alluvions-rouges-bierzo-avant.jpg",
+        "code": "02 · ★ Montagnes d'allu.",
+        "fileName": "S31-02-montagnes-alluvions-rouges-bierzo-avant.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Montagnes d'alluvions rouges du Bierzo avant l'ouverture des galeries",
+        "labelEn": "Montagnes d'alluvions rouges du Bierzo avant l'ouverture des galeries"
+      },
+      {
+        "driveId": "media/sujets/S-31/S31-03-ingenieur-militaire-romain-verifiant-pen.jpg",
+        "r2Url": "media/sujets/S-31/S31-03-ingenieur-militaire-romain-verifiant-pen.jpg",
+        "code": "03 · Ingenieur militair.",
+        "fileName": "S31-03-ingenieur-militaire-romain-verifiant-pen.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ingenieur militaire romain verifiant la pente d'un canal au chorobate",
+        "labelEn": "Ingenieur militaire romain verifiant la pente d'un canal au chorobate"
+      },
+      {
+        "driveId": "media/sujets/S-31/S31-04-mineurs-creusant-pic-fer-lampe-huile.jpg",
+        "r2Url": "media/sujets/S-31/S31-04-mineurs-creusant-pic-fer-lampe-huile.jpg",
+        "code": "04 · Mineurs creusant",
+        "fileName": "S31-04-mineurs-creusant-pic-fer-lampe-huile.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mineurs creusant au pic de fer et a la lampe a huile une galerie d'eau",
+        "labelEn": "Mineurs creusant au pic de fer et a la lampe a huile une galerie d'eau"
+      },
+      {
+        "driveId": "media/sujets/S-31/S31-05-lacher-eau-grands-reservoirs-superieurs.jpg",
+        "r2Url": "media/sujets/S-31/S31-05-lacher-eau-grands-reservoirs-superieurs.jpg",
+        "code": "05 · Lacher d'eau",
+        "fileName": "S31-05-lacher-eau-grands-reservoirs-superieurs.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lacher d'eau des grands reservoirs superieurs effondrant la falaise rouge",
+        "labelEn": "Lacher d'eau des grands reservoirs superieurs effondrant la falaise rouge"
+      },
+      {
+        "driveId": "media/sujets/S-31/S31-06-lavage-boues-auriferes-rigoles-agogae-ga.jpg",
+        "r2Url": "media/sujets/S-31/S31-06-lavage-boues-auriferes-rigoles-agogae-ga.jpg",
+        "code": "06 · Lavage des boues",
+        "fileName": "S31-06-lavage-boues-auriferes-rigoles-agogae-ga.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lavage des boues auriferes dans les rigoles agogae garnies de bruyere",
+        "labelEn": "Lavage des boues auriferes dans les rigoles agogae garnies de bruyere"
+      },
+      {
+        "driveId": "media/sujets/S-31/S31-07-sechage-brulage-bruyeres-recueillir-pail.jpg",
+        "r2Url": "media/sujets/S-31/S31-07-sechage-brulage-bruyeres-recueillir-pail.jpg",
+        "code": "07 · Sechage et brulage",
+        "fileName": "S31-07-sechage-brulage-bruyeres-recueillir-pail.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sechage et brulage des bruyeres pour recueillir les paillettes d'or pur",
+        "labelEn": "Sechage et brulage des bruyeres pour recueillir les paillettes d'or pur"
+      },
+      {
+        "driveId": "media/sujets/S-31/S31-08-campement-travailleurs-astures-familles.jpg",
+        "r2Url": "media/sujets/S-31/S31-08-campement-travailleurs-astures-familles.jpg",
+        "code": "08 · Pain d'epeautre",
+        "fileName": "S31-08-campement-travailleurs-astures-familles.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Campement des travailleurs astures et familles : pain d'epeautre et foyer",
+        "labelEn": "Campement des travailleurs astures et familles : pain d'epeautre et foyer"
+      },
+      {
+        "driveId": "media/sujets/S-31/S31-09-mules-escorte-romaine-repos-portant-coff.jpg",
+        "r2Url": "media/sujets/S-31/S31-09-mules-escorte-romaine-repos-portant-coff.jpg",
+        "code": "09 · Mules sous escorte",
+        "fileName": "S31-09-mules-escorte-romaine-repos-portant-coff.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mules sous escorte romaine au repos portant les coffres de lingots d'or",
+        "labelEn": "Mules sous escorte romaine au repos portant les coffres de lingots d'or"
+      },
+      {
+        "driveId": "media/sujets/S-31/S31-10-paysage-sculpte-pitons-argile-rouge-chat.jpg",
+        "r2Url": "media/sujets/S-31/S31-10-paysage-sculpte-pitons-argile-rouge-chat.jpg",
+        "code": "10 · Paysage sculpte",
+        "fileName": "S31-10-paysage-sculpte-pitons-argile-rouge-chat.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Paysage sculpte de pitons d'argile rouge et chataigniers de Las Medulas",
+        "labelEn": "Paysage sculpte de pitons d'argile rouge et chataigniers de Las Medulas"
+      }
+    ],
     "code": "S-31",
     "title": "Mines d’or de Las Médulas",
     "collection": "Ressources & Routes du monde",
