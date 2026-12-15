@@ -4210,6 +4210,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Bacs de lixiviation Shanks et tuyauteries en fer de l'usine Humberstone",
         "labelEn": "Bacs de lixiviation Shanks et tuyauteries en fer de l'usine Humberstone"
+      },
+      {
+        "driveId": "media/sujets/S-09/S09-10-ouvriers-pampinos-chemise-toile-chapeau.jpg",
+        "r2Url": "media/sujets/S-09/S09-10-ouvriers-pampinos-chemise-toile-chapeau.jpg",
+        "code": "10 · Ouvriers pampinos",
+        "fileName": "S09-10-ouvriers-pampinos-chemise-toile-chapeau.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ouvriers pampinos en chemise de toile et chapeau devant l'atelier (1935)",
+        "labelEn": "Ouvriers pampinos en chemise de toile et chapeau devant l'atelier (1935)"
       }
     ],
     "code": "S-09",
