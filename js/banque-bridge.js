@@ -4426,6 +4426,28 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Salle de classe communale limousine en 1938 : pupitres en bois et cartes",
         "labelEn": "Salle de classe communale limousine en 1938 : pupitres en bois et cartes"
+      },
+      {
+        "driveId": "media/sujets/S-08/S08-07-vallon-paisible-glane-limousin-pont-pier.jpg",
+        "r2Url": "media/sujets/S-08/S08-07-vallon-paisible-glane-limousin-pont-pier.jpg",
+        "code": "07 · Vallon paisible",
+        "fileName": "S08-07-vallon-paisible-glane-limousin-pont-pier.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vallon paisible de la Glane en Limousin et pont de pierre vers 1938",
+        "labelEn": "Vallon paisible de la Glane en Limousin et pont de pierre vers 1938"
+      },
+      {
+        "driveId": "media/sujets/S-08/S08-08-forgeron-charron-oradour-ajustant-roue-b.jpg",
+        "r2Url": "media/sujets/S-08/S08-08-forgeron-charron-oradour-ajustant-roue-b.jpg",
+        "code": "08 · Forgeron et charron",
+        "fileName": "S08-08-forgeron-charron-oradour-ajustant-roue-b.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Forgeron et charron d'Oradour ajustant une roue en bois cerclée (1938)",
+        "labelEn": "Forgeron et charron d'Oradour ajustant une roue en bois cerclée (1938)"
       }
     ],
     "code": "S-08",
