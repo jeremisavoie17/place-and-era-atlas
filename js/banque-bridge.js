@@ -5462,7 +5462,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 24
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-12/S12-01-chantier-geoglyphe-nasca-retrait-manuel.jpg",
+        "r2Url": "media/sujets/S-12/S12-01-chantier-geoglyphe-nasca-retrait-manuel.jpg",
+        "code": "01 · Retrait manuel",
+        "fileName": "S12-01-chantier-geoglyphe-nasca-retrait-manuel.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier d'un geoglyphe Nasca : retrait manuel des cailloux oxydes",
+        "labelEn": "Chantier d'un geoglyphe Nasca : retrait manuel des cailloux oxydes"
+      },
+      {
+        "driveId": "media/sujets/S-12/S12-02-outillage-nasca-piquets-huarango-cordes.jpg",
+        "r2Url": "media/sujets/S-12/S12-02-outillage-nasca-piquets-huarango-cordes.jpg",
+        "code": "02 · Outillage Nasca",
+        "fileName": "S12-02-outillage-nasca-piquets-huarango-cordes.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Outillage Nasca : piquets de huarango, cordes de coton et paniers",
+        "labelEn": "Outillage Nasca : piquets de huarango, cordes de coton et paniers"
+      },
+      {
+        "driveId": "media/sujets/S-12/S12-03-vue-depuis-collines-geoglyphe-colibri-pa.jpg",
+        "r2Url": "media/sujets/S-12/S12-03-vue-depuis-collines-geoglyphe-colibri-pa.jpg",
+        "code": "03 · ★ Vue depuis",
+        "fileName": "S12-03-vue-depuis-collines-geoglyphe-colibri-pa.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vue depuis les collines sur le geoglyphe du colibri dans la pampa",
+        "labelEn": "Vue depuis les collines sur le geoglyphe du colibri dans la pampa"
+      },
+      {
+        "driveId": "media/sujets/S-12/S12-04-plateau-desertique-pampa-jumana-perou-de.jpg",
+        "r2Url": "media/sujets/S-12/S12-04-plateau-desertique-pampa-jumana-perou-de.jpg",
+        "code": "04 · Plateau desertique",
+        "fileName": "S12-04-plateau-desertique-pampa-jumana-perou-de.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Plateau desertique de la Pampa de Jumana au Perou devant les Andes",
+        "labelEn": "Plateau desertique de la Pampa de Jumana au Perou devant les Andes"
+      },
+      {
+        "driveId": "media/sujets/S-12/S12-05-arpenteurs-nasca-tendant-cordes-coton-au.jpg",
+        "r2Url": "media/sujets/S-12/S12-05-arpenteurs-nasca-tendant-cordes-coton-au.jpg",
+        "code": "05 · Arpenteurs Nasca t.",
+        "fileName": "S12-05-arpenteurs-nasca-tendant-cordes-coton-au.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Arpenteurs Nasca tendant des cordes de coton autour de piquets de bois",
+        "labelEn": "Arpenteurs Nasca tendant des cordes de coton autour de piquets de bois"
+      },
+      {
+        "driveId": "media/sujets/S-12/S12-06-puits-spirale-aqueduc-puquio-galets-irri.jpg",
+        "r2Url": "media/sujets/S-12/S12-06-puits-spirale-aqueduc-puquio-galets-irri.jpg",
+        "code": "06 · Puits en spirale",
+        "fileName": "S12-06-puits-spirale-aqueduc-puquio-galets-irri.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Puits en spirale d'un aqueduc puquio en galets irrigant l'oasis",
+        "labelEn": "Puits en spirale d'un aqueduc puquio en galets irrigant l'oasis"
+      },
+      {
+        "driveId": "media/sujets/S-12/S12-07-potiers-nasca-peignant-engobes-mineraux.jpg",
+        "r2Url": "media/sujets/S-12/S12-07-potiers-nasca-peignant-engobes-mineraux.jpg",
+        "code": "07 · Potiers Nasca peig.",
+        "fileName": "S12-07-potiers-nasca-peignant-engobes-mineraux.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Potiers Nasca peignant aux engobes mineraux une ceramique polychrome",
+        "labelEn": "Potiers Nasca peignant aux engobes mineraux une ceramique polychrome"
+      },
+      {
+        "driveId": "media/sujets/S-12/S12-08-procession-rituelle-nasca-long-trapeze-f.jpg",
+        "r2Url": "media/sujets/S-12/S12-08-procession-rituelle-nasca-long-trapeze-f.jpg",
+        "code": "08 · Procession rituell.",
+        "fileName": "S12-08-procession-rituelle-nasca-long-trapeze-f.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Procession rituelle Nasca le long d'un trapeze avec flutes d'argile",
+        "labelEn": "Procession rituelle Nasca le long d'un trapeze avec flutes d'argile"
+      },
+      {
+        "driveId": "media/sujets/S-12/S12-09-caravane-lamas-repos-portant-mais-coton.jpg",
+        "r2Url": "media/sujets/S-12/S12-09-caravane-lamas-repos-portant-mais-coton.jpg",
+        "code": "09 · Caravane de lamas",
+        "fileName": "S12-09-caravane-lamas-repos-portant-mais-coton.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Caravane de lamas au repos portant mais, coton et jarres vers Cahuachi",
+        "labelEn": "Caravane de lamas au repos portant mais, coton et jarres vers Cahuachi"
+      },
+      {
+        "driveId": "media/sujets/S-12/S12-10-lumiere-rasante-aube-lignes-anciennes-pa.jpg",
+        "r2Url": "media/sujets/S-12/S12-10-lumiere-rasante-aube-lignes-anciennes-pa.jpg",
+        "code": "10 · Lumiere rasante",
+        "fileName": "S12-10-lumiere-rasante-aube-lignes-anciennes-pa.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lumiere rasante de l'aube sur les lignes anciennes de la Pampa de Nazca",
+        "labelEn": "Lumiere rasante de l'aube sur les lignes anciennes de la Pampa de Nazca"
+      }
+    ],
     "code": "S-12",
     "title": "Les lignes de Nazca",
     "collection": "Mythologies, Légendes & Sanctuaires",
@@ -5481,7 +5592,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 25
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-02/S02-01-chantier-beton-arme-coffrages-bois-immeu.jpg",
+        "r2Url": "media/sujets/S-02/S02-01-chantier-beton-arme-coffrages-bois-immeu.jpg",
+        "code": "01 · Chantier en beton",
+        "fileName": "S02-01-chantier-beton-arme-coffrages-bois-immeu.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier en beton arme et coffrages bois sur un immeuble de Hashima",
+        "labelEn": "Chantier en beton arme et coffrages bois sur un immeuble de Hashima"
+      },
+      {
+        "driveId": "media/sujets/S-02/S02-02-accostage-ferry-ravitaillant-hashima-eau.jpg",
+        "r2Url": "media/sujets/S-02/S02-02-accostage-ferry-ravitaillant-hashima-eau.jpg",
+        "code": "02 · Accostage du ferry",
+        "fileName": "S02-02-accostage-ferry-ravitaillant-hashima-eau.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Accostage du ferry ravitaillant Hashima en eau douce et vivres (1965)",
+        "labelEn": "Accostage du ferry ravitaillant Hashima en eau douce et vivres (1965)"
+      },
+      {
+        "driveId": "media/sujets/S-02/S02-03-bain-collectif-sento-mineurs-hashima-apr.jpg",
+        "r2Url": "media/sujets/S-02/S02-03-bain-collectif-sento-mineurs-hashima-apr.jpg",
+        "code": "03 · ★ Bain collectif s.",
+        "fileName": "S02-03-bain-collectif-sento-mineurs-hashima-apr.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Bain collectif sento des mineurs de Hashima apres le poste souterrain",
+        "labelEn": "Bain collectif sento des mineurs de Hashima apres le poste souterrain"
+      },
+      {
+        "driveId": "media/sujets/S-02/S02-04-silhouette-insulaire-hashima-1960-ceintu.jpg",
+        "r2Url": "media/sujets/S-02/S02-04-silhouette-insulaire-hashima-1960-ceintu.jpg",
+        "code": "04 · Silhouette insulai.",
+        "fileName": "S02-04-silhouette-insulaire-hashima-1960-ceintu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Silhouette insulaire de Hashima en 1960 ceinturee de sa digue marine",
+        "labelEn": "Silhouette insulaire de Hashima en 1960 ceinturee de sa digue marine"
+      },
+      {
+        "driveId": "media/sujets/S-02/S02-05-mineurs-charbon-hashima-casque-lampe-dev.jpg",
+        "r2Url": "media/sujets/S-02/S02-05-mineurs-charbon-hashima-casque-lampe-dev.jpg",
+        "code": "05 · Mineurs de charbon",
+        "fileName": "S02-05-mineurs-charbon-hashima-casque-lampe-dev.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mineurs de charbon de Hashima en casque a lampe devant le puits (1962)",
+        "labelEn": "Mineurs de charbon de Hashima en casque a lampe devant le puits (1962)"
+      },
+      {
+        "driveId": "media/sujets/S-02/S02-06-equipement-minier-showa-lampes-pics-berl.jpg",
+        "r2Url": "media/sujets/S-02/S02-06-equipement-minier-showa-lampes-pics-berl.jpg",
+        "code": "06 · Equipement minier.",
+        "fileName": "S02-06-equipement-minier-showa-lampes-pics-berl.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Equipement minier Showa : lampes, pics et berlines a charbon sur rails",
+        "labelEn": "Equipement minier Showa : lampes, pics et berlines a charbon sur rails"
+      },
+      {
+        "driveId": "media/sujets/S-02/S02-07-escaliers-exterieurs-beton-hashima-anime.jpg",
+        "r2Url": "media/sujets/S-02/S02-07-escaliers-exterieurs-beton-hashima-anime.jpg",
+        "code": "07 · Escaliers exterieu.",
+        "fileName": "S02-07-escaliers-exterieurs-beton-hashima-anime.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Escaliers exterieurs en beton de Hashima animes par familles et linges",
+        "labelEn": "Escaliers exterieurs en beton de Hashima animes par familles et linges"
+      },
+      {
+        "driveId": "media/sujets/S-02/S02-08-cour-ecole-petit-potager-toit-immeuble.jpg",
+        "r2Url": "media/sujets/S-02/S02-08-cour-ecole-petit-potager-toit-immeuble.jpg",
+        "code": "08 · Cour d'ecole",
+        "fileName": "S02-08-cour-ecole-petit-potager-toit-immeuble.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cour d'ecole et petit potager sur le toit d'un immeuble de neuf etages",
+        "labelEn": "Cour d'ecole et petit potager sur le toit d'un immeuble de neuf etages"
+      },
+      {
+        "driveId": "media/sujets/S-02/S02-09-silence-mineral-hashima-apres-1974-facad.jpg",
+        "r2Url": "media/sujets/S-02/S02-09-silence-mineral-hashima-apres-1974-facad.jpg",
+        "code": "09 · Facades de beton",
+        "fileName": "S02-09-silence-mineral-hashima-apres-1974-facad.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Silence mineral de Hashima apres 1974 : facades de beton face a la mer",
+        "labelEn": "Silence mineral de Hashima apres 1974 : facades de beton face a la mer"
+      },
+      {
+        "driveId": "media/sujets/S-02/S02-10-repas-familial-1963-logement-tatamis-has.jpg",
+        "r2Url": "media/sujets/S-02/S02-10-repas-familial-1963-logement-tatamis-has.jpg",
+        "code": "10 · Repas familial",
+        "fileName": "S02-10-repas-familial-1963-logement-tatamis-has.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Repas familial de 1963 dans un logement en tatamis de Hashima",
+        "labelEn": "Repas familial de 1963 dans un logement en tatamis de Hashima"
+      }
+    ],
     "code": "S-02",
     "title": "Hashima",
     "collection": "Lieux oubliés & Villages abandonnés",
