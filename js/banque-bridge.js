@@ -8175,7 +8175,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 18
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-71/S71-01-cadran-solaire-portatif-laiton-sablier-a.jpg",
+        "r2Url": "media/sujets/S-71/S71-01-cadran-solaire-portatif-laiton-sablier-a.jpg",
+        "code": "01 · Cadran solaire por.",
+        "fileName": "S71-01-cadran-solaire-portatif-laiton-sablier-a.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cadran solaire portatif en laiton, sablier ancien et rouages sur etabli",
+        "labelEn": "Cadran solaire portatif en laiton, sablier ancien et rouages sur etabli"
+      },
+      {
+        "driveId": "media/sujets/S-71/S71-02-forgeron-horloger-xive-siecle-ajustant-g.jpg",
+        "r2Url": "media/sujets/S-71/S71-02-forgeron-horloger-xive-siecle-ajustant-g.jpg",
+        "code": "02 · ★ Forgeron-horloge.",
+        "fileName": "S71-02-forgeron-horloger-xive-siecle-ajustant-g.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Forgeron-horloger du XIVe siecle ajustant une grande roue dentee en fer",
+        "labelEn": "Forgeron-horloger du XIVe siecle ajustant une grande roue dentee en fer"
+      },
+      {
+        "driveId": "media/sujets/S-71/S71-03-cadran-solaire-canonial-grave-mur-calcai.jpg",
+        "r2Url": "media/sujets/S-71/S71-03-cadran-solaire-canonial-grave-mur-calcai.jpg",
+        "code": "03 · Cadran solaire can.",
+        "fileName": "S71-03-cadran-solaire-canonial-grave-mur-calcai.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cadran solaire canonial grave sur le mur calcaire d'une abbaye medievale",
+        "labelEn": "Cadran solaire canonial grave sur le mur calcaire d'une abbaye medievale"
+      },
+      {
+        "driveId": "media/sujets/S-71/S71-04-moine-reglant-clepsydre-cloche-heures-cl.jpg",
+        "r2Url": "media/sujets/S-71/S71-04-moine-reglant-clepsydre-cloche-heures-cl.jpg",
+        "code": "04 · Moine reglant",
+        "fileName": "S71-04-moine-reglant-clepsydre-cloche-heures-cl.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Moine reglant une clepsydre et une cloche d'heures dans un cloitre",
+        "labelEn": "Moine reglant une clepsydre et une cloche d'heures dans un cloitre"
+      },
+      {
+        "driveId": "media/sujets/S-71/S71-05-souffleur-verre-scellant-sablier-marine.jpg",
+        "r2Url": "media/sujets/S-71/S71-05-souffleur-verre-scellant-sablier-marine.jpg",
+        "code": "05 · Souffleur de verre",
+        "fileName": "S71-05-souffleur-verre-scellant-sablier-marine.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Souffleur de verre scellant un sablier de marine a quatre ampoules",
+        "labelEn": "Souffleur de verre scellant un sablier de marine a quatre ampoules"
+      },
+      {
+        "driveId": "media/sujets/S-71/S71-06-mecanisme-medieval-fer-forge-echappement.jpg",
+        "r2Url": "media/sujets/S-71/S71-06-mecanisme-medieval-fer-forge-echappement.jpg",
+        "code": "06 · Mecanisme medieval",
+        "fileName": "S71-06-mecanisme-medieval-fer-forge-echappement.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mecanisme medieval en fer forge a echappement a verge et foliot",
+        "labelEn": "Mecanisme medieval en fer forge a echappement a verge et foliot"
+      },
+      {
+        "driveId": "media/sujets/S-71/S71-07-beffroi-gothique-communal-automate-jacqu.jpg",
+        "r2Url": "media/sujets/S-71/S71-07-beffroi-gothique-communal-automate-jacqu.jpg",
+        "code": "07 · Beffroi gothique c.",
+        "fileName": "S71-07-beffroi-gothique-communal-automate-jacqu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Beffroi gothique communal et automate jacquemart frappant la cloche",
+        "labelEn": "Beffroi gothique communal et automate jacquemart frappant la cloche"
+      },
+      {
+        "driveId": "media/sujets/S-71/S71-08-atelier-horloger-1660-montage-horloge-pe.jpg",
+        "r2Url": "media/sujets/S-71/S71-08-atelier-horloger-1660-montage-horloge-pe.jpg",
+        "code": "08 · Atelier d'horloger",
+        "fileName": "S71-08-atelier-horloger-1660-montage-horloge-pe.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier d'horloger de 1660 : montage d'une horloge a pendule en laiton",
+        "labelEn": "Atelier d'horloger de 1660 : montage d'une horloge a pendule en laiton"
+      },
+      {
+        "driveId": "media/sujets/S-71/S71-09-sablier-retourne-cote-compas-bois-pont.jpg",
+        "r2Url": "media/sujets/S-71/S71-09-sablier-retourne-cote-compas-bois-pont.jpg",
+        "code": "09 · Sablier retourné",
+        "fileName": "S71-09-sablier-retourne-cote-compas-bois-pont.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sablier retourné a cote du compas en bois sur le pont d'un voilier",
+        "labelEn": "Sablier retourné a cote du compas en bois sur le pont d'un voilier"
+      },
+      {
+        "driveId": "media/sujets/S-71/S71-10-place-marchande-reglee-cadran-seule-aigu.jpg",
+        "r2Url": "media/sujets/S-71/S71-10-place-marchande-reglee-cadran-seule-aigu.jpg",
+        "code": "10 · Place marchande re.",
+        "fileName": "S71-10-place-marchande-reglee-cadran-seule-aigu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Place marchande reglee par le cadran a une seule aiguille du beffroi",
+        "labelEn": "Place marchande reglee par le cadran a une seule aiguille du beffroi"
+      }
+    ],
     "code": "S-71",
     "title": "Mesure du temps",
     "collection": "Vie quotidienne & Métiers",
@@ -8194,7 +8305,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 19
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-70/S70-01-pelerins-medievaux-pied-bourdon-bois-fra.jpg",
+        "r2Url": "media/sujets/S-70/S70-01-pelerins-medievaux-pied-bourdon-bois-fra.jpg",
+        "code": "01 · ★ Pelerins medieva.",
+        "fileName": "S70-01-pelerins-medievaux-pied-bourdon-bois-fra.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pelerins medievaux a pied avec bourdon de bois franchissant un pont",
+        "labelEn": "Pelerins medievaux a pied avec bourdon de bois franchissant un pont"
+      },
+      {
+        "driveId": "media/sujets/S-70/S70-02-borne-milliaire-romaine-pierre-bord-voie.jpg",
+        "r2Url": "media/sujets/S-70/S70-02-borne-milliaire-romaine-pierre-bord-voie.jpg",
+        "code": "02 · Borne milliaire ro.",
+        "fileName": "S70-02-borne-milliaire-romaine-pierre-bord-voie.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Borne milliaire romaine en pierre au bord d'une voie dallee de basalte",
+        "labelEn": "Borne milliaire romaine en pierre au bord d'une voie dallee de basalte"
+      },
+      {
+        "driveId": "media/sujets/S-70/S70-03-chariot-voyage-romain-raeda-quatre-roues.jpg",
+        "r2Url": "media/sujets/S-70/S70-03-chariot-voyage-romain-raeda-quatre-roues.jpg",
+        "code": "03 · Chariot de voyage",
+        "fileName": "S70-03-chariot-voyage-romain-raeda-quatre-roues.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chariot de voyage romain raeda a quatre roues cale devant une mansio",
+        "labelEn": "Chariot de voyage romain raeda a quatre roues cale devant une mansio"
+      },
+      {
+        "driveId": "media/sujets/S-70/S70-04-cour-relais-poste-1780-changement-attela.jpg",
+        "r2Url": "media/sujets/S-70/S70-04-cour-relais-poste-1780-changement-attela.jpg",
+        "code": "04 · Changement d'attel.",
+        "fileName": "S70-04-cour-relais-poste-1780-changement-attela.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cour d'un relais de poste en 1780 : changement d'attelage des chevaux",
+        "labelEn": "Cour d'un relais de poste en 1780 : changement d'attelage des chevaux"
+      },
+      {
+        "driveId": "media/sujets/S-70/S70-05-charron-verifiant-soupentes-cuir-epais-d.jpg",
+        "r2Url": "media/sujets/S-70/S70-05-charron-verifiant-soupentes-cuir-epais-d.jpg",
+        "code": "05 · Charron verifiant",
+        "fileName": "S70-05-charron-verifiant-soupentes-cuir-epais-d.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Charron verifiant les soupentes en cuir epais d'une diligence en bois",
+        "labelEn": "Charron verifiant les soupentes en cuir epais d'une diligence en bois"
+      },
+      {
+        "driveId": "media/sujets/S-70/S70-06-malles-bombees-cuir-cloute-arrimees-impe.jpg",
+        "r2Url": "media/sujets/S-70/S70-06-malles-bombees-cuir-cloute-arrimees-impe.jpg",
+        "code": "06 · Malles bombees",
+        "fileName": "S70-06-malles-bombees-cuir-cloute-arrimees-impe.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Malles bombees en cuir cloute arrimees sur l'imperiale d'une diligence",
+        "labelEn": "Malles bombees en cuir cloute arrimees sur l'imperiale d'une diligence"
+      },
+      {
+        "driveId": "media/sujets/S-70/S70-07-diligence-quatre-chevaux-cheminant-route.jpg",
+        "r2Url": "media/sujets/S-70/S70-07-diligence-quatre-chevaux-cheminant-route.jpg",
+        "code": "07 · Diligence a quatre",
+        "fileName": "S70-07-diligence-quatre-chevaux-cheminant-route.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Diligence a quatre chevaux cheminant sur une route empierree Royale",
+        "labelEn": "Diligence a quatre chevaux cheminant sur une route empierree Royale"
+      },
+      {
+        "driveId": "media/sujets/S-70/S70-08-coche-eau-bois-hale-chevaux-long.jpg",
+        "r2Url": "media/sujets/S-70/S70-08-coche-eau-bois-hale-chevaux-long.jpg",
+        "code": "08 · Coche d'eau",
+        "fileName": "S70-08-coche-eau-bois-hale-chevaux-long.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Coche d'eau en bois hale par des chevaux le long d'un canal en pierre",
+        "labelEn": "Coche d'eau en bois hale par des chevaux le long d'un canal en pierre"
+      },
+      {
+        "driveId": "media/sujets/S-70/S70-09-salle-auberge-relais-1780-souper-chaud.jpg",
+        "r2Url": "media/sujets/S-70/S70-09-salle-auberge-relais-1780-souper-chaud.jpg",
+        "code": "09 · Souper chaud",
+        "fileName": "S70-09-salle-auberge-relais-1780-souper-chaud.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Salle d'auberge de relais en 1780 : souper chaud des voyageurs",
+        "labelEn": "Salle d'auberge de relais en 1780 : souper chaud des voyageurs"
+      },
+      {
+        "driveId": "media/sujets/S-70/S70-10-lanterne-diligence-laiton-carte-pliee-ma.jpg",
+        "r2Url": "media/sujets/S-70/S70-10-lanterne-diligence-laiton-carte-pliee-ma.jpg",
+        "code": "10 · Lanterne de dilige.",
+        "fileName": "S70-10-lanterne-diligence-laiton-carte-pliee-ma.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lanterne de diligence en laiton, carte pliee et malle cloutee ancienne",
+        "labelEn": "Lanterne de diligence en laiton, carte pliee et malle cloutee ancienne"
+      }
+    ],
     "code": "S-70",
     "title": "Voyages et déplacements",
     "collection": "Vie quotidienne & Métiers",
