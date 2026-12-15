@@ -5904,7 +5904,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 26
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-38/S38-01-charpentiers-assemblant-derrick-forage-p.jpg",
+        "r2Url": "media/sujets/S-38/S38-01-charpentiers-assemblant-derrick-forage-p.jpg",
+        "code": "01 · Charpentiers assem.",
+        "fileName": "S38-01-charpentiers-assemblant-derrick-forage-p.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Charpentiers assemblant un derrick de forage en pin",
+        "labelEn": "Charpentiers assemblant un derrick de forage en pin"
+      },
+      {
+        "driveId": "media/sujets/S-38/S38-02-chariots-chevaux-transportant-barils-pet.jpg",
+        "r2Url": "media/sujets/S-38/S38-02-chariots-chevaux-transportant-barils-pet.jpg",
+        "code": "02 · Chariots a chevaux",
+        "fileName": "S38-02-chariots-chevaux-transportant-barils-pet.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chariots a chevaux transportant les barils de petrole",
+        "labelEn": "Chariots a chevaux transportant les barils de petrole"
+      },
+      {
+        "driveId": "media/sujets/S-38/S38-03-vallee-forestiere-oil-creek-suintements.jpg",
+        "r2Url": "media/sujets/S-38/S38-03-vallee-forestiere-oil-creek-suintements.jpg",
+        "code": "03 · ★ Vallee forestier.",
+        "fileName": "S38-03-vallee-forestiere-oil-creek-suintements.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vallee forestiere d'Oil Creek et suintements naturels",
+        "labelEn": "Vallee forestiere d'Oil Creek et suintements naturels"
+      },
+      {
+        "driveId": "media/sujets/S-38/S38-04-edwin-drake-billy-smith-devant-abri.jpg",
+        "r2Url": "media/sujets/S-38/S38-04-edwin-drake-billy-smith-devant-abri.jpg",
+        "code": "04 · Edwin Drake",
+        "fileName": "S38-04-edwin-drake-billy-smith-devant-abri.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Edwin Drake et Billy Smith devant l'abri en planches",
+        "labelEn": "Edwin Drake et Billy Smith devant l'abri en planches"
+      },
+      {
+        "driveId": "media/sujets/S-38/S38-05-chaudiere-vapeur-trepan-forage-cable.jpg",
+        "r2Url": "media/sujets/S-38/S38-05-chaudiere-vapeur-trepan-forage-cable.jpg",
+        "code": "05 · Chaudiere a vapeur",
+        "fileName": "S38-05-chaudiere-vapeur-trepan-forage-cable.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chaudiere a vapeur et trepan de forage au cable",
+        "labelEn": "Chaudiere a vapeur et trepan de forage au cable"
+      },
+      {
+        "driveId": "media/sujets/S-38/S38-06-coteau-couvert-derricks-bois-oil-creek.jpg",
+        "r2Url": "media/sujets/S-38/S38-06-coteau-couvert-derricks-bois-oil-creek.jpg",
+        "code": "06 · Coteau couvert",
+        "fileName": "S38-06-coteau-couvert-derricks-bois-oil-creek.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Coteau couvert de derricks en bois a Oil Creek (1865)",
+        "labelEn": "Coteau couvert de derricks en bois a Oil Creek (1865)"
+      },
+      {
+        "driveId": "media/sujets/S-38/S38-07-remplissage-barils-chene-cercles-puits.jpg",
+        "r2Url": "media/sujets/S-38/S38-07-remplissage-barils-chene-cercles-puits.jpg",
+        "code": "07 · Remplissage des ba.",
+        "fileName": "S38-07-remplissage-barils-chene-cercles-puits.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Remplissage des barils de chene cercles au puits",
+        "labelEn": "Remplissage des barils de chene cercles au puits"
+      },
+      {
+        "driveId": "media/sujets/S-38/S38-08-flottille-barges-plates-chargees-barils.jpg",
+        "r2Url": "media/sujets/S-38/S38-08-flottille-barges-plates-chargees-barils.jpg",
+        "code": "08 · Flottille de barges",
+        "fileName": "S38-08-flottille-barges-plates-chargees-barils.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Flottille de barges plates chargees de barils sur l'eau",
+        "labelEn": "Flottille de barges plates chargees de barils sur l'eau"
+      },
+      {
+        "driveId": "media/sujets/S-38/S38-09-lampe-kerosene-laiton-verre-foyer-1865.jpg",
+        "r2Url": "media/sujets/S-38/S38-09-lampe-kerosene-laiton-verre-foyer-1865.jpg",
+        "code": "09 · Lampe a kerosene",
+        "fileName": "S38-09-lampe-kerosene-laiton-verre-foyer-1865.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lampe a kerosene en laiton et verre dans un foyer (1865)",
+        "labelEn": "Lampe a kerosene en laiton et verre dans un foyer (1865)"
+      },
+      {
+        "driveId": "media/sujets/S-38/S38-10-derrick-bois-historique-drake-well-brume.jpg",
+        "r2Url": "media/sujets/S-38/S38-10-derrick-bois-historique-drake-well-brume.jpg",
+        "code": "10 · Derrick en bois",
+        "fileName": "S38-10-derrick-bois-historique-drake-well-brume.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Derrick en bois historique de Drake Well dans la brume",
+        "labelEn": "Derrick en bois historique de Drake Well dans la brume"
+      }
+    ],
     "code": "S-38",
     "title": "Pétrole et monde moderne",
     "collection": "Ressources & Routes du monde",
