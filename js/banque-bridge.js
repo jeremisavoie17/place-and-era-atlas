@@ -4459,6 +4459,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Forgeron et charron d'Oradour ajustant une roue en bois cerclée (1938)",
         "labelEn": "Forgeron et charron d'Oradour ajustant une roue en bois cerclée (1938)"
+      },
+      {
+        "driveId": "media/sujets/S-08/S08-09-rails-tramway-colonnes-aeriennes-conserv.jpg",
+        "r2Url": "media/sujets/S-08/S08-09-rails-tramway-colonnes-aeriennes-conserv.jpg",
+        "code": "09 · Rails du tramway",
+        "fileName": "S08-09-rails-tramway-colonnes-aeriennes-conserv.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Rails du tramway et colonnes aeriennes conserves dans le silence du village",
+        "labelEn": "Rails du tramway et colonnes aeriennes conserves dans le silence du village"
       }
     ],
     "code": "S-08",
