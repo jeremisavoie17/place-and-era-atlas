@@ -5479,7 +5479,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 20
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-42/S42-01-barque-faisceaux-roseaux-lies-bitume-tra.jpg",
+        "r2Url": "media/sujets/S-42/S42-01-barque-faisceaux-roseaux-lies-bitume-tra.jpg",
+        "code": "01 · Barque en faisceaux",
+        "fileName": "S42-01-barque-faisceaux-roseaux-lies-bitume-tra.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Barque en faisceaux de roseaux lies au bitume transportant des sacs de grain",
+        "labelEn": "Barque en faisceaux de roseaux lies au bitume transportant des sacs de grain"
+      },
+      {
+        "driveId": "media/sujets/S-42/S42-02-vue-ensemble-damier-champs-orge-verts.jpg",
+        "r2Url": "media/sujets/S-42/S42-02-vue-ensemble-damier-champs-orge-verts.jpg",
+        "code": "02 · ★ Vue d'ensemble",
+        "fileName": "S42-02-vue-ensemble-damier-champs-orge-verts.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vue d'ensemble du damier de champs d'orge verts irrigues dans la plaine aride",
+        "labelEn": "Vue d'ensemble du damier de champs d'orge verts irrigues dans la plaine aride"
+      },
+      {
+        "driveId": "media/sujets/S-42/S42-03-plaine-alluviale-euphrate-sud-sumer-cana.jpg",
+        "r2Url": "media/sujets/S-42/S42-03-plaine-alluviale-euphrate-sud-sumer-cana.jpg",
+        "code": "03 · Canal bordé",
+        "fileName": "S42-03-plaine-alluviale-euphrate-sud-sumer-cana.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Plaine alluviale de l'Euphrate au sud de Sumer : canal bordé de palmiers-dattiers",
+        "labelEn": "Plaine alluviale de l'Euphrate au sud de Sumer : canal bordé de palmiers-dattiers"
+      },
+      {
+        "driveId": "media/sujets/S-42/S42-04-intendant-sumerien-tunique-laine-tenant.jpg",
+        "r2Url": "media/sujets/S-42/S42-04-intendant-sumerien-tunique-laine-tenant.jpg",
+        "code": "04 · Intendant sumerien",
+        "fileName": "S42-04-intendant-sumerien-tunique-laine-tenant.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Intendant sumerien en tunique de laine tenant une tablette de corvee hydraulique",
+        "labelEn": "Intendant sumerien en tunique de laine tenant une tablette de corvee hydraulique"
+      },
+      {
+        "driveId": "media/sujets/S-42/S42-05-curage-collectif-limon-canal-irrigation.jpg",
+        "r2Url": "media/sujets/S-42/S42-05-curage-collectif-limon-canal-irrigation.jpg",
+        "code": "05 · Curage collectif",
+        "fileName": "S42-05-curage-collectif-limon-canal-irrigation.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Curage collectif du limon d'un canal d'irrigation avec houes de bois et paniers",
+        "labelEn": "Curage collectif du limon d'un canal d'irrigation avec houes de bois et paniers"
+      },
+      {
+        "driveId": "media/sujets/S-42/S42-06-vanne-repartition-maconnee-briques-cuite.jpg",
+        "r2Url": "media/sujets/S-42/S42-06-vanne-repartition-maconnee-briques-cuite.jpg",
+        "code": "06 · Vanne de repartiti.",
+        "fileName": "S42-06-vanne-repartition-maconnee-briques-cuite.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vanne de repartition maconnee en briques cuites bitumees et nattes de roseaux",
+        "labelEn": "Vanne de repartition maconnee en briques cuites bitumees et nattes de roseaux"
+      },
+      {
+        "driveId": "media/sujets/S-42/S42-07-puisage-eau-balancier-chadouf-contrepoid.jpg",
+        "r2Url": "media/sujets/S-42/S42-07-puisage-eau-balancier-chadouf-contrepoid.jpg",
+        "code": "07 · Puisage de l'eau",
+        "fileName": "S42-07-puisage-eau-balancier-chadouf-contrepoid.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Puisage de l'eau au balancier chadouf a contrepoids d'argile vers un jardin",
+        "labelEn": "Puisage de l'eau au balancier chadouf a contrepoids d'argile vers un jardin"
+      },
+      {
+        "driveId": "media/sujets/S-42/S42-08-ensemencement-sillons-araire-semoir-sume.jpg",
+        "r2Url": "media/sujets/S-42/S42-08-ensemencement-sillons-araire-semoir-sume.jpg",
+        "code": "08 · Ensemencement des.",
+        "fileName": "S42-08-ensemencement-sillons-araire-semoir-sume.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ensemencement des sillons a l'araire-semoir sumerien en bois tire par deux boeufs",
+        "labelEn": "Ensemencement des sillons a l'araire-semoir sumerien en bois tire par deux boeufs"
+      },
+      {
+        "driveId": "media/sujets/S-42/S42-09-moisson-orge-faucille-argile-cuite-silex.jpg",
+        "r2Url": "media/sujets/S-42/S42-09-moisson-orge-faucille-argile-cuite-silex.jpg",
+        "code": "09 · Moisson de l'orge",
+        "fileName": "S42-09-moisson-orge-faucille-argile-cuite-silex.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Moisson de l'orge a la faucille d'argile cuite et silex le long de la digue",
+        "labelEn": "Moisson de l'orge a la faucille d'argile cuite et silex le long de la digue"
+      },
+      {
+        "driveId": "media/sujets/S-42/S42-10-reflets-soir-reseau-canaux-ziggourat-bri.jpg",
+        "r2Url": "media/sujets/S-42/S42-10-reflets-soir-reseau-canaux-ziggourat-bri.jpg",
+        "code": "10 · Reflets du soir",
+        "fileName": "S42-10-reflets-soir-reseau-canaux-ziggourat-bri.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Reflets du soir sur le reseau de canaux et une ziggourat de brique crue au loin",
+        "labelEn": "Reflets du soir sur le reseau de canaux et une ziggourat de brique crue au loin"
+      }
+    ],
     "code": "S-42",
     "title": "Irrigation en Mésopotamie",
     "collection": "Ressources & Routes du monde",
@@ -6278,7 +6389,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 27
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-43/S43-01-maitre-sculpteur-maori-tangata-jardinier.jpg",
+        "r2Url": "media/sujets/S-43/S43-01-maitre-sculpteur-maori-tangata-jardinier.jpg",
+        "code": "01 · Maitre sculpteur m.",
+        "fileName": "S43-01-maitre-sculpteur-maori-tangata-jardinier.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maitre sculpteur maori tangata et jardiniers en cape d'ecorce battue mahute",
+        "labelEn": "Maitre sculpteur maori tangata et jardiniers en cape d'ecorce battue mahute"
+      },
+      {
+        "driveId": "media/sujets/S-43/S43-02-construction-jardin-circulaire-pierres-v.jpg",
+        "r2Url": "media/sujets/S-43/S43-02-construction-jardin-circulaire-pierres-v.jpg",
+        "code": "02 · Construction d'un.",
+        "fileName": "S43-02-construction-jardin-circulaire-pierres-v.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Construction d'un jardin circulaire en pierres volcaniques manavai contre le vent",
+        "labelEn": "Construction d'un jardin circulaire en pierres volcaniques manavai contre le vent"
+      },
+      {
+        "driveId": "media/sujets/S-43/S43-03-cote-volcanique-rapa-nui-1450-prairies.jpg",
+        "r2Url": "media/sujets/S-43/S43-03-cote-volcanique-rapa-nui-1450-prairies.jpg",
+        "code": "03 · ★ Prairies, palmie.",
+        "fileName": "S43-03-cote-volcanique-rapa-nui-1450-prairies.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cote volcanique de Rapa Nui vers 1450 : prairies, palmiers anciens et cratere",
+        "labelEn": "Cote volcanique de Rapa Nui vers 1450 : prairies, palmiers anciens et cratere"
+      },
+      {
+        "driveId": "media/sujets/S-43/S43-04-paillage-lithique-cailloux-volcaniques-c.jpg",
+        "r2Url": "media/sujets/S-43/S43-04-paillage-lithique-cailloux-volcaniques-c.jpg",
+        "code": "04 · Paillage lithique",
+        "fileName": "S43-04-paillage-lithique-cailloux-volcaniques-c.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Paillage lithique de cailloux volcaniques conservant l'humidite autour des taros",
+        "labelEn": "Paillage lithique de cailloux volcaniques conservant l'humidite autour des taros"
+      },
+      {
+        "driveId": "media/sujets/S-43/S43-05-taille-tuf-volcanique-pic-basalte-toki.jpg",
+        "r2Url": "media/sujets/S-43/S43-05-taille-tuf-volcanique-pic-basalte-toki.jpg",
+        "code": "05 · Taille du tuf",
+        "fileName": "S43-05-taille-tuf-volcanique-pic-basalte-toki.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Taille du tuf volcanique au pic de basalte toki dans la carriere de Rano Raraku",
+        "labelEn": "Taille du tuf volcanique au pic de basalte toki dans la carriere de Rano Raraku"
+      },
+      {
+        "driveId": "media/sujets/S-43/S43-06-cordages-epais-tressees-ecorce-hau-rondi.jpg",
+        "r2Url": "media/sujets/S-43/S43-06-cordages-epais-tressees-ecorce-hau-rondi.jpg",
+        "code": "06 · Cordages epais tre.",
+        "fileName": "S43-06-cordages-epais-tressees-ecorce-hau-rondi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cordages epais tressees en ecorce de hau et rondins de bois cales sous un bloc",
+        "labelEn": "Cordages epais tressees en ecorce de hau et rondins de bois cales sous un bloc"
+      },
+      {
+        "driveId": "media/sujets/S-43/S43-07-maison-bateau-hare-paenga-bordure-basalt.jpg",
+        "r2Url": "media/sujets/S-43/S43-07-maison-bateau-hare-paenga-bordure-basalt.jpg",
+        "code": "07 · Maison-bateau hare.",
+        "fileName": "S43-07-maison-bateau-hare-paenga-bordure-basalt.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maison-bateau hare paenga a bordure de basalte taille et toit en chaume de jonc",
+        "labelEn": "Maison-bateau hare paenga a bordure de basalte taille et toit en chaume de jonc"
+      },
+      {
+        "driveId": "media/sujets/S-43/S43-08-vasques-creusees-basalte-taheta-recueill.jpg",
+        "r2Url": "media/sujets/S-43/S43-08-vasques-creusees-basalte-taheta-recueill.jpg",
+        "code": "08 · Vasques creusees",
+        "fileName": "S43-08-vasques-creusees-basalte-taheta-recueill.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vasques creusees dans le basalte taheta recueillant l'eau de pluie sur la cote",
+        "labelEn": "Vasques creusees dans le basalte taheta recueillant l'eau de pluie sur la cote"
+      },
+      {
+        "driveId": "media/sujets/S-43/S43-09-cuisson-familiale-four-polynesien-pierre.jpg",
+        "r2Url": "media/sujets/S-43/S43-09-cuisson-familiale-four-polynesien-pierre.jpg",
+        "code": "09 · Patates douces",
+        "fileName": "S43-09-cuisson-familiale-four-polynesien-pierre.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cuisson familiale dans le four polynesien en pierres chaudes umu : patates douces",
+        "labelEn": "Cuisson familiale dans le four polynesien en pierres chaudes umu : patates douces"
+      },
+      {
+        "driveId": "media/sujets/S-43/S43-10-aube-pacifique-enclos-agricoles-pierre-s.jpg",
+        "r2Url": "media/sujets/S-43/S43-10-aube-pacifique-enclos-agricoles-pierre-s.jpg",
+        "code": "10 · Aube pacifique",
+        "fileName": "S43-10-aube-pacifique-enclos-agricoles-pierre-s.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Aube pacifique sur les enclos agricoles en pierre seche manavai de Rapa Nui",
+        "labelEn": "Aube pacifique sur les enclos agricoles en pierre seche manavai de Rapa Nui"
+      }
+    ],
     "code": "S-43",
     "title": "Ressources sur Rapa Nui",
     "collection": "Ressources & Routes du monde",
