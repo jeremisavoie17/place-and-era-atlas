@@ -4111,7 +4111,74 @@ const BANQUE_SUJETS = [
     "baseHearts": 30
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-09/S09-01-place-centrale-avenues-sablonneuses-humb.jpg",
+        "r2Url": "media/sujets/S-09/S09-01-place-centrale-avenues-sablonneuses-humb.jpg",
+        "code": "01 · ★ Place centrale",
+        "fileName": "S09-01-place-centrale-avenues-sablonneuses-humb.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Place centrale et avenues sablonneuses de Humberstone en pleine vie (1936)",
+        "labelEn": "Place centrale et avenues sablonneuses de Humberstone en pleine vie (1936)"
+      },
+      {
+        "driveId": "media/sujets/S-09/S09-02-magasin-general-pulperia-humberstone-jet.jpg",
+        "r2Url": "media/sujets/S-09/S09-02-magasin-general-pulperia-humberstone-jet.jpg",
+        "code": "02 · Jetons fichas",
+        "fileName": "S09-02-magasin-general-pulperia-humberstone-jet.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Magasin general pulperia de Humberstone : jetons fichas et sacs de farine",
+        "labelEn": "Magasin general pulperia de Humberstone : jetons fichas et sacs de farine"
+      },
+      {
+        "driveId": "media/sujets/S-09/S09-03-theatre-bois-pin-oregon-humberstone-lors.jpg",
+        "r2Url": "media/sujets/S-09/S09-03-theatre-bois-pin-oregon-humberstone-lors.jpg",
+        "code": "03 · Theatre en bois",
+        "fileName": "S09-03-theatre-bois-pin-oregon-humberstone-lors.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Theatre en bois de pin d'Oregon de Humberstone lors d'une soiree ouvriere",
+        "labelEn": "Theatre en bois de pin d'Oregon de Humberstone lors d'une soiree ouvriere"
+      },
+      {
+        "driveId": "media/sujets/S-09/S09-04-piscine-fonte-rivete-humberstone-remplie.jpg",
+        "r2Url": "media/sujets/S-09/S09-04-piscine-fonte-rivete-humberstone-remplie.jpg",
+        "code": "04 · Piscine en fonte",
+        "fileName": "S09-04-piscine-fonte-rivete-humberstone-remplie.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Piscine en fonte rivete de Humberstone remplie d'eau saumatre au desert",
+        "labelEn": "Piscine en fonte rivete de Humberstone remplie d'eau saumatre au desert"
+      },
+      {
+        "driveId": "media/sujets/S-09/S09-05-plaine-hyper-aride-desert-atacama-autour.jpg",
+        "r2Url": "media/sujets/S-09/S09-05-plaine-hyper-aride-desert-atacama-autour.jpg",
+        "code": "05 · Plaine hyper-aride",
+        "fileName": "S09-05-plaine-hyper-aride-desert-atacama-autour.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Plaine hyper-aride du desert d'Atacama autour du gisement de salpetre",
+        "labelEn": "Plaine hyper-aride du desert d'Atacama autour du gisement de salpetre"
+      },
+      {
+        "driveId": "media/sujets/S-09/S09-06-wagons-voie-etroite-mules-repos-chargean.jpg",
+        "r2Url": "media/sujets/S-09/S09-06-wagons-voie-etroite-mules-repos-chargean.jpg",
+        "code": "06 · Wagons sur voie",
+        "fileName": "S09-06-wagons-voie-etroite-mules-repos-chargean.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Wagons sur voie etroite et mules au repos chargeant les sacs de nitrate",
+        "labelEn": "Wagons sur voie etroite et mules au repos chargeant les sacs de nitrate"
+      }
+    ],
     "code": "S-09",
     "title": "Humberstone",
     "collection": "Lieux oubliés & Villages abandonnés",
@@ -4260,7 +4327,74 @@ const BANQUE_SUJETS = [
     "baseHearts": 17
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-08/S08-01-moisson-charrette-boeufs-limousins-repos.jpg",
+        "r2Url": "media/sujets/S-08/S08-01-moisson-charrette-boeufs-limousins-repos.jpg",
+        "code": "01 · Moisson et charret.",
+        "fileName": "S08-01-moisson-charrette-boeufs-limousins-repos.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Moisson et charrette a boeufs limousins au repos dans les pres de la Glane",
+        "labelEn": "Moisson et charrette a boeufs limousins au repos dans les pres de la Glane"
+      },
+      {
+        "driveId": "media/sujets/S-08/S08-02-lumiere-douce-soir-murs-granit-preserves.jpg",
+        "r2Url": "media/sujets/S-08/S08-02-lumiere-douce-soir-murs-granit-preserves.jpg",
+        "code": "02 · ★ Lumiere douce",
+        "fileName": "S08-02-lumiere-douce-soir-murs-granit-preserves.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lumiere douce du soir sur les murs de granit preserves du village memoire",
+        "labelEn": "Lumiere douce du soir sur les murs de granit preserves du village memoire"
+      },
+      {
+        "driveId": "media/sujets/S-08/S08-03-boulanger-forgeron-familles-devant-comme.jpg",
+        "r2Url": "media/sujets/S-08/S08-03-boulanger-forgeron-familles-devant-comme.jpg",
+        "code": "03 · Boulanger, forgeron",
+        "fileName": "S08-03-boulanger-forgeron-familles-devant-comme.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Boulanger, forgeron et familles devant les commerces en granit (1938)",
+        "labelEn": "Boulanger, forgeron et familles devant les commerces en granit (1938)"
+      },
+      {
+        "driveId": "media/sujets/S-08/S08-04-outils-artisanat-rural-limousin-1938-mac.jpg",
+        "r2Url": "media/sujets/S-08/S08-04-outils-artisanat-rural-limousin-1938-mac.jpg",
+        "code": "04 · Outils d'artisanat.",
+        "fileName": "S08-04-outils-artisanat-rural-limousin-1938-mac.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Outils d'artisanat rural limousin de 1938 et machine a coudre ancienne",
+        "labelEn": "Outils d'artisanat rural limousin de 1938 et machine a coudre ancienne"
+      },
+      {
+        "driveId": "media/sujets/S-08/S08-05-tramway-electrique-departemental-haute-v.jpg",
+        "r2Url": "media/sujets/S-08/S08-05-tramway-electrique-departemental-haute-v.jpg",
+        "code": "05 · Tramway electrique.",
+        "fileName": "S08-05-tramway-electrique-departemental-haute-v.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le tramway electrique departemental de Haute-Vienne arrivant au bourg (1938)",
+        "labelEn": "Le tramway electrique departemental de Haute-Vienne arrivant au bourg (1938)"
+      },
+      {
+        "driveId": "media/sujets/S-08/S08-06-salle-classe-communale-limousine-1938-pu.jpg",
+        "r2Url": "media/sujets/S-08/S08-06-salle-classe-communale-limousine-1938-pu.jpg",
+        "code": "06 · Pupitres en bois",
+        "fileName": "S08-06-salle-classe-communale-limousine-1938-pu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Salle de classe communale limousine en 1938 : pupitres en bois et cartes",
+        "labelEn": "Salle de classe communale limousine en 1938 : pupitres en bois et cartes"
+      }
+    ],
     "code": "S-08",
     "title": "Oradour-sur-Glane",
     "collection": "Lieux oubliés & Villages abandonnés",
