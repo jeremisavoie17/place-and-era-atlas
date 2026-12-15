@@ -4807,7 +4807,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 30
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-37/S37-01-pont-fonte-ironbridge-fleuve-severn-1785.jpg",
+        "r2Url": "media/sujets/S-37/S37-01-pont-fonte-ironbridge-fleuve-severn-1785.jpg",
+        "code": "01 · ★ Pont en fonte",
+        "fileName": "S37-01-pont-fonte-ironbridge-fleuve-severn-1785.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pont en fonte d'Ironbridge sur le fleuve Severn (1785)",
+        "labelEn": "Pont en fonte d'Ironbridge sur le fleuve Severn (1785)"
+      },
+      {
+        "driveId": "media/sujets/S-37/S37-02-vallee-boisee-severn-veines-houille-1785.jpg",
+        "r2Url": "media/sujets/S-37/S37-02-vallee-boisee-severn-veines-houille-1785.jpg",
+        "code": "02 · Vallee boisee",
+        "fileName": "S37-02-vallee-boisee-severn-veines-houille-1785.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vallee boisee de la Severn et veines de houille (1785)",
+        "labelEn": "Vallee boisee de la Severn et veines de houille (1785)"
+      },
+      {
+        "driveId": "media/sujets/S-37/S37-03-mineurs-shropshire-pic-chandelle-suif.jpg",
+        "r2Url": "media/sujets/S-37/S37-03-mineurs-shropshire-pic-chandelle-suif.jpg",
+        "code": "03 · Mineurs du Shropsh.",
+        "fileName": "S37-03-mineurs-shropshire-pic-chandelle-suif.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mineurs du Shropshire avec pic et chandelle de suif",
+        "labelEn": "Mineurs du Shropshire avec pic et chandelle de suif"
+      },
+      {
+        "driveId": "media/sujets/S-37/S37-04-abattage-charbon-galerie-etayee-chene.jpg",
+        "r2Url": "media/sujets/S-37/S37-04-abattage-charbon-galerie-etayee-chene.jpg",
+        "code": "04 · Abattage du charbon",
+        "fileName": "S37-04-abattage-charbon-galerie-etayee-chene.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Abattage du charbon dans une galerie etayee de chene",
+        "labelEn": "Abattage du charbon dans une galerie etayee de chene"
+      },
+      {
+        "driveId": "media/sujets/S-37/S37-05-machine-vapeur-balancier-pompant-eau-pui.jpg",
+        "r2Url": "media/sujets/S-37/S37-05-machine-vapeur-balancier-pompant-eau-pui.jpg",
+        "code": "05 · Machine a vapeur",
+        "fileName": "S37-05-machine-vapeur-balancier-pompant-eau-pui.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Machine a vapeur a balancier pompant l'eau du puits",
+        "labelEn": "Machine a vapeur a balancier pompant l'eau du puits"
+      },
+      {
+        "driveId": "media/sujets/S-37/S37-06-meules-carbonisation-transformant-houill.jpg",
+        "r2Url": "media/sujets/S-37/S37-06-meules-carbonisation-transformant-houill.jpg",
+        "code": "06 · Meules de carbonis.",
+        "fileName": "S37-06-meules-carbonisation-transformant-houill.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Meules de carbonisation transformant la houille en coke",
+        "labelEn": "Meules de carbonisation transformant la houille en coke"
+      },
+      {
+        "driveId": "media/sujets/S-37/S37-07-haut-fourneau-brique-abraham-darby-coule.jpg",
+        "r2Url": "media/sujets/S-37/S37-07-haut-fourneau-brique-abraham-darby-coule.jpg",
+        "code": "07 · Haut-fourneau en b.",
+        "fileName": "S37-07-haut-fourneau-brique-abraham-darby-coule.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Haut-fourneau en brique d'Abraham Darby en coulee",
+        "labelEn": "Haut-fourneau en brique d'Abraham Darby en coulee"
+      },
+      {
+        "driveId": "media/sujets/S-37/S37-08-wagonnets-rails-fonte-tires-chevaux.jpg",
+        "r2Url": "media/sujets/S-37/S37-08-wagonnets-rails-fonte-tires-chevaux.jpg",
+        "code": "08 · Wagonnets sur rails",
+        "fileName": "S37-08-wagonnets-rails-fonte-tires-chevaux.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Wagonnets sur rails en fonte tires par des chevaux",
+        "labelEn": "Wagonnets sur rails en fonte tires par des chevaux"
+      },
+      {
+        "driveId": "media/sujets/S-37/S37-09-barges-bois-chargeant-houille-fonte-seve.jpg",
+        "r2Url": "media/sujets/S-37/S37-09-barges-bois-chargeant-houille-fonte-seve.jpg",
+        "code": "09 · Barges en bois",
+        "fileName": "S37-09-barges-bois-chargeant-houille-fonte-seve.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Barges en bois chargeant houille et fonte sur la Severn",
+        "labelEn": "Barges en bois chargeant houille et fonte sur la Severn"
+      },
+      {
+        "driveId": "media/sujets/S-37/S37-10-maisons-ouvrieres-brique-rouge-coalbrook.jpg",
+        "r2Url": "media/sujets/S-37/S37-10-maisons-ouvrieres-brique-rouge-coalbrook.jpg",
+        "code": "10 · Maisons ouvrieres",
+        "fileName": "S37-10-maisons-ouvrieres-brique-rouge-coalbrook.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maisons ouvrieres en brique rouge de Coalbrookdale",
+        "labelEn": "Maisons ouvrieres en brique rouge de Coalbrookdale"
+      }
+    ],
     "code": "S-37",
     "title": "Charbon et industrialisation",
     "collection": "Ressources & Routes du monde",
@@ -5273,7 +5384,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 22
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-36/S36-01-extraction-pince-loupe-incandescente.jpg",
+        "r2Url": "media/sujets/S-36/S36-01-extraction-pince-loupe-incandescente.jpg",
+        "code": "01 · Extraction",
+        "fileName": "S36-01-extraction-pince-loupe-incandescente.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Extraction a la pince de la loupe incandescente",
+        "labelEn": "Extraction a la pince de la loupe incandescente"
+      },
+      {
+        "driveId": "media/sujets/S-36/S36-02-atelier-villageois-haches-ciseaux-outils.jpg",
+        "r2Url": "media/sujets/S-36/S36-02-atelier-villageois-haches-ciseaux-outils.jpg",
+        "code": "02 · ★ Atelier villageo.",
+        "fileName": "S36-02-atelier-villageois-haches-ciseaux-outils.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier villageois : haches, ciseaux et outils forges",
+        "labelEn": "Atelier villageois : haches, ciseaux et outils forges"
+      },
+      {
+        "driveId": "media/sujets/S-36/S36-03-affleurement-minerai-fer-rouge-anatolie.jpg",
+        "r2Url": "media/sujets/S-36/S36-03-affleurement-minerai-fer-rouge-anatolie.jpg",
+        "code": "03 · Affleurement de mi.",
+        "fileName": "S36-03-affleurement-minerai-fer-rouge-anatolie.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Affleurement de minerai de fer rouge en Anatolie",
+        "labelEn": "Affleurement de minerai de fer rouge en Anatolie"
+      },
+      {
+        "driveId": "media/sujets/S-36/S36-04-forgeron-devant-bas-fourneau-conique-arg.jpg",
+        "r2Url": "media/sujets/S-36/S36-04-forgeron-devant-bas-fourneau-conique-arg.jpg",
+        "code": "04 · Forgeron devant",
+        "fileName": "S36-04-forgeron-devant-bas-fourneau-conique-arg.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Forgeron devant un bas-fourneau conique en argile",
+        "labelEn": "Forgeron devant un bas-fourneau conique en argile"
+      },
+      {
+        "driveId": "media/sujets/S-36/S36-05-concassage-grillage-minerai-charbon-bois.jpg",
+        "r2Url": "media/sujets/S-36/S36-05-concassage-grillage-minerai-charbon-bois.jpg",
+        "code": "05 · Concassage et gril.",
+        "fileName": "S36-05-concassage-grillage-minerai-charbon-bois.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Concassage et grillage du minerai au charbon de bois",
+        "labelEn": "Concassage et grillage du minerai au charbon de bois"
+      },
+      {
+        "driveId": "media/sujets/S-36/S36-06-soufflets-peau-chevre-tuyeres-argile.jpg",
+        "r2Url": "media/sujets/S-36/S36-06-soufflets-peau-chevre-tuyeres-argile.jpg",
+        "code": "06 · Soufflets en peau",
+        "fileName": "S36-06-soufflets-peau-chevre-tuyeres-argile.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Soufflets en peau de chevre et tuyeres d'argile",
+        "labelEn": "Soufflets en peau de chevre et tuyeres d'argile"
+      },
+      {
+        "driveId": "media/sujets/S-36/S36-07-martelage-loupe-enclume-pierre.jpg",
+        "r2Url": "media/sujets/S-36/S36-07-martelage-loupe-enclume-pierre.jpg",
+        "code": "07 · Martelage",
+        "fileName": "S36-07-martelage-loupe-enclume-pierre.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Martelage de la loupe sur enclume de pierre",
+        "labelEn": "Martelage de la loupe sur enclume de pierre"
+      },
+      {
+        "driveId": "media/sujets/S-36/S36-08-trempe-soc-araire-faucille-fer.jpg",
+        "r2Url": "media/sujets/S-36/S36-08-trempe-soc-araire-faucille-fer.jpg",
+        "code": "08 · Trempe d'un soc",
+        "fileName": "S36-08-trempe-soc-araire-faucille-fer.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Trempe d'un soc d'araire et d'une faucille en fer",
+        "labelEn": "Trempe d'un soc d'araire et d'une faucille en fer"
+      },
+      {
+        "driveId": "media/sujets/S-36/S36-09-laboureur-ouvrant-sol-lourd-araire-soc.jpg",
+        "r2Url": "media/sujets/S-36/S36-09-laboureur-ouvrant-sol-lourd-araire-soc.jpg",
+        "code": "09 · Laboureur ouvrant",
+        "fileName": "S36-09-laboureur-ouvrant-sol-lourd-araire-soc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Laboureur ouvrant un sol lourd avec araire a soc de fer",
+        "labelEn": "Laboureur ouvrant un sol lourd avec araire a soc de fer"
+      },
+      {
+        "driveId": "media/sujets/S-36/S36-10-bas-fourneau-argile-refroidi-outils-aube.jpg",
+        "r2Url": "media/sujets/S-36/S36-10-bas-fourneau-argile-refroidi-outils-aube.jpg",
+        "code": "10 · Bas-fourneau d'arg.",
+        "fileName": "S36-10-bas-fourneau-argile-refroidi-outils-aube.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Bas-fourneau d'argile refroidi et outils a l'aube",
+        "labelEn": "Bas-fourneau d'argile refroidi et outils a l'aube"
+      }
+    ],
     "code": "S-36",
     "title": "Le fer et les sociétés",
     "collection": "Ressources & Routes du monde",
