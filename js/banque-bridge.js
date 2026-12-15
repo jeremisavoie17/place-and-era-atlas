@@ -7284,7 +7284,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 27
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-64/S64-01-boulangerie-romaine-pistrinum-meules-sab.jpg",
+        "r2Url": "media/sujets/S-64/S64-01-boulangerie-romaine-pistrinum-meules-sab.jpg",
+        "code": "01 · ★ Meules sabliers",
+        "fileName": "S64-01-boulangerie-romaine-pistrinum-meules-sab.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Boulangerie romaine pistrinum : meules sabliers en basalte et four en brique",
+        "labelEn": "Boulangerie romaine pistrinum : meules sabliers en basalte et four en brique"
+      },
+      {
+        "driveId": "media/sujets/S-64/S64-02-boulanger-romain-enfournant-pains-ronds.jpg",
+        "r2Url": "media/sujets/S-64/S64-02-boulanger-romain-enfournant-pains-ronds.jpg",
+        "code": "02 · Boulanger romain e.",
+        "fileName": "S64-02-boulanger-romain-enfournant-pains-ronds.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Boulanger romain enfournant des pains ronds incises panis quadratus",
+        "labelEn": "Boulanger romain enfournant des pains ronds incises panis quadratus"
+      },
+      {
+        "driveId": "media/sujets/S-64/S64-03-comptoir-chaud-thermopolium-incruste-mar.jpg",
+        "r2Url": "media/sujets/S-64/S64-03-comptoir-chaud-thermopolium-incruste-mar.jpg",
+        "code": "03 · Comptoir chaud the.",
+        "fileName": "S64-03-comptoir-chaud-thermopolium-incruste-mar.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Comptoir chaud thermopolium incruste de marbre servant lentilles et olives",
+        "labelEn": "Comptoir chaud thermopolium incruste de marbre servant lentilles et olives"
+      },
+      {
+        "driveId": "media/sujets/S-64/S64-04-amphores-garum-huile-olive-grain-alignee.jpg",
+        "r2Url": "media/sujets/S-64/S64-04-amphores-garum-huile-olive-grain-alignee.jpg",
+        "code": "04 · Amphores de garum,",
+        "fileName": "S64-04-amphores-garum-huile-olive-grain-alignee.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Amphores de garum, huile d'olive et grain alignees dans un cellier",
+        "labelEn": "Amphores de garum, huile d'olive et grain alignees dans un cellier"
+      },
+      {
+        "driveId": "media/sujets/S-64/S64-05-grande-cuisine-pierre-1450-atre-cremaill.jpg",
+        "r2Url": "media/sujets/S-64/S64-05-grande-cuisine-pierre-1450-atre-cremaill.jpg",
+        "code": "05 · Atre, cremaillere",
+        "fileName": "S64-05-grande-cuisine-pierre-1450-atre-cremaill.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grande cuisine en pierre de 1450 : atre, cremaillere en fer et chaudron",
+        "labelEn": "Grande cuisine en pierre de 1450 : atre, cremaillere en fer et chaudron"
+      },
+      {
+        "driveId": "media/sujets/S-64/S64-06-preparation-pate-croute-broyage-epices-m.jpg",
+        "r2Url": "media/sujets/S-64/S64-06-preparation-pate-croute-broyage-epices-m.jpg",
+        "code": "06 · Preparation d'un p.",
+        "fileName": "S64-06-preparation-pate-croute-broyage-epices-m.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Preparation d'un pate en croute et broyage d'epices au mortier de pierre",
+        "labelEn": "Preparation d'un pate en croute et broyage d'epices au mortier de pierre"
+      },
+      {
+        "driveId": "media/sujets/S-64/S64-07-saloir-chene-quartiers-lard-fumes-suspen.jpg",
+        "r2Url": "media/sujets/S-64/S64-07-saloir-chene-quartiers-lard-fumes-suspen.jpg",
+        "code": "07 · Saloir en chene",
+        "fileName": "S64-07-saloir-chene-quartiers-lard-fumes-suspen.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Saloir en chene et quartiers de lard fumes suspendus sous les poutres",
+        "labelEn": "Saloir en chene et quartiers de lard fumes suspendus sous les poutres"
+      },
+      {
+        "driveId": "media/sujets/S-64/S64-08-cuisson-miches-seigle-four-banal-voute.jpg",
+        "r2Url": "media/sujets/S-64/S64-08-cuisson-miches-seigle-four-banal-voute.jpg",
+        "code": "08 · Cuisson des miches",
+        "fileName": "S64-08-cuisson-miches-seigle-four-banal-voute.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cuisson des miches de seigle dans un four banal voute en pierre",
+        "labelEn": "Cuisson des miches de seigle dans un four banal voute en pierre"
+      },
+      {
+        "driveId": "media/sujets/S-64/S64-09-repas-paysan-xve-siecle-soupe-pois.jpg",
+        "r2Url": "media/sujets/S-64/S64-09-repas-paysan-xve-siecle-soupe-pois.jpg",
+        "code": "09 · Repas paysan",
+        "fileName": "S64-09-repas-paysan-xve-siecle-soupe-pois.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Repas paysan du XVe siecle : soupe de pois sur tranchoirs de pain bis",
+        "labelEn": "Repas paysan du XVe siecle : soupe de pois sur tranchoirs de pain bis"
+      },
+      {
+        "driveId": "media/sujets/S-64/S64-10-poterie-culinaire-vernissee-louche-bois.jpg",
+        "r2Url": "media/sujets/S-64/S64-10-poterie-culinaire-vernissee-louche-bois.jpg",
+        "code": "10 · Poterie culinaire.",
+        "fileName": "S64-10-poterie-culinaire-vernissee-louche-bois.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Poterie culinaire vernissee, louche en bois et pain au levain sur table",
+        "labelEn": "Poterie culinaire vernissee, louche en bois et pain au levain sur table"
+      }
+    ],
     "code": "S-64",
     "title": "Alimentation",
     "collection": "Vie quotidienne & Métiers",
