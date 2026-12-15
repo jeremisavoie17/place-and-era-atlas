@@ -4959,7 +4959,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 16
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-40/S40-01-port-calicut-kerala-1500-boutres-voile.jpg",
+        "r2Url": "media/sujets/S-40/S40-01-port-calicut-kerala-1500-boutres-voile.jpg",
+        "code": "01 · ★ Boutres a voile",
+        "fileName": "S40-01-port-calicut-kerala-1500-boutres-voile.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Port de Calicut au Kerala vers 1500 : boutres a voile latine et cocotiers",
+        "labelEn": "Port de Calicut au Kerala vers 1500 : boutres a voile latine et cocotiers"
+      },
+      {
+        "driveId": "media/sujets/S-40/S40-02-marchand-epices-malabar-navigateur-exami.jpg",
+        "r2Url": "media/sujets/S-40/S40-02-marchand-epices-malabar-navigateur-exami.jpg",
+        "code": "02 · Marchand d'epices.",
+        "fileName": "S40-02-marchand-epices-malabar-navigateur-exami.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Marchand d'epices malabar et navigateur examinant poivre et cannelle",
+        "labelEn": "Marchand d'epices malabar et navigateur examinant poivre et cannelle"
+      },
+      {
+        "driveId": "media/sujets/S-40/S40-03-cueillette-grappes-poivre-vert-lianes-ja.jpg",
+        "r2Url": "media/sujets/S-40/S40-03-cueillette-grappes-poivre-vert-lianes-ja.jpg",
+        "code": "03 · Cueillette des gra.",
+        "fileName": "S40-03-cueillette-grappes-poivre-vert-lianes-ja.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cueillette des grappes de poivre vert sur les lianes dans un jardin du Kerala",
+        "labelEn": "Cueillette des grappes de poivre vert sur les lianes dans un jardin du Kerala"
+      },
+      {
+        "driveId": "media/sujets/S-40/S40-04-sechage-soleil-grains-poivre-noir-clous.jpg",
+        "r2Url": "media/sujets/S-40/S40-04-sechage-soleil-grains-poivre-noir-clous.jpg",
+        "code": "04 · Sechage au soleil",
+        "fileName": "S40-04-sechage-soleil-grains-poivre-noir-clous.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sechage au soleil des grains de poivre noir et clous de girofle sur nattes",
+        "labelEn": "Sechage au soleil des grains de poivre noir et clous de girofle sur nattes"
+      },
+      {
+        "driveId": "media/sujets/S-40/S40-05-boutre-cousu-fibre-coco-chargeant-balles.jpg",
+        "r2Url": "media/sujets/S-40/S40-05-boutre-cousu-fibre-coco-chargeant-balles.jpg",
+        "code": "05 · Boutre cousu",
+        "fileName": "S40-05-boutre-cousu-fibre-coco-chargeant-balles.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Boutre cousu en fibre de coco chargeant des balles d'epices et jarres",
+        "labelEn": "Boutre cousu en fibre de coco chargeant des balles d'epices et jarres"
+      },
+      {
+        "driveId": "media/sujets/S-40/S40-06-pesee-fleau-bronze-muscade-girofle-ginge.jpg",
+        "r2Url": "media/sujets/S-40/S40-06-pesee-fleau-bronze-muscade-girofle-ginge.jpg",
+        "code": "06 · Pesee au fleau",
+        "fileName": "S40-06-pesee-fleau-bronze-muscade-girofle-ginge.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pesee au fleau de bronze de la muscade, du girofle et du gingembre",
+        "labelEn": "Pesee au fleau de bronze de la muscade, du girofle et du gingembre"
+      },
+      {
+        "driveId": "media/sujets/S-40/S40-07-convoi-chameaux-repos-acheminant-balles.jpg",
+        "r2Url": "media/sujets/S-40/S40-07-convoi-chameaux-repos-acheminant-balles.jpg",
+        "code": "07 · Convoi de chameaux",
+        "fileName": "S40-07-convoi-chameaux-repos-acheminant-balles.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Convoi de chameaux au repos acheminant les balles d'epices vers la Mediterranee",
+        "labelEn": "Convoi de chameaux au repos acheminant les balles d'epices vers la Mediterranee"
+      },
+      {
+        "driveId": "media/sujets/S-40/S40-08-quai-pierre-venise-1500-controle-sacs.jpg",
+        "r2Url": "media/sujets/S-40/S40-08-quai-pierre-venise-1500-controle-sacs.jpg",
+        "code": "08 · Controle des sacs",
+        "fileName": "S40-08-quai-pierre-venise-1500-controle-sacs.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Quai en pierre de Venise vers 1500 : controle des sacs de poivre d'Orient",
+        "labelEn": "Quai en pierre de Venise vers 1500 : controle des sacs de poivre d'Orient"
+      },
+      {
+        "driveId": "media/sujets/S-40/S40-09-apothicaire-europeen-broyant-cannelle-cl.jpg",
+        "r2Url": "media/sujets/S-40/S40-09-apothicaire-europeen-broyant-cannelle-cl.jpg",
+        "code": "09 · Apothicaire europe.",
+        "fileName": "S40-09-apothicaire-europeen-broyant-cannelle-cl.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Apothicaire europeen broyant cannelle et clou de girofle au mortier de bronze",
+        "labelEn": "Apothicaire europeen broyant cannelle et clou de girofle au mortier de bronze"
+      },
+      {
+        "driveId": "media/sujets/S-40/S40-10-echantillons-historiques-epices-table-bo.jpg",
+        "r2Url": "media/sujets/S-40/S40-10-echantillons-historiques-epices-table-bo.jpg",
+        "code": "10 · Muscade, poivre, c.",
+        "fileName": "S40-10-echantillons-historiques-epices-table-bo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Echantillons historiques d'epices sur table de bois : muscade, poivre, cannelle",
+        "labelEn": "Echantillons historiques d'epices sur table de bois : muscade, poivre, cannelle"
+      }
+    ],
     "code": "S-40",
     "title": "Commerce des épices",
     "collection": "Ressources & Routes du monde",
@@ -5238,7 +5349,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 19
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-39/S39-01-iles-rocheuses-chincha-couvertes-epaisse.jpg",
+        "r2Url": "media/sujets/S-39/S39-01-iles-rocheuses-chincha-couvertes-epaisse.jpg",
+        "code": "01 · ★ Iles rocheuses C.",
+        "fileName": "S39-01-iles-rocheuses-chincha-couvertes-epaisse.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Iles rocheuses Chincha couvertes d'epaisses strates blanches de guano (1860)",
+        "labelEn": "Iles rocheuses Chincha couvertes d'epaisses strates blanches de guano (1860)"
+      },
+      {
+        "driveId": "media/sujets/S-39/S39-02-contremaitre-ouvriers-pics-pelles-terras.jpg",
+        "r2Url": "media/sujets/S-39/S39-02-contremaitre-ouvriers-pics-pelles-terras.jpg",
+        "code": "02 · Contremaitre et ou.",
+        "fileName": "S39-02-contremaitre-ouvriers-pics-pelles-terras.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Contremaitre et ouvriers avec pics et pelles sur la terrasse blanche",
+        "labelEn": "Contremaitre et ouvriers avec pics et pelles sur la terrasse blanche"
+      },
+      {
+        "driveId": "media/sujets/S-39/S39-03-abattage-pioche-couches-compactes-guano.jpg",
+        "r2Url": "media/sujets/S-39/S39-03-abattage-pioche-couches-compactes-guano.jpg",
+        "code": "03 · Abattage",
+        "fileName": "S39-03-abattage-pioche-couches-compactes-guano.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Abattage a la pioche des couches compactes de guano sec au soleil",
+        "labelEn": "Abattage a la pioche des couches compactes de guano sec au soleil"
+      },
+      {
+        "driveId": "media/sujets/S-39/S39-04-brouettes-bois-acheminant-guano-crete-fa.jpg",
+        "r2Url": "media/sujets/S-39/S39-04-brouettes-bois-acheminant-guano-crete-fa.jpg",
+        "code": "04 · Brouettes en bois",
+        "fileName": "S39-04-brouettes-bois-acheminant-guano-crete-fa.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Brouettes en bois acheminant le guano vers la crete de la falaise",
+        "labelEn": "Brouettes en bois acheminant le guano vers la crete de la falaise"
+      },
+      {
+        "driveId": "media/sujets/S-39/S39-05-longues-manches-toile-mangueras-deversan.jpg",
+        "r2Url": "media/sujets/S-39/S39-05-longues-manches-toile-mangueras-deversan.jpg",
+        "code": "05 · Longues manches",
+        "fileName": "S39-05-longues-manches-toile-mangueras-deversan.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Longues manches en toile mangueras deversant le guano vers les chaloupes",
+        "labelEn": "Longues manches en toile mangueras deversant le guano vers les chaloupes"
+      },
+      {
+        "driveId": "media/sujets/S-39/S39-06-flotte-voiliers-trois-mats-clippers-moui.jpg",
+        "r2Url": "media/sujets/S-39/S39-06-flotte-voiliers-trois-mats-clippers-moui.jpg",
+        "code": "06 · Flotte de voiliers",
+        "fileName": "S39-06-flotte-voiliers-trois-mats-clippers-moui.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Flotte de voiliers trois-mats clippers au mouillage devant les iles Chincha",
+        "labelEn": "Flotte de voiliers trois-mats clippers au mouillage devant les iles Chincha"
+      },
+      {
+        "driveId": "media/sujets/S-39/S39-07-mise-sacs-jute-pesee-engrais-quai.jpg",
+        "r2Url": "media/sujets/S-39/S39-07-mise-sacs-jute-pesee-engrais-quai.jpg",
+        "code": "07 · Mise en sacs",
+        "fileName": "S39-07-mise-sacs-jute-pesee-engrais-quai.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mise en sacs de jute et pesee de l'engrais sur le quai en pierre de Callao",
+        "labelEn": "Mise en sacs de jute et pesee de l'engrais sur le quai en pierre de Callao"
+      },
+      {
+        "driveId": "media/sujets/S-39/S39-08-dechargement-sacs-guano-peruvien-port-ag.jpg",
+        "r2Url": "media/sujets/S-39/S39-08-dechargement-sacs-guano-peruvien-port-ag.jpg",
+        "code": "08 · Dechargement des s.",
+        "fileName": "S39-08-dechargement-sacs-guano-peruvien-port-ag.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Dechargement des sacs de guano peruvien dans un port agricole europeen (1865)",
+        "labelEn": "Dechargement des sacs de guano peruvien dans un port agricole europeen (1865)"
+      },
+      {
+        "driveId": "media/sujets/S-39/S39-09-paysan-xixe-siecle-epandant-guano-main.jpg",
+        "r2Url": "media/sujets/S-39/S39-09-paysan-xixe-siecle-epandant-guano-main.jpg",
+        "code": "09 · Paysan du XIXe",
+        "fileName": "S39-09-paysan-xixe-siecle-epandant-guano-main.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Paysan du XIXe siecle epandant le guano a la main sur un champ de ble",
+        "labelEn": "Paysan du XIXe siecle epandant le guano a la main sur un champ de ble"
+      },
+      {
+        "driveId": "media/sujets/S-39/S39-10-oiseaux-marins-cormorans-guanay-falaises.jpg",
+        "r2Url": "media/sujets/S-39/S39-10-oiseaux-marins-cormorans-guanay-falaises.jpg",
+        "code": "10 · Oiseaux marins cor.",
+        "fileName": "S39-10-oiseaux-marins-cormorans-guanay-falaises.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Oiseaux marins cormorans guanay sur les falaises des iles Chincha a l'aube",
+        "labelEn": "Oiseaux marins cormorans guanay sur les falaises des iles Chincha a l'aube"
+      }
+    ],
     "code": "S-39",
     "title": "Guano du Pérou",
     "collection": "Ressources & Routes du monde",
