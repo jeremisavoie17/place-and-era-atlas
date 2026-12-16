@@ -7625,7 +7625,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 21
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-29/S29-01-acheminement-pied-mules-calees-pierres-p.jpg",
+        "r2Url": "media/sujets/S-29/S29-01-acheminement-pied-mules-calees-pierres-p.jpg",
+        "code": "01 · Acheminement a pied",
+        "fileName": "S29-01-acheminement-pied-mules-calees-pierres-p.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Acheminement a pied et par mules calees des pierres vers le pic Bonnet-a-l'Eveque",
+        "labelEn": "Acheminement a pied et par mules calees des pierres vers le pic Bonnet-a-l'Eveque"
+      },
+      {
+        "driveId": "media/sujets/S-29/S29-02-macons-haitiens-montant-mortier-chaux-pr.jpg",
+        "r2Url": "media/sujets/S-29/S29-02-macons-haitiens-montant-mortier-chaux-pr.jpg",
+        "code": "02 · Macons haitiens mo.",
+        "fileName": "S29-02-macons-haitiens-montant-mortier-chaux-pr.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Macons haitiens montant au mortier de chaux la proue en pierre de la Citadelle",
+        "labelEn": "Macons haitiens montant au mortier de chaux la proue en pierre de la Citadelle"
+      },
+      {
+        "driveId": "media/sujets/S-29/S29-03-montagnes-tropicales-abruptes-nord-haiti.jpg",
+        "r2Url": "media/sujets/S-29/S29-03-montagnes-tropicales-abruptes-nord-haiti.jpg",
+        "code": "03 · ★ Montagnes tropic.",
+        "fileName": "S29-03-montagnes-tropicales-abruptes-nord-haiti.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Montagnes tropicales abruptes du Nord d'Haiti dominant la Plaine du Nord",
+        "labelEn": "Montagnes tropicales abruptes du Nord d'Haiti dominant la Plaine du Nord"
+      },
+      {
+        "driveId": "media/sujets/S-29/S29-04-citadelle-laferriere-achevee-dominant-me.jpg",
+        "r2Url": "media/sujets/S-29/S29-04-citadelle-laferriere-achevee-dominant-me.jpg",
+        "code": "04 · Citadelle Laferrie.",
+        "fileName": "S29-04-citadelle-laferriere-achevee-dominant-me.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "La Citadelle Laferriere achevee dominant la mer de nuages a 900 m d'altitude",
+        "labelEn": "La Citadelle Laferriere achevee dominant la mer de nuages a 900 m d'altitude"
+      },
+      {
+        "driveId": "media/sujets/S-29/S29-05-lecture-publique-proclamation-abolition.jpg",
+        "r2Url": "media/sujets/S-29/S29-05-lecture-publique-proclamation-abolition.jpg",
+        "code": "05 · Lecture publique",
+        "fileName": "S29-05-lecture-publique-proclamation-abolition.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lecture publique de la proclamation d'abolition sur une place en pierre au Cap (1793)",
+        "labelEn": "Lecture publique de la proclamation d'abolition sur une place en pierre au Cap (1793)"
+      },
+      {
+        "driveId": "media/sujets/S-29/S29-06-ancien-moulin-canne-sucre-aqueduc-pierre.jpg",
+        "r2Url": "media/sujets/S-29/S29-06-ancien-moulin-canne-sucre-aqueduc-pierre.jpg",
+        "code": "06 · Ancien moulin",
+        "fileName": "S29-06-ancien-moulin-canne-sucre-aqueduc-pierre.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ancien moulin a canne a sucre et aqueduc en pierre de taille dans la plaine",
+        "labelEn": "Ancien moulin a canne a sucre et aqueduc en pierre de taille dans la plaine"
+      },
+      {
+        "driveId": "media/sujets/S-29/S29-07-hissage-charpente-bois-calee-canon-bronz.jpg",
+        "r2Url": "media/sujets/S-29/S29-07-hissage-charpente-bois-calee-canon-bronz.jpg",
+        "code": "07 · Hissage sur charpe.",
+        "fileName": "S29-07-hissage-charpente-bois-calee-canon-bronz.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Hissage sur charpente de bois calee d'un canon de bronze dans une casemate",
+        "labelEn": "Hissage sur charpente de bois calee d'un canon de bronze dans une casemate"
+      },
+      {
+        "driveId": "media/sujets/S-29/S29-08-citernes-voutees-pierre-recueillant-eau.jpg",
+        "r2Url": "media/sujets/S-29/S29-08-citernes-voutees-pierre-recueillant-eau.jpg",
+        "code": "08 · Citernes voutees",
+        "fileName": "S29-08-citernes-voutees-pierre-recueillant-eau.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Citernes voutees en pierre recueillant l'eau de pluie au coeur de la forteresse",
+        "labelEn": "Citernes voutees en pierre recueillant l'eau de pluie au coeur de la forteresse"
+      },
+      {
+        "driveId": "media/sujets/S-29/S29-09-marche-libre-bourg-haitien-1808-paniers.jpg",
+        "r2Url": "media/sujets/S-29/S29-09-marche-libre-bourg-haitien-1808-paniers.jpg",
+        "code": "09 · Paniers de cafe,",
+        "fileName": "S29-09-marche-libre-bourg-haitien-1808-paniers.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Marche libre d'un bourg haitien vers 1808 : paniers de cafe, manioc et tissus",
+        "labelEn": "Marche libre d'un bourg haitien vers 1808 : paniers de cafe, manioc et tissus"
+      },
+      {
+        "driveId": "media/sujets/S-29/S29-10-lumiere-doree-aube-eperon-monumental-pie.jpg",
+        "r2Url": "media/sujets/S-29/S29-10-lumiere-doree-aube-eperon-monumental-pie.jpg",
+        "code": "10 · Lumiere dorée",
+        "fileName": "S29-10-lumiere-doree-aube-eperon-monumental-pie.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lumiere dorée de l'aube sur l'eperon monumental en pierre de la Citadelle",
+        "labelEn": "Lumiere dorée de l'aube sur l'eperon monumental en pierre de la Citadelle"
+      }
+    ],
     "code": "S-29",
     "title": "Révolution haïtienne",
     "collection": "Grands tournants & Révolutions",
