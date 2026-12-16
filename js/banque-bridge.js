@@ -7105,7 +7105,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 17
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-28/S28-01-charpentiers-macons-batissant-filature-t.jpg",
+        "r2Url": "media/sujets/S-28/S28-01-charpentiers-macons-batissant-filature-t.jpg",
+        "code": "01 · Charpentiers et ma.",
+        "fileName": "S28-01-charpentiers-macons-batissant-filature-t.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Charpentiers et macons batissant la filature de Tomioka en bois et brique rouge",
+        "labelEn": "Charpentiers et macons batissant la filature de Tomioka en bois et brique rouge"
+      },
+      {
+        "driveId": "media/sujets/S-28/S28-02-baie-yokohama-quais-pierre-1872-navires.jpg",
+        "r2Url": "media/sujets/S-28/S28-02-baie-yokohama-quais-pierre-1872-navires.jpg",
+        "code": "02 · ★ Navires a roues",
+        "fileName": "S28-02-baie-yokohama-quais-pierre-1872-navires.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Baie de Yokohama et quais en pierre vers 1872 : navires a roues a aubes",
+        "labelEn": "Baie de Yokohama et quais en pierre vers 1872 : navires a roues a aubes"
+      },
+      {
+        "driveId": "media/sujets/S-28/S28-03-voyageurs-kimono-habits-occidentaux-meij.jpg",
+        "r2Url": "media/sujets/S-28/S28-03-voyageurs-kimono-habits-occidentaux-meij.jpg",
+        "code": "03 · Voyageurs en kimono",
+        "fileName": "S28-03-voyageurs-kimono-habits-occidentaux-meij.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Voyageurs en kimono et habits occidentaux Meiji devant la gare de Shimbashi",
+        "labelEn": "Voyageurs en kimono et habits occidentaux Meiji devant la gare de Shimbashi"
+      },
+      {
+        "driveId": "media/sujets/S-28/S28-04-premiere-locomotive-vapeur-arrivant-quai.jpg",
+        "r2Url": "media/sujets/S-28/S28-04-premiere-locomotive-vapeur-arrivant-quai.jpg",
+        "code": "04 · Premiere locomotive",
+        "fileName": "S28-04-premiere-locomotive-vapeur-arrivant-quai.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Premiere locomotive a vapeur arrivant sur le quai pave de Tokyo en 1872",
+        "labelEn": "Premiere locomotive a vapeur arrivant sur le quai pave de Tokyo en 1872"
+      },
+      {
+        "driveId": "media/sujets/S-28/S28-05-grande-halle-devidage-soie-tomioka-bassi.jpg",
+        "r2Url": "media/sujets/S-28/S28-05-grande-halle-devidage-soie-tomioka-bassi.jpg",
+        "code": "05 · Bassines de cuivre",
+        "fileName": "S28-05-grande-halle-devidage-soie-tomioka-bassi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grande halle de devidage de la soie a Tomioka : bassines de cuivre et rouages",
+        "labelEn": "Grande halle de devidage de la soie a Tomioka : bassines de cuivre et rouages"
+      },
+      {
+        "driveId": "media/sujets/S-28/S28-06-pose-poteaux-bois-premier-reseau-telegra.jpg",
+        "r2Url": "media/sujets/S-28/S28-06-pose-poteaux-bois-premier-reseau-telegra.jpg",
+        "code": "06 · Pose des poteaux",
+        "fileName": "S28-06-pose-poteaux-bois-premier-reseau-telegra.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pose des poteaux en bois du premier reseau telegraphique le long du Tokaido",
+        "labelEn": "Pose des poteaux en bois du premier reseau telegraphique le long du Tokaido"
+      },
+      {
+        "driveId": "media/sujets/S-28/S28-07-imprimerie-tokyo-1878-presse-cylindre-ti.jpg",
+        "r2Url": "media/sujets/S-28/S28-07-imprimerie-tokyo-1878-presse-cylindre-ti.jpg",
+        "code": "07 · Presse a cylindre",
+        "fileName": "S28-07-imprimerie-tokyo-1878-presse-cylindre-ti.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Imprimerie de Tokyo en 1878 : presse a cylindre tirant un journal quotidien",
+        "labelEn": "Imprimerie de Tokyo en 1878 : presse a cylindre tirant un journal quotidien"
+      },
+      {
+        "driveId": "media/sujets/S-28/S28-08-rue-ginza-batie-brique-pousse-pousse.jpg",
+        "r2Url": "media/sujets/S-28/S28-08-rue-ginza-batie-brique-pousse-pousse.jpg",
+        "code": "08 · Rue de Ginza",
+        "fileName": "S28-08-rue-ginza-batie-brique-pousse-pousse.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Rue de Ginza batie en brique avec pousse-pousse jinrikisha et reverberes a gaz",
+        "labelEn": "Rue de Ginza batie en brique avec pousse-pousse jinrikisha et reverberes a gaz"
+      },
+      {
+        "driveId": "media/sujets/S-28/S28-09-salle-ecole-primaire-meiji-enfants-japon.jpg",
+        "r2Url": "media/sujets/S-28/S28-09-salle-ecole-primaire-meiji-enfants-japon.jpg",
+        "code": "09 · Enfants japonais d.",
+        "fileName": "S28-09-salle-ecole-primaire-meiji-enfants-japon.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Salle d'ecole primaire Meiji : enfants japonais devant pupitres en bois et carte",
+        "labelEn": "Salle d'ecole primaire Meiji : enfants japonais devant pupitres en bois et carte"
+      },
+      {
+        "driveId": "media/sujets/S-28/S28-10-montre-gousset-argent-carnet-relie-roule.jpg",
+        "r2Url": "media/sujets/S-28/S28-10-montre-gousset-argent-carnet-relie-roule.jpg",
+        "code": "10 · Montre a gousset",
+        "fileName": "S28-10-montre-gousset-argent-carnet-relie-roule.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Montre a gousset en argent, carnet relie et rouleau de soie grege de Tomioka",
+        "labelEn": "Montre a gousset en argent, carnet relie et rouleau de soie grege de Tomioka"
+      }
+    ],
     "code": "S-28",
     "title": "Restauration de Meiji",
     "collection": "Grands tournants & Révolutions",
@@ -7384,7 +7495,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 20
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-26/S26-01-redaction-cahier-doleances-villageois-sa.jpg",
+        "r2Url": "media/sujets/S-26/S26-01-redaction-cahier-doleances-villageois-sa.jpg",
+        "code": "01 · ★ Redaction d'un c.",
+        "fileName": "S26-01-redaction-cahier-doleances-villageois-sa.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Redaction d'un cahier de doleances par les villageois dans une salle paroissiale",
+        "labelEn": "Redaction d'un cahier de doleances par les villageois dans une salle paroissiale"
+      },
+      {
+        "driveId": "media/sujets/S-26/S26-02-perspective-versailles-rues-pavees-paris.jpg",
+        "r2Url": "media/sujets/S-26/S26-02-perspective-versailles-rues-pavees-paris.jpg",
+        "code": "02 · Perspective de Ver.",
+        "fileName": "S26-02-perspective-versailles-rues-pavees-paris.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Perspective de Versailles et des rues pavees de Paris au printemps 1789",
+        "labelEn": "Perspective de Versailles et des rues pavees de Paris au printemps 1789"
+      },
+      {
+        "driveId": "media/sujets/S-26/S26-03-deputes-reunis-grande-salle-nue-jeu.jpg",
+        "r2Url": "media/sujets/S-26/S26-03-deputes-reunis-grande-salle-nue-jeu.jpg",
+        "code": "03 · Deputes reunis",
+        "fileName": "S26-03-deputes-reunis-grande-salle-nue-jeu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les deputes reunis dans la grande salle nue du Jeu de Paume en juin 1789",
+        "labelEn": "Les deputes reunis dans la grande salle nue du Jeu de Paume en juin 1789"
+      },
+      {
+        "driveId": "media/sujets/S-26/S26-04-chapelier-parisien-cousant-cocardes-ruba.jpg",
+        "r2Url": "media/sujets/S-26/S26-04-chapelier-parisien-cousant-cocardes-ruba.jpg",
+        "code": "04 · Chapelier parisien.",
+        "fileName": "S26-04-chapelier-parisien-cousant-cocardes-ruba.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chapelier parisien cousant des cocardes de ruban bleu blanc rouge (juillet 1789)",
+        "labelEn": "Chapelier parisien cousant des cocardes de ruban bleu blanc rouge (juillet 1789)"
+      },
+      {
+        "driveId": "media/sujets/S-26/S26-05-presse-typographique-bois-imprimant-decl.jpg",
+        "r2Url": "media/sujets/S-26/S26-05-presse-typographique-bois-imprimant-decl.jpg",
+        "code": "05 · Presse typographiq.",
+        "fileName": "S26-05-presse-typographique-bois-imprimant-decl.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Presse typographique en bois imprimant la Declaration des droits de l'homme",
+        "labelEn": "Presse typographique en bois imprimant la Declaration des droits de l'homme"
+      },
+      {
+        "driveId": "media/sujets/S-26/S26-06-citoyens-lisant-nouvelles-affiches-colle.jpg",
+        "r2Url": "media/sujets/S-26/S26-06-citoyens-lisant-nouvelles-affiches-colle.jpg",
+        "code": "06 · Citoyens lisant",
+        "fileName": "S26-06-citoyens-lisant-nouvelles-affiches-colle.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Citoyens lisant les nouvelles affiches collees sur un mur en pierre du Palais-Royal",
+        "labelEn": "Citoyens lisant les nouvelles affiches collees sur un mur en pierre du Palais-Royal"
+      },
+      {
+        "driveId": "media/sujets/S-26/S26-07-file-matinale-familles-devant-boulangeri.jpg",
+        "r2Url": "media/sujets/S-26/S26-07-file-matinale-familles-devant-boulangeri.jpg",
+        "code": "07 · File matinale",
+        "fileName": "S26-07-file-matinale-familles-devant-boulangeri.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "File matinale des familles devant une boulangerie du faubourg Saint-Antoine",
+        "labelEn": "File matinale des familles devant une boulangerie du faubourg Saint-Antoine"
+      },
+      {
+        "driveId": "media/sujets/S-26/S26-08-club-civique-deliberant-soir-lueur-lustr.jpg",
+        "r2Url": "media/sujets/S-26/S26-08-club-civique-deliberant-soir-lueur-lustr.jpg",
+        "code": "08 · Club civique delib.",
+        "fileName": "S26-08-club-civique-deliberant-soir-lueur-lustr.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Club civique deliberant le soir a la lueur des lustres a chandelles",
+        "labelEn": "Club civique deliberant le soir a la lueur des lustres a chandelles"
+      },
+      {
+        "driveId": "media/sujets/S-26/S26-09-verification-billets-assignats-papier-fi.jpg",
+        "r2Url": "media/sujets/S-26/S26-09-verification-billets-assignats-papier-fi.jpg",
+        "code": "09 · Verification des b.",
+        "fileName": "S26-09-verification-billets-assignats-papier-fi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Verification des billets d'assignats sur papier filigrane chez un marchand",
+        "labelEn": "Verification des billets d'assignats sur papier filigrane chez un marchand"
+      },
+      {
+        "driveId": "media/sujets/S-26/S26-10-exemplaire-imprime-1789-cocarde-laine-an.jpg",
+        "r2Url": "media/sujets/S-26/S26-10-exemplaire-imprime-1789-cocarde-laine-an.jpg",
+        "code": "10 · Exemplaire imprime",
+        "fileName": "S26-10-exemplaire-imprime-1789-cocarde-laine-an.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Exemplaire imprime de 1789, cocarde de laine ancienne et plume sur bureau",
+        "labelEn": "Exemplaire imprime de 1789, cocarde de laine ancienne et plume sur bureau"
+      }
+    ],
     "code": "S-26",
     "title": "Révolution française",
     "collection": "Grands tournants & Révolutions",
@@ -7422,7 +7644,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 22
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-27/S27-01-quartier-ancoats-manchester-1830-filatur.jpg",
+        "r2Url": "media/sujets/S-27/S27-01-quartier-ancoats-manchester-1830-filatur.jpg",
+        "code": "01 · ★ Filatures en bri.",
+        "fileName": "S27-01-quartier-ancoats-manchester-1830-filatur.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Quartier d'Ancoats a Manchester en 1830 : filatures en brique le long du canal",
+        "labelEn": "Quartier d'Ancoats a Manchester en 1830 : filatures en brique le long du canal"
+      },
+      {
+        "driveId": "media/sujets/S-27/S27-02-ingenieur-mecanicien-reglant-regulateur.jpg",
+        "r2Url": "media/sujets/S-27/S27-02-ingenieur-mecanicien-reglant-regulateur.jpg",
+        "code": "02 · Ingenieur-mecanici.",
+        "fileName": "S27-02-ingenieur-mecanicien-reglant-regulateur.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ingenieur-mecanicien reglant le regulateur a boules en laiton d'une machine Watt",
+        "labelEn": "Ingenieur-mecanicien reglant le regulateur a boules en laiton d'une machine Watt"
+      },
+      {
+        "driveId": "media/sujets/S-27/S27-03-grande-machine-vapeur-stationnaire-balan.jpg",
+        "r2Url": "media/sujets/S-27/S27-03-grande-machine-vapeur-stationnaire-balan.jpg",
+        "code": "03 · Grande machine",
+        "fileName": "S27-03-grande-machine-vapeur-stationnaire-balan.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grande machine a vapeur stationnaire a balancier en fonte dans sa salle brique",
+        "labelEn": "Grande machine a vapeur stationnaire a balancier en fonte dans sa salle brique"
+      },
+      {
+        "driveId": "media/sujets/S-27/S27-04-salle-filature-arbres-transmission-plafo.jpg",
+        "r2Url": "media/sujets/S-27/S27-04-salle-filature-arbres-transmission-plafo.jpg",
+        "code": "04 · Salle de filature",
+        "fileName": "S27-04-salle-filature-arbres-transmission-plafo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Salle de filature : arbres de transmission au plafond et courroies de cuir",
+        "labelEn": "Salle de filature : arbres de transmission au plafond et courroies de cuir"
+      },
+      {
+        "driveId": "media/sujets/S-27/S27-05-tisserands-surveillant-metiers-mecanique.jpg",
+        "r2Url": "media/sujets/S-27/S27-05-tisserands-surveillant-metiers-mecanique.jpg",
+        "code": "05 · Tisserands surveil.",
+        "fileName": "S27-05-tisserands-surveillant-metiers-mecanique.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Tisserands surveillant les metiers mecaniques en fonte sous verriere",
+        "labelEn": "Tisserands surveillant les metiers mecaniques en fonte sous verriere"
+      },
+      {
+        "driveId": "media/sujets/S-27/S27-06-barge-etroite-bois-tiree-cheval-chargean.jpg",
+        "r2Url": "media/sujets/S-27/S27-06-barge-etroite-bois-tiree-cheval-chargean.jpg",
+        "code": "06 · Barge etroite",
+        "fileName": "S27-06-barge-etroite-bois-tiree-cheval-chargean.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Barge etroite en bois tiree par un cheval chargeant des balles de coton",
+        "labelEn": "Barge etroite en bois tiree par un cheval chargeant des balles de coton"
+      },
+      {
+        "driveId": "media/sujets/S-27/S27-07-atelier-chaudronnerie-rivetant-chaud-cha.jpg",
+        "r2Url": "media/sujets/S-27/S27-07-atelier-chaudronnerie-rivetant-chaud-cha.jpg",
+        "code": "07 · Atelier de chaudro.",
+        "fileName": "S27-07-atelier-chaudronnerie-rivetant-chaud-cha.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier de chaudronnerie rivetant a chaud une chaudiere cylindrique en fer",
+        "labelEn": "Atelier de chaudronnerie rivetant a chaud une chaudiere cylindrique en fer"
+      },
+      {
+        "driveId": "media/sujets/S-27/S27-08-locomotive-vapeur-primitive-haute-chemin.jpg",
+        "r2Url": "media/sujets/S-27/S27-08-locomotive-vapeur-primitive-haute-chemin.jpg",
+        "code": "08 · Locomotive a vapeur",
+        "fileName": "S27-08-locomotive-vapeur-primitive-haute-chemin.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Locomotive a vapeur primitive a haute cheminee sur rails en fer (1830)",
+        "labelEn": "Locomotive a vapeur primitive a haute cheminee sur rails en fer (1830)"
+      },
+      {
+        "driveId": "media/sujets/S-27/S27-09-rangee-maisons-ouvrieres-mitoyennes-briq.jpg",
+        "r2Url": "media/sujets/S-27/S27-09-rangee-maisons-ouvrieres-mitoyennes-briq.jpg",
+        "code": "09 · Rangee de maisons",
+        "fileName": "S27-09-rangee-maisons-ouvrieres-mitoyennes-briq.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Rangee de maisons ouvrieres mitoyennes en brique rouge sous la brume",
+        "labelEn": "Rangee de maisons ouvrieres mitoyennes en brique rouge sous la brume"
+      },
+      {
+        "driveId": "media/sujets/S-27/S27-10-navette-bois-cercle-bobines-coton-manome.jpg",
+        "r2Url": "media/sujets/S-27/S27-10-navette-bois-cercle-bobines-coton-manome.jpg",
+        "code": "10 · Navette en bois",
+        "fileName": "S27-10-navette-bois-cercle-bobines-coton-manome.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Navette en bois cerclé, bobines de coton et manometre en laiton ancien",
+        "labelEn": "Navette en bois cerclé, bobines de coton et manometre en laiton ancien"
+      }
+    ],
     "code": "S-27",
     "title": "Révolution industrielle",
     "collection": "Grands tournants & Révolutions",
