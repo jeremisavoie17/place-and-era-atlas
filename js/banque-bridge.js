@@ -6780,7 +6780,41 @@ const BANQUE_SUJETS = [
     "baseHearts": 18
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-21/S21-01-assemblee-delegues-ouvriers-autour-table.jpg",
+        "r2Url": "media/sujets/S-21/S21-01-assemblee-delegues-ouvriers-autour-table.jpg",
+        "code": "01 · ★ Assemblee de del.",
+        "fileName": "S21-01-assemblee-delegues-ouvriers-autour-table.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Assemblee de delegues ouvriers autour de tables en bois a Smolny",
+        "labelEn": "Assemblee de delegues ouvriers autour de tables en bois a Smolny"
+      },
+      {
+        "driveId": "media/sujets/S-21/S21-02-classe-alphabetisation-soir-adultes-atel.jpg",
+        "r2Url": "media/sujets/S-21/S21-02-classe-alphabetisation-soir-adultes-atel.jpg",
+        "code": "02 · Classe d'alphabeti.",
+        "fileName": "S21-02-classe-alphabetisation-soir-adultes-atel.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Classe d'alphabetisation du soir pour adultes dans un atelier (1920)",
+        "labelEn": "Classe d'alphabetisation du soir pour adultes dans un atelier (1920)"
+      },
+      {
+        "driveId": "media/sujets/S-21/S21-03-affiches-typographiques-anciennes-lampe.jpg",
+        "r2Url": "media/sujets/S-21/S21-03-affiches-typographiques-anciennes-lampe.jpg",
+        "code": "03 · Affiches typograph.",
+        "fileName": "S21-03-affiches-typographiques-anciennes-lampe.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Affiches typographiques anciennes et lampe a petrole sur table de bois",
+        "labelEn": "Affiches typographiques anciennes et lampe a petrole sur table de bois"
+      }
+    ],
     "code": "S-21",
     "title": "Révolution bolchevique",
     "collection": "Grands tournants & Révolutions",
