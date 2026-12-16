@@ -4470,6 +4470,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Rails du tramway et colonnes aeriennes conserves dans le silence du village",
         "labelEn": "Rails du tramway et colonnes aeriennes conserves dans le silence du village"
+      },
+      {
+        "driveId": "media/sujets/S-08/S08-10-rue-principale-granit-bourg-limousin-mat.jpg",
+        "r2Url": "media/sujets/S-08/S08-10-rue-principale-granit-bourg-limousin-mat.jpg",
+        "code": "10 · Rue principale",
+        "fileName": "S08-10-rue-principale-granit-bourg-limousin-mat.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Rue principale en granit du bourg limousin un matin de foire en 1938 (1)",
+        "labelEn": "Rue principale en granit du bourg limousin un matin de foire en 1938 (1)"
       }
     ],
     "code": "S-08",
@@ -6704,7 +6715,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 29
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-22/S22-01-nef-eglise-ancienne-reconvertie-grenier.jpg",
+        "r2Url": "media/sujets/S-22/S22-01-nef-eglise-ancienne-reconvertie-grenier.jpg",
+        "code": "01 · ★ Nef d'eglise anc.",
+        "fileName": "S22-01-nef-eglise-ancienne-reconvertie-grenier.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Nef d'eglise ancienne reconvertie en grenier a ble kolkhozien avec sacs",
+        "labelEn": "Nef d'eglise ancienne reconvertie en grenier a ble kolkhozien avec sacs"
+      },
+      {
+        "driveId": "media/sujets/S-22/S22-02-eglise-orthodoxe-rurale-brique-blanchie.jpg",
+        "r2Url": "media/sujets/S-22/S22-02-eglise-orthodoxe-rurale-brique-blanchie.jpg",
+        "code": "02 · Eglise orthodoxe r.",
+        "fileName": "S22-02-eglise-orthodoxe-rurale-brique-blanchie.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Eglise orthodoxe rurale en brique blanchie au milieu des champs en hiver",
+        "labelEn": "Eglise orthodoxe rurale en brique blanchie au milieu des champs en hiver"
+      },
+      {
+        "driveId": "media/sujets/S-22/S22-03-echafaudage-bois-cale-autour-clocher-lor.jpg",
+        "r2Url": "media/sujets/S-22/S22-03-echafaudage-bois-cale-autour-clocher-lor.jpg",
+        "code": "03 · Echafaudage en bois",
+        "fileName": "S22-03-echafaudage-bois-cale-autour-clocher-lor.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Echafaudage en bois cale autour d'un clocher lors de la depose d'une cloche",
+        "labelEn": "Echafaudage en bois cale autour d'un clocher lors de la depose d'une cloche"
+      },
+      {
+        "driveId": "media/sujets/S-22/S22-04-pendule-foucault-coupole-eglise-amenagee.jpg",
+        "r2Url": "media/sujets/S-22/S22-04-pendule-foucault-coupole-eglise-amenagee.jpg",
+        "code": "04 · Pendule de Foucault",
+        "fileName": "S22-04-pendule-foucault-coupole-eglise-amenagee.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pendule de Foucault et coupole d'eglise amenagee en planetarium scientifique",
+        "labelEn": "Pendule de Foucault et coupole d'eglise amenagee en planetarium scientifique"
+      },
+      {
+        "driveId": "media/sujets/S-22/S22-05-restaurateur-examinant-fresque-ancienne.jpg",
+        "r2Url": "media/sujets/S-22/S22-05-restaurateur-examinant-fresque-ancienne.jpg",
+        "code": "05 · Restaurateur exami.",
+        "fileName": "S22-05-restaurateur-examinant-fresque-ancienne.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Restaurateur examinant une fresque ancienne sous badigeon de chaux",
+        "labelEn": "Restaurateur examinant une fresque ancienne sous badigeon de chaux"
+      },
+      {
+        "driveId": "media/sujets/S-22/S22-06-coin-icones-anciennes-bois-eclaire-veill.jpg",
+        "r2Url": "media/sujets/S-22/S22-06-coin-icones-anciennes-bois-eclaire-veill.jpg",
+        "code": "06 · Coin d'icones anci.",
+        "fileName": "S22-06-coin-icones-anciennes-bois-eclaire-veill.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Coin d'icones anciennes sur bois eclaire d'une veilleuse dans une isba",
+        "labelEn": "Coin d'icones anciennes sur bois eclaire d'une veilleuse dans une isba"
+      },
+      {
+        "driveId": "media/sujets/S-22/S22-07-grand-mere-russe-enfant-allumant-cierge.jpg",
+        "r2Url": "media/sujets/S-22/S22-07-grand-mere-russe-enfant-allumant-cierge.jpg",
+        "code": "07 · Grand-mere russe",
+        "fileName": "S22-07-grand-mere-russe-enfant-allumant-cierge.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grand-mere russe et enfant allumant un cierge de cire dans une chapelle",
+        "labelEn": "Grand-mere russe et enfant allumant un cierge de cire dans une chapelle"
+      },
+      {
+        "driveId": "media/sujets/S-22/S22-08-conservation-clandestine-livres-liturgiq.jpg",
+        "r2Url": "media/sujets/S-22/S22-08-conservation-clandestine-livres-liturgiq.jpg",
+        "code": "08 · Conservation cland.",
+        "fileName": "S22-08-conservation-clandestine-livres-liturgiq.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Conservation clandestine de livres liturgiques relies de cuir dans un coffre",
+        "labelEn": "Conservation clandestine de livres liturgiques relies de cuir dans un coffre"
+      },
+      {
+        "driveId": "media/sujets/S-22/S22-09-reouverture-refection-bois-toiture-eglis.jpg",
+        "r2Url": "media/sujets/S-22/S22-09-reouverture-refection-bois-toiture-eglis.jpg",
+        "code": "09 · Reouverture et ref.",
+        "fileName": "S22-09-reouverture-refection-bois-toiture-eglis.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Reouverture et refection en bois de la toiture d'une eglise en 1988",
+        "labelEn": "Reouverture et refection en bois de la toiture d'une eglise en 1988"
+      },
+      {
+        "driveId": "media/sujets/S-22/S22-10-lumiere-aube-coupoles-patinees-monastere.jpg",
+        "r2Url": "media/sujets/S-22/S22-10-lumiere-aube-coupoles-patinees-monastere.jpg",
+        "code": "10 · Lumiere d'aube",
+        "fileName": "S22-10-lumiere-aube-coupoles-patinees-monastere.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lumiere d'aube sur les coupoles patinees d'un monastere russe ancien",
+        "labelEn": "Lumiere d'aube sur les coupoles patinees d'un monastere russe ancien"
+      }
+    ],
     "code": "S-22",
     "title": "Églises sous le régime soviétique",
     "collection": "Grands tournants & Révolutions",
@@ -6813,6 +6935,83 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Affiches typographiques anciennes et lampe a petrole sur table de bois",
         "labelEn": "Affiches typographiques anciennes et lampe a petrole sur table de bois"
+      },
+      {
+        "driveId": "media/sujets/S-21/S21-04-quais-neva-gelee-ponts-petrograd-brume.jpg",
+        "r2Url": "media/sujets/S-21/S21-04-quais-neva-gelee-ponts-petrograd-brume.jpg",
+        "code": "04 · Quais",
+        "fileName": "S21-04-quais-neva-gelee-ponts-petrograd-brume.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Quais de la Neva gelée et ponts de Petrograd dans la brume d'hiver 1917",
+        "labelEn": "Quais de la Neva gelée et ponts de Petrograd dans la brume d'hiver 1917"
+      },
+      {
+        "driveId": "media/sujets/S-21/S21-05-ouvriers-metallurgistes-usine-poutilov-m.jpg",
+        "r2Url": "media/sujets/S-21/S21-05-ouvriers-metallurgistes-usine-poutilov-m.jpg",
+        "code": "05 · Ouvriers metallurg.",
+        "fileName": "S21-05-ouvriers-metallurgistes-usine-poutilov-m.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ouvriers metallurgistes de l'usine Poutilov en manteaux de laine (1917)",
+        "labelEn": "Ouvriers metallurgistes de l'usine Poutilov en manteaux de laine (1917)"
+      },
+      {
+        "driveId": "media/sujets/S-21/S21-06-grand-atelier-forge-locomotives-vapeur-u.jpg",
+        "r2Url": "media/sujets/S-21/S21-06-grand-atelier-forge-locomotives-vapeur-u.jpg",
+        "code": "06 · Grand atelier",
+        "fileName": "S21-06-grand-atelier-forge-locomotives-vapeur-u.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grand atelier de forge et locomotives a vapeur de l'usine Poutilov (1917)",
+        "labelEn": "Grand atelier de forge et locomotives a vapeur de l'usine Poutilov (1917)"
+      },
+      {
+        "driveId": "media/sujets/S-21/S21-07-presse-rotative-imprimant-journaux-decre.jpg",
+        "r2Url": "media/sujets/S-21/S21-07-presse-rotative-imprimant-journaux-decre.jpg",
+        "code": "07 · Presse rotative im.",
+        "fileName": "S21-07-presse-rotative-imprimant-journaux-decre.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Presse rotative imprimant des journaux et decrets en cyrillique (1917)",
+        "labelEn": "Presse rotative imprimant des journaux et decrets en cyrillique (1917)"
+      },
+      {
+        "driveId": "media/sujets/S-21/S21-08-tramway-electrique-rouge-ivoire-1917-ave.jpg",
+        "r2Url": "media/sujets/S-21/S21-08-tramway-electrique-rouge-ivoire-1917-ave.jpg",
+        "code": "08 · Tramway electrique.",
+        "fileName": "S21-08-tramway-electrique-rouge-ivoire-1917-ave.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Tramway electrique rouge et ivoire de 1917 sur une avenue enneigee",
+        "labelEn": "Tramway electrique rouge et ivoire de 1917 sur une avenue enneigee"
+      },
+      {
+        "driveId": "media/sujets/S-21/S21-09-file-attente-hivernale-devant-boulangeri.jpg",
+        "r2Url": "media/sujets/S-21/S21-09-file-attente-hivernale-devant-boulangeri.jpg",
+        "code": "09 · File d'attente hiv.",
+        "fileName": "S21-09-file-attente-hivernale-devant-boulangeri.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "File d'attente hivernale devant une boulangerie en brique de Petrograd",
+        "labelEn": "File d'attente hivernale devant une boulangerie en brique de Petrograd"
+      },
+      {
+        "driveId": "media/sujets/S-21/S21-10-salle-telegraphe-operateurs-transmettant.jpg",
+        "r2Url": "media/sujets/S-21/S21-10-salle-telegraphe-operateurs-transmettant.jpg",
+        "code": "10 · Salle du telegraphe",
+        "fileName": "S21-10-salle-telegraphe-operateurs-transmettant.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Salle du telegraphe : operateurs transmettant les depêches sur bande papier",
+        "labelEn": "Salle du telegraphe : operateurs transmettant les depêches sur bande papier"
       }
     ],
     "code": "S-21",
