@@ -6845,7 +6845,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 30
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-24/S24-01-chantier-hydraulique-barrage-terre-milli.jpg",
+        "r2Url": "media/sujets/S-24/S24-01-chantier-hydraulique-barrage-terre-milli.jpg",
+        "code": "01 · Milliers de paniers",
+        "fileName": "S24-01-chantier-hydraulique-barrage-terre-milli.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier hydraulique de barrage en terre : milliers de paniers sur palanches",
+        "labelEn": "Chantier hydraulique de barrage en terre : milliers de paniers sur palanches"
+      },
+      {
+        "driveId": "media/sujets/S-24/S24-02-plaine-agricole-henan-1958-villages-terr.jpg",
+        "r2Url": "media/sujets/S-24/S24-02-plaine-agricole-henan-1958-villages-terr.jpg",
+        "code": "02 · ★ Villages en terre",
+        "fileName": "S24-02-plaine-agricole-henan-1958-villages-terr.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Plaine agricole du Henan en 1958 : villages en terre battue et parcelles",
+        "labelEn": "Plaine agricole du Henan en 1958 : villages en terre battue et parcelles"
+      },
+      {
+        "driveId": "media/sujets/S-24/S24-03-paysans-maconnant-petits-fourneaux-coniq.jpg",
+        "r2Url": "media/sujets/S-24/S24-03-paysans-maconnant-petits-fourneaux-coniq.jpg",
+        "code": "03 · Paysans maconnant",
+        "fileName": "S24-03-paysans-maconnant-petits-fourneaux-coniq.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Paysans maconnant des petits fourneaux coniques en argile et brique crue",
+        "labelEn": "Paysans maconnant des petits fourneaux coniques en argile et brique crue"
+      },
+      {
+        "driveId": "media/sujets/S-24/S24-04-soufflets-manuels-bois-alimentant-fourne.jpg",
+        "r2Url": "media/sujets/S-24/S24-04-soufflets-manuels-bois-alimentant-fourne.jpg",
+        "code": "04 · Soufflets manuels",
+        "fileName": "S24-04-soufflets-manuels-bois-alimentant-fourne.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Soufflets manuels en bois alimentant les fourneaux ruraux au crepuscule",
+        "labelEn": "Soufflets manuels en bois alimentant les fourneaux ruraux au crepuscule"
+      },
+      {
+        "driveId": "media/sujets/S-24/S24-05-collecte-outils-agricoles-chaudrons-font.jpg",
+        "r2Url": "media/sujets/S-24/S24-05-collecte-outils-agricoles-chaudrons-font.jpg",
+        "code": "05 · Collecte d'outils.",
+        "fileName": "S24-05-collecte-outils-agricoles-chaudrons-font.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Collecte d'outils agricoles et chaudrons en fonte pres d'un fourneau",
+        "labelEn": "Collecte d'outils agricoles et chaudrons en fonte pres d'un fourneau"
+      },
+      {
+        "driveId": "media/sujets/S-24/S24-06-amenagement-houe-terrasses-agricoles-pie.jpg",
+        "r2Url": "media/sujets/S-24/S24-06-amenagement-houe-terrasses-agricoles-pie.jpg",
+        "code": "06 · Amenagement",
+        "fileName": "S24-06-amenagement-houe-terrasses-agricoles-pie.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Amenagement a la houe de terrasses agricoles en pierre sur une colline",
+        "labelEn": "Amenagement a la houe de terrasses agricoles en pierre sur une colline"
+      },
+      {
+        "driveId": "media/sujets/S-24/S24-07-cantine-collective-commune-rurale-grands.jpg",
+        "r2Url": "media/sujets/S-24/S24-07-cantine-collective-commune-rurale-grands.jpg",
+        "code": "07 · Grands woks",
+        "fileName": "S24-07-cantine-collective-commune-rurale-grands.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cantine collective de commune rurale : grands woks de fonte sur foyer brique",
+        "labelEn": "Cantine collective de commune rurale : grands woks de fonte sur foyer brique"
+      },
+      {
+        "driveId": "media/sujets/S-24/S24-08-battage-pesee-gerbes-ble-aire-terre.jpg",
+        "r2Url": "media/sujets/S-24/S24-08-battage-pesee-gerbes-ble-aire-terre.jpg",
+        "code": "08 · Battage et pesee",
+        "fileName": "S24-08-battage-pesee-gerbes-ble-aire-terre.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Battage et pesee des gerbes de ble sur l'aire en terre battue de la commune",
+        "labelEn": "Battage et pesee des gerbes de ble sur l'aire en terre battue de la commune"
+      },
+      {
+        "driveId": "media/sujets/S-24/S24-09-creche-rurale-cour-ferme-pendant-travail.jpg",
+        "r2Url": "media/sujets/S-24/S24-09-creche-rurale-cour-ferme-pendant-travail.jpg",
+        "code": "09 · Creche rurale",
+        "fileName": "S24-09-creche-rurale-cour-ferme-pendant-travail.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Creche rurale en cour de ferme pendant le travail collectif des champs",
+        "labelEn": "Creche rurale en cour de ferme pendant le travail collectif des champs"
+      },
+      {
+        "driveId": "media/sujets/S-24/S24-10-vestiges-petit-fourneau-rural-argile-env.jpg",
+        "r2Url": "media/sujets/S-24/S24-10-vestiges-petit-fourneau-rural-argile-env.jpg",
+        "code": "10 · Vestiges d'un petit",
+        "fileName": "S24-10-vestiges-petit-fourneau-rural-argile-env.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vestiges d'un petit fourneau rural en argile envahi par les herbes a l'aube",
+        "labelEn": "Vestiges d'un petit fourneau rural en argile envahi par les herbes a l'aube"
+      }
+    ],
     "code": "S-24",
     "title": "Grand Bond en avant",
     "collection": "Grands tournants & Révolutions",
@@ -6864,7 +6975,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 16
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-23/S23-01-cour-imprimerie-brique-grise-pekin-1966.jpg",
+        "r2Url": "media/sujets/S-23/S23-01-cour-imprimerie-brique-grise-pekin-1966.jpg",
+        "code": "01 · ★ Cour d'imprimerie",
+        "fileName": "S23-01-cour-imprimerie-brique-grise-pekin-1966.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cour d'imprimerie en brique grise a Pekin en 1966 avec caisses de livres",
+        "labelEn": "Cour d'imprimerie en brique grise a Pekin en 1966 avec caisses de livres"
+      },
+      {
+        "driveId": "media/sujets/S-23/S23-02-typographe-chinois-composant-forme-carac.jpg",
+        "r2Url": "media/sujets/S-23/S23-02-typographe-chinois-composant-forme-carac.jpg",
+        "code": "02 · Typographe chinois.",
+        "fileName": "S23-02-typographe-chinois-composant-forme-carac.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Typographe chinois composant une forme de caracteres en plomb a la pince",
+        "labelEn": "Typographe chinois composant une forme de caracteres en plomb a la pince"
+      },
+      {
+        "driveId": "media/sujets/S-23/S23-03-reliure-serie-petits-carnets-poche-couve.jpg",
+        "r2Url": "media/sujets/S-23/S23-03-reliure-serie-petits-carnets-poche-couve.jpg",
+        "code": "03 · Reliure en serie",
+        "fileName": "S23-03-reliure-serie-petits-carnets-poche-couve.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Reliure en serie de petits carnets de poche sous couverture de vinyle rouge",
+        "labelEn": "Reliure en serie de petits carnets de poche sous couverture de vinyle rouge"
+      },
+      {
+        "driveId": "media/sujets/S-23/S23-04-ouvriers-vestes-coton-bleu-lisant-cercle.jpg",
+        "r2Url": "media/sujets/S-23/S23-04-ouvriers-vestes-coton-bleu-lisant-cercle.jpg",
+        "code": "04 · Ouvriers en vestes",
+        "fileName": "S23-04-ouvriers-vestes-coton-bleu-lisant-cercle.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ouvriers en vestes de coton bleu lisant en cercle pendant la pause d'atelier",
+        "labelEn": "Ouvriers en vestes de coton bleu lisant en cercle pendant la pause d'atelier"
+      },
+      {
+        "driveId": "media/sujets/S-23/S23-05-flot-bicyclettes-noires-flying-pigeon-av.jpg",
+        "r2Url": "media/sujets/S-23/S23-05-flot-bicyclettes-noires-flying-pigeon-av.jpg",
+        "code": "05 · Flot de bicyclettes",
+        "fileName": "S23-05-flot-bicyclettes-noires-flying-pigeon-av.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Flot de bicyclettes noires Flying Pigeon sur une avenue bordee de platanes",
+        "labelEn": "Flot de bicyclettes noires Flying Pigeon sur une avenue bordee de platanes"
+      },
+      {
+        "driveId": "media/sujets/S-23/S23-06-haut-parleur-rural-poteau-bois-bord.jpg",
+        "r2Url": "media/sujets/S-23/S23-06-haut-parleur-rural-poteau-bois-bord.jpg",
+        "code": "06 · Haut-parleur rural",
+        "fileName": "S23-06-haut-parleur-rural-poteau-bois-bord.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Haut-parleur rural sur poteau de bois au bord des rizieres en terrasses",
+        "labelEn": "Haut-parleur rural sur poteau de bois au bord des rizieres en terrasses"
+      },
+      {
+        "driveId": "media/sujets/S-23/S23-07-pause-lecture-cultivateurs-assis-digue-r.jpg",
+        "r2Url": "media/sujets/S-23/S23-07-pause-lecture-cultivateurs-assis-digue-r.jpg",
+        "code": "07 · Pause de lecture",
+        "fileName": "S23-07-pause-lecture-cultivateurs-assis-digue-r.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pause de lecture des cultivateurs assis sur la digue d'une riziere (1968)",
+        "labelEn": "Pause de lecture des cultivateurs assis sur la digue d'une riziere (1968)"
+      },
+      {
+        "driveId": "media/sujets/S-23/S23-08-peintre-enseignes-calligraphiant-grand-p.jpg",
+        "r2Url": "media/sujets/S-23/S23-08-peintre-enseignes-calligraphiant-grand-p.jpg",
+        "code": "08 · Peintre d'enseigne.",
+        "fileName": "S23-08-peintre-enseignes-calligraphiant-grand-p.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Peintre d'enseignes calligraphiant au grand pinceau des caracteres blancs",
+        "labelEn": "Peintre d'enseignes calligraphiant au grand pinceau des caracteres blancs"
+      },
+      {
+        "driveId": "media/sujets/S-23/S23-09-interieur-domestique-chinois-1968-thermo.jpg",
+        "r2Url": "media/sujets/S-23/S23-09-interieur-domestique-chinois-1968-thermo.jpg",
+        "code": "09 · Thermos emailles.",
+        "fileName": "S23-09-interieur-domestique-chinois-1968-thermo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Interieur domestique chinois de 1968 : thermos emailles, radio et carnets",
+        "labelEn": "Interieur domestique chinois de 1968 : thermos emailles, radio et carnets"
+      },
+      {
+        "driveId": "media/sujets/S-23/S23-10-exemplaires-historiques-patines-sacoche.jpg",
+        "r2Url": "media/sujets/S-23/S23-10-exemplaires-historiques-patines-sacoche.jpg",
+        "code": "10 · Exemplaires histor.",
+        "fileName": "S23-10-exemplaires-historiques-patines-sacoche.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Exemplaires historiques patines, sacoche de toile kaki et stylo-plume",
+        "labelEn": "Exemplaires historiques patines, sacoche de toile kaki et stylo-plume"
+      }
+    ],
     "code": "S-23",
     "title": "Mao et le Petit Livre rouge",
     "collection": "Grands tournants & Révolutions",
@@ -7032,7 +7254,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 19
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-25/S25-01-arrivee-jeunes-citadins-zhiqing-charrett.jpg",
+        "r2Url": "media/sujets/S-25/S25-01-arrivee-jeunes-citadins-zhiqing-charrett.jpg",
+        "code": "01 · Arrivee de jeunes",
+        "fileName": "S25-01-arrivee-jeunes-citadins-zhiqing-charrett.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Arrivee de jeunes citadins zhiqing en charrette dans un village du nord",
+        "labelEn": "Arrivee de jeunes citadins zhiqing en charrette dans un village du nord"
+      },
+      {
+        "driveId": "media/sujets/S-25/S25-02-quai-gare-1968-locomotive-vapeur-jeunes.jpg",
+        "r2Url": "media/sujets/S-25/S25-02-quai-gare-1968-locomotive-vapeur-jeunes.jpg",
+        "code": "02 · ★ Quai de gare",
+        "fileName": "S25-02-quai-gare-1968-locomotive-vapeur-jeunes.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Quai de gare en 1968 : locomotive a vapeur et jeunes urbains avec paquetages",
+        "labelEn": "Quai de gare en 1968 : locomotive a vapeur et jeunes urbains avec paquetages"
+      },
+      {
+        "driveId": "media/sujets/S-25/S25-03-murs-brique-grise-campus-pekin-couverts.jpg",
+        "r2Url": "media/sujets/S-25/S25-03-murs-brique-grise-campus-pekin-couverts.jpg",
+        "code": "03 · Murs en brique",
+        "fileName": "S25-03-murs-brique-grise-campus-pekin-couverts.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Murs en brique grise d'un campus de Pekin couverts de grandes affiches manuscrites",
+        "labelEn": "Murs en brique grise d'un campus de Pekin couverts de grandes affiches manuscrites"
+      },
+      {
+        "driveId": "media/sujets/S-25/S25-04-calligraphie-encre-noire-grand-pinceau-l.jpg",
+        "r2Url": "media/sujets/S-25/S25-04-calligraphie-encre-noire-grand-pinceau-l.jpg",
+        "code": "04 · Calligraphie a l'e.",
+        "fileName": "S25-04-calligraphie-encre-noire-grand-pinceau-l.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Calligraphie a l'encre noire au grand pinceau sur larges feuilles de papier",
+        "labelEn": "Calligraphie a l'encre noire au grand pinceau sur larges feuilles de papier"
+      },
+      {
+        "driveId": "media/sujets/S-25/S25-05-apprentissage-repiquage-riz-cotes-paysan.jpg",
+        "r2Url": "media/sujets/S-25/S25-05-apprentissage-repiquage-riz-cotes-paysan.jpg",
+        "code": "05 · Apprentissage du r.",
+        "fileName": "S25-05-apprentissage-repiquage-riz-cotes-paysan.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Apprentissage du repiquage du riz aux cotes d'un paysan experimente (1970)",
+        "labelEn": "Apprentissage du repiquage du riz aux cotes d'un paysan experimente (1970)"
+      },
+      {
+        "driveId": "media/sujets/S-25/S25-06-troupe-rurale-repetant-scene-opera-moder.jpg",
+        "r2Url": "media/sujets/S-25/S25-06-troupe-rurale-repetant-scene-opera-moder.jpg",
+        "code": "06 · Troupe rurale repe.",
+        "fileName": "S25-06-troupe-rurale-repetant-scene-opera-moder.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Troupe rurale repetant une scene d'opera moderne sur une estrade en bois",
+        "labelEn": "Troupe rurale repetant une scene d'opera moderne sur une estrade en bois"
+      },
+      {
+        "driveId": "media/sujets/S-25/S25-07-atelier-usine-textile-shanghai-1970-meti.jpg",
+        "r2Url": "media/sujets/S-25/S25-07-atelier-usine-textile-shanghai-1970-meti.jpg",
+        "code": "07 · Metiers en fonte",
+        "fileName": "S25-07-atelier-usine-textile-shanghai-1970-meti.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier d'usine textile de Shanghai en 1970 : metiers en fonte et banderoles",
+        "labelEn": "Atelier d'usine textile de Shanghai en 1970 : metiers en fonte et banderoles"
+      },
+      {
+        "driveId": "media/sujets/S-25/S25-08-medecin-pieds-nus-trousse-bois-soignant.jpg",
+        "r2Url": "media/sujets/S-25/S25-08-medecin-pieds-nus-trousse-bois-soignant.jpg",
+        "code": "08 · Medecin aux pieds",
+        "fileName": "S25-08-medecin-pieds-nus-trousse-bois-soignant.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Medecin aux pieds nus avec trousse de bois soignant des villageois",
+        "labelEn": "Medecin aux pieds nus avec trousse de bois soignant des villageois"
+      },
+      {
+        "driveId": "media/sujets/S-25/S25-09-reouverture-examens-universitaires-1977.jpg",
+        "r2Url": "media/sujets/S-25/S25-09-reouverture-examens-universitaires-1977.jpg",
+        "code": "09 · Etudiants en salle",
+        "fileName": "S25-09-reouverture-examens-universitaires-1977.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Reouverture des examens universitaires en 1977 : etudiants en salle d'etude",
+        "labelEn": "Reouverture des examens universitaires en 1977 : etudiants en salle d'etude"
+      },
+      {
+        "driveId": "media/sujets/S-25/S25-10-cahiers-epoque-gamelle-aluminium-gourde.jpg",
+        "r2Url": "media/sujets/S-25/S25-10-cahiers-epoque-gamelle-aluminium-gourde.jpg",
+        "code": "10 · Cahiers d'epoque.",
+        "fileName": "S25-10-cahiers-epoque-gamelle-aluminium-gourde.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cahiers d'epoque, gamelle en aluminium et gourde entouree de toile",
+        "labelEn": "Cahiers d'epoque, gamelle en aluminium et gourde entouree de toile"
+      }
+    ],
     "code": "S-25",
     "title": "Révolution culturelle chinoise",
     "collection": "Grands tournants & Révolutions",
