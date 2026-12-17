@@ -121,6 +121,61 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Les Ruines d'Ani : Reconstitution documentaire fidèle aux sources archéologiques",
         "labelEn": "Les Ruines d'Ani : Reconstitution documentaire fidèle aux sources archéologiques"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-11-ani-reconstitution-documentaire-epoque-1.jpg",
+        "r2Url": "media/sujets/S-03/S03-11-ani-reconstitution-documentaire-epoque-1.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S03-11-ani-reconstitution-documentaire-epoque-1.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ani : reconstitution documentaire d'epoque (17)",
+        "labelEn": "Ani : reconstitution documentaire d'epoque (17)"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-12-ani-reconstitution-documentaire-epoque-1.jpg",
+        "r2Url": "media/sujets/S-03/S03-12-ani-reconstitution-documentaire-epoque-1.jpg",
+        "code": "12 · Reconstitution doc.",
+        "fileName": "S03-12-ani-reconstitution-documentaire-epoque-1.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ani : reconstitution documentaire d'epoque (17)",
+        "labelEn": "Ani : reconstitution documentaire d'epoque (17)"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-13-ani-reconstitution-documentaire-epoque-1.jpg",
+        "r2Url": "media/sujets/S-03/S03-13-ani-reconstitution-documentaire-epoque-1.jpg",
+        "code": "13 · Reconstitution doc.",
+        "fileName": "S03-13-ani-reconstitution-documentaire-epoque-1.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ani : reconstitution documentaire d'epoque (17)",
+        "labelEn": "Ani : reconstitution documentaire d'epoque (17)"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-14-ani-reconstitution-documentaire-epoque-1.jpg",
+        "r2Url": "media/sujets/S-03/S03-14-ani-reconstitution-documentaire-epoque-1.jpg",
+        "code": "14 · Reconstitution doc.",
+        "fileName": "S03-14-ani-reconstitution-documentaire-epoque-1.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ani : reconstitution documentaire d'epoque (17)",
+        "labelEn": "Ani : reconstitution documentaire d'epoque (17)"
+      },
+      {
+        "driveId": "media/sujets/S-03/S03-15-ani-reconstitution-documentaire-epoque-1.jpg",
+        "r2Url": "media/sujets/S-03/S03-15-ani-reconstitution-documentaire-epoque-1.jpg",
+        "code": "15 · Reconstitution doc.",
+        "fileName": "S03-15-ani-reconstitution-documentaire-epoque-1.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ani : reconstitution documentaire d'epoque (17)",
+        "labelEn": "Ani : reconstitution documentaire d'epoque (17)"
       }
     ],
     "code": "S-03",
@@ -251,6 +306,61 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Les Tertres de Cahokia : Reconstitution documentaire fidèle aux sources archéologiques",
         "labelEn": "Les Tertres de Cahokia : Reconstitution documentaire fidèle aux sources archéologiques"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-11-cahokia-reconstitution-documentaire-epoq.jpg",
+        "r2Url": "media/sujets/S-05/S05-11-cahokia-reconstitution-documentaire-epoq.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S05-11-cahokia-reconstitution-documentaire-epoq.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cahokia : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Cahokia : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-12-cahokia-reconstitution-documentaire-epoq.jpg",
+        "r2Url": "media/sujets/S-05/S05-12-cahokia-reconstitution-documentaire-epoq.jpg",
+        "code": "12 · Reconstitution doc.",
+        "fileName": "S05-12-cahokia-reconstitution-documentaire-epoq.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cahokia : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Cahokia : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-13-cahokia-reconstitution-documentaire-epoq.jpg",
+        "r2Url": "media/sujets/S-05/S05-13-cahokia-reconstitution-documentaire-epoq.jpg",
+        "code": "13 · Reconstitution doc.",
+        "fileName": "S05-13-cahokia-reconstitution-documentaire-epoq.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cahokia : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Cahokia : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-14-cahokia-reconstitution-documentaire-epoq.jpg",
+        "r2Url": "media/sujets/S-05/S05-14-cahokia-reconstitution-documentaire-epoq.jpg",
+        "code": "14 · Reconstitution doc.",
+        "fileName": "S05-14-cahokia-reconstitution-documentaire-epoq.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cahokia : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Cahokia : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-05/S05-15-cahokia-reconstitution-documentaire-epoq.jpg",
+        "r2Url": "media/sujets/S-05/S05-15-cahokia-reconstitution-documentaire-epoq.jpg",
+        "code": "15 · Reconstitution doc.",
+        "fileName": "S05-15-cahokia-reconstitution-documentaire-epoq.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cahokia : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Cahokia : reconstitution documentaire d'epoque (15)"
       }
     ],
     "code": "S-05",
@@ -795,6 +905,61 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Famille khmere repiquant le riz dans une parcelle irriguee par les canaux d'Angkor : aine, mere, bebe et enfants",
         "labelEn": "Famille khmere repiquant le riz dans une parcelle irriguee par les canaux d'Angkor : aine, mere, bebe et enfants"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-11-angkor-reconstitution-documentaire-epoqu.jpg",
+        "r2Url": "media/sujets/S-75/S75-11-angkor-reconstitution-documentaire-epoqu.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S75-11-angkor-reconstitution-documentaire-epoqu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Angkor : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Angkor : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-12-angkor-reconstitution-documentaire-epoqu.jpg",
+        "r2Url": "media/sujets/S-75/S75-12-angkor-reconstitution-documentaire-epoqu.jpg",
+        "code": "12 · Reconstitution doc.",
+        "fileName": "S75-12-angkor-reconstitution-documentaire-epoqu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Angkor : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Angkor : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-13-angkor-reconstitution-documentaire-epoqu.jpg",
+        "r2Url": "media/sujets/S-75/S75-13-angkor-reconstitution-documentaire-epoqu.jpg",
+        "code": "13 · Reconstitution doc.",
+        "fileName": "S75-13-angkor-reconstitution-documentaire-epoqu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Angkor : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Angkor : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-14-angkor-reconstitution-documentaire-epoqu.jpg",
+        "r2Url": "media/sujets/S-75/S75-14-angkor-reconstitution-documentaire-epoqu.jpg",
+        "code": "14 · Reconstitution doc.",
+        "fileName": "S75-14-angkor-reconstitution-documentaire-epoqu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Angkor : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Angkor : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-75/S75-15-angkor-reconstitution-documentaire-epoqu.jpg",
+        "r2Url": "media/sujets/S-75/S75-15-angkor-reconstitution-documentaire-epoqu.jpg",
+        "code": "15 · Reconstitution doc.",
+        "fileName": "S75-15-angkor-reconstitution-documentaire-epoqu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Angkor : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Angkor : reconstitution documentaire d'epoque (15)"
       }
     ],
     "code": "S-75",
@@ -925,6 +1090,61 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "A hauteur d'yeux sur les toits-terrasses en terre et brique de Mohenjo-daro au coucher du soleil",
         "labelEn": "A hauteur d'yeux sur les toits-terrasses en terre et brique de Mohenjo-daro au coucher du soleil"
+      },
+      {
+        "driveId": "media/sujets/S-77/S77-11-civilisation-lindus-reconstitution-docum.jpg",
+        "r2Url": "media/sujets/S-77/S77-11-civilisation-lindus-reconstitution-docum.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S77-11-civilisation-lindus-reconstitution-docum.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Civilisation de l’Indus : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Civilisation de l’Indus : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/S-77/S77-12-civilisation-lindus-reconstitution-docum.jpg",
+        "r2Url": "media/sujets/S-77/S77-12-civilisation-lindus-reconstitution-docum.jpg",
+        "code": "12 · Reconstitution doc.",
+        "fileName": "S77-12-civilisation-lindus-reconstitution-docum.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Civilisation de l’Indus : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Civilisation de l’Indus : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/S-77/S77-13-civilisation-lindus-reconstitution-docum.jpg",
+        "r2Url": "media/sujets/S-77/S77-13-civilisation-lindus-reconstitution-docum.jpg",
+        "code": "13 · Reconstitution doc.",
+        "fileName": "S77-13-civilisation-lindus-reconstitution-docum.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Civilisation de l’Indus : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Civilisation de l’Indus : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/S-77/S77-14-civilisation-lindus-reconstitution-docum.jpg",
+        "r2Url": "media/sujets/S-77/S77-14-civilisation-lindus-reconstitution-docum.jpg",
+        "code": "14 · Reconstitution doc.",
+        "fileName": "S77-14-civilisation-lindus-reconstitution-docum.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Civilisation de l’Indus : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Civilisation de l’Indus : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/S-77/S77-15-civilisation-lindus-reconstitution-docum.jpg",
+        "r2Url": "media/sujets/S-77/S77-15-civilisation-lindus-reconstitution-docum.jpg",
+        "code": "15 · Reconstitution doc.",
+        "fileName": "S77-15-civilisation-lindus-reconstitution-docum.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Civilisation de l’Indus : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Civilisation de l’Indus : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "S-77",
@@ -1511,6 +1731,61 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Les Nabatéens, maîtres de l'eau dans le désert : Reconstitution documentaire fidèle aux sources archéologiques",
         "labelEn": "Les Nabatéens, maîtres de l'eau dans le désert : Reconstitution documentaire fidèle aux sources archéologiques"
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-12-nabateens-reconstitution-documentaire-ep.jpg",
+        "r2Url": "media/sujets/S-78/S78-12-nabateens-reconstitution-documentaire-ep.jpg",
+        "code": "12 · Reconstitution doc.",
+        "fileName": "S78-12-nabateens-reconstitution-documentaire-ep.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Nabatéens : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Nabatéens : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-13-nabateens-reconstitution-documentaire-ep.jpg",
+        "r2Url": "media/sujets/S-78/S78-13-nabateens-reconstitution-documentaire-ep.jpg",
+        "code": "13 · Reconstitution doc.",
+        "fileName": "S78-13-nabateens-reconstitution-documentaire-ep.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Nabatéens : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Nabatéens : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-14-nabateens-reconstitution-documentaire-ep.jpg",
+        "r2Url": "media/sujets/S-78/S78-14-nabateens-reconstitution-documentaire-ep.jpg",
+        "code": "14 · Reconstitution doc.",
+        "fileName": "S78-14-nabateens-reconstitution-documentaire-ep.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Nabatéens : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Nabatéens : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-15-nabateens-reconstitution-documentaire-ep.jpg",
+        "r2Url": "media/sujets/S-78/S78-15-nabateens-reconstitution-documentaire-ep.jpg",
+        "code": "15 · Reconstitution doc.",
+        "fileName": "S78-15-nabateens-reconstitution-documentaire-ep.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Nabatéens : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Nabatéens : reconstitution documentaire d'epoque (15)"
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-16-nabateens-reconstitution-documentaire-ep.jpg",
+        "r2Url": "media/sujets/S-78/S78-16-nabateens-reconstitution-documentaire-ep.jpg",
+        "code": "16 · Reconstitution doc.",
+        "fileName": "S78-16-nabateens-reconstitution-documentaire-ep.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Nabatéens : reconstitution documentaire d'epoque (15)",
+        "labelEn": "Nabatéens : reconstitution documentaire d'epoque (15)"
       }
     ],
     "code": "S-78",
@@ -4049,21 +4324,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Le vallon paisible de Tyneham dans le Dorset avant la guerre (v. 1938) : chaumières en pierre de Purbeck, église et troupeau de moutons"
       },
       {
-        "driveId": "media/sujets/S-20/S20-07-pecheurs-tyneham-galets-worbarrow-bay-v.jpg",
-        "r2Url": "media/sujets/S-20/S20-07-pecheurs-tyneham-galets-worbarrow-bay-v.jpg",
-        "code": "07 · Barques à clin",
-        "fileName": "S20-07-pecheurs-tyneham-galets-worbarrow-bay-v.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Les pêcheurs de Tyneham sur les galets de Worbarrow Bay (v. 1935) : barques à clin en bois et casiers à homards tressés en osier",
-        "labelEn": "Les pêcheurs de Tyneham sur les galets de Worbarrow Bay (v. 1935) : barques à clin en bois et casiers à homards tressés en osier"
-      },
-      {
-        "driveId": "media/sujets/S-20/S20-08-foyer-chaumiere-tyneham-1942-cuisiniere.jpg",
-        "r2Url": "media/sujets/S-20/S20-08-foyer-chaumiere-tyneham-1942-cuisiniere.jpg",
-        "code": "08 · Cuisinière en fonte",
-        "fileName": "S20-08-foyer-chaumiere-tyneham-1942-cuisiniere.jpg",
+        "driveId": "media/sujets/S-20/S20-07-foyer-chaumiere-tyneham-1942-cuisiniere.jpg",
+        "r2Url": "media/sujets/S-20/S20-07-foyer-chaumiere-tyneham-1942-cuisiniere.jpg",
+        "code": "07 · Cuisinière en fonte",
+        "fileName": "S20-07-foyer-chaumiere-tyneham-1942-cuisiniere.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -4071,10 +4335,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Foyer d'une chaumière de Tyneham en 1942 : cuisinière en fonte au charbon, miche de pain de campagne, beurre de ferme et thé"
       },
       {
-        "driveId": "media/sujets/S-20/S20-09-petite-ecole-pierre-tyneham-automne-1943.jpg",
-        "r2Url": "media/sujets/S-20/S20-09-petite-ecole-pierre-tyneham-automne-1943.jpg",
-        "code": "09 · L'institutrice",
-        "fileName": "S20-09-petite-ecole-pierre-tyneham-automne-1943.jpg",
+        "driveId": "media/sujets/S-20/S20-08-petite-ecole-pierre-tyneham-automne-1943.jpg",
+        "r2Url": "media/sujets/S-20/S20-08-petite-ecole-pierre-tyneham-automne-1943.jpg",
+        "code": "08 · L'institutrice",
+        "fileName": "S20-08-petite-ecole-pierre-tyneham-automne-1943.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -4082,10 +4346,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Dans la petite école en pierre de Tyneham à l'automne 1943 : l'institutrice et les enfants devant le poêle et les porte-manteaux"
       },
       {
-        "driveId": "media/sujets/S-20/S20-10-depart-familles-cottages-pierre-purbeck.jpg",
-        "r2Url": "media/sujets/S-20/S20-10-depart-familles-cottages-pierre-purbeck.jpg",
-        "code": "10 · Départ des familles",
-        "fileName": "S20-10-depart-familles-cottages-pierre-purbeck.jpg",
+        "driveId": "media/sujets/S-20/S20-09-depart-familles-cottages-pierre-purbeck.jpg",
+        "r2Url": "media/sujets/S-20/S20-09-depart-familles-cottages-pierre-purbeck.jpg",
+        "code": "09 · Départ des familles",
+        "fileName": "S20-09-depart-familles-cottages-pierre-purbeck.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
         "pixelType": "Reconstitution HD",
@@ -4558,7 +4822,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 21
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-45/S45-01-nefs-tirees-galets-rivage.jpg",
+        "r2Url": "media/sujets/S-45/S45-01-nefs-tirees-galets-rivage.jpg",
+        "code": "01 · ★ Nefs tirees",
+        "fileName": "S45-01-nefs-tirees-galets-rivage.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Nefs tirees sur les galets du rivage",
+        "labelEn": "Nefs tirees sur les galets du rivage"
+      },
+      {
+        "driveId": "media/sujets/S-45/S45-02-tertre-troie-dominant-scamandre.jpg",
+        "r2Url": "media/sujets/S-45/S45-02-tertre-troie-dominant-scamandre.jpg",
+        "code": "02 · Tertre de Troie",
+        "fileName": "S45-02-tertre-troie-dominant-scamandre.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Tertre de Troie dominant le Scamandre",
+        "labelEn": "Tertre de Troie dominant le Scamandre"
+      },
+      {
+        "driveId": "media/sujets/S-45/S45-03-bastion-incline-calcaire-troie-vi.jpg",
+        "r2Url": "media/sujets/S-45/S45-03-bastion-incline-calcaire-troie-vi.jpg",
+        "code": "03 · Bastion incline ca.",
+        "fileName": "S45-03-bastion-incline-calcaire-troie-vi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Bastion incline calcaire de Troie VI",
+        "labelEn": "Bastion incline calcaire de Troie VI"
+      },
+      {
+        "driveId": "media/sujets/S-45/S45-04-rampe-dallee-porte-troie-vi.jpg",
+        "r2Url": "media/sujets/S-45/S45-04-rampe-dallee-porte-troie-vi.jpg",
+        "code": "04 · Rampe dallee",
+        "fileName": "S45-04-rampe-dallee-porte-troie-vi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Rampe dallee et porte de Troie VI",
+        "labelEn": "Rampe dallee et porte de Troie VI"
+      },
+      {
+        "driveId": "media/sujets/S-45/S45-05-casque-mycenien-defenses-sanglier.jpg",
+        "r2Url": "media/sujets/S-45/S45-05-casque-mycenien-defenses-sanglier.jpg",
+        "code": "05 · Casque mycenien",
+        "fileName": "S45-05-casque-mycenien-defenses-sanglier.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Casque mycenien en defenses de sanglier",
+        "labelEn": "Casque mycenien en defenses de sanglier"
+      },
+      {
+        "driveId": "media/sujets/S-45/S45-06-boucliers-cuir-huit-lances.jpg",
+        "r2Url": "media/sujets/S-45/S45-06-boucliers-cuir-huit-lances.jpg",
+        "code": "06 · Boucliers en cuir",
+        "fileName": "S45-06-boucliers-cuir-huit-lances.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Boucliers en cuir en huit et lances",
+        "labelEn": "Boucliers en cuir en huit et lances"
+      },
+      {
+        "driveId": "media/sujets/S-45/S45-07-coulee-pointes-lance-bronze.jpg",
+        "r2Url": "media/sujets/S-45/S45-07-coulee-pointes-lance-bronze.jpg",
+        "code": "07 · Coulee de pointes",
+        "fileName": "S45-07-coulee-pointes-lance-bronze.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Coulee de pointes de lance en bronze",
+        "labelEn": "Coulee de pointes de lance en bronze"
+      },
+      {
+        "driveId": "media/sujets/S-45/S45-08-pithoi-enterres-sols-troyens.jpg",
+        "r2Url": "media/sujets/S-45/S45-08-pithoi-enterres-sols-troyens.jpg",
+        "code": "08 · Pithoi enterres",
+        "fileName": "S45-08-pithoi-enterres-sols-troyens.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pithoi enterres sous les sols troyens",
+        "labelEn": "Pithoi enterres sous les sols troyens"
+      },
+      {
+        "driveId": "media/sujets/S-45/S45-09-poutres-cedre-calcinees-briques-apres-si.jpg",
+        "r2Url": "media/sujets/S-45/S45-09-poutres-cedre-calcinees-briques-apres-si.jpg",
+        "code": "09 · Poutres de cedre",
+        "fileName": "S45-09-poutres-cedre-calcinees-briques-apres-si.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Poutres de cedre calcinees et briques apres un siege antique",
+        "labelEn": "Poutres de cedre calcinees et briques apres un siege antique"
+      },
+      {
+        "driveId": "media/sujets/S-45/S45-10-tranchee-archeologique-neuf-strates-pier.jpg",
+        "r2Url": "media/sujets/S-45/S45-10-tranchee-archeologique-neuf-strates-pier.jpg",
+        "code": "10 · Tranchee archeolog.",
+        "fileName": "S45-10-tranchee-archeologique-neuf-strates-pier.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Tranchee archeologique des neuf strates de pierre d'Hisarlik",
+        "labelEn": "Tranchee archeologique des neuf strates de pierre d'Hisarlik"
+      }
+    ],
     "code": "S-45",
     "title": "Guerre de Troie",
     "collection": "Mythologies, Légendes & Sanctuaires",
@@ -4615,7 +4990,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 24
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-46/S46-01-palais-cnossos-parmi-oliviers.jpg",
+        "r2Url": "media/sujets/S-46/S46-01-palais-cnossos-parmi-oliviers.jpg",
+        "code": "01 · ★ Palais de Cnossos",
+        "fileName": "S46-01-palais-cnossos-parmi-oliviers.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Palais de Cnossos parmi les oliviers",
+        "labelEn": "Palais de Cnossos parmi les oliviers"
+      },
+      {
+        "driveId": "media/sujets/S-46/S46-02-puits-lumiere-couloirs-gypse.jpg",
+        "r2Url": "media/sujets/S-46/S46-02-puits-lumiere-couloirs-gypse.jpg",
+        "code": "02 · Puits de lumiere",
+        "fileName": "S46-02-puits-lumiere-couloirs-gypse.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Puits de lumiere et couloirs en gypse",
+        "labelEn": "Puits de lumiere et couloirs en gypse"
+      },
+      {
+        "driveId": "media/sujets/S-46/S46-03-colonnes-rouges-evasees-base-gypse.jpg",
+        "r2Url": "media/sujets/S-46/S46-03-colonnes-rouges-evasees-base-gypse.jpg",
+        "code": "03 · Colonnes rouges ev.",
+        "fileName": "S46-03-colonnes-rouges-evasees-base-gypse.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Colonnes rouges evasees sur base gypse",
+        "labelEn": "Colonnes rouges evasees sur base gypse"
+      },
+      {
+        "driveId": "media/sujets/S-46/S46-04-cornes-consecration-calcaire.jpg",
+        "r2Url": "media/sujets/S-46/S46-04-cornes-consecration-calcaire.jpg",
+        "code": "04 · Cornes de consecra.",
+        "fileName": "S46-04-cornes-consecration-calcaire.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cornes de consecration en calcaire",
+        "labelEn": "Cornes de consecration en calcaire"
+      },
+      {
+        "driveId": "media/sujets/S-46/S46-05-signe-labrys-grave-bloc-gypse.jpg",
+        "r2Url": "media/sujets/S-46/S46-05-signe-labrys-grave-bloc-gypse.jpg",
+        "code": "05 · Signe labrys grave",
+        "fileName": "S46-05-signe-labrys-grave-bloc-gypse.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Signe labrys grave sur bloc de gypse",
+        "labelEn": "Signe labrys grave sur bloc de gypse"
+      },
+      {
+        "driveId": "media/sujets/S-46/S46-06-acrobates-saut-taureau-cour.jpg",
+        "r2Url": "media/sujets/S-46/S46-06-acrobates-saut-taureau-cour.jpg",
+        "code": "06 · Acrobates du saut",
+        "fileName": "S46-06-acrobates-saut-taureau-cour.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Acrobates du saut de taureau en cour",
+        "labelEn": "Acrobates du saut de taureau en cour"
+      },
+      {
+        "driveId": "media/sujets/S-46/S46-07-fresquiste-enduit-chaux-frais.jpg",
+        "r2Url": "media/sujets/S-46/S46-07-fresquiste-enduit-chaux-frais.jpg",
+        "code": "07 · Fresquiste sur end.",
+        "fileName": "S46-07-fresquiste-enduit-chaux-frais.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Fresquiste sur enduit de chaux frais",
+        "labelEn": "Fresquiste sur enduit de chaux frais"
+      },
+      {
+        "driveId": "media/sujets/S-46/S46-08-couloir-magasins-grands-pithoi.jpg",
+        "r2Url": "media/sujets/S-46/S46-08-couloir-magasins-grands-pithoi.jpg",
+        "code": "08 · Couloir des magasi.",
+        "fileName": "S46-08-couloir-magasins-grands-pithoi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Couloir des magasins aux grands pithoi",
+        "labelEn": "Couloir des magasins aux grands pithoi"
+      },
+      {
+        "driveId": "media/sujets/S-46/S46-09-conduites-hydrauliques-minoennes-terre-c.jpg",
+        "r2Url": "media/sujets/S-46/S46-09-conduites-hydrauliques-minoennes-terre-c.jpg",
+        "code": "09 · Conduites hydrauli.",
+        "fileName": "S46-09-conduites-hydrauliques-minoennes-terre-c.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Conduites hydrauliques minoennes en terre cuite emboitees",
+        "labelEn": "Conduites hydrauliques minoennes en terre cuite emboitees"
+      },
+      {
+        "driveId": "media/sujets/S-46/S46-10-salle-trone-gypse-sculpte-fresque-griffo.jpg",
+        "r2Url": "media/sujets/S-46/S46-10-salle-trone-gypse-sculpte-fresque-griffo.jpg",
+        "code": "10 · Salle du trone",
+        "fileName": "S46-10-salle-trone-gypse-sculpte-fresque-griffo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Salle du trone en gypse sculpte et fresque aux griffons",
+        "labelEn": "Salle du trone en gypse sculpte et fresque aux griffons"
+      }
+    ],
     "code": "S-46",
     "title": "Minotaure et palais de Cnossos",
     "collection": "Mythologies, Légendes & Sanctuaires",
@@ -4653,7 +5139,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 26
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-44/S44-01-charpentiers-assemblant-galere-cedre.jpg",
+        "r2Url": "media/sujets/S-44/S44-01-charpentiers-assemblant-galere-cedre.jpg",
+        "code": "01 · Charpentiers assem.",
+        "fileName": "S44-01-charpentiers-assemblant-galere-cedre.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Charpentiers assemblant une galere en cedre",
+        "labelEn": "Charpentiers assemblant une galere en cedre"
+      },
+      {
+        "driveId": "media/sujets/S-44/S44-02-falaises-calcaires-ithaque-aube.jpg",
+        "r2Url": "media/sujets/S-44/S44-02-falaises-calcaires-ithaque-aube.jpg",
+        "code": "02 · ★ Falaises calcair.",
+        "fileName": "S44-02-falaises-calcaires-ithaque-aube.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Falaises calcaires d'Ithaque a l'aube",
+        "labelEn": "Falaises calcaires d'Ithaque a l'aube"
+      },
+      {
+        "driveId": "media/sujets/S-44/S44-03-galere-voile-carree-lin-mer-egee.jpg",
+        "r2Url": "media/sujets/S-44/S44-03-galere-voile-carree-lin-mer-egee.jpg",
+        "code": "03 · Galere a voile",
+        "fileName": "S44-03-galere-voile-carree-lin-mer-egee.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Galere a voile carree de lin en mer Egee",
+        "labelEn": "Galere a voile carree de lin en mer Egee"
+      },
+      {
+        "driveId": "media/sujets/S-44/S44-04-mouillage-ancre-calcaire-perce.jpg",
+        "r2Url": "media/sujets/S-44/S44-04-mouillage-ancre-calcaire-perce.jpg",
+        "code": "04 · Mouillage d'ancre",
+        "fileName": "S44-04-mouillage-ancre-calcaire-perce.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mouillage d'ancre en calcaire perce",
+        "labelEn": "Mouillage d'ancre en calcaire perce"
+      },
+      {
+        "driveId": "media/sujets/S-44/S44-05-timonier-doubles-rames-etoiles.jpg",
+        "r2Url": "media/sujets/S-44/S44-05-timonier-doubles-rames-etoiles.jpg",
+        "code": "05 · Timonier aux doubl.",
+        "fileName": "S44-05-timonier-doubles-rames-etoiles.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Timonier aux doubles rames sous les etoiles",
+        "labelEn": "Timonier aux doubles rames sous les etoiles"
+      },
+      {
+        "driveId": "media/sujets/S-44/S44-06-naufrage-echoue-rivage-rocheux.jpg",
+        "r2Url": "media/sujets/S-44/S44-06-naufrage-echoue-rivage-rocheux.jpg",
+        "code": "06 · Naufrage echoue",
+        "fileName": "S44-06-naufrage-echoue-rivage-rocheux.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Naufrage echoue sur un rivage rocheux",
+        "labelEn": "Naufrage echoue sur un rivage rocheux"
+      },
+      {
+        "driveId": "media/sujets/S-44/S44-07-foyer-circulaire-megaron-ithaque.jpg",
+        "r2Url": "media/sujets/S-44/S44-07-foyer-circulaire-megaron-ithaque.jpg",
+        "code": "07 · Foyer circulaire",
+        "fileName": "S44-07-foyer-circulaire-megaron-ithaque.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Foyer circulaire du megaron d'Ithaque",
+        "labelEn": "Foyer circulaire du megaron d'Ithaque"
+      },
+      {
+        "driveId": "media/sujets/S-44/S44-08-tissage-metier-vertical-pesons.jpg",
+        "r2Url": "media/sujets/S-44/S44-08-tissage-metier-vertical-pesons.jpg",
+        "code": "08 · Tissage sur metier",
+        "fileName": "S44-08-tissage-metier-vertical-pesons.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Tissage sur metier vertical a pesons",
+        "labelEn": "Tissage sur metier vertical a pesons"
+      },
+      {
+        "driveId": "media/sujets/S-44/S44-09-aede-chantant-epopee-phorminx-lampes.jpg",
+        "r2Url": "media/sujets/S-44/S44-09-aede-chantant-epopee-phorminx-lampes.jpg",
+        "code": "09 · Aede chantant l'ep.",
+        "fileName": "S44-09-aede-chantant-epopee-phorminx-lampes.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Aede chantant l'epopee avec une phorminx sous les lampes",
+        "labelEn": "Aede chantant l'epopee avec une phorminx sous les lampes"
+      },
+      {
+        "driveId": "media/sujets/S-44/S44-10-amphores-etrier-trepieds-bronze-grotte-i.jpg",
+        "r2Url": "media/sujets/S-44/S44-10-amphores-etrier-trepieds-bronze-grotte-i.jpg",
+        "code": "10 · Amphores a etrier",
+        "fileName": "S44-10-amphores-etrier-trepieds-bronze-grotte-i.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Amphores a etrier et trepieds de bronze d'une grotte d'Ithaque",
+        "labelEn": "Amphores a etrier et trepieds de bronze d'une grotte d'Ithaque"
+      }
+    ],
     "code": "S-44",
     "title": "Odyssée et voyage d’Ulysse",
     "collection": "Mythologies, Légendes & Sanctuaires",
@@ -7248,21 +7845,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Assemblee de delegues ouvriers autour de tables en bois a Smolny"
       },
       {
-        "driveId": "media/sujets/S-21/S21-02-classe-alphabetisation-soir-adultes-atel.jpg",
-        "r2Url": "media/sujets/S-21/S21-02-classe-alphabetisation-soir-adultes-atel.jpg",
-        "code": "02 · Classe d'alphabeti.",
-        "fileName": "S21-02-classe-alphabetisation-soir-adultes-atel.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Classe d'alphabetisation du soir pour adultes dans un atelier (1920)",
-        "labelEn": "Classe d'alphabetisation du soir pour adultes dans un atelier (1920)"
-      },
-      {
-        "driveId": "media/sujets/S-21/S21-03-affiches-typographiques-anciennes-lampe.jpg",
-        "r2Url": "media/sujets/S-21/S21-03-affiches-typographiques-anciennes-lampe.jpg",
-        "code": "03 · Affiches typograph.",
-        "fileName": "S21-03-affiches-typographiques-anciennes-lampe.jpg",
+        "driveId": "media/sujets/S-21/S21-02-affiches-typographiques-anciennes-lampe.jpg",
+        "r2Url": "media/sujets/S-21/S21-02-affiches-typographiques-anciennes-lampe.jpg",
+        "code": "02 · Affiches typograph.",
+        "fileName": "S21-02-affiches-typographiques-anciennes-lampe.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7270,10 +7856,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Affiches typographiques anciennes et lampe a petrole sur table de bois"
       },
       {
-        "driveId": "media/sujets/S-21/S21-04-quais-neva-gelee-ponts-petrograd-brume.jpg",
-        "r2Url": "media/sujets/S-21/S21-04-quais-neva-gelee-ponts-petrograd-brume.jpg",
-        "code": "04 · Quais",
-        "fileName": "S21-04-quais-neva-gelee-ponts-petrograd-brume.jpg",
+        "driveId": "media/sujets/S-21/S21-03-quais-neva-gelee-ponts-petrograd-brume.jpg",
+        "r2Url": "media/sujets/S-21/S21-03-quais-neva-gelee-ponts-petrograd-brume.jpg",
+        "code": "03 · Quais",
+        "fileName": "S21-03-quais-neva-gelee-ponts-petrograd-brume.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7281,10 +7867,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Quais de la Neva gelée et ponts de Petrograd dans la brume d'hiver 1917"
       },
       {
-        "driveId": "media/sujets/S-21/S21-05-ouvriers-metallurgistes-usine-poutilov-m.jpg",
-        "r2Url": "media/sujets/S-21/S21-05-ouvriers-metallurgistes-usine-poutilov-m.jpg",
-        "code": "05 · Ouvriers metallurg.",
-        "fileName": "S21-05-ouvriers-metallurgistes-usine-poutilov-m.jpg",
+        "driveId": "media/sujets/S-21/S21-04-ouvriers-metallurgistes-usine-poutilov-m.jpg",
+        "r2Url": "media/sujets/S-21/S21-04-ouvriers-metallurgistes-usine-poutilov-m.jpg",
+        "code": "04 · Ouvriers metallurg.",
+        "fileName": "S21-04-ouvriers-metallurgistes-usine-poutilov-m.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7292,10 +7878,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Ouvriers metallurgistes de l'usine Poutilov en manteaux de laine (1917)"
       },
       {
-        "driveId": "media/sujets/S-21/S21-06-grand-atelier-forge-locomotives-vapeur-u.jpg",
-        "r2Url": "media/sujets/S-21/S21-06-grand-atelier-forge-locomotives-vapeur-u.jpg",
-        "code": "06 · Grand atelier",
-        "fileName": "S21-06-grand-atelier-forge-locomotives-vapeur-u.jpg",
+        "driveId": "media/sujets/S-21/S21-05-grand-atelier-forge-locomotives-vapeur-u.jpg",
+        "r2Url": "media/sujets/S-21/S21-05-grand-atelier-forge-locomotives-vapeur-u.jpg",
+        "code": "05 · Grand atelier",
+        "fileName": "S21-05-grand-atelier-forge-locomotives-vapeur-u.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7303,10 +7889,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Grand atelier de forge et locomotives a vapeur de l'usine Poutilov (1917)"
       },
       {
-        "driveId": "media/sujets/S-21/S21-07-presse-rotative-imprimant-journaux-decre.jpg",
-        "r2Url": "media/sujets/S-21/S21-07-presse-rotative-imprimant-journaux-decre.jpg",
-        "code": "07 · Presse rotative im.",
-        "fileName": "S21-07-presse-rotative-imprimant-journaux-decre.jpg",
+        "driveId": "media/sujets/S-21/S21-06-presse-rotative-imprimant-journaux-decre.jpg",
+        "r2Url": "media/sujets/S-21/S21-06-presse-rotative-imprimant-journaux-decre.jpg",
+        "code": "06 · Presse rotative im.",
+        "fileName": "S21-06-presse-rotative-imprimant-journaux-decre.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7314,10 +7900,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Presse rotative imprimant des journaux et decrets en cyrillique (1917)"
       },
       {
-        "driveId": "media/sujets/S-21/S21-08-tramway-electrique-rouge-ivoire-1917-ave.jpg",
-        "r2Url": "media/sujets/S-21/S21-08-tramway-electrique-rouge-ivoire-1917-ave.jpg",
-        "code": "08 · Tramway electrique.",
-        "fileName": "S21-08-tramway-electrique-rouge-ivoire-1917-ave.jpg",
+        "driveId": "media/sujets/S-21/S21-07-tramway-electrique-rouge-ivoire-1917-ave.jpg",
+        "r2Url": "media/sujets/S-21/S21-07-tramway-electrique-rouge-ivoire-1917-ave.jpg",
+        "code": "07 · Tramway electrique.",
+        "fileName": "S21-07-tramway-electrique-rouge-ivoire-1917-ave.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7325,10 +7911,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Tramway electrique rouge et ivoire de 1917 sur une avenue enneigee"
       },
       {
-        "driveId": "media/sujets/S-21/S21-09-file-attente-hivernale-devant-boulangeri.jpg",
-        "r2Url": "media/sujets/S-21/S21-09-file-attente-hivernale-devant-boulangeri.jpg",
-        "code": "09 · File d'attente hiv.",
-        "fileName": "S21-09-file-attente-hivernale-devant-boulangeri.jpg",
+        "driveId": "media/sujets/S-21/S21-08-file-attente-hivernale-devant-boulangeri.jpg",
+        "r2Url": "media/sujets/S-21/S21-08-file-attente-hivernale-devant-boulangeri.jpg",
+        "code": "08 · File d'attente hiv.",
+        "fileName": "S21-08-file-attente-hivernale-devant-boulangeri.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -7336,10 +7922,10 @@ const BANQUE_SUJETS = [
         "labelEn": "File d'attente hivernale devant une boulangerie en brique de Petrograd"
       },
       {
-        "driveId": "media/sujets/S-21/S21-10-salle-telegraphe-operateurs-transmettant.jpg",
-        "r2Url": "media/sujets/S-21/S21-10-salle-telegraphe-operateurs-transmettant.jpg",
-        "code": "10 · Salle du telegraphe",
-        "fileName": "S21-10-salle-telegraphe-operateurs-transmettant.jpg",
+        "driveId": "media/sujets/S-21/S21-09-salle-telegraphe-operateurs-transmettant.jpg",
+        "r2Url": "media/sujets/S-21/S21-09-salle-telegraphe-operateurs-transmettant.jpg",
+        "code": "09 · Salle du telegraphe",
+        "fileName": "S21-09-salle-telegraphe-operateurs-transmettant.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -9372,21 +9958,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Charron verifiant les soupentes en cuir epais d'une diligence en bois"
       },
       {
-        "driveId": "media/sujets/S-70/S70-06-malles-bombees-cuir-cloute-arrimees-impe.jpg",
-        "r2Url": "media/sujets/S-70/S70-06-malles-bombees-cuir-cloute-arrimees-impe.jpg",
-        "code": "06 · Malles bombees",
-        "fileName": "S70-06-malles-bombees-cuir-cloute-arrimees-impe.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Malles bombees en cuir cloute arrimees sur l'imperiale d'une diligence",
-        "labelEn": "Malles bombees en cuir cloute arrimees sur l'imperiale d'une diligence"
-      },
-      {
-        "driveId": "media/sujets/S-70/S70-07-diligence-quatre-chevaux-cheminant-route.jpg",
-        "r2Url": "media/sujets/S-70/S70-07-diligence-quatre-chevaux-cheminant-route.jpg",
-        "code": "07 · Diligence a quatre",
-        "fileName": "S70-07-diligence-quatre-chevaux-cheminant-route.jpg",
+        "driveId": "media/sujets/S-70/S70-06-diligence-quatre-chevaux-cheminant-route.jpg",
+        "r2Url": "media/sujets/S-70/S70-06-diligence-quatre-chevaux-cheminant-route.jpg",
+        "code": "06 · Diligence a quatre",
+        "fileName": "S70-06-diligence-quatre-chevaux-cheminant-route.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -9394,10 +9969,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Diligence a quatre chevaux cheminant sur une route empierree Royale"
       },
       {
-        "driveId": "media/sujets/S-70/S70-08-coche-eau-bois-hale-chevaux-long.jpg",
-        "r2Url": "media/sujets/S-70/S70-08-coche-eau-bois-hale-chevaux-long.jpg",
-        "code": "08 · Coche d'eau",
-        "fileName": "S70-08-coche-eau-bois-hale-chevaux-long.jpg",
+        "driveId": "media/sujets/S-70/S70-07-coche-eau-bois-hale-chevaux-long.jpg",
+        "r2Url": "media/sujets/S-70/S70-07-coche-eau-bois-hale-chevaux-long.jpg",
+        "code": "07 · Coche d'eau",
+        "fileName": "S70-07-coche-eau-bois-hale-chevaux-long.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -9405,10 +9980,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Coche d'eau en bois hale par des chevaux le long d'un canal en pierre"
       },
       {
-        "driveId": "media/sujets/S-70/S70-09-salle-auberge-relais-1780-souper-chaud.jpg",
-        "r2Url": "media/sujets/S-70/S70-09-salle-auberge-relais-1780-souper-chaud.jpg",
-        "code": "09 · Souper chaud",
-        "fileName": "S70-09-salle-auberge-relais-1780-souper-chaud.jpg",
+        "driveId": "media/sujets/S-70/S70-08-salle-auberge-relais-1780-souper-chaud.jpg",
+        "r2Url": "media/sujets/S-70/S70-08-salle-auberge-relais-1780-souper-chaud.jpg",
+        "code": "08 · Souper chaud",
+        "fileName": "S70-08-salle-auberge-relais-1780-souper-chaud.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -9416,10 +9991,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Salle d'auberge de relais en 1780 : souper chaud des voyageurs"
       },
       {
-        "driveId": "media/sujets/S-70/S70-10-lanterne-diligence-laiton-carte-pliee-ma.jpg",
-        "r2Url": "media/sujets/S-70/S70-10-lanterne-diligence-laiton-carte-pliee-ma.jpg",
-        "code": "10 · Lanterne de dilige.",
-        "fileName": "S70-10-lanterne-diligence-laiton-carte-pliee-ma.jpg",
+        "driveId": "media/sujets/S-70/S70-09-lanterne-diligence-laiton-carte-pliee-ma.jpg",
+        "r2Url": "media/sujets/S-70/S70-09-lanterne-diligence-laiton-carte-pliee-ma.jpg",
+        "code": "09 · Lanterne de dilige.",
+        "fileName": "S70-09-lanterne-diligence-laiton-carte-pliee-ma.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -9824,8 +10399,52 @@ const BANQUE_SUJETS = [
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Red Bay · La lumière en baril : Reconstitution documentaire fidèle aux sources archéologiques",
-        "labelEn": "Red Bay · La lumière en baril : Reconstitution documentaire fidèle aux sources archéologiques"
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/PE-RB-001/PERB001-12-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-12-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "code": "12 · Reconstitution doc.",
+        "fileName": "PERB001-12-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/PE-RB-001/PERB001-13-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-13-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "code": "13 · Reconstitution doc.",
+        "fileName": "PERB001-13-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/PE-RB-001/PERB001-14-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-14-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "code": "14 · Reconstitution doc.",
+        "fileName": "PERB001-14-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/PE-RB-001/PERB001-15-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-15-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "code": "15 · Reconstitution doc.",
+        "fileName": "PERB001-15-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "PE-RB-001",
@@ -11734,21 +12353,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Ligature des jantes en cuir vert de bison shaganappi et essieu de bois"
       },
       {
-        "driveId": "media/sujets/S-96/S96-07-maison-metisse-pieces-pieces-blanchie-ch.jpg",
-        "r2Url": "media/sujets/S-96/S96-07-maison-metisse-pieces-pieces-blanchie-ch.jpg",
-        "code": "07 · Maison Metisse",
-        "fileName": "S96-07-maison-metisse-pieces-pieces-blanchie-ch.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Maison Metisse en pieces sur pieces blanchie a la chaux sur la rive de Batoche",
-        "labelEn": "Maison Metisse en pieces sur pieces blanchie a la chaux sur la rive de Batoche"
-      },
-      {
-        "driveId": "media/sujets/S-96/S96-08-cuisine-familiale-metisse-cuisson-banniq.jpg",
-        "r2Url": "media/sujets/S-96/S96-08-cuisine-familiale-metisse-cuisson-banniq.jpg",
-        "code": "08 · Cuisine familiale.",
-        "fileName": "S96-08-cuisine-familiale-metisse-cuisson-banniq.jpg",
+        "driveId": "media/sujets/S-96/S96-07-cuisine-familiale-metisse-cuisson-banniq.jpg",
+        "r2Url": "media/sujets/S-96/S96-07-cuisine-familiale-metisse-cuisson-banniq.jpg",
+        "code": "07 · Cuisine familiale.",
+        "fileName": "S96-07-cuisine-familiale-metisse-cuisson-banniq.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11756,10 +12364,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Cuisine familiale Metisse : cuisson de la bannique, pemmican et the autour du poele"
       },
       {
-        "driveId": "media/sujets/S-96/S96-09-soiree-communautaire-batoche-violon-trad.jpg",
-        "r2Url": "media/sujets/S-96/S96-09-soiree-communautaire-batoche-violon-trad.jpg",
-        "code": "09 · Violon traditionnel",
-        "fileName": "S96-09-soiree-communautaire-batoche-violon-trad.jpg",
+        "driveId": "media/sujets/S-96/S96-08-soiree-communautaire-batoche-violon-trad.jpg",
+        "r2Url": "media/sujets/S-96/S96-08-soiree-communautaire-batoche-violon-trad.jpg",
+        "code": "08 · Violon traditionnel",
+        "fileName": "S96-08-soiree-communautaire-batoche-violon-trad.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11767,10 +12375,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Soiree communautaire a Batoche : violon traditionnel et gigue de la riviere Rouge"
       },
       {
-        "driveId": "media/sujets/S-96/S96-10-empreinte-historique-prairie-sillons-pro.jpg",
-        "r2Url": "media/sujets/S-96/S96-10-empreinte-historique-prairie-sillons-pro.jpg",
-        "code": "10 · Sillons profonds",
-        "fileName": "S96-10-empreinte-historique-prairie-sillons-pro.jpg",
+        "driveId": "media/sujets/S-96/S96-09-empreinte-historique-prairie-sillons-pro.jpg",
+        "r2Url": "media/sujets/S-96/S96-09-empreinte-historique-prairie-sillons-pro.jpg",
+        "code": "09 · Sillons profonds",
+        "fileName": "S96-09-empreinte-historique-prairie-sillons-pro.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -12713,8 +13321,52 @@ const EXTRA_PLACES = [
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Red Bay · La lumière en baril : Reconstitution documentaire fidèle aux sources archéologiques",
-        "labelEn": "Red Bay · La lumière en baril : Reconstitution documentaire fidèle aux sources archéologiques"
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/PE-RB-001/PERB001-12-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-12-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "code": "12 · Reconstitution doc.",
+        "fileName": "PERB001-12-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/PE-RB-001/PERB001-13-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-13-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "code": "13 · Reconstitution doc.",
+        "fileName": "PERB001-13-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/PE-RB-001/PERB001-14-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-14-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "code": "14 · Reconstitution doc.",
+        "fileName": "PERB001-14-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/PE-RB-001/PERB001-15-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-15-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "code": "15 · Reconstitution doc.",
+        "fileName": "PERB001-15-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
       }
     ],
     "fr": {
@@ -16120,6 +16772,61 @@ const EXTRA_SHOTS = {
       "pixelType": "Reconstitution HD",
       "labelFr": "Les Ruines d'Ani : Reconstitution documentaire fidèle aux sources archéologiques",
       "labelEn": "Les Ruines d'Ani : Reconstitution documentaire fidèle aux sources archéologiques"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-11-ani-reconstitution-documentaire-epoque-1.jpg",
+      "r2Url": "media/sujets/S-03/S03-11-ani-reconstitution-documentaire-epoque-1.jpg",
+      "code": "11 · Reconstitution doc.",
+      "fileName": "S03-11-ani-reconstitution-documentaire-epoque-1.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Ani : reconstitution documentaire d'epoque (17)",
+      "labelEn": "Ani : reconstitution documentaire d'epoque (17)"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-12-ani-reconstitution-documentaire-epoque-1.jpg",
+      "r2Url": "media/sujets/S-03/S03-12-ani-reconstitution-documentaire-epoque-1.jpg",
+      "code": "12 · Reconstitution doc.",
+      "fileName": "S03-12-ani-reconstitution-documentaire-epoque-1.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Ani : reconstitution documentaire d'epoque (17)",
+      "labelEn": "Ani : reconstitution documentaire d'epoque (17)"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-13-ani-reconstitution-documentaire-epoque-1.jpg",
+      "r2Url": "media/sujets/S-03/S03-13-ani-reconstitution-documentaire-epoque-1.jpg",
+      "code": "13 · Reconstitution doc.",
+      "fileName": "S03-13-ani-reconstitution-documentaire-epoque-1.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Ani : reconstitution documentaire d'epoque (17)",
+      "labelEn": "Ani : reconstitution documentaire d'epoque (17)"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-14-ani-reconstitution-documentaire-epoque-1.jpg",
+      "r2Url": "media/sujets/S-03/S03-14-ani-reconstitution-documentaire-epoque-1.jpg",
+      "code": "14 · Reconstitution doc.",
+      "fileName": "S03-14-ani-reconstitution-documentaire-epoque-1.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Ani : reconstitution documentaire d'epoque (17)",
+      "labelEn": "Ani : reconstitution documentaire d'epoque (17)"
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-15-ani-reconstitution-documentaire-epoque-1.jpg",
+      "r2Url": "media/sujets/S-03/S03-15-ani-reconstitution-documentaire-epoque-1.jpg",
+      "code": "15 · Reconstitution doc.",
+      "fileName": "S03-15-ani-reconstitution-documentaire-epoque-1.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Ani : reconstitution documentaire d'epoque (17)",
+      "labelEn": "Ani : reconstitution documentaire d'epoque (17)"
     }
   ],
   "cahokia": [
@@ -16232,6 +16939,61 @@ const EXTRA_SHOTS = {
       "pixelType": "Reconstitution HD",
       "labelFr": "Les Tertres de Cahokia : Reconstitution documentaire fidèle aux sources archéologiques",
       "labelEn": "Les Tertres de Cahokia : Reconstitution documentaire fidèle aux sources archéologiques"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-11-cahokia-reconstitution-documentaire-epoq.jpg",
+      "r2Url": "media/sujets/S-05/S05-11-cahokia-reconstitution-documentaire-epoq.jpg",
+      "code": "11 · Reconstitution doc.",
+      "fileName": "S05-11-cahokia-reconstitution-documentaire-epoq.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Cahokia : reconstitution documentaire d'epoque (15)",
+      "labelEn": "Cahokia : reconstitution documentaire d'epoque (15)"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-12-cahokia-reconstitution-documentaire-epoq.jpg",
+      "r2Url": "media/sujets/S-05/S05-12-cahokia-reconstitution-documentaire-epoq.jpg",
+      "code": "12 · Reconstitution doc.",
+      "fileName": "S05-12-cahokia-reconstitution-documentaire-epoq.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Cahokia : reconstitution documentaire d'epoque (15)",
+      "labelEn": "Cahokia : reconstitution documentaire d'epoque (15)"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-13-cahokia-reconstitution-documentaire-epoq.jpg",
+      "r2Url": "media/sujets/S-05/S05-13-cahokia-reconstitution-documentaire-epoq.jpg",
+      "code": "13 · Reconstitution doc.",
+      "fileName": "S05-13-cahokia-reconstitution-documentaire-epoq.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Cahokia : reconstitution documentaire d'epoque (15)",
+      "labelEn": "Cahokia : reconstitution documentaire d'epoque (15)"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-14-cahokia-reconstitution-documentaire-epoq.jpg",
+      "r2Url": "media/sujets/S-05/S05-14-cahokia-reconstitution-documentaire-epoq.jpg",
+      "code": "14 · Reconstitution doc.",
+      "fileName": "S05-14-cahokia-reconstitution-documentaire-epoq.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Cahokia : reconstitution documentaire d'epoque (15)",
+      "labelEn": "Cahokia : reconstitution documentaire d'epoque (15)"
+    },
+    {
+      "driveId": "media/sujets/S-05/S05-15-cahokia-reconstitution-documentaire-epoq.jpg",
+      "r2Url": "media/sujets/S-05/S05-15-cahokia-reconstitution-documentaire-epoq.jpg",
+      "code": "15 · Reconstitution doc.",
+      "fileName": "S05-15-cahokia-reconstitution-documentaire-epoq.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Cahokia : reconstitution documentaire d'epoque (15)",
+      "labelEn": "Cahokia : reconstitution documentaire d'epoque (15)"
     }
   ]
 };
