@@ -5972,7 +5972,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 29
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-52/S52-01-hautes-falaises-rocheuses-caucase-aube-f.jpg",
+        "r2Url": "media/sujets/S-52/S52-01-hautes-falaises-rocheuses-caucase-aube-f.jpg",
+        "code": "01 · ★ Hautes falaises.",
+        "fileName": "S52-01-hautes-falaises-rocheuses-caucase-aube-f.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Hautes falaises rocheuses du Caucase sous l'aube froide",
+        "labelEn": "Hautes falaises rocheuses du Caucase sous l'aube froide"
+      },
+      {
+        "driveId": "media/sujets/S-52/S52-02-tige-seche-ferule-geante-narthex-conserv.jpg",
+        "r2Url": "media/sujets/S-52/S52-02-tige-seche-ferule-geante-narthex-conserv.jpg",
+        "code": "02 · Tige seche",
+        "fileName": "S52-02-tige-seche-ferule-geante-narthex-conserv.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Tige seche de ferule geante narthex conservant une braise rougeoyante",
+        "labelEn": "Tige seche de ferule geante narthex conservant une braise rougeoyante"
+      },
+      {
+        "driveId": "media/sujets/S-52/S52-03-foyer-domestique-grec-antique-argile-bat.jpg",
+        "r2Url": "media/sujets/S-52/S52-03-foyer-domestique-grec-antique-argile-bat.jpg",
+        "code": "03 · Foyer domestique g.",
+        "fileName": "S52-03-foyer-domestique-grec-antique-argile-bat.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Foyer domestique grec antique en argile batie avec marmite sur trepied",
+        "labelEn": "Foyer domestique grec antique en argile batie avec marmite sur trepied"
+      },
+      {
+        "driveId": "media/sujets/S-52/S52-04-soufflets-doubles-peau-chevre-attisant-b.jpg",
+        "r2Url": "media/sujets/S-52/S52-04-soufflets-doubles-peau-chevre-attisant-b.jpg",
+        "code": "04 · Soufflets doubles",
+        "fileName": "S52-04-soufflets-doubles-peau-chevre-attisant-b.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Soufflets doubles en peau de chevre attisant un bas-fourneau en argile",
+        "labelEn": "Soufflets doubles en peau de chevre attisant un bas-fourneau en argile"
+      },
+      {
+        "driveId": "media/sujets/S-52/S52-05-bronziers-grecs-coulant-bronze-fusion-cr.jpg",
+        "r2Url": "media/sujets/S-52/S52-05-bronziers-grecs-coulant-bronze-fusion-cr.jpg",
+        "code": "05 · Bronziers grecs co.",
+        "fileName": "S52-05-bronziers-grecs-coulant-bronze-fusion-cr.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Bronziers grecs coulant du bronze en fusion au creuset dans une fosse",
+        "labelEn": "Bronziers grecs coulant du bronze en fusion au creuset dans une fosse"
+      },
+      {
+        "driveId": "media/sujets/S-52/S52-06-martelage-feuille-bronze-enclume-pierre.jpg",
+        "r2Url": "media/sujets/S-52/S52-06-martelage-feuille-bronze-enclume-pierre.jpg",
+        "code": "06 · Martelage d'une fe.",
+        "fileName": "S52-06-martelage-feuille-bronze-enclume-pierre.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Martelage d'une feuille de bronze sur enclume de pierre avec marteau",
+        "labelEn": "Martelage d'une feuille de bronze sur enclume de pierre avec marteau"
+      },
+      {
+        "driveId": "media/sujets/S-52/S52-07-enfournement-amphores-crues-grand-four-v.jpg",
+        "r2Url": "media/sujets/S-52/S52-07-enfournement-amphores-crues-grand-four-v.jpg",
+        "code": "07 · Enfournement d'amp.",
+        "fileName": "S52-07-enfournement-amphores-crues-grand-four-v.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Enfournement d'amphores crues dans un grand four voute en brique crue",
+        "labelEn": "Enfournement d'amphores crues dans un grand four voute en brique crue"
+      },
+      {
+        "driveId": "media/sujets/S-52/S52-08-regard-cuisson-rougeoyant-four-potier-an.jpg",
+        "r2Url": "media/sujets/S-52/S52-08-regard-cuisson-rougeoyant-four-potier-an.jpg",
+        "code": "08 · Regard de cuisson",
+        "fileName": "S52-08-regard-cuisson-rougeoyant-four-potier-an.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Regard de cuisson rougeoyant d'un four de potier antique la nuit",
+        "labelEn": "Regard de cuisson rougeoyant d'un four de potier antique la nuit"
+      },
+      {
+        "driveId": "media/sujets/S-52/S52-09-coureur-grec-portant-flambeau-resine-lor.jpg",
+        "r2Url": "media/sujets/S-52/S52-09-coureur-grec-portant-flambeau-resine-lor.jpg",
+        "code": "09 · Coureur grec porta.",
+        "fileName": "S52-09-coureur-grec-portant-flambeau-resine-lor.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Coureur grec portant un flambeau de resine lors d'une lampadedromie",
+        "labelEn": "Coureur grec portant un flambeau de resine lors d'une lampadedromie"
+      },
+      {
+        "driveId": "media/sujets/S-52/S52-10-lampe-huile-terre-cuite-vernissee-noire.jpg",
+        "r2Url": "media/sujets/S-52/S52-10-lampe-huile-terre-cuite-vernissee-noire.jpg",
+        "code": "10 · Lampe a huile",
+        "fileName": "S52-10-lampe-huile-terre-cuite-vernissee-noire.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lampe a huile en terre cuite vernissee noire eclairee pres d'outils bronze",
+        "labelEn": "Lampe a huile en terre cuite vernissee noire eclairee pres d'outils bronze"
+      }
+    ],
     "code": "S-52",
     "title": "Prométhée et le feu",
     "collection": "Mythologies, Légendes & Sanctuaires",
