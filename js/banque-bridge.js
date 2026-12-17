@@ -4914,7 +4914,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 20
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-48/S48-01-sculpteur-grec-taillant-ciseau-metope-ma.jpg",
+        "r2Url": "media/sujets/S-48/S48-01-sculpteur-grec-taillant-ciseau-metope-ma.jpg",
+        "code": "01 · Sculpteur grec tai.",
+        "fileName": "S48-01-sculpteur-grec-taillant-ciseau-metope-ma.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sculpteur grec taillant au ciseau une metope en marbre des travaux a Olympie",
+        "labelEn": "Sculpteur grec taillant au ciseau une metope en marbre des travaux a Olympie"
+      },
+      {
+        "driveId": "media/sujets/S-48/S48-02-galeries-cyclopeennes-calcaire-citadelle.jpg",
+        "r2Url": "media/sujets/S-48/S48-02-galeries-cyclopeennes-calcaire-citadelle.jpg",
+        "code": "02 · ★ Galeries cyclope.",
+        "fileName": "S48-02-galeries-cyclopeennes-calcaire-citadelle.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Galeries cyclopeennes en calcaire de la citadelle de Tirynthe",
+        "labelEn": "Galeries cyclopeennes en calcaire de la citadelle de Tirynthe"
+      },
+      {
+        "driveId": "media/sujets/S-48/S48-03-vallee-rocheuse-grottes-calcaires-nemee.jpg",
+        "r2Url": "media/sujets/S-48/S48-03-vallee-rocheuse-grottes-calcaires-nemee.jpg",
+        "code": "03 · Vallee rocheuse",
+        "fileName": "S48-03-vallee-rocheuse-grottes-calcaires-nemee.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vallee rocheuse et grottes calcaires de Nemee a l'aube",
+        "labelEn": "Vallee rocheuse et grottes calcaires de Nemee a l'aube"
+      },
+      {
+        "driveId": "media/sujets/S-48/S48-04-sources-roseaux-marais-antiques-lerne-ar.jpg",
+        "r2Url": "media/sujets/S-48/S48-04-sources-roseaux-marais-antiques-lerne-ar.jpg",
+        "code": "04 · Sources et roseaux",
+        "fileName": "S48-04-sources-roseaux-marais-antiques-lerne-ar.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sources et roseaux des marais antiques de Lerne en Argolide",
+        "labelEn": "Sources et roseaux des marais antiques de Lerne en Argolide"
+      },
+      {
+        "driveId": "media/sujets/S-48/S48-05-bassin-lac-stymphale-canal-antique-drain.jpg",
+        "r2Url": "media/sujets/S-48/S48-05-bassin-lac-stymphale-canal-antique-drain.jpg",
+        "code": "05 · Bassin du lac",
+        "fileName": "S48-05-bassin-lac-stymphale-canal-antique-drain.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Bassin du lac Stymphale et canal antique de drainage en pierre",
+        "labelEn": "Bassin du lac Stymphale et canal antique de drainage en pierre"
+      },
+      {
+        "driveId": "media/sujets/S-48/S48-06-peintre-ceramiste-decorant-amphore-figur.jpg",
+        "r2Url": "media/sujets/S-48/S48-06-peintre-ceramiste-decorant-amphore-figur.jpg",
+        "code": "06 · Peintre ceramiste.",
+        "fileName": "S48-06-peintre-ceramiste-decorant-amphore-figur.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Peintre ceramiste decorant une amphore a figures noires d'Heracles",
+        "labelEn": "Peintre ceramiste decorant une amphore a figures noires d'Heracles"
+      },
+      {
+        "driveId": "media/sujets/S-48/S48-07-portique-dorique-autel-pierre-sanctuaire.jpg",
+        "r2Url": "media/sujets/S-48/S48-07-portique-dorique-autel-pierre-sanctuaire.jpg",
+        "code": "07 · Portique dorique",
+        "fileName": "S48-07-portique-dorique-autel-pierre-sanctuaire.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Portique dorique et autel en pierre du sanctuaire de Zeus a Olympie",
+        "labelEn": "Portique dorique et autel en pierre du sanctuaire de Zeus a Olympie"
+      },
+      {
+        "driveId": "media/sujets/S-48/S48-08-athletes-entrainement-piste-terre-battue.jpg",
+        "r2Url": "media/sujets/S-48/S48-08-athletes-entrainement-piste-terre-battue.jpg",
+        "code": "08 · Athletes en entrai.",
+        "fileName": "S48-08-athletes-entrainement-piste-terre-battue.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Athletes en entrainement sur la piste de terre battue du stade de Nemee",
+        "labelEn": "Athletes en entrainement sur la piste de terre battue du stade de Nemee"
+      },
+      {
+        "driveId": "media/sujets/S-48/S48-09-offrandes-bronze-sanctuaire-massue-votiv.jpg",
+        "r2Url": "media/sujets/S-48/S48-09-offrandes-bronze-sanctuaire-massue-votiv.jpg",
+        "code": "09 · Massue votive, tre.",
+        "fileName": "S48-09-offrandes-bronze-sanctuaire-massue-votiv.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Offrandes en bronze au sanctuaire : massue votive, trepied et couronne d'olivier",
+        "labelEn": "Offrandes en bronze au sanctuaire : massue votive, trepied et couronne d'olivier"
+      },
+      {
+        "driveId": "media/sujets/S-48/S48-10-relief-marbre-patine-travaux-lumiere-ras.jpg",
+        "r2Url": "media/sujets/S-48/S48-10-relief-marbre-patine-travaux-lumiere-ras.jpg",
+        "code": "10 · Relief en marbre",
+        "fileName": "S48-10-relief-marbre-patine-travaux-lumiere-ras.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Relief en marbre patine des travaux sous la lumiere rasante d'un portique",
+        "labelEn": "Relief en marbre patine des travaux sous la lumiere rasante d'un portique"
+      }
+    ],
     "code": "S-48",
     "title": "Douze travaux d’Héraclès",
     "collection": "Mythologies, Légendes & Sanctuaires",
@@ -5063,7 +5174,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 22
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-50/S50-01-eaux-emeraude-fleuve-acheron-sortant-gor.jpg",
+        "r2Url": "media/sujets/S-50/S50-01-eaux-emeraude-fleuve-acheron-sortant-gor.jpg",
+        "code": "01 · ★ Eaux emeraude",
+        "fileName": "S50-01-eaux-emeraude-fleuve-acheron-sortant-gor.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Eaux emeraude du fleuve Acheron sortant d'une gorge calcaire brumeuse",
+        "labelEn": "Eaux emeraude du fleuve Acheron sortant d'une gorge calcaire brumeuse"
+      },
+      {
+        "driveId": "media/sujets/S-50/S50-02-barque-antique-bois-fond-plat-glissant.jpg",
+        "r2Url": "media/sujets/S-50/S50-02-barque-antique-bois-fond-plat-glissant.jpg",
+        "code": "02 · Barque antique",
+        "fileName": "S50-02-barque-antique-bois-fond-plat-glissant.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Barque antique en bois a fond plat glissant dans la brume d'une riviere",
+        "labelEn": "Barque antique en bois a fond plat glissant dans la brume d'une riviere"
+      },
+      {
+        "driveId": "media/sujets/S-50/S50-03-murs-appareil-polygonal-calcaire-nekroma.jpg",
+        "r2Url": "media/sujets/S-50/S50-03-murs-appareil-polygonal-calcaire-nekroma.jpg",
+        "code": "03 · Murs en appareil",
+        "fileName": "S50-03-murs-appareil-polygonal-calcaire-nekroma.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Murs en appareil polygonal calcaire du Nekromanteion d'Ephyra",
+        "labelEn": "Murs en appareil polygonal calcaire du Nekromanteion d'Ephyra"
+      },
+      {
+        "driveId": "media/sujets/S-50/S50-04-couloir-labyrinthe-pierre-seche-menant-s.jpg",
+        "r2Url": "media/sujets/S-50/S50-04-couloir-labyrinthe-pierre-seche-menant-s.jpg",
+        "code": "04 · Couloir labyrinthe",
+        "fileName": "S50-04-couloir-labyrinthe-pierre-seche-menant-s.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Couloir labyrinthe en pierre seche menant au sanctuaire souterrain",
+        "labelEn": "Couloir labyrinthe en pierre seche menant au sanctuaire souterrain"
+      },
+      {
+        "driveId": "media/sujets/S-50/S50-05-crypte-souterraine-pierre-arcs-cintres-n.jpg",
+        "r2Url": "media/sujets/S-50/S50-05-crypte-souterraine-pierre-arcs-cintres-n.jpg",
+        "code": "05 · Crypte souterraine",
+        "fileName": "S50-05-crypte-souterraine-pierre-arcs-cintres-n.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Crypte souterraine en pierre a arcs cintres du Nekromanteion",
+        "labelEn": "Crypte souterraine en pierre a arcs cintres du Nekromanteion"
+      },
+      {
+        "driveId": "media/sujets/S-50/S50-06-chaudrons-bronze-jarres-offrandes-orge-m.jpg",
+        "r2Url": "media/sujets/S-50/S50-06-chaudrons-bronze-jarres-offrandes-orge-m.jpg",
+        "code": "06 · Chaudrons de bronze",
+        "fileName": "S50-06-chaudrons-bronze-jarres-offrandes-orge-m.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chaudrons de bronze et jarres a offrandes d'orge et de miel dans la crypte",
+        "labelEn": "Chaudrons de bronze et jarres a offrandes d'orge et de miel dans la crypte"
+      },
+      {
+        "driveId": "media/sujets/S-50/S50-07-allee-funeraire-bordee-steles-marbre-cer.jpg",
+        "r2Url": "media/sujets/S-50/S50-07-allee-funeraire-bordee-steles-marbre-cer.jpg",
+        "code": "07 · Allee funeraire bo.",
+        "fileName": "S50-07-allee-funeraire-bordee-steles-marbre-cer.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Allee funeraire bordee de steles en marbre au Ceramique d'Athenes",
+        "labelEn": "Allee funeraire bordee de steles en marbre au Ceramique d'Athenes"
+      },
+      {
+        "driveId": "media/sujets/S-50/S50-08-depot-lecythes-fond-blanc-grenade-marche.jpg",
+        "r2Url": "media/sujets/S-50/S50-08-depot-lecythes-fond-blanc-grenade-marche.jpg",
+        "code": "08 · Depot de lecythes",
+        "fileName": "S50-08-depot-lecythes-fond-blanc-grenade-marche.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Depot de lecythes a fond blanc et grenade sur des marches de pierre",
+        "labelEn": "Depot de lecythes a fond blanc et grenade sur des marches de pierre"
+      },
+      {
+        "driveId": "media/sujets/S-50/S50-09-obole-argent-attique-fine-lamelle-or.jpg",
+        "r2Url": "media/sujets/S-50/S50-09-obole-argent-attique-fine-lamelle-or.jpg",
+        "code": "09 · Obole d'argent att.",
+        "fileName": "S50-09-obole-argent-attique-fine-lamelle-or.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Obole d'argent attique et fine lamelle d'or gravee sur tissu de lin",
+        "labelEn": "Obole d'argent attique et fine lamelle d'or gravee sur tissu de lin"
+      },
+      {
+        "driveId": "media/sujets/S-50/S50-10-torche-resine-eclairee-entree-caverne-ca.jpg",
+        "r2Url": "media/sujets/S-50/S50-10-torche-resine-eclairee-entree-caverne-ca.jpg",
+        "code": "10 · Torche de resine",
+        "fileName": "S50-10-torche-resine-eclairee-entree-caverne-ca.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Torche de resine eclairee a l'entree d'une caverne calcaire au crepuscule",
+        "labelEn": "Torche de resine eclairee a l'entree d'une caverne calcaire au crepuscule"
+      }
+    ],
     "code": "S-50",
     "title": "Hadès et monde souterrain",
     "collection": "Mythologies, Légendes & Sanctuaires",
@@ -5231,7 +5453,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 25
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-49/S49-01-atelier-sculpteur-polissant-statue-marbr.jpg",
+        "r2Url": "media/sujets/S-49/S49-01-atelier-sculpteur-polissant-statue-marbr.jpg",
+        "code": "01 · Atelier de sculpte.",
+        "fileName": "S49-01-atelier-sculpteur-polissant-statue-marbr.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier de sculpteur polissant une statue en marbre sous un auvent en bois",
+        "labelEn": "Atelier de sculpteur polissant une statue en marbre sous un auvent en bois"
+      },
+      {
+        "driveId": "media/sujets/S-49/S49-02-cretes-calcaires-mont-olympe-percant-mer.jpg",
+        "r2Url": "media/sujets/S-49/S49-02-cretes-calcaires-mont-olympe-percant-mer.jpg",
+        "code": "02 · ★ Cretes calcaires",
+        "fileName": "S49-02-cretes-calcaires-mont-olympe-percant-mer.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cretes calcaires du mont Olympe perçant une mer de nuages a l'aube",
+        "labelEn": "Cretes calcaires du mont Olympe perçant une mer de nuages a l'aube"
+      },
+      {
+        "driveId": "media/sujets/S-49/S49-03-gorges-boisees-torrent-clair-enipeas-pen.jpg",
+        "r2Url": "media/sujets/S-49/S49-03-gorges-boisees-torrent-clair-enipeas-pen.jpg",
+        "code": "03 · Gorges boisees",
+        "fileName": "S49-03-gorges-boisees-torrent-clair-enipeas-pen.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Gorges boisees et torrent clair de l'Enipeas sur les pentes de l'Olympe",
+        "labelEn": "Gorges boisees et torrent clair de l'Enipeas sur les pentes de l'Olympe"
+      },
+      {
+        "driveId": "media/sujets/S-49/S49-04-voie-sacree-dallee-pierre-sanctuaire-dio.jpg",
+        "r2Url": "media/sujets/S-49/S49-04-voie-sacree-dallee-pierre-sanctuaire-dio.jpg",
+        "code": "04 · Voie sacree dallee",
+        "fileName": "S49-04-voie-sacree-dallee-pierre-sanctuaire-dio.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Voie sacree dallee de pierre du sanctuaire de Dion au pied du massif",
+        "labelEn": "Voie sacree dallee de pierre du sanctuaire de Dion au pied du massif"
+      },
+      {
+        "driveId": "media/sujets/S-49/S49-05-autel-grec-pierre-taille-plein-air.jpg",
+        "r2Url": "media/sujets/S-49/S49-05-autel-grec-pierre-taille-plein-air.jpg",
+        "code": "05 · Autel grec",
+        "fileName": "S49-05-autel-grec-pierre-taille-plein-air.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Autel grec en pierre de taille en plein air avec fumee d'encens et laurier",
+        "labelEn": "Autel grec en pierre de taille en plein air avec fumee d'encens et laurier"
+      },
+      {
+        "driveId": "media/sujets/S-49/S49-06-procession-pelerins-chiton-lin-portant-c.jpg",
+        "r2Url": "media/sujets/S-49/S49-06-procession-pelerins-chiton-lin-portant-c.jpg",
+        "code": "06 · Procession de pele.",
+        "fileName": "S49-06-procession-pelerins-chiton-lin-portant-c.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Procession de pelerins en chiton de lin portant couronnes et phiales",
+        "labelEn": "Procession de pelerins en chiton de lin portant couronnes et phiales"
+      },
+      {
+        "driveId": "media/sujets/S-49/S49-07-libation-huile-vin-versees-autel-calcair.jpg",
+        "r2Url": "media/sujets/S-49/S49-07-libation-huile-vin-versees-autel-calcair.jpg",
+        "code": "07 · Libation d'huile",
+        "fileName": "S49-07-libation-huile-vin-versees-autel-calcair.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Libation d'huile et de vin versees sur un autel de calcaire",
+        "labelEn": "Libation d'huile et de vin versees sur un autel de calcaire"
+      },
+      {
+        "driveId": "media/sujets/S-49/S49-08-ex-voto-panhelleniques-trepieds-bronze-f.jpg",
+        "r2Url": "media/sujets/S-49/S49-08-ex-voto-panhelleniques-trepieds-bronze-f.jpg",
+        "code": "08 · Ex-voto panhelleni.",
+        "fileName": "S49-08-ex-voto-panhelleniques-trepieds-bronze-f.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ex-voto panhelleniques : trepieds de bronze et figurines de terre cuite",
+        "labelEn": "Ex-voto panhelleniques : trepieds de bronze et figurines de terre cuite"
+      },
+      {
+        "driveId": "media/sujets/S-49/S49-09-nuages-orage-rayons-obliques-paroi-sommi.jpg",
+        "r2Url": "media/sujets/S-49/S49-09-nuages-orage-rayons-obliques-paroi-sommi.jpg",
+        "code": "09 · Nuages d'orage",
+        "fileName": "S49-09-nuages-orage-rayons-obliques-paroi-sommi.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Nuages d'orage et rayons obliques sur la paroi sommitale de Stefani",
+        "labelEn": "Nuages d'orage et rayons obliques sur la paroi sommitale de Stefani"
+      },
+      {
+        "driveId": "media/sujets/S-49/S49-10-steles-votives-grecques-gravees-herbe-sa.jpg",
+        "r2Url": "media/sujets/S-49/S49-10-steles-votives-grecques-gravees-herbe-sa.jpg",
+        "code": "10 · Steles votives gre.",
+        "fileName": "S49-10-steles-votives-grecques-gravees-herbe-sa.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Steles votives grecques gravees dans l'herbe du sanctuaire de Dion",
+        "labelEn": "Steles votives grecques gravees dans l'herbe du sanctuaire de Dion"
+      }
+    ],
     "code": "S-49",
     "title": "Mont Olympe et dieux grecs",
     "collection": "Mythologies, Légendes & Sanctuaires",
