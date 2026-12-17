@@ -405,10 +405,54 @@ const BANQUE_SUJETS = [
         "labelEn": "Plateforme récifale et canaux de marée à Pohnpei"
       },
       {
-        "driveId": "media/sujets/S-04/S04-03-coupe-ilot-artificiel-basalte-corail.jpg",
-        "r2Url": "media/sujets/S-04/S04-03-coupe-ilot-artificiel-basalte-corail.jpg",
-        "code": "03 · Coupe d'un îlot",
-        "fileName": "S04-03-coupe-ilot-artificiel-basalte-corail.jpg",
+        "driveId": "media/sujets/S-04/S04-03-nan-madol-reconstitution-documentaire-ep.jpg",
+        "r2Url": "media/sujets/S-04/S04-03-nan-madol-reconstitution-documentaire-ep.jpg",
+        "code": "03 · Reconstitution doc.",
+        "fileName": "S04-03-nan-madol-reconstitution-documentaire-ep.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Schema/Carte 2D",
+        "labelFr": "Nan Madol : reconstitution documentaire d'epoque (20)",
+        "labelEn": "Nan Madol : reconstitution documentaire d'epoque (20)"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-04-nan-madol-reconstitution-documentaire-ep.jpg",
+        "r2Url": "media/sujets/S-04/S04-04-nan-madol-reconstitution-documentaire-ep.jpg",
+        "code": "04 · Reconstitution doc.",
+        "fileName": "S04-04-nan-madol-reconstitution-documentaire-ep.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Schema/Carte 2D",
+        "labelFr": "Nan Madol : reconstitution documentaire d'epoque (20)",
+        "labelEn": "Nan Madol : reconstitution documentaire d'epoque (20)"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-05-nan-madol-reconstitution-documentaire-ep.jpg",
+        "r2Url": "media/sujets/S-04/S04-05-nan-madol-reconstitution-documentaire-ep.jpg",
+        "code": "05 · Reconstitution doc.",
+        "fileName": "S04-05-nan-madol-reconstitution-documentaire-ep.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Schema/Carte 2D",
+        "labelFr": "Nan Madol : reconstitution documentaire d'epoque (20)",
+        "labelEn": "Nan Madol : reconstitution documentaire d'epoque (20)"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-06-nan-madol-reconstitution-documentaire-ep.jpg",
+        "r2Url": "media/sujets/S-04/S04-06-nan-madol-reconstitution-documentaire-ep.jpg",
+        "code": "06 · Reconstitution doc.",
+        "fileName": "S04-06-nan-madol-reconstitution-documentaire-ep.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Schema/Carte 2D",
+        "labelFr": "Nan Madol : reconstitution documentaire d'epoque (20)",
+        "labelEn": "Nan Madol : reconstitution documentaire d'epoque (20)"
+      },
+      {
+        "driveId": "media/sujets/S-04/S04-07-coupe-ilot-artificiel-basalte-corail.jpg",
+        "r2Url": "media/sujets/S-04/S04-07-coupe-ilot-artificiel-basalte-corail.jpg",
+        "code": "07 · Coupe d'un îlot",
+        "fileName": "S04-07-coupe-ilot-artificiel-basalte-corail.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Schema/Carte 2D",
@@ -416,10 +460,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Coupe d'un îlot artificiel en basalte et corail"
       },
       {
-        "driveId": "media/sujets/S-04/S04-04-nan-madol-savoir-faire-technique-outilla.jpg",
-        "r2Url": "media/sujets/S-04/S04-04-nan-madol-savoir-faire-technique-outilla.jpg",
-        "code": "04 · Savoir-faire techn.",
-        "fileName": "S04-04-nan-madol-savoir-faire-technique-outilla.jpg",
+        "driveId": "media/sujets/S-04/S04-08-nan-madol-savoir-faire-technique-outilla.jpg",
+        "r2Url": "media/sujets/S-04/S04-08-nan-madol-savoir-faire-technique-outilla.jpg",
+        "code": "08 · Savoir-faire techn.",
+        "fileName": "S04-08-nan-madol-savoir-faire-technique-outilla.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
@@ -427,10 +471,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Nan Madol : Savoir-faire technique et outillage historique attesté"
       },
       {
-        "driveId": "media/sujets/S-04/S04-05-transport-lagunaire-prisme-basalte-radea.jpg",
-        "r2Url": "media/sujets/S-04/S04-05-transport-lagunaire-prisme-basalte-radea.jpg",
-        "code": "05 · Transport lagunair.",
-        "fileName": "S04-05-transport-lagunaire-prisme-basalte-radea.jpg",
+        "driveId": "media/sujets/S-04/S04-09-transport-lagunaire-prisme-basalte-radea.jpg",
+        "r2Url": "media/sujets/S-04/S04-09-transport-lagunaire-prisme-basalte-radea.jpg",
+        "code": "09 · Transport lagunair.",
+        "fileName": "S04-09-transport-lagunaire-prisme-basalte-radea.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
@@ -438,10 +482,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Transport lagunaire d'un prisme de basalte sur radeau à marée haute à Pohnpei"
       },
       {
-        "driveId": "media/sujets/S-04/S04-06-vue-aerienne-cite-lacustre-vivante-nan.jpg",
-        "r2Url": "media/sujets/S-04/S04-06-vue-aerienne-cite-lacustre-vivante-nan.jpg",
-        "code": "06 · ★ Îlots de basalte,",
-        "fileName": "S04-06-vue-aerienne-cite-lacustre-vivante-nan.jpg",
+        "driveId": "media/sujets/S-04/S04-10-vue-aerienne-cite-lacustre-vivante-nan.jpg",
+        "r2Url": "media/sujets/S-04/S04-10-vue-aerienne-cite-lacustre-vivante-nan.jpg",
+        "code": "10 · ★ Îlots de basalte,",
+        "fileName": "S04-10-vue-aerienne-cite-lacustre-vivante-nan.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -449,10 +493,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Vue aérienne de la cité lacustre vivante de Nan Madol : îlots de basalte, maisons à toits de pandanus et canaux (XIIIe s.)"
       },
       {
-        "driveId": "media/sujets/S-04/S04-07-vue-aerienne-ilots-artificiels-basalte-c.jpg",
-        "r2Url": "media/sujets/S-04/S04-07-vue-aerienne-ilots-artificiels-basalte-c.jpg",
-        "code": "07 · Vue aérienne",
-        "fileName": "S04-07-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+        "driveId": "media/sujets/S-04/S04-11-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+        "r2Url": "media/sujets/S-04/S04-11-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+        "code": "11 · Vue aérienne",
+        "fileName": "S04-11-vue-aerienne-ilots-artificiels-basalte-c.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -460,10 +504,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Vue aérienne des îlots artificiels en basalte et des canaux de marée à Nan Madol (XIIIe s.)"
       },
       {
-        "driveId": "media/sujets/S-04/S04-08-canal-lagunaire-murailles-prismes-basalt.jpg",
-        "r2Url": "media/sujets/S-04/S04-08-canal-lagunaire-murailles-prismes-basalt.jpg",
-        "code": "08 · Canal lagunaire",
-        "fileName": "S04-08-canal-lagunaire-murailles-prismes-basalt.jpg",
+        "driveId": "media/sujets/S-04/S04-12-canal-lagunaire-murailles-prismes-basalt.jpg",
+        "r2Url": "media/sujets/S-04/S04-12-canal-lagunaire-murailles-prismes-basalt.jpg",
+        "code": "12 · Canal lagunaire",
+        "fileName": "S04-12-canal-lagunaire-murailles-prismes-basalt.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -471,10 +515,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Canal lagunaire et murailles de prismes de basalte à Nan Madol (XIIIe–XVe s.)"
       },
       {
-        "driveId": "media/sujets/S-04/S04-09-vie-familiale-nan-madol-saudeleur-aine.jpg",
-        "r2Url": "media/sujets/S-04/S04-09-vie-familiale-nan-madol-saudeleur-aine.jpg",
-        "code": "09 · Aîné tressant",
-        "fileName": "S04-09-vie-familiale-nan-madol-saudeleur-aine.jpg",
+        "driveId": "media/sujets/S-04/S04-13-vie-familiale-nan-madol-saudeleur-aine.jpg",
+        "r2Url": "media/sujets/S-04/S04-13-vie-familiale-nan-madol-saudeleur-aine.jpg",
+        "code": "13 · Aîné tressant",
+        "fileName": "S04-13-vie-familiale-nan-madol-saudeleur-aine.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -482,10 +526,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants"
       },
       {
-        "driveId": "media/sujets/S-04/S04-10-nan-madol-implantation-geographique-reli.jpg",
-        "r2Url": "media/sujets/S-04/S04-10-nan-madol-implantation-geographique-reli.jpg",
-        "code": "10 · Implantation géogr.",
-        "fileName": "S04-10-nan-madol-implantation-geographique-reli.jpg",
+        "driveId": "media/sujets/S-04/S04-14-nan-madol-implantation-geographique-reli.jpg",
+        "r2Url": "media/sujets/S-04/S04-14-nan-madol-implantation-geographique-reli.jpg",
+        "code": "14 · Implantation géogr.",
+        "fileName": "S04-14-nan-madol-implantation-geographique-reli.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -493,10 +537,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Nan Madol : Implantation géographique, relief naturel et environnement d'époque"
       },
       {
-        "driveId": "media/sujets/S-04/S04-11-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
-        "r2Url": "media/sujets/S-04/S04-11-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
-        "code": "11 · Dignitaires Saudel.",
-        "fileName": "S04-11-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+        "driveId": "media/sujets/S-04/S04-15-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+        "r2Url": "media/sujets/S-04/S04-15-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+        "code": "15 · Dignitaires Saudel.",
+        "fileName": "S04-15-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -504,10 +548,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal"
       },
       {
-        "driveId": "media/sujets/S-04/S04-12-nan-madol-reconstitution-documentaire-fi.jpg",
-        "r2Url": "media/sujets/S-04/S04-12-nan-madol-reconstitution-documentaire-fi.jpg",
-        "code": "12 · Reconstitution doc.",
-        "fileName": "S04-12-nan-madol-reconstitution-documentaire-fi.jpg",
+        "driveId": "media/sujets/S-04/S04-16-nan-madol-reconstitution-documentaire-fi.jpg",
+        "r2Url": "media/sujets/S-04/S04-16-nan-madol-reconstitution-documentaire-fi.jpg",
+        "code": "16 · Reconstitution doc.",
+        "fileName": "S04-16-nan-madol-reconstitution-documentaire-fi.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -515,10 +559,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Nan Madol : Reconstitution documentaire fidèle aux sources archéologiques"
       },
       {
-        "driveId": "media/sujets/S-04/S04-13-cour-ceremonielle-saudeleur-abri-feuille.jpg",
-        "r2Url": "media/sujets/S-04/S04-13-cour-ceremonielle-saudeleur-abri-feuille.jpg",
-        "code": "13 · Cour cérémonielle.",
-        "fileName": "S04-13-cour-ceremonielle-saudeleur-abri-feuille.jpg",
+        "driveId": "media/sujets/S-04/S04-17-cour-ceremonielle-saudeleur-abri-feuille.jpg",
+        "r2Url": "media/sujets/S-04/S04-17-cour-ceremonielle-saudeleur-abri-feuille.jpg",
+        "code": "17 · Cour cérémonielle.",
+        "fileName": "S04-17-cour-ceremonielle-saudeleur-abri-feuille.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -526,10 +570,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Cour cérémonielle Saudeleur sous abri en feuilles de pandanus et préparation du sakau"
       },
       {
-        "driveId": "media/sujets/S-04/S04-14-pose-assises-croisees-colonnes-basalte-r.jpg",
-        "r2Url": "media/sujets/S-04/S04-14-pose-assises-croisees-colonnes-basalte-r.jpg",
-        "code": "14 · Pose en assises",
-        "fileName": "S04-14-pose-assises-croisees-colonnes-basalte-r.jpg",
+        "driveId": "media/sujets/S-04/S04-18-pose-assises-croisees-colonnes-basalte-r.jpg",
+        "r2Url": "media/sujets/S-04/S04-18-pose-assises-croisees-colonnes-basalte-r.jpg",
+        "code": "18 · Pose en assises",
+        "fileName": "S04-18-pose-assises-croisees-colonnes-basalte-r.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -537,10 +581,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Pose en assises croisées des colonnes de basalte et remplissage de corail concassé"
       },
       {
-        "driveId": "media/sujets/S-04/S04-15-enceinte-royale-nan-douwas-orgues-basalt.jpg",
-        "r2Url": "media/sujets/S-04/S04-15-enceinte-royale-nan-douwas-orgues-basalt.jpg",
-        "code": "15 · Enceinte royale",
-        "fileName": "S04-15-enceinte-royale-nan-douwas-orgues-basalt.jpg",
+        "driveId": "media/sujets/S-04/S04-19-enceinte-royale-nan-douwas-orgues-basalt.jpg",
+        "r2Url": "media/sujets/S-04/S04-19-enceinte-royale-nan-douwas-orgues-basalt.jpg",
+        "code": "19 · Enceinte royale",
+        "fileName": "S04-19-enceinte-royale-nan-douwas-orgues-basalt.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -548,10 +592,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Enceinte royale de Nan Douwas en orgues basaltiques empilées à sec (XIVe s.)"
       },
       {
-        "driveId": "media/sujets/S-04/S04-16-releve-archeologique-paul-hambruch-ses-g.jpg",
-        "r2Url": "media/sujets/S-04/S04-16-releve-archeologique-paul-hambruch-ses-g.jpg",
-        "code": "16 · Relevé archéologiq.",
-        "fileName": "S04-16-releve-archeologique-paul-hambruch-ses-g.jpg",
+        "driveId": "media/sujets/S-04/S04-20-releve-archeologique-paul-hambruch-ses-g.jpg",
+        "r2Url": "media/sujets/S-04/S04-20-releve-archeologique-paul-hambruch-ses-g.jpg",
+        "code": "20 · Relevé archéologiq.",
+        "fileName": "S04-20-releve-archeologique-paul-hambruch-ses-g.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
         "pixelType": "Archive >100 ans",
@@ -559,10 +603,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)"
       },
       {
-        "driveId": "media/sujets/S-04/S04-17-releve-archeologique-historique-paul-ham.jpg",
-        "r2Url": "media/sujets/S-04/S04-17-releve-archeologique-historique-paul-ham.jpg",
-        "code": "17 · Relevé archéologiq.",
-        "fileName": "S04-17-releve-archeologique-historique-paul-ham.jpg",
+        "driveId": "media/sujets/S-04/S04-21-releve-archeologique-historique-paul-ham.jpg",
+        "r2Url": "media/sujets/S-04/S04-21-releve-archeologique-historique-paul-ham.jpg",
+        "code": "21 · Relevé archéologiq.",
+        "fileName": "S04-21-releve-archeologique-historique-paul-ham.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
         "pixelType": "Archive >100 ans",
@@ -634,10 +678,32 @@ const BANQUE_SUJETS = [
         "labelEn": "Le littoral de la baie de Skaill aux Orcades"
       },
       {
-        "driveId": "media/sujets/S-14/S14-05-piece-trois-usages-mobilier-pierre-neoli.jpg",
-        "r2Url": "media/sujets/S-14/S14-05-piece-trois-usages-mobilier-pierre-neoli.jpg",
-        "code": "05 · Une pièce, trois",
-        "fileName": "S14-05-piece-trois-usages-mobilier-pierre-neoli.jpg",
+        "driveId": "media/sujets/S-14/S14-05-skara-brae-reconstitution-documentaire-e.jpg",
+        "r2Url": "media/sujets/S-14/S14-05-skara-brae-reconstitution-documentaire-e.jpg",
+        "code": "05 · Reconstitution doc.",
+        "fileName": "S14-05-skara-brae-reconstitution-documentaire-e.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Schema/Carte 2D",
+        "labelFr": "Skara Brae : reconstitution documentaire d'epoque (31)",
+        "labelEn": "Skara Brae : reconstitution documentaire d'epoque (31)"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-06-skara-brae-reconstitution-documentaire-e.jpg",
+        "r2Url": "media/sujets/S-14/S14-06-skara-brae-reconstitution-documentaire-e.jpg",
+        "code": "06 · Reconstitution doc.",
+        "fileName": "S14-06-skara-brae-reconstitution-documentaire-e.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Schema/Carte 2D",
+        "labelFr": "Skara Brae : reconstitution documentaire d'epoque (31)",
+        "labelEn": "Skara Brae : reconstitution documentaire d'epoque (31)"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
+        "r2Url": "media/sujets/S-14/S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
+        "code": "07 · Une pièce, trois",
+        "fileName": "S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Schema/Carte 2D",
@@ -645,10 +711,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Une pièce, trois usages : mobilier de pierre néolithique"
       },
       {
-        "driveId": "media/sujets/S-14/S14-06-skara-brae-savoir-faire-technique-outill.jpg",
-        "r2Url": "media/sujets/S-14/S14-06-skara-brae-savoir-faire-technique-outill.jpg",
-        "code": "06 · Savoir-faire techn.",
-        "fileName": "S14-06-skara-brae-savoir-faire-technique-outill.jpg",
+        "driveId": "media/sujets/S-14/S14-08-skara-brae-savoir-faire-technique-outill.jpg",
+        "r2Url": "media/sujets/S-14/S14-08-skara-brae-savoir-faire-technique-outill.jpg",
+        "code": "08 · Savoir-faire techn.",
+        "fileName": "S14-08-skara-brae-savoir-faire-technique-outill.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
@@ -656,10 +722,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Skara Brae : Savoir-faire technique et outillage historique attesté"
       },
       {
-        "driveId": "media/sujets/S-14/S14-07-outillage-neolithique-orcades-pics-bois.jpg",
-        "r2Url": "media/sujets/S-14/S14-07-outillage-neolithique-orcades-pics-bois.jpg",
-        "code": "07 · Pics en bois",
-        "fileName": "S14-07-outillage-neolithique-orcades-pics-bois.jpg",
+        "driveId": "media/sujets/S-14/S14-09-outillage-neolithique-orcades-pics-bois.jpg",
+        "r2Url": "media/sujets/S-14/S14-09-outillage-neolithique-orcades-pics-bois.jpg",
+        "code": "09 · Pics en bois",
+        "fileName": "S14-09-outillage-neolithique-orcades-pics-bois.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
@@ -667,10 +733,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie"
       },
       {
-        "driveId": "media/sujets/S-14/S14-08-interieur-habite-skara-brae-autour-foyer.jpg",
-        "r2Url": "media/sujets/S-14/S14-08-interieur-habite-skara-brae-autour-foyer.jpg",
-        "code": "08 · ★ Aîné, mère encei.",
-        "fileName": "S14-08-interieur-habite-skara-brae-autour-foyer.jpg",
+        "driveId": "media/sujets/S-14/S14-10-interieur-habite-skara-brae-autour-foyer.jpg",
+        "r2Url": "media/sujets/S-14/S14-10-interieur-habite-skara-brae-autour-foyer.jpg",
+        "code": "10 · ★ Aîné, mère encei.",
+        "fileName": "S14-10-interieur-habite-skara-brae-autour-foyer.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -678,10 +744,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
       },
       {
-        "driveId": "media/sujets/S-14/S14-09-skara-brae-vie-materielle-gestes-quotidi.jpg",
-        "r2Url": "media/sujets/S-14/S14-09-skara-brae-vie-materielle-gestes-quotidi.jpg",
-        "code": "09 · Vie matérielle, ge.",
-        "fileName": "S14-09-skara-brae-vie-materielle-gestes-quotidi.jpg",
+        "driveId": "media/sujets/S-14/S14-11-skara-brae-vie-materielle-gestes-quotidi.jpg",
+        "r2Url": "media/sujets/S-14/S14-11-skara-brae-vie-materielle-gestes-quotidi.jpg",
+        "code": "11 · Vie matérielle, ge.",
+        "fileName": "S14-11-skara-brae-vie-materielle-gestes-quotidi.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -689,10 +755,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Skara Brae : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
       },
       {
-        "driveId": "media/sujets/S-14/S14-10-skara-brae-reconstitution-documentaire-f.jpg",
-        "r2Url": "media/sujets/S-14/S14-10-skara-brae-reconstitution-documentaire-f.jpg",
-        "code": "10 · Reconstitution doc.",
-        "fileName": "S14-10-skara-brae-reconstitution-documentaire-f.jpg",
+        "driveId": "media/sujets/S-14/S14-12-skara-brae-reconstitution-documentaire-f.jpg",
+        "r2Url": "media/sujets/S-14/S14-12-skara-brae-reconstitution-documentaire-f.jpg",
+        "code": "12 · Reconstitution doc.",
+        "fileName": "S14-12-skara-brae-reconstitution-documentaire-f.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -700,10 +766,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Skara Brae : Reconstitution documentaire fidèle aux sources archéologiques"
       },
       {
-        "driveId": "media/sujets/S-14/S14-11-hauteur-yeux-passage-couvert-dalles-prot.jpg",
-        "r2Url": "media/sujets/S-14/S14-11-hauteur-yeux-passage-couvert-dalles-prot.jpg",
-        "code": "11 · Le passage couvert",
-        "fileName": "S14-11-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "driveId": "media/sujets/S-14/S14-13-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "r2Url": "media/sujets/S-14/S14-13-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "code": "13 · Le passage couvert",
+        "fileName": "S14-13-hauteur-yeux-passage-couvert-dalles-prot.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -711,10 +777,10 @@ const BANQUE_SUJETS = [
         "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
       },
       {
-        "driveId": "media/sujets/S-14/S14-12-foyer-central-tourbe-dressoir-lits-coffr.jpg",
-        "r2Url": "media/sujets/S-14/S14-12-foyer-central-tourbe-dressoir-lits-coffr.jpg",
-        "code": "12 · Foyer central",
-        "fileName": "S14-12-foyer-central-tourbe-dressoir-lits-coffr.jpg",
+        "driveId": "media/sujets/S-14/S14-14-foyer-central-tourbe-dressoir-lits-coffr.jpg",
+        "r2Url": "media/sujets/S-14/S14-14-foyer-central-tourbe-dressoir-lits-coffr.jpg",
+        "code": "14 · Foyer central",
+        "fileName": "S14-14-foyer-central-tourbe-dressoir-lits-coffr.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -722,10 +788,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Foyer central de tourbe, dressoir et lits-coffres en dalles de pierre à Skara Brae (v. 2900 av. n. è.)"
       },
       {
-        "driveId": "media/sujets/S-14/S14-13-collecte-patelles-poissons-bois-flotte-m.jpg",
-        "r2Url": "media/sujets/S-14/S14-13-collecte-patelles-poissons-bois-flotte-m.jpg",
-        "code": "13 · Collecte des patel.",
-        "fileName": "S14-13-collecte-patelles-poissons-bois-flotte-m.jpg",
+        "driveId": "media/sujets/S-14/S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
+        "r2Url": "media/sujets/S-14/S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
+        "code": "15 · Collecte des patel.",
+        "fileName": "S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -733,10 +799,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Collecte des patelles, poissons et bois flotté à marée basse par les anciens et enfants de Skara Brae"
       },
       {
-        "driveId": "media/sujets/S-14/S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
-        "r2Url": "media/sujets/S-14/S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
-        "code": "14 · Vie matérielle, ge.",
-        "fileName": "S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
+        "driveId": "media/sujets/S-14/S14-16-skara-brae-vie-materielle-gestes-quotidi.jpg",
+        "r2Url": "media/sujets/S-14/S14-16-skara-brae-vie-materielle-gestes-quotidi.jpg",
+        "code": "16 · Vie matérielle, ge.",
+        "fileName": "S14-16-skara-brae-vie-materielle-gestes-quotidi.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -744,10 +810,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Skara Brae : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
       },
       {
-        "driveId": "media/sujets/S-14/S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
-        "r2Url": "media/sujets/S-14/S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
-        "code": "15 · Aîné, mère enceint.",
-        "fileName": "S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
+        "driveId": "media/sujets/S-14/S14-17-interieur-habite-skara-brae-autour-foyer.jpg",
+        "r2Url": "media/sujets/S-14/S14-17-interieur-habite-skara-brae-autour-foyer.jpg",
+        "code": "17 · Aîné, mère enceint.",
+        "fileName": "S14-17-interieur-habite-skara-brae-autour-foyer.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -755,10 +821,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
       },
       {
-        "driveId": "media/sujets/S-14/S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
-        "r2Url": "media/sujets/S-14/S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
-        "code": "16 · Le passage couvert",
-        "fileName": "S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "driveId": "media/sujets/S-14/S14-18-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "r2Url": "media/sujets/S-14/S14-18-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+        "code": "18 · Le passage couvert",
+        "fileName": "S14-18-hauteur-yeux-passage-couvert-dalles-prot.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -766,10 +832,32 @@ const BANQUE_SUJETS = [
         "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
       },
       {
-        "driveId": "media/sujets/S-14/S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
-        "r2Url": "media/sujets/S-14/S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
-        "code": "17 · William Watt",
-        "fileName": "S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
+        "driveId": "media/sujets/S-14/S14-19-skara-brae-reconstitution-documentaire-e.jpg",
+        "r2Url": "media/sujets/S-14/S14-19-skara-brae-reconstitution-documentaire-e.jpg",
+        "code": "19 · Reconstitution doc.",
+        "fileName": "S14-19-skara-brae-reconstitution-documentaire-e.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Skara Brae : reconstitution documentaire d'epoque (31)",
+        "labelEn": "Skara Brae : reconstitution documentaire d'epoque (31)"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-20-skara-brae-reconstitution-documentaire-e.jpg",
+        "r2Url": "media/sujets/S-14/S14-20-skara-brae-reconstitution-documentaire-e.jpg",
+        "code": "20 · Reconstitution doc.",
+        "fileName": "S14-20-skara-brae-reconstitution-documentaire-e.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Skara Brae : reconstitution documentaire d'epoque (31)",
+        "labelEn": "Skara Brae : reconstitution documentaire d'epoque (31)"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-21-lendemain-grande-tempete-hiver-1850-will.jpg",
+        "r2Url": "media/sujets/S-14/S14-21-lendemain-grande-tempete-hiver-1850-will.jpg",
+        "code": "21 · William Watt",
+        "fileName": "S14-21-lendemain-grande-tempete-hiver-1850-will.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
         "pixelType": "Reconstitution HD",
@@ -2621,6 +2709,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Dans un quartier de Nemausus : famille gallo-romaine toutes générations remplissant ses cruches à une fontaine alimentée par l'aqueduc",
         "labelEn": "Dans un quartier de Nemausus : famille gallo-romaine toutes générations remplissant ses cruches à une fontaine alimentée par l'aqueduc"
+      },
+      {
+        "driveId": "media/sujets/S-57/S57-11-aqueducs-romains-reconstitution-document.jpg",
+        "r2Url": "media/sujets/S-57/S57-11-aqueducs-romains-reconstitution-document.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S57-11-aqueducs-romains-reconstitution-document.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Aqueducs romains : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Aqueducs romains : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "S-57",
@@ -4875,6 +4974,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Papyrus grec du Timee et compas de bronze sur table de marbre",
         "labelEn": "Papyrus grec du Timee et compas de bronze sur table de marbre"
+      },
+      {
+        "driveId": "media/sujets/S-47/S47-11-atlantide-reconstitution-documentaire-ep.jpg",
+        "r2Url": "media/sujets/S-47/S47-11-atlantide-reconstitution-documentaire-ep.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S47-11-atlantide-reconstitution-documentaire-ep.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atlantide : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Atlantide : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "S-47",
@@ -4895,7 +5005,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 19
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-53/S53-01-outils-architecte-grec-etabli-compas-bro.jpg",
+        "r2Url": "media/sujets/S-53/S53-01-outils-architecte-grec-etabli-compas-bro.jpg",
+        "code": "01 · Compas de bronze,",
+        "fileName": "S53-01-outils-architecte-grec-etabli-compas-bro.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Outils d'architecte grec sur etabli : compas de bronze, fil a plomb et scie",
+        "labelEn": "Outils d'architecte grec sur etabli : compas de bronze, fil a plomb et scie"
+      },
+      {
+        "driveId": "media/sujets/S-53/S53-02-relief-votif-grec-antique-marbre-figuran.jpg",
+        "r2Url": "media/sujets/S-53/S53-02-relief-votif-grec-antique-marbre-figuran.jpg",
+        "code": "02 · Relief votif grec",
+        "fileName": "S53-02-relief-votif-grec-antique-marbre-figuran.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Relief votif grec antique en marbre figurant un artisan a son etabli",
+        "labelEn": "Relief votif grec antique en marbre figurant un artisan a son etabli"
+      },
+      {
+        "driveId": "media/sujets/S-53/S53-03-atelier-pierre-taille-ouvrant-mer-egee.jpg",
+        "r2Url": "media/sujets/S-53/S53-03-atelier-pierre-taille-ouvrant-mer-egee.jpg",
+        "code": "03 · ★ Atelier en pierre",
+        "fileName": "S53-03-atelier-pierre-taille-ouvrant-mer-egee.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier en pierre de taille ouvrant sur la mer Egee lumineuse",
+        "labelEn": "Atelier en pierre de taille ouvrant sur la mer Egee lumineuse"
+      },
+      {
+        "driveId": "media/sujets/S-53/S53-04-maitre-artisan-jeune-apprenti-triant-gra.jpg",
+        "r2Url": "media/sujets/S-53/S53-04-maitre-artisan-jeune-apprenti-triant-gra.jpg",
+        "code": "04 · Maitre artisan",
+        "fileName": "S53-04-maitre-artisan-jeune-apprenti-triant-gra.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maitre artisan et jeune apprenti triant de grandes plumes sur une table en bois",
+        "labelEn": "Maitre artisan et jeune apprenti triant de grandes plumes sur une table en bois"
+      },
+      {
+        "driveId": "media/sujets/S-53/S53-05-fonte-cire-abeille-doree-coupelle-terre.jpg",
+        "r2Url": "media/sujets/S-53/S53-05-fonte-cire-abeille-doree-coupelle-terre.jpg",
+        "code": "05 · Fonte de cire",
+        "fileName": "S53-05-fonte-cire-abeille-doree-coupelle-terre.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Fonte de cire d'abeille doree dans une coupelle en terre cuite sur braises",
+        "labelEn": "Fonte de cire d'abeille doree dans une coupelle en terre cuite sur braises"
+      },
+      {
+        "driveId": "media/sujets/S-53/S53-06-ligature-fil-lin-tiges-roseau-courbees.jpg",
+        "r2Url": "media/sujets/S-53/S53-06-ligature-fil-lin-tiges-roseau-courbees.jpg",
+        "code": "06 · Ligature au fil",
+        "fileName": "S53-06-ligature-fil-lin-tiges-roseau-courbees.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ligature au fil de lin de tiges de roseau courbees formant une armature",
+        "labelEn": "Ligature au fil de lin de tiges de roseau courbees formant une armature"
+      },
+      {
+        "driveId": "media/sujets/S-53/S53-07-assemblage-ordonne-plumes-scellees-cire.jpg",
+        "r2Url": "media/sujets/S-53/S53-07-assemblage-ordonne-plumes-scellees-cire.jpg",
+        "code": "07 · Assemblage ordonne",
+        "fileName": "S53-07-assemblage-ordonne-plumes-scellees-cire.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Assemblage ordonne de plumes scellees a la cire sur un cadre d'osier",
+        "labelEn": "Assemblage ordonne de plumes scellees a la cire sur un cadre d'osier"
+      },
+      {
+        "driveId": "media/sujets/S-53/S53-08-hautes-falaises-calcaires-blanches-ile-i.jpg",
+        "r2Url": "media/sujets/S-53/S53-08-hautes-falaises-calcaires-blanches-ile-i.jpg",
+        "code": "08 · Hautes falaises ca.",
+        "fileName": "S53-08-hautes-falaises-calcaires-blanches-ile-i.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Hautes falaises calcaires blanches de l'ile d'Ikaria dominant les vagues",
+        "labelEn": "Hautes falaises calcaires blanches de l'ile d'Ikaria dominant les vagues"
+      },
+      {
+        "driveId": "media/sujets/S-53/S53-09-soleil-midi-eclatant-zenith-dessus-mer.jpg",
+        "r2Url": "media/sujets/S-53/S53-09-soleil-midi-eclatant-zenith-dessus-mer.jpg",
+        "code": "09 · Soleil de midi",
+        "fileName": "S53-09-soleil-midi-eclatant-zenith-dessus-mer.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Soleil de midi eclatant au zenith au-dessus de la mer Icarienne",
+        "labelEn": "Soleil de midi eclatant au zenith au-dessus de la mer Icarienne"
+      },
+      {
+        "driveId": "media/sujets/S-53/S53-10-gouttes-cire-ramollie-quelques-plumes-fl.jpg",
+        "r2Url": "media/sujets/S-53/S53-10-gouttes-cire-ramollie-quelques-plumes-fl.jpg",
+        "code": "10 · Gouttes de cire",
+        "fileName": "S53-10-gouttes-cire-ramollie-quelques-plumes-fl.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Gouttes de cire ramollie et quelques plumes flottant sur l'ecume claire",
+        "labelEn": "Gouttes de cire ramollie et quelques plumes flottant sur l'ecume claire"
+      }
+    ],
     "code": "S-53",
     "title": "Dédale et Icare",
     "collection": "Mythologies, Légendes & Sanctuaires",
@@ -5414,7 +5635,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 23
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-55/S55-01-charpentiers-assemblant-longue-galere-ci.jpg",
+        "r2Url": "media/sujets/S-55/S55-01-charpentiers-assemblant-longue-galere-ci.jpg",
+        "code": "01 · Charpentiers assem.",
+        "fileName": "S55-01-charpentiers-assemblant-longue-galere-ci.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Charpentiers assemblant une longue galere a cinquante rames sur la greve",
+        "labelEn": "Charpentiers assemblant une longue galere a cinquante rames sur la greve"
+      },
+      {
+        "driveId": "media/sujets/S-55/S55-02-foret-pins-mont-pelion-dominant-baie.jpg",
+        "r2Url": "media/sujets/S-55/S55-02-foret-pins-mont-pelion-dominant-baie.jpg",
+        "code": "02 · ★ Foret de pins",
+        "fileName": "S55-02-foret-pins-mont-pelion-dominant-baie.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Foret de pins du mont Pelion dominant la baie calme de Pagases",
+        "labelEn": "Foret de pins du mont Pelion dominant la baie calme de Pagases"
+      },
+      {
+        "driveId": "media/sujets/S-55/S55-03-rameurs-cadences-bancs-bois-pentecontore.jpg",
+        "r2Url": "media/sujets/S-55/S55-03-rameurs-cadences-bancs-bois-pentecontore.jpg",
+        "code": "03 · Rameurs en cadences",
+        "fileName": "S55-03-rameurs-cadences-bancs-bois-pentecontore.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Rameurs en cadences sur les bancs en bois d'une pentecontore en mer",
+        "labelEn": "Rameurs en cadences sur les bancs en bois d'une pentecontore en mer"
+      },
+      {
+        "driveId": "media/sujets/S-55/S55-04-etroit-defile-rocheux-courants-rapides-e.jpg",
+        "r2Url": "media/sujets/S-55/S55-04-etroit-defile-rocheux-courants-rapides-e.jpg",
+        "code": "04 · Etroit defile roch.",
+        "fileName": "S55-04-etroit-defile-rocheux-courants-rapides-e.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Etroit defile rocheux et courants rapides a l'entree de la mer Noire",
+        "labelEn": "Etroit defile rocheux et courants rapides a l'entree de la mer Noire"
+      },
+      {
+        "driveId": "media/sujets/S-55/S55-05-estuaire-brumeux-fleuve-phase-colchide-d.jpg",
+        "r2Url": "media/sujets/S-55/S55-05-estuaire-brumeux-fleuve-phase-colchide-d.jpg",
+        "code": "05 · Estuaire brumeux",
+        "fileName": "S55-05-estuaire-brumeux-fleuve-phase-colchide-d.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Estuaire brumeux du fleuve Phase en Colchide devant le Caucase enneige",
+        "labelEn": "Estuaire brumeux du fleuve Phase en Colchide devant le Caucase enneige"
+      },
+      {
+        "driveId": "media/sujets/S-55/S55-06-orpailleurs-colches-immergeant-toison-mo.jpg",
+        "r2Url": "media/sujets/S-55/S55-06-orpailleurs-colches-immergeant-toison-mo.jpg",
+        "code": "06 · Orpailleurs colche.",
+        "fileName": "S55-06-orpailleurs-colches-immergeant-toison-mo.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Orpailleurs colches immergeant une toison de mouton dans un torrent",
+        "labelEn": "Orpailleurs colches immergeant une toison de mouton dans un torrent"
+      },
+      {
+        "driveId": "media/sujets/S-55/S55-07-paillettes-or-alluvial-retenues-boucles.jpg",
+        "r2Url": "media/sujets/S-55/S55-07-paillettes-or-alluvial-retenues-boucles.jpg",
+        "code": "07 · Paillettes d'or al.",
+        "fileName": "S55-07-paillettes-or-alluvial-retenues-boucles.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Paillettes d'or alluvial retenues dans les boucles humides d'une toison",
+        "labelEn": "Paillettes d'or alluvial retenues dans les boucles humides d'une toison"
+      },
+      {
+        "driveId": "media/sujets/S-55/S55-08-sechage-toison-chargee-poussieres-or-cad.jpg",
+        "r2Url": "media/sujets/S-55/S55-08-sechage-toison-chargee-poussieres-or-cad.jpg",
+        "code": "08 · Sechage d'une tois.",
+        "fileName": "S55-08-sechage-toison-chargee-poussieres-or-cad.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sechage d'une toison chargee de poussieres d'or sur un cadre en bois",
+        "labelEn": "Sechage d'une toison chargee de poussieres d'or sur un cadre en bois"
+      },
+      {
+        "driveId": "media/sujets/S-55/S55-09-orfevre-colchide-ciselant-pectoral-perle.jpg",
+        "r2Url": "media/sujets/S-55/S55-09-orfevre-colchide-ciselant-pectoral-perle.jpg",
+        "code": "09 · Orfevre de Colchide",
+        "fileName": "S55-09-orfevre-colchide-ciselant-pectoral-perle.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Orfevre de Colchide ciselant un pectoral et des perles d'or a Vani",
+        "labelEn": "Orfevre de Colchide ciselant un pectoral et des perles d'or a Vani"
+      },
+      {
+        "driveId": "media/sujets/S-55/S55-10-proue-bois-sculptee-galere-antique-tiree.jpg",
+        "r2Url": "media/sujets/S-55/S55-10-proue-bois-sculptee-galere-antique-tiree.jpg",
+        "code": "10 · Proue en bois",
+        "fileName": "S55-10-proue-bois-sculptee-galere-antique-tiree.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Proue en bois sculptee d'une galere antique tiree au sec au couchant",
+        "labelEn": "Proue en bois sculptee d'une galere antique tiree au sec au couchant"
+      }
+    ],
     "code": "S-55",
     "title": "Jason et Toison d’or",
     "collection": "Mythologies, Légendes & Sanctuaires",
@@ -5673,6 +6005,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Steles votives grecques gravees dans l'herbe du sanctuaire de Dion",
         "labelEn": "Steles votives grecques gravees dans l'herbe du sanctuaire de Dion"
+      },
+      {
+        "driveId": "media/sujets/S-49/S49-11-mont-olympe-dieux-grecs-reconstitution-d.jpg",
+        "r2Url": "media/sujets/S-49/S49-11-mont-olympe-dieux-grecs-reconstitution-d.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S49-11-mont-olympe-dieux-grecs-reconstitution-d.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mont Olympe et dieux grecs : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Mont Olympe et dieux grecs : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "S-49",
@@ -5953,7 +6296,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 28
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-54/S54-01-champs-orge-dores-plaine-rarienne-eleusi.jpg",
+        "r2Url": "media/sujets/S-54/S54-01-champs-orge-dores-plaine-rarienne-eleusi.jpg",
+        "code": "01 · ★ Champs d'orge do.",
+        "fileName": "S54-01-champs-orge-dores-plaine-rarienne-eleusi.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Champs d'orge dores de la plaine Rarienne pres d'Eleusis en ete",
+        "labelEn": "Champs d'orge dores de la plaine Rarienne pres d'Eleusis en ete"
+      },
+      {
+        "driveId": "media/sujets/S-54/S54-02-antre-rocheux-naturel-ploutonion-eleusis.jpg",
+        "r2Url": "media/sujets/S-54/S54-02-antre-rocheux-naturel-ploutonion-eleusis.jpg",
+        "code": "02 · Antre rocheux natu.",
+        "fileName": "S54-02-antre-rocheux-naturel-ploutonion-eleusis.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Antre rocheux naturel du Ploutonion d'Eleusis encadre de murs antiques",
+        "labelEn": "Antre rocheux naturel du Ploutonion d'Eleusis encadre de murs antiques"
+      },
+      {
+        "driveId": "media/sujets/S-54/S54-03-gradins-tailles-roc-colonnes-telesterion.jpg",
+        "r2Url": "media/sujets/S-54/S54-03-gradins-tailles-roc-colonnes-telesterion.jpg",
+        "code": "03 · Gradins tailles",
+        "fileName": "S54-03-gradins-tailles-roc-colonnes-telesterion.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Gradins tailles dans le roc et colonnes du Telesterion d'Eleusis",
+        "labelEn": "Gradins tailles dans le roc et colonnes du Telesterion d'Eleusis"
+      },
+      {
+        "driveId": "media/sujets/S-54/S54-04-ouverture-silo-souterrain-antique-argile.jpg",
+        "r2Url": "media/sujets/S-54/S54-04-ouverture-silo-souterrain-antique-argile.jpg",
+        "code": "04 · Ouverture d'un silo",
+        "fileName": "S54-04-ouverture-silo-souterrain-antique-argile.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ouverture d'un silo souterrain antique en argile rempli de grain d'orge",
+        "labelEn": "Ouverture d'un silo souterrain antique en argile rempli de grain d'orge"
+      },
+      {
+        "driveId": "media/sujets/S-54/S54-05-chaumes-secs-fin-ete-attique-avant.jpg",
+        "r2Url": "media/sujets/S-54/S54-05-chaumes-secs-fin-ete-attique-avant.jpg",
+        "code": "05 · Chaumes secs",
+        "fileName": "S54-05-chaumes-secs-fin-ete-attique-avant.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chaumes secs de fin d'ete en Attique avant les pluies d'automne",
+        "labelEn": "Chaumes secs de fin d'ete en Attique avant les pluies d'automne"
+      },
+      {
+        "driveId": "media/sujets/S-54/S54-06-labour-automne-araire-bois-tire-deux.jpg",
+        "r2Url": "media/sujets/S-54/S54-06-labour-automne-araire-bois-tire-deux.jpg",
+        "code": "06 · Labour d'automne",
+        "fileName": "S54-06-labour-automne-araire-bois-tire-deux.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Labour d'automne a l'araire en bois tire par deux boeufs sous la pluie fine",
+        "labelEn": "Labour d'automne a l'araire en bois tire par deux boeufs sous la pluie fine"
+      },
+      {
+        "driveId": "media/sujets/S-54/S54-07-procession-crepusculaire-voie-sacree-tor.jpg",
+        "r2Url": "media/sujets/S-54/S54-07-procession-crepusculaire-voie-sacree-tor.jpg",
+        "code": "07 · Procession crepusc.",
+        "fileName": "S54-07-procession-crepusculaire-voie-sacree-tor.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Procession crepusculaire sur la Voie sacree avec torches de resine",
+        "labelEn": "Procession crepusculaire sur la Voie sacree avec torches de resine"
+      },
+      {
+        "driveId": "media/sujets/S-54/S54-08-kernos-rituel-terre-cuite-garni-ble.jpg",
+        "r2Url": "media/sujets/S-54/S54-08-kernos-rituel-terre-cuite-garni-ble.jpg",
+        "code": "08 · Kernos rituel",
+        "fileName": "S54-08-kernos-rituel-terre-cuite-garni-ble.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Kernos rituel en terre cuite garni de ble, d'orge, de miel et d'huile",
+        "labelEn": "Kernos rituel en terre cuite garni de ble, d'orge, de miel et d'huile"
+      },
+      {
+        "driveId": "media/sujets/S-54/S54-09-grenade-mure-entrouverte-epis-orge-poses.jpg",
+        "r2Url": "media/sujets/S-54/S54-09-grenade-mure-entrouverte-epis-orge-poses.jpg",
+        "code": "09 · Grenade mure entro.",
+        "fileName": "S54-09-grenade-mure-entrouverte-epis-orge-poses.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grenade mure entrouverte et epis d'orge poses sur un autel de marbre",
+        "labelEn": "Grenade mure entrouverte et epis d'orge poses sur un autel de marbre"
+      },
+      {
+        "driveId": "media/sujets/S-54/S54-10-jeunes-pousses-vertes-orge-levant-sillon.jpg",
+        "r2Url": "media/sujets/S-54/S54-10-jeunes-pousses-vertes-orge-levant-sillon.jpg",
+        "code": "10 · Jeunes pousses ver.",
+        "fileName": "S54-10-jeunes-pousses-vertes-orge-levant-sillon.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Jeunes pousses vertes d'orge levant dans les sillons au printemps grec",
+        "labelEn": "Jeunes pousses vertes d'orge levant dans les sillons au printemps grec"
+      }
+    ],
     "code": "S-54",
     "title": "Perséphone et les saisons",
     "collection": "Mythologies, Légendes & Sanctuaires",
@@ -6082,6 +6536,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Lampe a huile en terre cuite vernissee noire eclairee pres d'outils bronze",
         "labelEn": "Lampe a huile en terre cuite vernissee noire eclairee pres d'outils bronze"
+      },
+      {
+        "driveId": "media/sujets/S-52/S52-11-promethee-feu-reconstitution-documentair.jpg",
+        "r2Url": "media/sujets/S-52/S52-11-promethee-feu-reconstitution-documentair.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S52-11-promethee-feu-reconstitution-documentair.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Prométhée et le feu : reconstitution documentaire d'epoque (20)",
+        "labelEn": "Prométhée et le feu : reconstitution documentaire d'epoque (20)"
       }
     ],
     "code": "S-52",
@@ -6732,6 +7197,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Oiseaux marins cormorans guanay sur les falaises des iles Chincha a l'aube",
         "labelEn": "Oiseaux marins cormorans guanay sur les falaises des iles Chincha a l'aube"
+      },
+      {
+        "driveId": "media/sujets/S-39/S39-11-guano-perou-reconstitution-documentaire.jpg",
+        "r2Url": "media/sujets/S-39/S39-11-guano-perou-reconstitution-documentaire.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S39-11-guano-perou-reconstitution-documentaire.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Guano du Pérou : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Guano du Pérou : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "S-39",
@@ -7122,6 +7598,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Bas-fourneau d'argile refroidi et outils a l'aube",
         "labelEn": "Bas-fourneau d'argile refroidi et outils a l'aube"
+      },
+      {
+        "driveId": "media/sujets/S-36/S36-11-fer-societes-reconstitution-documentaire.jpg",
+        "r2Url": "media/sujets/S-36/S36-11-fer-societes-reconstitution-documentaire.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S36-11-fer-societes-reconstitution-documentaire.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le fer et les sociétés : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Le fer et les sociétés : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "S-36",
@@ -8217,6 +8704,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Vestiges d'un petit fourneau rural en argile envahi par les herbes a l'aube",
         "labelEn": "Vestiges d'un petit fourneau rural en argile envahi par les herbes a l'aube"
+      },
+      {
+        "driveId": "media/sujets/S-24/S24-11-grand-bond-avant-reconstitution-document.jpg",
+        "r2Url": "media/sujets/S-24/S24-11-grand-bond-avant-reconstitution-document.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S24-11-grand-bond-avant-reconstitution-document.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grand Bond en avant : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Grand Bond en avant : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "S-24",
@@ -9246,6 +9744,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Aube doree et brume fluviale sur les fleches anciennes en brique rouge de Bagan",
         "labelEn": "Aube doree et brume fluviale sur les fleches anciennes en brique rouge de Bagan"
+      },
+      {
+        "driveId": "media/sujets/S-19/S19-11-bagan-reconstitution-documentaire-epoque.jpg",
+        "r2Url": "media/sujets/S-19/S19-11-bagan-reconstitution-documentaire-epoque.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S19-11-bagan-reconstitution-documentaire-epoque.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Bagan : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Bagan : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "S-19",
@@ -9376,6 +9885,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Lumiere rasante de l'aube sur les lignes anciennes de la Pampa de Nazca",
         "labelEn": "Lumiere rasante de l'aube sur les lignes anciennes de la Pampa de Nazca"
+      },
+      {
+        "driveId": "media/sujets/S-12/S12-11-lignes-nazca-reconstitution-documentaire.jpg",
+        "r2Url": "media/sujets/S-12/S12-11-lignes-nazca-reconstitution-documentaire.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S12-11-lignes-nazca-reconstitution-documentaire.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les lignes de Nazca : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Les lignes de Nazca : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "S-12",
@@ -10156,6 +10676,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Evolution sur table de bois : lampe en argile, bougeoir et lanterne",
         "labelEn": "Evolution sur table de bois : lampe en argile, bougeoir et lanterne"
+      },
+      {
+        "driveId": "media/sujets/S-66/S66-11-eclairage-reconstitution-documentaire-ep.jpg",
+        "r2Url": "media/sujets/S-66/S66-11-eclairage-reconstitution-documentaire-ep.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S66-11-eclairage-reconstitution-documentaire-ep.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Éclairage : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Éclairage : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "S-66",
@@ -11110,6 +11641,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
         "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/PE-RB-001/PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "code": "16 · Reconstitution doc.",
+        "fileName": "PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
       }
     ],
     "code": "PE-RB-001",
@@ -11447,10 +11989,32 @@ const BANQUE_SUJETS = [
         "labelEn": "Tube de puisage en bambou geant a clapet de cuir deversant la saumure profonde dans le canal de decantation"
       },
       {
-        "driveId": "media/sujets/S-84/S84-06-foreurs-sichuan-actionnant-pied-balancie.jpg",
-        "r2Url": "media/sujets/S-84/S84-06-foreurs-sichuan-actionnant-pied-balancie.jpg",
-        "code": "06 · ★ Foreurs du Sichu.",
-        "fileName": "S84-06-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "driveId": "media/sujets/S-84/S84-06-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "r2Url": "media/sujets/S-84/S84-06-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "code": "06 · Reconstitution doc.",
+        "fileName": "S84-06-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Puits de sel et pipelines en bambou de Zigong : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Puits de sel et pipelines en bambou de Zigong : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/S-84/S84-07-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "r2Url": "media/sujets/S-84/S84-07-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "code": "07 · Reconstitution doc.",
+        "fileName": "S84-07-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Puits de sel et pipelines en bambou de Zigong : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Puits de sel et pipelines en bambou de Zigong : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/S-84/S84-08-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "r2Url": "media/sujets/S-84/S84-08-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "code": "08 · ★ Foreurs du Sichu.",
+        "fileName": "S84-08-foreurs-sichuan-actionnant-pied-balancie.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -11458,10 +12022,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Foreurs du Sichuan actionnant au pied le balancier sous le derrick en sapin ligature de Zigong (1835)"
       },
       {
-        "driveId": "media/sujets/S-84/S84-07-s84-zigong-puits-bambou-xviiie.jpg",
-        "r2Url": "media/sujets/S-84/S84-07-s84-zigong-puits-bambou-xviiie.jpg",
-        "code": "07 · S84-Zigong-Puits-B.",
-        "fileName": "S84-07-s84-zigong-puits-bambou-xviiie.jpg",
+        "driveId": "media/sujets/S-84/S84-09-s84-zigong-puits-bambou-xviiie.jpg",
+        "r2Url": "media/sujets/S-84/S84-09-s84-zigong-puits-bambou-xviiie.jpg",
+        "code": "09 · S84-Zigong-Puits-B.",
+        "fileName": "S84-09-s84-zigong-puits-bambou-xviiie.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11469,10 +12033,10 @@ const BANQUE_SUJETS = [
         "labelEn": "S84-Zigong-Puits-Bambou-XVIIIe"
       },
       {
-        "driveId": "media/sujets/S-84/S84-08-chargement-paniers-sel-blanc-jonques-boi.jpg",
-        "r2Url": "media/sujets/S-84/S84-08-chargement-paniers-sel-blanc-jonques-boi.jpg",
-        "code": "08 · Chargement des pan.",
-        "fileName": "S84-08-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "driveId": "media/sujets/S-84/S84-10-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "r2Url": "media/sujets/S-84/S84-10-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "code": "10 · Chargement des pan.",
+        "fileName": "S84-10-chargement-paniers-sel-blanc-jonques-boi.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11480,10 +12044,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Chargement des paniers de sel blanc sur les jonques en bois de la riviere Fuxi au pied des derricks de Zigong"
       },
       {
-        "driveId": "media/sujets/S-84/S84-09-famille-sauniers-zigong-devant-halle-eva.jpg",
-        "r2Url": "media/sujets/S-84/S84-09-famille-sauniers-zigong-devant-halle-eva.jpg",
-        "code": "09 · Aine, mere",
-        "fileName": "S84-09-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "driveId": "media/sujets/S-84/S84-11-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "r2Url": "media/sujets/S-84/S84-11-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "code": "11 · Aine, mere",
+        "fileName": "S84-11-famille-sauniers-zigong-devant-halle-eva.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11491,10 +12055,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Famille de sauniers de Zigong devant la halle d'evaporation chauffee au gaz de bambou : aine, mere et enfants"
       },
       {
-        "driveId": "media/sujets/S-84/S84-10-marchand-sel-sichuan-commis-boulier-insp.jpg",
-        "r2Url": "media/sujets/S-84/S84-10-marchand-sel-sichuan-commis-boulier-insp.jpg",
-        "code": "10 · Marchand de sel",
-        "fileName": "S84-10-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "driveId": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "r2Url": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "code": "12 · Marchand de sel",
+        "fileName": "S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11881,10 +12445,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Conservation pour l'hiver a Metepenagiag : filets de saumon et d'esturgeon fumes doucement sur claies de bois au-dessus de braises d'aulne"
       },
       {
-        "driveId": "media/sujets/S-87/S87-10-trois-mille-ans-presence-continue-haute.jpg",
-        "r2Url": "media/sujets/S-87/S87-10-trois-mille-ans-presence-continue-haute.jpg",
-        "code": "10 · La haute terrasse",
-        "fileName": "S87-10-trois-mille-ans-presence-continue-haute.jpg",
+        "driveId": "media/sujets/S-87/S87-10-metepenagiag-barrages-saumon-mi-kmaq-rec.jpg",
+        "r2Url": "media/sujets/S-87/S87-10-metepenagiag-barrages-saumon-mi-kmaq-rec.jpg",
+        "code": "10 · Reconstitution doc.",
+        "fileName": "S87-10-metepenagiag-barrages-saumon-mi-kmaq-rec.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Metepenagiag et les barrages à saumon mi'kmaq : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Metepenagiag et les barrages à saumon mi'kmaq : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/S-87/S87-11-trois-mille-ans-presence-continue-haute.jpg",
+        "r2Url": "media/sujets/S-87/S87-11-trois-mille-ans-presence-continue-haute.jpg",
+        "code": "11 · La haute terrasse",
+        "fileName": "S87-11-trois-mille-ans-presence-continue-haute.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
         "pixelType": "Reconstitution HD",
@@ -12141,10 +12716,32 @@ const BANQUE_SUJETS = [
         "labelEn": "Interieur habite d'une halle de tourbe (1021) : foyer central, metier a tisser et noix"
       },
       {
-        "driveId": "media/sujets/S-89/S89-10-memoire-vivante-anse-meadows-bourrelets.jpg",
-        "r2Url": "media/sujets/S-89/S89-10-memoire-vivante-anse-meadows-bourrelets.jpg",
-        "code": "10 · Bourrelets herbeux",
-        "fileName": "S89-10-memoire-vivante-anse-meadows-bourrelets.jpg",
+        "driveId": "media/sujets/S-89/S89-10-anse-meadows-forge-tourbe-reconstitution.jpg",
+        "r2Url": "media/sujets/S-89/S89-10-anse-meadows-forge-tourbe-reconstitution.jpg",
+        "code": "10 · Reconstitution doc.",
+        "fileName": "S89-10-anse-meadows-forge-tourbe-reconstitution.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L'Anse aux Meadows · La forge de tourbe : reconstitution documentaire d'epoque (10)",
+        "labelEn": "L'Anse aux Meadows · La forge de tourbe : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/S-89/S89-11-anse-meadows-forge-tourbe-reconstitution.jpg",
+        "r2Url": "media/sujets/S-89/S89-11-anse-meadows-forge-tourbe-reconstitution.jpg",
+        "code": "11 · Reconstitution doc.",
+        "fileName": "S89-11-anse-meadows-forge-tourbe-reconstitution.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L'Anse aux Meadows · La forge de tourbe : reconstitution documentaire d'epoque (10)",
+        "labelEn": "L'Anse aux Meadows · La forge de tourbe : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/S-89/S89-12-memoire-vivante-anse-meadows-bourrelets.jpg",
+        "r2Url": "media/sujets/S-89/S89-12-memoire-vivante-anse-meadows-bourrelets.jpg",
+        "code": "12 · Bourrelets herbeux",
+        "fileName": "S89-12-memoire-vivante-anse-meadows-bourrelets.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
         "pixelType": "Reconstitution HD",
@@ -14032,6 +14629,17 @@ const EXTRA_PLACES = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
         "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/PE-RB-001/PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "code": "16 · Reconstitution doc.",
+        "fileName": "PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)"
       }
     ],
     "fr": {
@@ -14851,10 +15459,32 @@ const EXTRA_PLACES = [
         "labelEn": "Tube de puisage en bambou geant a clapet de cuir deversant la saumure profonde dans le canal de decantation"
       },
       {
-        "driveId": "media/sujets/S-84/S84-06-foreurs-sichuan-actionnant-pied-balancie.jpg",
-        "r2Url": "media/sujets/S-84/S84-06-foreurs-sichuan-actionnant-pied-balancie.jpg",
-        "code": "06 · ★ Foreurs du Sichu.",
-        "fileName": "S84-06-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "driveId": "media/sujets/S-84/S84-06-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "r2Url": "media/sujets/S-84/S84-06-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "code": "06 · Reconstitution doc.",
+        "fileName": "S84-06-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Puits de sel et pipelines en bambou de Zigong : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Puits de sel et pipelines en bambou de Zigong : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/S-84/S84-07-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "r2Url": "media/sujets/S-84/S84-07-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "code": "07 · Reconstitution doc.",
+        "fileName": "S84-07-puits-sel-pipelines-bambou-zigong-recons.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Puits de sel et pipelines en bambou de Zigong : reconstitution documentaire d'epoque (10)",
+        "labelEn": "Puits de sel et pipelines en bambou de Zigong : reconstitution documentaire d'epoque (10)"
+      },
+      {
+        "driveId": "media/sujets/S-84/S84-08-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "r2Url": "media/sujets/S-84/S84-08-foreurs-sichuan-actionnant-pied-balancie.jpg",
+        "code": "08 · ★ Foreurs du Sichu.",
+        "fileName": "S84-08-foreurs-sichuan-actionnant-pied-balancie.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -14862,10 +15492,10 @@ const EXTRA_PLACES = [
         "labelEn": "Foreurs du Sichuan actionnant au pied le balancier sous le derrick en sapin ligature de Zigong (1835)"
       },
       {
-        "driveId": "media/sujets/S-84/S84-07-s84-zigong-puits-bambou-xviiie.jpg",
-        "r2Url": "media/sujets/S-84/S84-07-s84-zigong-puits-bambou-xviiie.jpg",
-        "code": "07 · S84-Zigong-Puits-B.",
-        "fileName": "S84-07-s84-zigong-puits-bambou-xviiie.jpg",
+        "driveId": "media/sujets/S-84/S84-09-s84-zigong-puits-bambou-xviiie.jpg",
+        "r2Url": "media/sujets/S-84/S84-09-s84-zigong-puits-bambou-xviiie.jpg",
+        "code": "09 · S84-Zigong-Puits-B.",
+        "fileName": "S84-09-s84-zigong-puits-bambou-xviiie.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -14873,10 +15503,10 @@ const EXTRA_PLACES = [
         "labelEn": "S84-Zigong-Puits-Bambou-XVIIIe"
       },
       {
-        "driveId": "media/sujets/S-84/S84-08-chargement-paniers-sel-blanc-jonques-boi.jpg",
-        "r2Url": "media/sujets/S-84/S84-08-chargement-paniers-sel-blanc-jonques-boi.jpg",
-        "code": "08 · Chargement des pan.",
-        "fileName": "S84-08-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "driveId": "media/sujets/S-84/S84-10-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "r2Url": "media/sujets/S-84/S84-10-chargement-paniers-sel-blanc-jonques-boi.jpg",
+        "code": "10 · Chargement des pan.",
+        "fileName": "S84-10-chargement-paniers-sel-blanc-jonques-boi.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -14884,10 +15514,10 @@ const EXTRA_PLACES = [
         "labelEn": "Chargement des paniers de sel blanc sur les jonques en bois de la riviere Fuxi au pied des derricks de Zigong"
       },
       {
-        "driveId": "media/sujets/S-84/S84-09-famille-sauniers-zigong-devant-halle-eva.jpg",
-        "r2Url": "media/sujets/S-84/S84-09-famille-sauniers-zigong-devant-halle-eva.jpg",
-        "code": "09 · Aine, mere",
-        "fileName": "S84-09-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "driveId": "media/sujets/S-84/S84-11-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "r2Url": "media/sujets/S-84/S84-11-famille-sauniers-zigong-devant-halle-eva.jpg",
+        "code": "11 · Aine, mere",
+        "fileName": "S84-11-famille-sauniers-zigong-devant-halle-eva.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -14895,10 +15525,10 @@ const EXTRA_PLACES = [
         "labelEn": "Famille de sauniers de Zigong devant la halle d'evaporation chauffee au gaz de bambou : aine, mere et enfants"
       },
       {
-        "driveId": "media/sujets/S-84/S84-10-marchand-sel-sichuan-commis-boulier-insp.jpg",
-        "r2Url": "media/sujets/S-84/S84-10-marchand-sel-sichuan-commis-boulier-insp.jpg",
-        "code": "10 · Marchand de sel",
-        "fileName": "S84-10-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "driveId": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "r2Url": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "code": "12 · Marchand de sel",
+        "fileName": "S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -16573,10 +17203,32 @@ const EXTRA_SHOTS = {
       "labelEn": "Carte historique du Gujarat (1896)"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-02-reine-udayamati-maitre-architecte-sthapa.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-02-reine-udayamati-maitre-architecte-sthapa.jpg",
-      "code": "02 · Reine Udayamati",
-      "fileName": "EP02-02-reine-udayamati-maitre-architecte-sthapa.jpg",
+      "driveId": "media/sujets/EP-02/EP02-02-rani-ki-vav-reconstitution-documentaire.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-02-rani-ki-vav-reconstitution-documentaire.jpg",
+      "code": "02 · Reconstitution doc.",
+      "fileName": "EP02-02-rani-ki-vav-reconstitution-documentaire.jpg",
+      "featured": false,
+      "stage": "1 - Carte & Site au depart",
+      "pixelType": "Schema/Carte 2D",
+      "labelFr": "Rani-ki-Vav : reconstitution documentaire d'epoque (21)",
+      "labelEn": "Rani-ki-Vav : reconstitution documentaire d'epoque (21)"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-03-rani-ki-vav-reconstitution-documentaire.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-03-rani-ki-vav-reconstitution-documentaire.jpg",
+      "code": "03 · Reconstitution doc.",
+      "fileName": "EP02-03-rani-ki-vav-reconstitution-documentaire.jpg",
+      "featured": false,
+      "stage": "1 - Carte & Site au depart",
+      "pixelType": "Schema/Carte 2D",
+      "labelFr": "Rani-ki-Vav : reconstitution documentaire d'epoque (21)",
+      "labelEn": "Rani-ki-Vav : reconstitution documentaire d'epoque (21)"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-04-reine-udayamati-maitre-architecte-sthapa.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-04-reine-udayamati-maitre-architecte-sthapa.jpg",
+      "code": "04 · Reine Udayamati",
+      "fileName": "EP02-04-reine-udayamati-maitre-architecte-sthapa.jpg",
       "featured": false,
       "stage": "2 - Personnages & Visionnaires",
       "pixelType": "Reconstitution HD",
@@ -16584,10 +17236,10 @@ const EXTRA_SHOTS = {
       "labelEn": "La reine Udayamati et le maître architecte sthapati inspectant les tailleurs de grès (v. 1063)"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-03-mecenat-hydraulique-reine-udayamati.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-03-mecenat-hydraulique-reine-udayamati.jpg",
-      "code": "03 · Mécénat hydraulique",
-      "fileName": "EP02-03-mecenat-hydraulique-reine-udayamati.jpg",
+      "driveId": "media/sujets/EP-02/EP02-05-mecenat-hydraulique-reine-udayamati.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-05-mecenat-hydraulique-reine-udayamati.jpg",
+      "code": "05 · Mécénat hydraulique",
+      "fileName": "EP02-05-mecenat-hydraulique-reine-udayamati.jpg",
       "featured": false,
       "stage": "2 - Personnages & Visionnaires",
       "pixelType": "Reconstitution HD",
@@ -16595,10 +17247,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Mécénat hydraulique de la reine Udayamati"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-04-coupe-souterraine-descente-nappe.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-04-coupe-souterraine-descente-nappe.jpg",
-      "code": "04 · Coupe souterraine",
-      "fileName": "EP02-04-coupe-souterraine-descente-nappe.jpg",
+      "driveId": "media/sujets/EP-02/EP02-06-coupe-souterraine-descente-nappe.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-06-coupe-souterraine-descente-nappe.jpg",
+      "code": "06 · Coupe souterraine",
+      "fileName": "EP02-06-coupe-souterraine-descente-nappe.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Schema/Carte 2D",
@@ -16606,10 +17258,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Coupe souterraine de la descente vers la nappe"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-05-coupe-architecturale-perspective-puits-d.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-05-coupe-architecturale-perspective-puits-d.jpg",
-      "code": "05 · Coupe architectura.",
-      "fileName": "EP02-05-coupe-architecturale-perspective-puits-d.jpg",
+      "driveId": "media/sujets/EP-02/EP02-07-coupe-architecturale-perspective-puits-d.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-07-coupe-architecturale-perspective-puits-d.jpg",
+      "code": "07 · Coupe architectura.",
+      "fileName": "EP02-07-coupe-architecturale-perspective-puits-d.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -16617,10 +17269,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Coupe architecturale en perspective du puits à degrés et du puits circulaire (30 m)"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-06-sculpteurs-xie-siecle-taillant-reliefs-g.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-06-sculpteurs-xie-siecle-taillant-reliefs-g.jpg",
-      "code": "06 · Sculpteurs du XIe",
-      "fileName": "EP02-06-sculpteurs-xie-siecle-taillant-reliefs-g.jpg",
+      "driveId": "media/sujets/EP-02/EP02-08-sculpteurs-xie-siecle-taillant-reliefs-g.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-08-sculpteurs-xie-siecle-taillant-reliefs-g.jpg",
+      "code": "08 · Sculpteurs du XIe",
+      "fileName": "EP02-08-sculpteurs-xie-siecle-taillant-reliefs-g.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -16628,10 +17280,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Sculpteurs du XIe siècle taillant les reliefs de grès au maillet de bois dur et ciseau forgé"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-07-charrette-zebus-rouleaux-bois-livrant-bl.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-07-charrette-zebus-rouleaux-bois-livrant-bl.jpg",
-      "code": "07 · Charrette à zébus",
-      "fileName": "EP02-07-charrette-zebus-rouleaux-bois-livrant-bl.jpg",
+      "driveId": "media/sujets/EP-02/EP02-09-charrette-zebus-rouleaux-bois-livrant-bl.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-09-charrette-zebus-rouleaux-bois-livrant-bl.jpg",
+      "code": "09 · Charrette à zébus",
+      "fileName": "EP02-09-charrette-zebus-rouleaux-bois-livrant-bl.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -16639,10 +17291,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Charrette à zébus et rouleaux de bois livrant les blocs de grès sur le chantier de Patan"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-08-sculpteurs-gujaratis-taillant-gres-maru.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-08-sculpteurs-gujaratis-taillant-gres-maru.jpg",
-      "code": "08 · Sculpteurs gujarat.",
-      "fileName": "EP02-08-sculpteurs-gujaratis-taillant-gres-maru.jpg",
+      "driveId": "media/sujets/EP-02/EP02-10-sculpteurs-gujaratis-taillant-gres-maru.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-10-sculpteurs-gujaratis-taillant-gres-maru.jpg",
+      "code": "10 · Sculpteurs gujarat.",
+      "fileName": "EP02-10-sculpteurs-gujaratis-taillant-gres-maru.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -16650,10 +17302,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Sculpteurs gujaratis taillant le grès Maru-Gurjara sur échafaudage ligaturé (v. 1070)"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-09-chantier-tailleurs-gres-xie-siecle.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-09-chantier-tailleurs-gres-xie-siecle.jpg",
-      "code": "09 · Chantier des taill.",
-      "fileName": "EP02-09-chantier-tailleurs-gres-xie-siecle.jpg",
+      "driveId": "media/sujets/EP-02/EP02-11-chantier-tailleurs-gres-xie-siecle.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-11-chantier-tailleurs-gres-xie-siecle.jpg",
+      "code": "11 · Chantier des taill.",
+      "fileName": "EP02-11-chantier-tailleurs-gres-xie-siecle.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -16661,10 +17313,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Chantier des tailleurs de grès au XIe siècle"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-10-mise-eau-septieme-palier-profond-rani.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-10-mise-eau-septieme-palier-profond-rani.jpg",
-      "code": "10 · ★ Mise en eau",
-      "fileName": "EP02-10-mise-eau-septieme-palier-profond-rani.jpg",
+      "driveId": "media/sujets/EP-02/EP02-12-mise-eau-septieme-palier-profond-rani.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-12-mise-eau-septieme-palier-profond-rani.jpg",
+      "code": "12 · ★ Mise en eau",
+      "fileName": "EP02-12-mise-eau-septieme-palier-profond-rani.jpg",
       "featured": true,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -16672,10 +17324,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Mise en eau du septième palier profond de Rani-ki-Vav devant les puisatiers du XIe siècle"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-11-corridor-degres-quatre-pavillons-colonne.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-11-corridor-degres-quatre-pavillons-colonne.jpg",
-      "code": "11 · Corridor à degrés",
-      "fileName": "EP02-11-corridor-degres-quatre-pavillons-colonne.jpg",
+      "driveId": "media/sujets/EP-02/EP02-13-corridor-degres-quatre-pavillons-colonne.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-13-corridor-degres-quatre-pavillons-colonne.jpg",
+      "code": "13 · Corridor à degrés",
+      "fileName": "EP02-13-corridor-degres-quatre-pavillons-colonne.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16683,10 +17335,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Corridor à degrés et quatre pavillons à colonnes à Patan (XIe s.)"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-12-galerie-souterraine-sculptee-niches-vish.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-12-galerie-souterraine-sculptee-niches-vish.jpg",
-      "code": "12 · Niches de Vishnou",
-      "fileName": "EP02-12-galerie-souterraine-sculptee-niches-vish.jpg",
+      "driveId": "media/sujets/EP-02/EP02-14-galerie-souterraine-sculptee-niches-vish.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-14-galerie-souterraine-sculptee-niches-vish.jpg",
+      "code": "14 · Niches de Vishnou",
+      "fileName": "EP02-14-galerie-souterraine-sculptee-niches-vish.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16694,10 +17346,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Galerie souterraine sculptée : niches de Vishnou et lampes à huile (XIe s.)"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-13-puisage-eau-jarres-terre-cuite-bassin.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-13-puisage-eau-jarres-terre-cuite-bassin.jpg",
-      "code": "13 · Puisage de l'eau",
-      "fileName": "EP02-13-puisage-eau-jarres-terre-cuite-bassin.jpg",
+      "driveId": "media/sujets/EP-02/EP02-15-puisage-eau-jarres-terre-cuite-bassin.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-15-puisage-eau-jarres-terre-cuite-bassin.jpg",
+      "code": "15 · Puisage de l'eau",
+      "fileName": "EP02-15-puisage-eau-jarres-terre-cuite-bassin.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16705,10 +17357,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Puisage de l'eau en jarres de terre cuite au bassin inférieur à 23 m (XIe s.)"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-14-famille-gujarat-marches-fraiches-rani-ki.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-14-famille-gujarat-marches-fraiches-rani-ki.jpg",
-      "code": "14 · Aîné, femme encein.",
-      "fileName": "EP02-14-famille-gujarat-marches-fraiches-rani-ki.jpg",
+      "driveId": "media/sujets/EP-02/EP02-16-famille-gujarat-marches-fraiches-rani-ki.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-16-famille-gujarat-marches-fraiches-rani-ki.jpg",
+      "code": "16 · Aîné, femme encein.",
+      "fileName": "EP02-16-famille-gujarat-marches-fraiches-rani-ki.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16716,15 +17368,48 @@ const EXTRA_SHOTS = {
       "labelEn": "Famille du Gujarat sur les marches fraîches de Rani-ki-Vav : aîné, femme enceinte, bébé et cruches (v. 1065)"
     },
     {
-      "driveId": "media/sujets/EP-02/EP02-15-puisage-quotidien-degres-xie-siecle.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-15-puisage-quotidien-degres-xie-siecle.jpg",
-      "code": "15 · Puisage quotidien",
-      "fileName": "EP02-15-puisage-quotidien-degres-xie-siecle.jpg",
+      "driveId": "media/sujets/EP-02/EP02-17-puisage-quotidien-degres-xie-siecle.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-17-puisage-quotidien-degres-xie-siecle.jpg",
+      "code": "17 · Puisage quotidien",
+      "fileName": "EP02-17-puisage-quotidien-degres-xie-siecle.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Puisage quotidien sur les degrés au XIe siècle",
       "labelEn": "Puisage quotidien sur les degrés au XIe siècle"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-18-rani-ki-vav-reconstitution-documentaire.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-18-rani-ki-vav-reconstitution-documentaire.jpg",
+      "code": "18 · Reconstitution doc.",
+      "fileName": "EP02-18-rani-ki-vav-reconstitution-documentaire.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Rani-ki-Vav : reconstitution documentaire d'epoque (21)",
+      "labelEn": "Rani-ki-Vav : reconstitution documentaire d'epoque (21)"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-19-rani-ki-vav-reconstitution-documentaire.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-19-rani-ki-vav-reconstitution-documentaire.jpg",
+      "code": "19 · Reconstitution doc.",
+      "fileName": "EP02-19-rani-ki-vav-reconstitution-documentaire.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Rani-ki-Vav : reconstitution documentaire d'epoque (21)",
+      "labelEn": "Rani-ki-Vav : reconstitution documentaire d'epoque (21)"
+    },
+    {
+      "driveId": "media/sujets/EP-02/EP02-20-rani-ki-vav-reconstitution-documentaire.jpg",
+      "r2Url": "media/sujets/EP-02/EP02-20-rani-ki-vav-reconstitution-documentaire.jpg",
+      "code": "20 · Reconstitution doc.",
+      "fileName": "EP02-20-rani-ki-vav-reconstitution-documentaire.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Rani-ki-Vav : reconstitution documentaire d'epoque (21)",
+      "labelEn": "Rani-ki-Vav : reconstitution documentaire d'epoque (21)"
     }
   ],
   "nan-madol": [
@@ -16751,10 +17436,54 @@ const EXTRA_SHOTS = {
       "labelEn": "Plateforme récifale et canaux de marée à Pohnpei"
     },
     {
-      "driveId": "media/sujets/S-04/S04-03-coupe-ilot-artificiel-basalte-corail.jpg",
-      "r2Url": "media/sujets/S-04/S04-03-coupe-ilot-artificiel-basalte-corail.jpg",
-      "code": "03 · Coupe d'un îlot",
-      "fileName": "S04-03-coupe-ilot-artificiel-basalte-corail.jpg",
+      "driveId": "media/sujets/S-04/S04-03-nan-madol-reconstitution-documentaire-ep.jpg",
+      "r2Url": "media/sujets/S-04/S04-03-nan-madol-reconstitution-documentaire-ep.jpg",
+      "code": "03 · Reconstitution doc.",
+      "fileName": "S04-03-nan-madol-reconstitution-documentaire-ep.jpg",
+      "featured": false,
+      "stage": "1 - Carte & Site au depart",
+      "pixelType": "Schema/Carte 2D",
+      "labelFr": "Nan Madol : reconstitution documentaire d'epoque (20)",
+      "labelEn": "Nan Madol : reconstitution documentaire d'epoque (20)"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-04-nan-madol-reconstitution-documentaire-ep.jpg",
+      "r2Url": "media/sujets/S-04/S04-04-nan-madol-reconstitution-documentaire-ep.jpg",
+      "code": "04 · Reconstitution doc.",
+      "fileName": "S04-04-nan-madol-reconstitution-documentaire-ep.jpg",
+      "featured": false,
+      "stage": "1 - Carte & Site au depart",
+      "pixelType": "Schema/Carte 2D",
+      "labelFr": "Nan Madol : reconstitution documentaire d'epoque (20)",
+      "labelEn": "Nan Madol : reconstitution documentaire d'epoque (20)"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-05-nan-madol-reconstitution-documentaire-ep.jpg",
+      "r2Url": "media/sujets/S-04/S04-05-nan-madol-reconstitution-documentaire-ep.jpg",
+      "code": "05 · Reconstitution doc.",
+      "fileName": "S04-05-nan-madol-reconstitution-documentaire-ep.jpg",
+      "featured": false,
+      "stage": "1 - Carte & Site au depart",
+      "pixelType": "Schema/Carte 2D",
+      "labelFr": "Nan Madol : reconstitution documentaire d'epoque (20)",
+      "labelEn": "Nan Madol : reconstitution documentaire d'epoque (20)"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-06-nan-madol-reconstitution-documentaire-ep.jpg",
+      "r2Url": "media/sujets/S-04/S04-06-nan-madol-reconstitution-documentaire-ep.jpg",
+      "code": "06 · Reconstitution doc.",
+      "fileName": "S04-06-nan-madol-reconstitution-documentaire-ep.jpg",
+      "featured": false,
+      "stage": "1 - Carte & Site au depart",
+      "pixelType": "Schema/Carte 2D",
+      "labelFr": "Nan Madol : reconstitution documentaire d'epoque (20)",
+      "labelEn": "Nan Madol : reconstitution documentaire d'epoque (20)"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-07-coupe-ilot-artificiel-basalte-corail.jpg",
+      "r2Url": "media/sujets/S-04/S04-07-coupe-ilot-artificiel-basalte-corail.jpg",
+      "code": "07 · Coupe d'un îlot",
+      "fileName": "S04-07-coupe-ilot-artificiel-basalte-corail.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Schema/Carte 2D",
@@ -16762,10 +17491,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Coupe d'un îlot artificiel en basalte et corail"
     },
     {
-      "driveId": "media/sujets/S-04/S04-04-nan-madol-savoir-faire-technique-outilla.jpg",
-      "r2Url": "media/sujets/S-04/S04-04-nan-madol-savoir-faire-technique-outilla.jpg",
-      "code": "04 · Savoir-faire techn.",
-      "fileName": "S04-04-nan-madol-savoir-faire-technique-outilla.jpg",
+      "driveId": "media/sujets/S-04/S04-08-nan-madol-savoir-faire-technique-outilla.jpg",
+      "r2Url": "media/sujets/S-04/S04-08-nan-madol-savoir-faire-technique-outilla.jpg",
+      "code": "08 · Savoir-faire techn.",
+      "fileName": "S04-08-nan-madol-savoir-faire-technique-outilla.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -16773,10 +17502,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Nan Madol : Savoir-faire technique et outillage historique attesté"
     },
     {
-      "driveId": "media/sujets/S-04/S04-05-transport-lagunaire-prisme-basalte-radea.jpg",
-      "r2Url": "media/sujets/S-04/S04-05-transport-lagunaire-prisme-basalte-radea.jpg",
-      "code": "05 · Transport lagunair.",
-      "fileName": "S04-05-transport-lagunaire-prisme-basalte-radea.jpg",
+      "driveId": "media/sujets/S-04/S04-09-transport-lagunaire-prisme-basalte-radea.jpg",
+      "r2Url": "media/sujets/S-04/S04-09-transport-lagunaire-prisme-basalte-radea.jpg",
+      "code": "09 · Transport lagunair.",
+      "fileName": "S04-09-transport-lagunaire-prisme-basalte-radea.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -16784,10 +17513,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Transport lagunaire d'un prisme de basalte sur radeau à marée haute à Pohnpei"
     },
     {
-      "driveId": "media/sujets/S-04/S04-06-vue-aerienne-cite-lacustre-vivante-nan.jpg",
-      "r2Url": "media/sujets/S-04/S04-06-vue-aerienne-cite-lacustre-vivante-nan.jpg",
-      "code": "06 · ★ Îlots de basalte,",
-      "fileName": "S04-06-vue-aerienne-cite-lacustre-vivante-nan.jpg",
+      "driveId": "media/sujets/S-04/S04-10-vue-aerienne-cite-lacustre-vivante-nan.jpg",
+      "r2Url": "media/sujets/S-04/S04-10-vue-aerienne-cite-lacustre-vivante-nan.jpg",
+      "code": "10 · ★ Îlots de basalte,",
+      "fileName": "S04-10-vue-aerienne-cite-lacustre-vivante-nan.jpg",
       "featured": true,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -16795,10 +17524,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Vue aérienne de la cité lacustre vivante de Nan Madol : îlots de basalte, maisons à toits de pandanus et canaux (XIIIe s.)"
     },
     {
-      "driveId": "media/sujets/S-04/S04-07-vue-aerienne-ilots-artificiels-basalte-c.jpg",
-      "r2Url": "media/sujets/S-04/S04-07-vue-aerienne-ilots-artificiels-basalte-c.jpg",
-      "code": "07 · Vue aérienne",
-      "fileName": "S04-07-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+      "driveId": "media/sujets/S-04/S04-11-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+      "r2Url": "media/sujets/S-04/S04-11-vue-aerienne-ilots-artificiels-basalte-c.jpg",
+      "code": "11 · Vue aérienne",
+      "fileName": "S04-11-vue-aerienne-ilots-artificiels-basalte-c.jpg",
       "featured": false,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -16806,10 +17535,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Vue aérienne des îlots artificiels en basalte et des canaux de marée à Nan Madol (XIIIe s.)"
     },
     {
-      "driveId": "media/sujets/S-04/S04-08-canal-lagunaire-murailles-prismes-basalt.jpg",
-      "r2Url": "media/sujets/S-04/S04-08-canal-lagunaire-murailles-prismes-basalt.jpg",
-      "code": "08 · Canal lagunaire",
-      "fileName": "S04-08-canal-lagunaire-murailles-prismes-basalt.jpg",
+      "driveId": "media/sujets/S-04/S04-12-canal-lagunaire-murailles-prismes-basalt.jpg",
+      "r2Url": "media/sujets/S-04/S04-12-canal-lagunaire-murailles-prismes-basalt.jpg",
+      "code": "12 · Canal lagunaire",
+      "fileName": "S04-12-canal-lagunaire-murailles-prismes-basalt.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16817,10 +17546,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Canal lagunaire et murailles de prismes de basalte à Nan Madol (XIIIe–XVe s.)"
     },
     {
-      "driveId": "media/sujets/S-04/S04-09-vie-familiale-nan-madol-saudeleur-aine.jpg",
-      "r2Url": "media/sujets/S-04/S04-09-vie-familiale-nan-madol-saudeleur-aine.jpg",
-      "code": "09 · Aîné tressant",
-      "fileName": "S04-09-vie-familiale-nan-madol-saudeleur-aine.jpg",
+      "driveId": "media/sujets/S-04/S04-13-vie-familiale-nan-madol-saudeleur-aine.jpg",
+      "r2Url": "media/sujets/S-04/S04-13-vie-familiale-nan-madol-saudeleur-aine.jpg",
+      "code": "13 · Aîné tressant",
+      "fileName": "S04-13-vie-familiale-nan-madol-saudeleur-aine.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16828,10 +17557,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Vie familiale à Nan Madol sous les Saudeleur : aîné tressant le sennit, mère, bébé et enfants"
     },
     {
-      "driveId": "media/sujets/S-04/S04-10-nan-madol-implantation-geographique-reli.jpg",
-      "r2Url": "media/sujets/S-04/S04-10-nan-madol-implantation-geographique-reli.jpg",
-      "code": "10 · Implantation géogr.",
-      "fileName": "S04-10-nan-madol-implantation-geographique-reli.jpg",
+      "driveId": "media/sujets/S-04/S04-14-nan-madol-implantation-geographique-reli.jpg",
+      "r2Url": "media/sujets/S-04/S04-14-nan-madol-implantation-geographique-reli.jpg",
+      "code": "14 · Implantation géogr.",
+      "fileName": "S04-14-nan-madol-implantation-geographique-reli.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16839,10 +17568,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Nan Madol : Implantation géographique, relief naturel et environnement d'époque"
     },
     {
-      "driveId": "media/sujets/S-04/S04-11-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
-      "r2Url": "media/sujets/S-04/S04-11-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
-      "code": "11 · Dignitaires Saudel.",
-      "fileName": "S04-11-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+      "driveId": "media/sujets/S-04/S04-15-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+      "r2Url": "media/sujets/S-04/S04-15-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
+      "code": "15 · Dignitaires Saudel.",
+      "fileName": "S04-15-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16850,10 +17579,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Dignitaires Saudeleur dans l'enceinte de Nan Douwas et porteurs d'offrandes sur le canal"
     },
     {
-      "driveId": "media/sujets/S-04/S04-12-nan-madol-reconstitution-documentaire-fi.jpg",
-      "r2Url": "media/sujets/S-04/S04-12-nan-madol-reconstitution-documentaire-fi.jpg",
-      "code": "12 · Reconstitution doc.",
-      "fileName": "S04-12-nan-madol-reconstitution-documentaire-fi.jpg",
+      "driveId": "media/sujets/S-04/S04-16-nan-madol-reconstitution-documentaire-fi.jpg",
+      "r2Url": "media/sujets/S-04/S04-16-nan-madol-reconstitution-documentaire-fi.jpg",
+      "code": "16 · Reconstitution doc.",
+      "fileName": "S04-16-nan-madol-reconstitution-documentaire-fi.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16861,10 +17590,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Nan Madol : Reconstitution documentaire fidèle aux sources archéologiques"
     },
     {
-      "driveId": "media/sujets/S-04/S04-13-cour-ceremonielle-saudeleur-abri-feuille.jpg",
-      "r2Url": "media/sujets/S-04/S04-13-cour-ceremonielle-saudeleur-abri-feuille.jpg",
-      "code": "13 · Cour cérémonielle.",
-      "fileName": "S04-13-cour-ceremonielle-saudeleur-abri-feuille.jpg",
+      "driveId": "media/sujets/S-04/S04-17-cour-ceremonielle-saudeleur-abri-feuille.jpg",
+      "r2Url": "media/sujets/S-04/S04-17-cour-ceremonielle-saudeleur-abri-feuille.jpg",
+      "code": "17 · Cour cérémonielle.",
+      "fileName": "S04-17-cour-ceremonielle-saudeleur-abri-feuille.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16872,10 +17601,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Cour cérémonielle Saudeleur sous abri en feuilles de pandanus et préparation du sakau"
     },
     {
-      "driveId": "media/sujets/S-04/S04-14-pose-assises-croisees-colonnes-basalte-r.jpg",
-      "r2Url": "media/sujets/S-04/S04-14-pose-assises-croisees-colonnes-basalte-r.jpg",
-      "code": "14 · Pose en assises",
-      "fileName": "S04-14-pose-assises-croisees-colonnes-basalte-r.jpg",
+      "driveId": "media/sujets/S-04/S04-18-pose-assises-croisees-colonnes-basalte-r.jpg",
+      "r2Url": "media/sujets/S-04/S04-18-pose-assises-croisees-colonnes-basalte-r.jpg",
+      "code": "18 · Pose en assises",
+      "fileName": "S04-18-pose-assises-croisees-colonnes-basalte-r.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16883,10 +17612,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Pose en assises croisées des colonnes de basalte et remplissage de corail concassé"
     },
     {
-      "driveId": "media/sujets/S-04/S04-15-enceinte-royale-nan-douwas-orgues-basalt.jpg",
-      "r2Url": "media/sujets/S-04/S04-15-enceinte-royale-nan-douwas-orgues-basalt.jpg",
-      "code": "15 · Enceinte royale",
-      "fileName": "S04-15-enceinte-royale-nan-douwas-orgues-basalt.jpg",
+      "driveId": "media/sujets/S-04/S04-19-enceinte-royale-nan-douwas-orgues-basalt.jpg",
+      "r2Url": "media/sujets/S-04/S04-19-enceinte-royale-nan-douwas-orgues-basalt.jpg",
+      "code": "19 · Enceinte royale",
+      "fileName": "S04-19-enceinte-royale-nan-douwas-orgues-basalt.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -16894,10 +17623,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Enceinte royale de Nan Douwas en orgues basaltiques empilées à sec (XIVe s.)"
     },
     {
-      "driveId": "media/sujets/S-04/S04-16-releve-archeologique-paul-hambruch-ses-g.jpg",
-      "r2Url": "media/sujets/S-04/S04-16-releve-archeologique-paul-hambruch-ses-g.jpg",
-      "code": "16 · Relevé archéologiq.",
-      "fileName": "S04-16-releve-archeologique-paul-hambruch-ses-g.jpg",
+      "driveId": "media/sujets/S-04/S04-20-releve-archeologique-paul-hambruch-ses-g.jpg",
+      "r2Url": "media/sujets/S-04/S04-20-releve-archeologique-paul-hambruch-ses-g.jpg",
+      "code": "20 · Relevé archéologiq.",
+      "fileName": "S04-20-releve-archeologique-paul-hambruch-ses-g.jpg",
       "featured": false,
       "stage": "6 - Archives & Heritage",
       "pixelType": "Archive >100 ans",
@@ -16905,10 +17634,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Relevé archéologique de Paul Hambruch et de ses guides pohnpéiens à Nan Madol (1910)"
     },
     {
-      "driveId": "media/sujets/S-04/S04-17-releve-archeologique-historique-paul-ham.jpg",
-      "r2Url": "media/sujets/S-04/S04-17-releve-archeologique-historique-paul-ham.jpg",
-      "code": "17 · Relevé archéologiq.",
-      "fileName": "S04-17-releve-archeologique-historique-paul-ham.jpg",
+      "driveId": "media/sujets/S-04/S04-21-releve-archeologique-historique-paul-ham.jpg",
+      "r2Url": "media/sujets/S-04/S04-21-releve-archeologique-historique-paul-ham.jpg",
+      "code": "21 · Relevé archéologiq.",
+      "fileName": "S04-21-releve-archeologique-historique-paul-ham.jpg",
       "featured": false,
       "stage": "6 - Archives & Heritage",
       "pixelType": "Archive >100 ans",
@@ -16962,10 +17691,32 @@ const EXTRA_SHOTS = {
       "labelEn": "Le littoral de la baie de Skaill aux Orcades"
     },
     {
-      "driveId": "media/sujets/S-14/S14-05-piece-trois-usages-mobilier-pierre-neoli.jpg",
-      "r2Url": "media/sujets/S-14/S14-05-piece-trois-usages-mobilier-pierre-neoli.jpg",
-      "code": "05 · Une pièce, trois",
-      "fileName": "S14-05-piece-trois-usages-mobilier-pierre-neoli.jpg",
+      "driveId": "media/sujets/S-14/S14-05-skara-brae-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/S-14/S14-05-skara-brae-reconstitution-documentaire-e.jpg",
+      "code": "05 · Reconstitution doc.",
+      "fileName": "S14-05-skara-brae-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "1 - Carte & Site au depart",
+      "pixelType": "Schema/Carte 2D",
+      "labelFr": "Skara Brae : reconstitution documentaire d'epoque (31)",
+      "labelEn": "Skara Brae : reconstitution documentaire d'epoque (31)"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-06-skara-brae-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/S-14/S14-06-skara-brae-reconstitution-documentaire-e.jpg",
+      "code": "06 · Reconstitution doc.",
+      "fileName": "S14-06-skara-brae-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "1 - Carte & Site au depart",
+      "pixelType": "Schema/Carte 2D",
+      "labelFr": "Skara Brae : reconstitution documentaire d'epoque (31)",
+      "labelEn": "Skara Brae : reconstitution documentaire d'epoque (31)"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
+      "r2Url": "media/sujets/S-14/S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
+      "code": "07 · Une pièce, trois",
+      "fileName": "S14-07-piece-trois-usages-mobilier-pierre-neoli.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Schema/Carte 2D",
@@ -16973,10 +17724,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Une pièce, trois usages : mobilier de pierre néolithique"
     },
     {
-      "driveId": "media/sujets/S-14/S14-06-skara-brae-savoir-faire-technique-outill.jpg",
-      "r2Url": "media/sujets/S-14/S14-06-skara-brae-savoir-faire-technique-outill.jpg",
-      "code": "06 · Savoir-faire techn.",
-      "fileName": "S14-06-skara-brae-savoir-faire-technique-outill.jpg",
+      "driveId": "media/sujets/S-14/S14-08-skara-brae-savoir-faire-technique-outill.jpg",
+      "r2Url": "media/sujets/S-14/S14-08-skara-brae-savoir-faire-technique-outill.jpg",
+      "code": "08 · Savoir-faire techn.",
+      "fileName": "S14-08-skara-brae-savoir-faire-technique-outill.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -16984,10 +17735,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Skara Brae : Savoir-faire technique et outillage historique attesté"
     },
     {
-      "driveId": "media/sujets/S-14/S14-07-outillage-neolithique-orcades-pics-bois.jpg",
-      "r2Url": "media/sujets/S-14/S14-07-outillage-neolithique-orcades-pics-bois.jpg",
-      "code": "07 · Pics en bois",
-      "fileName": "S14-07-outillage-neolithique-orcades-pics-bois.jpg",
+      "driveId": "media/sujets/S-14/S14-09-outillage-neolithique-orcades-pics-bois.jpg",
+      "r2Url": "media/sujets/S-14/S14-09-outillage-neolithique-orcades-pics-bois.jpg",
+      "code": "09 · Pics en bois",
+      "fileName": "S14-09-outillage-neolithique-orcades-pics-bois.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -16995,10 +17746,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Outillage néolithique des Orcades : pics en bois de cerf, grattoirs de silex, os de baleine et poterie"
     },
     {
-      "driveId": "media/sujets/S-14/S14-08-interieur-habite-skara-brae-autour-foyer.jpg",
-      "r2Url": "media/sujets/S-14/S14-08-interieur-habite-skara-brae-autour-foyer.jpg",
-      "code": "08 · ★ Aîné, mère encei.",
-      "fileName": "S14-08-interieur-habite-skara-brae-autour-foyer.jpg",
+      "driveId": "media/sujets/S-14/S14-10-interieur-habite-skara-brae-autour-foyer.jpg",
+      "r2Url": "media/sujets/S-14/S14-10-interieur-habite-skara-brae-autour-foyer.jpg",
+      "code": "10 · ★ Aîné, mère encei.",
+      "fileName": "S14-10-interieur-habite-skara-brae-autour-foyer.jpg",
       "featured": true,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -17006,10 +17757,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
     },
     {
-      "driveId": "media/sujets/S-14/S14-09-skara-brae-vie-materielle-gestes-quotidi.jpg",
-      "r2Url": "media/sujets/S-14/S14-09-skara-brae-vie-materielle-gestes-quotidi.jpg",
-      "code": "09 · Vie matérielle, ge.",
-      "fileName": "S14-09-skara-brae-vie-materielle-gestes-quotidi.jpg",
+      "driveId": "media/sujets/S-14/S14-11-skara-brae-vie-materielle-gestes-quotidi.jpg",
+      "r2Url": "media/sujets/S-14/S14-11-skara-brae-vie-materielle-gestes-quotidi.jpg",
+      "code": "11 · Vie matérielle, ge.",
+      "fileName": "S14-11-skara-brae-vie-materielle-gestes-quotidi.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17017,10 +17768,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Skara Brae : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
     },
     {
-      "driveId": "media/sujets/S-14/S14-10-skara-brae-reconstitution-documentaire-f.jpg",
-      "r2Url": "media/sujets/S-14/S14-10-skara-brae-reconstitution-documentaire-f.jpg",
-      "code": "10 · Reconstitution doc.",
-      "fileName": "S14-10-skara-brae-reconstitution-documentaire-f.jpg",
+      "driveId": "media/sujets/S-14/S14-12-skara-brae-reconstitution-documentaire-f.jpg",
+      "r2Url": "media/sujets/S-14/S14-12-skara-brae-reconstitution-documentaire-f.jpg",
+      "code": "12 · Reconstitution doc.",
+      "fileName": "S14-12-skara-brae-reconstitution-documentaire-f.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17028,10 +17779,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Skara Brae : Reconstitution documentaire fidèle aux sources archéologiques"
     },
     {
-      "driveId": "media/sujets/S-14/S14-11-hauteur-yeux-passage-couvert-dalles-prot.jpg",
-      "r2Url": "media/sujets/S-14/S14-11-hauteur-yeux-passage-couvert-dalles-prot.jpg",
-      "code": "11 · Le passage couvert",
-      "fileName": "S14-11-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "driveId": "media/sujets/S-14/S14-13-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "r2Url": "media/sujets/S-14/S14-13-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "code": "13 · Le passage couvert",
+      "fileName": "S14-13-hauteur-yeux-passage-couvert-dalles-prot.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17039,10 +17790,10 @@ const EXTRA_SHOTS = {
       "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
     },
     {
-      "driveId": "media/sujets/S-14/S14-12-foyer-central-tourbe-dressoir-lits-coffr.jpg",
-      "r2Url": "media/sujets/S-14/S14-12-foyer-central-tourbe-dressoir-lits-coffr.jpg",
-      "code": "12 · Foyer central",
-      "fileName": "S14-12-foyer-central-tourbe-dressoir-lits-coffr.jpg",
+      "driveId": "media/sujets/S-14/S14-14-foyer-central-tourbe-dressoir-lits-coffr.jpg",
+      "r2Url": "media/sujets/S-14/S14-14-foyer-central-tourbe-dressoir-lits-coffr.jpg",
+      "code": "14 · Foyer central",
+      "fileName": "S14-14-foyer-central-tourbe-dressoir-lits-coffr.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17050,10 +17801,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Foyer central de tourbe, dressoir et lits-coffres en dalles de pierre à Skara Brae (v. 2900 av. n. è.)"
     },
     {
-      "driveId": "media/sujets/S-14/S14-13-collecte-patelles-poissons-bois-flotte-m.jpg",
-      "r2Url": "media/sujets/S-14/S14-13-collecte-patelles-poissons-bois-flotte-m.jpg",
-      "code": "13 · Collecte des patel.",
-      "fileName": "S14-13-collecte-patelles-poissons-bois-flotte-m.jpg",
+      "driveId": "media/sujets/S-14/S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
+      "r2Url": "media/sujets/S-14/S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
+      "code": "15 · Collecte des patel.",
+      "fileName": "S14-15-collecte-patelles-poissons-bois-flotte-m.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17061,10 +17812,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Collecte des patelles, poissons et bois flotté à marée basse par les anciens et enfants de Skara Brae"
     },
     {
-      "driveId": "media/sujets/S-14/S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
-      "r2Url": "media/sujets/S-14/S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
-      "code": "14 · Vie matérielle, ge.",
-      "fileName": "S14-14-skara-brae-vie-materielle-gestes-quotidi.jpg",
+      "driveId": "media/sujets/S-14/S14-16-skara-brae-vie-materielle-gestes-quotidi.jpg",
+      "r2Url": "media/sujets/S-14/S14-16-skara-brae-vie-materielle-gestes-quotidi.jpg",
+      "code": "16 · Vie matérielle, ge.",
+      "fileName": "S14-16-skara-brae-vie-materielle-gestes-quotidi.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17072,10 +17823,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Skara Brae : Vie matérielle, gestes quotidiens et architecture habitée à l'époque"
     },
     {
-      "driveId": "media/sujets/S-14/S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
-      "r2Url": "media/sujets/S-14/S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
-      "code": "15 · Aîné, mère enceint.",
-      "fileName": "S14-15-interieur-habite-skara-brae-autour-foyer.jpg",
+      "driveId": "media/sujets/S-14/S14-17-interieur-habite-skara-brae-autour-foyer.jpg",
+      "r2Url": "media/sujets/S-14/S14-17-interieur-habite-skara-brae-autour-foyer.jpg",
+      "code": "17 · Aîné, mère enceint.",
+      "fileName": "S14-17-interieur-habite-skara-brae-autour-foyer.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17083,10 +17834,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Intérieur habité de Skara Brae autour du foyer de tourbe : aîné, mère enceinte, bébé et enfant (v. 2900 av. n. è.)"
     },
     {
-      "driveId": "media/sujets/S-14/S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
-      "r2Url": "media/sujets/S-14/S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
-      "code": "16 · Le passage couvert",
-      "fileName": "S14-16-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "driveId": "media/sujets/S-14/S14-18-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "r2Url": "media/sujets/S-14/S14-18-hauteur-yeux-passage-couvert-dalles-prot.jpg",
+      "code": "18 · Le passage couvert",
+      "fileName": "S14-18-hauteur-yeux-passage-couvert-dalles-prot.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17094,10 +17845,32 @@ const EXTRA_SHOTS = {
       "labelEn": "À hauteur d'yeux dans le passage couvert en dalles protégeant le village du vent subarctique"
     },
     {
-      "driveId": "media/sujets/S-14/S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
-      "r2Url": "media/sujets/S-14/S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
-      "code": "17 · William Watt",
-      "fileName": "S14-17-lendemain-grande-tempete-hiver-1850-will.jpg",
+      "driveId": "media/sujets/S-14/S14-19-skara-brae-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/S-14/S14-19-skara-brae-reconstitution-documentaire-e.jpg",
+      "code": "19 · Reconstitution doc.",
+      "fileName": "S14-19-skara-brae-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Skara Brae : reconstitution documentaire d'epoque (31)",
+      "labelEn": "Skara Brae : reconstitution documentaire d'epoque (31)"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-20-skara-brae-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/S-14/S14-20-skara-brae-reconstitution-documentaire-e.jpg",
+      "code": "20 · Reconstitution doc.",
+      "fileName": "S14-20-skara-brae-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Skara Brae : reconstitution documentaire d'epoque (31)",
+      "labelEn": "Skara Brae : reconstitution documentaire d'epoque (31)"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-21-lendemain-grande-tempete-hiver-1850-will.jpg",
+      "r2Url": "media/sujets/S-14/S14-21-lendemain-grande-tempete-hiver-1850-will.jpg",
+      "code": "21 · William Watt",
+      "fileName": "S14-21-lendemain-grande-tempete-hiver-1850-will.jpg",
       "featured": false,
       "stage": "6 - Archives & Heritage",
       "pixelType": "Reconstitution HD",
@@ -17151,10 +17924,21 @@ const EXTRA_SHOTS = {
       "labelEn": "Le versant escarpé de Tivoli avant les jardins"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg",
-      "code": "05 · Cardinal face",
-      "fileName": "EP01-05-cardinal-face-relief-abrupt-1550.jpg",
+      "driveId": "media/sujets/EP-01/EP01-05-villa-este-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-05-villa-este-reconstitution-documentaire-e.jpg",
+      "code": "05 · Reconstitution doc.",
+      "fileName": "EP01-05-villa-este-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "1 - Carte & Site au depart",
+      "pixelType": "Schema/Carte 2D",
+      "labelFr": "Villa d'Este : reconstitution documentaire d'epoque (05)",
+      "labelEn": "Villa d'Este : reconstitution documentaire d'epoque (05)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-06-cardinal-face-relief-abrupt-1550.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-06-cardinal-face-relief-abrupt-1550.jpg",
+      "code": "06 · Cardinal face",
+      "fileName": "EP01-06-cardinal-face-relief-abrupt-1550.jpg",
       "featured": false,
       "stage": "2 - Personnages & Visionnaires",
       "pixelType": "Reconstitution HD",
@@ -17162,10 +17946,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Le Cardinal face au relief abrupt (1550)"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-06-pirro-ligorio-architecte-hydraulicien.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-06-pirro-ligorio-architecte-hydraulicien.jpg",
-      "code": "06 · Pirro Ligorio, arc.",
-      "fileName": "EP01-06-pirro-ligorio-architecte-hydraulicien.jpg",
+      "driveId": "media/sujets/EP-01/EP01-07-pirro-ligorio-architecte-hydraulicien.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-07-pirro-ligorio-architecte-hydraulicien.jpg",
+      "code": "07 · Pirro Ligorio, arc.",
+      "fileName": "EP01-07-pirro-ligorio-architecte-hydraulicien.jpg",
       "featured": false,
       "stage": "2 - Personnages & Visionnaires",
       "pixelType": "Reconstitution HD",
@@ -17173,10 +17957,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Pirro Ligorio, architecte hydraulicien"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-07-medaille-hippolyte-ii-este-1538.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-07-medaille-hippolyte-ii-este-1538.jpg",
-      "code": "07 · Médaille d'Hippoly.",
-      "fileName": "EP01-07-medaille-hippolyte-ii-este-1538.jpg",
+      "driveId": "media/sujets/EP-01/EP01-08-medaille-hippolyte-ii-este-1538.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-08-medaille-hippolyte-ii-este-1538.jpg",
+      "code": "08 · Médaille d'Hippoly.",
+      "fileName": "EP01-08-medaille-hippolyte-ii-este-1538.jpg",
       "featured": false,
       "stage": "2 - Personnages & Visionnaires",
       "pixelType": "Archive >100 ans",
@@ -17184,10 +17968,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Médaille d'Hippolyte II d'Este (1538)"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-08-terrassiers-sabins-visite-pirro-ligorio.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-08-terrassiers-sabins-visite-pirro-ligorio.jpg",
-      "code": "08 · Terrassiers sabins",
-      "fileName": "EP01-08-terrassiers-sabins-visite-pirro-ligorio.jpg",
+      "driveId": "media/sujets/EP-01/EP01-09-terrassiers-sabins-visite-pirro-ligorio.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-09-terrassiers-sabins-visite-pirro-ligorio.jpg",
+      "code": "09 · Terrassiers sabins",
+      "fileName": "EP01-09-terrassiers-sabins-visite-pirro-ligorio.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -17195,10 +17979,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Terrassiers sabins et visite de Pirro Ligorio sur les terrasses en chantier (v. 1565)"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-09-pose-mascarons-allee-cent-fontaines-prem.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-09-pose-mascarons-allee-cent-fontaines-prem.jpg",
-      "code": "09 · ★ Pose des mascaro.",
-      "fileName": "EP01-09-pose-mascarons-allee-cent-fontaines-prem.jpg",
+      "driveId": "media/sujets/EP-01/EP01-10-pose-mascarons-allee-cent-fontaines-prem.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-10-pose-mascarons-allee-cent-fontaines-prem.jpg",
+      "code": "10 · ★ Pose des mascaro.",
+      "fileName": "EP01-10-pose-mascarons-allee-cent-fontaines-prem.jpg",
       "featured": true,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -17206,10 +17990,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Pose des mascarons de l'Allée des Cent Fontaines et premier essai des jets (1569)"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-10-allee-cent-fontaines-renaissance.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-10-allee-cent-fontaines-renaissance.jpg",
-      "code": "10 · Allée des Cent",
-      "fileName": "EP01-10-allee-cent-fontaines-renaissance.jpg",
+      "driveId": "media/sujets/EP-01/EP01-11-allee-cent-fontaines-renaissance.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-11-allee-cent-fontaines-renaissance.jpg",
+      "code": "11 · Allée des Cent",
+      "fileName": "EP01-11-allee-cent-fontaines-renaissance.jpg",
       "featured": false,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -17217,10 +18001,10 @@ const EXTRA_SHOTS = {
       "labelEn": "L'Allée des Cent Fontaines à la Renaissance"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-11-grands-jets-alimentes-seule-gravite.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-11-grands-jets-alimentes-seule-gravite.jpg",
-      "code": "11 · Grands jets alimen.",
-      "fileName": "EP01-11-grands-jets-alimentes-seule-gravite.jpg",
+      "driveId": "media/sujets/EP-01/EP01-12-grands-jets-alimentes-seule-gravite.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-12-grands-jets-alimentes-seule-gravite.jpg",
+      "code": "12 · Grands jets alimen.",
+      "fileName": "EP01-12-grands-jets-alimentes-seule-gravite.jpg",
       "featured": false,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -17228,10 +18012,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Les grands jets alimentés par seule gravité"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-12-gravure-jardins-etienne-duperac-1573.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-12-gravure-jardins-etienne-duperac-1573.jpg",
-      "code": "12 · Gravure des jardins",
-      "fileName": "EP01-12-gravure-jardins-etienne-duperac-1573.jpg",
+      "driveId": "media/sujets/EP-01/EP01-13-gravure-jardins-etienne-duperac-1573.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-13-gravure-jardins-etienne-duperac-1573.jpg",
+      "code": "13 · Gravure des jardins",
+      "fileName": "EP01-13-gravure-jardins-etienne-duperac-1573.jpg",
       "featured": false,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Archive >100 ans",
@@ -17239,10 +18023,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Gravure des jardins d'Étienne Dupérac (1573)"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-13-terrassement-valle-gaudente-ouvriers-sab.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-13-terrassement-valle-gaudente-ouvriers-sab.jpg",
-      "code": "13 · Terrassement",
-      "fileName": "EP01-13-terrassement-valle-gaudente-ouvriers-sab.jpg",
+      "driveId": "media/sujets/EP-01/EP01-14-terrassement-valle-gaudente-ouvriers-sab.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-14-terrassement-valle-gaudente-ouvriers-sab.jpg",
+      "code": "14 · Terrassement",
+      "fileName": "EP01-14-terrassement-valle-gaudente-ouvriers-sab.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17250,10 +18034,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Terrassement de la Valle Gaudente par les ouvriers sabins (1563)"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-14-percement-tunnel-souterrain-600-m-tivoli.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-14-percement-tunnel-souterrain-600-m-tivoli.jpg",
-      "code": "14 · Percement du tunnel",
-      "fileName": "EP01-14-percement-tunnel-souterrain-600-m-tivoli.jpg",
+      "driveId": "media/sujets/EP-01/EP01-15-percement-tunnel-souterrain-600-m-tivoli.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-15-percement-tunnel-souterrain-600-m-tivoli.jpg",
+      "code": "15 · Percement du tunnel",
+      "fileName": "EP01-15-percement-tunnel-souterrain-600-m-tivoli.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17261,10 +18045,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Percement du tunnel souterrain de 600 m sous Tivoli et contrôle au fil à plomb (1564)"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-15-pose-conduites-hydrauliques-terre-cuite.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-15-pose-conduites-hydrauliques-terre-cuite.jpg",
-      "code": "15 · Pose des conduites",
-      "fileName": "EP01-15-pose-conduites-hydrauliques-terre-cuite.jpg",
+      "driveId": "media/sujets/EP-01/EP01-16-pose-conduites-hydrauliques-terre-cuite.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-16-pose-conduites-hydrauliques-terre-cuite.jpg",
+      "code": "16 · Pose des conduites",
+      "fileName": "EP01-16-pose-conduites-hydrauliques-terre-cuite.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17272,10 +18056,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Pose des conduites hydrauliques en terre cuite et plomb sous Ligorio et Galvani (1565)"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-16-grue-bois-cage-ecureuil-taille-blocs.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-16-grue-bois-cage-ecureuil-taille-blocs.jpg",
-      "code": "16 · Grue en bois",
-      "fileName": "EP01-16-grue-bois-cage-ecureuil-taille-blocs.jpg",
+      "driveId": "media/sujets/EP-01/EP01-17-grue-bois-cage-ecureuil-taille-blocs.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-17-grue-bois-cage-ecureuil-taille-blocs.jpg",
+      "code": "17 · Grue en bois",
+      "fileName": "EP01-17-grue-bois-cage-ecureuil-taille-blocs.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17283,10 +18067,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Grue en bois à cage d'écureuil et taille des blocs de travertin (1567)"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-17-port-fluvial-ponte-lucano-aniene-metiers.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-17-port-fluvial-ponte-lucano-aniene-metiers.jpg",
-      "code": "17 · Port fluvial",
-      "fileName": "EP01-17-port-fluvial-ponte-lucano-aniene-metiers.jpg",
+      "driveId": "media/sujets/EP-01/EP01-18-port-fluvial-ponte-lucano-aniene-metiers.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-18-port-fluvial-ponte-lucano-aniene-metiers.jpg",
+      "code": "18 · Port fluvial",
+      "fileName": "EP01-18-port-fluvial-ponte-lucano-aniene-metiers.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17294,10 +18078,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Port fluvial de Ponte Lucano sur l'Aniene et métiers des barques (v. 1555)"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-18-promenade-cour-long-bassins.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-18-promenade-cour-long-bassins.jpg",
-      "code": "18 · Promenade de cour",
-      "fileName": "EP01-18-promenade-cour-long-bassins.jpg",
+      "driveId": "media/sujets/EP-01/EP01-19-promenade-cour-long-bassins.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-19-promenade-cour-long-bassins.jpg",
+      "code": "19 · Promenade de cour",
+      "fileName": "EP01-19-promenade-cour-long-bassins.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17305,10 +18089,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Promenade de cour le long des bassins"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-19-atelier-teinturiers-alimente-eau.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-19-atelier-teinturiers-alimente-eau.jpg",
-      "code": "19 · Atelier des teintu.",
-      "fileName": "EP01-19-atelier-teinturiers-alimente-eau.jpg",
+      "driveId": "media/sujets/EP-01/EP01-20-atelier-teinturiers-alimente-eau.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-20-atelier-teinturiers-alimente-eau.jpg",
+      "code": "20 · Atelier des teintu.",
+      "fileName": "EP01-20-atelier-teinturiers-alimente-eau.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -17316,10 +18100,120 @@ const EXTRA_SHOTS = {
       "labelEn": "Atelier des teinturiers alimenté par l'eau"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-20-michel-montaigne-tivoli-1581.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-20-michel-montaigne-tivoli-1581.jpg",
-      "code": "20 · Michel de Montaigne",
-      "fileName": "EP01-20-michel-montaigne-tivoli-1581.jpg",
+      "driveId": "media/sujets/EP-01/EP01-21-villa-este-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-21-villa-este-reconstitution-documentaire-e.jpg",
+      "code": "21 · Reconstitution doc.",
+      "fileName": "EP01-21-villa-este-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Villa d'Este : reconstitution documentaire d'epoque (01)",
+      "labelEn": "Villa d'Este : reconstitution documentaire d'epoque (01)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-22-villa-este-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-22-villa-este-reconstitution-documentaire-e.jpg",
+      "code": "22 · Reconstitution doc.",
+      "fileName": "EP01-22-villa-este-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Villa d'Este : reconstitution documentaire d'epoque (02)",
+      "labelEn": "Villa d'Este : reconstitution documentaire d'epoque (02)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-23-villa-este-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-23-villa-este-reconstitution-documentaire-e.jpg",
+      "code": "23 · Reconstitution doc.",
+      "fileName": "EP01-23-villa-este-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Villa d'Este : reconstitution documentaire d'epoque (03)",
+      "labelEn": "Villa d'Este : reconstitution documentaire d'epoque (03)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-24-villa-este-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-24-villa-este-reconstitution-documentaire-e.jpg",
+      "code": "24 · Reconstitution doc.",
+      "fileName": "EP01-24-villa-este-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Villa d'Este : reconstitution documentaire d'epoque (04)",
+      "labelEn": "Villa d'Este : reconstitution documentaire d'epoque (04)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-25-villa-este-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-25-villa-este-reconstitution-documentaire-e.jpg",
+      "code": "25 · Reconstitution doc.",
+      "fileName": "EP01-25-villa-este-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Villa d'Este : reconstitution documentaire d'epoque (06)",
+      "labelEn": "Villa d'Este : reconstitution documentaire d'epoque (06)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-26-villa-este-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-26-villa-este-reconstitution-documentaire-e.jpg",
+      "code": "26 · Reconstitution doc.",
+      "fileName": "EP01-26-villa-este-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Villa d'Este : reconstitution documentaire d'epoque (07)",
+      "labelEn": "Villa d'Este : reconstitution documentaire d'epoque (07)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-27-villa-este-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-27-villa-este-reconstitution-documentaire-e.jpg",
+      "code": "27 · Reconstitution doc.",
+      "fileName": "EP01-27-villa-este-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Villa d'Este : reconstitution documentaire d'epoque (08)",
+      "labelEn": "Villa d'Este : reconstitution documentaire d'epoque (08)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-28-villa-este-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-28-villa-este-reconstitution-documentaire-e.jpg",
+      "code": "28 · Reconstitution doc.",
+      "fileName": "EP01-28-villa-este-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Villa d'Este : reconstitution documentaire d'epoque (09)",
+      "labelEn": "Villa d'Este : reconstitution documentaire d'epoque (09)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-29-villa-este-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-29-villa-este-reconstitution-documentaire-e.jpg",
+      "code": "29 · Reconstitution doc.",
+      "fileName": "EP01-29-villa-este-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Villa d'Este : reconstitution documentaire d'epoque (10)",
+      "labelEn": "Villa d'Este : reconstitution documentaire d'epoque (10)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-30-villa-este-reconstitution-documentaire-e.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-30-villa-este-reconstitution-documentaire-e.jpg",
+      "code": "30 · Reconstitution doc.",
+      "fileName": "EP01-30-villa-este-reconstitution-documentaire-e.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Villa d'Este : reconstitution documentaire d'epoque (11)",
+      "labelEn": "Villa d'Este : reconstitution documentaire d'epoque (11)"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-31-michel-montaigne-tivoli-1581.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-31-michel-montaigne-tivoli-1581.jpg",
+      "code": "31 · Michel de Montaigne",
+      "fileName": "EP01-31-michel-montaigne-tivoli-1581.jpg",
       "featured": false,
       "stage": "6 - Archives & Heritage",
       "pixelType": "Reconstitution HD",
