@@ -4765,7 +4765,118 @@ const BANQUE_SUJETS = [
     "baseHearts": 18
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-47/S47-01-falaises-volcaniques-thera-egee.jpg",
+        "r2Url": "media/sujets/S-47/S47-01-falaises-volcaniques-thera-egee.jpg",
+        "code": "01 · ★ Falaises volcani.",
+        "fileName": "S47-01-falaises-volcaniques-thera-egee.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Falaises volcaniques de Thera sur l'Egee",
+        "labelEn": "Falaises volcaniques de Thera sur l'Egee"
+      },
+      {
+        "driveId": "media/sujets/S-47/S47-02-philosophes-grecs-oliviers.jpg",
+        "r2Url": "media/sujets/S-47/S47-02-philosophes-grecs-oliviers.jpg",
+        "code": "02 · Philosophes grecs",
+        "fileName": "S47-02-philosophes-grecs-oliviers.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Philosophes grecs sous les oliviers",
+        "labelEn": "Philosophes grecs sous les oliviers"
+      },
+      {
+        "driveId": "media/sujets/S-47/S47-03-loges-trieres-pierre-piree.jpg",
+        "r2Url": "media/sujets/S-47/S47-03-loges-trieres-pierre-piree.jpg",
+        "code": "03 · Loges a trieres",
+        "fileName": "S47-03-loges-trieres-pierre-piree.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Loges a trieres en pierre du Piree",
+        "labelEn": "Loges a trieres en pierre du Piree"
+      },
+      {
+        "driveId": "media/sujets/S-47/S47-04-port-insulaire-volcanique-age-bronze.jpg",
+        "r2Url": "media/sujets/S-47/S47-04-port-insulaire-volcanique-age-bronze.jpg",
+        "code": "04 · Port insulaire vol.",
+        "fileName": "S47-04-port-insulaire-volcanique-age-bronze.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Port insulaire volcanique age du Bronze",
+        "labelEn": "Port insulaire volcanique age du Bronze"
+      },
+      {
+        "driveId": "media/sujets/S-47/S47-05-maisons-trois-etages-akrotiri.jpg",
+        "r2Url": "media/sujets/S-47/S47-05-maisons-trois-etages-akrotiri.jpg",
+        "code": "05 · Maisons a trois",
+        "fileName": "S47-05-maisons-trois-etages-akrotiri.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maisons a trois etages d'Akrotiri",
+        "labelEn": "Maisons a trois etages d'Akrotiri"
+      },
+      {
+        "driveId": "media/sujets/S-47/S47-06-fresque-navale-flottille-egeenne.jpg",
+        "r2Url": "media/sujets/S-47/S47-06-fresque-navale-flottille-egeenne.jpg",
+        "code": "06 · Fresque navale d'u.",
+        "fileName": "S47-06-fresque-navale-flottille-egeenne.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Fresque navale d'une flottille egeenne",
+        "labelEn": "Fresque navale d'une flottille egeenne"
+      },
+      {
+        "driveId": "media/sujets/S-47/S47-07-cendres-ponce-terrasses-antiques.jpg",
+        "r2Url": "media/sujets/S-47/S47-07-cendres-ponce-terrasses-antiques.jpg",
+        "code": "07 · Cendres et ponce",
+        "fileName": "S47-07-cendres-ponce-terrasses-antiques.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Cendres et ponce sur terrasses antiques",
+        "labelEn": "Cendres et ponce sur terrasses antiques"
+      },
+      {
+        "driveId": "media/sujets/S-47/S47-08-quai-antique-pierre-eau-claire.jpg",
+        "r2Url": "media/sujets/S-47/S47-08-quai-antique-pierre-eau-claire.jpg",
+        "code": "08 · Quai antique",
+        "fileName": "S47-08-quai-antique-pierre-eau-claire.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Quai antique en pierre sous eau claire",
+        "labelEn": "Quai antique en pierre sous eau claire"
+      },
+      {
+        "driveId": "media/sujets/S-47/S47-09-fouille-degageant-jarres-peintes-tephra.jpg",
+        "r2Url": "media/sujets/S-47/S47-09-fouille-degageant-jarres-peintes-tephra.jpg",
+        "code": "09 · Fouille degageant",
+        "fileName": "S47-09-fouille-degageant-jarres-peintes-tephra.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Fouille degageant des jarres peintes sous la tephra d'Akrotiri",
+        "labelEn": "Fouille degageant des jarres peintes sous la tephra d'Akrotiri"
+      },
+      {
+        "driveId": "media/sujets/S-47/S47-10-papyrus-grec-timee-compas-bronze-table.jpg",
+        "r2Url": "media/sujets/S-47/S47-10-papyrus-grec-timee-compas-bronze-table.jpg",
+        "code": "10 · Papyrus grec",
+        "fileName": "S47-10-papyrus-grec-timee-compas-bronze-table.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Papyrus grec du Timee et compas de bronze sur table de marbre",
+        "labelEn": "Papyrus grec du Timee et compas de bronze sur table de marbre"
+      }
+    ],
     "code": "S-47",
     "title": "Atlantide",
     "collection": "Mythologies, Légendes & Sanctuaires",
