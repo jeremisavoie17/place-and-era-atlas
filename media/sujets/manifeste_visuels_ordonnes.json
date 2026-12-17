@@ -36,9 +36,9 @@
       "S14-01-skara-brae-lac-v-31002500-av.jpg",
       "S14-02-piece-trois-usages-mobilier-pierre-neoli.jpg",
       "S14-03-interieur-habite-skara-brae-autour-foyer.jpg",
-      "S14-04-skara-brae-savoir-faire-technique-outill.jpg",
-      "S14-05-skara-brae-vie-materielle-gestes-quotidi.jpg",
-      "S14-06-skara-brae-reconstitution-documentaire-f.jpg",
+      "S14-04-outillage-neolithique-orcades-pics-bois.jpg",
+      "S14-05-village-neolithique-skara-brae-orcades.jpg",
+      "S14-06-traineau-bois-flotte-portage-lauzes-plat.jpg",
       "S14-07-hauteur-yeux-passage-couvert-dalles-prot.jpg",
       "S14-08-lendemain-grande-tempete-hiver-1850-will.jpg",
       "S14-09-foyer-central-tourbe-dressoir-lits-coffr.jpg",
@@ -89,11 +89,11 @@
       "S04-06-canal-lagunaire-murailles-prismes-basalt.jpg",
       "S04-07-vue-aerienne-cite-lacustre-vivante-nan.jpg",
       "S04-08-vie-familiale-nan-madol-saudeleur-aine.jpg",
-      "S04-09-nan-madol-implantation-geographique-reli.jpg",
-      "S04-10-nan-madol-savoir-faire-technique-outilla.jpg",
+      "S04-09-pirogues-balancier-naviguant-maree-haute.jpg",
+      "S04-10-calage-prisme-basalte-rondins-palmier-mo.jpg",
       "S04-11-dignitaires-saudeleur-enceinte-nan-douwa.jpg",
       "S04-12-releve-archeologique-paul-hambruch-ses-g.jpg",
-      "S04-13-nan-madol-reconstitution-documentaire-fi.jpg",
+      "S04-13-arrivee-fleur-eau-depuis-recif-temwen.jpg",
       "S04-14-cour-ceremonielle-saudeleur-abri-feuille.jpg",
       "S04-15-pose-assises-croisees-colonnes-basalte-r.jpg",
       "S04-16-enceinte-royale-nan-douwas-orgues-basalt.jpg",
@@ -111,16 +111,16 @@
       "S03-03-s-03-peintres-fresques-eglise-tigran.jpg",
       "S03-04-s-03-carriere-tuf-volcanique-rouge.jpg",
       "S03-05-s-03-sentinelles-doubles-remparts-smbat.jpg",
-      "S03-06-ruines-ani-implantation-geographique-rel.jpg",
+      "S03-06-caravane-chameaux-bactriane-franchissant.jpg",
       "S03-07-architecte-trdat-tailleurs-armeniens-ele.jpg",
-      "S03-08-ruines-ani-reconstitution-documentaire-f.jpg",
-      "S03-09-ruines-ani-savoir-faire-technique-outill.jpg",
-      "S03-10-ruines-ani-vie-materielle-gestes-quotidi.jpg",
+      "S03-08-boulangerie-domestique-ani-xie-s-cuisson.jpg",
+      "S03-09-maitre-sculpteur-ani-ciselant-entrelacs.jpg",
+      "S03-10-grand-pont-medieval-arche-unique-franchi.jpg",
       "S03-11-marchands-soie-persans-armeniens-voute-c.jpg",
       "S03-12-famille-tisserands-ani-grand-mere-teigna.jpg",
-      "S03-13-ruines-ani-vie-materielle-gestes-quotidi.jpg",
+      "S03-13-roi-gagik-ier-ses-maitres-uvre.jpg",
       "S03-14-galeries-souterraines-creusees-tuf-ani-p.jpg",
-      "S03-15-ruines-ani-reconstitution-documentaire-f.jpg"
+      "S03-15-hauteur-yeux-grande-artere-pavee-ani.jpg"
     ]
   },
   "S-05": {
@@ -134,31 +134,31 @@
       "S05-03-s-05-atelier-poterie-degraissant-coquill.jpg",
       "S05-04-s-05-conseil-dignitaires-salle-sommitale.jpg",
       "S05-05-s-05-porte-bastionnee-palissade-cahokia.jpg",
-      "S05-06-tertres-cahokia-savoir-faire-technique-o.jpg",
+      "S05-06-paysans-cahokia-travaillant-champs-mais.jpg",
       "S05-07-batisseurs-cahokia-tassant-paniers-osier.jpg",
-      "S05-08-tertres-cahokia-savoir-faire-technique-o.jpg",
+      "S05-08-artisans-cahokia-percant-perles-coquilla.jpg",
       "S05-09-foyer-domestique-cahokia-mouture-mais-ni.jpg",
       "S05-10-tertres-cahokia-artisans-batisseurs-uvre.jpg",
       "S05-11-aube-equinoxe-astronomes-cahokia-alignan.jpg",
       "S05-12-tertres-cahokia-transport-materiaux-voie.jpg",
       "S05-13-tertres-cahokia-vie-familiale-intergener.jpg",
       "S05-14-rassemblement-grand-plaza-nivelee-cahoki.jpg",
-      "S05-15-tertres-cahokia-reconstitution-documenta.jpg"
+      "S05-15-vue-immersive-depuis-terrasse-superieure.jpg"
     ]
   },
   "S-80": {
     "title": "Shibam",
-    "featuredCover": "media/sujets/S-80/S80-01-shibam-implantation-geographique-relief.jpg",
-    "featuredLabel": "Shibam : Implantation géographique, relief naturel et environnement d'époque",
+    "featuredCover": "media/sujets/S-80/S80-01-vie-familiale-etage-frais-maison-tour.jpg",
+    "featuredLabel": "Vie familiale a l'etage frais d'une maison-tour de Shibam : aine, mere enceinte, bebe et moucharabieh",
     "count": 10,
     "files": [
-      "S80-01-shibam-implantation-geographique-relief.jpg",
-      "S80-02-shibam-artisans-batisseurs-uvre-materiau.jpg",
+      "S80-01-vie-familiale-etage-frais-maison-tour.jpg",
+      "S80-02-moulage-sol-briques-terre-crue-paille.jpg",
       "S80-03-shibam-artisans-batisseurs-uvre-materiau.jpg",
-      "S80-04-vie-familiale-etage-frais-maison-tour.jpg",
-      "S80-05-shibam-vie-materielle-gestes-quotidiens.jpg",
+      "S80-04-shibam-artisans-batisseurs-uvre-materiau.jpg",
+      "S80-05-canaux-derivation-crues-saisonnieres-nou.jpg",
       "S80-06-caravane-dromadaires-anes-livrant-poutre.jpg",
-      "S80-07-shibam-vie-materielle-gestes-quotidiens.jpg",
+      "S80-07-puisage-eau-poulie-bois-remplissage-outr.jpg",
       "S80-08-maitre-macon-mu-allim-marchand-hadrami.jpg",
       "S80-09-cuisine-domestique-shibam-xvie-s-pain.jpg",
       "S80-10-s-80-scene-vie-materielle-activite.jpg"
@@ -168,7 +168,7 @@
     "title": "Red Bay · La lumière en baril",
     "featuredCover": "media/sujets/PE-RB-001/PERB001-01-hauteur-yeux-habitant-decouvrant-red-bay.jpg",
     "featuredLabel": "À hauteur d'yeux d'un habitant découvrant Red Bay · La lumière en baril en pleine vie (Red Bay, Labrador, détroit de Belle-Isle, XVIe siècle)",
-    "count": 15,
+    "count": 16,
     "files": [
       "PERB001-01-hauteur-yeux-habitant-decouvrant-red-bay.jpg",
       "PERB001-02-generations-reunies-red-bay-lumiere-bari.jpg",
@@ -184,7 +184,8 @@
       "PERB001-12-pe-rb-001-quai-depecage-bois.jpg",
       "PERB001-13-pe-rb-001-ecumage-refroidissement-huile.jpg",
       "PERB001-14-pe-rb-001-calage-barriques-cale.jpg",
-      "PERB001-15-pe-rb-001-testament-basque-lampe.jpg"
+      "PERB001-15-pe-rb-001-testament-basque-lampe.jpg",
+      "PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg"
     ]
   },
   "S-82": {
@@ -207,15 +208,15 @@
   },
   "S-83": {
     "title": "Grand Zimbabwe",
-    "featuredCover": "media/sujets/S-83/S83-01-grand-zimbabwe-savoir-faire-technique-ou.jpg",
-    "featuredLabel": "Grand Zimbabwe : Savoir-faire technique et outillage historique attesté",
+    "featuredCover": "media/sujets/S-83/S83-01-maitres-macons-shona-elevant-mortier-fri.jpg",
+    "featuredLabel": "Maitres macons Shona elevant sans mortier la frise en chevrons de la Grande Enceinte de Grand Zimbabwe",
     "count": 10,
     "files": [
-      "S83-01-grand-zimbabwe-savoir-faire-technique-ou.jpg",
-      "S83-02-maitres-macons-shona-elevant-mortier-fri.jpg",
+      "S83-01-maitres-macons-shona-elevant-mortier-fri.jpg",
+      "S83-02-extraction-thermique-granit-taille-percu.jpg",
       "S83-03-grand-zimbabwe-artisans-batisseurs-uvre.jpg",
       "S83-04-famille-shona-devant-maisons-circulaires.jpg",
-      "S83-05-grand-zimbabwe-vie-materielle-gestes-quo.jpg",
+      "S83-05-commerce-ocean-indien-grand-zimbabwe-per.jpg",
       "S83-06-dignitaires-cour-royale-tour-conique-por.jpg",
       "S83-07-s83-grand-zimbabwe-granit-xive.jpg",
       "S83-08-boeufs-sanga-porteurs-acheminant-vivres.jpg",
@@ -227,7 +228,7 @@
     "title": "Puits de sel et pipelines en bambou de Zigong",
     "featuredCover": "media/sujets/S-84/S84-01-artisans-bambou-zigong-ligaturant-calfan.jpg",
     "featuredLabel": "Artisans du bambou de Zigong ligaturant et calfant un pipeline au mastic d'huile de tung et chaux",
-    "count": 9,
+    "count": 11,
     "files": [
       "S84-01-artisans-bambou-zigong-ligaturant-calfan.jpg",
       "S84-02-grand-tambour-treuil-tire-buffles-eau.jpg",
@@ -237,7 +238,9 @@
       "S84-06-tube-puisage-bambou-geant-clapet-cuir.jpg",
       "S84-07-s84-zigong-puits-bambou-xviiie.jpg",
       "S84-08-chargement-paniers-sel-blanc-jonques-boi.jpg",
-      "S84-09-famille-sauniers-zigong-devant-halle-eva.jpg"
+      "S84-09-famille-sauniers-zigong-devant-halle-eva.jpg",
+      "S84-10-artisans-bambou-zigong-ligaturant-calfan.jpg",
+      "S84-11-chargement-paniers-sel-blanc-jonques-boi.jpg"
     ]
   },
   "S-85": {
@@ -300,11 +303,11 @@
     "count": 10,
     "files": [
       "S51-01-macons-grecs-ajustant-fil-plomb-blocs.jpg",
-      "S51-02-sanctuaire-oracle-delphes-savoir-faire-t.jpg",
+      "S51-02-bronziers-grecs-ciselant-assemblant-trep.jpg",
       "S51-03-adyton-temple-apollon-delphes-pythie-hau.jpg",
-      "S51-04-sanctuaire-oracle-delphes-vie-materielle.jpg",
+      "S51-04-procession-diplomatique-gravissant-voie.jpg",
       "S51-05-halte-pelerins-oliviers-delphes-galettes.jpg",
-      "S51-06-sanctuaire-oracle-delphes-vie-materielle.jpg",
+      "S51-06-stade-superieur-delphes-falaises-prepara.jpg",
       "S51-07-sanctuaire-oracle-delphes-transport-mate.jpg",
       "S51-08-sanctuaire-oracle-delphes-vie-familiale.jpg",
       "S51-09-vue-plongeante-hauteur-yeux-depuis-gradi.jpg",
@@ -313,12 +316,12 @@
   },
   "S-30": {
     "title": "Chute de Constantinople",
-    "featuredCover": "media/sujets/S-30/S30-01-coupe-vivante-triple-enceinte-theodosien.jpg",
-    "featuredLabel": "Coupe vivante de la triple enceinte théodosienne de Constantinople (1453) : fossé, avant-mur et chaînages de brique rouge",
+    "featuredCover": "media/sujets/S-30/S30-01-nuit-breche-lycus-mai-1453-habitants.jpg",
+    "featuredLabel": "Nuit sur la brèche du Lycus (mai 1453) : habitants, femmes et soldats rebouchant le rempart avec des tonneaux de terre",
     "count": 15,
     "files": [
-      "S30-01-coupe-vivante-triple-enceinte-theodosien.jpg",
-      "S30-02-nuit-breche-lycus-mai-1453-habitants.jpg",
+      "S30-01-nuit-breche-lycus-mai-1453-habitants.jpg",
+      "S30-02-coupe-vivante-triple-enceinte-theodosien.jpg",
       "S30-03-tailleurs-pierre-calibrant-gabarit-bois.jpg",
       "S30-04-chemin-ronde-saint-romain-constantin-xi.jpg",
       "S30-05-artilleurs-fondeurs-calant-gigantesque-b.jpg",
@@ -372,15 +375,15 @@
   },
   "S-07": {
     "title": "Centralia",
-    "featuredCover": "media/sujets/S-07/S07-01-centralia-implantation-geographique-reli.jpg",
-    "featuredLabel": "Centralia : Implantation géographique, relief naturel et environnement d'époque",
+    "featuredCover": "media/sujets/S-07/S07-01-centralia-vivante-1955-pennsylvanie-mais.jpg",
+    "featuredLabel": "Centralia vivante vers 1955 en Pennsylvanie : maisons en bois peintes, mineurs d'anthracite et chevalement charbonnier",
     "count": 10,
     "files": [
-      "S07-01-centralia-implantation-geographique-reli.jpg",
+      "S07-01-centralia-vivante-1955-pennsylvanie-mais.jpg",
       "S07-02-rues-centralia-annees-1950-mineurs-anthr.jpg",
-      "S07-03-centralia-implantation-geographique-reli.jpg",
+      "S07-03-centralia-aujourd-hui-reprise-foret-chem.jpg",
       "S07-04-mai-1962-lisiere-centralia-fumee-s.jpg",
-      "S07-05-centralia-savoir-faire-technique-outilla.jpg",
+      "S07-05-alerte-souterraine-1979-1981-controle-te.jpg",
       "S07-06-hiver-1979-centralia-ingenieurs-mines-me.jpg",
       "S07-07-derniers-hivers-habites-centralia-v-1982.jpg",
       "S07-08-centralia-vie-familiale-intergenerationn.jpg",
@@ -444,19 +447,19 @@
   },
   "S-11": {
     "title": "Pompéi",
-    "featuredCover": "media/sujets/S-11/S11-01-pompei-avant-cendre-implantation-geograp.jpg",
-    "featuredLabel": "Pompéi · Avant la cendre : Implantation géographique, relief naturel et environnement d'époque",
+    "featuredCover": "media/sujets/S-11/S11-01-carrefour-pave-pompei-hauts-blocs-passag.jpg",
+    "featuredLabel": "Carrefour pavé de Pompéi : hauts blocs de passage piétons entre les ornières de chars et fontaine publique nettoyant la rue",
     "count": 10,
     "files": [
-      "S11-01-pompei-avant-cendre-implantation-geograp.jpg",
+      "S11-01-carrefour-pave-pompei-hauts-blocs-passag.jpg",
       "S11-02-comptoir-rue-chaud-thermopolium-pompei-7.jpg",
       "S11-03-boulangerie-romaine-pistrinum-pompei-meu.jpg",
       "S11-04-interieur-chateau-eau-castellum-aquae-po.jpg",
-      "S11-05-pompei-avant-cendre-savoir-faire-techniq.jpg",
+      "S11-05-marchand-aulus-umbricius-scaurus-pompei.jpg",
       "S11-06-pompei-avant-cendre-artisans-batisseurs.jpg",
       "S11-07-pompei-avant-cendre-artisans-batisseurs.jpg",
       "S11-08-vie-familiale-atrium-peristyle-domus-pom.jpg",
-      "S11-09-pompei-avant-cendre-reconstitution-docum.jpg",
+      "S11-09-jour-marche-forum-dalle-pompei-magistrat.jpg",
       "S11-10-port-fluvial-pompei-sarno-dechargement-n.jpg"
     ]
   },
@@ -464,7 +467,7 @@
     "title": "Les lignes de Nazca",
     "featuredCover": "media/sujets/S-12/S12-01-plateau-desertique-pampa-jumana-perou-de.jpg",
     "featuredLabel": "Plateau desertique de la Pampa de Jumana au Perou devant les Andes",
-    "count": 10,
+    "count": 11,
     "files": [
       "S12-01-plateau-desertique-pampa-jumana-perou-de.jpg",
       "S12-02-arpenteurs-nasca-tendant-cordes-coton-au.jpg",
@@ -475,25 +478,26 @@
       "S12-07-potiers-nasca-peignant-engobes-mineraux.jpg",
       "S12-08-procession-rituelle-nasca-long-trapeze-f.jpg",
       "S12-09-caravane-lamas-repos-portant-mais-coton.jpg",
-      "S12-10-lumiere-rasante-aube-lignes-anciennes-pa.jpg"
+      "S12-10-lumiere-rasante-aube-lignes-anciennes-pa.jpg",
+      "S12-11-vue-depuis-collines-geoglyphe-colibri-pa.jpg"
     ]
   },
   "S-13": {
     "title": "Derinkuyu",
-    "featuredCover": "media/sujets/S-13/S13-01-s-13-coupe-architecturale-souterraine-de.jpg",
-    "featuredLabel": "S 13 F11 coupe architecturale souterraine Derinkuyu",
+    "featuredCover": "media/sujets/S-13/S13-01-s-13-chapelle-cruciforme-tuf-derinkuyu.jpg",
+    "featuredLabel": "S 13 F12 chapelle cruciforme tuf Derinkuyu IXe s",
     "count": 15,
     "files": [
-      "S13-01-s-13-coupe-architecturale-souterraine-de.jpg",
-      "S13-02-s-13-chapelle-cruciforme-tuf-derinkuyu.jpg",
+      "S13-01-s-13-chapelle-cruciforme-tuf-derinkuyu.jpg",
+      "S13-02-s-13-coupe-architecturale-souterraine-de.jpg",
       "S13-03-s-13-cuisine-souterraine-four-tandir.jpg",
       "S13-04-s-13-veilleur-oeilleton-porte-meule.jpg",
       "S13-05-s-13-plateau-cappadoce-puits-aeration.jpg",
-      "S13-06-derinkuyu-cite-souterraine-savoir-faire.jpg",
+      "S13-06-mineurs-tailleurs-cappadociens-excavant.jpg",
       "S13-07-verrouillage-niveau-derinkuyu-ixe-s-deux.jpg",
       "S13-08-pied-grand-puits-vertical-55-metres.jpg",
       "S13-09-premier-sol-derinkuyu-surface-etables-ta.jpg",
-      "S13-10-derinkuyu-cite-souterraine-vie-materiell.jpg",
+      "S13-10-tubes-acoustiques-verticaux-perces-roc-p.jpg",
       "S13-11-chambre-provisions-pressoir-souterrain-d.jpg",
       "S13-12-derinkuyu-cite-souterraine-transport-mat.jpg",
       "S13-13-famille-refugiee-calme-chambre-familiale.jpg",
@@ -576,7 +580,7 @@
     "title": "Bagan",
     "featuredCover": "media/sujets/S-19/S19-01-boucle-fleuve-irrawaddy-plaine-semi-arid.jpg",
     "featuredLabel": "Boucle du fleuve Irrawaddy et plaine semi-aride de Bagan ponctuee de palmiers a sucre (XIIe s.)",
-    "count": 10,
+    "count": 11,
     "files": [
       "S19-01-boucle-fleuve-irrawaddy-plaine-semi-arid.jpg",
       "S19-02-maitre-architecte-birman-moines-robe-ocr.jpg",
@@ -587,7 +591,8 @@
       "S19-07-paysans-bagan-entretenant-canaux-bassins.jpg",
       "S19-08-atelier-familial-laque-birmane-bambou-tr.jpg",
       "S19-09-charrettes-zebus-repos-barques-teck-irra.jpg",
-      "S19-10-aube-doree-brume-fluviale-fleches-ancien.jpg"
+      "S19-10-aube-doree-brume-fluviale-fleches-ancien.jpg",
+      "S19-11-pose-plaques-terre-cuite-vernissee-verte.jpg"
     ]
   },
   "S-20": {
@@ -664,7 +669,7 @@
     "title": "Grand Bond en avant",
     "featuredCover": "media/sujets/S-24/S24-01-plaine-agricole-henan-1958-villages-terr.jpg",
     "featuredLabel": "Plaine agricole du Henan en 1958 : villages en terre battue et parcelles",
-    "count": 10,
+    "count": 11,
     "files": [
       "S24-01-plaine-agricole-henan-1958-villages-terr.jpg",
       "S24-02-paysans-maconnant-petits-fourneaux-coniq.jpg",
@@ -675,7 +680,8 @@
       "S24-07-cantine-collective-commune-rurale-grands.jpg",
       "S24-08-battage-pesee-gerbes-ble-aire-terre.jpg",
       "S24-09-creche-rurale-cour-ferme-pendant-travail.jpg",
-      "S24-10-vestiges-petit-fourneau-rural-argile-env.jpg"
+      "S24-10-vestiges-petit-fourneau-rural-argile-env.jpg",
+      "S24-11-vestiges-petit-fourneau-rural-argile-env.jpg"
     ]
   },
   "S-25": {
@@ -892,7 +898,7 @@
     "title": "Le fer et les sociétés",
     "featuredCover": "media/sujets/S-36/S36-01-affleurement-minerai-fer-rouge-anatolie.jpg",
     "featuredLabel": "Affleurement de minerai de fer rouge en Anatolie",
-    "count": 10,
+    "count": 11,
     "files": [
       "S36-01-affleurement-minerai-fer-rouge-anatolie.jpg",
       "S36-02-forgeron-devant-bas-fourneau-conique-arg.jpg",
@@ -903,7 +909,8 @@
       "S36-07-trempe-soc-araire-faucille-fer.jpg",
       "S36-08-laboureur-ouvrant-sol-lourd-araire-soc.jpg",
       "S36-09-atelier-villageois-haches-ciseaux-outils.jpg",
-      "S36-10-bas-fourneau-argile-refroidi-outils-aube.jpg"
+      "S36-10-bas-fourneau-argile-refroidi-outils-aube.jpg",
+      "S36-11-laboureur-ouvrant-sol-lourd-araire-soc.jpg"
     ]
   },
   "S-37": {
@@ -946,7 +953,7 @@
     "title": "Guano du Pérou",
     "featuredCover": "media/sujets/S-39/S39-01-iles-rocheuses-chincha-couvertes-epaisse.jpg",
     "featuredLabel": "Iles rocheuses Chincha couvertes d'epaisses strates blanches de guano (1860)",
-    "count": 10,
+    "count": 11,
     "files": [
       "S39-01-iles-rocheuses-chincha-couvertes-epaisse.jpg",
       "S39-02-contremaitre-ouvriers-pics-pelles-terras.jpg",
@@ -957,7 +964,8 @@
       "S39-07-mise-sacs-jute-pesee-engrais-quai.jpg",
       "S39-08-dechargement-sacs-guano-peruvien-port-ag.jpg",
       "S39-09-paysan-xixe-siecle-epandant-guano-main.jpg",
-      "S39-10-oiseaux-marins-cormorans-guanay-falaises.jpg"
+      "S39-10-oiseaux-marins-cormorans-guanay-falaises.jpg",
+      "S39-11-paysan-xixe-siecle-epandant-guano-main.jpg"
     ]
   },
   "S-40": {
@@ -1050,6 +1058,145 @@
       "S44-10-amphores-etrier-trepieds-bronze-grotte-i.jpg"
     ]
   },
+  "S-45": {
+    "title": "Guerre de Troie",
+    "featuredCover": "media/sujets/S-45/S45-01-tertre-troie-dominant-scamandre.jpg",
+    "featuredLabel": "Tertre de Troie dominant le Scamandre",
+    "count": 10,
+    "files": [
+      "S45-01-tertre-troie-dominant-scamandre.jpg",
+      "S45-02-bastion-incline-calcaire-troie-vi.jpg",
+      "S45-03-rampe-dallee-porte-troie-vi.jpg",
+      "S45-04-casque-mycenien-defenses-sanglier.jpg",
+      "S45-05-boucliers-cuir-huit-lances.jpg",
+      "S45-06-nefs-tirees-galets-rivage.jpg",
+      "S45-07-coulee-pointes-lance-bronze.jpg",
+      "S45-08-pithoi-enterres-sols-troyens.jpg",
+      "S45-09-poutres-cedre-calcinees-briques-apres-si.jpg",
+      "S45-10-tranchee-archeologique-neuf-strates-pier.jpg"
+    ]
+  },
+  "S-46": {
+    "title": "Minotaure et palais de Cnossos",
+    "featuredCover": "media/sujets/S-46/S46-01-palais-cnossos-parmi-oliviers.jpg",
+    "featuredLabel": "Palais de Cnossos parmi les oliviers",
+    "count": 10,
+    "files": [
+      "S46-01-palais-cnossos-parmi-oliviers.jpg",
+      "S46-02-puits-lumiere-couloirs-gypse.jpg",
+      "S46-03-colonnes-rouges-evasees-base-gypse.jpg",
+      "S46-04-cornes-consecration-calcaire.jpg",
+      "S46-05-signe-labrys-grave-bloc-gypse.jpg",
+      "S46-06-acrobates-saut-taureau-cour.jpg",
+      "S46-07-fresquiste-enduit-chaux-frais.jpg",
+      "S46-08-couloir-magasins-grands-pithoi.jpg",
+      "S46-09-conduites-hydrauliques-minoennes-terre-c.jpg",
+      "S46-10-salle-trone-gypse-sculpte-fresque-griffo.jpg"
+    ]
+  },
+  "S-47": {
+    "title": "Atlantide",
+    "featuredCover": "media/sujets/S-47/S47-01-falaises-volcaniques-thera-egee.jpg",
+    "featuredLabel": "Falaises volcaniques de Thera sur l'Egee",
+    "count": 11,
+    "files": [
+      "S47-01-falaises-volcaniques-thera-egee.jpg",
+      "S47-02-philosophes-grecs-oliviers.jpg",
+      "S47-03-loges-trieres-pierre-piree.jpg",
+      "S47-04-port-insulaire-volcanique-age-bronze.jpg",
+      "S47-05-maisons-trois-etages-akrotiri.jpg",
+      "S47-06-fresque-navale-flottille-egeenne.jpg",
+      "S47-07-cendres-ponce-terrasses-antiques.jpg",
+      "S47-08-quai-antique-pierre-eau-claire.jpg",
+      "S47-09-fouille-degageant-jarres-peintes-tephra.jpg",
+      "S47-10-papyrus-grec-timee-compas-bronze-table.jpg",
+      "S47-11-philosophes-grecs-oliviers.jpg"
+    ]
+  },
+  "S-48": {
+    "title": "Douze travaux d’Héraclès",
+    "featuredCover": "media/sujets/S-48/S48-01-galeries-cyclopeennes-calcaire-citadelle.jpg",
+    "featuredLabel": "Galeries cyclopeennes en calcaire de la citadelle de Tirynthe",
+    "count": 10,
+    "files": [
+      "S48-01-galeries-cyclopeennes-calcaire-citadelle.jpg",
+      "S48-02-vallee-rocheuse-grottes-calcaires-nemee.jpg",
+      "S48-03-sources-roseaux-marais-antiques-lerne-ar.jpg",
+      "S48-04-bassin-lac-stymphale-canal-antique-drain.jpg",
+      "S48-05-sculpteur-grec-taillant-ciseau-metope-ma.jpg",
+      "S48-06-peintre-ceramiste-decorant-amphore-figur.jpg",
+      "S48-07-portique-dorique-autel-pierre-sanctuaire.jpg",
+      "S48-08-athletes-entrainement-piste-terre-battue.jpg",
+      "S48-09-offrandes-bronze-sanctuaire-massue-votiv.jpg",
+      "S48-10-relief-marbre-patine-travaux-lumiere-ras.jpg"
+    ]
+  },
+  "S-49": {
+    "title": "Mont Olympe et dieux grecs",
+    "featuredCover": "media/sujets/S-49/S49-01-cretes-calcaires-mont-olympe-percant-mer.jpg",
+    "featuredLabel": "Cretes calcaires du mont Olympe perçant une mer de nuages a l'aube",
+    "count": 11,
+    "files": [
+      "S49-01-cretes-calcaires-mont-olympe-percant-mer.jpg",
+      "S49-02-gorges-boisees-torrent-clair-enipeas-pen.jpg",
+      "S49-03-voie-sacree-dallee-pierre-sanctuaire-dio.jpg",
+      "S49-04-autel-grec-pierre-taille-plein-air.jpg",
+      "S49-05-procession-pelerins-chiton-lin-portant-c.jpg",
+      "S49-06-libation-huile-vin-versees-autel-calcair.jpg",
+      "S49-07-ex-voto-panhelleniques-trepieds-bronze-f.jpg",
+      "S49-08-atelier-sculpteur-polissant-statue-marbr.jpg",
+      "S49-09-nuages-orage-rayons-obliques-paroi-sommi.jpg",
+      "S49-10-steles-votives-grecques-gravees-herbe-sa.jpg",
+      "S49-11-atelier-sculpteur-polissant-statue-marbr.jpg"
+    ]
+  },
+  "S-50": {
+    "title": "Hadès et monde souterrain",
+    "featuredCover": "media/sujets/S-50/S50-01-eaux-emeraude-fleuve-acheron-sortant-gor.jpg",
+    "featuredLabel": "Eaux emeraude du fleuve Acheron sortant d'une gorge calcaire brumeuse",
+    "count": 20,
+    "files": [
+      "S50-01-eaux-emeraude-fleuve-acheron-sortant-gor.jpg",
+      "S50-02-barque-antique-bois-fond-plat-glissant.jpg",
+      "S50-03-murs-appareil-polygonal-calcaire-nekroma.jpg",
+      "S50-04-couloir-labyrinthe-pierre-seche-menant-s.jpg",
+      "S50-05-crypte-souterraine-pierre-arcs-cintres-n.jpg",
+      "S50-06-chaudrons-bronze-jarres-offrandes-orge-m.jpg",
+      "S50-07-allee-funeraire-bordee-steles-marbre-cer.jpg",
+      "S50-08-depot-lecythes-fond-blanc-grenade-marche.jpg",
+      "S50-09-obole-argent-attique-fine-lamelle-or.jpg",
+      "S50-10-torche-resine-eclairee-entree-caverne-ca.jpg",
+      "S50-11-eaux-emeraude-fleuve-acheron-sortant-gor.jpg",
+      "S50-12-barque-antique-bois-fond-plat-glissant.jpg",
+      "S50-13-murs-appareil-polygonal-calcaire-nekroma.jpg",
+      "S50-14-couloir-labyrinthe-pierre-seche-menant-s.jpg",
+      "S50-15-crypte-souterraine-pierre-arcs-cintres-n.jpg",
+      "S50-16-chaudrons-bronze-jarres-offrandes-orge-m.jpg",
+      "S50-17-allee-funeraire-bordee-steles-marbre-cer.jpg",
+      "S50-18-depot-lecythes-fond-blanc-grenade-marche.jpg",
+      "S50-19-obole-argent-attique-fine-lamelle-or.jpg",
+      "S50-20-torche-resine-eclairee-entree-caverne-ca.jpg"
+    ]
+  },
+  "S-52": {
+    "title": "Prométhée et le feu",
+    "featuredCover": "media/sujets/S-52/S52-01-hautes-falaises-rocheuses-caucase-aube-f.jpg",
+    "featuredLabel": "Hautes falaises rocheuses du Caucase sous l'aube froide",
+    "count": 11,
+    "files": [
+      "S52-01-hautes-falaises-rocheuses-caucase-aube-f.jpg",
+      "S52-02-tige-seche-ferule-geante-narthex-conserv.jpg",
+      "S52-03-foyer-domestique-grec-antique-argile-bat.jpg",
+      "S52-04-soufflets-doubles-peau-chevre-attisant-b.jpg",
+      "S52-05-bronziers-grecs-coulant-bronze-fusion-cr.jpg",
+      "S52-06-martelage-feuille-bronze-enclume-pierre.jpg",
+      "S52-07-enfournement-amphores-crues-grand-four-v.jpg",
+      "S52-08-regard-cuisson-rougeoyant-four-potier-an.jpg",
+      "S52-09-coureur-grec-portant-flambeau-resine-lor.jpg",
+      "S52-10-lampe-huile-terre-cuite-vernissee-noire.jpg",
+      "S52-11-tige-seche-ferule-geante-narthex-conserv.jpg"
+    ]
+  },
   "S-56": {
     "title": "Pyramides d’Égypte",
     "featuredCover": "media/sujets/S-56/S56-01-port-royal-crue-pied-gizeh-v.jpg",
@@ -1072,7 +1219,7 @@
     "title": "Aqueducs romains",
     "featuredCover": "media/sujets/S-57/S57-01-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
     "featuredLabel": "Ingénieurs arpenteurs romains réglant la pente millimétrique de l'aqueduc de Nîmes avec le grand niveau à eau (chorobate)",
-    "count": 10,
+    "count": 11,
     "files": [
       "S57-01-ingenieurs-arpenteurs-romains-reglant-pe.jpg",
       "S57-02-aqueducs-romains-artisans-batisseurs-uvr.jpg",
@@ -1083,7 +1230,8 @@
       "S57-07-deux-siecles-usage-ouvriers-aquarii-desc.jpg",
       "S57-08-pause-midi-tailleurs-pierre-pont-gard.jpg",
       "S57-09-arrivee-triomphale-nimes-castellum-divis.jpg",
-      "S57-10-quartier-nemausus-famille-gallo-romaine.jpg"
+      "S57-10-quartier-nemausus-famille-gallo-romaine.jpg",
+      "S57-11-ingenieurs-arpenteurs-romains-reglant-pe.jpg"
     ]
   },
   "S-58": {
@@ -1148,7 +1296,7 @@
     "files": [
       "S61-01-ingenieurs-arpenteurs-romains-mensores-t.jpg",
       "S61-02-coupe-vivante-chantier-routier-romain-qu.jpg",
-      "S61-03-routes-romaines-savoir-faire-technique-o.jpg",
+      "S61-03-paveurs-romains-silicarii-taillant-cisea.jpg",
       "S61-04-routes-romaines-artisans-batisseurs-uvre.jpg",
       "S61-05-circulation-grande-voie-romaine-courrier.jpg",
       "S61-06-cour-relais-routier-imperial-mansio-char.jpg",
@@ -1183,20 +1331,20 @@
   },
   "S-63": {
     "title": "Qanats persans",
-    "featuredCover": "media/sujets/S-63/S63-01-qanats-persans-savoir-faire-technique-ou.jpg",
-    "featuredLabel": "Les qanats persans : Savoir-faire technique et outillage historique attesté",
+    "featuredCover": "media/sujets/S-63/S63-01-puisatiers-persans-muqannis-remontant-de.jpg",
+    "featuredLabel": "Puisatiers persans (muqannis) remontant les déblais au treuil en bois (charkh) sur un alignement de puits de qanat (XVIIe s.)",
     "count": 10,
     "files": [
-      "S63-01-qanats-persans-savoir-faire-technique-ou.jpg",
+      "S63-01-puisatiers-persans-muqannis-remontant-de.jpg",
       "S63-02-galerie-souterraine-qanat-persan-maitre.jpg",
-      "S63-03-qanats-persans-savoir-faire-technique-ou.jpg",
-      "S63-04-qanats-persans-reconstitution-documentai.jpg",
+      "S63-03-outillage-traditionnel-muqannis-persans.jpg",
+      "S63-04-moulin-grain-souterrain-asiab-construit.jpg",
       "S63-05-climatisation-naturelle-yazd-eau-glacee.jpg",
       "S63-06-bouche-qanat-mazhar-gardien-eau-mirab.jpg",
       "S63-07-qanats-persans-transport-materiaux-voies.jpg",
       "S63-08-repas-familial-verger-irrigue-qanat-pain.jpg",
       "S63-09-qanats-persans-vie-familiale-intergenera.jpg",
-      "S63-10-qanats-persans-reconstitution-documentai.jpg"
+      "S63-10-contraste-saisissant-depuis-colline-lign.jpg"
     ]
   },
   "S-64": {
@@ -1219,12 +1367,12 @@
   },
   "S-65": {
     "title": "Chauffage",
-    "featuredCover": "media/sujets/S-65/S65-01-abattage-fendage-coin-fer-charroi-steres.jpg",
-    "featuredLabel": "Abattage, fendage au coin de fer et charroi des stères de bois sur traîneau à bœufs (XVe s.)",
+    "featuredCover": "media/sujets/S-65/S65-01-foyer-central-ouvert-cheminee-maison-hal.jpg",
+    "featuredLabel": "Foyer central ouvert sans cheminée dans une maison-halle à charpente de chêne (v. 1400)",
     "count": 10,
     "files": [
-      "S65-01-abattage-fendage-coin-fer-charroi-steres.jpg",
-      "S65-02-foyer-central-ouvert-cheminee-maison-hal.jpg",
+      "S65-01-foyer-central-ouvert-cheminee-maison-hal.jpg",
+      "S65-02-abattage-fendage-coin-fer-charroi-steres.jpg",
       "S65-03-poele-masse-faience-verte-kachelofen-ban.jpg",
       "S65-04-coupe-architecturale-comparee-deperditio.jpg",
       "S65-05-ramoneur-herisson-cannes-livraison-bois.jpg",
@@ -1239,7 +1387,7 @@
     "title": "Éclairage",
     "featuredCover": "media/sujets/S-66/S66-01-atelier-romain-moulant-lampes-huile-terr.jpg",
     "featuredLabel": "Atelier romain moulant des lampes a huile en terre cuite a bec",
-    "count": 10,
+    "count": 11,
     "files": [
       "S66-01-atelier-romain-moulant-lampes-huile-terr.jpg",
       "S66-02-remplissage-lampe-bronze-huile-olive-mec.jpg",
@@ -1250,7 +1398,8 @@
       "S66-07-installation-reverbere-huile-reflecteur.jpg",
       "S66-08-allumeur-reverberes-tricorne-hissant-sa.jpg",
       "S66-09-veillee-paysanne-coin-atre-eclairee-lamp.jpg",
-      "S66-10-evolution-table-bois-lampe-argile-bougeo.jpg"
+      "S66-10-evolution-table-bois-lampe-argile-bougeo.jpg",
+      "S66-11-artisan-chandelier-trempant-meches-coton.jpg"
     ]
   },
   "S-67": {
@@ -1391,14 +1540,14 @@
       "S74-05-s-74-secheresse-aguada-assechee-tikal.jpg",
       "S74-06-averse-tropicale-tikal-viiie-s-ruisselle.jpg",
       "S74-07-ingenieurs-hydrauliciens-mayas-entretena.jpg",
-      "S74-08-mayas-maitrise-eau-savoir-faire-techniqu.jpg",
+      "S74-08-artisans-mayas-debitant-lames-prismatiqu.jpg",
       "S74-09-cuisine-familiale-maya-viiie-s-mouture.jpg",
       "S74-10-mayas-maitrise-eau-transport-materiaux-v.jpg",
       "S74-11-jardins-intensifs-buttes-drainees-bajos.jpg",
       "S74-12-mayas-maitrise-eau-vie-familiale-interge.jpg",
-      "S74-13-mayas-maitrise-eau-reconstitution-docume.jpg",
+      "S74-13-scribe-astronome-cour-royale-tikal-peign.jpg",
       "S74-14-citerne-domestique-souterraine-forme-bou.jpg",
-      "S74-15-mayas-maitrise-eau-reconstitution-docume.jpg"
+      "S74-15-vue-immersive-lever-soleil-cretes-peinte.jpg"
     ]
   },
   "S-75": {
@@ -1413,11 +1562,11 @@
       "S75-04-s-75-atelier-fondeurs-bronze-cire.jpg",
       "S75-05-s-75-pont-laterite-arches-encorbellement.jpg",
       "S75-06-ingenieurs-ouvriers-khmers-reglant-dever.jpg",
-      "S75-07-angkor-empire-hydraulique-khmer-implanta.jpg",
+      "S75-07-extraction-laterite-tendre-humide-blocs.jpg",
       "S75-08-flottage-bloc-gres-carrieres-monts-kulen.jpg",
-      "S75-09-angkor-empire-hydraulique-khmer-savoir-f.jpg",
+      "S75-09-tailleurs-pierre-khmers-rodant-deux-bloc.jpg",
       "S75-10-repas-familial-khmer-maison-pilotis-angk.jpg",
-      "S75-11-angkor-empire-hydraulique-khmer-savoir-f.jpg",
+      "S75-11-pecheurs-khmers-relevant-grandes-nasses.jpg",
       "S75-12-maitres-sculpteurs-khmers-ciselant-bas-r.jpg",
       "S75-13-famille-khmere-repiquant-riz-parcelle-ir.jpg",
       "S75-14-cortege-dignitaire-khmer-parasol-soie-cr.jpg",
@@ -1478,15 +1627,15 @@
       "S78-05-s-78-banquet-sacre-triclinium-peint.jpg",
       "S78-06-hydrauliciens-nabateens-scellant-mortier.jpg",
       "S78-07-barrage-nabateen-pierre-taille-detournan.jpg",
-      "S78-08-nabateens-maitres-eau-desert-implantatio.jpg",
-      "S78-09-nabateens-maitres-eau-desert-savoir-fair.jpg",
+      "S78-08-hydrauliciens-nabateens-scellant-mortier.jpg",
+      "S78-09-repas-maison-cour-nabateenne-pain-plat.jpg",
       "S78-10-tailleurs-nabateens-sculptant-facade-mon.jpg",
       "S78-11-grande-caravane-dromadaires-charges-sacs.jpg",
       "S78-12-marchand-aromates-potier-petra-resine-en.jpg",
-      "S78-13-nabateens-maitres-eau-desert-vie-materie.jpg",
+      "S78-13-agriculture-ruissellement-autour-petra-m.jpg",
       "S78-14-grand-jardin-bassin-plaisance-petra-pavi.jpg",
       "S78-15-nabateens-maitres-eau-desert-vie-familia.jpg",
-      "S78-16-nabateens-maitres-eau-desert-reconstitut.jpg"
+      "S78-16-vue-immersive-voyageur-ier-siecle-debouc.jpg"
     ]
   },
   "S-79": {
@@ -1496,14 +1645,14 @@
     "count": 10,
     "files": [
       "S79-01-carriere-neolithique-preceramique-gobekl.jpg",
-      "S79-02-gobekli-tepe-avant-agriculture-savoir-fa.jpg",
+      "S79-02-tailleurs-lithiques-faconnant-pression-b.jpg",
       "S79-03-centaines-chasseurs-cueilleurs-calant-hi.jpg",
       "S79-04-gobekli-tepe-avant-agriculture-artisans.jpg",
       "S79-05-grand-festin-chantier-poterie-v-9500.jpg",
       "S79-06-gobekli-tepe-avant-agriculture-artisans.jpg",
       "S79-07-enceinte-achevee-son-sol-etanche-terrazz.jpg",
       "S79-08-campement-saisonnier-clans-reunis-gobekl.jpg",
-      "S79-09-gobekli-tepe-avant-agriculture-reconstit.jpg",
+      "S79-09-rencontre-inter-clans-autour-enceintes-g.jpg",
       "S79-10-vue-large-depuis-haute-crete-blanche.jpg"
     ]
   },
@@ -1514,22 +1663,22 @@
     "count": 10,
     "files": [
       "S81-01-maitres-macons-chacoans-assemblant-appar.jpg",
-      "S81-02-pueblo-bonito-savoir-faire-technique-out.jpg",
+      "S81-02-atelier-joailliers-pueblo-bonito-taille.jpg",
       "S81-03-transport-pied-80-kilometres-colonne-por.jpg",
       "S81-04-pueblo-bonito-artisans-batisseurs-uvre-m.jpg",
       "S81-05-solstice-ete-chaco-canyon-poignard-lumie.jpg",
-      "S81-06-pueblo-bonito-vie-materielle-gestes-quot.jpg",
+      "S81-06-captage-averse-ete-pied-falaises-chaco.jpg",
       "S81-07-salle-meules-pueblo-bonito-femmes-moulan.jpg",
-      "S81-08-pueblo-bonito-reconstitution-documentair.jpg",
+      "S81-08-rassemblement-saisonnier-amphitheatre-pu.jpg",
       "S81-09-pueblo-bonito-vie-familiale-intergenerat.jpg",
-      "S81-10-pueblo-bonito-reconstitution-documentair.jpg"
+      "S81-10-perspective-interieure-enfilade-celebres.jpg"
     ]
   },
   "S-87": {
     "title": "Metepenagiag et les barrages à saumon mi'kmaq",
     "featuredCover": "media/sujets/S-87/S87-01-site-naturel-metepenagiag-confluent-deux.jpg",
     "featuredLabel": "Site naturel de Metepenagiag au confluent des deux branches de la Miramichi avant la montee du saumon (v. 500 av. n. e.)",
-    "count": 29,
+    "count": 30,
     "files": [
       "S87-01-site-naturel-metepenagiag-confluent-deux.jpg",
       "S87-02-aines-maitres-peche-mi-kmaq-observant.jpg",
@@ -1559,7 +1708,8 @@
       "S87-26-conservation-hiver-metepenagiag-filets-s.jpg",
       "S87-27-vie-familiale-wigwam-ecorce-bouleau-mete.jpg",
       "S87-28-carrefour-fluvial-mi-kma-ki-canots.jpg",
-      "S87-29-trois-mille-ans-presence-continue-haute.jpg"
+      "S87-29-trois-mille-ans-presence-continue-haute.jpg",
+      "S87-30-trois-mille-ans-presence-continue-haute.jpg"
     ]
   },
   "S-88": {
@@ -1604,7 +1754,7 @@
     "title": "L'Anse aux Meadows · La forge de tourbe",
     "featuredCover": "media/sujets/S-89/S89-01-site-naturel-epaves-bay-terre-neuve.jpg",
     "featuredLabel": "Site naturel d'Epaves Bay a Terre-Neuve vers 1021 : terrasse herbeuse subarctique et detroit",
-    "count": 10,
+    "count": 12,
     "files": [
       "S89-01-site-naturel-epaves-bay-terre-neuve.jpg",
       "S89-02-explorateurs-scandinaves-charpentier-nor.jpg",
@@ -1615,7 +1765,9 @@
       "S89-07-charpentiers-marine-nordiques-reparant-b.jpg",
       "S89-08-interieur-habite-halle-tourbe-1021-foyer.jpg",
       "S89-09-transport-maritime-nordique-chargement-k.jpg",
-      "S89-10-memoire-vivante-anse-meadows-bourrelets.jpg"
+      "S89-10-memoire-vivante-anse-meadows-bourrelets.jpg",
+      "S89-11-site-naturel-epaves-bay-terre-neuve.jpg",
+      "S89-12-charpentiers-marine-nordiques-reparant-b.jpg"
     ]
   },
   "S-90": {
@@ -1876,7 +2028,7 @@
     "title": "S-102",
     "featuredCover": "media/sujets/S-102/S102-01-mayence-1450-maisons-colombages-ateliers.jpg",
     "featuredLabel": "Mayence vers 1450 : maisons a colombages et ateliers d'orfevres pres du Rhin",
-    "count": 10,
+    "count": 11,
     "files": [
       "S102-01-mayence-1450-maisons-colombages-ateliers.jpg",
       "S102-02-johannes-gutenberg-examinant-matrice-cui.jpg",
@@ -1887,7 +2039,8 @@
       "S102-07-tirage-feuille-bible-42-lignes-controle.jpg",
       "S102-08-sechage-feuilles-papier-chiffon-suspendu.jpg",
       "S102-09-enluminure-manuelle-lettrines-rouges-ble.jpg",
-      "S102-10-heritage-gutenberg-page-bible-1455-carac.jpg"
+      "S102-10-heritage-gutenberg-page-bible-1455-carac.jpg",
+      "S102-11-s102-05-casse-typographique-bois-composi.jpg"
     ]
   },
   "S-103": {
