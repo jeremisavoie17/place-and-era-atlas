@@ -12,15 +12,15 @@ const PLACES = [
     eraKey: 'renaissance',
     baseHearts: 64,
     keywords: 'eau fontaine pompe gravite tivoli italie renaissance orgue hydraulique pression tunnel aniene water fountain pump gravity organ',
-    map2dDriveId: 'media/sujets/EP-01/EP01-01-carte-ancienne-italie-ortelius-1579.jpg',
-    relief3dDriveId: 'media/sujets/EP-01/EP01-10-grands-jets-alimentes-seule-gravite.jpg',
+    map2dDriveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg',
+    relief3dDriveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg',
     shots: [
-      { driveId: 'media/sujets/EP-01/EP01-04-versant-escarpe-tivoli-avant-jardins.jpg', code: 'Tivoli · Relief', labelFr: 'Le versant escarpé de Tivoli (1550)', labelEn: 'Steep Slope of Tivoli (1550)' },
-      { driveId: 'media/sujets/EP-01/EP01-01-carte-ancienne-italie-ortelius-1579.jpg', code: 'Carte · 1579', labelFr: "Carte ancienne d'Italie (Ortelius, 1579)", labelEn: 'Antique Map of Italy (Ortelius, 1579)' },
-      { driveId: 'media/sujets/EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg', code: 'Le Cardinal', labelFr: 'Hippolyte II d’Este face au relief abrupt', labelEn: 'Cardinal Ippolito II Facing the Slope' },
-      { driveId: 'media/sujets/EP-01/EP01-09-allee-cent-fontaines-renaissance.jpg', code: 'Cento Fontane', labelFr: "L'Allée des Cent Fontaines", labelEn: 'Alley of a Hundred Fountains' },
-      { driveId: 'media/sujets/EP-01/EP01-10-grands-jets-alimentes-seule-gravite.jpg', code: 'Gravité · Sans pompe', labelFr: 'Grands jets alimentés par la seule gravité', labelEn: 'Grand Jets Powered by Gravity Alone' },
-      { driveId: 'media/sujets/EP-01/EP01-15-michel-montaigne-tivoli-1581.jpg', code: 'Montaigne · 1581', labelFr: 'Michel de Montaigne à Tivoli (1581)', labelEn: 'Michel de Montaigne in Tivoli (1581)' }
+      { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Tivoli · Relief', labelFr: 'Le versant escarpé de Tivoli (1550)', labelEn: 'Steep Slope of Tivoli (1550)' },
+      { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Carte · 1579', labelFr: "Carte ancienne d'Italie (Ortelius, 1579)", labelEn: 'Antique Map of Italy (Ortelius, 1579)' },
+      { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Le Cardinal', labelFr: 'Hippolyte II d’Este face au relief abrupt', labelEn: 'Cardinal Ippolito II Facing the Slope' },
+      { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Cento Fontane', labelFr: "L'Allée des Cent Fontaines", labelEn: 'Alley of a Hundred Fountains' },
+      { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Gravité · Sans pompe', labelFr: 'Grands jets alimentés par la seule gravité', labelEn: 'Grand Jets Powered by Gravity Alone' },
+      { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Montaigne · 1581', labelFr: 'Michel de Montaigne à Tivoli (1581)', labelEn: 'Michel de Montaigne in Tivoli (1581)' }
     ],
     fr: {
       collection: 'Grandes prouesses humaines',

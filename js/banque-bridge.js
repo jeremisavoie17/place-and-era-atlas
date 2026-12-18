@@ -17975,8 +17975,8 @@ const EXTRA_SHOTS = {
       "featured": false,
       "stage": "2 - Personnages & Visionnaires",
       "pixelType": "Reconstitution HD",
-      "labelFr": "Le cardinal et commanditaire contemple le paysage toscan avant l'aménagement monumental des jardins de Tivoli.",
-      "labelEn": "Le cardinal et commanditaire contemple le paysage toscan avant l'aménagement monumental des jardins de Tivoli."
+      "labelFr": "Le cardinal et commanditaire contemple le relief abrupt de Tivoli dans le Latium avant l'aménagement monumental des jardins de Tivoli.",
+      "labelEn": "Le cardinal et commanditaire contemple le relief abrupt de Tivoli dans le Latium avant l'aménagement monumental des jardins de Tivoli."
     },
     {
       "driveId": "media/sujets/EP-01/EP01-03-cette-medaille-bronze-commemore-cardinal.jpg",
@@ -18001,21 +18001,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Ce portrait d'époque représente l'architecte Pirro Ligorio, concepteur visionnaire des fontaines et jardins."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-05-portrait-grave-philosophe-voyageur-miche.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-05-portrait-grave-philosophe-voyageur-miche.jpg",
-      "code": "05 · Portrait gravé",
-      "fileName": "EP01-05-portrait-grave-philosophe-voyageur-miche.jpg",
-      "featured": false,
-      "stage": "2 - Personnages & Visionnaires",
-      "pixelType": "Archive >100 ans",
-      "labelFr": "Portrait gravé du philosophe et voyageur Michel de Montaigne témoignant des jardins de l'époque.",
-      "labelEn": "Portrait gravé du philosophe et voyageur Michel de Montaigne témoignant des jardins de l'époque."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-06-architecte-pirro-ligorio-examine-topogra.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-06-architecte-pirro-ligorio-examine-topogra.jpg",
-      "code": "06 · Architecte Pirro L.",
-      "fileName": "EP01-06-architecte-pirro-ligorio-examine-topogra.jpg",
+      "driveId": "media/sujets/EP-01/EP01-05-architecte-pirro-ligorio-examine-topogra.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-05-architecte-pirro-ligorio-examine-topogra.jpg",
+      "code": "05 · Architecte Pirro L.",
+      "fileName": "EP01-05-architecte-pirro-ligorio-examine-topogra.jpg",
       "featured": false,
       "stage": "2 - Personnages & Visionnaires",
       "pixelType": "Reconstitution HD",
@@ -18023,10 +18012,10 @@ const EXTRA_SHOTS = {
       "labelEn": "L'architecte Pirro Ligorio examine la topographie de la vallée avant les grands travaux de la villa."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-07-grands-travaux-terrassement-maconnerie-f.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-07-grands-travaux-terrassement-maconnerie-f.jpg",
-      "code": "07 · Grands travaux",
-      "fileName": "EP01-07-grands-travaux-terrassement-maconnerie-f.jpg",
+      "driveId": "media/sujets/EP-01/EP01-06-grands-travaux-terrassement-maconnerie-f.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-06-grands-travaux-terrassement-maconnerie-f.jpg",
+      "code": "06 · Grands travaux",
+      "fileName": "EP01-06-grands-travaux-terrassement-maconnerie-f.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -18034,10 +18023,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Grands travaux de terrassement et de maçonnerie pour façonner les superbes jardins en terrasses de la villa."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-08-percement-etayage-tunnel-souterrain-dest.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-08-percement-etayage-tunnel-souterrain-dest.jpg",
-      "code": "08 · Percement et étaya.",
-      "fileName": "EP01-08-percement-etayage-tunnel-souterrain-dest.jpg",
+      "driveId": "media/sujets/EP-01/EP01-07-percement-etayage-tunnel-souterrain-dest.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-07-percement-etayage-tunnel-souterrain-dest.jpg",
+      "code": "07 · Percement et étaya.",
+      "fileName": "EP01-07-percement-etayage-tunnel-souterrain-dest.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -18045,10 +18034,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Percement et étayage du tunnel souterrain destiné à alimenter les futures fontaines de la propriété."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-09-pose-scellement-mortier-canalisations-te.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-09-pose-scellement-mortier-canalisations-te.jpg",
-      "code": "09 · Pose et scellement",
-      "fileName": "EP01-09-pose-scellement-mortier-canalisations-te.jpg",
+      "driveId": "media/sujets/EP-01/EP01-08-pose-scellement-mortier-canalisations-te.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-08-pose-scellement-mortier-canalisations-te.jpg",
+      "code": "08 · Pose et scellement",
+      "fileName": "EP01-08-pose-scellement-mortier-canalisations-te.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -18056,10 +18045,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Pose et scellement au mortier des canalisations en terre cuite pour le réseau hydraulique des jardins."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-10-chantier-construction-villa-este-xvie-si.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-10-chantier-construction-villa-este-xvie-si.jpg",
-      "code": "10 · Chantier de constr.",
-      "fileName": "EP01-10-chantier-construction-villa-este-xvie-si.jpg",
+      "driveId": "media/sujets/EP-01/EP01-09-chantier-construction-villa-este-xvie-si.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-09-chantier-construction-villa-este-xvie-si.jpg",
+      "code": "09 · Chantier de constr.",
+      "fileName": "EP01-09-chantier-construction-villa-este-xvie-si.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -18067,10 +18056,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Chantier de construction de la Villa d'Este au XVIe siècle avec des tailleurs de pierre et une grue."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-11-visite-chantier-villa-este-architecte-pi.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-11-visite-chantier-villa-este-architecte-pi.jpg",
-      "code": "11 · Visite du chantier",
-      "fileName": "EP01-11-visite-chantier-villa-este-architecte-pi.jpg",
+      "driveId": "media/sujets/EP-01/EP01-10-visite-chantier-villa-este-architecte-pi.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-10-visite-chantier-villa-este-architecte-pi.jpg",
+      "code": "10 · Visite du chantier",
+      "fileName": "EP01-10-visite-chantier-villa-este-architecte-pi.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
@@ -18078,10 +18067,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Visite du chantier de la Villa d'Este par l'architecte Pirro Ligorio et le commanditaire."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-12-allee-cent-fontaines-illustre-ingeniosit.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-12-allee-cent-fontaines-illustre-ingeniosit.jpg",
-      "code": "12 · ★ Allée des Cent",
-      "fileName": "EP01-12-allee-cent-fontaines-illustre-ingeniosit.jpg",
+      "driveId": "media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
+      "code": "11 · ★ Allée des Cent",
+      "fileName": "EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
       "featured": true,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -18089,21 +18078,10 @@ const EXTRA_SHOTS = {
       "labelEn": "L'allée des Cent Fontaines illustre l'ingéniosité hydraulique de la Renaissance italienne alimentée par simple gravité."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-13-cette-gravure-ancienne-detaille-organisa.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-13-cette-gravure-ancienne-detaille-organisa.jpg",
-      "code": "13 · Cette gravure anci.",
-      "fileName": "EP01-13-cette-gravure-ancienne-detaille-organisa.jpg",
-      "featured": false,
-      "stage": "4 - Resultat final acheve",
-      "pixelType": "Archive >100 ans",
-      "labelFr": "Cette gravure ancienne détaille l'organisation géométrique remarquable des terrasses et bassins de la villa d'Este.",
-      "labelEn": "Cette gravure ancienne détaille l'organisation géométrique remarquable des terrasses et bassins de la villa d'Este."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-14-dames-cour-tenue-renaissance-se-promenen.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-14-dames-cour-tenue-renaissance-se-promenen.jpg",
-      "code": "14 · Des dames",
-      "fileName": "EP01-14-dames-cour-tenue-renaissance-se-promenen.jpg",
+      "driveId": "media/sujets/EP-01/EP01-12-dames-cour-tenue-renaissance-se-promenen.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-12-dames-cour-tenue-renaissance-se-promenen.jpg",
+      "code": "12 · Des dames",
+      "fileName": "EP01-12-dames-cour-tenue-renaissance-se-promenen.jpg",
       "featured": false,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -18111,10 +18089,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Des dames de la cour en tenue de la Renaissance se promènent dans les magnifiques jardins de Tivoli."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-15-eau-limpide-jaillissant-vasque-sculptee.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-15-eau-limpide-jaillissant-vasque-sculptee.jpg",
-      "code": "15 · Eau limpide jailli.",
-      "fileName": "EP01-15-eau-limpide-jaillissant-vasque-sculptee.jpg",
+      "driveId": "media/sujets/EP-01/EP01-13-eau-limpide-jaillissant-vasque-sculptee.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-13-eau-limpide-jaillissant-vasque-sculptee.jpg",
+      "code": "13 · Eau limpide jailli.",
+      "fileName": "EP01-13-eau-limpide-jaillissant-vasque-sculptee.jpg",
       "featured": false,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -18122,10 +18100,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Eau limpide jaillissant d'une vasque sculptée en pierre de taille selon les techniques hydrauliques d'époque."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-16-vue-ensemble-panoramique-villa-ses-jardi.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-16-vue-ensemble-panoramique-villa-ses-jardi.jpg",
-      "code": "16 · Vue d'ensemble pan.",
-      "fileName": "EP01-16-vue-ensemble-panoramique-villa-ses-jardi.jpg",
+      "driveId": "media/sujets/EP-01/EP01-14-vue-ensemble-panoramique-villa-ses-jardi.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-14-vue-ensemble-panoramique-villa-ses-jardi.jpg",
+      "code": "14 · Vue d'ensemble pan.",
+      "fileName": "EP01-14-vue-ensemble-panoramique-villa-ses-jardi.jpg",
       "featured": false,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -18133,10 +18111,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Vue d'ensemble panoramique de la villa et de ses jardins en terrasses aménagés à flanc de colline."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-17-transport-fluvial-blocs-travertin-tivoli.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-17-transport-fluvial-blocs-travertin-tivoli.jpg",
-      "code": "17 · Transport fluvial",
-      "fileName": "EP01-17-transport-fluvial-blocs-travertin-tivoli.jpg",
+      "driveId": "media/sujets/EP-01/EP01-15-transport-fluvial-blocs-travertin-tivoli.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-15-transport-fluvial-blocs-travertin-tivoli.jpg",
+      "code": "15 · Transport fluvial",
+      "fileName": "EP01-15-transport-fluvial-blocs-travertin-tivoli.jpg",
       "featured": false,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
@@ -18144,10 +18122,10 @@ const EXTRA_SHOTS = {
       "labelEn": "Transport fluvial de blocs de travertin de Tivoli au port de Ponte Lucano sous la Renaissance."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-18-artisans-epoque-utilisaient-cuves-bois-t.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-18-artisans-epoque-utilisaient-cuves-bois-t.jpg",
-      "code": "18 · Artisans de l'époq.",
-      "fileName": "EP01-18-artisans-epoque-utilisaient-cuves-bois-t.jpg",
+      "driveId": "media/sujets/EP-01/EP01-16-artisans-epoque-utilisaient-cuves-bois-t.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-16-artisans-epoque-utilisaient-cuves-bois-t.jpg",
+      "code": "16 · Artisans de l'époq.",
+      "fileName": "EP01-16-artisans-epoque-utilisaient-cuves-bois-t.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
@@ -18155,15 +18133,37 @@ const EXTRA_SHOTS = {
       "labelEn": "Les artisans de l'époque utilisaient des cuves en bois et des teintures naturelles pour les étoffes précieuses."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-19-activite-quotidienne-long-riviere-aniene.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-19-activite-quotidienne-long-riviere-aniene.jpg",
-      "code": "19 · Activité quotidien.",
-      "fileName": "EP01-19-activite-quotidienne-long-riviere-aniene.jpg",
+      "driveId": "media/sujets/EP-01/EP01-17-activite-quotidienne-long-riviere-aniene.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-17-activite-quotidienne-long-riviere-aniene.jpg",
+      "code": "17 · Activité quotidien.",
+      "fileName": "EP01-17-activite-quotidienne-long-riviere-aniene.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Activité quotidienne le long de la rivière Aniene à Tivoli avec moulins et lavandières au travail.",
       "labelEn": "Activité quotidienne le long de la rivière Aniene à Tivoli avec moulins et lavandières au travail."
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-18-portrait-grave-philosophe-voyageur-miche.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-18-portrait-grave-philosophe-voyageur-miche.jpg",
+      "code": "18 · Portrait gravé",
+      "fileName": "EP01-18-portrait-grave-philosophe-voyageur-miche.jpg",
+      "featured": false,
+      "stage": "6 - Archives & Heritage",
+      "pixelType": "Archive >100 ans",
+      "labelFr": "Portrait gravé de Michel de Montaigne, visiteur admiratif des jeux d'eau de la Villa d'Este en 1581.",
+      "labelEn": "Portrait gravé de Michel de Montaigne, visiteur admiratif des jeux d'eau de la Villa d'Este en 1581."
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-19-cette-gravure-ancienne-detaille-organisa.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-19-cette-gravure-ancienne-detaille-organisa.jpg",
+      "code": "19 · Cette gravure anci.",
+      "fileName": "EP01-19-cette-gravure-ancienne-detaille-organisa.jpg",
+      "featured": false,
+      "stage": "6 - Archives & Heritage",
+      "pixelType": "Archive >100 ans",
+      "labelFr": "Cette gravure ancienne détaille l'organisation géométrique remarquable des terrasses et bassins de la villa d'Este.",
+      "labelEn": "Cette gravure ancienne détaille l'organisation géométrique remarquable des terrasses et bassins de la villa d'Este."
     }
   ],
   "ani": [
