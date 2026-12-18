@@ -4247,15 +4247,15 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-20/S20-01-vallon-c-tier-tyneham-dorset-lete.jpg",
-        "r2Url": "media/sujets/S-20/S20-01-vallon-c-tier-tyneham-dorset-lete.jpg",
-        "code": "01 · Vallon c?tier",
-        "fileName": "S20-01-vallon-c-tier-tyneham-dorset-lete.jpg",
+        "driveId": "media/sujets/S-20/S20-01-vallon-cotier-tyneham-dorset-lete.jpg",
+        "r2Url": "media/sujets/S-20/S20-01-vallon-cotier-tyneham-dorset-lete.jpg",
+        "code": "01 · Vallon côtier",
+        "fileName": "S20-01-vallon-cotier-tyneham-dorset-lete.jpg",
         "featured": false,
         "stage": "1 - Carte & Site au depart",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Vallon c?tier de Tyneham dans le Dorset à l’été 1939 : cottages en pierre de Purbeck et jardins fleuris avant l’évacuation.",
-        "labelEn": "Vallon c?tier de Tyneham dans le Dorset à l’été 1939 : cottages en pierre de Purbeck et jardins fleuris avant l’évacuation."
+        "labelFr": "Vallon côtier de Tyneham dans le Dorset à l’été 1939 : cottages en pierre de Purbeck et jardins fleuris avant l’évacuation.",
+        "labelEn": "Vallon côtier de Tyneham dans le Dorset à l’été 1939 : cottages en pierre de Purbeck et jardins fleuris avant l’évacuation."
       },
       {
         "driveId": "media/sujets/S-20/S20-02-berger-guide-son-troupeau-moutons-traver.jpg",
@@ -15784,7 +15784,118 @@ const BANQUE_SUJETS = [
     "baseHearts": ""
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-105/S105-01-estuaire-forestier-nouveau-brunswick-185.jpg",
+        "r2Url": "media/sujets/S-105/S105-01-estuaire-forestier-nouveau-brunswick-185.jpg",
+        "code": "01 · Estuaire forestier",
+        "fileName": "S105-01-estuaire-forestier-nouveau-brunswick-185.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Estuaire forestier du Nouveau-Brunswick vers 1850 : hauts pins blancs et grève de marée avant l’installation d’un chantier naval.",
+        "labelEn": "Estuaire forestier du Nouveau-Brunswick vers 1850 : hauts pins blancs et grève de marée avant l’installation d’un chantier naval."
+      },
+      {
+        "driveId": "media/sujets/S-105/S105-02-maitre-architecte-naval-saint-jean-verif.jpg",
+        "r2Url": "media/sujets/S-105/S105-02-maitre-architecte-naval-saint-jean-verif.jpg",
+        "code": "02 · Maître architecte.",
+        "fileName": "S105-02-maitre-architecte-naval-saint-jean-verif.jpg",
+        "featured": false,
+        "stage": "2 - Personnages & Visionnaires",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maître architecte naval de Saint-Jean vérifiant la demi-coque sculptée en bois d’un grand trois-mâts avec son contremaître en 1851.",
+        "labelEn": "Maître architecte naval de Saint-Jean vérifiant la demi-coque sculptée en bois d’un grand trois-mâts avec son contremaître en 1851."
+      },
+      {
+        "driveId": "media/sujets/S-105/S105-03-arrivee-flottage-grumes-pin-blanc-courbe.jpg",
+        "r2Url": "media/sujets/S-105/S105-03-arrivee-flottage-grumes-pin-blanc-courbe.jpg",
+        "code": "03 · Arrivée par flotta.",
+        "fileName": "S105-03-arrivee-flottage-grumes-pin-blanc-courbe.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Arrivée par flottage des grumes de pin blanc et des courbes naturelles de mélèze (hackmatack) sur la grève du chantier naval.",
+        "labelEn": "Arrivée par flottage des grumes de pin blanc et des courbes naturelles de mélèze (hackmatack) sur la grève du chantier naval."
+      },
+      {
+        "driveId": "media/sujets/S-105/S105-04-sortie-dun-long-bordage-coffre-etuver.jpg",
+        "r2Url": "media/sujets/S-105/S105-04-sortie-dun-long-bordage-coffre-etuver.jpg",
+        "code": "04 · Sortie d’un long",
+        "fileName": "S105-04-sortie-dun-long-bordage-coffre-etuver.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sortie d’un long bordage du coffre à étuver à la vapeur de bois pour le cintrer chaud sur les membrures du navire.",
+        "labelEn": "Sortie d’un long bordage du coffre à étuver à la vapeur de bois pour le cintrer chaud sur les membrures du navire."
+      },
+      {
+        "driveId": "media/sujets/S-105/S105-05-percage-tariere-cheviller-gournables-boi.jpg",
+        "r2Url": "media/sujets/S-105/S105-05-percage-tariere-cheviller-gournables-boi.jpg",
+        "code": "05 · Perçage",
+        "fileName": "S105-05-percage-tariere-cheviller-gournables-boi.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Perçage à la tarière pour cheviller les gournables de bois dur et calfatage de la coque à l’étoupe et au brai chaud.",
+        "labelEn": "Perçage à la tarière pour cheviller les gournables de bois dur et calfatage de la coque à l’étoupe et au brai chaud."
+      },
+      {
+        "driveId": "media/sujets/S-105/S105-06-scieurs-long-nouveau-brunswick-debitant.jpg",
+        "r2Url": "media/sujets/S-105/S105-06-scieurs-long-nouveau-brunswick-debitant.jpg",
+        "code": "06 · Scieurs de long",
+        "fileName": "S105-06-scieurs-long-nouveau-brunswick-debitant.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Scieurs de long du Nouveau-Brunswick débitant à bras une lourde pièce de charpente navale sur chevalet vers 1858.",
+        "labelEn": "Scieurs de long du Nouveau-Brunswick débitant à bras une lourde pièce de charpente navale sur chevalet vers 1858."
+      },
+      {
+        "driveId": "media/sujets/S-105/S105-07-grand-trois-mats-carre-bois-nouveau.jpg",
+        "r2Url": "media/sujets/S-105/S105-07-grand-trois-mats-carre-bois-nouveau.jpg",
+        "code": "07 · ★ Grand trois-mâts.",
+        "fileName": "S105-07-grand-trois-mats-carre-bois-nouveau.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grand trois-mâts carré en bois du Nouveau-Brunswick achevé sur sa cale suiffée, prêt au lancement à marée haute vers 1855.",
+        "labelEn": "Grand trois-mâts carré en bois du Nouveau-Brunswick achevé sur sa cale suiffée, prêt au lancement à marée haute vers 1855."
+      },
+      {
+        "driveId": "media/sujets/S-105/S105-08-atelier-voilerie-portuaire-nouveau-bruns.jpg",
+        "r2Url": "media/sujets/S-105/S105-08-atelier-voilerie-portuaire-nouveau-bruns.jpg",
+        "code": "08 · Atelier de voilerie",
+        "fileName": "S105-08-atelier-voilerie-portuaire-nouveau-bruns.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier de voilerie portuaire au Nouveau-Brunswick : couture à la paumelle de cuir des grandes voiles de lin et chanvre.",
+        "labelEn": "Atelier de voilerie portuaire au Nouveau-Brunswick : couture à la paumelle de cuir des grandes voiles de lin et chanvre."
+      },
+      {
+        "driveId": "media/sujets/S-105/S105-09-vie-quotidienne-greve-familles-charpenti.jpg",
+        "r2Url": "media/sujets/S-105/S105-09-vie-quotidienne-greve-familles-charpenti.jpg",
+        "code": "09 · Vie quotidienne",
+        "fileName": "S105-09-vie-quotidienne-greve-familles-charpenti.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vie quotidienne sur la grève : familles de charpentiers acadiens, écossais et irlandais partageant le repas de midi au chantier.",
+        "labelEn": "Vie quotidienne sur la grève : familles de charpentiers acadiens, écossais et irlandais partageant le repas de midi au chantier."
+      },
+      {
+        "driveId": "media/sujets/S-105/S105-10-grand-voilier-marchand-bois-nouveau-brun.jpg",
+        "r2Url": "media/sujets/S-105/S105-10-grand-voilier-marchand-bois-nouveau-brun.jpg",
+        "code": "10 · Grand voilier marc.",
+        "fileName": "S105-10-grand-voilier-marchand-bois-nouveau-brun.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grand voilier marchand en bois du Nouveau-Brunswick toutes voiles dehors quittant la baie de Fundy vers l’océan.",
+        "labelEn": "Grand voilier marchand en bois du Nouveau-Brunswick toutes voiles dehors quittant la baie de Fundy vers l’océan."
+      }
+    ],
     "code": "S-105",
     "title": "Les grands chantiers navals en bois du Nouveau-Brunswick",
     "collection": "Grandes prouesses & Ingénierie",
@@ -15803,7 +15914,118 @@ const BANQUE_SUJETS = [
     "baseHearts": ""
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-106/S106-01-rapides-rocheux-foret-boreale-marecageus.jpg",
+        "r2Url": "media/sujets/S-106/S106-01-rapides-rocheux-foret-boreale-marecageus.jpg",
+        "code": "01 · Rapides rocheux",
+        "fileName": "S106-01-rapides-rocheux-foret-boreale-marecageus.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Rapides rocheux et forêt boréale marécageuse à Jones Falls en 1826 avant le percement du Canal Rideau.",
+        "labelEn": "Rapides rocheux et forêt boréale marécageuse à Jones Falls en 1826 avant le percement du Canal Rideau."
+      },
+      {
+        "driveId": "media/sujets/S-106/S106-02-lieutenant-colonel-john-by-ses-arpenteur.jpg",
+        "r2Url": "media/sujets/S-106/S106-02-lieutenant-colonel-john-by-ses-arpenteur.jpg",
+        "code": "02 · Lieutenant-colonel.",
+        "fileName": "S106-02-lieutenant-colonel-john-by-ses-arpenteur.jpg",
+        "featured": false,
+        "stage": "2 - Personnages & Visionnaires",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le lieutenant-colonel John By et ses arpenteurs relevant le tracé du Canal Rideau avec des guides en canot d’écorce (1827).",
+        "labelEn": "Le lieutenant-colonel John By et ses arpenteurs relevant le tracé du Canal Rideau avec des guides en canot d’écorce (1827)."
+      },
+      {
+        "driveId": "media/sujets/S-106/S106-03-terrassiers-irlandais-bucherons-canadien.jpg",
+        "r2Url": "media/sujets/S-106/S106-03-terrassiers-irlandais-bucherons-canadien.jpg",
+        "code": "03 · Terrassiers irland.",
+        "fileName": "S106-03-terrassiers-irlandais-bucherons-canadien.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Terrassiers irlandais et bûcherons canadiens-français excavant à la pioche et à la brouette en bois un sas d’écluse (1828).",
+        "labelEn": "Terrassiers irlandais et bûcherons canadiens-français excavant à la pioche et à la brouette en bois un sas d’écluse (1828)."
+      },
+      {
+        "driveId": "media/sujets/S-106/S106-04-maitres-tailleurs-pierre-ecossais-dressa.jpg",
+        "r2Url": "media/sujets/S-106/S106-04-maitres-tailleurs-pierre-ecossais-dressa.jpg",
+        "code": "04 · Maîtres tailleurs",
+        "fileName": "S106-04-maitres-tailleurs-pierre-ecossais-dressa.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maîtres tailleurs de pierre écossais dressant au ciseau et au maillet les blocs de calcaire des bajoyers de l’écluse.",
+        "labelEn": "Maîtres tailleurs de pierre écossais dressant au ciseau et au maillet les blocs de calcaire des bajoyers de l’écluse."
+      },
+      {
+        "driveId": "media/sujets/S-106/S106-05-grue-derrick-charpente-bois-treuil-manue.jpg",
+        "r2Url": "media/sujets/S-106/S106-05-grue-derrick-charpente-bois-treuil-manue.jpg",
+        "code": "05 · Grue-derrick en ch.",
+        "fileName": "S106-05-grue-derrick-charpente-bois-treuil-manue.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grue-derrick en charpente de bois à treuil manuel posant les blocs du grand barrage-voûte en pierre de Jones Falls (1830).",
+        "labelEn": "Grue-derrick en charpente de bois à treuil manuel posant les blocs du grand barrage-voûte en pierre de Jones Falls (1830)."
+      },
+      {
+        "driveId": "media/sujets/S-106/S106-06-charpentiers-forgerons-assemblant-lourde.jpg",
+        "r2Url": "media/sujets/S-106/S106-06-charpentiers-forgerons-assemblant-lourde.jpg",
+        "code": "06 · Charpentiers et fo.",
+        "fileName": "S106-06-charpentiers-forgerons-assemblant-lourde.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Charpentiers et forgerons assemblant les lourdes portes d’écluse en madriers de chêne blanc et leurs ferrures forgées (1831).",
+        "labelEn": "Charpentiers et forgerons assemblant les lourdes portes d’écluse en madriers de chêne blanc et leurs ferrures forgées (1831)."
+      },
+      {
+        "driveId": "media/sujets/S-106/S106-07-echelle-decluses-pierre-taillee-achevee.jpg",
+        "r2Url": "media/sujets/S-106/S106-07-echelle-decluses-pierre-taillee-achevee.jpg",
+        "code": "07 · ★ Échelle d’écluses",
+        "fileName": "S106-07-echelle-decluses-pierre-taillee-achevee.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Échelle d’écluses en pierre taillée achevée sur le Canal Rideau en 1832 : premier vapeur à aubes en bois franchissant le sas.",
+        "labelEn": "Échelle d’écluses en pierre taillée achevée sur le Canal Rideau en 1832 : premier vapeur à aubes en bois franchissant le sas."
+      },
+      {
+        "driveId": "media/sujets/S-106/S106-08-manuvre-manuelle-dune-ecluse-canal-ridea.jpg",
+        "r2Url": "media/sujets/S-106/S106-08-manuvre-manuelle-dune-ecluse-canal-ridea.jpg",
+        "code": "08 · Manœuvre manuelle.",
+        "fileName": "S106-08-manuvre-manuelle-dune-ecluse-canal-ridea.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Manœuvre manuelle d’une écluse du Canal Rideau : éclusiers tournant à bras la manivelle du cric en fonte pour remplir le sas.",
+        "labelEn": "Manœuvre manuelle d’une écluse du Canal Rideau : éclusiers tournant à bras la manivelle du cric en fonte pour remplir le sas."
+      },
+      {
+        "driveId": "media/sujets/S-106/S106-09-vie-quotidienne-campement-forestier-chan.jpg",
+        "r2Url": "media/sujets/S-106/S106-09-vie-quotidienne-campement-forestier-chan.jpg",
+        "code": "09 · Vie quotidienne",
+        "fileName": "S106-09-vie-quotidienne-campement-forestier-chan.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vie quotidienne au campement forestier du chantier (v. 1829) : familles d’ouvriers irlandais et canadiens devant leurs cabanes de rondins.",
+        "labelEn": "Vie quotidienne au campement forestier du chantier (v. 1829) : familles d’ouvriers irlandais et canadiens devant leurs cabanes de rondins."
+      },
+      {
+        "driveId": "media/sujets/S-106/S106-10-maison-fortifiee-pierre-leclusier-veilla.jpg",
+        "r2Url": "media/sujets/S-106/S106-10-maison-fortifiee-pierre-leclusier-veilla.jpg",
+        "code": "10 · Maison fortifiée",
+        "fileName": "S106-10-maison-fortifiee-pierre-leclusier-veilla.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maison fortifiée en pierre de l’éclusier veillant sur le plan d’eau calme créé par le système slackwater du Canal Rideau.",
+        "labelEn": "Maison fortifiée en pierre de l’éclusier veillant sur le plan d’eau calme créé par le système slackwater du Canal Rideau."
+      }
+    ],
     "code": "S-106",
     "title": "Les écluses taillées à la main du Canal Rideau",
     "collection": "Grandes prouesses & Ingénierie",
@@ -15822,7 +16044,118 @@ const BANQUE_SUJETS = [
     "baseHearts": ""
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-107/S107-01-rive-canadienne-riviere-detroit-brume-la.jpg",
+        "r2Url": "media/sujets/S-107/S107-01-rive-canadienne-riviere-detroit-brume-la.jpg",
+        "code": "01 · Rive canadienne",
+        "fileName": "S107-01-rive-canadienne-riviere-detroit-brume-la.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Rive canadienne de la rivière Détroit dans la brume de l’aube vers 1850 : la frontière aquatique vers la terre libre du Canada-Ouest.",
+        "labelEn": "Rive canadienne de la rivière Détroit dans la brume de l’aube vers 1850 : la frontière aquatique vers la terre libre du Canada-Ouest."
+      },
+      {
+        "driveId": "media/sujets/S-107/S107-02-traversee-clandestine-nuit-barque-bois-l.jpg",
+        "r2Url": "media/sujets/S-107/S107-02-traversee-clandestine-nuit-barque-bois-l.jpg",
+        "code": "02 · Traversée clandest.",
+        "fileName": "S107-02-traversee-clandestine-nuit-barque-bois-l.jpg",
+        "featured": false,
+        "stage": "2 - Personnages & Visionnaires",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Traversée clandestine de nuit en barque de bois à la lueur d’une lanterne voilée amenant une famille vers la rive libre du Canada.",
+        "labelEn": "Traversée clandestine de nuit en barque de bois à la lueur d’une lanterne voilée amenant une famille vers la rive libre du Canada."
+      },
+      {
+        "driveId": "media/sujets/S-107/S107-03-leditrice-mary-ann-shadd-cary-inspectant.jpg",
+        "r2Url": "media/sujets/S-107/S107-03-leditrice-mary-ann-shadd-cary-inspectant.jpg",
+        "code": "03 · Éditrice Mary Ann",
+        "fileName": "S107-03-leditrice-mary-ann-shadd-cary-inspectant.jpg",
+        "featured": false,
+        "stage": "2 - Personnages & Visionnaires",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L’éditrice Mary Ann Shadd Cary inspectant une feuille imprimée dans son atelier typographique du Canada-Ouest vers 1854.",
+        "labelEn": "L’éditrice Mary Ann Shadd Cary inspectant une feuille imprimée dans son atelier typographique du Canada-Ouest vers 1854."
+      },
+      {
+        "driveId": "media/sujets/S-107/S107-04-pionniers-noirs-libres-defrichant-hache.jpg",
+        "r2Url": "media/sujets/S-107/S107-04-pionniers-noirs-libres-defrichant-hache.jpg",
+        "code": "04 · Pionniers noirs li.",
+        "fileName": "S107-04-pionniers-noirs-libres-defrichant-hache.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pionniers noirs libres défrichant à la hache et aux bœufs leur lot agricole de cinquante acres à Buxton en 1850.",
+        "labelEn": "Pionniers noirs libres défrichant à la hache et aux bœufs leur lot agricole de cinquante acres à Buxton en 1850."
+      },
+      {
+        "driveId": "media/sujets/S-107/S107-05-charpentiers-letablissement-elgin-elevan.jpg",
+        "r2Url": "media/sujets/S-107/S107-05-charpentiers-letablissement-elgin-elevan.jpg",
+        "code": "05 · Charpentiers de l’.",
+        "fileName": "S107-05-charpentiers-letablissement-elgin-elevan.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Charpentiers de l’établissement Elgin élevant une maison familiale soignée en bois équarri avec galerie frontale à Buxton (1851).",
+        "labelEn": "Charpentiers de l’établissement Elgin élevant une maison familiale soignée en bois équarri avec galerie frontale à Buxton (1851)."
+      },
+      {
+        "driveId": "media/sujets/S-107/S107-06-autonomie-economique-buxton-1853-ouvrier.jpg",
+        "r2Url": "media/sujets/S-107/S107-06-autonomie-economique-buxton-1853-ouvrier.jpg",
+        "code": "06 · Autonomie économiq.",
+        "fileName": "S107-06-autonomie-economique-buxton-1853-ouvrier.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Autonomie économique à Buxton vers 1853 : ouvriers empilant les planches de chêne et les briques façonnées au village.",
+        "labelEn": "Autonomie économique à Buxton vers 1853 : ouvriers empilant les planches de chêne et les briques façonnées au village."
+      },
+      {
+        "driveId": "media/sujets/S-107/S107-07-cloche-liberte-bronze-buxton-1850-sonnan.jpg",
+        "r2Url": "media/sujets/S-107/S107-07-cloche-liberte-bronze-buxton-1850-sonnan.jpg",
+        "code": "07 · ★ Cloche",
+        "fileName": "S107-07-cloche-liberte-bronze-buxton-1850-sonnan.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "La cloche de la Liberté en bronze de Buxton (1850) sonnant l’accueil d’une famille nouvellement arrivée libre au village.",
+        "labelEn": "La cloche de la Liberté en bronze de Buxton (1850) sonnant l’accueil d’une famille nouvellement arrivée libre au village."
+      },
+      {
+        "driveId": "media/sujets/S-107/S107-08-lecole-renommee-rondins-buxton-1856-enfa.jpg",
+        "r2Url": "media/sujets/S-107/S107-08-lecole-renommee-rondins-buxton-1856-enfa.jpg",
+        "code": "08 · École renommée",
+        "fileName": "S107-08-lecole-renommee-rondins-buxton-1856-enfa.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L’école renommée en rondins de Buxton vers 1856 : enfants et adultes affranchis apprenant la lecture et le calcul sur ardoise.",
+        "labelEn": "L’école renommée en rondins de Buxton vers 1856 : enfants et adultes affranchis apprenant la lecture et le calcul sur ardoise."
+      },
+      {
+        "driveId": "media/sujets/S-107/S107-09-moisson-dautomne-devant-ferme-prospere-c.jpg",
+        "r2Url": "media/sujets/S-107/S107-09-moisson-dautomne-devant-ferme-prospere-c.jpg",
+        "code": "09 · Moisson d’automne.",
+        "fileName": "S107-09-moisson-dautomne-devant-ferme-prospere-c.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Moisson d’automne devant une ferme prospère à clôture blanche de Buxton : trois générations vivant libres sur leur propre terre.",
+        "labelEn": "Moisson d’automne devant une ferme prospère à clôture blanche de Buxton : trois générations vivant libres sur leur propre terre."
+      },
+      {
+        "driveId": "media/sujets/S-107/S107-10-cloche-bronze-1850-petite-ecole-bois.jpg",
+        "r2Url": "media/sujets/S-107/S107-10-cloche-bronze-1850-petite-ecole-bois.jpg",
+        "code": "10 · Cloche en bronze",
+        "fileName": "S107-10-cloche-bronze-1850-petite-ecole-bois.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "La cloche en bronze de 1850 et la petite école de bois de North Buxton, mémoire vivante du terminus nord de la liberté.",
+        "labelEn": "La cloche en bronze de 1850 et la petite école de bois de North Buxton, mémoire vivante du terminus nord de la liberté."
+      }
+    ],
     "code": "S-107",
     "title": "Buxton et le terminus nord du Chemin de fer clandestin",
     "collection": "Grands tournants & Révolutions",

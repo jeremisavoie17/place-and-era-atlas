@@ -598,7 +598,7 @@
     "featuredLabel": "Un berger guide son troupeau de moutons à travers le village paisible de Tyneham, Dorset.",
     "count": 10,
     "files": [
-      "S20-01-vallon-c-tier-tyneham-dorset-lete.jpg",
+      "S20-01-vallon-cotier-tyneham-dorset-lete.jpg",
       "S20-02-berger-guide-son-troupeau-moutons-traver.jpg",
       "S20-03-interieur-cottage-tyneham-avant-evacuati.jpg",
       "S20-04-ecole-village-tyneham-angleterre-durant.jpg",
@@ -2130,6 +2130,60 @@
       "S104-08-pont-corde-acheve-domine-majestueusement.jpg",
       "S104-09-habitants-locaux-traversent-quotidiennem.jpg",
       "S104-10-vie-quotidienne-andine-villageois-prepar.jpg"
+    ]
+  },
+  "S-105": {
+    "title": "Les grands chantiers navals en bois du Nouveau-Brunswick",
+    "featuredCover": "media/sujets/S-105/S105-07-grand-trois-mats-carre-bois-nouveau.jpg",
+    "featuredLabel": "Grand trois-mâts carré en bois du Nouveau-Brunswick achevé sur sa cale suiffée, prêt au lancement à marée haute vers 1855.",
+    "count": 10,
+    "files": [
+      "S105-01-estuaire-forestier-nouveau-brunswick-185.jpg",
+      "S105-02-maitre-architecte-naval-saint-jean-verif.jpg",
+      "S105-03-arrivee-flottage-grumes-pin-blanc-courbe.jpg",
+      "S105-04-sortie-dun-long-bordage-coffre-etuver.jpg",
+      "S105-05-percage-tariere-cheviller-gournables-boi.jpg",
+      "S105-06-scieurs-long-nouveau-brunswick-debitant.jpg",
+      "S105-07-grand-trois-mats-carre-bois-nouveau.jpg",
+      "S105-08-atelier-voilerie-portuaire-nouveau-bruns.jpg",
+      "S105-09-vie-quotidienne-greve-familles-charpenti.jpg",
+      "S105-10-grand-voilier-marchand-bois-nouveau-brun.jpg"
+    ]
+  },
+  "S-106": {
+    "title": "Les écluses taillées à la main du Canal Rideau",
+    "featuredCover": "media/sujets/S-106/S106-07-echelle-decluses-pierre-taillee-achevee.jpg",
+    "featuredLabel": "Échelle d’écluses en pierre taillée achevée sur le Canal Rideau en 1832 : premier vapeur à aubes en bois franchissant le sas.",
+    "count": 10,
+    "files": [
+      "S106-01-rapides-rocheux-foret-boreale-marecageus.jpg",
+      "S106-02-lieutenant-colonel-john-by-ses-arpenteur.jpg",
+      "S106-03-terrassiers-irlandais-bucherons-canadien.jpg",
+      "S106-04-maitres-tailleurs-pierre-ecossais-dressa.jpg",
+      "S106-05-grue-derrick-charpente-bois-treuil-manue.jpg",
+      "S106-06-charpentiers-forgerons-assemblant-lourde.jpg",
+      "S106-07-echelle-decluses-pierre-taillee-achevee.jpg",
+      "S106-08-manuvre-manuelle-dune-ecluse-canal-ridea.jpg",
+      "S106-09-vie-quotidienne-campement-forestier-chan.jpg",
+      "S106-10-maison-fortifiee-pierre-leclusier-veilla.jpg"
+    ]
+  },
+  "S-107": {
+    "title": "Buxton et le terminus nord du Chemin de fer clandestin",
+    "featuredCover": "media/sujets/S-107/S107-07-cloche-liberte-bronze-buxton-1850-sonnan.jpg",
+    "featuredLabel": "La cloche de la Liberté en bronze de Buxton (1850) sonnant l’accueil d’une famille nouvellement arrivée libre au village.",
+    "count": 10,
+    "files": [
+      "S107-01-rive-canadienne-riviere-detroit-brume-la.jpg",
+      "S107-02-traversee-clandestine-nuit-barque-bois-l.jpg",
+      "S107-03-leditrice-mary-ann-shadd-cary-inspectant.jpg",
+      "S107-04-pionniers-noirs-libres-defrichant-hache.jpg",
+      "S107-05-charpentiers-letablissement-elgin-elevan.jpg",
+      "S107-06-autonomie-economique-buxton-1853-ouvrier.jpg",
+      "S107-07-cloche-liberte-bronze-buxton-1850-sonnan.jpg",
+      "S107-08-lecole-renommee-rondins-buxton-1856-enfa.jpg",
+      "S107-09-moisson-dautomne-devant-ferme-prospere-c.jpg",
+      "S107-10-cloche-bronze-1850-petite-ecole-bois.jpg"
     ]
   }
 }
