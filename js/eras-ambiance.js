@@ -158,11 +158,11 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Prairies \u00b7 Haida Gwaii \u00b7 Atlantic",
       tagFr: "Grandes maisons ha\u00efdas, charrettes m\u00e9tisses, puits profonds et phares en mer",
       tagEn: "Haida cedar houses, M\u00e9tis river lots, deep brine wells, and rock lighthouses",
-      poster: "media/sujets/S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
+      poster: "media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
       imgs: [
-        "media/sujets/S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
+        "media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
         "media/sujets/S-84/S84-09-famille-artisans-participe-taches-evapor.jpg",
-        "media/sujets/S-16/S16-06-photographe-frank-hurley-prepare-son-mat.jpg"
+        "media/sujets/S-16/S16-07-photographe-frank-hurley-prepare-son-mat.jpg"
       ],
       introFr: "Des lots riverains m\u00e9tis de Batoche et des grandes demeures de c\u00e8dre de Haida Gwaii jusqu\u2019aux forages de bambou de mille m\u00e8tres \u00e0 Zigong et aux phares battus par l\u2019oc\u00e9an.",
       introEn: "From M\u00e9tis river lots at Batoche and monumental Haida cedar houses to kilometer-deep bamboo wells in Zigong and wave-swept Atlantic lighthouses.",

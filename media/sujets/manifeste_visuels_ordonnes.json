@@ -278,19 +278,20 @@
   },
   "S-06": {
     "title": "Le phare de Tévennec",
-    "featuredCover": "media/sujets/S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
+    "featuredCover": "media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
     "featuredLabel": "Le gardien entretient minutieusement les prismes de l'optique de Fresnel pour assurer la visibilité côtière.",
-    "count": 9,
+    "count": 10,
     "files": [
       "S06-01-emplacement-isole-hostile-choisi-eriger.jpg",
       "S06-02-construction-acharnee-fondations-phare-s.jpg",
-      "S06-03-gardien-entretient-minutieusement-prisme.jpg",
-      "S06-04-edifice-affronte-assauts-repetes-flots-t.jpg",
-      "S06-05-ravitaillement-perilleux-mer-constitue-s.jpg",
-      "S06-06-vie-quotidienne-gardiens-s-organise-espa.jpg",
-      "S06-07-vie-quotidienne-famille-gardiens-terrass.jpg",
-      "S06-08-inspection-officielle-verification-regis.jpg",
-      "S06-09-gardien-quart-surveille-mer-navires-depu.jpg"
+      "S06-03-chantier-phare-tevennec-1874-hissage-mat.jpg",
+      "S06-04-gardien-entretient-minutieusement-prisme.jpg",
+      "S06-05-edifice-affronte-assauts-repetes-flots-t.jpg",
+      "S06-06-ravitaillement-perilleux-mer-constitue-s.jpg",
+      "S06-07-vie-quotidienne-gardiens-s-organise-espa.jpg",
+      "S06-08-vie-quotidienne-famille-gardiens-terrass.jpg",
+      "S06-09-inspection-officielle-verification-regis.jpg",
+      "S06-10-gardien-quart-surveille-mer-navires-depu.jpg"
     ]
   },
   "S-51": {
@@ -337,7 +338,7 @@
     "title": "Craco",
     "featuredCover": "media/sujets/S-01/S01-03-intervention-carabiniers-ouvriers-lors-g.jpg",
     "featuredLabel": "Intervention des carabiniers et des ouvriers lors du glissement de terrain à Craco dans les années 1960.",
-    "count": 9,
+    "count": 10,
     "files": [
       "S01-01-geologues-etudiant-terrains-instables-en.jpg",
       "S01-02-travaux-consolidation-manuelle-structure.jpg",
@@ -347,7 +348,8 @@
       "S01-06-vue-panoramique-village-fortifie-craco-p.jpg",
       "S01-07-vie-quotidienne-craco-villageois-utilisa.jpg",
       "S01-08-preparation-artisanale-pates-traditionne.jpg",
-      "S01-09-paysans-recoltant-olives-pentes-rocheuse.jpg"
+      "S01-09-paysans-recoltant-olives-pentes-rocheuse.jpg",
+      "S01-10-ruelle-pavee-craco-basilicate-1954-famil.jpg"
     ]
   },
   "S-02": {
@@ -370,9 +372,9 @@
   },
   "S-07": {
     "title": "Centralia",
-    "featuredCover": "media/sujets/S-07/S07-07-mineurs-pennsylvanie-rentrant-chez-eux-a.jpg",
-    "featuredLabel": "Mineurs de Pennsylvanie rentrant chez eux après leur poste, avec en arrière-plan le chevalement de la mine locale.",
-    "count": 9,
+    "featuredCover": "media/sujets/S-07/S07-01-section-route-61-detruite-chaleur-intens.jpg",
+    "featuredLabel": "La section de la Route 61 détruite par la chaleur intense et les affaissements du sous-sol minier.",
+    "count": 10,
     "files": [
       "S07-01-section-route-61-detruite-chaleur-intens.jpg",
       "S07-02-travail-soutenement-bois-galeries-etroit.jpg",
@@ -382,7 +384,8 @@
       "S07-06-surveillance-emanations-gazeuses-chaleur.jpg",
       "S07-07-mineurs-pennsylvanie-rentrant-chez-eux-a.jpg",
       "S07-08-famille-centralia-partage-repas-pendant.jpg",
-      "S07-09-exode-habitants-s-organise-face-avancee.jpg"
+      "S07-09-exode-habitants-s-organise-face-avancee.jpg",
+      "S07-10-vie-familiale-centralia-pennsylvanie-195.jpg"
     ]
   },
   "S-08": {
@@ -443,17 +446,18 @@
     "title": "Pompéi",
     "featuredCover": "media/sujets/S-11/S11-04-rue-commercante-animee-pompei-ses-passag.jpg",
     "featuredLabel": "Une rue commerçante animée de Pompéi avec ses passages piétons surélevés et sa fontaine publique en pierre.",
-    "count": 9,
+    "count": 10,
     "files": [
       "S11-01-entretien-canalisations-plomb-sein-caste.jpg",
       "S11-02-peintres-romains-appliquent-pigments-col.jpg",
       "S11-03-port-fluvial-pompei-grouille-activites-t.jpg",
       "S11-04-rue-commercante-animee-pompei-ses-passag.jpg",
-      "S11-05-thermopolium-romain-typique-son-comptoir.jpg",
-      "S11-06-boulanger-pompeien-utilise-meule-lave-ac.jpg",
-      "S11-07-marchand-utilise-balance-romaine-bronze.jpg",
-      "S11-08-foulons-s-activent-teinturerie-utilisant.jpg",
-      "S11-09-vie-quotidienne-familles-patriciennes-at.jpg"
+      "S11-05-forum-dalle-pompei-pleine-vie-avant.jpg",
+      "S11-06-thermopolium-romain-typique-son-comptoir.jpg",
+      "S11-07-boulanger-pompeien-utilise-meule-lave-ac.jpg",
+      "S11-08-marchand-utilise-balance-romaine-bronze.jpg",
+      "S11-09-foulons-s-activent-teinturerie-utilisant.jpg",
+      "S11-10-vie-quotidienne-familles-patriciennes-at.jpg"
     ]
   },
   "S-12": {
@@ -517,25 +521,27 @@
   },
   "S-16": {
     "title": "Le naufrage de l'Endurance",
-    "featuredCover": "media/sujets/S-16/S16-03-equipage-endurance-tente-liberer-navire.jpg",
-    "featuredLabel": "L'équipage de l'Endurance tente de libérer le navire pris dans la banquise antarctique durant l'expédition de 1915.",
-    "count": 8,
+    "featuredCover": "media/sujets/S-16/S16-01-janvier-1915-trois-mats-bois-endurance.jpg",
+    "featuredLabel": "Janvier 1915 : le trois-mâts en bois Endurance s’engage dans le labyrinthe de glaces flottantes de la mer de Weddell.",
+    "count": 10,
     "files": [
       "S16-01-janvier-1915-trois-mats-bois-endurance.jpg",
       "S16-02-ernest-shackleton-capitaine-frank-worsle.jpg",
       "S16-03-equipage-endurance-tente-liberer-navire.jpg",
       "S16-04-charpentier-mcnish-repare-embarcation-fo.jpg",
       "S16-05-mai-1916-petit-canot-bois-ponte.jpg",
-      "S16-06-photographe-frank-hurley-prepare-son-mat.jpg",
-      "S16-07-shackleton-ses-hommes-traversent-montagn.jpg",
-      "S16-08-naufrages-endurance-se-rechauffent-prepa.jpg"
+      "S16-06-octobre-1915-lendurance-broye-cretes-gla.jpg",
+      "S16-07-photographe-frank-hurley-prepare-son-mat.jpg",
+      "S16-08-shackleton-ses-hommes-traversent-montagn.jpg",
+      "S16-09-naufrages-endurance-se-rechauffent-prepa.jpg",
+      "S16-10-hiver-austral-1916-lile-lelephant-survie.jpg"
     ]
   },
   "S-17": {
     "title": "La bibliothèque d'Ashurbanipal",
     "featuredCover": "media/sujets/S-17/S17-06-bibliotheque-royale-ashurbanipal-ninive.jpg",
     "featuredLabel": "La bibliothèque royale d'Ashurbanipal à Ninive abrite des milliers de tablettes cunéiformes en argile soigneusement classées.",
-    "count": 9,
+    "count": 10,
     "files": [
       "S17-01-souverain-assyrien-consulte-archives-imp.jpg",
       "S17-02-classement-rigoureux-textes-administrati.jpg",
@@ -545,7 +551,8 @@
       "S17-06-bibliotheque-royale-ashurbanipal-ninive.jpg",
       "S17-07-etageres-bois-palais-nord-ninive-conserv.jpg",
       "S17-08-scribes-assyriens-organisant-meticuleuse.jpg",
-      "S17-09-savant-etudie-textes-medicaux-tablettes.jpg"
+      "S17-09-savant-etudie-textes-medicaux-tablettes.jpg",
+      "S17-10-redecouverte-kuyunjik-ninive-1853-degage.jpg"
     ]
   },
   "S-18": {
@@ -587,36 +594,38 @@
   },
   "S-20": {
     "title": "Le village de Tyneham",
-    "featuredCover": "media/sujets/S-20/S20-01-berger-guide-son-troupeau-moutons-traver.jpg",
+    "featuredCover": "media/sujets/S-20/S20-02-berger-guide-son-troupeau-moutons-traver.jpg",
     "featuredLabel": "Un berger guide son troupeau de moutons à travers le village paisible de Tyneham, Dorset.",
-    "count": 9,
+    "count": 10,
     "files": [
-      "S20-01-berger-guide-son-troupeau-moutons-traver.jpg",
-      "S20-02-interieur-cottage-tyneham-avant-evacuati.jpg",
-      "S20-03-ecole-village-tyneham-angleterre-durant.jpg",
-      "S20-04-vue-paisible-rue-principale-tyneham-avan.jpg",
-      "S20-05-novembre-1943-habitants-tyneham-quittent.jpg",
-      "S20-06-dernier-message-adieu-laisse-habitant-po.jpg",
-      "S20-07-ecole-village-abandonnee-etat-apres-ordr.jpg",
-      "S20-08-marins-locaux-s-appretent-quitter-defini.jpg",
-      "S20-09-vestiges-silencieux-maisons-tyneham-lais.jpg"
+      "S20-01-vallon-c-tier-tyneham-dorset-lete.jpg",
+      "S20-02-berger-guide-son-troupeau-moutons-traver.jpg",
+      "S20-03-interieur-cottage-tyneham-avant-evacuati.jpg",
+      "S20-04-ecole-village-tyneham-angleterre-durant.jpg",
+      "S20-05-vue-paisible-rue-principale-tyneham-avan.jpg",
+      "S20-06-novembre-1943-habitants-tyneham-quittent.jpg",
+      "S20-07-dernier-message-adieu-laisse-habitant-po.jpg",
+      "S20-08-ecole-village-abandonnee-etat-apres-ordr.jpg",
+      "S20-09-marins-locaux-s-appretent-quitter-defini.jpg",
+      "S20-10-vestiges-silencieux-maisons-tyneham-lais.jpg"
     ]
   },
   "S-21": {
     "title": "Révolution bolchevique",
-    "featuredCover": "media/sujets/S-21/S21-03-ouvriers-se-reposant-usines-briques-petr.jpg",
-    "featuredLabel": "Ouvriers se reposant près des usines de briques de Petrograd pendant l'hiver de la révolution de 1917.",
-    "count": 9,
+    "featuredCover": "media/sujets/S-21/S21-01-circulation-tramway-electrique-ancien-ru.jpg",
+    "featuredLabel": "Circulation d'un tramway électrique ancien dans les rues enneigées de Petrograd au début du vingtième siècle.",
+    "count": 10,
     "files": [
       "S21-01-circulation-tramway-electrique-ancien-ru.jpg",
       "S21-02-transport-marchandises-traineau-hippomob.jpg",
-      "S21-03-ouvriers-se-reposant-usines-briques-petr.jpg",
-      "S21-04-passants-tramway-long-quais-geles-rivier.jpg",
-      "S21-05-ouvriers-russes-se-rassemblant-devant-po.jpg",
-      "S21-06-activite-quotidienne-travailleurs-travai.jpg",
-      "S21-07-tramway-epoque-circule-rues-enneigees-pe.jpg",
-      "S21-08-habitants-petrograd-font-queue-froid-hiv.jpg",
-      "S21-09-vie-quotidienne-ouvriers-citoyens-russes.jpg"
+      "S21-03-atelier-dimprimerie-petrograd-1917-ouvri.jpg",
+      "S21-04-ouvriers-se-reposant-usines-briques-petr.jpg",
+      "S21-05-passants-tramway-long-quais-geles-rivier.jpg",
+      "S21-06-ouvriers-russes-se-rassemblant-devant-po.jpg",
+      "S21-07-activite-quotidienne-travailleurs-travai.jpg",
+      "S21-08-tramway-epoque-circule-rues-enneigees-pe.jpg",
+      "S21-09-habitants-petrograd-font-queue-froid-hiv.jpg",
+      "S21-10-vie-quotidienne-ouvriers-citoyens-russes.jpg"
     ]
   },
   "S-22": {
@@ -1243,9 +1252,9 @@
   },
   "S-56": {
     "title": "Pyramides d’Égypte",
-    "featuredCover": "media/sujets/S-56/S56-08-cite-ouvriere-assure-ravitaillement-quot.jpg",
-    "featuredLabel": "La cité ouvrière assure le ravitaillement quotidien des bâtisseurs avec du pain, de la bière et des protéines.",
-    "count": 9,
+    "featuredCover": "media/sujets/S-56/S56-08-grande-pyramide-gizeh-achevee-2550-av.jpg",
+    "featuredLabel": "La Grande Pyramide de Gizeh achevée vers 2550 av. J.-C., revêtue de son parement lisse en calcaire blanc de Tourah.",
+    "count": 10,
     "files": [
       "S56-01-administrateurs-scribes-supervisent-logi.jpg",
       "S56-02-scribes-ouvriers-organisent-dechargement.jpg",
@@ -1254,8 +1263,9 @@
       "S56-05-extraction-granit-carrieres-assouan-repo.jpg",
       "S56-06-nivellement-precis-socle-rocheux-gizeh-e.jpg",
       "S56-07-transport-bloc-pierre-monumental-grande.jpg",
-      "S56-08-cite-ouvriere-assure-ravitaillement-quot.jpg",
-      "S56-09-vie-quotidienne-familles-ouvriers-cite-h.jpg"
+      "S56-08-grande-pyramide-gizeh-achevee-2550-av.jpg",
+      "S56-09-cite-ouvriere-assure-ravitaillement-quot.jpg",
+      "S56-10-vie-quotidienne-familles-ouvriers-cite-h.jpg"
     ]
   },
   "S-57": {
@@ -1281,17 +1291,18 @@
     "title": "Terrasses agricoles incas",
     "featuredCover": "media/sujets/S-58/S58-05-murs-soutenement-pierre-drainante-emmaga.jpg",
     "featuredLabel": "Murs de soutènement en pierre drainante emmagasinant la chaleur solaire pour protéger les cultures du gel nocturne.",
-    "count": 9,
+    "count": 10,
     "files": [
       "S58-01-ingenieurs-ouvriers-incas-erigeant-murs.jpg",
       "S58-02-exploitation-traditionnelle-salines-terr.jpg",
       "S58-03-ingenieurs-incas-communautes-paysannes-c.jpg",
       "S58-04-caravaniers-lamas-acheminant-recoltes-ma.jpg",
       "S58-05-murs-soutenement-pierre-drainante-emmaga.jpg",
-      "S58-06-communaute-paysanne-cultivant-tubercules.jpg",
-      "S58-07-selection-minutieuse-semences-pommes-ter.jpg",
-      "S58-08-stockage-gestion-recoltes-tubercules-cer.jpg",
-      "S58-09-vie-quotidienne-alimentation-communautes.jpg"
+      "S58-06-terrasses-agronomiques-concentriques-mor.jpg",
+      "S58-07-communaute-paysanne-cultivant-tubercules.jpg",
+      "S58-08-selection-minutieuse-semences-pommes-ter.jpg",
+      "S58-09-stockage-gestion-recoltes-tubercules-cer.jpg",
+      "S58-10-vie-quotidienne-alimentation-communautes.jpg"
     ]
   },
   "S-59": {
@@ -1445,19 +1456,20 @@
   },
   "S-67": {
     "title": "Hygiène",
-    "featuredCover": "media/sujets/S-67/S67-01-lavandieres-s-affairent-vestiges-thermes.jpg",
+    "featuredCover": "media/sujets/S-67/S67-02-lavandieres-s-affairent-vestiges-thermes.jpg",
     "featuredLabel": "Des lavandières s'affairent dans les vestiges de thermes antiques dont le système de chauffage par hypocauste est visible.",
-    "count": 9,
+    "count": 10,
     "files": [
-      "S67-01-lavandieres-s-affairent-vestiges-thermes.jpg",
-      "S67-02-vaste-salle-voutee-sert-atelier-lavage.jpg",
-      "S67-03-organisation-minutieuse-travail-linge-mo.jpg",
-      "S67-04-infrastructures-sanitaires-antiques-sont.jpg",
-      "S67-05-activite-blanchisserie-bat-son-plein-gra.jpg",
-      "S67-06-fabrication-utilisation-savon-accompagne.jpg",
-      "S67-07-travailleurs-s-affairent-autour-grands-b.jpg",
-      "S67-08-lavandieres-nettoient-textiles-planches.jpg",
-      "S67-09-linge-propre-est-etendu-herbe-verdoyante.jpg"
+      "S67-01-fonctionnement-dun-hypocauste-romain-ier.jpg",
+      "S67-02-lavandieres-s-affairent-vestiges-thermes.jpg",
+      "S67-03-vaste-salle-voutee-sert-atelier-lavage.jpg",
+      "S67-04-organisation-minutieuse-travail-linge-mo.jpg",
+      "S67-05-infrastructures-sanitaires-antiques-sont.jpg",
+      "S67-06-activite-blanchisserie-bat-son-plein-gra.jpg",
+      "S67-07-fabrication-utilisation-savon-accompagne.jpg",
+      "S67-08-travailleurs-s-affairent-autour-grands-b.jpg",
+      "S67-09-lavandieres-nettoient-textiles-planches.jpg",
+      "S67-10-linge-propre-est-etendu-herbe-verdoyante.jpg"
     ]
   },
   "S-68": {
@@ -1480,36 +1492,38 @@
   },
   "S-69": {
     "title": "Enfance et éducation",
-    "featuredCover": "media/sujets/S-69/S69-02-maitre-ecole-taillant-plume-oie-premier.jpg",
-    "featuredLabel": "Maître d'école taillant une plume d'oie au premier plan d'une classe rurale française en 1820.",
-    "count": 9,
+    "featuredCover": "media/sujets/S-69/S69-02-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
+    "featuredLabel": "Jeune apprenti façonnant une pièce de bois avec un rabot traditionnel dans un atelier artisanal.",
+    "count": 10,
     "files": [
-      "S69-01-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
-      "S69-02-maitre-ecole-taillant-plume-oie-premier.jpg",
-      "S69-03-enfants-studieux-ecrivant-ardoises-ecole.jpg",
-      "S69-04-apprentis-ecoliers-s-exercant-ecriture-t.jpg",
-      "S69-05-lecon-geometrie-tableau-noir-ecole-rural.jpg",
-      "S69-06-apprentissage-filage-laine-atelier-rural.jpg",
-      "S69-07-enfants-jouant-cerceaux-cour-ferme-artis.jpg",
-      "S69-08-lecture-partagee-coin-feu-atelier-artisa.jpg",
-      "S69-09-classe-rurale-francaise-ou-enfants-appre.jpg"
+      "S69-01-matin-dautomne-1820-enfants-sabots-bois.jpg",
+      "S69-02-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
+      "S69-03-maitre-ecole-taillant-plume-oie-premier.jpg",
+      "S69-04-enfants-studieux-ecrivant-ardoises-ecole.jpg",
+      "S69-05-apprentis-ecoliers-s-exercant-ecriture-t.jpg",
+      "S69-06-lecon-geometrie-tableau-noir-ecole-rural.jpg",
+      "S69-07-apprentissage-filage-laine-atelier-rural.jpg",
+      "S69-08-enfants-jouant-cerceaux-cour-ferme-artis.jpg",
+      "S69-09-lecture-partagee-coin-feu-atelier-artisa.jpg",
+      "S69-10-classe-rurale-francaise-ou-enfants-appre.jpg"
     ]
   },
   "S-70": {
     "title": "Voyages et déplacements",
-    "featuredCover": "media/sujets/S-70/S70-01-diligence-ses-voyageurs-font-halte-devan.jpg",
+    "featuredCover": "media/sujets/S-70/S70-02-diligence-ses-voyageurs-font-halte-devan.jpg",
     "featuredLabel": "Une diligence et ses voyageurs font halte devant une auberge de campagne pour un voyage routier au XVIIIe siècle.",
-    "count": 9,
+    "count": 10,
     "files": [
-      "S70-01-diligence-ses-voyageurs-font-halte-devan.jpg",
-      "S70-02-coche-voyage-traverse-campagne-francaise.jpg",
-      "S70-03-animation-quotidienne-cour-relais-poste.jpg",
-      "S70-04-changement-montures-entretien-attelages.jpg",
-      "S70-05-voyageurs-cochers-se-reposent-s-approvis.jpg",
-      "S70-06-passagers-s-installent-bord-diligence-ta.jpg",
-      "S70-07-depart-lourde-diligence-postale-chargee.jpg",
-      "S70-08-voyageurs-se-reposant-se-restaurant-gran.jpg",
-      "S70-09-voyageur-preparant-son-itineraire-routie.jpg"
+      "S70-01-route-royale-empierree-bordee-dormes-bor.jpg",
+      "S70-02-diligence-ses-voyageurs-font-halte-devan.jpg",
+      "S70-03-coche-voyage-traverse-campagne-francaise.jpg",
+      "S70-04-animation-quotidienne-cour-relais-poste.jpg",
+      "S70-05-changement-montures-entretien-attelages.jpg",
+      "S70-06-voyageurs-cochers-se-reposent-s-approvis.jpg",
+      "S70-07-passagers-s-installent-bord-diligence-ta.jpg",
+      "S70-08-depart-lourde-diligence-postale-chargee.jpg",
+      "S70-09-voyageurs-se-reposant-se-restaurant-gran.jpg",
+      "S70-10-voyageur-preparant-son-itineraire-routie.jpg"
     ]
   },
   "S-71": {
@@ -1920,7 +1934,7 @@
     "title": "Batoche et les charrettes de la rivière Rouge",
     "featuredCover": "media/sujets/S-96/S96-07-campement-batoche-long-riviere-saskatche.jpg",
     "featuredLabel": "Le campement de Batoche le long de la rivière Saskatchewan Sud présente les traditionnelles charrettes entièrement en bois.",
-    "count": 9,
+    "count": 10,
     "files": [
       "S96-01-voyageurs-familles-metisses-campant-bato.jpg",
       "S96-02-traversee-riviere-saskatchewan-sud-batoc.jpg",
@@ -1929,8 +1943,9 @@
       "S96-05-utilisation-radeau-bois-faire-passer-cha.jpg",
       "S96-06-entretien-minutieux-roues-bois-charrette.jpg",
       "S96-07-campement-batoche-long-riviere-saskatche.jpg",
-      "S96-08-scene-vie-quotidienne-preparation-repas.jpg",
-      "S96-09-soirees-festives-cabanes-rondins-batoche.jpg"
+      "S96-08-lots-riverains-batoche-1880-maison-metis.jpg",
+      "S96-09-scene-vie-quotidienne-preparation-repas.jpg",
+      "S96-10-soirees-festives-cabanes-rondins-batoche.jpg"
     ]
   },
   "S-97": {
@@ -2045,10 +2060,10 @@
     ]
   },
   "S-101": {
-    "title": "S-101",
+    "title": "La Grande Paix de Montréal (1701) et le chef Kondiaronk",
     "featuredCover": "media/sujets/S-101/S101-05-parchemin-dessins-animaux-totems-collier.jpg",
     "featuredLabel": "Parchemin avec dessins d'animaux-totems et colliers de wampum violets et blancs.",
-    "count": 9,
+    "count": 10,
     "files": [
       "S101-01-centaines-canots-ecorce-bouleau-greve-mo.jpg",
       "S101-02-negociations-diplomatiques-entre-colons.jpg",
@@ -2057,8 +2072,9 @@
       "S101-05-parchemin-dessins-animaux-totems-collier.jpg",
       "S101-06-signature-historique-traite-grande-paix.jpg",
       "S101-07-coucher-soleil-campement-diplomatique-mo.jpg",
-      "S101-08-habits-francais-tricorne-justaucorps-170.jpg",
-      "S101-09-banquets-communautaires-echanges-diploma.jpg"
+      "S101-08-4-aout-1701-montreal-presentation-collie.jpg",
+      "S101-09-habits-francais-tricorne-justaucorps-170.jpg",
+      "S101-10-banquets-communautaires-echanges-diploma.jpg"
     ]
   },
   "S-102": {

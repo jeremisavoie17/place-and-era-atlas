@@ -273,10 +273,10 @@ var EPS=[
     "titleEn": "Tévennec Lighthouse Amid Atlantic Gales",
     "descFr": "Allumé en dix-huit cent soixante-quinze au nord du redoutable raz de Sein, Tévennec se dresse sur un écueil sans arbre ni port où les tempêtes déferlent parfois par-dessus le toit.",
     "descEn": "Perched on a wave-battered reef off Brittany, keepers endured isolation and towering equinox storms to guard one of Europe’s fiercest straits.",
-    "poster": "S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
+    "poster": "S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
     "slides": [
-      "S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
-      "S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg"
+      "S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
+      "S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg"
     ]
   },
   {

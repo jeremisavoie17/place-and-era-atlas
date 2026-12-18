@@ -1841,10 +1841,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Une rue commerçante animée de Pompéi avec ses passages piétons surélevés et sa fontaine publique en pierre."
       },
       {
-        "driveId": "media/sujets/S-11/S11-05-thermopolium-romain-typique-son-comptoir.jpg",
-        "r2Url": "media/sujets/S-11/S11-05-thermopolium-romain-typique-son-comptoir.jpg",
-        "code": "05 · Un thermopolium ro.",
-        "fileName": "S11-05-thermopolium-romain-typique-son-comptoir.jpg",
+        "driveId": "media/sujets/S-11/S11-05-forum-dalle-pompei-pleine-vie-avant.jpg",
+        "r2Url": "media/sujets/S-11/S11-05-forum-dalle-pompei-pleine-vie-avant.jpg",
+        "code": "05 · Forum dallé",
+        "fileName": "S11-05-forum-dalle-pompei-pleine-vie-avant.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le forum dallé de Pompéi en pleine vie avant l’an 79 : portiques intacts à deux niveaux et Vésuve encore verdoyant.",
+        "labelEn": "Le forum dallé de Pompéi en pleine vie avant l’an 79 : portiques intacts à deux niveaux et Vésuve encore verdoyant."
+      },
+      {
+        "driveId": "media/sujets/S-11/S11-06-thermopolium-romain-typique-son-comptoir.jpg",
+        "r2Url": "media/sujets/S-11/S11-06-thermopolium-romain-typique-son-comptoir.jpg",
+        "code": "06 · Un thermopolium ro.",
+        "fileName": "S11-06-thermopolium-romain-typique-son-comptoir.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1852,10 +1863,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Un thermopolium romain typique avec son comptoir décoré de fresques et ses jarres dolia pour le service."
       },
       {
-        "driveId": "media/sujets/S-11/S11-06-boulanger-pompeien-utilise-meule-lave-ac.jpg",
-        "r2Url": "media/sujets/S-11/S11-06-boulanger-pompeien-utilise-meule-lave-ac.jpg",
-        "code": "06 · Un boulanger pompé.",
-        "fileName": "S11-06-boulanger-pompeien-utilise-meule-lave-ac.jpg",
+        "driveId": "media/sujets/S-11/S11-07-boulanger-pompeien-utilise-meule-lave-ac.jpg",
+        "r2Url": "media/sujets/S-11/S11-07-boulanger-pompeien-utilise-meule-lave-ac.jpg",
+        "code": "07 · Un boulanger pompé.",
+        "fileName": "S11-07-boulanger-pompeien-utilise-meule-lave-ac.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1863,10 +1874,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Un boulanger pompéien utilise une meule en lave actionnée par un âne pour moudre le grain frais."
       },
       {
-        "driveId": "media/sujets/S-11/S11-07-marchand-utilise-balance-romaine-bronze.jpg",
-        "r2Url": "media/sujets/S-11/S11-07-marchand-utilise-balance-romaine-bronze.jpg",
-        "code": "07 · Un marchand utilise",
-        "fileName": "S11-07-marchand-utilise-balance-romaine-bronze.jpg",
+        "driveId": "media/sujets/S-11/S11-08-marchand-utilise-balance-romaine-bronze.jpg",
+        "r2Url": "media/sujets/S-11/S11-08-marchand-utilise-balance-romaine-bronze.jpg",
+        "code": "08 · Un marchand utilise",
+        "fileName": "S11-08-marchand-utilise-balance-romaine-bronze.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1874,10 +1885,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Un marchand utilise une balance romaine en bronze pour peser des marchandises dans son échoppe."
       },
       {
-        "driveId": "media/sujets/S-11/S11-08-foulons-s-activent-teinturerie-utilisant.jpg",
-        "r2Url": "media/sujets/S-11/S11-08-foulons-s-activent-teinturerie-utilisant.jpg",
-        "code": "08 · Des foulons s'acti.",
-        "fileName": "S11-08-foulons-s-activent-teinturerie-utilisant.jpg",
+        "driveId": "media/sujets/S-11/S11-09-foulons-s-activent-teinturerie-utilisant.jpg",
+        "r2Url": "media/sujets/S-11/S11-09-foulons-s-activent-teinturerie-utilisant.jpg",
+        "code": "09 · Des foulons s'acti.",
+        "fileName": "S11-09-foulons-s-activent-teinturerie-utilisant.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -1885,10 +1896,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Des foulons s'activent dans une teinturerie, utilisant des bacs en pierre et des presses pour traiter les tissus."
       },
       {
-        "driveId": "media/sujets/S-11/S11-09-vie-quotidienne-familles-patriciennes-at.jpg",
-        "r2Url": "media/sujets/S-11/S11-09-vie-quotidienne-familles-patriciennes-at.jpg",
-        "code": "09 · Vie quotidienne",
-        "fileName": "S11-09-vie-quotidienne-familles-patriciennes-at.jpg",
+        "driveId": "media/sujets/S-11/S11-10-vie-quotidienne-familles-patriciennes-at.jpg",
+        "r2Url": "media/sujets/S-11/S11-10-vie-quotidienne-familles-patriciennes-at.jpg",
+        "code": "10 · Vie quotidienne",
+        "fileName": "S11-10-vie-quotidienne-familles-patriciennes-at.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2222,9 +2233,9 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-16/S16-01-janvier-1915-trois-mats-bois-endurance.jpg",
         "r2Url": "media/sujets/S-16/S16-01-janvier-1915-trois-mats-bois-endurance.jpg",
-        "code": "01 · Janvier 1915 :",
+        "code": "01 · ★ Janvier 1915 :",
         "fileName": "S16-01-janvier-1915-trois-mats-bois-endurance.jpg",
-        "featured": false,
+        "featured": true,
         "stage": "1 - Carte & Site au depart",
         "pixelType": "Reconstitution HD",
         "labelFr": "Janvier 1915 : le trois-mâts en bois Endurance s’engage dans le labyrinthe de glaces flottantes de la mer de Weddell.",
@@ -2244,9 +2255,9 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-16/S16-03-equipage-endurance-tente-liberer-navire.jpg",
         "r2Url": "media/sujets/S-16/S16-03-equipage-endurance-tente-liberer-navire.jpg",
-        "code": "03 · ★ Équipage de l'En.",
+        "code": "03 · Équipage de l'Endu.",
         "fileName": "S16-03-equipage-endurance-tente-liberer-navire.jpg",
-        "featured": true,
+        "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
         "labelFr": "L'équipage de l'Endurance tente de libérer le navire pris dans la banquise antarctique durant l'expédition de 1915.",
@@ -2275,10 +2286,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Mai 1916 : le petit canot en bois ponté de toile James Caird affronte les houles glaciales vers la Géorgie du Sud."
       },
       {
-        "driveId": "media/sujets/S-16/S16-06-photographe-frank-hurley-prepare-son-mat.jpg",
-        "r2Url": "media/sujets/S-16/S16-06-photographe-frank-hurley-prepare-son-mat.jpg",
-        "code": "06 · Photographe Frank.",
-        "fileName": "S16-06-photographe-frank-hurley-prepare-son-mat.jpg",
+        "driveId": "media/sujets/S-16/S16-06-octobre-1915-lendurance-broye-cretes-gla.jpg",
+        "r2Url": "media/sujets/S-16/S16-06-octobre-1915-lendurance-broye-cretes-gla.jpg",
+        "code": "06 · Octobre 1915 :",
+        "fileName": "S16-06-octobre-1915-lendurance-broye-cretes-gla.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Octobre 1915 : l’Endurance broyé par les crêtes de glace de la mer de Weddell pendant l’évacuation des canots et vivres.",
+        "labelEn": "Octobre 1915 : l’Endurance broyé par les crêtes de glace de la mer de Weddell pendant l’évacuation des canots et vivres."
+      },
+      {
+        "driveId": "media/sujets/S-16/S16-07-photographe-frank-hurley-prepare-son-mat.jpg",
+        "r2Url": "media/sujets/S-16/S16-07-photographe-frank-hurley-prepare-son-mat.jpg",
+        "code": "07 · Photographe Frank.",
+        "fileName": "S16-07-photographe-frank-hurley-prepare-son-mat.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2286,10 +2308,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Le photographe Frank Hurley prépare son matériel photographique à plaques dans le froid extrême de la banquise antarctique."
       },
       {
-        "driveId": "media/sujets/S-16/S16-07-shackleton-ses-hommes-traversent-montagn.jpg",
-        "r2Url": "media/sujets/S-16/S16-07-shackleton-ses-hommes-traversent-montagn.jpg",
-        "code": "07 · Shackleton et ses",
-        "fileName": "S16-07-shackleton-ses-hommes-traversent-montagn.jpg",
+        "driveId": "media/sujets/S-16/S16-08-shackleton-ses-hommes-traversent-montagn.jpg",
+        "r2Url": "media/sujets/S-16/S16-08-shackleton-ses-hommes-traversent-montagn.jpg",
+        "code": "08 · Shackleton et ses",
+        "fileName": "S16-08-shackleton-ses-hommes-traversent-montagn.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2297,15 +2319,26 @@ const BANQUE_SUJETS = [
         "labelEn": "Shackleton et ses hommes traversent les montagnes de Géorgie du Sud pour chercher des secours après le naufrage."
       },
       {
-        "driveId": "media/sujets/S-16/S16-08-naufrages-endurance-se-rechauffent-prepa.jpg",
-        "r2Url": "media/sujets/S-16/S16-08-naufrages-endurance-se-rechauffent-prepa.jpg",
-        "code": "08 · Naufragés de l'End.",
-        "fileName": "S16-08-naufrages-endurance-se-rechauffent-prepa.jpg",
+        "driveId": "media/sujets/S-16/S16-09-naufrages-endurance-se-rechauffent-prepa.jpg",
+        "r2Url": "media/sujets/S-16/S16-09-naufrages-endurance-se-rechauffent-prepa.jpg",
+        "code": "09 · Naufragés de l'End.",
+        "fileName": "S16-09-naufrages-endurance-se-rechauffent-prepa.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Les naufragés de l'Endurance se réchauffent et préparent un repas chaud sur la banquise antarctique.",
         "labelEn": "Les naufragés de l'Endurance se réchauffent et préparent un repas chaud sur la banquise antarctique."
+      },
+      {
+        "driveId": "media/sujets/S-16/S16-10-hiver-austral-1916-lile-lelephant-survie.jpg",
+        "r2Url": "media/sujets/S-16/S16-10-hiver-austral-1916-lile-lelephant-survie.jpg",
+        "code": "10 · Hiver austral 1916",
+        "fileName": "S16-10-hiver-austral-1916-lile-lelephant-survie.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Hiver austral 1916 à l’île de l’Éléphant : survie des vingt-deux naufragés sous les deux baleinières en bois retournées.",
+        "labelEn": "Hiver austral 1916 à l’île de l’Éléphant : survie des vingt-deux naufragés sous les deux baleinières en bois retournées."
       }
     ],
     "code": "S-16",
@@ -2350,10 +2383,21 @@ const BANQUE_SUJETS = [
         "labelEn": "La construction acharnée des fondations du phare s'appuie sur la force humaine et des équipements rustiques."
       },
       {
-        "driveId": "media/sujets/S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
-        "r2Url": "media/sujets/S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
-        "code": "03 · ★ Gardien entretie.",
-        "fileName": "S06-03-gardien-entretient-minutieusement-prisme.jpg",
+        "driveId": "media/sujets/S-06/S06-03-chantier-phare-tevennec-1874-hissage-mat.jpg",
+        "r2Url": "media/sujets/S-06/S06-03-chantier-phare-tevennec-1874-hissage-mat.jpg",
+        "code": "03 · Chantier du phare",
+        "fileName": "S06-03-chantier-phare-tevennec-1874-hissage-mat.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier du phare de Tévennec vers 1874 : hissage au mât de charge en bois des blocs de granit taillé à marée basse.",
+        "labelEn": "Chantier du phare de Tévennec vers 1874 : hissage au mât de charge en bois des blocs de granit taillé à marée basse."
+      },
+      {
+        "driveId": "media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
+        "r2Url": "media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
+        "code": "04 · ★ Gardien entretie.",
+        "fileName": "S06-04-gardien-entretient-minutieusement-prisme.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -2361,10 +2405,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Le gardien entretient minutieusement les prismes de l'optique de Fresnel pour assurer la visibilité côtière."
       },
       {
-        "driveId": "media/sujets/S-06/S06-04-edifice-affronte-assauts-repetes-flots-t.jpg",
-        "r2Url": "media/sujets/S-06/S06-04-edifice-affronte-assauts-repetes-flots-t.jpg",
-        "code": "04 · Édifice affronte",
-        "fileName": "S06-04-edifice-affronte-assauts-repetes-flots-t.jpg",
+        "driveId": "media/sujets/S-06/S06-05-edifice-affronte-assauts-repetes-flots-t.jpg",
+        "r2Url": "media/sujets/S-06/S06-05-edifice-affronte-assauts-repetes-flots-t.jpg",
+        "code": "05 · Édifice affronte",
+        "fileName": "S06-05-edifice-affronte-assauts-repetes-flots-t.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -2372,10 +2416,10 @@ const BANQUE_SUJETS = [
         "labelEn": "L'édifice affronte les assauts répétés des flots tumultueux tout en maintenant sa lumière allumée."
       },
       {
-        "driveId": "media/sujets/S-06/S06-05-ravitaillement-perilleux-mer-constitue-s.jpg",
-        "r2Url": "media/sujets/S-06/S06-05-ravitaillement-perilleux-mer-constitue-s.jpg",
-        "code": "05 · Ravitaillement pér.",
-        "fileName": "S06-05-ravitaillement-perilleux-mer-constitue-s.jpg",
+        "driveId": "media/sujets/S-06/S06-06-ravitaillement-perilleux-mer-constitue-s.jpg",
+        "r2Url": "media/sujets/S-06/S06-06-ravitaillement-perilleux-mer-constitue-s.jpg",
+        "code": "06 · Ravitaillement pér.",
+        "fileName": "S06-06-ravitaillement-perilleux-mer-constitue-s.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2383,10 +2427,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Le ravitaillement périlleux par mer constitue le seul lien vital des gardiens avec la terre ferme."
       },
       {
-        "driveId": "media/sujets/S-06/S06-06-vie-quotidienne-gardiens-s-organise-espa.jpg",
-        "r2Url": "media/sujets/S-06/S06-06-vie-quotidienne-gardiens-s-organise-espa.jpg",
-        "code": "06 · Vie quotidienne",
-        "fileName": "S06-06-vie-quotidienne-gardiens-s-organise-espa.jpg",
+        "driveId": "media/sujets/S-06/S06-07-vie-quotidienne-gardiens-s-organise-espa.jpg",
+        "r2Url": "media/sujets/S-06/S06-07-vie-quotidienne-gardiens-s-organise-espa.jpg",
+        "code": "07 · Vie quotidienne",
+        "fileName": "S06-07-vie-quotidienne-gardiens-s-organise-espa.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2394,10 +2438,10 @@ const BANQUE_SUJETS = [
         "labelEn": "La vie quotidienne des gardiens s'organise dans l'espace restreint et austère de la station isolée."
       },
       {
-        "driveId": "media/sujets/S-06/S06-07-vie-quotidienne-famille-gardiens-terrass.jpg",
-        "r2Url": "media/sujets/S-06/S06-07-vie-quotidienne-famille-gardiens-terrass.jpg",
-        "code": "07 · Vie quotidienne d.",
-        "fileName": "S06-07-vie-quotidienne-famille-gardiens-terrass.jpg",
+        "driveId": "media/sujets/S-06/S06-08-vie-quotidienne-famille-gardiens-terrass.jpg",
+        "r2Url": "media/sujets/S-06/S06-08-vie-quotidienne-famille-gardiens-terrass.jpg",
+        "code": "08 · Vie quotidienne d.",
+        "fileName": "S06-08-vie-quotidienne-famille-gardiens-terrass.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2405,10 +2449,10 @@ const BANQUE_SUJETS = [
         "labelEn": "La vie quotidienne d'une famille de gardiens sur la terrasse exigüe du phare de Tévennec au XIXe siècle."
       },
       {
-        "driveId": "media/sujets/S-06/S06-08-inspection-officielle-verification-regis.jpg",
-        "r2Url": "media/sujets/S-06/S06-08-inspection-officielle-verification-regis.jpg",
-        "code": "08 · Inspection officie.",
-        "fileName": "S06-08-inspection-officielle-verification-regis.jpg",
+        "driveId": "media/sujets/S-06/S06-09-inspection-officielle-verification-regis.jpg",
+        "r2Url": "media/sujets/S-06/S06-09-inspection-officielle-verification-regis.jpg",
+        "code": "09 · Inspection officie.",
+        "fileName": "S06-09-inspection-officielle-verification-regis.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2416,10 +2460,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Inspection officielle et vérification des registres administratifs à l'entrée du phare isolé de Tévennec."
       },
       {
-        "driveId": "media/sujets/S-06/S06-09-gardien-quart-surveille-mer-navires-depu.jpg",
-        "r2Url": "media/sujets/S-06/S06-09-gardien-quart-surveille-mer-navires-depu.jpg",
-        "code": "09 · Gardien de quart",
-        "fileName": "S06-09-gardien-quart-surveille-mer-navires-depu.jpg",
+        "driveId": "media/sujets/S-06/S06-10-gardien-quart-surveille-mer-navires-depu.jpg",
+        "r2Url": "media/sujets/S-06/S06-10-gardien-quart-surveille-mer-navires-depu.jpg",
+        "code": "10 · Gardien de quart",
+        "fileName": "S06-10-gardien-quart-surveille-mer-navires-depu.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -2980,21 +3024,32 @@ const BANQUE_SUJETS = [
         "labelEn": "Transport d'un bloc de pierre monumental dans la Grande Galerie à l'aide de traîneaux en bois et cordages."
       },
       {
-        "driveId": "media/sujets/S-56/S56-08-cite-ouvriere-assure-ravitaillement-quot.jpg",
-        "r2Url": "media/sujets/S-56/S56-08-cite-ouvriere-assure-ravitaillement-quot.jpg",
-        "code": "08 · ★ Cité ouvrière as.",
-        "fileName": "S56-08-cite-ouvriere-assure-ravitaillement-quot.jpg",
+        "driveId": "media/sujets/S-56/S56-08-grande-pyramide-gizeh-achevee-2550-av.jpg",
+        "r2Url": "media/sujets/S-56/S56-08-grande-pyramide-gizeh-achevee-2550-av.jpg",
+        "code": "08 · ★ Grande Pyramide",
+        "fileName": "S56-08-grande-pyramide-gizeh-achevee-2550-av.jpg",
         "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "La Grande Pyramide de Gizeh achevée vers 2550 av. J.-C., revêtue de son parement lisse en calcaire blanc de Tourah.",
+        "labelEn": "La Grande Pyramide de Gizeh achevée vers 2550 av. J.-C., revêtue de son parement lisse en calcaire blanc de Tourah."
+      },
+      {
+        "driveId": "media/sujets/S-56/S56-09-cite-ouvriere-assure-ravitaillement-quot.jpg",
+        "r2Url": "media/sujets/S-56/S56-09-cite-ouvriere-assure-ravitaillement-quot.jpg",
+        "code": "09 · Cité ouvrière assu.",
+        "fileName": "S56-09-cite-ouvriere-assure-ravitaillement-quot.jpg",
+        "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "La cité ouvrière assure le ravitaillement quotidien des bâtisseurs avec du pain, de la bière et des protéines.",
         "labelEn": "La cité ouvrière assure le ravitaillement quotidien des bâtisseurs avec du pain, de la bière et des protéines."
       },
       {
-        "driveId": "media/sujets/S-56/S56-09-vie-quotidienne-familles-ouvriers-cite-h.jpg",
-        "r2Url": "media/sujets/S-56/S56-09-vie-quotidienne-familles-ouvriers-cite-h.jpg",
-        "code": "09 · Vie quotidienne",
-        "fileName": "S56-09-vie-quotidienne-familles-ouvriers-cite-h.jpg",
+        "driveId": "media/sujets/S-56/S56-10-vie-quotidienne-familles-ouvriers-cite-h.jpg",
+        "r2Url": "media/sujets/S-56/S56-10-vie-quotidienne-familles-ouvriers-cite-h.jpg",
+        "code": "10 · Vie quotidienne",
+        "fileName": "S56-10-vie-quotidienne-familles-ouvriers-cite-h.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -3467,10 +3522,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Murs de soutènement en pierre drainante emmagasinant la chaleur solaire pour protéger les cultures du gel nocturne."
       },
       {
-        "driveId": "media/sujets/S-58/S58-06-communaute-paysanne-cultivant-tubercules.jpg",
-        "r2Url": "media/sujets/S-58/S58-06-communaute-paysanne-cultivant-tubercules.jpg",
-        "code": "06 · Communauté paysann.",
-        "fileName": "S58-06-communaute-paysanne-cultivant-tubercules.jpg",
+        "driveId": "media/sujets/S-58/S58-06-terrasses-agronomiques-concentriques-mor.jpg",
+        "r2Url": "media/sujets/S-58/S58-06-terrasses-agronomiques-concentriques-mor.jpg",
+        "code": "06 · Terrasses agronomi.",
+        "fileName": "S58-06-terrasses-agronomiques-concentriques-mor.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Terrasses agronomiques concentriques de Moray au XVe siècle : cultivateurs incas irrigant les paliers à microclimats de la Vallée Sacrée.",
+        "labelEn": "Terrasses agronomiques concentriques de Moray au XVe siècle : cultivateurs incas irrigant les paliers à microclimats de la Vallée Sacrée."
+      },
+      {
+        "driveId": "media/sujets/S-58/S58-07-communaute-paysanne-cultivant-tubercules.jpg",
+        "r2Url": "media/sujets/S-58/S58-07-communaute-paysanne-cultivant-tubercules.jpg",
+        "code": "07 · Communauté paysann.",
+        "fileName": "S58-07-communaute-paysanne-cultivant-tubercules.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -3478,10 +3544,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Communauté paysanne cultivant des tubercules sur des terrasses incas traditionnelles dans la vallée sacrée des Andes."
       },
       {
-        "driveId": "media/sujets/S-58/S58-07-selection-minutieuse-semences-pommes-ter.jpg",
-        "r2Url": "media/sujets/S-58/S58-07-selection-minutieuse-semences-pommes-ter.jpg",
-        "code": "07 · Sélection minutieu.",
-        "fileName": "S58-07-selection-minutieuse-semences-pommes-ter.jpg",
+        "driveId": "media/sujets/S-58/S58-08-selection-minutieuse-semences-pommes-ter.jpg",
+        "r2Url": "media/sujets/S-58/S58-08-selection-minutieuse-semences-pommes-ter.jpg",
+        "code": "08 · Sélection minutieu.",
+        "fileName": "S58-08-selection-minutieuse-semences-pommes-ter.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -3489,10 +3555,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Sélection minutieuse des semences de pommes de terre par les femmes au sein de la communauté agricole."
       },
       {
-        "driveId": "media/sujets/S-58/S58-08-stockage-gestion-recoltes-tubercules-cer.jpg",
-        "r2Url": "media/sujets/S-58/S58-08-stockage-gestion-recoltes-tubercules-cer.jpg",
-        "code": "08 · Stockage et gestion",
-        "fileName": "S58-08-stockage-gestion-recoltes-tubercules-cer.jpg",
+        "driveId": "media/sujets/S-58/S58-09-stockage-gestion-recoltes-tubercules-cer.jpg",
+        "r2Url": "media/sujets/S-58/S58-09-stockage-gestion-recoltes-tubercules-cer.jpg",
+        "code": "09 · Stockage et gestion",
+        "fileName": "S58-09-stockage-gestion-recoltes-tubercules-cer.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -3500,10 +3566,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Stockage et gestion des récoltes de tubercules et de céréales dans un centre administratif agricole inca."
       },
       {
-        "driveId": "media/sujets/S-58/S58-09-vie-quotidienne-alimentation-communautes.jpg",
-        "r2Url": "media/sujets/S-58/S58-09-vie-quotidienne-alimentation-communautes.jpg",
-        "code": "09 · Vie quotidienne",
-        "fileName": "S58-09-vie-quotidienne-alimentation-communautes.jpg",
+        "driveId": "media/sujets/S-58/S58-10-vie-quotidienne-alimentation-communautes.jpg",
+        "r2Url": "media/sujets/S-58/S58-10-vie-quotidienne-alimentation-communautes.jpg",
+        "code": "10 · Vie quotidienne",
+        "fileName": "S58-10-vie-quotidienne-alimentation-communautes.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -3663,9 +3729,9 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-07/S07-01-section-route-61-detruite-chaleur-intens.jpg",
         "r2Url": "media/sujets/S-07/S07-01-section-route-61-detruite-chaleur-intens.jpg",
-        "code": "01 · Section",
+        "code": "01 · ★ Section",
         "fileName": "S07-01-section-route-61-detruite-chaleur-intens.jpg",
-        "featured": false,
+        "featured": true,
         "stage": "1 - Carte & Site au depart",
         "pixelType": "Reconstitution HD",
         "labelFr": "La section de la Route 61 détruite par la chaleur intense et les affaissements du sous-sol minier.",
@@ -3729,9 +3795,9 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-07/S07-07-mineurs-pennsylvanie-rentrant-chez-eux-a.jpg",
         "r2Url": "media/sujets/S-07/S07-07-mineurs-pennsylvanie-rentrant-chez-eux-a.jpg",
-        "code": "07 · ★ Mineurs de Penns.",
+        "code": "07 · Mineurs de Pennsyl.",
         "fileName": "S07-07-mineurs-pennsylvanie-rentrant-chez-eux-a.jpg",
-        "featured": true,
+        "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Mineurs de Pennsylvanie rentrant chez eux après leur poste, avec en arrière-plan le chevalement de la mine locale.",
@@ -3758,6 +3824,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "L'exode des habitants s'organise face à l'avancée inexorable des gaz toxiques et de la chaleur.",
         "labelEn": "L'exode des habitants s'organise face à l'avancée inexorable des gaz toxiques et de la chaleur."
+      },
+      {
+        "driveId": "media/sujets/S-07/S07-10-vie-familiale-centralia-pennsylvanie-195.jpg",
+        "r2Url": "media/sujets/S-07/S07-10-vie-familiale-centralia-pennsylvanie-195.jpg",
+        "code": "10 · Vie familiale",
+        "fileName": "S07-10-vie-familiale-centralia-pennsylvanie-195.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vie familiale à Centralia en Pennsylvanie vers 1958 : retour d’un mineur d’anthracite devant sa maison en bois avant l’incendie.",
+        "labelEn": "Vie familiale à Centralia en Pennsylvanie vers 1958 : retour d’un mineur d’anthracite devant sa maison en bois avant l’incendie."
       }
     ],
     "code": "S-07",
@@ -4137,6 +4214,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Paysans récoltant des olives sur les pentes rocheuses sous le village fortifié de Craco.",
         "labelEn": "Paysans récoltant des olives sur les pentes rocheuses sous le village fortifié de Craco."
+      },
+      {
+        "driveId": "media/sujets/S-01/S01-10-ruelle-pavee-craco-basilicate-1954-famil.jpg",
+        "r2Url": "media/sujets/S-01/S01-10-ruelle-pavee-craco-basilicate-1954-famil.jpg",
+        "code": "10 · Ruelle pavée",
+        "fileName": "S01-10-ruelle-pavee-craco-basilicate-1954-famil.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Ruelle pavée de Craco en Basilicate vers 1954 : famille paysanne menant un mulet chargé de paniers d’olives et de blé.",
+        "labelEn": "Ruelle pavée de Craco en Basilicate vers 1954 : famille paysanne menant un mulet chargé de paniers d’olives et de blé."
       }
     ],
     "code": "S-01",
@@ -4159,10 +4247,21 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-20/S20-01-berger-guide-son-troupeau-moutons-traver.jpg",
-        "r2Url": "media/sujets/S-20/S20-01-berger-guide-son-troupeau-moutons-traver.jpg",
-        "code": "01 · ★ Un berger guide",
-        "fileName": "S20-01-berger-guide-son-troupeau-moutons-traver.jpg",
+        "driveId": "media/sujets/S-20/S20-01-vallon-c-tier-tyneham-dorset-lete.jpg",
+        "r2Url": "media/sujets/S-20/S20-01-vallon-c-tier-tyneham-dorset-lete.jpg",
+        "code": "01 · Vallon c?tier",
+        "fileName": "S20-01-vallon-c-tier-tyneham-dorset-lete.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vallon c?tier de Tyneham dans le Dorset à l’été 1939 : cottages en pierre de Purbeck et jardins fleuris avant l’évacuation.",
+        "labelEn": "Vallon c?tier de Tyneham dans le Dorset à l’été 1939 : cottages en pierre de Purbeck et jardins fleuris avant l’évacuation."
+      },
+      {
+        "driveId": "media/sujets/S-20/S20-02-berger-guide-son-troupeau-moutons-traver.jpg",
+        "r2Url": "media/sujets/S-20/S20-02-berger-guide-son-troupeau-moutons-traver.jpg",
+        "code": "02 · ★ Un berger guide",
+        "fileName": "S20-02-berger-guide-son-troupeau-moutons-traver.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -4170,10 +4269,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Un berger guide son troupeau de moutons à travers le village paisible de Tyneham, Dorset."
       },
       {
-        "driveId": "media/sujets/S-20/S20-02-interieur-cottage-tyneham-avant-evacuati.jpg",
-        "r2Url": "media/sujets/S-20/S20-02-interieur-cottage-tyneham-avant-evacuati.jpg",
-        "code": "02 · Intérieur d'un cot.",
-        "fileName": "S20-02-interieur-cottage-tyneham-avant-evacuati.jpg",
+        "driveId": "media/sujets/S-20/S20-03-interieur-cottage-tyneham-avant-evacuati.jpg",
+        "r2Url": "media/sujets/S-20/S20-03-interieur-cottage-tyneham-avant-evacuati.jpg",
+        "code": "03 · Intérieur d'un cot.",
+        "fileName": "S20-03-interieur-cottage-tyneham-avant-evacuati.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -4181,10 +4280,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Intérieur d'un cottage à Tyneham avant l'évacuation de 1943, montrant une femme préparant le thé."
       },
       {
-        "driveId": "media/sujets/S-20/S20-03-ecole-village-tyneham-angleterre-durant.jpg",
-        "r2Url": "media/sujets/S-20/S20-03-ecole-village-tyneham-angleterre-durant.jpg",
-        "code": "03 · École du village",
-        "fileName": "S20-03-ecole-village-tyneham-angleterre-durant.jpg",
+        "driveId": "media/sujets/S-20/S20-04-ecole-village-tyneham-angleterre-durant.jpg",
+        "r2Url": "media/sujets/S-20/S20-04-ecole-village-tyneham-angleterre-durant.jpg",
+        "code": "04 · École du village",
+        "fileName": "S20-04-ecole-village-tyneham-angleterre-durant.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -4192,10 +4291,10 @@ const BANQUE_SUJETS = [
         "labelEn": "L'école du village de Tyneham en Angleterre durant la première moitié du XXe siècle."
       },
       {
-        "driveId": "media/sujets/S-20/S20-04-vue-paisible-rue-principale-tyneham-avan.jpg",
-        "r2Url": "media/sujets/S-20/S20-04-vue-paisible-rue-principale-tyneham-avan.jpg",
-        "code": "04 · Vue paisible",
-        "fileName": "S20-04-vue-paisible-rue-principale-tyneham-avan.jpg",
+        "driveId": "media/sujets/S-20/S20-05-vue-paisible-rue-principale-tyneham-avan.jpg",
+        "r2Url": "media/sujets/S-20/S20-05-vue-paisible-rue-principale-tyneham-avan.jpg",
+        "code": "05 · Vue paisible",
+        "fileName": "S20-05-vue-paisible-rue-principale-tyneham-avan.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -4203,10 +4302,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Vue paisible de la rue principale de Tyneham avant les bouleversements de la Seconde Guerre mondiale."
       },
       {
-        "driveId": "media/sujets/S-20/S20-05-novembre-1943-habitants-tyneham-quittent.jpg",
-        "r2Url": "media/sujets/S-20/S20-05-novembre-1943-habitants-tyneham-quittent.jpg",
-        "code": "05 · En novembre 1943,",
-        "fileName": "S20-05-novembre-1943-habitants-tyneham-quittent.jpg",
+        "driveId": "media/sujets/S-20/S20-06-novembre-1943-habitants-tyneham-quittent.jpg",
+        "r2Url": "media/sujets/S-20/S20-06-novembre-1943-habitants-tyneham-quittent.jpg",
+        "code": "06 · En novembre 1943,",
+        "fileName": "S20-06-novembre-1943-habitants-tyneham-quittent.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -4214,10 +4313,10 @@ const BANQUE_SUJETS = [
         "labelEn": "En novembre 1943, les habitants de Tyneham quittent leur village requis par l'armée britannique."
       },
       {
-        "driveId": "media/sujets/S-20/S20-06-dernier-message-adieu-laisse-habitant-po.jpg",
-        "r2Url": "media/sujets/S-20/S20-06-dernier-message-adieu-laisse-habitant-po.jpg",
-        "code": "06 · Dernier message d.",
-        "fileName": "S20-06-dernier-message-adieu-laisse-habitant-po.jpg",
+        "driveId": "media/sujets/S-20/S20-07-dernier-message-adieu-laisse-habitant-po.jpg",
+        "r2Url": "media/sujets/S-20/S20-07-dernier-message-adieu-laisse-habitant-po.jpg",
+        "code": "07 · Dernier message d.",
+        "fileName": "S20-07-dernier-message-adieu-laisse-habitant-po.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -4225,10 +4324,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Le dernier message d'adieu laissé par un habitant sur la porte de l'église de Tyneham."
       },
       {
-        "driveId": "media/sujets/S-20/S20-07-ecole-village-abandonnee-etat-apres-ordr.jpg",
-        "r2Url": "media/sujets/S-20/S20-07-ecole-village-abandonnee-etat-apres-ordr.jpg",
-        "code": "07 · École du village",
-        "fileName": "S20-07-ecole-village-abandonnee-etat-apres-ordr.jpg",
+        "driveId": "media/sujets/S-20/S20-08-ecole-village-abandonnee-etat-apres-ordr.jpg",
+        "r2Url": "media/sujets/S-20/S20-08-ecole-village-abandonnee-etat-apres-ordr.jpg",
+        "code": "08 · École du village",
+        "fileName": "S20-08-ecole-village-abandonnee-etat-apres-ordr.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -4236,10 +4335,10 @@ const BANQUE_SUJETS = [
         "labelEn": "L'école du village abandonnée en l'état après l'ordre d'évacuation militaire de la vallée."
       },
       {
-        "driveId": "media/sujets/S-20/S20-08-marins-locaux-s-appretent-quitter-defini.jpg",
-        "r2Url": "media/sujets/S-20/S20-08-marins-locaux-s-appretent-quitter-defini.jpg",
-        "code": "08 · Marins locaux s'ap.",
-        "fileName": "S20-08-marins-locaux-s-appretent-quitter-defini.jpg",
+        "driveId": "media/sujets/S-20/S20-09-marins-locaux-s-appretent-quitter-defini.jpg",
+        "r2Url": "media/sujets/S-20/S20-09-marins-locaux-s-appretent-quitter-defini.jpg",
+        "code": "09 · Marins locaux s'ap.",
+        "fileName": "S20-09-marins-locaux-s-appretent-quitter-defini.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -4247,10 +4346,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Les marins locaux s'apprêtent à quitter définitivement leurs activités de pêche sur la côte."
       },
       {
-        "driveId": "media/sujets/S-20/S20-09-vestiges-silencieux-maisons-tyneham-lais.jpg",
-        "r2Url": "media/sujets/S-20/S20-09-vestiges-silencieux-maisons-tyneham-lais.jpg",
-        "code": "09 · Vestiges silencieux",
-        "fileName": "S20-09-vestiges-silencieux-maisons-tyneham-lais.jpg",
+        "driveId": "media/sujets/S-20/S20-10-vestiges-silencieux-maisons-tyneham-lais.jpg",
+        "r2Url": "media/sujets/S-20/S20-10-vestiges-silencieux-maisons-tyneham-lais.jpg",
+        "code": "10 · Vestiges silencieux",
+        "fileName": "S20-10-vestiges-silencieux-maisons-tyneham-lais.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
         "pixelType": "Reconstitution HD",
@@ -4505,6 +4604,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Un savant étudie des textes médicaux sur tablettes d'argile au sein de la bibliothèque royale de la cité de Ninive.",
         "labelEn": "Un savant étudie des textes médicaux sur tablettes d'argile au sein de la bibliothèque royale de la cité de Ninive."
+      },
+      {
+        "driveId": "media/sujets/S-17/S17-10-redecouverte-kuyunjik-ninive-1853-degage.jpg",
+        "r2Url": "media/sujets/S-17/S17-10-redecouverte-kuyunjik-ninive-1853-degage.jpg",
+        "code": "10 · Redécouverte de Ku.",
+        "fileName": "S17-10-redecouverte-kuyunjik-ninive-1853-degage.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Redécouverte de Kuyunjik à Ninive en 1853 : dégagement au pinceau et aux paniers d’osier des tablettes cunéiformes d’Assourbanipal.",
+        "labelEn": "Redécouverte de Kuyunjik à Ninive en 1853 : dégagement au pinceau et aux paniers d’osier des tablettes cunéiformes d’Assourbanipal."
       }
     ],
     "code": "S-17",
@@ -9109,9 +9219,9 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-21/S21-01-circulation-tramway-electrique-ancien-ru.jpg",
         "r2Url": "media/sujets/S-21/S21-01-circulation-tramway-electrique-ancien-ru.jpg",
-        "code": "01 · Circulation d'un t.",
+        "code": "01 · ★ Circulation d'un.",
         "fileName": "S21-01-circulation-tramway-electrique-ancien-ru.jpg",
-        "featured": false,
+        "featured": true,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
         "labelFr": "Circulation d'un tramway électrique ancien dans les rues enneigées de Petrograd au début du vingtième siècle.",
@@ -9129,21 +9239,32 @@ const BANQUE_SUJETS = [
         "labelEn": "Transport de marchandises par traîneau hippomobile dans la cour d'une usine métallurgique de Petrograd."
       },
       {
-        "driveId": "media/sujets/S-21/S21-03-ouvriers-se-reposant-usines-briques-petr.jpg",
-        "r2Url": "media/sujets/S-21/S21-03-ouvriers-se-reposant-usines-briques-petr.jpg",
-        "code": "03 · ★ Ouvriers se repo.",
-        "fileName": "S21-03-ouvriers-se-reposant-usines-briques-petr.jpg",
-        "featured": true,
+        "driveId": "media/sujets/S-21/S21-03-atelier-dimprimerie-petrograd-1917-ouvri.jpg",
+        "r2Url": "media/sujets/S-21/S21-03-atelier-dimprimerie-petrograd-1917-ouvri.jpg",
+        "code": "03 · Atelier d’imprimer.",
+        "fileName": "S21-03-atelier-dimprimerie-petrograd-1917-ouvri.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier d’imprimerie de Petrograd en 1917 : ouvriers typographes encrant une presse à cylindre en fonte sous les verrières.",
+        "labelEn": "Atelier d’imprimerie de Petrograd en 1917 : ouvriers typographes encrant une presse à cylindre en fonte sous les verrières."
+      },
+      {
+        "driveId": "media/sujets/S-21/S21-04-ouvriers-se-reposant-usines-briques-petr.jpg",
+        "r2Url": "media/sujets/S-21/S21-04-ouvriers-se-reposant-usines-briques-petr.jpg",
+        "code": "04 · Ouvriers se reposa.",
+        "fileName": "S21-04-ouvriers-se-reposant-usines-briques-petr.jpg",
+        "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Ouvriers se reposant près des usines de briques de Petrograd pendant l'hiver de la révolution de 1917.",
         "labelEn": "Ouvriers se reposant près des usines de briques de Petrograd pendant l'hiver de la révolution de 1917."
       },
       {
-        "driveId": "media/sujets/S-21/S21-04-passants-tramway-long-quais-geles-rivier.jpg",
-        "r2Url": "media/sujets/S-21/S21-04-passants-tramway-long-quais-geles-rivier.jpg",
-        "code": "04 · Passants et tramway",
-        "fileName": "S21-04-passants-tramway-long-quais-geles-rivier.jpg",
+        "driveId": "media/sujets/S-21/S21-05-passants-tramway-long-quais-geles-rivier.jpg",
+        "r2Url": "media/sujets/S-21/S21-05-passants-tramway-long-quais-geles-rivier.jpg",
+        "code": "05 · Passants et tramway",
+        "fileName": "S21-05-passants-tramway-long-quais-geles-rivier.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -9151,10 +9272,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Passants et tramway le long des quais gelés de la rivière Neva à Petrograd en hiver."
       },
       {
-        "driveId": "media/sujets/S-21/S21-05-ouvriers-russes-se-rassemblant-devant-po.jpg",
-        "r2Url": "media/sujets/S-21/S21-05-ouvriers-russes-se-rassemblant-devant-po.jpg",
-        "code": "05 · Ouvriers russes se",
-        "fileName": "S21-05-ouvriers-russes-se-rassemblant-devant-po.jpg",
+        "driveId": "media/sujets/S-21/S21-06-ouvriers-russes-se-rassemblant-devant-po.jpg",
+        "r2Url": "media/sujets/S-21/S21-06-ouvriers-russes-se-rassemblant-devant-po.jpg",
+        "code": "06 · Ouvriers russes se",
+        "fileName": "S21-06-ouvriers-russes-se-rassemblant-devant-po.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -9162,10 +9283,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Ouvriers russes se rassemblant devant les portes de l'usine industrielle durant les grèves révolutionnaires."
       },
       {
-        "driveId": "media/sujets/S-21/S21-06-activite-quotidienne-travailleurs-travai.jpg",
-        "r2Url": "media/sujets/S-21/S21-06-activite-quotidienne-travailleurs-travai.jpg",
-        "code": "06 · Activité quotidien.",
-        "fileName": "S21-06-activite-quotidienne-travailleurs-travai.jpg",
+        "driveId": "media/sujets/S-21/S21-07-activite-quotidienne-travailleurs-travai.jpg",
+        "r2Url": "media/sujets/S-21/S21-07-activite-quotidienne-travailleurs-travai.jpg",
+        "code": "07 · Activité quotidien.",
+        "fileName": "S21-07-activite-quotidienne-travailleurs-travai.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -9173,10 +9294,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Activité quotidienne des travailleurs et travailleuses devant les complexes industriels de Petrograd en 1917."
       },
       {
-        "driveId": "media/sujets/S-21/S21-07-tramway-epoque-circule-rues-enneigees-pe.jpg",
-        "r2Url": "media/sujets/S-21/S21-07-tramway-epoque-circule-rues-enneigees-pe.jpg",
-        "code": "07 · Un tramway d'époque",
-        "fileName": "S21-07-tramway-epoque-circule-rues-enneigees-pe.jpg",
+        "driveId": "media/sujets/S-21/S21-08-tramway-epoque-circule-rues-enneigees-pe.jpg",
+        "r2Url": "media/sujets/S-21/S21-08-tramway-epoque-circule-rues-enneigees-pe.jpg",
+        "code": "08 · Un tramway d'époque",
+        "fileName": "S21-08-tramway-epoque-circule-rues-enneigees-pe.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -9184,10 +9305,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Un tramway d'époque circule dans les rues enneigées de Petrograd au milieu des usines en activité durant l'hiver."
       },
       {
-        "driveId": "media/sujets/S-21/S21-08-habitants-petrograd-font-queue-froid-hiv.jpg",
-        "r2Url": "media/sujets/S-21/S21-08-habitants-petrograd-font-queue-froid-hiv.jpg",
-        "code": "08 · Des habitants",
-        "fileName": "S21-08-habitants-petrograd-font-queue-froid-hiv.jpg",
+        "driveId": "media/sujets/S-21/S21-09-habitants-petrograd-font-queue-froid-hiv.jpg",
+        "r2Url": "media/sujets/S-21/S21-09-habitants-petrograd-font-queue-froid-hiv.jpg",
+        "code": "09 · Des habitants",
+        "fileName": "S21-09-habitants-petrograd-font-queue-froid-hiv.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -9195,10 +9316,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Des habitants de Petrograd font la queue dans le froid hivernal devant un bâtiment industriel en briques rouges."
       },
       {
-        "driveId": "media/sujets/S-21/S21-09-vie-quotidienne-ouvriers-citoyens-russes.jpg",
-        "r2Url": "media/sujets/S-21/S21-09-vie-quotidienne-ouvriers-citoyens-russes.jpg",
-        "code": "09 · Vie quotidienne",
-        "fileName": "S21-09-vie-quotidienne-ouvriers-citoyens-russes.jpg",
+        "driveId": "media/sujets/S-21/S21-10-vie-quotidienne-ouvriers-citoyens-russes.jpg",
+        "r2Url": "media/sujets/S-21/S21-10-vie-quotidienne-ouvriers-citoyens-russes.jpg",
+        "code": "10 · Vie quotidienne",
+        "fileName": "S21-10-vie-quotidienne-ouvriers-citoyens-russes.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10808,32 +10929,43 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-69/S69-01-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
-        "r2Url": "media/sujets/S-69/S69-01-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
-        "code": "01 · Jeune apprenti faç.",
-        "fileName": "S69-01-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
+        "driveId": "media/sujets/S-69/S69-01-matin-dautomne-1820-enfants-sabots-bois.jpg",
+        "r2Url": "media/sujets/S-69/S69-01-matin-dautomne-1820-enfants-sabots-bois.jpg",
+        "code": "01 · Matin d’automne",
+        "fileName": "S69-01-matin-dautomne-1820-enfants-sabots-bois.jpg",
         "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Matin d’automne vers 1820 : enfants en sabots de bois portant leur ardoise sur le chemin empierré menant à l’école du village.",
+        "labelEn": "Matin d’automne vers 1820 : enfants en sabots de bois portant leur ardoise sur le chemin empierré menant à l’école du village."
+      },
+      {
+        "driveId": "media/sujets/S-69/S69-02-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
+        "r2Url": "media/sujets/S-69/S69-02-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
+        "code": "02 · ★ Jeune apprenti f.",
+        "fileName": "S69-02-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
+        "featured": true,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
         "labelFr": "Jeune apprenti façonnant une pièce de bois avec un rabot traditionnel dans un atelier artisanal.",
         "labelEn": "Jeune apprenti façonnant une pièce de bois avec un rabot traditionnel dans un atelier artisanal."
       },
       {
-        "driveId": "media/sujets/S-69/S69-02-maitre-ecole-taillant-plume-oie-premier.jpg",
-        "r2Url": "media/sujets/S-69/S69-02-maitre-ecole-taillant-plume-oie-premier.jpg",
-        "code": "02 · ★ Maître d'école t.",
-        "fileName": "S69-02-maitre-ecole-taillant-plume-oie-premier.jpg",
-        "featured": true,
+        "driveId": "media/sujets/S-69/S69-03-maitre-ecole-taillant-plume-oie-premier.jpg",
+        "r2Url": "media/sujets/S-69/S69-03-maitre-ecole-taillant-plume-oie-premier.jpg",
+        "code": "03 · Maître d'école tai.",
+        "fileName": "S69-03-maitre-ecole-taillant-plume-oie-premier.jpg",
+        "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Maître d'école taillant une plume d'oie au premier plan d'une classe rurale française en 1820.",
         "labelEn": "Maître d'école taillant une plume d'oie au premier plan d'une classe rurale française en 1820."
       },
       {
-        "driveId": "media/sujets/S-69/S69-03-enfants-studieux-ecrivant-ardoises-ecole.jpg",
-        "r2Url": "media/sujets/S-69/S69-03-enfants-studieux-ecrivant-ardoises-ecole.jpg",
-        "code": "03 · Enfants studieux é.",
-        "fileName": "S69-03-enfants-studieux-ecrivant-ardoises-ecole.jpg",
+        "driveId": "media/sujets/S-69/S69-04-enfants-studieux-ecrivant-ardoises-ecole.jpg",
+        "r2Url": "media/sujets/S-69/S69-04-enfants-studieux-ecrivant-ardoises-ecole.jpg",
+        "code": "04 · Enfants studieux é.",
+        "fileName": "S69-04-enfants-studieux-ecrivant-ardoises-ecole.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10841,10 +10973,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Enfants studieux écrivant sur des ardoises dans une école rurale française combinée à un atelier artisanal."
       },
       {
-        "driveId": "media/sujets/S-69/S69-04-apprentis-ecoliers-s-exercant-ecriture-t.jpg",
-        "r2Url": "media/sujets/S-69/S69-04-apprentis-ecoliers-s-exercant-ecriture-t.jpg",
-        "code": "04 · Apprentis et écoli.",
-        "fileName": "S69-04-apprentis-ecoliers-s-exercant-ecriture-t.jpg",
+        "driveId": "media/sujets/S-69/S69-05-apprentis-ecoliers-s-exercant-ecriture-t.jpg",
+        "r2Url": "media/sujets/S-69/S69-05-apprentis-ecoliers-s-exercant-ecriture-t.jpg",
+        "code": "05 · Apprentis et écoli.",
+        "fileName": "S69-05-apprentis-ecoliers-s-exercant-ecriture-t.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10852,10 +10984,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Apprentis et écoliers s'exerçant à l'écriture et au travail du bois sous la supervision d'un maître."
       },
       {
-        "driveId": "media/sujets/S-69/S69-05-lecon-geometrie-tableau-noir-ecole-rural.jpg",
-        "r2Url": "media/sujets/S-69/S69-05-lecon-geometrie-tableau-noir-ecole-rural.jpg",
-        "code": "05 · Leçon de géométrie",
-        "fileName": "S69-05-lecon-geometrie-tableau-noir-ecole-rural.jpg",
+        "driveId": "media/sujets/S-69/S69-06-lecon-geometrie-tableau-noir-ecole-rural.jpg",
+        "r2Url": "media/sujets/S-69/S69-06-lecon-geometrie-tableau-noir-ecole-rural.jpg",
+        "code": "06 · Leçon de géométrie",
+        "fileName": "S69-06-lecon-geometrie-tableau-noir-ecole-rural.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10863,10 +10995,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Leçon de géométrie sur tableau noir dans une école rurale française du début du dix-neuvième siècle."
       },
       {
-        "driveId": "media/sujets/S-69/S69-06-apprentissage-filage-laine-atelier-rural.jpg",
-        "r2Url": "media/sujets/S-69/S69-06-apprentissage-filage-laine-atelier-rural.jpg",
-        "code": "06 · Apprentissage du f.",
-        "fileName": "S69-06-apprentissage-filage-laine-atelier-rural.jpg",
+        "driveId": "media/sujets/S-69/S69-07-apprentissage-filage-laine-atelier-rural.jpg",
+        "r2Url": "media/sujets/S-69/S69-07-apprentissage-filage-laine-atelier-rural.jpg",
+        "code": "07 · Apprentissage du f.",
+        "fileName": "S69-07-apprentissage-filage-laine-atelier-rural.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10874,10 +11006,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Apprentissage du filage de la laine dans un atelier rural français au début du dix-neuvième siècle."
       },
       {
-        "driveId": "media/sujets/S-69/S69-07-enfants-jouant-cerceaux-cour-ferme-artis.jpg",
-        "r2Url": "media/sujets/S-69/S69-07-enfants-jouant-cerceaux-cour-ferme-artis.jpg",
-        "code": "07 · Enfants jouant",
-        "fileName": "S69-07-enfants-jouant-cerceaux-cour-ferme-artis.jpg",
+        "driveId": "media/sujets/S-69/S69-08-enfants-jouant-cerceaux-cour-ferme-artis.jpg",
+        "r2Url": "media/sujets/S-69/S69-08-enfants-jouant-cerceaux-cour-ferme-artis.jpg",
+        "code": "08 · Enfants jouant",
+        "fileName": "S69-08-enfants-jouant-cerceaux-cour-ferme-artis.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10885,10 +11017,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Enfants jouant aux cerceaux dans la cour d'une ferme artisanale française vers l'année mille huit cent vingt."
       },
       {
-        "driveId": "media/sujets/S-69/S69-08-lecture-partagee-coin-feu-atelier-artisa.jpg",
-        "r2Url": "media/sujets/S-69/S69-08-lecture-partagee-coin-feu-atelier-artisa.jpg",
-        "code": "08 · Lecture partagée",
-        "fileName": "S69-08-lecture-partagee-coin-feu-atelier-artisa.jpg",
+        "driveId": "media/sujets/S-69/S69-09-lecture-partagee-coin-feu-atelier-artisa.jpg",
+        "r2Url": "media/sujets/S-69/S69-09-lecture-partagee-coin-feu-atelier-artisa.jpg",
+        "code": "09 · Lecture partagée",
+        "fileName": "S69-09-lecture-partagee-coin-feu-atelier-artisa.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10896,10 +11028,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Lecture partagée au coin du feu dans un atelier d'artisanat rural français au début du dix-neuvième siècle."
       },
       {
-        "driveId": "media/sujets/S-69/S69-09-classe-rurale-francaise-ou-enfants-appre.jpg",
-        "r2Url": "media/sujets/S-69/S69-09-classe-rurale-francaise-ou-enfants-appre.jpg",
-        "code": "09 · Classe rurale fran.",
-        "fileName": "S69-09-classe-rurale-francaise-ou-enfants-appre.jpg",
+        "driveId": "media/sujets/S-69/S69-10-classe-rurale-francaise-ou-enfants-appre.jpg",
+        "r2Url": "media/sujets/S-69/S69-10-classe-rurale-francaise-ou-enfants-appre.jpg",
+        "code": "10 · Classe rurale fran.",
+        "fileName": "S69-10-classe-rurale-francaise-ou-enfants-appre.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10927,10 +11059,21 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-67/S67-01-lavandieres-s-affairent-vestiges-thermes.jpg",
-        "r2Url": "media/sujets/S-67/S67-01-lavandieres-s-affairent-vestiges-thermes.jpg",
-        "code": "01 · ★ Des lavandières.",
-        "fileName": "S67-01-lavandieres-s-affairent-vestiges-thermes.jpg",
+        "driveId": "media/sujets/S-67/S67-01-fonctionnement-dun-hypocauste-romain-ier.jpg",
+        "r2Url": "media/sujets/S-67/S67-01-fonctionnement-dun-hypocauste-romain-ier.jpg",
+        "code": "01 · Fonctionnement d’u.",
+        "fileName": "S67-01-fonctionnement-dun-hypocauste-romain-ier.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Fonctionnement d’un hypocauste romain au Ier siècle : foyer praefurnium envoyant l’air chaud entre les pilettes de briques sous les thermes.",
+        "labelEn": "Fonctionnement d’un hypocauste romain au Ier siècle : foyer praefurnium envoyant l’air chaud entre les pilettes de briques sous les thermes."
+      },
+      {
+        "driveId": "media/sujets/S-67/S67-02-lavandieres-s-affairent-vestiges-thermes.jpg",
+        "r2Url": "media/sujets/S-67/S67-02-lavandieres-s-affairent-vestiges-thermes.jpg",
+        "code": "02 · ★ Des lavandières.",
+        "fileName": "S67-02-lavandieres-s-affairent-vestiges-thermes.jpg",
         "featured": true,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10938,10 +11081,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Des lavandières s'affairent dans les vestiges de thermes antiques dont le système de chauffage par hypocauste est visible."
       },
       {
-        "driveId": "media/sujets/S-67/S67-02-vaste-salle-voutee-sert-atelier-lavage.jpg",
-        "r2Url": "media/sujets/S-67/S67-02-vaste-salle-voutee-sert-atelier-lavage.jpg",
-        "code": "02 · Une vaste salle",
-        "fileName": "S67-02-vaste-salle-voutee-sert-atelier-lavage.jpg",
+        "driveId": "media/sujets/S-67/S67-03-vaste-salle-voutee-sert-atelier-lavage.jpg",
+        "r2Url": "media/sujets/S-67/S67-03-vaste-salle-voutee-sert-atelier-lavage.jpg",
+        "code": "03 · Une vaste salle",
+        "fileName": "S67-03-vaste-salle-voutee-sert-atelier-lavage.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10949,10 +11092,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Une vaste salle voutée sert d'atelier de lavage collectif où le linge est bouilli et rincé à grande eau."
       },
       {
-        "driveId": "media/sujets/S-67/S67-03-organisation-minutieuse-travail-linge-mo.jpg",
-        "r2Url": "media/sujets/S-67/S67-03-organisation-minutieuse-travail-linge-mo.jpg",
-        "code": "03 · Organisation minut.",
-        "fileName": "S67-03-organisation-minutieuse-travail-linge-mo.jpg",
+        "driveId": "media/sujets/S-67/S67-04-organisation-minutieuse-travail-linge-mo.jpg",
+        "r2Url": "media/sujets/S-67/S67-04-organisation-minutieuse-travail-linge-mo.jpg",
+        "code": "04 · Organisation minut.",
+        "fileName": "S67-04-organisation-minutieuse-travail-linge-mo.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10960,10 +11103,10 @@ const BANQUE_SUJETS = [
         "labelEn": "L'organisation minutieuse du travail du linge mobilise de nombreuses ouvrières au cœur d'une structure monumentale en pierre."
       },
       {
-        "driveId": "media/sujets/S-67/S67-04-infrastructures-sanitaires-antiques-sont.jpg",
-        "r2Url": "media/sujets/S-67/S67-04-infrastructures-sanitaires-antiques-sont.jpg",
-        "code": "04 · Infrastructures sa.",
-        "fileName": "S67-04-infrastructures-sanitaires-antiques-sont.jpg",
+        "driveId": "media/sujets/S-67/S67-05-infrastructures-sanitaires-antiques-sont.jpg",
+        "r2Url": "media/sujets/S-67/S67-05-infrastructures-sanitaires-antiques-sont.jpg",
+        "code": "05 · Infrastructures sa.",
+        "fileName": "S67-05-infrastructures-sanitaires-antiques-sont.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10971,10 +11114,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Les infrastructures sanitaires antiques sont détournées pour les besoins de la lessive collective et du traitement des textiles."
       },
       {
-        "driveId": "media/sujets/S-67/S67-05-activite-blanchisserie-bat-son-plein-gra.jpg",
-        "r2Url": "media/sujets/S-67/S67-05-activite-blanchisserie-bat-son-plein-gra.jpg",
-        "code": "05 · Activité de blanch.",
-        "fileName": "S67-05-activite-blanchisserie-bat-son-plein-gra.jpg",
+        "driveId": "media/sujets/S-67/S67-06-activite-blanchisserie-bat-son-plein-gra.jpg",
+        "r2Url": "media/sujets/S-67/S67-06-activite-blanchisserie-bat-son-plein-gra.jpg",
+        "code": "06 · Activité de blanch.",
+        "fileName": "S67-06-activite-blanchisserie-bat-son-plein-gra.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10982,10 +11125,10 @@ const BANQUE_SUJETS = [
         "labelEn": "L'activité de blanchisserie bat son plein dans les grands volumes de pierre baignés de vapeur et de fumée."
       },
       {
-        "driveId": "media/sujets/S-67/S67-06-fabrication-utilisation-savon-accompagne.jpg",
-        "r2Url": "media/sujets/S-67/S67-06-fabrication-utilisation-savon-accompagne.jpg",
-        "code": "06 · Fabrication et l'u.",
-        "fileName": "S67-06-fabrication-utilisation-savon-accompagne.jpg",
+        "driveId": "media/sujets/S-67/S67-07-fabrication-utilisation-savon-accompagne.jpg",
+        "r2Url": "media/sujets/S-67/S67-07-fabrication-utilisation-savon-accompagne.jpg",
+        "code": "07 · Fabrication et l'u.",
+        "fileName": "S67-07-fabrication-utilisation-savon-accompagne.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -10993,10 +11136,10 @@ const BANQUE_SUJETS = [
         "labelEn": "La fabrication et l'utilisation du savon accompagnent le travail quotidien du lavage du textile dans les grands bâtiments."
       },
       {
-        "driveId": "media/sujets/S-67/S67-07-travailleurs-s-affairent-autour-grands-b.jpg",
-        "r2Url": "media/sujets/S-67/S67-07-travailleurs-s-affairent-autour-grands-b.jpg",
-        "code": "07 · Des travailleurs s.",
-        "fileName": "S67-07-travailleurs-s-affairent-autour-grands-b.jpg",
+        "driveId": "media/sujets/S-67/S67-08-travailleurs-s-affairent-autour-grands-b.jpg",
+        "r2Url": "media/sujets/S-67/S67-08-travailleurs-s-affairent-autour-grands-b.jpg",
+        "code": "08 · Des travailleurs s.",
+        "fileName": "S67-08-travailleurs-s-affairent-autour-grands-b.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11004,10 +11147,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Des travailleurs s'affairent autour de grands bacs en bois pour bouillir et laver le linge dans une salle voûtée."
       },
       {
-        "driveId": "media/sujets/S-67/S67-08-lavandieres-nettoient-textiles-planches.jpg",
-        "r2Url": "media/sujets/S-67/S67-08-lavandieres-nettoient-textiles-planches.jpg",
-        "code": "08 · Des lavandières ne.",
-        "fileName": "S67-08-lavandieres-nettoient-textiles-planches.jpg",
+        "driveId": "media/sujets/S-67/S67-09-lavandieres-nettoient-textiles-planches.jpg",
+        "r2Url": "media/sujets/S-67/S67-09-lavandieres-nettoient-textiles-planches.jpg",
+        "code": "09 · Des lavandières ne.",
+        "fileName": "S67-09-lavandieres-nettoient-textiles-planches.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11015,10 +11158,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Des lavandières nettoient des textiles sur des planches en bois au bord des bassins alimentés par des ruines thermales."
       },
       {
-        "driveId": "media/sujets/S-67/S67-09-linge-propre-est-etendu-herbe-verdoyante.jpg",
-        "r2Url": "media/sujets/S-67/S67-09-linge-propre-est-etendu-herbe-verdoyante.jpg",
-        "code": "09 · Linge propre est",
-        "fileName": "S67-09-linge-propre-est-etendu-herbe-verdoyante.jpg",
+        "driveId": "media/sujets/S-67/S67-10-linge-propre-est-etendu-herbe-verdoyante.jpg",
+        "r2Url": "media/sujets/S-67/S67-10-linge-propre-est-etendu-herbe-verdoyante.jpg",
+        "code": "10 · Linge propre est",
+        "fileName": "S67-10-linge-propre-est-etendu-herbe-verdoyante.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11176,10 +11319,21 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-70/S70-01-diligence-ses-voyageurs-font-halte-devan.jpg",
-        "r2Url": "media/sujets/S-70/S70-01-diligence-ses-voyageurs-font-halte-devan.jpg",
-        "code": "01 · ★ Une diligence",
-        "fileName": "S70-01-diligence-ses-voyageurs-font-halte-devan.jpg",
+        "driveId": "media/sujets/S-70/S70-01-route-royale-empierree-bordee-dormes-bor.jpg",
+        "r2Url": "media/sujets/S-70/S70-01-route-royale-empierree-bordee-dormes-bor.jpg",
+        "code": "01 · Route royale empie.",
+        "fileName": "S70-01-route-royale-empierree-bordee-dormes-bor.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Route royale empierrée bordée d’ormes et borne de pierre à l’entrée d’un relais de poste rural en France vers 1775.",
+        "labelEn": "Route royale empierrée bordée d’ormes et borne de pierre à l’entrée d’un relais de poste rural en France vers 1775."
+      },
+      {
+        "driveId": "media/sujets/S-70/S70-02-diligence-ses-voyageurs-font-halte-devan.jpg",
+        "r2Url": "media/sujets/S-70/S70-02-diligence-ses-voyageurs-font-halte-devan.jpg",
+        "code": "02 · ★ Une diligence",
+        "fileName": "S70-02-diligence-ses-voyageurs-font-halte-devan.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -11187,10 +11341,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Une diligence et ses voyageurs font halte devant une auberge de campagne pour un voyage routier au XVIIIe siècle."
       },
       {
-        "driveId": "media/sujets/S-70/S70-02-coche-voyage-traverse-campagne-francaise.jpg",
-        "r2Url": "media/sujets/S-70/S70-02-coche-voyage-traverse-campagne-francaise.jpg",
-        "code": "02 · Un coche",
-        "fileName": "S70-02-coche-voyage-traverse-campagne-francaise.jpg",
+        "driveId": "media/sujets/S-70/S70-03-coche-voyage-traverse-campagne-francaise.jpg",
+        "r2Url": "media/sujets/S-70/S70-03-coche-voyage-traverse-campagne-francaise.jpg",
+        "code": "03 · Un coche",
+        "fileName": "S70-03-coche-voyage-traverse-campagne-francaise.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -11198,10 +11352,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Un coche de voyage traverse la campagne française en direction d'un pont en pierre traditionnel du XVIIIe siècle."
       },
       {
-        "driveId": "media/sujets/S-70/S70-03-animation-quotidienne-cour-relais-poste.jpg",
-        "r2Url": "media/sujets/S-70/S70-03-animation-quotidienne-cour-relais-poste.jpg",
-        "code": "03 · Animation quotidie.",
-        "fileName": "S70-03-animation-quotidienne-cour-relais-poste.jpg",
+        "driveId": "media/sujets/S-70/S70-04-animation-quotidienne-cour-relais-poste.jpg",
+        "r2Url": "media/sujets/S-70/S70-04-animation-quotidienne-cour-relais-poste.jpg",
+        "code": "04 · Animation quotidie.",
+        "fileName": "S70-04-animation-quotidienne-cour-relais-poste.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11209,10 +11363,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Animation quotidienne dans la cour d'un relais de poste avec des voyageurs et des attelages prêts à repartir."
       },
       {
-        "driveId": "media/sujets/S-70/S70-04-changement-montures-entretien-attelages.jpg",
-        "r2Url": "media/sujets/S-70/S70-04-changement-montures-entretien-attelages.jpg",
-        "code": "04 · Changement des mon.",
-        "fileName": "S70-04-changement-montures-entretien-attelages.jpg",
+        "driveId": "media/sujets/S-70/S70-05-changement-montures-entretien-attelages.jpg",
+        "r2Url": "media/sujets/S-70/S70-05-changement-montures-entretien-attelages.jpg",
+        "code": "05 · Changement des mon.",
+        "fileName": "S70-05-changement-montures-entretien-attelages.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11220,10 +11374,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Changement des montures et entretien des attelages dans la cour d'un relais pour voyageurs au siècle des Lumières."
       },
       {
-        "driveId": "media/sujets/S-70/S70-05-voyageurs-cochers-se-reposent-s-approvis.jpg",
-        "r2Url": "media/sujets/S-70/S70-05-voyageurs-cochers-se-reposent-s-approvis.jpg",
-        "code": "05 · Voyageurs et coche.",
-        "fileName": "S70-05-voyageurs-cochers-se-reposent-s-approvis.jpg",
+        "driveId": "media/sujets/S-70/S70-06-voyageurs-cochers-se-reposent-s-approvis.jpg",
+        "r2Url": "media/sujets/S-70/S70-06-voyageurs-cochers-se-reposent-s-approvis.jpg",
+        "code": "06 · Voyageurs et coche.",
+        "fileName": "S70-06-voyageurs-cochers-se-reposent-s-approvis.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11231,10 +11385,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Voyageurs et cochers se reposent et s'approvisionnent en eau dans une étape rurale le long de la route royale."
       },
       {
-        "driveId": "media/sujets/S-70/S70-06-passagers-s-installent-bord-diligence-ta.jpg",
-        "r2Url": "media/sujets/S-70/S70-06-passagers-s-installent-bord-diligence-ta.jpg",
-        "code": "06 · Passagers s'instal.",
-        "fileName": "S70-06-passagers-s-installent-bord-diligence-ta.jpg",
+        "driveId": "media/sujets/S-70/S70-07-passagers-s-installent-bord-diligence-ta.jpg",
+        "r2Url": "media/sujets/S-70/S70-07-passagers-s-installent-bord-diligence-ta.jpg",
+        "code": "07 · Passagers s'instal.",
+        "fileName": "S70-07-passagers-s-installent-bord-diligence-ta.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11242,10 +11396,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Les passagers s'installent à bord de la diligence tandis que le personnel prépare les chevaux pour la prochaine étape."
       },
       {
-        "driveId": "media/sujets/S-70/S70-07-depart-lourde-diligence-postale-chargee.jpg",
-        "r2Url": "media/sujets/S-70/S70-07-depart-lourde-diligence-postale-chargee.jpg",
-        "code": "07 · Départ d'une lourde",
-        "fileName": "S70-07-depart-lourde-diligence-postale-chargee.jpg",
+        "driveId": "media/sujets/S-70/S70-08-depart-lourde-diligence-postale-chargee.jpg",
+        "r2Url": "media/sujets/S-70/S70-08-depart-lourde-diligence-postale-chargee.jpg",
+        "code": "08 · Départ d'une lourde",
+        "fileName": "S70-08-depart-lourde-diligence-postale-chargee.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11253,10 +11407,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Départ d'une lourde diligence postale chargée de ballots devant un relais de poste traditionnel du dix-huitième siècle."
       },
       {
-        "driveId": "media/sujets/S-70/S70-08-voyageurs-se-reposant-se-restaurant-gran.jpg",
-        "r2Url": "media/sujets/S-70/S70-08-voyageurs-se-reposant-se-restaurant-gran.jpg",
-        "code": "08 · Voyageurs se repos.",
-        "fileName": "S70-08-voyageurs-se-reposant-se-restaurant-gran.jpg",
+        "driveId": "media/sujets/S-70/S70-09-voyageurs-se-reposant-se-restaurant-gran.jpg",
+        "r2Url": "media/sujets/S-70/S70-09-voyageurs-se-reposant-se-restaurant-gran.jpg",
+        "code": "09 · Voyageurs se repos.",
+        "fileName": "S70-09-voyageurs-se-reposant-se-restaurant-gran.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -11264,10 +11418,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Voyageurs se reposant et se restaurant dans la grande salle commune d'un relais de poste animé sous l'Ancien Régime."
       },
       {
-        "driveId": "media/sujets/S-70/S70-09-voyageur-preparant-son-itineraire-routie.jpg",
-        "r2Url": "media/sujets/S-70/S70-09-voyageur-preparant-son-itineraire-routie.jpg",
-        "code": "09 · Voyageur préparant.",
-        "fileName": "S70-09-voyageur-preparant-son-itineraire-routie.jpg",
+        "driveId": "media/sujets/S-70/S70-10-voyageur-preparant-son-itineraire-routie.jpg",
+        "r2Url": "media/sujets/S-70/S70-10-voyageur-preparant-son-itineraire-routie.jpg",
+        "code": "10 · Voyageur préparant.",
+        "fileName": "S70-10-voyageur-preparant-son-itineraire-routie.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -14099,10 +14253,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Le campement de Batoche le long de la rivière Saskatchewan Sud présente les traditionnelles charrettes entièrement en bois."
       },
       {
-        "driveId": "media/sujets/S-96/S96-08-scene-vie-quotidienne-preparation-repas.jpg",
-        "r2Url": "media/sujets/S-96/S96-08-scene-vie-quotidienne-preparation-repas.jpg",
-        "code": "08 · Scène de vie",
-        "fileName": "S96-08-scene-vie-quotidienne-preparation-repas.jpg",
+        "driveId": "media/sujets/S-96/S96-08-lots-riverains-batoche-1880-maison-metis.jpg",
+        "r2Url": "media/sujets/S-96/S96-08-lots-riverains-batoche-1880-maison-metis.jpg",
+        "code": "08 · Lots riverains",
+        "fileName": "S96-08-lots-riverains-batoche-1880-maison-metis.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Lots riverains de Batoche vers 1880 : maison métisse en bois équarri et charrette de la rivière Rouge chevillée sans fer face à la Saskatchewan Sud.",
+        "labelEn": "Lots riverains de Batoche vers 1880 : maison métisse en bois équarri et charrette de la rivière Rouge chevillée sans fer face à la Saskatchewan Sud."
+      },
+      {
+        "driveId": "media/sujets/S-96/S96-09-scene-vie-quotidienne-preparation-repas.jpg",
+        "r2Url": "media/sujets/S-96/S96-09-scene-vie-quotidienne-preparation-repas.jpg",
+        "code": "09 · Scène de vie",
+        "fileName": "S96-09-scene-vie-quotidienne-preparation-repas.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -14110,10 +14275,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Scène de vie quotidienne et préparation des repas dans une habitation en bois de la colonie de Batoche vers 1880."
       },
       {
-        "driveId": "media/sujets/S-96/S96-09-soirees-festives-cabanes-rondins-batoche.jpg",
-        "r2Url": "media/sujets/S-96/S96-09-soirees-festives-cabanes-rondins-batoche.jpg",
-        "code": "09 · Soirées festives",
-        "fileName": "S96-09-soirees-festives-cabanes-rondins-batoche.jpg",
+        "driveId": "media/sujets/S-96/S96-10-soirees-festives-cabanes-rondins-batoche.jpg",
+        "r2Url": "media/sujets/S-96/S96-10-soirees-festives-cabanes-rondins-batoche.jpg",
+        "code": "10 · Soirées festives",
+        "fileName": "S96-10-soirees-festives-cabanes-rondins-batoche.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -15167,10 +15332,21 @@ const BANQUE_SUJETS = [
         "labelEn": "Coucher de soleil sur le campement diplomatique de Montréal au terme des accords de paix de 1701."
       },
       {
-        "driveId": "media/sujets/S-101/S101-08-habits-francais-tricorne-justaucorps-170.jpg",
-        "r2Url": "media/sujets/S-101/S101-08-habits-francais-tricorne-justaucorps-170.jpg",
-        "code": "08 · Habits français tr.",
-        "fileName": "S101-08-habits-francais-tricorne-justaucorps-170.jpg",
+        "driveId": "media/sujets/S-101/S101-08-4-aout-1701-montreal-presentation-collie.jpg",
+        "r2Url": "media/sujets/S-101/S101-08-4-aout-1701-montreal-presentation-collie.jpg",
+        "code": "08 · 4 août 1701",
+        "fileName": "S101-08-4-aout-1701-montreal-presentation-collie.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le 4 août 1701 à Montréal : présentation des colliers de wampum dans la grande enceinte diplomatique en bois r?unissant trente-neuf nations.",
+        "labelEn": "Le 4 août 1701 à Montréal : présentation des colliers de wampum dans la grande enceinte diplomatique en bois r?unissant trente-neuf nations."
+      },
+      {
+        "driveId": "media/sujets/S-101/S101-09-habits-francais-tricorne-justaucorps-170.jpg",
+        "r2Url": "media/sujets/S-101/S101-09-habits-francais-tricorne-justaucorps-170.jpg",
+        "code": "09 · Habits français tr.",
+        "fileName": "S101-09-habits-francais-tricorne-justaucorps-170.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -15178,10 +15354,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Habits français tricorne et justaucorps de 1701 au milieu des festivités et échanges."
       },
       {
-        "driveId": "media/sujets/S-101/S101-09-banquets-communautaires-echanges-diploma.jpg",
-        "r2Url": "media/sujets/S-101/S101-09-banquets-communautaires-echanges-diploma.jpg",
-        "code": "09 · Banquets communaut.",
-        "fileName": "S101-09-banquets-communautaires-echanges-diploma.jpg",
+        "driveId": "media/sujets/S-101/S101-10-banquets-communautaires-echanges-diploma.jpg",
+        "r2Url": "media/sujets/S-101/S101-10-banquets-communautaires-echanges-diploma.jpg",
+        "code": "10 · Banquets communaut.",
+        "fileName": "S101-10-banquets-communautaires-echanges-diploma.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -17923,10 +18099,21 @@ const EXTRA_PLACES = [
         "labelEn": "La construction acharnée des fondations du phare s'appuie sur la force humaine et des équipements rustiques."
       },
       {
-        "driveId": "media/sujets/S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
-        "r2Url": "media/sujets/S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
-        "code": "03 · ★ Gardien entretie.",
-        "fileName": "S06-03-gardien-entretient-minutieusement-prisme.jpg",
+        "driveId": "media/sujets/S-06/S06-03-chantier-phare-tevennec-1874-hissage-mat.jpg",
+        "r2Url": "media/sujets/S-06/S06-03-chantier-phare-tevennec-1874-hissage-mat.jpg",
+        "code": "03 · Chantier du phare",
+        "fileName": "S06-03-chantier-phare-tevennec-1874-hissage-mat.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier du phare de Tévennec vers 1874 : hissage au mât de charge en bois des blocs de granit taillé à marée basse.",
+        "labelEn": "Chantier du phare de Tévennec vers 1874 : hissage au mât de charge en bois des blocs de granit taillé à marée basse."
+      },
+      {
+        "driveId": "media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
+        "r2Url": "media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
+        "code": "04 · ★ Gardien entretie.",
+        "fileName": "S06-04-gardien-entretient-minutieusement-prisme.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -17934,10 +18121,10 @@ const EXTRA_PLACES = [
         "labelEn": "Le gardien entretient minutieusement les prismes de l'optique de Fresnel pour assurer la visibilité côtière."
       },
       {
-        "driveId": "media/sujets/S-06/S06-04-edifice-affronte-assauts-repetes-flots-t.jpg",
-        "r2Url": "media/sujets/S-06/S06-04-edifice-affronte-assauts-repetes-flots-t.jpg",
-        "code": "04 · Édifice affronte",
-        "fileName": "S06-04-edifice-affronte-assauts-repetes-flots-t.jpg",
+        "driveId": "media/sujets/S-06/S06-05-edifice-affronte-assauts-repetes-flots-t.jpg",
+        "r2Url": "media/sujets/S-06/S06-05-edifice-affronte-assauts-repetes-flots-t.jpg",
+        "code": "05 · Édifice affronte",
+        "fileName": "S06-05-edifice-affronte-assauts-repetes-flots-t.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -17945,10 +18132,10 @@ const EXTRA_PLACES = [
         "labelEn": "L'édifice affronte les assauts répétés des flots tumultueux tout en maintenant sa lumière allumée."
       },
       {
-        "driveId": "media/sujets/S-06/S06-05-ravitaillement-perilleux-mer-constitue-s.jpg",
-        "r2Url": "media/sujets/S-06/S06-05-ravitaillement-perilleux-mer-constitue-s.jpg",
-        "code": "05 · Ravitaillement pér.",
-        "fileName": "S06-05-ravitaillement-perilleux-mer-constitue-s.jpg",
+        "driveId": "media/sujets/S-06/S06-06-ravitaillement-perilleux-mer-constitue-s.jpg",
+        "r2Url": "media/sujets/S-06/S06-06-ravitaillement-perilleux-mer-constitue-s.jpg",
+        "code": "06 · Ravitaillement pér.",
+        "fileName": "S06-06-ravitaillement-perilleux-mer-constitue-s.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -17956,10 +18143,10 @@ const EXTRA_PLACES = [
         "labelEn": "Le ravitaillement périlleux par mer constitue le seul lien vital des gardiens avec la terre ferme."
       },
       {
-        "driveId": "media/sujets/S-06/S06-06-vie-quotidienne-gardiens-s-organise-espa.jpg",
-        "r2Url": "media/sujets/S-06/S06-06-vie-quotidienne-gardiens-s-organise-espa.jpg",
-        "code": "06 · Vie quotidienne",
-        "fileName": "S06-06-vie-quotidienne-gardiens-s-organise-espa.jpg",
+        "driveId": "media/sujets/S-06/S06-07-vie-quotidienne-gardiens-s-organise-espa.jpg",
+        "r2Url": "media/sujets/S-06/S06-07-vie-quotidienne-gardiens-s-organise-espa.jpg",
+        "code": "07 · Vie quotidienne",
+        "fileName": "S06-07-vie-quotidienne-gardiens-s-organise-espa.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -17967,10 +18154,10 @@ const EXTRA_PLACES = [
         "labelEn": "La vie quotidienne des gardiens s'organise dans l'espace restreint et austère de la station isolée."
       },
       {
-        "driveId": "media/sujets/S-06/S06-07-vie-quotidienne-famille-gardiens-terrass.jpg",
-        "r2Url": "media/sujets/S-06/S06-07-vie-quotidienne-famille-gardiens-terrass.jpg",
-        "code": "07 · Vie quotidienne d.",
-        "fileName": "S06-07-vie-quotidienne-famille-gardiens-terrass.jpg",
+        "driveId": "media/sujets/S-06/S06-08-vie-quotidienne-famille-gardiens-terrass.jpg",
+        "r2Url": "media/sujets/S-06/S06-08-vie-quotidienne-famille-gardiens-terrass.jpg",
+        "code": "08 · Vie quotidienne d.",
+        "fileName": "S06-08-vie-quotidienne-famille-gardiens-terrass.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -17978,10 +18165,10 @@ const EXTRA_PLACES = [
         "labelEn": "La vie quotidienne d'une famille de gardiens sur la terrasse exigüe du phare de Tévennec au XIXe siècle."
       },
       {
-        "driveId": "media/sujets/S-06/S06-08-inspection-officielle-verification-regis.jpg",
-        "r2Url": "media/sujets/S-06/S06-08-inspection-officielle-verification-regis.jpg",
-        "code": "08 · Inspection officie.",
-        "fileName": "S06-08-inspection-officielle-verification-regis.jpg",
+        "driveId": "media/sujets/S-06/S06-09-inspection-officielle-verification-regis.jpg",
+        "r2Url": "media/sujets/S-06/S06-09-inspection-officielle-verification-regis.jpg",
+        "code": "09 · Inspection officie.",
+        "fileName": "S06-09-inspection-officielle-verification-regis.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -17989,10 +18176,10 @@ const EXTRA_PLACES = [
         "labelEn": "Inspection officielle et vérification des registres administratifs à l'entrée du phare isolé de Tévennec."
       },
       {
-        "driveId": "media/sujets/S-06/S06-09-gardien-quart-surveille-mer-navires-depu.jpg",
-        "r2Url": "media/sujets/S-06/S06-09-gardien-quart-surveille-mer-navires-depu.jpg",
-        "code": "09 · Gardien de quart",
-        "fileName": "S06-09-gardien-quart-surveille-mer-navires-depu.jpg",
+        "driveId": "media/sujets/S-06/S06-10-gardien-quart-surveille-mer-navires-depu.jpg",
+        "r2Url": "media/sujets/S-06/S06-10-gardien-quart-surveille-mer-navires-depu.jpg",
+        "code": "10 · Gardien de quart",
+        "fileName": "S06-10-gardien-quart-surveille-mer-navires-depu.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
