@@ -2188,19 +2188,20 @@
   },
   "S-108": {
     "title": "Les ponts-chevalets géants du col Rogers et des Rocheuses",
-    "featuredCover": "media/sujets/S-108/S108-06-novembre-1885-locomotive-vapeur-4-4.jpg",
+    "featuredCover": "media/sujets/S-108/S108-07-novembre-1885-locomotive-vapeur-4-4.jpg",
     "featuredLabel": "Novembre 1885 : une locomotive à vapeur 4-4-0 à cheminée pare-escarbilles franchit l’immense pont-chevalet en bois au-dessus du canyon.",
-    "count": 9,
+    "count": 10,
     "files": [
-      "S108-01-larpenteur-albert-bowman-rogers-ses-guid.jpg",
-      "S108-02-travailleurs-mineurs-chinois-venus-guang.jpg",
-      "S108-03-charpentiers-assemblant-tenons-boulons-f.jpg",
-      "S108-04-hissage-palans-chanvre-mats-charge-bois.jpg",
-      "S108-05-charpentiers-erigeant-robuste-galerie-pa.jpg",
-      "S108-06-novembre-1885-locomotive-vapeur-4-4.jpg",
-      "S108-07-hiver-col-rogers-1887-equipes-cheminots.jpg",
-      "S108-08-vie-quotidienne-campement-ouvriers-chino.jpg",
-      "S108-09-piliers-pierre-taille-lancien-trace-ferr.jpg"
+      "S108-01-gorge-alpine-sauvage-forets-geantes-sapi.jpg",
+      "S108-02-larpenteur-albert-bowman-rogers-ses-guid.jpg",
+      "S108-03-travailleurs-mineurs-chinois-venus-guang.jpg",
+      "S108-04-charpentiers-assemblant-tenons-boulons-f.jpg",
+      "S108-05-hissage-palans-chanvre-mats-charge-bois.jpg",
+      "S108-06-charpentiers-erigeant-robuste-galerie-pa.jpg",
+      "S108-07-novembre-1885-locomotive-vapeur-4-4.jpg",
+      "S108-08-hiver-col-rogers-1887-equipes-cheminots.jpg",
+      "S108-09-vie-quotidienne-campement-ouvriers-chino.jpg",
+      "S108-10-piliers-pierre-taille-lancien-trace-ferr.jpg"
     ]
   },
   "S-109": {
@@ -2237,6 +2238,59 @@
       "S110-08-lecole-scribes-edubba-ur-enfants-assis.jpg",
       "S110-09-comptabilite-quotidienne-quais-leuphrate.jpg",
       "S110-10-salle-darchives-palatiale-mesopotamie-ce.jpg"
+    ]
+  },
+  "S-111": {
+    "title": "Athènes · Le Kleroterion, la machine en marbre de la démocratie",
+    "featuredCover": "media/sujets/S-111/S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
+    "featuredLabel": "Tirage au sort public devant le kleroterion en marbre sur l’Agora d’Athènes : une bille blanche désigne toute une rangée de citoyens-juges.",
+    "count": 9,
+    "files": [
+      "S111-01-lagora-dathenes-laube-ive-siecle-av.jpg",
+      "S111-02-citoyens-atheniens-toutes-conditions-pre.jpg",
+      "S111-03-atelier-dun-bronzier-dathenes-faconnant.jpg",
+      "S111-04-mecanisme-kleroterion-insertion-plaquett.jpg",
+      "S111-05-tailleur-pierre-athenien-ciselant-precis.jpg",
+      "S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
+      "S111-07-vote-secret-jures-atheniens-citoyen-couv.jpg",
+      "S111-08-apres-laudience-lagora-modeste-artisan-j.jpg",
+      "S111-09-egalite-temps-parole-tribunal-lheliee-le.jpg"
+    ]
+  },
+  "S-112": {
+    "title": "Tenochtitlan · Les jardins flottants chinampas et la grande digue",
+    "featuredCover": "media/sujets/S-112/S112-07-damier-luxuriant-jardins-chinampas-borde.jpg",
+    "featuredLabel": "Damier luxuriant des jardins chinampas bordés de saules élancés et parcourus de pirogues fleuries devant les pyramides peintes de Tenochtitlan.",
+    "count": 10,
+    "files": [
+      "S112-01-eaux-peu-profondes-roselieres-lac-texcoc.jpg",
+      "S112-02-lingenieur-poete-nezahualcoyotl-maitres.jpg",
+      "S112-03-fertilite-perpetuelle-agronomes-chinampe.jpg",
+      "S112-04-chantier-grande-digue-nezahualcoyotl-cen.jpg",
+      "S112-05-laqueduc-double-canal-maconne-chapultepe.jpg",
+      "S112-06-construction-dune-chinampa-eau-peu-profo.jpg",
+      "S112-07-damier-luxuriant-jardins-chinampas-borde.jpg",
+      "S112-08-pepiniere-cubes-vase-chapines-chinampa-f.jpg",
+      "S112-09-quais-vivants-grand-marche-tlatelolco-v.jpg",
+      "S112-10-brume-doree-matin-canaux-silencieux-saul.jpg"
+    ]
+  },
+  "S-113": {
+    "title": "Londres 1858 · La Grande Puanteur et les voûtes souterraines de Bazalgette",
+    "featuredCover": "media/sujets/S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg",
+    "featuredLabel": "Inauguration de Crossness en avril 1865 : la « cathédrale » en fonte ouvragée polychrome et ses quatre machines à vapeur à balancier relevant les eaux.",
+    "count": 10,
+    "files": [
+      "S113-01-ete-caniculaire-1858-londres-berges-vase.jpg",
+      "S113-02-lingenieur-chef-joseph-bazalgette-presen.jpg",
+      "S113-03-chantier-titanique-londres-1860-centaine.jpg",
+      "S113-04-maitres-briquetiers-maconnant-cintres-bo.jpg",
+      "S113-05-chantier-victoria-embankment-1863-batard.jpg",
+      "S113-06-station-crossness-1864-mecaniciens-assem.jpg",
+      "S113-07-inauguration-crossness-avril-1865-cathed.jpg",
+      "S113-08-entrailles-saines-londres-1866-deux-gout.jpg",
+      "S113-09-sante-publique-retrouvee-1868-familles-l.jpg",
+      "S113-10-dentelle-fonte-victorienne-peinte-chapit.jpg"
     ]
   }
 }

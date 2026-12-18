@@ -16176,10 +16176,21 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-108/S108-01-larpenteur-albert-bowman-rogers-ses-guid.jpg",
-        "r2Url": "media/sujets/S-108/S108-01-larpenteur-albert-bowman-rogers-ses-guid.jpg",
-        "code": "01 · Arpenteur Albert B.",
-        "fileName": "S108-01-larpenteur-albert-bowman-rogers-ses-guid.jpg",
+        "driveId": "media/sujets/S-108/S108-01-gorge-alpine-sauvage-forets-geantes-sapi.jpg",
+        "r2Url": "media/sujets/S-108/S108-01-gorge-alpine-sauvage-forets-geantes-sapi.jpg",
+        "code": "01 · Gorge alpine sauva.",
+        "fileName": "S108-01-gorge-alpine-sauvage-forets-geantes-sapi.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Gorge alpine sauvage et forêts géantes de sapins Douglas de la chaîne Selkirk au col Rogers en 1881 avant l’arrivée du rail.",
+        "labelEn": "Gorge alpine sauvage et forêts géantes de sapins Douglas de la chaîne Selkirk au col Rogers en 1881 avant l’arrivée du rail."
+      },
+      {
+        "driveId": "media/sujets/S-108/S108-02-larpenteur-albert-bowman-rogers-ses-guid.jpg",
+        "r2Url": "media/sujets/S-108/S108-02-larpenteur-albert-bowman-rogers-ses-guid.jpg",
+        "code": "02 · Arpenteur Albert B.",
+        "fileName": "S108-02-larpenteur-albert-bowman-rogers-ses-guid.jpg",
         "featured": false,
         "stage": "2 - Personnages & Visionnaires",
         "pixelType": "Reconstitution HD",
@@ -16187,10 +16198,10 @@ const BANQUE_SUJETS = [
         "labelEn": "L’arpenteur Albert Bowman Rogers et ses guides autochtones repérant le passage ferroviaire au col Rogers (1881–1882)."
       },
       {
-        "driveId": "media/sujets/S-108/S108-02-travailleurs-mineurs-chinois-venus-guang.jpg",
-        "r2Url": "media/sujets/S-108/S108-02-travailleurs-mineurs-chinois-venus-guang.jpg",
-        "code": "02 · Travailleurs et mi.",
-        "fileName": "S108-02-travailleurs-mineurs-chinois-venus-guang.jpg",
+        "driveId": "media/sujets/S-108/S108-03-travailleurs-mineurs-chinois-venus-guang.jpg",
+        "r2Url": "media/sujets/S-108/S108-03-travailleurs-mineurs-chinois-venus-guang.jpg",
+        "code": "03 · Travailleurs et mi.",
+        "fileName": "S108-03-travailleurs-mineurs-chinois-venus-guang.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
@@ -16198,10 +16209,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Travailleurs et mineurs chinois venus du Guangdong taillant à la barre à mine une corniche rocheuse dans les gorges en 1883."
       },
       {
-        "driveId": "media/sujets/S-108/S108-03-charpentiers-assemblant-tenons-boulons-f.jpg",
-        "r2Url": "media/sujets/S-108/S108-03-charpentiers-assemblant-tenons-boulons-f.jpg",
-        "code": "03 · Charpentiers assem.",
-        "fileName": "S108-03-charpentiers-assemblant-tenons-boulons-f.jpg",
+        "driveId": "media/sujets/S-108/S108-04-charpentiers-assemblant-tenons-boulons-f.jpg",
+        "r2Url": "media/sujets/S-108/S108-04-charpentiers-assemblant-tenons-boulons-f.jpg",
+        "code": "04 · Charpentiers assem.",
+        "fileName": "S108-04-charpentiers-assemblant-tenons-boulons-f.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
@@ -16209,10 +16220,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Charpentiers assemblant par tenons et boulons de fer forgé les immenses cadres trapézoïdaux en sapin Douglas du pont-chevalet."
       },
       {
-        "driveId": "media/sujets/S-108/S108-04-hissage-palans-chanvre-mats-charge-bois.jpg",
-        "r2Url": "media/sujets/S-108/S108-04-hissage-palans-chanvre-mats-charge-bois.jpg",
-        "code": "04 · Hissage aux palans",
-        "fileName": "S108-04-hissage-palans-chanvre-mats-charge-bois.jpg",
+        "driveId": "media/sujets/S-108/S108-05-hissage-palans-chanvre-mats-charge-bois.jpg",
+        "r2Url": "media/sujets/S-108/S108-05-hissage-palans-chanvre-mats-charge-bois.jpg",
+        "code": "05 · Hissage aux palans",
+        "fileName": "S108-05-hissage-palans-chanvre-mats-charge-bois.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
@@ -16220,10 +16231,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Hissage aux palans de chanvre et mâts de charge en bois des vingt-cinq étages entrecroisés du pont-chevalet de Mountain Creek (1884)."
       },
       {
-        "driveId": "media/sujets/S-108/S108-05-charpentiers-erigeant-robuste-galerie-pa.jpg",
-        "r2Url": "media/sujets/S-108/S108-05-charpentiers-erigeant-robuste-galerie-pa.jpg",
-        "code": "05 · Charpentiers érige.",
-        "fileName": "S108-05-charpentiers-erigeant-robuste-galerie-pa.jpg",
+        "driveId": "media/sujets/S-108/S108-06-charpentiers-erigeant-robuste-galerie-pa.jpg",
+        "r2Url": "media/sujets/S-108/S108-06-charpentiers-erigeant-robuste-galerie-pa.jpg",
+        "code": "06 · Charpentiers érige.",
+        "fileName": "S108-06-charpentiers-erigeant-robuste-galerie-pa.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
@@ -16231,10 +16242,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Charpentiers érigeant une robuste galerie paravalanche en gros madriers de cèdre et sapin (snowshed) sur les pentes du col Rogers."
       },
       {
-        "driveId": "media/sujets/S-108/S108-06-novembre-1885-locomotive-vapeur-4-4.jpg",
-        "r2Url": "media/sujets/S-108/S108-06-novembre-1885-locomotive-vapeur-4-4.jpg",
-        "code": "06 · ★ Novembre 1885 :",
-        "fileName": "S108-06-novembre-1885-locomotive-vapeur-4-4.jpg",
+        "driveId": "media/sujets/S-108/S108-07-novembre-1885-locomotive-vapeur-4-4.jpg",
+        "r2Url": "media/sujets/S-108/S108-07-novembre-1885-locomotive-vapeur-4-4.jpg",
+        "code": "07 · ★ Novembre 1885 :",
+        "fileName": "S108-07-novembre-1885-locomotive-vapeur-4-4.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
@@ -16242,10 +16253,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Novembre 1885 : une locomotive à vapeur 4-4-0 à cheminée pare-escarbilles franchit l’immense pont-chevalet en bois au-dessus du canyon."
       },
       {
-        "driveId": "media/sujets/S-108/S108-07-hiver-col-rogers-1887-equipes-cheminots.jpg",
-        "r2Url": "media/sujets/S-108/S108-07-hiver-col-rogers-1887-equipes-cheminots.jpg",
-        "code": "07 · Hiver au col",
-        "fileName": "S108-07-hiver-col-rogers-1887-equipes-cheminots.jpg",
+        "driveId": "media/sujets/S-108/S108-08-hiver-col-rogers-1887-equipes-cheminots.jpg",
+        "r2Url": "media/sujets/S-108/S108-08-hiver-col-rogers-1887-equipes-cheminots.jpg",
+        "code": "08 · Hiver au col",
+        "fileName": "S108-08-hiver-col-rogers-1887-equipes-cheminots.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -16253,10 +16264,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Hiver au col Rogers vers 1887 : équipes de cheminots dégageant la neige profonde devant le portail en madriers d’un abri paravalanche."
       },
       {
-        "driveId": "media/sujets/S-108/S108-08-vie-quotidienne-campement-ouvriers-chino.jpg",
-        "r2Url": "media/sujets/S-108/S108-08-vie-quotidienne-campement-ouvriers-chino.jpg",
-        "code": "08 · Vie quotidienne",
-        "fileName": "S108-08-vie-quotidienne-campement-ouvriers-chino.jpg",
+        "driveId": "media/sujets/S-108/S108-09-vie-quotidienne-campement-ouvriers-chino.jpg",
+        "r2Url": "media/sujets/S-108/S108-09-vie-quotidienne-campement-ouvriers-chino.jpg",
+        "code": "09 · Vie quotidienne",
+        "fileName": "S108-09-vie-quotidienne-campement-ouvriers-chino.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
@@ -16264,10 +16275,10 @@ const BANQUE_SUJETS = [
         "labelEn": "Vie quotidienne au campement des ouvriers chinois dans les Rocheuses (1884) : repas chaud de riz et thé au gingembre après le chantier."
       },
       {
-        "driveId": "media/sujets/S-108/S108-09-piliers-pierre-taille-lancien-trace-ferr.jpg",
-        "r2Url": "media/sujets/S-108/S108-09-piliers-pierre-taille-lancien-trace-ferr.jpg",
-        "code": "09 · Piliers en pierre",
-        "fileName": "S108-09-piliers-pierre-taille-lancien-trace-ferr.jpg",
+        "driveId": "media/sujets/S-108/S108-10-piliers-pierre-taille-lancien-trace-ferr.jpg",
+        "r2Url": "media/sujets/S-108/S108-10-piliers-pierre-taille-lancien-trace-ferr.jpg",
+        "code": "10 · Piliers en pierre",
+        "fileName": "S108-10-piliers-pierre-taille-lancien-trace-ferr.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
         "pixelType": "Reconstitution HD",
@@ -16553,7 +16564,107 @@ const BANQUE_SUJETS = [
     "baseHearts": ""
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-111/S111-01-lagora-dathenes-laube-ive-siecle-av.jpg",
+        "r2Url": "media/sujets/S-111/S111-01-lagora-dathenes-laube-ive-siecle-av.jpg",
+        "code": "01 · Agora d’Athènes",
+        "fileName": "S111-01-lagora-dathenes-laube-ive-siecle-av.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L’Agora d’Athènes à l’aube au IVe siècle av. J.-C. : portiques polychromes intacts au pied de l’Acropole avant l’ouverture des tribunaux.",
+        "labelEn": "L’Agora d’Athènes à l’aube au IVe siècle av. J.-C. : portiques polychromes intacts au pied de l’Acropole avant l’ouverture des tribunaux."
+      },
+      {
+        "driveId": "media/sujets/S-111/S111-02-citoyens-atheniens-toutes-conditions-pre.jpg",
+        "r2Url": "media/sujets/S-111/S111-02-citoyens-atheniens-toutes-conditions-pre.jpg",
+        "code": "02 · Citoyens athéniens",
+        "fileName": "S111-02-citoyens-atheniens-toutes-conditions-pre.jpg",
+        "featured": false,
+        "stage": "2 - Personnages & Visionnaires",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Citoyens athéniens de toutes conditions présentant au matin leur plaquette nominative (pinakion) à l’archonte devant le tribunal.",
+        "labelEn": "Citoyens athéniens de toutes conditions présentant au matin leur plaquette nominative (pinakion) à l’archonte devant le tribunal."
+      },
+      {
+        "driveId": "media/sujets/S-111/S111-03-atelier-dun-bronzier-dathenes-faconnant.jpg",
+        "r2Url": "media/sujets/S-111/S111-03-atelier-dun-bronzier-dathenes-faconnant.jpg",
+        "code": "03 · Atelier d’un bronz.",
+        "fileName": "S111-03-atelier-dun-bronzier-dathenes-faconnant.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier d’un bronzier d’Athènes façonnant les plaquettes nominatives (pinakia) et les jetons de vote en bronze à axe plein ou creux.",
+        "labelEn": "Atelier d’un bronzier d’Athènes façonnant les plaquettes nominatives (pinakia) et les jetons de vote en bronze à axe plein ou creux."
+      },
+      {
+        "driveId": "media/sujets/S-111/S111-04-mecanisme-kleroterion-insertion-plaquett.jpg",
+        "r2Url": "media/sujets/S-111/S111-04-mecanisme-kleroterion-insertion-plaquett.jpg",
+        "code": "04 · Mécanisme du klero.",
+        "fileName": "S111-04-mecanisme-kleroterion-insertion-plaquett.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mécanisme du kleroterion : insertion des plaquettes des candidats dans les fentes de marbre et versement des billes blanches et noires dans le tube.",
+        "labelEn": "Mécanisme du kleroterion : insertion des plaquettes des candidats dans les fentes de marbre et versement des billes blanches et noires dans le tube."
+      },
+      {
+        "driveId": "media/sujets/S-111/S111-05-tailleur-pierre-athenien-ciselant-precis.jpg",
+        "r2Url": "media/sujets/S-111/S111-05-tailleur-pierre-athenien-ciselant-precis.jpg",
+        "code": "05 · Tailleur de pierre",
+        "fileName": "S111-05-tailleur-pierre-athenien-ciselant-precis.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Tailleur de pierre athénien ciselant avec précision les colonnes de fentes horizontales dans le bloc en marbre pentélique du kleroterion.",
+        "labelEn": "Tailleur de pierre athénien ciselant avec précision les colonnes de fentes horizontales dans le bloc en marbre pentélique du kleroterion."
+      },
+      {
+        "driveId": "media/sujets/S-111/S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
+        "r2Url": "media/sujets/S-111/S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
+        "code": "06 · ★ Tirage au sort",
+        "fileName": "S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Tirage au sort public devant le kleroterion en marbre sur l’Agora d’Athènes : une bille blanche désigne toute une rangée de citoyens-juges.",
+        "labelEn": "Tirage au sort public devant le kleroterion en marbre sur l’Agora d’Athènes : une bille blanche désigne toute une rangée de citoyens-juges."
+      },
+      {
+        "driveId": "media/sujets/S-111/S111-07-vote-secret-jures-atheniens-citoyen-couv.jpg",
+        "r2Url": "media/sujets/S-111/S111-07-vote-secret-jures-atheniens-citoyen-couv.jpg",
+        "code": "07 · Vote secret",
+        "fileName": "S111-07-vote-secret-jures-atheniens-citoyen-couv.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vote secret des jurés athéniens : le citoyen couvre du pouce et de l’index l’axe plein ou creux de son jeton de bronze au-dessus de l’amphore.",
+        "labelEn": "Vote secret des jurés athéniens : le citoyen couvre du pouce et de l’index l’axe plein ou creux de son jeton de bronze au-dessus de l’amphore."
+      },
+      {
+        "driveId": "media/sujets/S-111/S111-08-apres-laudience-lagora-modeste-artisan-j.jpg",
+        "r2Url": "media/sujets/S-111/S111-08-apres-laudience-lagora-modeste-artisan-j.jpg",
+        "code": "08 · Après l’audience",
+        "fileName": "S111-08-apres-laudience-lagora-modeste-artisan-j.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Après l’audience sur l’Agora : un modeste artisan juré ayant perçu son indemnité de trois oboles achète pain d’orge et olives avec sa famille.",
+        "labelEn": "Après l’audience sur l’Agora : un modeste artisan juré ayant perçu son indemnité de trois oboles achète pain d’orge et olives avec sa famille."
+      },
+      {
+        "driveId": "media/sujets/S-111/S111-09-egalite-temps-parole-tribunal-lheliee-le.jpg",
+        "r2Url": "media/sujets/S-111/S111-09-egalite-temps-parole-tribunal-lheliee-le.jpg",
+        "code": "09 · Égalité du temps",
+        "fileName": "S111-09-egalite-temps-parole-tribunal-lheliee-le.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Égalité du temps de parole au tribunal de l’Héliée : l’eau s’écoulant entre deux vases en terre cuite de la clepsydre mesure le discours.",
+        "labelEn": "Égalité du temps de parole au tribunal de l’Héliée : l’eau s’écoulant entre deux vases en terre cuite de la clepsydre mesure le discours."
+      }
+    ],
     "code": "S-111",
     "title": "Athènes · Le Kleroterion, la machine en marbre de la démocratie",
     "collection": "Grands tournants & Révolutions",
@@ -16572,7 +16683,118 @@ const BANQUE_SUJETS = [
     "baseHearts": ""
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-112/S112-01-eaux-peu-profondes-roselieres-lac-texcoc.jpg",
+        "r2Url": "media/sujets/S-112/S112-01-eaux-peu-profondes-roselieres-lac-texcoc.jpg",
+        "code": "01 · Eaux peu profondes",
+        "fileName": "S112-01-eaux-peu-profondes-roselieres-lac-texcoc.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Eaux peu profondes et roselières du lac Texcoco face aux volcans enneigés de la vallée de Mexico avant l’aménagement des chinampas.",
+        "labelEn": "Eaux peu profondes et roselières du lac Texcoco face aux volcans enneigés de la vallée de Mexico avant l’aménagement des chinampas."
+      },
+      {
+        "driveId": "media/sujets/S-112/S112-02-lingenieur-poete-nezahualcoyotl-maitres.jpg",
+        "r2Url": "media/sujets/S-112/S112-02-lingenieur-poete-nezahualcoyotl-maitres.jpg",
+        "code": "02 · Ingénieur-poète Ne.",
+        "fileName": "S112-02-lingenieur-poete-nezahualcoyotl-maitres.jpg",
+        "featured": false,
+        "stage": "2 - Personnages & Visionnaires",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L’ingénieur-poète Nezahualcóyotl et les maîtres hydrauliciens mexicas étudiant en 1449 le tracé de la grande digue s?parant eaux douces et salées.",
+        "labelEn": "L’ingénieur-poète Nezahualcóyotl et les maîtres hydrauliciens mexicas étudiant en 1449 le tracé de la grande digue s?parant eaux douces et salées."
+      },
+      {
+        "driveId": "media/sujets/S-112/S112-03-fertilite-perpetuelle-agronomes-chinampe.jpg",
+        "r2Url": "media/sujets/S-112/S112-03-fertilite-perpetuelle-agronomes-chinampe.jpg",
+        "code": "03 · Fertilité perpétue.",
+        "fileName": "S112-03-fertilite-perpetuelle-agronomes-chinampe.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Fertilité perpétuelle : agronomes chinamperos puisant à la longue écope la vase noire nutritive du canal depuis leur pirogue plate (acalli).",
+        "labelEn": "Fertilité perpétuelle : agronomes chinamperos puisant à la longue écope la vase noire nutritive du canal depuis leur pirogue plate (acalli)."
+      },
+      {
+        "driveId": "media/sujets/S-112/S112-04-chantier-grande-digue-nezahualcoyotl-cen.jpg",
+        "r2Url": "media/sujets/S-112/S112-04-chantier-grande-digue-nezahualcoyotl-cen.jpg",
+        "code": "04 · Chantier",
+        "fileName": "S112-04-chantier-grande-digue-nezahualcoyotl-cen.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier de la grande digue de Nezahualcóyotl : des centaines de bâtisseurs mexicas tassant pierres et argile entre deux rangs de pieux.",
+        "labelEn": "Chantier de la grande digue de Nezahualcóyotl : des centaines de bâtisseurs mexicas tassant pierres et argile entre deux rangs de pieux."
+      },
+      {
+        "driveId": "media/sujets/S-112/S112-05-laqueduc-double-canal-maconne-chapultepe.jpg",
+        "r2Url": "media/sujets/S-112/S112-05-laqueduc-double-canal-maconne-chapultepe.jpg",
+        "code": "05 · Aqueduc à double",
+        "fileName": "S112-05-laqueduc-double-canal-maconne-chapultepe.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L’aqueduc à double canal maçonné de Chapultepec : puisage de l’eau douce en jarres de terre cuite depuis une pirogue-citerne à Tenochtitlan.",
+        "labelEn": "L’aqueduc à double canal maçonné de Chapultepec : puisage de l’eau douce en jarres de terre cuite depuis une pirogue-citerne à Tenochtitlan."
+      },
+      {
+        "driveId": "media/sujets/S-112/S112-06-construction-dune-chinampa-eau-peu-profo.jpg",
+        "r2Url": "media/sujets/S-112/S112-06-construction-dune-chinampa-eau-peu-profo.jpg",
+        "code": "06 · Construction d’une.",
+        "fileName": "S112-06-construction-dune-chinampa-eau-peu-profo.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Construction d’une chinampa en eau peu profonde : paysans mexicas tressant l’enclos de pieux et de roseaux ancré par des boutures de saules.",
+        "labelEn": "Construction d’une chinampa en eau peu profonde : paysans mexicas tressant l’enclos de pieux et de roseaux ancré par des boutures de saules."
+      },
+      {
+        "driveId": "media/sujets/S-112/S112-07-damier-luxuriant-jardins-chinampas-borde.jpg",
+        "r2Url": "media/sujets/S-112/S112-07-damier-luxuriant-jardins-chinampas-borde.jpg",
+        "code": "07 · ★ Damier luxuriant",
+        "fileName": "S112-07-damier-luxuriant-jardins-chinampas-borde.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Damier luxuriant des jardins chinampas bordés de saules élancés et parcourus de pirogues fleuries devant les pyramides peintes de Tenochtitlan.",
+        "labelEn": "Damier luxuriant des jardins chinampas bordés de saules élancés et parcourus de pirogues fleuries devant les pyramides peintes de Tenochtitlan."
+      },
+      {
+        "driveId": "media/sujets/S-112/S112-08-pepiniere-cubes-vase-chapines-chinampa-f.jpg",
+        "r2Url": "media/sujets/S-112/S112-08-pepiniere-cubes-vase-chapines-chinampa-f.jpg",
+        "code": "08 · Pépinière en cubes",
+        "fileName": "S112-08-pepiniere-cubes-vase-chapines-chinampa-f.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pépinière en cubes de vase (chapines) sur une chinampa : famille mexica repiquant jeunes plants de maïs, piments et amarante à l’aide du bâton fouisseur.",
+        "labelEn": "Pépinière en cubes de vase (chapines) sur une chinampa : famille mexica repiquant jeunes plants de maïs, piments et amarante à l’aide du bâton fouisseur."
+      },
+      {
+        "driveId": "media/sujets/S-112/S112-09-quais-vivants-grand-marche-tlatelolco-v.jpg",
+        "r2Url": "media/sujets/S-112/S112-09-quais-vivants-grand-marche-tlatelolco-v.jpg",
+        "code": "09 · Quais vivants",
+        "fileName": "S112-09-quais-vivants-grand-marche-tlatelolco-v.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Quais vivants du grand marché de Tlatelolco (v. 1500) : dizaines de pirogues plates déchargeant maïs, courges, tomates et fleurs des chinampas.",
+        "labelEn": "Quais vivants du grand marché de Tlatelolco (v. 1500) : dizaines de pirogues plates déchargeant maïs, courges, tomates et fleurs des chinampas."
+      },
+      {
+        "driveId": "media/sujets/S-112/S112-10-brume-doree-matin-canaux-silencieux-saul.jpg",
+        "r2Url": "media/sujets/S-112/S112-10-brume-doree-matin-canaux-silencieux-saul.jpg",
+        "code": "10 · Brume dorée",
+        "fileName": "S112-10-brume-doree-matin-canaux-silencieux-saul.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Brume dorée du matin sur les canaux silencieux et les saules áhuejotes de Xochimilco, mémoire agronomique millénaire de la vallée de Mexico.",
+        "labelEn": "Brume dorée du matin sur les canaux silencieux et les saules áhuejotes de Xochimilco, mémoire agronomique millénaire de la vallée de Mexico."
+      }
+    ],
     "code": "S-112",
     "title": "Tenochtitlan · Les jardins flottants chinampas et la grande digue",
     "collection": "Grandes prouesses & Ingénierie",
@@ -16591,7 +16813,118 @@ const BANQUE_SUJETS = [
     "baseHearts": ""
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-113/S113-01-ete-caniculaire-1858-londres-berges-vase.jpg",
+        "r2Url": "media/sujets/S-113/S113-01-ete-caniculaire-1858-londres-berges-vase.jpg",
+        "code": "01 · Été caniculaire",
+        "fileName": "S113-01-ete-caniculaire-1858-londres-berges-vase.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Été caniculaire de 1858 à Londres : berges vaseuses exposées de la Tamise à marée basse devant le Palais de Westminster pendant la Grande Puanteur.",
+        "labelEn": "Été caniculaire de 1858 à Londres : berges vaseuses exposées de la Tamise à marée basse devant le Palais de Westminster pendant la Grande Puanteur."
+      },
+      {
+        "driveId": "media/sujets/S-113/S113-02-lingenieur-chef-joseph-bazalgette-presen.jpg",
+        "r2Url": "media/sujets/S-113/S113-02-lingenieur-chef-joseph-bazalgette-presen.jpg",
+        "code": "02 · Ingénieur en chef",
+        "fileName": "S113-02-lingenieur-chef-joseph-bazalgette-presen.jpg",
+        "featured": false,
+        "stage": "2 - Personnages & Visionnaires",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L’ingénieur en chef Joseph Bazalgette présentant en 1859 les plans en coupe ovoïde des cent trente kilomètres de collecteurs de Londres.",
+        "labelEn": "L’ingénieur en chef Joseph Bazalgette présentant en 1859 les plans en coupe ovoïde des cent trente kilomètres de collecteurs de Londres."
+      },
+      {
+        "driveId": "media/sujets/S-113/S113-03-chantier-titanique-londres-1860-centaine.jpg",
+        "r2Url": "media/sujets/S-113/S113-03-chantier-titanique-londres-1860-centaine.jpg",
+        "code": "03 · Chantier titanique",
+        "fileName": "S113-03-chantier-titanique-londres-1860-centaine.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier titanique sous Londres (1860) : des centaines de terrassiers (navvies) excavant à la pelle une profonde tranchée étayée de madriers.",
+        "labelEn": "Chantier titanique sous Londres (1860) : des centaines de terrassiers (navvies) excavant à la pelle une profonde tranchée étayée de madriers."
+      },
+      {
+        "driveId": "media/sujets/S-113/S113-04-maitres-briquetiers-maconnant-cintres-bo.jpg",
+        "r2Url": "media/sujets/S-113/S113-04-maitres-briquetiers-maconnant-cintres-bo.jpg",
+        "code": "04 · Maîtres briquetier.",
+        "fileName": "S113-04-maitres-briquetiers-maconnant-cintres-bo.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Maîtres briquetiers maçonnant sur cintres en bois le profil ovoïde auto-curant d’un grand collecteur en briques scellées au ciment Portland.",
+        "labelEn": "Maîtres briquetiers maçonnant sur cintres en bois le profil ovoïde auto-curant d’un grand collecteur en briques scellées au ciment Portland."
+      },
+      {
+        "driveId": "media/sujets/S-113/S113-05-chantier-victoria-embankment-1863-batard.jpg",
+        "r2Url": "media/sujets/S-113/S113-05-chantier-victoria-embankment-1863-batard.jpg",
+        "code": "05 · Chantier du Victor.",
+        "fileName": "S113-05-chantier-victoria-embankment-1863-batard.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier du Victoria Embankment (1863) : batardeaux sur la Tamise abritant le grand collecteur en brique sous les nouveaux quais de granit.",
+        "labelEn": "Chantier du Victoria Embankment (1863) : batardeaux sur la Tamise abritant le grand collecteur en brique sous les nouveaux quais de granit."
+      },
+      {
+        "driveId": "media/sujets/S-113/S113-06-station-crossness-1864-mecaniciens-assem.jpg",
+        "r2Url": "media/sujets/S-113/S113-06-station-crossness-1864-mecaniciens-assem.jpg",
+        "code": "06 · Station de Crossne.",
+        "fileName": "S113-06-station-crossness-1864-mecaniciens-assem.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Station de Crossness en 1864 : mécaniciens assemblant au palan les gigantesques balanciers de quarante-sept tonnes en fonte des pompes à vapeur.",
+        "labelEn": "Station de Crossness en 1864 : mécaniciens assemblant au palan les gigantesques balanciers de quarante-sept tonnes en fonte des pompes à vapeur."
+      },
+      {
+        "driveId": "media/sujets/S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg",
+        "r2Url": "media/sujets/S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg",
+        "code": "07 · ★ Inauguration de.",
+        "fileName": "S113-07-inauguration-crossness-avril-1865-cathed.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Inauguration de Crossness en avril 1865 : la « cathédrale » en fonte ouvragée polychrome et ses quatre machines à vapeur à balancier relevant les eaux.",
+        "labelEn": "Inauguration de Crossness en avril 1865 : la « cathédrale » en fonte ouvragée polychrome et ses quatre machines à vapeur à balancier relevant les eaux."
+      },
+      {
+        "driveId": "media/sujets/S-113/S113-08-entrailles-saines-londres-1866-deux-gout.jpg",
+        "r2Url": "media/sujets/S-113/S113-08-entrailles-saines-londres-1866-deux-gout.jpg",
+        "code": "08 · Dans les entrailles",
+        "fileName": "S113-08-entrailles-saines-londres-1866-deux-gout.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Dans les entrailles saines de Londres (1866) : deux ?goutiers inspectant à la lanterne à huile l’écoulement vif dans la voûte ovoïde en brique.",
+        "labelEn": "Dans les entrailles saines de Londres (1866) : deux ?goutiers inspectant à la lanterne à huile l’écoulement vif dans la voûte ovoïde en brique."
+      },
+      {
+        "driveId": "media/sujets/S-113/S113-09-sante-publique-retrouvee-1868-familles-l.jpg",
+        "r2Url": "media/sujets/S-113/S113-09-sante-publique-retrouvee-1868-familles-l.jpg",
+        "code": "09 · Santé publique ret.",
+        "fileName": "S113-09-sante-publique-retrouvee-1868-familles-l.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Santé publique retrouvée vers 1868 : familles londoniennes se promenant sur le nouveau quai de granit de la Tamise près d’une fontaine d’eau pure.",
+        "labelEn": "Santé publique retrouvée vers 1868 : familles londoniennes se promenant sur le nouveau quai de granit de la Tamise près d’une fontaine d’eau pure."
+      },
+      {
+        "driveId": "media/sujets/S-113/S113-10-dentelle-fonte-victorienne-peinte-chapit.jpg",
+        "r2Url": "media/sujets/S-113/S113-10-dentelle-fonte-victorienne-peinte-chapit.jpg",
+        "code": "10 · Dentelle de fonte",
+        "fileName": "S113-10-dentelle-fonte-victorienne-peinte-chapit.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Dentelle de fonte victorienne peinte et chapiteaux floraux de l’Octogone de Crossness, monument durable du génie sanitaire de Bazalgette.",
+        "labelEn": "Dentelle de fonte victorienne peinte et chapiteaux floraux de l’Octogone de Crossness, monument durable du génie sanitaire de Bazalgette."
+      }
+    ],
     "code": "S-113",
     "title": "Londres 1858 · La Grande Puanteur et les voûtes souterraines de Bazalgette",
     "collection": "Grandes prouesses & Ingénierie",
