@@ -3,7 +3,7 @@
     "title": "Villa d'Este",
     "featuredCover": "media/sujets/EP-01/EP01-12-allee-cent-fontaines-illustre-ingeniosit.jpg",
     "featuredLabel": "L'allée des Cent Fontaines illustre l'ingéniosité hydraulique de la Renaissance italienne alimentée par simple gravité.",
-    "count": 18,
+    "count": 19,
     "files": [
       "EP01-01-carte-topographique-geographique-ancienn.jpg",
       "EP01-02-cardinal-commanditaire-contemple-paysage.jpg",
@@ -21,8 +21,9 @@
       "EP01-14-dames-cour-tenue-renaissance-se-promenen.jpg",
       "EP01-15-eau-limpide-jaillissant-vasque-sculptee.jpg",
       "EP01-16-vue-ensemble-panoramique-villa-ses-jardi.jpg",
-      "EP01-17-artisans-epoque-utilisaient-cuves-bois-t.jpg",
-      "EP01-18-activite-quotidienne-long-riviere-aniene.jpg"
+      "EP01-17-transport-fluvial-blocs-travertin-tivoli.jpg",
+      "EP01-18-artisans-epoque-utilisaient-cuves-bois-t.jpg",
+      "EP01-19-activite-quotidienne-long-riviere-aniene.jpg"
     ]
   },
   "S-14": {
@@ -334,16 +335,19 @@
   },
   "S-01": {
     "title": "Craco",
-    "featuredCover": "media/sujets/S-01/S01-03-vue-panoramique-village-fortifie-craco-p.jpg",
-    "featuredLabel": "Vue panoramique du village fortifié de Craco perché sur son éperon rocheux au crépuscule.",
-    "count": 6,
+    "featuredCover": "media/sujets/S-01/S01-03-intervention-carabiniers-ouvriers-lors-g.jpg",
+    "featuredLabel": "Intervention des carabiniers et des ouvriers lors du glissement de terrain à Craco dans les années 1960.",
+    "count": 9,
     "files": [
       "S01-01-geologues-etudiant-terrains-instables-en.jpg",
       "S01-02-travaux-consolidation-manuelle-structure.jpg",
-      "S01-03-vue-panoramique-village-fortifie-craco-p.jpg",
-      "S01-04-vie-quotidienne-craco-villageois-utilisa.jpg",
-      "S01-05-preparation-artisanale-pates-traditionne.jpg",
-      "S01-06-paysans-recoltant-olives-pentes-rocheuse.jpg"
+      "S01-03-intervention-carabiniers-ouvriers-lors-g.jpg",
+      "S01-04-ruines-craco-basilicate-village-abandonn.jpg",
+      "S01-05-interieur-delabre-eglise-craco-basilicat.jpg",
+      "S01-06-vue-panoramique-village-fortifie-craco-p.jpg",
+      "S01-07-vie-quotidienne-craco-villageois-utilisa.jpg",
+      "S01-08-preparation-artisanale-pates-traditionne.jpg",
+      "S01-09-paysans-recoltant-olives-pentes-rocheuse.jpg"
     ]
   },
   "S-02": {
@@ -383,19 +387,20 @@
   },
   "S-08": {
     "title": "Oradour-sur-Glane",
-    "featuredCover": "media/sujets/S-08/S08-02-vie-quotidienne-animee-rue-principale-vi.jpg",
-    "featuredLabel": "Vie quotidienne animée dans la rue principale du village limousin avant la tragédie historique.",
-    "count": 9,
+    "featuredCover": "media/sujets/S-08/S08-02-vue-oradour-glane-1938-montrant-ses.jpg",
+    "featuredLabel": "Vue d'Oradour-sur-Glane vers 1938 montrant ses rues pavées, ses maisons en pierre et son tramway départemental.",
+    "count": 10,
     "files": [
       "S08-01-forgeron-faconne-outils-fer-forge-main.jpg",
-      "S08-02-vie-quotidienne-animee-rue-principale-vi.jpg",
-      "S08-03-artisane-travaillant-textile-plein-air-d.jpg",
-      "S08-04-tramway-traversant-place-village-lors-jo.jpg",
-      "S08-05-classe-studieuse-ecole-village-pupitres.jpg",
-      "S08-06-transport-foin-attelage-bufs-long-fermes.jpg",
-      "S08-07-scene-vie-quotidienne-village-limousin-s.jpg",
-      "S08-08-boulanger-livre-ses-pains-frais-charrett.jpg",
-      "S08-09-vestiges-carcasse-vehicule-rouille-ruine.jpg"
+      "S08-02-vue-oradour-glane-1938-montrant-ses.jpg",
+      "S08-03-vie-quotidienne-animee-rue-principale-vi.jpg",
+      "S08-04-artisane-travaillant-textile-plein-air-d.jpg",
+      "S08-05-tramway-traversant-place-village-lors-jo.jpg",
+      "S08-06-classe-studieuse-ecole-village-pupitres.jpg",
+      "S08-07-transport-foin-attelage-bufs-long-fermes.jpg",
+      "S08-08-scene-vie-quotidienne-village-limousin-s.jpg",
+      "S08-09-boulanger-livre-ses-pains-frais-charrett.jpg",
+      "S08-10-vestiges-carcasse-vehicule-rouille-ruine.jpg"
     ]
   },
   "S-09": {
@@ -486,6 +491,24 @@
       "S13-14-scene-instruction-salle-souterraine-deri.jpg"
     ]
   },
+  "S-15": {
+    "title": "Pripyat",
+    "featuredCover": "media/sujets/S-15/S15-01-promenade-paisible-habitants-avenues-arb.jpg",
+    "featuredLabel": "Promenade paisible des habitants dans les avenues arborées de la cité atomique de Pripyat avant la catastrophe.",
+    "count": 10,
+    "files": [
+      "S15-01-promenade-paisible-habitants-avenues-arb.jpg",
+      "S15-02-entraineur-donnant-consignes-jeunes-nage.jpg",
+      "S15-03-famille-ukrainienne-partage-repas-tradit.jpg",
+      "S15-04-evacuation-population-pripyat-longue-fil.jpg",
+      "S15-05-techniciens-maintenance-inspectant-nacel.jpg",
+      "S15-06-liquidateurs-mesurent-radioactivite-sols.jpg",
+      "S15-07-vue-pripiat-abandonnee-ukraine-montrant.jpg",
+      "S15-08-celebre-grande-roue-jaune-abandonnee-par.jpg",
+      "S15-09-salle-classe-abandonnee-ecole-numero-tro.jpg",
+      "S15-10-retour-faune-sauvage-avenues-abandonnees.jpg"
+    ]
+  },
   "S-16": {
     "title": "Le naufrage de l'Endurance",
     "featuredCover": "media/sujets/S-16/S16-03-photographe-frank-hurley-prepare-son-mat.jpg",
@@ -555,16 +578,19 @@
   },
   "S-20": {
     "title": "Le village de Tyneham",
-    "featuredCover": "media/sujets/S-20/S20-01-vue-paisible-rue-principale-tyneham-avan.jpg",
-    "featuredLabel": "Vue paisible de la rue principale de Tyneham avant les bouleversements de la Seconde Guerre mondiale.",
-    "count": 6,
+    "featuredCover": "media/sujets/S-20/S20-01-berger-guide-son-troupeau-moutons-traver.jpg",
+    "featuredLabel": "Un berger guide son troupeau de moutons à travers le village paisible de Tyneham, Dorset.",
+    "count": 9,
     "files": [
-      "S20-01-vue-paisible-rue-principale-tyneham-avan.jpg",
-      "S20-02-novembre-1943-habitants-tyneham-quittent.jpg",
-      "S20-03-dernier-message-adieu-laisse-habitant-po.jpg",
-      "S20-04-ecole-village-abandonnee-etat-apres-ordr.jpg",
-      "S20-05-marins-locaux-s-appretent-quitter-defini.jpg",
-      "S20-06-vestiges-silencieux-maisons-tyneham-lais.jpg"
+      "S20-01-berger-guide-son-troupeau-moutons-traver.jpg",
+      "S20-02-interieur-cottage-tyneham-avant-evacuati.jpg",
+      "S20-03-ecole-village-tyneham-angleterre-durant.jpg",
+      "S20-04-vue-paisible-rue-principale-tyneham-avan.jpg",
+      "S20-05-novembre-1943-habitants-tyneham-quittent.jpg",
+      "S20-06-dernier-message-adieu-laisse-habitant-po.jpg",
+      "S20-07-ecole-village-abandonnee-etat-apres-ordr.jpg",
+      "S20-08-marins-locaux-s-appretent-quitter-defini.jpg",
+      "S20-09-vestiges-silencieux-maisons-tyneham-lais.jpg"
     ]
   },
   "S-21": {
@@ -1189,8 +1215,8 @@
   },
   "S-55": {
     "title": "Jason et Toison d’or",
-    "featuredCover": "media/sujets/S-55/S55-10-navigation-galere-bois-long-cotes-escarp.jpg",
-    "featuredLabel": "Navigation d'une galère en bois le long des côtes escarpées, rappelant les expéditions mythiques vers la mer Noire.",
+    "featuredCover": "media/sujets/S-55/S55-09-orpailleurs-utilisent-toisons-mouton-cap.jpg",
+    "featuredLabel": "Des orpailleurs utilisent des toisons de mouton pour capturer les paillettes d'or dans les cours d'eau de Colchide.",
     "count": 11,
     "files": [
       "S55-01-technique-ancestrale-recuperation-or-imm.jpg",
@@ -1201,7 +1227,7 @@
       "S55-06-marins-age-bronze-lavent-peaux-mouton.jpg",
       "S55-07-toisons-mouton-impregnees-paillettes-or.jpg",
       "S55-08-equipage-galere-s-active-berge-exploiter.jpg",
-      "S55-09-toisons-fixees-eau-courante-capturent-fi.jpg",
+      "S55-09-orpailleurs-utilisent-toisons-mouton-cap.jpg",
       "S55-10-navigation-galere-bois-long-cotes-escarp.jpg",
       "S55-11-orfevre-faconne-bijou-metal-precieux-par.jpg"
     ]
