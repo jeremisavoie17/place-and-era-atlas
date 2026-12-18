@@ -423,14 +423,20 @@
   },
   "S-10": {
     "title": "Kolmanskop",
-    "featuredCover": "media/sujets/S-10/S10-01-interieurs-rudimentaires-kolmanskop-colo.jpg",
+    "featuredCover": "media/sujets/S-10/S10-06-interieurs-rudimentaires-kolmanskop-colo.jpg",
     "featuredLabel": "Dans les intérieurs rudimentaires de Kolmanskop, les colons s'organisent pour conserver leurs denrées malgré le climat aride.",
-    "count": 4,
+    "count": 10,
     "files": [
-      "S10-01-interieurs-rudimentaires-kolmanskop-colo.jpg",
-      "S10-02-exode-habitants-quittant-kolmanskop-marq.jpg",
-      "S10-03-desert-progresse-inexorablement-interieu.jpg",
-      "S10-04-vue-ensemble-cite-fantome-kolmanskop-ou.jpg"
+      "S10-01-dunes-balayees-vent-reg-caillouteux-dese.jpg",
+      "S10-02-avril-1908-luderitz-cheminot-zacharias-l.jpg",
+      "S10-03-macons-charpentiers-elevant-1911-maisons.jpg",
+      "S10-04-equipe-prospecteurs-criblant-manuellemen.jpg",
+      "S10-05-ravitaillement-vital-kolmanskop-1914-liv.jpg",
+      "S10-06-interieurs-rudimentaires-kolmanskop-colo.jpg",
+      "S10-07-exode-habitants-quittant-kolmanskop-marq.jpg",
+      "S10-08-hopital-kolmanskop-1915-examen-dun-clich.jpg",
+      "S10-09-desert-progresse-inexorablement-interieu.jpg",
+      "S10-10-vue-ensemble-cite-fantome-kolmanskop-ou.jpg"
     ]
   },
   "S-11": {
@@ -511,15 +517,18 @@
   },
   "S-16": {
     "title": "Le naufrage de l'Endurance",
-    "featuredCover": "media/sujets/S-16/S16-03-photographe-frank-hurley-prepare-son-mat.jpg",
-    "featuredLabel": "Le photographe Frank Hurley prépare son matériel photographique à plaques dans le froid extrême de la banquise antarctique.",
-    "count": 5,
+    "featuredCover": "media/sujets/S-16/S16-03-equipage-endurance-tente-liberer-navire.jpg",
+    "featuredLabel": "L'équipage de l'Endurance tente de libérer le navire pris dans la banquise antarctique durant l'expédition de 1915.",
+    "count": 8,
     "files": [
-      "S16-01-equipage-endurance-tente-liberer-navire.jpg",
-      "S16-02-charpentier-mcnish-repare-embarcation-fo.jpg",
-      "S16-03-photographe-frank-hurley-prepare-son-mat.jpg",
-      "S16-04-shackleton-ses-hommes-traversent-montagn.jpg",
-      "S16-05-naufrages-endurance-se-rechauffent-prepa.jpg"
+      "S16-01-janvier-1915-trois-mats-bois-endurance.jpg",
+      "S16-02-ernest-shackleton-capitaine-frank-worsle.jpg",
+      "S16-03-equipage-endurance-tente-liberer-navire.jpg",
+      "S16-04-charpentier-mcnish-repare-embarcation-fo.jpg",
+      "S16-05-mai-1916-petit-canot-bois-ponte.jpg",
+      "S16-06-photographe-frank-hurley-prepare-son-mat.jpg",
+      "S16-07-shackleton-ses-hommes-traversent-montagn.jpg",
+      "S16-08-naufrages-endurance-se-rechauffent-prepa.jpg"
     ]
   },
   "S-17": {
@@ -1453,11 +1462,20 @@
   },
   "S-68": {
     "title": "Agriculture",
-    "featuredCover": "media/sujets/S-68/S68-01-travaux-agricoles-xive-siecle-europe-mon.jpg",
-    "featuredLabel": "Travaux agricoles du XIVe siècle en Europe montrant le battage au fléau et le labour lourd.",
-    "count": 1,
+    "featuredCover": "media/sujets/S-68/S68-06-paysage-dassolement-triennal-europe-1750.jpg",
+    "featuredLabel": "Paysage d’assolement triennal en Europe vers 1750 : fenaison, sole de blé doré et troupeau sur la jachère.",
+    "count": 10,
     "files": [
-      "S68-01-travaux-agricoles-xive-siecle-europe-mon.jpg"
+      "S68-01-crue-fertile-nil-deposant-limon-noir.jpg",
+      "S68-02-laboureur-legypte-antique-guidant-araire.jpg",
+      "S68-03-paysan-egyptien-antique-actionnant-balan.jpg",
+      "S68-04-laboureur-europeen-xve-siecle-ouvrant-te.jpg",
+      "S68-05-semailles-dautomne-volee-depuis-tablier.jpg",
+      "S68-06-paysage-dassolement-triennal-europe-1750.jpg",
+      "S68-07-travaux-agricoles-xive-siecle-europe-mon.jpg",
+      "S68-08-moisson-lorge-egypte-antique-laide-fauci.jpg",
+      "S68-09-famille-paysanne-xviie-siecle-moissonnan.jpg",
+      "S68-10-vannage-ble-grand-van-dosier-tresse.jpg"
     ]
   },
   "S-69": {
