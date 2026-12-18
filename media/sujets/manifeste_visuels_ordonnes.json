@@ -2185,5 +2185,58 @@
       "S107-09-moisson-dautomne-devant-ferme-prospere-c.jpg",
       "S107-10-cloche-bronze-1850-petite-ecole-bois.jpg"
     ]
+  },
+  "S-108": {
+    "title": "Les ponts-chevalets géants du col Rogers et des Rocheuses",
+    "featuredCover": "media/sujets/S-108/S108-06-novembre-1885-locomotive-vapeur-4-4.jpg",
+    "featuredLabel": "Novembre 1885 : une locomotive à vapeur 4-4-0 à cheminée pare-escarbilles franchit l’immense pont-chevalet en bois au-dessus du canyon.",
+    "count": 9,
+    "files": [
+      "S108-01-larpenteur-albert-bowman-rogers-ses-guid.jpg",
+      "S108-02-travailleurs-mineurs-chinois-venus-guang.jpg",
+      "S108-03-charpentiers-assemblant-tenons-boulons-f.jpg",
+      "S108-04-hissage-palans-chanvre-mats-charge-bois.jpg",
+      "S108-05-charpentiers-erigeant-robuste-galerie-pa.jpg",
+      "S108-06-novembre-1885-locomotive-vapeur-4-4.jpg",
+      "S108-07-hiver-col-rogers-1887-equipes-cheminots.jpg",
+      "S108-08-vie-quotidienne-campement-ouvriers-chino.jpg",
+      "S108-09-piliers-pierre-taille-lancien-trace-ferr.jpg"
+    ]
+  },
+  "S-109": {
+    "title": "Grosse-Île et le Quai 21 d’Halifax · Les portes de l’Atlantique",
+    "featuredCover": "media/sujets/S-109/S109-06-grand-paquebot-transatlantique-accoste-q.jpg",
+    "featuredLabel": "Un grand paquebot transatlantique accoste au Quai 21 d’Halifax en 1929 : familles rassemblées sur le pont face à leur nouvelle terre.",
+    "count": 10,
+    "files": [
+      "S109-01-estuaire-saint-laurent-1847-grands-voili.jpg",
+      "S109-02-medecin-surintendant-frederick-montizamb.jpg",
+      "S109-03-familles-venues-deurope-debarquant-chalo.jpg",
+      "S109-04-salle-desinfection-grosse-ile-1898-charg.jpg",
+      "S109-05-chantier-quai-21-port-dhalifax-1928.jpg",
+      "S109-06-grand-paquebot-transatlantique-accoste-q.jpg",
+      "S109-07-grande-salle-daccueil-plancher-bois-quai.jpg",
+      "S109-08-premiers-soins-reconfort-pouponniere-qua.jpg",
+      "S109-09-correspondance-directe-paquebot-rail-hal.jpg",
+      "S109-10-haute-croix-celtique-granit-gris-grosse.jpg"
+    ]
+  },
+  "S-110": {
+    "title": "Ur et Babylone · Le calame, l’argile et les premières lois",
+    "featuredCover": "media/sujets/S-110/S110-07-stele-basalte-noir-code-dhammurabi-dress.jpg",
+    "featuredLabel": "La stèle en basalte noir du Code d’Hammurabi dressée sur le parvis d’un temple de Babylone, où un lettré lit la loi aux habitants.",
+    "count": 10,
+    "files": [
+      "S110-01-plaine-alluviale-leuphrate-2050-av-j.jpg",
+      "S110-02-roi-hammurabi-babylone-v-1750-av.jpg",
+      "S110-03-preparation-support-decriture-ur-apprent.jpg",
+      "S110-04-geste-exact-cuneiforme-scribe-presse-bia.jpg",
+      "S110-05-inviolabilite-contrats-babyloniens-march.jpg",
+      "S110-06-sculpteurs-royaux-babylone-gravant-cisea.jpg",
+      "S110-07-stele-basalte-noir-code-dhammurabi-dress.jpg",
+      "S110-08-lecole-scribes-edubba-ur-enfants-assis.jpg",
+      "S110-09-comptabilite-quotidienne-quais-leuphrate.jpg",
+      "S110-10-salle-darchives-palatiale-mesopotamie-ce.jpg"
+    ]
   }
 }

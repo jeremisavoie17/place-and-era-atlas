@@ -16174,7 +16174,107 @@ const BANQUE_SUJETS = [
     "baseHearts": ""
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-108/S108-01-larpenteur-albert-bowman-rogers-ses-guid.jpg",
+        "r2Url": "media/sujets/S-108/S108-01-larpenteur-albert-bowman-rogers-ses-guid.jpg",
+        "code": "01 · Arpenteur Albert B.",
+        "fileName": "S108-01-larpenteur-albert-bowman-rogers-ses-guid.jpg",
+        "featured": false,
+        "stage": "2 - Personnages & Visionnaires",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L’arpenteur Albert Bowman Rogers et ses guides autochtones repérant le passage ferroviaire au col Rogers (1881–1882).",
+        "labelEn": "L’arpenteur Albert Bowman Rogers et ses guides autochtones repérant le passage ferroviaire au col Rogers (1881–1882)."
+      },
+      {
+        "driveId": "media/sujets/S-108/S108-02-travailleurs-mineurs-chinois-venus-guang.jpg",
+        "r2Url": "media/sujets/S-108/S108-02-travailleurs-mineurs-chinois-venus-guang.jpg",
+        "code": "02 · Travailleurs et mi.",
+        "fileName": "S108-02-travailleurs-mineurs-chinois-venus-guang.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Travailleurs et mineurs chinois venus du Guangdong taillant à la barre à mine une corniche rocheuse dans les gorges en 1883.",
+        "labelEn": "Travailleurs et mineurs chinois venus du Guangdong taillant à la barre à mine une corniche rocheuse dans les gorges en 1883."
+      },
+      {
+        "driveId": "media/sujets/S-108/S108-03-charpentiers-assemblant-tenons-boulons-f.jpg",
+        "r2Url": "media/sujets/S-108/S108-03-charpentiers-assemblant-tenons-boulons-f.jpg",
+        "code": "03 · Charpentiers assem.",
+        "fileName": "S108-03-charpentiers-assemblant-tenons-boulons-f.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Charpentiers assemblant par tenons et boulons de fer forgé les immenses cadres trapézoïdaux en sapin Douglas du pont-chevalet.",
+        "labelEn": "Charpentiers assemblant par tenons et boulons de fer forgé les immenses cadres trapézoïdaux en sapin Douglas du pont-chevalet."
+      },
+      {
+        "driveId": "media/sujets/S-108/S108-04-hissage-palans-chanvre-mats-charge-bois.jpg",
+        "r2Url": "media/sujets/S-108/S108-04-hissage-palans-chanvre-mats-charge-bois.jpg",
+        "code": "04 · Hissage aux palans",
+        "fileName": "S108-04-hissage-palans-chanvre-mats-charge-bois.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Hissage aux palans de chanvre et mâts de charge en bois des vingt-cinq étages entrecroisés du pont-chevalet de Mountain Creek (1884).",
+        "labelEn": "Hissage aux palans de chanvre et mâts de charge en bois des vingt-cinq étages entrecroisés du pont-chevalet de Mountain Creek (1884)."
+      },
+      {
+        "driveId": "media/sujets/S-108/S108-05-charpentiers-erigeant-robuste-galerie-pa.jpg",
+        "r2Url": "media/sujets/S-108/S108-05-charpentiers-erigeant-robuste-galerie-pa.jpg",
+        "code": "05 · Charpentiers érige.",
+        "fileName": "S108-05-charpentiers-erigeant-robuste-galerie-pa.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Charpentiers érigeant une robuste galerie paravalanche en gros madriers de cèdre et sapin (snowshed) sur les pentes du col Rogers.",
+        "labelEn": "Charpentiers érigeant une robuste galerie paravalanche en gros madriers de cèdre et sapin (snowshed) sur les pentes du col Rogers."
+      },
+      {
+        "driveId": "media/sujets/S-108/S108-06-novembre-1885-locomotive-vapeur-4-4.jpg",
+        "r2Url": "media/sujets/S-108/S108-06-novembre-1885-locomotive-vapeur-4-4.jpg",
+        "code": "06 · ★ Novembre 1885 :",
+        "fileName": "S108-06-novembre-1885-locomotive-vapeur-4-4.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Novembre 1885 : une locomotive à vapeur 4-4-0 à cheminée pare-escarbilles franchit l’immense pont-chevalet en bois au-dessus du canyon.",
+        "labelEn": "Novembre 1885 : une locomotive à vapeur 4-4-0 à cheminée pare-escarbilles franchit l’immense pont-chevalet en bois au-dessus du canyon."
+      },
+      {
+        "driveId": "media/sujets/S-108/S108-07-hiver-col-rogers-1887-equipes-cheminots.jpg",
+        "r2Url": "media/sujets/S-108/S108-07-hiver-col-rogers-1887-equipes-cheminots.jpg",
+        "code": "07 · Hiver au col",
+        "fileName": "S108-07-hiver-col-rogers-1887-equipes-cheminots.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Hiver au col Rogers vers 1887 : équipes de cheminots dégageant la neige profonde devant le portail en madriers d’un abri paravalanche.",
+        "labelEn": "Hiver au col Rogers vers 1887 : équipes de cheminots dégageant la neige profonde devant le portail en madriers d’un abri paravalanche."
+      },
+      {
+        "driveId": "media/sujets/S-108/S108-08-vie-quotidienne-campement-ouvriers-chino.jpg",
+        "r2Url": "media/sujets/S-108/S108-08-vie-quotidienne-campement-ouvriers-chino.jpg",
+        "code": "08 · Vie quotidienne",
+        "fileName": "S108-08-vie-quotidienne-campement-ouvriers-chino.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vie quotidienne au campement des ouvriers chinois dans les Rocheuses (1884) : repas chaud de riz et thé au gingembre après le chantier.",
+        "labelEn": "Vie quotidienne au campement des ouvriers chinois dans les Rocheuses (1884) : repas chaud de riz et thé au gingembre après le chantier."
+      },
+      {
+        "driveId": "media/sujets/S-108/S108-09-piliers-pierre-taille-lancien-trace-ferr.jpg",
+        "r2Url": "media/sujets/S-108/S108-09-piliers-pierre-taille-lancien-trace-ferr.jpg",
+        "code": "09 · Piliers en pierre",
+        "fileName": "S108-09-piliers-pierre-taille-lancien-trace-ferr.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Piliers en pierre de taille de l’ancien tracé ferroviaire au cœur de la vallée des Glaciers, empreinte durable de l’épopée du col Rogers.",
+        "labelEn": "Piliers en pierre de taille de l’ancien tracé ferroviaire au cœur de la vallée des Glaciers, empreinte durable de l’épopée du col Rogers."
+      }
+    ],
     "code": "S-108",
     "title": "Les ponts-chevalets géants du col Rogers et des Rocheuses",
     "collection": "Grandes prouesses & Ingénierie",
@@ -16193,7 +16293,118 @@ const BANQUE_SUJETS = [
     "baseHearts": ""
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-109/S109-01-estuaire-saint-laurent-1847-grands-voili.jpg",
+        "r2Url": "media/sujets/S-109/S109-01-estuaire-saint-laurent-1847-grands-voili.jpg",
+        "code": "01 · Estuaire du Saint.",
+        "fileName": "S109-01-estuaire-saint-laurent-1847-grands-voili.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Estuaire du Saint-Laurent en 1847 : grands voiliers trois-mâts au mouillage devant les pavillons blancs de quarantaine de Grosse-Île.",
+        "labelEn": "Estuaire du Saint-Laurent en 1847 : grands voiliers trois-mâts au mouillage devant les pavillons blancs de quarantaine de Grosse-Île."
+      },
+      {
+        "driveId": "media/sujets/S-109/S109-02-medecin-surintendant-frederick-montizamb.jpg",
+        "r2Url": "media/sujets/S-109/S109-02-medecin-surintendant-frederick-montizamb.jpg",
+        "code": "02 · Médecin surintenda.",
+        "fileName": "S109-02-medecin-surintendant-frederick-montizamb.jpg",
+        "featured": false,
+        "stage": "2 - Personnages & Visionnaires",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le médecin surintendant Frederick Montizambert au microscope en laiton dans le laboratoire sanitaire de Grosse-Île vers 1895.",
+        "labelEn": "Le médecin surintendant Frederick Montizambert au microscope en laiton dans le laboratoire sanitaire de Grosse-Île vers 1895."
+      },
+      {
+        "driveId": "media/sujets/S-109/S109-03-familles-venues-deurope-debarquant-chalo.jpg",
+        "r2Url": "media/sujets/S-109/S109-03-familles-venues-deurope-debarquant-chalo.jpg",
+        "code": "03 · Familles venues d’.",
+        "fileName": "S109-03-familles-venues-deurope-debarquant-chalo.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Familles venues d’Europe débarquant en chaloupe avec leurs coffres de bois et ballots de toile sur le quai de Grosse-Île (v. 1890).",
+        "labelEn": "Familles venues d’Europe débarquant en chaloupe avec leurs coffres de bois et ballots de toile sur le quai de Grosse-Île (v. 1890)."
+      },
+      {
+        "driveId": "media/sujets/S-109/S109-04-salle-desinfection-grosse-ile-1898-charg.jpg",
+        "r2Url": "media/sujets/S-109/S109-04-salle-desinfection-grosse-ile-1898-charg.jpg",
+        "code": "04 · Salle de désinfect.",
+        "fileName": "S109-04-salle-desinfection-grosse-ile-1898-charg.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Salle de désinfection de Grosse-Île vers 1898 : chargement des bagages dans les grandes étuves cylindriques à vapeur en fer rivé.",
+        "labelEn": "Salle de désinfection de Grosse-Île vers 1898 : chargement des bagages dans les grandes étuves cylindriques à vapeur en fer rivé."
+      },
+      {
+        "driveId": "media/sujets/S-109/S109-05-chantier-quai-21-port-dhalifax-1928.jpg",
+        "r2Url": "media/sujets/S-109/S109-05-chantier-quai-21-port-dhalifax-1928.jpg",
+        "code": "05 · Chantier du Quai",
+        "fileName": "S109-05-chantier-quai-21-port-dhalifax-1928.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Chantier du Quai 21 dans le port d’Halifax en 1928 : charpente d’acier rivé et passerelle reliant directement le quai maritime aux voies ferrées.",
+        "labelEn": "Chantier du Quai 21 dans le port d’Halifax en 1928 : charpente d’acier rivé et passerelle reliant directement le quai maritime aux voies ferrées."
+      },
+      {
+        "driveId": "media/sujets/S-109/S109-06-grand-paquebot-transatlantique-accoste-q.jpg",
+        "r2Url": "media/sujets/S-109/S109-06-grand-paquebot-transatlantique-accoste-q.jpg",
+        "code": "06 · ★ Un grand paquebot",
+        "fileName": "S109-06-grand-paquebot-transatlantique-accoste-q.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Un grand paquebot transatlantique accoste au Quai 21 d’Halifax en 1929 : familles rassemblées sur le pont face à leur nouvelle terre.",
+        "labelEn": "Un grand paquebot transatlantique accoste au Quai 21 d’Halifax en 1929 : familles rassemblées sur le pont face à leur nouvelle terre."
+      },
+      {
+        "driveId": "media/sujets/S-109/S109-07-grande-salle-daccueil-plancher-bois-quai.jpg",
+        "r2Url": "media/sujets/S-109/S109-07-grande-salle-daccueil-plancher-bois-quai.jpg",
+        "code": "07 · Grande salle d’acc.",
+        "fileName": "S109-07-grande-salle-daccueil-plancher-bois-quai.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Grande salle d’accueil au plancher de bois du Quai 21 (v. 1930) : familles toutes générations assises parmi leurs malles en bois et paniers d’osier.",
+        "labelEn": "Grande salle d’accueil au plancher de bois du Quai 21 (v. 1930) : familles toutes générations assises parmi leurs malles en bois et paniers d’osier."
+      },
+      {
+        "driveId": "media/sujets/S-109/S109-08-premiers-soins-reconfort-pouponniere-qua.jpg",
+        "r2Url": "media/sujets/S-109/S109-08-premiers-soins-reconfort-pouponniere-qua.jpg",
+        "code": "08 · Premiers soins",
+        "fileName": "S109-08-premiers-soins-reconfort-pouponniere-qua.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Premiers soins et réconfort à la pouponnière du Quai 21 vers 1930 : lait chaud, pain frais et lainages offerts aux mères et jeunes enfants.",
+        "labelEn": "Premiers soins et réconfort à la pouponnière du Quai 21 vers 1930 : lait chaud, pain frais et lainages offerts aux mères et jeunes enfants."
+      },
+      {
+        "driveId": "media/sujets/S-109/S109-09-correspondance-directe-paquebot-rail-hal.jpg",
+        "r2Url": "media/sujets/S-109/S109-09-correspondance-directe-paquebot-rail-hal.jpg",
+        "code": "09 · Correspondance dir.",
+        "fileName": "S109-09-correspondance-directe-paquebot-rail-hal.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Correspondance directe du paquebot au rail à Halifax (1931) : familles embarquant leurs malles de bois dans les wagons du train transcontinental.",
+        "labelEn": "Correspondance directe du paquebot au rail à Halifax (1931) : familles embarquant leurs malles de bois dans les wagons du train transcontinental."
+      },
+      {
+        "driveId": "media/sujets/S-109/S109-10-haute-croix-celtique-granit-gris-grosse.jpg",
+        "r2Url": "media/sujets/S-109/S109-10-haute-croix-celtique-granit-gris-grosse.jpg",
+        "code": "10 · Haute croix celtiq.",
+        "fileName": "S109-10-haute-croix-celtique-granit-gris-grosse.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "La haute croix celtique en granit gris de Grosse-Île (1909) dominant au lever du jour le fleuve Saint-Laurent en mémoire des traversées.",
+        "labelEn": "La haute croix celtique en granit gris de Grosse-Île (1909) dominant au lever du jour le fleuve Saint-Laurent en mémoire des traversées."
+      }
+    ],
     "code": "S-109",
     "title": "Grosse-Île et le Quai 21 d’Halifax · Les portes de l’Atlantique",
     "collection": "Grands tournants & Révolutions",
@@ -16212,7 +16423,118 @@ const BANQUE_SUJETS = [
     "baseHearts": ""
   },
   {
-    "shots": [],
+    "shots": [
+      {
+        "driveId": "media/sujets/S-110/S110-01-plaine-alluviale-leuphrate-2050-av-j.jpg",
+        "r2Url": "media/sujets/S-110/S110-01-plaine-alluviale-leuphrate-2050-av-j.jpg",
+        "code": "01 · Plaine alluviale",
+        "fileName": "S110-01-plaine-alluviale-leuphrate-2050-av-j.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Plaine alluviale de l’Euphrate vers 2050 av. J.-C. : roselières et bancs d’argile fine au pied de la grande ziggourat en brique d’Ur.",
+        "labelEn": "Plaine alluviale de l’Euphrate vers 2050 av. J.-C. : roselières et bancs d’argile fine au pied de la grande ziggourat en brique d’Ur."
+      },
+      {
+        "driveId": "media/sujets/S-110/S110-02-roi-hammurabi-babylone-v-1750-av.jpg",
+        "r2Url": "media/sujets/S-110/S110-02-roi-hammurabi-babylone-v-1750-av.jpg",
+        "code": "02 · Roi Hammurabi",
+        "fileName": "S110-02-roi-hammurabi-babylone-v-1750-av.jpg",
+        "featured": false,
+        "stage": "2 - Personnages & Visionnaires",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le roi Hammurabi de Babylone (v. 1750 av. J.-C.) dictant un édit de justice à son grand scribe muni d’une tablette d’argile et d’un roseau.",
+        "labelEn": "Le roi Hammurabi de Babylone (v. 1750 av. J.-C.) dictant un édit de justice à son grand scribe muni d’une tablette d’argile et d’un roseau."
+      },
+      {
+        "driveId": "media/sujets/S-110/S110-03-preparation-support-decriture-ur-apprent.jpg",
+        "r2Url": "media/sujets/S-110/S110-03-preparation-support-decriture-ur-apprent.jpg",
+        "code": "03 · Préparation du sup.",
+        "fileName": "S110-03-preparation-support-decriture-ur-apprent.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Préparation du support d’écriture à Ur : apprentis filtrant le limon du fleuve et façonnant à la main les tablettes-coussinets d’argile fra?che.",
+        "labelEn": "Préparation du support d’écriture à Ur : apprentis filtrant le limon du fleuve et façonnant à la main les tablettes-coussinets d’argile fra?che."
+      },
+      {
+        "driveId": "media/sujets/S-110/S110-04-geste-exact-cuneiforme-scribe-presse-bia.jpg",
+        "r2Url": "media/sujets/S-110/S110-04-geste-exact-cuneiforme-scribe-presse-bia.jpg",
+        "code": "04 · Geste exact",
+        "fileName": "S110-04-geste-exact-cuneiforme-scribe-presse-bia.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Geste exact du cunéiforme : le scribe presse en biais un calame en roseau taillé en biseau pour imprimer des coins nets dans l’argile humide.",
+        "labelEn": "Geste exact du cunéiforme : le scribe presse en biais un calame en roseau taillé en biseau pour imprimer des coins nets dans l’argile humide."
+      },
+      {
+        "driveId": "media/sujets/S-110/S110-05-inviolabilite-contrats-babyloniens-march.jpg",
+        "r2Url": "media/sujets/S-110/S110-05-inviolabilite-contrats-babyloniens-march.jpg",
+        "code": "05 · Inviolabilité des.",
+        "fileName": "S110-05-inviolabilite-contrats-babyloniens-march.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Inviolabilité des contrats babyloniens : marchand faisant rouler son sceau-cylindre en lapis-lazuli sur l’enveloppe d’argile fra?che.",
+        "labelEn": "Inviolabilité des contrats babyloniens : marchand faisant rouler son sceau-cylindre en lapis-lazuli sur l’enveloppe d’argile fra?che."
+      },
+      {
+        "driveId": "media/sujets/S-110/S110-06-sculpteurs-royaux-babylone-gravant-cisea.jpg",
+        "r2Url": "media/sujets/S-110/S110-06-sculpteurs-royaux-babylone-gravant-cisea.jpg",
+        "code": "06 · Sculpteurs royaux",
+        "fileName": "S110-06-sculpteurs-royaux-babylone-gravant-cisea.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Sculpteurs royaux de Babylone gravant au ciseau de bronze les 282 lois cunéiformes sur la haute stèle cintrée en basalte noir.",
+        "labelEn": "Sculpteurs royaux de Babylone gravant au ciseau de bronze les 282 lois cunéiformes sur la haute stèle cintrée en basalte noir."
+      },
+      {
+        "driveId": "media/sujets/S-110/S110-07-stele-basalte-noir-code-dhammurabi-dress.jpg",
+        "r2Url": "media/sujets/S-110/S110-07-stele-basalte-noir-code-dhammurabi-dress.jpg",
+        "code": "07 · ★ Stèle en basalte",
+        "fileName": "S110-07-stele-basalte-noir-code-dhammurabi-dress.jpg",
+        "featured": true,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "La stèle en basalte noir du Code d’Hammurabi dressée sur le parvis d’un temple de Babylone, où un lettré lit la loi aux habitants.",
+        "labelEn": "La stèle en basalte noir du Code d’Hammurabi dressée sur le parvis d’un temple de Babylone, où un lettré lit la loi aux habitants."
+      },
+      {
+        "driveId": "media/sujets/S-110/S110-08-lecole-scribes-edubba-ur-enfants-assis.jpg",
+        "r2Url": "media/sujets/S-110/S110-08-lecole-scribes-edubba-ur-enfants-assis.jpg",
+        "code": "08 · École des scribes",
+        "fileName": "S110-08-lecole-scribes-edubba-ur-enfants-assis.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L’école des scribes (edubba) à Ur : enfants assis sur des bancs de brique s’exerçant sur des tablettes rondes d’argile sous l’œil du maître.",
+        "labelEn": "L’école des scribes (edubba) à Ur : enfants assis sur des bancs de brique s’exerçant sur des tablettes rondes d’argile sous l’œil du maître."
+      },
+      {
+        "driveId": "media/sujets/S-110/S110-09-comptabilite-quotidienne-quais-leuphrate.jpg",
+        "r2Url": "media/sujets/S-110/S110-09-comptabilite-quotidienne-quais-leuphrate.jpg",
+        "code": "09 · Comptabilité quoti.",
+        "fileName": "S110-09-comptabilite-quotidienne-quais-leuphrate.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Comptabilité quotidienne sur les quais de l’Euphrate à Ur : un intendant note sur l’argile les jarres d’huile et sacs d’orge débarqués.",
+        "labelEn": "Comptabilité quotidienne sur les quais de l’Euphrate à Ur : un intendant note sur l’argile les jarres d’huile et sacs d’orge débarqués."
+      },
+      {
+        "driveId": "media/sujets/S-110/S110-10-salle-darchives-palatiale-mesopotamie-ce.jpg",
+        "r2Url": "media/sujets/S-110/S110-10-salle-darchives-palatiale-mesopotamie-ce.jpg",
+        "code": "10 · Salle d’archives p.",
+        "fileName": "S110-10-salle-darchives-palatiale-mesopotamie-ce.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Salle d’archives palatiale en Mésopotamie : centaines de tablettes cunéiformes cuites rangées dans des casiers de brique et paniers scellés.",
+        "labelEn": "Salle d’archives palatiale en Mésopotamie : centaines de tablettes cunéiformes cuites rangées dans des casiers de brique et paniers scellés."
+      }
+    ],
     "code": "S-110",
     "title": "Ur et Babylone · Le calame, l’argile et les premières lois",
     "collection": "Cités & Civilisations anciennes",
