@@ -16663,6 +16663,17 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Égalité du temps de parole au tribunal de l’Héliée : l’eau s’écoulant entre deux vases en terre cuite de la clepsydre mesure le discours.",
         "labelEn": "Égalité du temps de parole au tribunal de l’Héliée : l’eau s’écoulant entre deux vases en terre cuite de la clepsydre mesure le discours."
+      },
+      {
+        "driveId": "media/sujets/S-111/S111-10-trois-instruments-materiels-democratie-a.jpg",
+        "r2Url": "media/sujets/S-111/S111-10-trois-instruments-materiels-democratie-a.jpg",
+        "code": "10 · Trois instruments.",
+        "fileName": "S111-10-trois-instruments-materiels-democratie-a.jpg",
+        "featured": false,
+        "stage": "6 - Archives & Heritage",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les trois instruments matériels de la démocratie athénienne sous un portique au soleil couchant : kleroterion en marbre, clepsydre et jetons de bronze.",
+        "labelEn": "Les trois instruments matériels de la démocratie athénienne sous un portique au soleil couchant : kleroterion en marbre, clepsydre et jetons de bronze."
       }
     ],
     "code": "S-111",
