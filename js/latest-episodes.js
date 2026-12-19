@@ -1,4 +1,4 @@
-/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (53 EPISODES) */
+/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (74 EPISODES) */
 (function(){
 var R2='https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/episodes/',MS='media/sujets/',kbTimer=null,showAll=false;
 var EPS=[
@@ -1114,12 +1114,453 @@ var EPS=[
       "S-26/S26-01-1789-paris-patriotes-activent-presse-boi.jpg",
       "S-26/S26-02-revolutionnaires-preparent-proclamations.jpg"
     ]
+  },
+  {
+    "id": "S-27",
+    "slug": "revolution-industrielle",
+    "year": 1800,
+    "dur": "01:42",
+    "hasEn": 0,
+    "badgeFr": "Manchester, Grande-Bretagne · v. 1800-1840",
+    "badgeEn": "Manchester, Grande-Bretagne · v. 1800-1840",
+    "placeFr": "Ancoats (Manchester) & canaux",
+    "placeEn": "Ancoats (Manchester) & canaux",
+    "titleFr": "Révolution industrielle",
+    "titleEn": "Révolution industrielle",
+    "descFr": "Juxtaposer atelier domestique et filature, avec une horloge et une carte des approvisionnements.",
+    "descEn": "Juxtaposer atelier domestique et filature, avec une horloge et une carte des approvisionnements.",
+    "poster": "S-27/S27-06-paysage-urbain-britannique-dix-neuvieme.jpg",
+    "slides": [
+      "S-27/S27-06-paysage-urbain-britannique-dix-neuvieme.jpg",
+      "S-27/S27-01-canaux-industriels-manchester-assurent-t.jpg",
+      "S-27/S27-02-dechargement-matieres-premieres-quais-s.jpg"
+    ]
+  },
+  {
+    "id": "S-28",
+    "slug": "restauration-meiji",
+    "year": 1872,
+    "dur": "01:46",
+    "hasEn": 0,
+    "badgeFr": "Tokyo & Tomioka, Japon · v. 1872-1885",
+    "badgeEn": "Tokyo & Tomioka, Japon · v. 1872-1885",
+    "placeFr": "Gare de Shimbashi & Tomioka",
+    "placeEn": "Gare de Shimbashi & Tomioka",
+    "titleFr": "Restauration de Meiji",
+    "titleEn": "Restauration de Meiji",
+    "descFr": "L’école dans le temple. Partir d’une ardoise et du trajet d’une enfant pour montrer comment des locaux existants ont servi aux écoles au début des réformes de Meiji.",
+    "descEn": "L’école dans le temple. Partir d’une ardoise et du trajet d’une enfant pour montrer comment des locaux existants ont servi aux écoles au début des réformes de Meiji.",
+    "poster": "S-28/S28-03-port-yokohama-durant-ere-meiji-temoignan.jpg",
+    "slides": [
+      "S-28/S28-03-port-yokohama-durant-ere-meiji-temoignan.jpg",
+      "S-28/S28-01-filature-soie-tomioka-utilisant-technolo.jpg",
+      "S-28/S28-02-chantier-construction-urbaine-utilisant.jpg"
+    ]
+  },
+  {
+    "id": "S-29",
+    "slug": "revolution-haitienne",
+    "year": 1791,
+    "dur": "01:44",
+    "hasEn": 0,
+    "badgeFr": "Plaine du Nord, Haïti · 1791-1810",
+    "badgeEn": "Plaine du Nord, Haïti · 1791-1810",
+    "placeFr": "Citadelle Laferrière (900 m)",
+    "placeEn": "Citadelle Laferrière (900 m)",
+    "titleFr": "Révolution haïtienne",
+    "titleEn": "Révolution haïtienne",
+    "descFr": "Suivre plusieurs acteurs sur une carte des plantations, des ports et des alliances changeantes.",
+    "descEn": "Suivre plusieurs acteurs sur une carte des plantations, des ports et des alliances changeantes.",
+    "poster": "S-29/S29-08-artillerie-lourde-fer-forge-positionnee.jpg",
+    "slides": [
+      "S-29/S29-08-artillerie-lourde-fer-forge-positionnee.jpg",
+      "S-29/S29-01-rassemblement-population-troupes-proclam.jpg",
+      "S-29/S29-02-exploitation-sucrerie-traditionnelle-pie.jpg"
+    ]
+  },
+  {
+    "id": "S-31",
+    "slug": "mines-or-las",
+    "year": 1200,
+    "dur": "01:37",
+    "hasEn": 0,
+    "badgeFr": "Hispanie romaine · v. 80 de n. è.",
+    "badgeEn": "Hispanie romaine · v. 80 de n. è.",
+    "placeFr": "Las Médulas",
+    "placeEn": "Las Médulas",
+    "titleFr": "Mines d’or de Las Médulas",
+    "titleEn": "Mines d’or de Las Médulas",
+    "descFr": "Remonter l’eau sur une carte puis utiliser une coupe du relief pour expliquer son rôle.",
+    "descEn": "Remonter l’eau sur une carte puis utiliser une coupe du relief pour expliquer son rôle.",
+    "poster": "S-31/S31-10-village-exploitation-s-organise-autour-a.jpg",
+    "slides": [
+      "S-31/S31-10-village-exploitation-s-organise-autour-a.jpg",
+      "S-31/S31-01-controle-topographique-pentes-hydrauliqu.jpg",
+      "S-31/S31-02-separation-aurifere-courants-eau-canalis.jpg"
+    ]
+  },
+  {
+    "id": "S-32",
+    "slug": "mines-argent-potosi",
+    "year": 1600,
+    "dur": "01:38",
+    "hasEn": 0,
+    "badgeFr": "Haut-Pérou · v. 1600",
+    "badgeEn": "Haut-Pérou · v. 1600",
+    "placeFr": "Potosí (4 000 m)",
+    "placeEn": "Potosí (4 000 m)",
+    "titleFr": "Mines d’argent de Potosí",
+    "titleEn": "Mines d’argent de Potosí",
+    "descFr": "Suivre le minerai, les travailleurs et la monnaie sur une coupe puis une carte commerciale.",
+    "descEn": "Suivre le minerai, les travailleurs et la monnaie sur une coupe puis une carte commerciale.",
+    "poster": "S-32/S32-08-paysage-urbain-potosi-marque-ses-infrast.jpg",
+    "slides": [
+      "S-32/S32-08-paysage-urbain-potosi-marque-ses-infrast.jpg",
+      "S-32/S32-01-extraction-artisanale-transport-minerai.jpg",
+      "S-32/S32-02-mineur-extrait-minerai-argent-main-galer.jpg"
+    ]
+  },
+  {
+    "id": "S-33",
+    "slug": "sel-comme-ressource",
+    "year": 1750,
+    "dur": "01:35",
+    "hasEn": 0,
+    "badgeFr": "Guérande, France · v. 1750",
+    "badgeEn": "Guérande, France · v. 1750",
+    "placeFr": "Marais de Guérande",
+    "placeEn": "Marais de Guérande",
+    "titleFr": "Le sel comme ressource stratégique",
+    "titleEn": "Le sel comme ressource stratégique",
+    "descFr": "Mettre un sac de sel à l’échelle d’un ménage puis montrer les frontières fiscales.",
+    "descEn": "Mettre un sac de sel à l’échelle d’un ménage puis montrer les frontières fiscales.",
+    "poster": "S-33/S33-18-paysage-marais-salants-domine-grenier-se.jpg",
+    "slides": [
+      "S-33/S33-18-paysage-marais-salants-domine-grenier-se.jpg",
+      "S-33/S33-01-surveillance-marais-salants-gardes-royau.jpg",
+      "S-33/S33-02-recolte-traditionnelle-sel-marais-gueran.jpg"
+    ]
+  },
+  {
+    "id": "S-34",
+    "slug": "bois-grandes-flottes",
+    "year": 1765,
+    "dur": "01:37",
+    "hasEn": 0,
+    "badgeFr": "Rochefort, France · v. 1765",
+    "badgeEn": "Rochefort, France · v. 1765",
+    "placeFr": "Arsenal de Rochefort",
+    "placeEn": "Arsenal de Rochefort",
+    "titleFr": "Le bois des grandes flottes",
+    "titleEn": "Le bois des grandes flottes",
+    "descFr": "Suivre un chêne de la forêt au chantier et comparer des volumes de bois utilisable.",
+    "descEn": "Suivre un chêne de la forêt au chantier et comparer des volumes de bois utilisable.",
+    "poster": "S-34/S34-02-ouvriers-charpentiers-s-activant-autour.jpg",
+    "slides": [
+      "S-34/S34-02-ouvriers-charpentiers-s-activant-autour.jpg",
+      "S-34/S34-01-inspection-rigoureuse-grumes-chene-offic.jpg",
+      "S-34/S34-03-maitres-charpentiers-ajustant-piece-stru.jpg"
+    ]
+  },
+  {
+    "id": "S-35",
+    "slug": "cuivre-etain-age",
+    "year": -1320,
+    "dur": "01:38",
+    "hasEn": 0,
+    "badgeFr": "Chypre · v. 1320 av. n. è.",
+    "badgeEn": "Chypre · v. 1320 av. n. è.",
+    "placeFr": "Enkomi",
+    "placeEn": "Enkomi",
+    "titleFr": "Cuivre, étain et âge du bronze",
+    "titleEn": "Cuivre, étain et âge du bronze",
+    "descFr": "Décomposer un objet en matières premières et cartographier les origines possibles.",
+    "descEn": "Décomposer un objet en matières premières et cartographier les origines possibles.",
+    "poster": "S-35/S35-19-artisan-faconnant-lame-bronze-aide-pierr.jpg",
+    "slides": [
+      "S-35/S35-19-artisan-faconnant-lame-bronze-aide-pierr.jpg",
+      "S-35/S35-01-atelier-fonderie-construction-navale-pla.jpg",
+      "S-35/S35-02-manipulation-lingots-cuivre-caracteristi.jpg"
+    ]
+  },
+  {
+    "id": "S-36",
+    "slug": "fer-societes",
+    "year": -1000,
+    "dur": "01:38",
+    "hasEn": 0,
+    "badgeFr": "Anatolie · v. 1000 av. n. è.",
+    "badgeEn": "Anatolie · v. 1000 av. n. è.",
+    "placeFr": "Hattusa",
+    "placeEn": "Hattusa",
+    "titleFr": "Le fer et les sociétés",
+    "titleEn": "Le fer et les sociétés",
+    "descFr": "Comparer deux outils, leurs matières premières et leurs chaînes de fabrication.",
+    "descEn": "Comparer deux outils, leurs matières premières et leurs chaînes de fabrication.",
+    "poster": "S-36/S36-01-agriculture-metallurgie-fer-se-developpe.jpg",
+    "slides": [
+      "S-36/S36-01-agriculture-metallurgie-fer-se-developpe.jpg",
+      "S-36/S36-02-reduction-minerai-fer-bas-fourneau-requi.jpg",
+      "S-36/S36-03-maintien-temperature-fourneau-s-effectue.jpg"
+    ]
+  },
+  {
+    "id": "S-37",
+    "slug": "charbon-industrialisation",
+    "year": 1785,
+    "dur": "01:38",
+    "hasEn": 0,
+    "badgeFr": "Coalbrookdale, Angleterre · v. 1785",
+    "badgeEn": "Coalbrookdale, Angleterre · v. 1785",
+    "placeFr": "Ironbridge Gorge",
+    "placeEn": "Ironbridge Gorge",
+    "titleFr": "Charbon et industrialisation",
+    "titleEn": "Charbon et industrialisation",
+    "descFr": "Relier mine, canal et usine sur une carte, puis comparer l’énergie du charbon et du bois.",
+    "descEn": "Relier mine, canal et usine sur une carte, puis comparer l’énergie du charbon et du bois.",
+    "poster": "S-37/S37-10-ateliers-finition-grues-levage-permetten.jpg",
+    "slides": [
+      "S-37/S37-10-ateliers-finition-grues-levage-permetten.jpg",
+      "S-37/S37-01-ouvriers-coalbrookdale-transportent-char.jpg",
+      "S-37/S37-02-activite-intense-autour-fourneaux-mobili.jpg"
+    ]
+  },
+  {
+    "id": "S-38",
+    "slug": "petrole-monde-moderne",
+    "year": 1865,
+    "dur": "01:38",
+    "hasEn": 0,
+    "badgeFr": "Titusville, Pennsylvanie · v. 1865",
+    "badgeEn": "Titusville, Pennsylvanie · v. 1865",
+    "placeFr": "Oil Creek",
+    "placeEn": "Oil Creek",
+    "titleFr": "Pétrole et monde moderne",
+    "titleEn": "Pétrole et monde moderne",
+    "descFr": "Suivre les fractions d’un baril par un schéma et situer leurs usages dans le temps.",
+    "descEn": "Suivre les fractions d’un baril par un schéma et situer leurs usages dans le temps.",
+    "poster": "S-38/S38-10-travailleurs-petrole-pennsylvanie-entour.jpg",
+    "slides": [
+      "S-38/S38-10-travailleurs-petrole-pennsylvanie-entour.jpg",
+      "S-38/S38-01-chantier-extraction-petroliere-titusvill.jpg",
+      "S-38/S38-02-assemblage-manuel-derrick-bois-equipe-ou.jpg"
+    ]
+  },
+  {
+    "id": "S-39",
+    "slug": "guano-perou",
+    "year": 1860,
+    "dur": "01:34",
+    "hasEn": 0,
+    "badgeFr": "Îles Chincha, Pérou · v. 1860",
+    "badgeEn": "Îles Chincha, Pérou · v. 1860",
+    "placeFr": "Îles Chincha",
+    "placeEn": "Îles Chincha",
+    "titleFr": "Guano du Pérou",
+    "titleEn": "Guano du Pérou",
+    "descFr": "Suivre un chargement du littoral au champ et comparer son apport fertilisant.",
+    "descEn": "Suivre un chargement du littoral au champ et comparer son apport fertilisant.",
+    "poster": "S-39/S39-01-goulottes-bois-descendaient-guano-falais.jpg",
+    "slides": [
+      "S-39/S39-01-goulottes-bois-descendaient-guano-falais.jpg",
+      "S-39/S39-02-extraction-chargement-guano-falaises-ile.jpg",
+      "S-39/S39-03-ouvriers-extrayaient-pioche-guano-pentes.jpg"
+    ]
+  },
+  {
+    "id": "S-40",
+    "slug": "commerce-epices",
+    "year": 1500,
+    "dur": "01:34",
+    "hasEn": 0,
+    "badgeFr": "Calicut, Inde · v. 1500",
+    "badgeEn": "Calicut, Inde · v. 1500",
+    "placeFr": "Calicut (Kozhikode) & Ternate",
+    "placeEn": "Calicut (Kozhikode) & Ternate",
+    "titleFr": "Commerce des épices",
+    "titleEn": "Commerce des épices",
+    "descFr": "Suivre le poivre à travers ports, intermédiaires et cartes saisonnières.",
+    "descEn": "Suivre le poivre à travers ports, intermédiaires et cartes saisonnières.",
+    "poster": "S-40/S40-07-negoce-epices-attire-marchands-etrangers.jpg",
+    "slides": [
+      "S-40/S40-07-negoce-epices-attire-marchands-etrangers.jpg",
+      "S-40/S40-01-marchands-locaux-etalent-trient-precieus.jpg",
+      "S-40/S40-02-cueillette-minutieuse-poivre-noir-se-fai.jpg"
+    ]
+  },
+  {
+    "id": "S-41",
+    "slug": "glace-naturelle",
+    "year": 1850,
+    "dur": "01:42",
+    "hasEn": 0,
+    "badgeFr": "Boston, États-Unis · XIXe siècle",
+    "badgeEn": "Boston, États-Unis · XIXe siècle",
+    "placeFr": "Boston et étang de Walden",
+    "placeEn": "Boston et étang de Walden",
+    "titleFr": "Glace naturelle",
+    "titleEn": "Glace naturelle",
+    "descFr": "Coupe d’une glacière et suivi d’un chargement depuis le lac jusqu’au client.",
+    "descEn": "Coupe d’une glacière et suivi d’un chargement depuis le lac jusqu’au client.",
+    "poster": "S-41/S41-09-glace-importee-est-debarquee-ports-tropi.jpg",
+    "slides": [
+      "S-41/S41-09-glace-importee-est-debarquee-ports-tropi.jpg",
+      "S-41/S41-01-marquage-glace-chevaux-permet-decouper-b.jpg",
+      "S-41/S41-02-ouvriers-decoupent-glace-blocs-uniformes.jpg"
+    ]
+  },
+  {
+    "id": "S-42",
+    "slug": "irrigation-mesopotamie",
+    "year": -2100,
+    "dur": "01:36",
+    "hasEn": 0,
+    "badgeFr": "Mésopotamie · v. 2100 av. J.-C.",
+    "badgeEn": "Mésopotamie · v. 2100 av. J.-C.",
+    "placeFr": "Plaine d'Ur et Lagash",
+    "placeEn": "Plaine d'Ur et Lagash",
+    "titleFr": "Irrigation en Mésopotamie",
+    "titleEn": "Irrigation en Mésopotamie",
+    "descFr": "Maquette de canaux et carte du calendrier agricole, avec comparaison des surfaces irriguées.",
+    "descEn": "Maquette de canaux et carte du calendrier agricole, avec comparaison des surfaces irriguées.",
+    "poster": "S-42/S42-08-systeme-irrigation-sumerien-acheve-assur.jpg",
+    "slides": [
+      "S-42/S42-08-systeme-irrigation-sumerien-acheve-assur.jpg",
+      "S-42/S42-01-scribe-sumerien-supervise-travaux-irriga.jpg",
+      "S-42/S42-02-ouvriers-sumeriens-consolidant-berges-ca.jpg"
+    ]
+  },
+  {
+    "id": "S-43",
+    "slug": "ressources-sur-rapa",
+    "year": 1450,
+    "dur": "01:38",
+    "hasEn": 0,
+    "badgeFr": "Rapa Nui · v. 1450",
+    "badgeEn": "Rapa Nui · v. 1450",
+    "placeFr": "Rano Raraku & littoral",
+    "placeEn": "Rano Raraku & littoral",
+    "titleFr": "Ressources sur Rapa Nui",
+    "titleEn": "Ressources sur Rapa Nui",
+    "descFr": "Montrer un jardin de pierres, cartographier les sols et rapprocher plusieurs indices environnementaux.",
+    "descEn": "Montrer un jardin de pierres, cartographier les sols et rapprocher plusieurs indices environnementaux.",
+    "poster": "S-43/S43-05-habitants-cultivent-leurs-terres-protege.jpg",
+    "slides": [
+      "S-43/S43-05-habitants-cultivent-leurs-terres-protege.jpg",
+      "S-43/S43-01-sculpteur-artisan-rapa-nui-presente-ses.jpg",
+      "S-43/S43-02-communaute-s-affaire-preparation-repas-c.jpg"
+    ]
+  },
+  {
+    "id": "S-44",
+    "slug": "odyssee-voyage-ulysse",
+    "year": -1200,
+    "dur": "01:48",
+    "hasEn": 0,
+    "badgeFr": "Mer Ionienne & Ithaque · v. 1200-750 av. J.-C.",
+    "badgeEn": "Mer Ionienne & Ithaque · v. 1200-750 av. J.-C.",
+    "placeFr": "Ithaque & mer Ionienne",
+    "placeEn": "Ithaque & mer Ionienne",
+    "titleFr": "Odyssée et voyage d’Ulysse",
+    "titleEn": "Odyssée et voyage d’Ulysse",
+    "descFr": "Faire alterner épisodes racontés, carte à repères attestés et exercice de navigation par les vents.",
+    "descEn": "Faire alterner épisodes racontés, carte à repères attestés et exercice de navigation par les vents.",
+    "poster": "S-44/S44-02-navire-mycenien-bois-cedre-naviguant-cot.jpg",
+    "slides": [
+      "S-44/S44-02-navire-mycenien-bois-cedre-naviguant-cot.jpg",
+      "S-44/S44-01-amarrage-galere-mycenienne-cote-rocheuse.jpg",
+      "S-44/S44-03-galere-antique-manuvree-rameurs-long-fal.jpg"
+    ]
+  },
+  {
+    "id": "S-45",
+    "slug": "guerre-troie",
+    "year": -1250,
+    "dur": "01:45",
+    "hasEn": 0,
+    "badgeFr": "Citadelle de Troie (Hisarlik) · v. 1250-1180 av. J.-C.",
+    "badgeEn": "Citadelle de Troie (Hisarlik) · v. 1250-1180 av. J.-C.",
+    "placeFr": "Citadelle de Troie (Hisarlik)",
+    "placeEn": "Citadelle de Troie (Hisarlik)",
+    "titleFr": "Guerre de Troie",
+    "titleEn": "Guerre de Troie",
+    "descFr": "Superposer les couches du site et faire lire un passage de l’épopée.",
+    "descEn": "Superposer les couches du site et faire lire un passage de l’épopée.",
+    "poster": "S-45/S45-04-vue-generale-imposantes-fortifications-p.jpg",
+    "slides": [
+      "S-45/S45-04-vue-generale-imposantes-fortifications-p.jpg",
+      "S-45/S45-01-ane-bat-chemine-chemin-pave-menant.jpg",
+      "S-45/S45-02-bateaux-bois-sont-echoues-plage-pied.jpg"
+    ]
+  },
+  {
+    "id": "S-46",
+    "slug": "minotaure-palais-cnossos",
+    "year": -1600,
+    "dur": "01:47",
+    "hasEn": 0,
+    "badgeFr": "Cnossos, Crète minoenne · v. 1600-1450 av. J.-C.",
+    "badgeEn": "Cnossos, Crète minoenne · v. 1600-1450 av. J.-C.",
+    "placeFr": "Palais de Cnossos",
+    "placeEn": "Palais de Cnossos",
+    "titleFr": "Minotaure et palais de Cnossos",
+    "titleEn": "Minotaure et palais de Cnossos",
+    "descFr": "Comparer le plan de Cnossos, un objet figurant un taureau et un plan imaginaire étiqueté.",
+    "descEn": "Comparer le plan de Cnossos, un objet figurant un taureau et un plan imaginaire étiqueté.",
+    "poster": "S-46/S46-01-majestueux-palais-cnossos-crete-minoenne.jpg",
+    "slides": [
+      "S-46/S46-01-majestueux-palais-cnossos-crete-minoenne.jpg",
+      "S-46/S46-02-superbes-escaliers-interieurs-palais-cno.jpg",
+      "S-46/S46-03-detail-architecture-minoenne-cnossos-mon.jpg"
+    ]
+  },
+  {
+    "id": "S-47",
+    "slug": "atlantide",
+    "year": -360,
+    "dur": "01:48",
+    "hasEn": 0,
+    "badgeFr": "Athènes & Théra · 360 av. J.-C. & Âge du Bronze",
+    "badgeEn": "Athènes & Théra · 360 av. J.-C. & Âge du Bronze",
+    "placeFr": "Académie & caldeira de Théra",
+    "placeEn": "Académie & caldeira de Théra",
+    "titleFr": "Atlantide",
+    "titleEn": "Atlantide",
+    "descFr": "Distinguer le monde du dialogue et une carte de contexte grecque, puis lire un court passage.",
+    "descEn": "Distinguer le monde du dialogue et une carte de contexte grecque, puis lire un court passage.",
+    "poster": "S-47/S47-04-galeres-antiques-naviguant-baie-santorin.jpg",
+    "slides": [
+      "S-47/S47-04-galeres-antiques-naviguant-baie-santorin.jpg",
+      "S-47/S47-01-architecte-antique-consultant-plans-geom.jpg",
+      "S-47/S47-02-chantier-naval-antique-ou-ouvriers-assem.jpg"
+    ]
+  },
+  {
+    "id": "S-48",
+    "slug": "douze-travaux-heracles",
+    "year": -1250,
+    "dur": "01:46",
+    "hasEn": 0,
+    "badgeFr": "Argolide & Olympie · v. 1250-450 av. J.-C.",
+    "badgeEn": "Argolide & Olympie · v. 1250-450 av. J.-C.",
+    "placeFr": "Tirynthe",
+    "placeEn": "Tirynthe",
+    "titleFr": "Douze travaux d’Héraclès",
+    "titleEn": "Douze travaux d’Héraclès",
+    "descFr": "Associer une sélection de travaux à des objets figurés, puis comparer les variantes.",
+    "descEn": "Associer une sélection de travaux à des objets figurés, puis comparer les variantes.",
+    "poster": "S-48/S48-08-potier-decore-habilement-amphore-figures.jpg",
+    "slides": [
+      "S-48/S48-08-potier-decore-habilement-amphore-figures.jpg",
+      "S-48/S48-01-tailleurs-pierre-s-activent-couloir-murs.jpg",
+      "S-48/S48-02-chantier-antique-anime-montre-taille-blo.jpg"
+    ]
   }
 ];
 window.PE_LATEST_EPISODES=EPS;
 function isEn(){return typeof lang!=='undefined'&&lang==='en';}
 function fmtYr(y,en){return y<0?(Math.abs(y)+(en?' BCE':' av. J.-C.')):String(y);}
-function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219084723';}
+function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219090151';}
 function byId(id){return document.getElementById(id);}
 function syncHeaders(){
   var epS=byId('latestEpisodesSection'),qzS=byId('interactiveQuizSection');
