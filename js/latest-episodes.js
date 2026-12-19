@@ -26,17 +26,17 @@ var EPS=[
   {
     "id": "S-105",
     "slug": "grands-chantiers-navals",
-    "year": 1855,
+    "year": 1850,
     "dur": "01:44",
     "hasEn": 0,
-    "badgeFr": "Nouveau-Brunswick · v. 1855",
-    "badgeEn": "New Brunswick · c. 1855",
-    "placeFr": "Miramichi, Baie des Chaleurs & Saint-Jean",
-    "placeEn": "Miramichi, Chaleur Bay & Saint John, NB",
+    "badgeFr": "Nouveau-Brunswick · v. 1850–1880",
+    "badgeEn": "Nouveau-Brunswick · v. 1850–1880",
+    "placeFr": "Miramichi",
+    "placeEn": "Miramichi",
     "titleFr": "Les grands chantiers navals en bois du Nouveau-Brunswick",
-    "titleEn": "Great Wooden Shipyards of New Brunswick",
-    "descFr": "Au XIXe siècle, sur les rives de la Miramichi, de la baie des Chaleurs et de Saint-Jean, les charpentiers cintrent l’épinette à la vapeur et chevillent le mélèze pour lancer parmi les plus rapides trois-mâts du monde.",
-    "descEn": "In 19th-century New Brunswick, master shipwrights steam-bent spruce planking onto natural hackmatack knees to launch world-renowned wooden tall ships.",
+    "titleEn": "Les grands chantiers navals en bois du Nouveau-Brunswick",
+    "descFr": "Au XIXe siècle, des grèves de la baie des Chaleurs et de la Miramichi jusqu’à Saint-Jean, charpentiers, scieurs de long et calfats transforment le pin blanc, l’épinette et les courbes de mélèze en grands trois-",
+    "descEn": "Au XIXe siècle, des grèves de la baie des Chaleurs et de la Miramichi jusqu’à Saint-Jean, charpentiers, scieurs de long et calfats transforment le pin blanc, l’épinette et les courbes de mélèze en grands trois-",
     "poster": "S-105/S105-07-grand-trois-mats-carre-bois-nouveau.jpg",
     "slides": [
       "S-105/S105-07-grand-trois-mats-carre-bois-nouveau.jpg",
@@ -47,17 +47,17 @@ var EPS=[
   {
     "id": "S-99",
     "slug": "ile-sainte-croix",
-    "year": 1605,
+    "year": 1604,
     "dur": "01:43",
     "hasEn": 0,
     "badgeFr": "Acadie · 1604–1607",
-    "badgeEn": "Acadia · 1604–1607",
-    "placeFr": "Île Sainte-Croix & Port-Royal",
-    "placeEn": "St. Croix Island & Port-Royal",
+    "badgeEn": "Acadie · 1604–1607",
+    "placeFr": "Port-Royal / Île Sainte-Croix",
+    "placeEn": "Port-Royal / Île Sainte-Croix",
     "titleFr": "Île Sainte-Croix et l’Habitation de Port-Royal",
-    "titleEn": "St. Croix Island & the Port-Royal Habitation",
-    "descFr": "Après le terrible hiver glacial de 1604 sur l’île Sainte-Croix, les pionniers bâtissent en 1605 l’Habitation en bois de Port-Royal grâce à l’alliance vitale du chef mi’kmaq Membertou.",
-    "descEn": "Following the brutal winter of 1604 on St. Croix Island, pioneers raised the timber Habitation at Port-Royal in 1605 in vital alliance with Mi'kmaq Grand Chief Membertou.",
+    "titleEn": "Île Sainte-Croix et l’Habitation de Port-Royal",
+    "descFr": "Après l’hiver de 1604 sur l’île Sainte-Croix, les charpentiers réassemblent l’Habitation de Port-Royal autour d’une cour abritée, du moulin à eau de Poutrincourt, de l’Ordre de Bon Temps et de l’alliance vitale",
+    "descEn": "Après l’hiver de 1604 sur l’île Sainte-Croix, les charpentiers réassemblent l’Habitation de Port-Royal autour d’une cour abritée, du moulin à eau de Poutrincourt, de l’Ordre de Bon Temps et de l’alliance vitale",
     "poster": "S-99/S99-11-instruments-navigation-cartographie-anci.jpg",
     "slides": [
       "S-99/S99-11-instruments-navigation-cartographie-anci.jpg",
@@ -2442,7 +2442,7 @@ var EPS=[
 window.PE_LATEST_EPISODES=EPS;
 function isEn(){return typeof lang!=='undefined'&&lang==='en';}
 function fmtYr(y,en){return y<0?(Math.abs(y)+(en?' BCE':' av. J.-C.')):String(y);}
-function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219093218';}
+function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219123747';}
 function byId(id){return document.getElementById(id);}
 function syncHeaders(){
   var epS=byId('latestEpisodesSection'),qzS=byId('interactiveQuizSection');
