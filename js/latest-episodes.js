@@ -1,4 +1,4 @@
-/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (74 EPISODES) */
+/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (95 EPISODES) */
 (function(){
 var R2='https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/episodes/',MS='media/sujets/',kbTimer=null,showAll=false;
 var EPS=[
@@ -1555,12 +1555,453 @@ var EPS=[
       "S-48/S48-01-tailleurs-pierre-s-activent-couloir-murs.jpg",
       "S-48/S48-02-chantier-antique-anime-montre-taille-blo.jpg"
     ]
+  },
+  {
+    "id": "S-49",
+    "slug": "mont-olympe-dieux",
+    "year": -700,
+    "dur": "01:46",
+    "hasEn": 0,
+    "badgeFr": "Massif de l'Olympe & Dion · v. 700-350 av. J.-C.",
+    "badgeEn": "Massif de l'Olympe & Dion · v. 700-350 av. J.-C.",
+    "placeFr": "Mont Olympe & sanctuaire de Dion",
+    "placeEn": "Mont Olympe & sanctuaire de Dion",
+    "titleFr": "Mont Olympe et dieux grecs",
+    "titleEn": "Mont Olympe et dieux grecs",
+    "descFr": "Passer d’un relief réel à une scène mythique puis situer un sanctuaire attesté.",
+    "descEn": "Passer d’un relief réel à une scène mythique puis situer un sanctuaire attesté.",
+    "poster": "S-49/S49-07-stands-offrandes-poteries-disposes-dalle.jpg",
+    "slides": [
+      "S-49/S49-07-stands-offrandes-poteries-disposes-dalle.jpg",
+      "S-49/S49-01-sculpteurs-faconnent-statue-divine-abri.jpg",
+      "S-49/S49-02-transport-pose-blocs-calcaire-animent-ch.jpg"
+    ]
+  },
+  {
+    "id": "S-50",
+    "slug": "hades-monde-souterrain",
+    "year": -500,
+    "dur": "01:48",
+    "hasEn": 0,
+    "badgeFr": "Achéron (Épire) & Athènes · v. 500-300 av. J.-C.",
+    "badgeEn": "Achéron (Épire) & Athènes · v. 500-300 av. J.-C.",
+    "placeFr": "Fleuve Achéron & Nekromanteion",
+    "placeEn": "Fleuve Achéron & Nekromanteion",
+    "titleFr": "Hadès et monde souterrain",
+    "titleEn": "Hadès et monde souterrain",
+    "descFr": "Comparer une scène textuelle, un vase et un rite documenté.",
+    "descEn": "Comparer une scène textuelle, un vase et un rite documenté.",
+    "poster": "S-50/S50-13-crypte-souterraine-nekromanteion-lieu-ri.jpg",
+    "slides": [
+      "S-50/S50-13-crypte-souterraine-nekromanteion-lieu-ri.jpg",
+      "S-50/S50-01-construction-nekromanteion-rives-acheron.jpg",
+      "S-50/S50-02-transport-fluvial-materiaux-site-sanctua.jpg"
+    ]
+  },
+  {
+    "id": "S-52",
+    "slug": "promethee-feu",
+    "year": -600,
+    "dur": "01:47",
+    "hasEn": 0,
+    "badgeFr": "Athènes (Céramique) & Caucase · v. 600-400 av. J.-C.",
+    "badgeEn": "Athènes (Céramique) & Caucase · v. 600-400 av. J.-C.",
+    "placeFr": "Fours et fonderies d'Athènes",
+    "placeEn": "Fours et fonderies d'Athènes",
+    "titleFr": "Prométhée et le feu",
+    "titleEn": "Prométhée et le feu",
+    "descFr": "Comparer des versions et montrer les usages matériels du feu par trois objets.",
+    "descEn": "Comparer des versions et montrer les usages matériels du feu par trois objets.",
+    "poster": "S-52/S52-10-potiers-grecs-rangent-amphores-terre-cui.jpg",
+    "slides": [
+      "S-52/S52-10-potiers-grecs-rangent-amphores-terre-cui.jpg",
+      "S-52/S52-01-artisan-grec-utilisant-tige-ferule-trans.jpg",
+      "S-52/S52-02-ouvriers-antiques-activant-soufflets-cui.jpg"
+    ]
+  },
+  {
+    "id": "S-53",
+    "slug": "dedale-icare",
+    "year": -1500,
+    "dur": "01:46",
+    "hasEn": 0,
+    "badgeFr": "Cnossos & mer Icarienne · v. 1500-450 av. J.-C.",
+    "badgeEn": "Cnossos & mer Icarienne · v. 1500-450 av. J.-C.",
+    "placeFr": "Cnossos & falaises d'Ikaria",
+    "placeEn": "Cnossos & falaises d'Ikaria",
+    "titleFr": "Dédale et Icare",
+    "titleEn": "Dédale et Icare",
+    "descFr": "Illustrer le vol comme scène mythique, puis relier l’itinéraire au relief et aux vents réels.",
+    "descEn": "Illustrer le vol comme scène mythique, puis relier l’itinéraire au relief et aux vents réels.",
+    "poster": "S-53/S53-09-assemblage-final-prend-forme-alors-que.jpg",
+    "slides": [
+      "S-53/S53-09-assemblage-final-prend-forme-alors-que.jpg",
+      "S-53/S53-01-maitre-artisan-mesure-assemble-premiers.jpg",
+      "S-53/S53-02-artisan-prepare-elements-bois-roseau-nec.jpg"
+    ]
+  },
+  {
+    "id": "S-54",
+    "slug": "persephone-saisons",
+    "year": -600,
+    "dur": "01:44",
+    "hasEn": 0,
+    "badgeFr": "Éleusis, Attique · v. 600-350 av. J.-C.",
+    "badgeEn": "Éleusis, Attique · v. 600-350 av. J.-C.",
+    "placeFr": "Sanctuaire d'Éleusis & plaine Rari",
+    "placeEn": "Sanctuaire d'Éleusis & plaine Rari",
+    "titleFr": "Perséphone et les saisons",
+    "titleEn": "Perséphone et les saisons",
+    "descFr": "Le tiers de Perséphone. Partir d’une grenade, comparer le tiers de l’année dans l’Hymne à Déméter à la moitié chez Ovide, puis revenir aux vestiges d’Éleusis.",
+    "descEn": "Le tiers de Perséphone. Partir d’une grenade, comparer le tiers de l’année dans l’Hymne à Déméter à la moitié chez Ovide, puis revenir aux vestiges d’Éleusis.",
+    "poster": "S-54/S54-05-kernos-cultuel-terre-cuite-silos-grains.jpg",
+    "slides": [
+      "S-54/S54-05-kernos-cultuel-terre-cuite-silos-grains.jpg",
+      "S-54/S54-01-moisson-ble-pied-ploutonion-sanctuaire-e.jpg",
+      "S-54/S54-02-taille-blocs-marbre-levage-colonnes-edif.jpg"
+    ]
+  },
+  {
+    "id": "S-55",
+    "slug": "jason-toison-or",
+    "year": -1300,
+    "dur": "01:41",
+    "hasEn": 0,
+    "badgeFr": "Thessalie & Colchide · v. 1300-500 av. J.-C.",
+    "badgeEn": "Thessalie & Colchide · v. 1300-500 av. J.-C.",
+    "placeFr": "Golfe de Pagases & rivières de Col",
+    "placeEn": "Golfe de Pagases & rivières de Col",
+    "titleFr": "Jason et Toison d’or",
+    "titleEn": "Jason et Toison d’or",
+    "descFr": "Comparer carte des routes maritimes et trajet raconté, avec légendes distinctes.",
+    "descEn": "Comparer carte des routes maritimes et trajet raconté, avec légendes distinctes.",
+    "poster": "S-55/S55-09-orpailleurs-utilisent-toisons-mouton-cap.jpg",
+    "slides": [
+      "S-55/S55-09-orpailleurs-utilisent-toisons-mouton-cap.jpg",
+      "S-55/S55-01-technique-ancestrale-recuperation-or-imm.jpg",
+      "S-55/S55-02-construction-navale-artisanale-littoral.jpg"
+    ]
+  },
+  {
+    "id": "S-57",
+    "slug": "aqueducs-romains",
+    "year": 60,
+    "dur": "01:45",
+    "hasEn": 0,
+    "badgeFr": "Nîmes, Gaule · Ier siècle apr. J.-C.",
+    "badgeEn": "Nîmes, Gaule · Ier siècle apr. J.-C.",
+    "placeFr": "Aqueduc de Nîmes et Pont du Gard",
+    "placeEn": "Aqueduc de Nîmes et Pont du Gard",
+    "titleFr": "Aqueducs romains",
+    "titleEn": "Aqueducs romains",
+    "descFr": "Au premier siècle de notre ère, l'aqueduc de Nîmes achemine chaque jour trente-cinq mille mètres cubes d'eau de source avec seulement douze mètres de dénivelé total d'un bout à l'autre du parcours.",
+    "descEn": "Au premier siècle de notre ère, l'aqueduc de Nîmes achemine chaque jour trente-cinq mille mètres cubes d'eau de source avec seulement douze mètres de dénivelé total d'un bout à l'autre du parcours.",
+    "poster": "S-57/S57-07-bassin-distribution-repartit-eau-aqueduc.jpg",
+    "slides": [
+      "S-57/S57-07-bassin-distribution-repartit-eau-aqueduc.jpg",
+      "S-57/S57-01-ingenieurs-romains-ou-libratores-utilise.jpg",
+      "S-57/S57-02-technicien-romain-ajuste-son-niveau-eau.jpg"
+    ]
+  },
+  {
+    "id": "S-58",
+    "slug": "terrasses-agricoles-incas",
+    "year": 1200,
+    "dur": "01:54",
+    "hasEn": 0,
+    "badgeFr": "Andes, Pérou · Époque Inca",
+    "badgeEn": "Andes, Pérou · Époque Inca",
+    "placeFr": "Pisac et Moray",
+    "placeEn": "Pisac et Moray",
+    "titleFr": "Terrasses agricoles incas",
+    "titleEn": "Terrasses agricoles incas",
+    "descFr": "Au quinzième siècle dans la Vallée Sacrée des Andes, à plus de trois mille mètres d'altitude, les pentes abruptes et les gelées nocturnes menacent chaque récolte.",
+    "descEn": "Au quinzième siècle dans la Vallée Sacrée des Andes, à plus de trois mille mètres d'altitude, les pentes abruptes et les gelées nocturnes menacent chaque récolte.",
+    "poster": "S-58/S58-05-murs-soutenement-pierre-drainante-emmaga.jpg",
+    "slides": [
+      "S-58/S58-05-murs-soutenement-pierre-drainante-emmaga.jpg",
+      "S-58/S58-01-ingenieurs-ouvriers-incas-erigeant-murs.jpg",
+      "S-58/S58-02-exploitation-traditionnelle-salines-terr.jpg"
+    ]
+  },
+  {
+    "id": "S-59",
+    "slug": "cathedrales-medievales",
+    "year": 1200,
+    "dur": "01:47",
+    "hasEn": 0,
+    "badgeFr": "Chartres · Moyen Âge central",
+    "badgeEn": "Chartres · Moyen Âge central",
+    "placeFr": "Cathédrale Notre-Dame de Chartres",
+    "placeEn": "Cathédrale Notre-Dame de Chartres",
+    "titleFr": "Cathédrales médiévales",
+    "titleEn": "Cathédrales médiévales",
+    "descFr": "Après l'incendie de onze cent quatre-vingt-quatorze, maîtres d'œuvre, charpentiers et bourgeois de Chartres rebâtissent en trente ans une nef monumentale financée par les foires aux blés de Beauce et les métier",
+    "descEn": "Après l'incendie de onze cent quatre-vingt-quatorze, maîtres d'œuvre, charpentiers et bourgeois de Chartres rebâtissent en trente ans une nef monumentale financée par les foires aux blés de Beauce et les métier",
+    "poster": "S-59/S59-09-fideles-traversent-labyrinthe-cathedrale.jpg",
+    "slides": [
+      "S-59/S59-09-fideles-traversent-labyrinthe-cathedrale.jpg",
+      "S-59/S59-01-maitre-uvre-presente-avancees-vitraux-co.jpg",
+      "S-59/S59-02-maitre-uvre-prepare-traces-geometriques.jpg"
+    ]
+  },
+  {
+    "id": "S-60",
+    "slug": "statues-rapa-nui",
+    "year": 1200,
+    "dur": "01:58",
+    "hasEn": 0,
+    "badgeFr": "Rapa Nui · Période précoloniale",
+    "badgeEn": "Rapa Nui · Période précoloniale",
+    "placeFr": "Rano Raraku et ahu d'Anakena",
+    "placeEn": "Rano Raraku et ahu d'Anakena",
+    "titleFr": "Statues de Rapa Nui",
+    "titleEn": "Statues de Rapa Nui",
+    "descFr": "Entre le treizième et le seizième siècle sur l'île volcanique la plus isolée du Pacifique, les clans sculptent dans le tuf du cratère Rano Raraku les visages protecteurs de leurs ancêtres, les moai.",
+    "descEn": "Entre le treizième et le seizième siècle sur l'île volcanique la plus isolée du Pacifique, les clans sculptent dans le tuf du cratère Rano Raraku les visages protecteurs de leurs ancêtres, les moai.",
+    "poster": "S-60/S60-05-chefs-clans-communaute-se-rassemblent-de.jpg",
+    "slides": [
+      "S-60/S60-05-chefs-clans-communaute-se-rassemblent-de.jpg",
+      "S-60/S60-01-sculpteur-faconne-outil-pierre-taillee-i.jpg",
+      "S-60/S60-02-maitres-sculpteurs-extraient-moai-flancs.jpg"
+    ]
+  },
+  {
+    "id": "S-61",
+    "slug": "routes-romaines",
+    "year": 1200,
+    "dur": "01:50",
+    "hasEn": 0,
+    "badgeFr": "Italie romaine · République et Empire",
+    "badgeEn": "Italie romaine · République et Empire",
+    "placeFr": "Via Appia",
+    "placeEn": "Via Appia",
+    "titleFr": "Routes romaines",
+    "titleEn": "Routes romaines",
+    "descFr": "Dès le quatrième siècle avant notre ère avec la Via Appia, Rome tisse un réseau de quatre-vingt mille kilomètres de grandes voies pavées reliant provinces, ports et garnisons.",
+    "descEn": "Dès le quatrième siècle avant notre ère avec la Via Appia, Rome tisse un réseau de quatre-vingt mille kilomètres de grandes voies pavées reliant provinces, ports et garnisons.",
+    "poster": "S-61/S61-06-vue-voie-romaine-achevee-artere-vitale.jpg",
+    "slides": [
+      "S-61/S61-06-vue-voie-romaine-achevee-artere-vitale.jpg",
+      "S-61/S61-01-arpenteurs-militaires-romains-utilisant.jpg",
+      "S-61/S61-02-chantier-construction-voie-romaine-montr.jpg"
+    ]
+  },
+  {
+    "id": "S-62",
+    "slug": "polders-neerlandais",
+    "year": 1200,
+    "dur": "01:55",
+    "hasEn": 0,
+    "badgeFr": "Pays-Bas · Époque moderne",
+    "badgeEn": "Pays-Bas · Époque moderne",
+    "placeFr": "Beemster et polders du Zuiderzee",
+    "placeEn": "Beemster et polders du Zuiderzee",
+    "titleFr": "Polders néerlandais",
+    "titleEn": "Polders néerlandais",
+    "descFr": "Au Siècle d'or, dans le Beemster et le Schermer en Hollande-Septentrionale, ingénieurs comme Jan Adriaanszoon Leeghwater transforment des mers intérieures menaçantes en damiers agricoles fertiles.",
+    "descEn": "Au Siècle d'or, dans le Beemster et le Schermer en Hollande-Septentrionale, ingénieurs comme Jan Adriaanszoon Leeghwater transforment des mers intérieures menaçantes en damiers agricoles fertiles.",
+    "poster": "S-62/S62-08-reseau-geometrique-canaux-parcelles-asse.jpg",
+    "slides": [
+      "S-62/S62-08-reseau-geometrique-canaux-parcelles-asse.jpg",
+      "S-62/S62-01-ingenieurs-commanditaires-neerlandais-pl.jpg",
+      "S-62/S62-02-batterie-moulins-vent-exhaure-releve-eau.jpg"
+    ]
+  },
+  {
+    "id": "S-63",
+    "slug": "qanats-persans",
+    "year": 1200,
+    "dur": "01:46",
+    "hasEn": 0,
+    "badgeFr": "Plateau iranien · Longue durée historique",
+    "badgeEn": "Plateau iranien · Longue durée historique",
+    "placeFr": "Qanat de Gonabad et région de Yazd",
+    "placeEn": "Qanat de Gonabad et région de Yazd",
+    "titleFr": "Qanats persans",
+    "titleEn": "Qanats persans",
+    "descFr": "Depuis trois mille ans sur le plateau aride d'Iran, la chaleur évapore aussitôt l'eau en surface tandis que les nappes phréatiques dorment au pied des montagnes lointaines.",
+    "descEn": "Depuis trois mille ans sur le plateau aride d'Iran, la chaleur évapore aussitôt l'eau en surface tandis que les nappes phréatiques dorment au pied des montagnes lointaines.",
+    "poster": "S-63/S63-05-meunerie-souterraine-actionnee-puissance.jpg",
+    "slides": [
+      "S-63/S63-05-meunerie-souterraine-actionnee-puissance.jpg",
+      "S-63/S63-01-extraction-deblais-puisatiers-persans-ai.jpg",
+      "S-63/S63-02-pose-minutieuse-anneaux-ovales-terre-cui.jpg"
+    ]
+  },
+  {
+    "id": "S-64",
+    "slug": "alimentation",
+    "year": 1740,
+    "dur": "01:55",
+    "hasEn": 0,
+    "badgeFr": "Rome impériale & Europe occidentale · Ier s. et XVIIIe s.",
+    "badgeEn": "Rome impériale & Europe occidentale · Ier s. et XVIIIe s.",
+    "placeFr": "Boulangeries de Pompéi & cuisines ",
+    "placeEn": "Boulangeries de Pompéi & cuisines ",
+    "titleFr": "Alimentation",
+    "titleEn": "Alimentation",
+    "descFr": "Comparer le panier alimentaire quotidien d'un foyer populaire de la Rome antique et d'un artisan européen du XVIIIe siècle en part réelle du revenu journalier.",
+    "descEn": "Comparer le panier alimentaire quotidien d'un foyer populaire de la Rome antique et d'un artisan européen du XVIIIe siècle en part réelle du revenu journalier.",
+    "poster": "S-64/S64-01-boulangerie-medievale-artisans-faconnent.jpg",
+    "slides": [
+      "S-64/S64-01-boulangerie-medievale-artisans-faconnent.jpg",
+      "S-64/S64-02-cuisines-seigneuriales-s-activent-autour.jpg",
+      "S-64/S64-03-rome-antique-boulangeries-quartier-prepa.jpg"
+    ]
+  },
+  {
+    "id": "S-65",
+    "slug": "chauffage",
+    "year": 1850,
+    "dur": "01:44",
+    "hasEn": 0,
+    "badgeFr": "Europe du Nord · Moyen Âge et XIXe siècle",
+    "badgeEn": "Europe du Nord · Moyen Âge et XIXe siècle",
+    "placeFr": "Maisons à colombages d'Allemagne e",
+    "placeEn": "Maisons à colombages d'Allemagne e",
+    "titleFr": "Chauffage",
+    "titleEn": "Chauffage",
+    "descFr": "Suivre bois, foyer et fumée en coupe puis comparer chaleur utile et ventilation.",
+    "descEn": "Suivre bois, foyer et fumée en coupe puis comparer chaleur utile et ventilation.",
+    "poster": "S-65/S65-07-poele-ceramique-ou-kachelofen-permet-dif.jpg",
+    "slides": [
+      "S-65/S65-07-poele-ceramique-ou-kachelofen-permet-dif.jpg",
+      "S-65/S65-01-corvee-bois-hivernale-foret-alimenter-fo.jpg",
+      "S-65/S65-02-comparaison-technique-entre-foyer-ouvert.jpg"
+    ]
+  },
+  {
+    "id": "S-66",
+    "slug": "eclairage",
+    "year": 1765,
+    "dur": "01:44",
+    "hasEn": 0,
+    "badgeFr": "Méditerranée antique & Paris · v. 1765",
+    "badgeEn": "Méditerranée antique & Paris · v. 1765",
+    "placeFr": "Ateliers antiques & rues de Paris ",
+    "placeEn": "Ateliers antiques & rues de Paris ",
+    "titleFr": "Éclairage",
+    "titleEn": "Éclairage",
+    "descFr": "Comparer la zone éclairée par lampe à huile et éclairage au gaz pour un même usage.",
+    "descEn": "Comparer la zone éclairée par lampe à huile et éclairage au gaz pour un même usage.",
+    "poster": "S-66/S66-05-lanterne-rue-fer-forge-vitrage-installee.jpg",
+    "slides": [
+      "S-66/S66-05-lanterne-rue-fer-forge-vitrage-installee.jpg",
+      "S-66/S66-01-potier-antique-faconne-lampes-huile-terr.jpg",
+      "S-66/S66-02-coulage-cire-fondue-moules-bois-producti.jpg"
+    ]
+  },
+  {
+    "id": "S-67",
+    "slug": "hygiene",
+    "year": 120,
+    "dur": "01:44",
+    "hasEn": 0,
+    "badgeFr": "Ostie romaine & Europe · v. 120 et v. 1650",
+    "badgeEn": "Ostie romaine & Europe · v. 120 et v. 1650",
+    "placeFr": "Thermes d'Ostie & lavoirs",
+    "placeEn": "Thermes d'Ostie & lavoirs",
+    "titleFr": "Hygiène",
+    "titleEn": "Hygiène",
+    "descFr": "Suivre le même geste en deux lieux, comparer accès et distance de portage.",
+    "descEn": "Suivre le même geste en deux lieux, comparer accès et distance de portage.",
+    "poster": "S-67/S67-02-lavandieres-s-affairent-vestiges-thermes.jpg",
+    "slides": [
+      "S-67/S67-02-lavandieres-s-affairent-vestiges-thermes.jpg",
+      "S-67/S67-01-fonctionnement-dun-hypocauste-romain-ier.jpg",
+      "S-67/S67-03-vaste-salle-voutee-sert-atelier-lavage.jpg"
+    ]
+  },
+  {
+    "id": "S-68",
+    "slug": "agriculture",
+    "year": -1400,
+    "dur": "01:46",
+    "hasEn": 0,
+    "badgeFr": "Nil & Beauce · v. 1400 av. n. è. et v. 1350",
+    "badgeEn": "Nil & Beauce · v. 1400 av. n. è. et v. 1350",
+    "placeFr": "Vallée du Nil & plaines d'Europe",
+    "placeEn": "Vallée du Nil & plaines d'Europe",
+    "titleFr": "Agriculture",
+    "titleEn": "Agriculture",
+    "descFr": "Mettre deux parcelles à l’échelle et comparer le calendrier des travaux.",
+    "descEn": "Mettre deux parcelles à l’échelle et comparer le calendrier des travaux.",
+    "poster": "S-68/S68-06-paysage-dassolement-triennal-europe-1750.jpg",
+    "slides": [
+      "S-68/S68-06-paysage-dassolement-triennal-europe-1750.jpg",
+      "S-68/S68-01-crue-fertile-nil-deposant-limon-noir.jpg",
+      "S-68/S68-02-laboureur-legypte-antique-guidant-araire.jpg"
+    ]
+  },
+  {
+    "id": "S-69",
+    "slug": "enfance-education",
+    "year": 1800,
+    "dur": "01:42",
+    "hasEn": 0,
+    "badgeFr": "France rurale et urbaine · v. 1800-1850",
+    "badgeEn": "France rurale et urbaine · v. 1800-1850",
+    "placeFr": "Petites écoles & ateliers",
+    "placeEn": "Petites écoles & ateliers",
+    "titleFr": "Enfance et éducation",
+    "titleEn": "Enfance et éducation",
+    "descFr": "Comparer deux emplois du temps à partir de registres et de cahiers.",
+    "descEn": "Comparer deux emplois du temps à partir de registres et de cahiers.",
+    "poster": "S-69/S69-02-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
+    "slides": [
+      "S-69/S69-02-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
+      "S-69/S69-01-matin-dautomne-1820-enfants-sabots-bois.jpg",
+      "S-69/S69-03-maitre-ecole-taillant-plume-oie-premier.jpg"
+    ]
+  },
+  {
+    "id": "S-70",
+    "slug": "voyages-deplacements",
+    "year": 150,
+    "dur": "01:39",
+    "hasEn": 0,
+    "badgeFr": "Voies romaines & France · v. 150 - 1780",
+    "badgeEn": "Voies romaines & France · v. 150 - 1780",
+    "placeFr": "Relais mansio & relais de poste",
+    "placeEn": "Relais mansio & relais de poste",
+    "titleFr": "Voyages et déplacements",
+    "titleEn": "Voyages et déplacements",
+    "descFr": "Comparer deux trajets, arrêts compris, sur une carte assortie d’une frise.",
+    "descEn": "Comparer deux trajets, arrêts compris, sur une carte assortie d’une frise.",
+    "poster": "S-70/S70-02-diligence-ses-voyageurs-font-halte-devan.jpg",
+    "slides": [
+      "S-70/S70-02-diligence-ses-voyageurs-font-halte-devan.jpg",
+      "S-70/S70-01-route-royale-empierree-bordee-dormes-bor.jpg",
+      "S-70/S70-03-coche-voyage-traverse-campagne-francaise.jpg"
+    ]
+  },
+  {
+    "id": "S-71",
+    "slug": "mesure-temps",
+    "year": 1630,
+    "dur": "01:35",
+    "hasEn": 0,
+    "badgeFr": "Europe · XIVe-XVIIe siècle",
+    "badgeEn": "Europe · XIVe-XVIIe siècle",
+    "placeFr": "Monastères",
+    "placeEn": "Monastères",
+    "titleFr": "Mesure du temps",
+    "titleEn": "Mesure du temps",
+    "descFr": "Faire comparer cadran solaire, heure locale et horaire ferroviaire.",
+    "descEn": "Faire comparer cadran solaire, heure locale et horaire ferroviaire.",
+    "poster": "S-71/S71-06-moine-consulte-cadran-solaire-monastere.jpg",
+    "slides": [
+      "S-71/S71-06-moine-consulte-cadran-solaire-monastere.jpg",
+      "S-71/S71-01-travail-minutieux-moines-horlogers-utili.jpg",
+      "S-71/S71-02-moine-faconne-manuellement-engrenages-fe.jpg"
+    ]
   }
 ];
 window.PE_LATEST_EPISODES=EPS;
 function isEn(){return typeof lang!=='undefined'&&lang==='en';}
 function fmtYr(y,en){return y<0?(Math.abs(y)+(en?' BCE':' av. J.-C.')):String(y);}
-function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219090151';}
+function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219091657';}
 function byId(id){return document.getElementById(id);}
 function syncHeaders(){
   var epS=byId('latestEpisodesSection'),qzS=byId('interactiveQuizSection');
