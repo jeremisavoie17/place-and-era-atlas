@@ -1,4 +1,4 @@
-/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (20 EPISODES) */
+/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (32 EPISODES) */
 (function(){
 var R2='https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/episodes/',MS='media/sujets/',kbTimer=null,showAll=false;
 var EPS=[
@@ -63,6 +63,258 @@ var EPS=[
       "S-99/S99-11-instruments-navigation-cartographie-anci.jpg",
       "S-99/S99-01-etablissement-cotier-acadie-primitive-mo.jpg",
       "S-99/S99-02-rencontre-entre-colons-europeens-chefs-a.jpg"
+    ]
+  },
+  {
+    "id": "S-100",
+    "slug": "isthme-chignectou-fort",
+    "year": 1755,
+    "dur": "01:44",
+    "hasEn": 0,
+    "badgeFr": "Acadie & Chignectou · 1755",
+    "badgeEn": "Acadia & Chignecto · 1755",
+    "placeFr": "Fort Beauséjour, Isthme de Chignectou",
+    "placeEn": "Fort Beausejour, Chignecto Isthmus",
+    "titleFr": "Fort Beauséjour et le Grand Dérangement (1755)",
+    "titleEn": "Fort Beausejour & the Great Upheaval (1755)",
+    "descFr": "En juin 1755, sur l’isthme stratégique de Chignectou reliant le Nouveau-Brunswick actuel à la Nouvelle-Écosse, la chute du fort de Beauséjour précipite la déportation des familles acadiennes.",
+    "descEn": "In June 1755, along the marshy Chignecto Isthmus linking present-day New Brunswick and Nova Scotia, the fall of Fort Beausejour triggered the Acadian Deportation.",
+    "poster": "S-100/S100-12-troupes-engagees-operations-siege-autour.jpg",
+    "slides": [
+      "S-100/S100-12-troupes-engagees-operations-siege-autour.jpg",
+      "S-100/S100-01-vue-aerienne-vastes-marais-tantramar-mon.jpg",
+      "S-100/S100-02-marais-amenages-habitations-traditionnel.jpg"
+    ]
+  },
+  {
+    "id": "S-101",
+    "slug": "grande-paix-montreal",
+    "year": 1701,
+    "dur": "01:45",
+    "hasEn": 0,
+    "badgeFr": "Montréal · 4 août 1701",
+    "badgeEn": "Montreal · August 4, 1701",
+    "placeFr": "Pointe-à-Callière, Montréal",
+    "placeEn": "Pointe-a-Calliere, Montreal",
+    "titleFr": "La Grande Paix de Montréal (1701) et le chef Kondiaronk",
+    "titleEn": "The Great Peace of Montreal (1701) & Chief Kondiaronk",
+    "descFr": "À l’été 1701, mille trois cents délégués de trente-neuf nations autochtones convergent en canot d’écorce vers Montréal pour sceller, par colliers de wampum et totems peints, une paix continentale historique.",
+    "descEn": "In summer 1701, 1,300 envoys from 39 Indigenous nations converged by birchbark canoe on Montreal to seal a landmark diplomatic peace with wampum belts and clan totems.",
+    "poster": "S-101/S101-05-parchemin-dessins-animaux-totems-collier.jpg",
+    "slides": [
+      "S-101/S101-05-parchemin-dessins-animaux-totems-collier.jpg",
+      "S-101/S101-01-centaines-canots-ecorce-bouleau-greve-mo.jpg",
+      "S-101/S101-02-negociations-diplomatiques-entre-colons.jpg"
+    ]
+  },
+  {
+    "id": "S-106",
+    "slug": "ecluses-taillees-main",
+    "year": 1832,
+    "dur": "01:45",
+    "hasEn": 0,
+    "badgeFr": "Haut-Canada · 1826–1832",
+    "badgeEn": "Upper Canada · 1826–1832",
+    "placeFr": "Jones Falls & Ottawa, Canal Rideau",
+    "placeEn": "Jones Falls & Ottawa, Rideau Canal",
+    "titleFr": "Les écluses taillées à la main du Canal Rideau",
+    "titleEn": "Hand-Cut Stone Locks of the Rideau Canal",
+    "descFr": "Entre 1826 et 1832, des milliers d’artisans canadiens-français, écossais et irlandais dressent quarante-sept écluses en pierre de taille et des portes en chêne actionnées à la manivelle sur deux cent deux kilomètres.",
+    "descEn": "Between 1826 and 1832, thousands of French-Canadian, Scottish, and Irish builders carved forty-seven stone locks and hand-cranked oak gates across 202 kilometers.",
+    "poster": "S-106/S106-07-echelle-decluses-pierre-taillee-achevee.jpg",
+    "slides": [
+      "S-106/S106-07-echelle-decluses-pierre-taillee-achevee.jpg",
+      "S-106/S106-01-rapides-rocheux-foret-boreale-marecageus.jpg",
+      "S-106/S106-02-lieutenant-colonel-john-by-ses-arpenteur.jpg"
+    ]
+  },
+  {
+    "id": "S-107",
+    "slug": "buxton-terminus-nord",
+    "year": 1855,
+    "dur": "01:42",
+    "hasEn": 0,
+    "badgeFr": "Canada-Ouest · 1849–1865",
+    "badgeEn": "Canada West · 1849–1865",
+    "placeFr": "North Buxton, Ontario",
+    "placeEn": "North Buxton, Ontario",
+    "titleFr": "Buxton et le terminus nord du Chemin de fer clandestin",
+    "titleEn": "Buxton & the Northern Terminus of the Underground Railroad",
+    "descFr": "Après la traversée nocturne en barque vers la rive libre du Canada, les familles affranchies bâtissent à Buxton leurs propres fermes de cinquante acres et une école réputée au son de la cloche de la Liberté.",
+    "descEn": "Crossing the river border by night into Canada, freedom-seeking families built thriving 50-acre homesteads, a sawmill, and a renowned school around the Buxton Liberty Bell.",
+    "poster": "S-107/S107-07-cloche-liberte-bronze-buxton-1850-sonnan.jpg",
+    "slides": [
+      "S-107/S107-07-cloche-liberte-bronze-buxton-1850-sonnan.jpg",
+      "S-107/S107-01-rive-canadienne-riviere-detroit-brume-la.jpg",
+      "S-107/S107-02-traversee-clandestine-nuit-barque-bois-l.jpg"
+    ]
+  },
+  {
+    "id": "S-108",
+    "slug": "ponts-chevalets-geants",
+    "year": 1885,
+    "dur": "01:40",
+    "hasEn": 0,
+    "badgeFr": "Rocheuses & Selkirk · 1881–1885",
+    "badgeEn": "Selkirk Mountains · 1881–1885",
+    "placeFr": "Col Rogers, Colombie-Britannique",
+    "placeEn": "Rogers Pass, British Columbia",
+    "titleFr": "Les ponts-chevalets géants du col Rogers et des Rocheuses",
+    "titleEn": "Giant Timber Trestles of Rogers Pass & the Rockies",
+    "descFr": "Pour franchir les gorges alpines de Colombie-Britannique, des milliers de mineurs du Guangdong et de charpentiers canadiens assemblent des ponts-chevalets en sapin Douglas hauts de vingt-cinq étages et des abris paravalanches.",
+    "descEn": "To span deep British Columbia gorges, Chinese miners from Guangdong and Canadian bridgewrights framed towering 25-story Douglas-fir trestles and heavy timber snowsheds.",
+    "poster": "S-108/S108-07-novembre-1885-locomotive-vapeur-4-4.jpg",
+    "slides": [
+      "S-108/S108-07-novembre-1885-locomotive-vapeur-4-4.jpg",
+      "S-108/S108-01-gorge-alpine-sauvage-forets-geantes-sapi.jpg",
+      "S-108/S108-02-larpenteur-albert-bowman-rogers-ses-guid.jpg"
+    ]
+  },
+  {
+    "id": "S-109",
+    "slug": "grosse-ile-quai",
+    "year": 1929,
+    "dur": "01:45",
+    "hasEn": 0,
+    "badgeFr": "Portes Atlantiques · 1847–1935",
+    "badgeEn": "Atlantic Gateways · 1847–1935",
+    "placeFr": "Grosse-Île & Quai 21 d’Halifax",
+    "placeEn": "Grosse-Ile & Pier 21, Halifax",
+    "titleFr": "Grosse-Île et le Quai 21 d’Halifax · Les portes de l’Atlantique",
+    "titleEn": "Grosse-Ile & Pier 21 Halifax: Gateways of the Atlantic",
+    "descFr": "Des voiliers en quarantaine devant Grosse-Île sur le Saint-Laurent jusqu’aux paquebots accostant directement face aux trains du Quai 21 d’Halifax, des millions de familles entament ici leur vie nord-américaine.",
+    "descEn": "From St. Lawrence sailing-ship quarantine at Grosse-Ile to ocean liners docking beside colonist trains at Halifax's Pier 21, millions stepped ashore here.",
+    "poster": "S-109/S109-06-grand-paquebot-transatlantique-accoste-q.jpg",
+    "slides": [
+      "S-109/S109-06-grand-paquebot-transatlantique-accoste-q.jpg",
+      "S-109/S109-01-estuaire-saint-laurent-1847-grands-voili.jpg",
+      "S-109/S109-02-medecin-surintendant-frederick-montizamb.jpg"
+    ]
+  },
+  {
+    "id": "S-102",
+    "slug": "atelier-gutenberg-mayence",
+    "year": 1455,
+    "dur": "01:53",
+    "hasEn": 0,
+    "badgeFr": "Rhénanie · v. 1450–1455",
+    "badgeEn": "Mainz, Rhineland · c. 1455",
+    "placeFr": "Mayence",
+    "placeEn": "Mainz, Germany",
+    "titleFr": "L’atelier de Gutenberg à Mayence",
+    "titleEn": "Gutenberg’s Printing Workshop in Mainz",
+    "descFr": "Vers 1450 à Mayence, Johannes Gutenberg combine le moule à main en alliage de plomb-étain-antimoine, l’encre grasse à l’huile de lin et la presse à vis en chêne pour multiplier les livres en Europe.",
+    "descEn": "Around 1450 in Mainz, Johannes Gutenberg united his adjustable hand type-mold, linseed-oil ink, and an oak screw press to print the 42-line Bible.",
+    "poster": "S-102/S102-08-maitre-imprimeur-son-apprenti-inspectent.jpg",
+    "slides": [
+      "S-102/S102-08-maitre-imprimeur-son-apprenti-inspectent.jpg",
+      "S-102/S102-01-typographe-assemble-minutieusement-carac.jpg",
+      "S-102/S102-02-imprimeur-actionne-levier-presse-bois-ma.jpg"
+    ]
+  },
+  {
+    "id": "S-103",
+    "slug": "tombouctou-bibliotheques-sankore",
+    "year": 1520,
+    "dur": "01:44",
+    "hasEn": 0,
+    "badgeFr": "Boucle du Niger · XVe–XVIe s.",
+    "badgeEn": "Niger Bend · 15th–16th c.",
+    "placeFr": "Sankoré & Djingareyber, Tombouctou",
+    "placeEn": "Sankore & Djingareyber, Timbuktu",
+    "titleFr": "Les manuscrits et bibliothèques du désert de Tombouctou",
+    "titleEn": "Desert Manuscripts & Libraries of Timbuktu",
+    "descFr": "Au carrefour des caravanes transsahariennes et du fleuve Niger, copistes, astronomes et juristes de Tombouctou composent et relient en cuir des centaines de milliers de manuscrits scientifiques et littéraires.",
+    "descEn": "At the crossroads of Saharan caravans and the Niger River, Timbuktu's scholars, calligraphers, and astronomers copied and bound hundreds of thousands of manuscripts.",
+    "poster": "S-103/S103-04-scribe-applique-redige-textes-precieux-f.jpg",
+    "slides": [
+      "S-103/S103-04-scribe-applique-redige-textes-precieux-f.jpg",
+      "S-103/S103-01-animation-marchande-autour-monuments-ter.jpg",
+      "S-103/S103-02-preparation-arrimage-marchandises-blocs.jpg"
+    ]
+  },
+  {
+    "id": "S-104",
+    "slug": "pont-inca-corde",
+    "year": 1480,
+    "dur": "01:43",
+    "hasEn": 0,
+    "badgeFr": "Andes incas · XVe s.–présent",
+    "badgeEn": "Inca Andes · 15th c.–present",
+    "placeFr": "Gorge de l’Apurímac, Cusco",
+    "placeEn": "Apurimac Canyon, Cusco",
+    "titleFr": "Q’eswachaka · Le dernier pont de corde inca",
+    "titleEn": "Q’eswachaka: The Last Woven Inca Rope Bridge",
+    "descFr": "Au-dessus du vertigineux canyon de l’Apurímac, quatre communautés quechuas tressent à la main des kilomètres d’herbe sauvage q’oya pour renouveler en trois jours un pont suspendu inca sans un seul clou de métal.",
+    "descEn": "High above the Apurimac Canyon, four Quechua communities hand-twist wild grass fibers to rebuild a 28-meter Inca suspension bridge in three days without a single nail.",
+    "poster": "S-104/S104-05-pont-suspendu-inca-grosses-cordes-herbe.jpg",
+    "slides": [
+      "S-104/S104-05-pont-suspendu-inca-grosses-cordes-herbe.jpg",
+      "S-104/S104-01-maitres-batisseurs-nouent-tendent-cables.jpg",
+      "S-104/S104-02-artisans-battent-preparent-longues-fibre.jpg"
+    ]
+  },
+  {
+    "id": "S-112",
+    "slug": "tenochtitlan-jardins-flottants",
+    "year": 1500,
+    "dur": "01:42",
+    "hasEn": 0,
+    "badgeFr": "Monde mexica · XVe s.–1519",
+    "badgeEn": "Mexica World · 15th c.–1519",
+    "placeFr": "Tenochtitlan & Xochimilco",
+    "placeEn": "Tenochtitlan & Xochimilco, Mexico",
+    "titleFr": "Tenochtitlan · Les jardins chinampas et la grande digue",
+    "titleEn": "Tenochtitlan: Chinampa Gardens & the Great Dike",
+    "descFr": "Au cœur du lac Texcoco protégé par la digue de seize kilomètres de Nezahualcóyotl, les agronomes mexicas ancrent par des saules vivants des milliers d’îlots fertiles nourrissant deux cent mille habitants sans roue ni bête de trait.",
+    "descEn": "Protected by Nezahualcoyotl's 16-kilometer dike, Mexica farmers rooted fertile chinampa garden plots to the shallow lakebed with living willow trees.",
+    "poster": "S-112/S112-07-damier-luxuriant-jardins-chinampas-borde.jpg",
+    "slides": [
+      "S-112/S112-07-damier-luxuriant-jardins-chinampas-borde.jpg",
+      "S-112/S112-01-eaux-peu-profondes-roselieres-lac-texcoc.jpg",
+      "S-112/S112-02-lingenieur-poete-nezahualcoyotl-maitres.jpg"
+    ]
+  },
+  {
+    "id": "S-113",
+    "slug": "londres-1858-grande",
+    "year": 1865,
+    "dur": "01:45",
+    "hasEn": 0,
+    "badgeFr": "Londres victorien · 1858–1865",
+    "badgeEn": "Victorian London · 1858–1865",
+    "placeFr": "Quais de la Tamise & Crossness, Londres",
+    "placeEn": "Thames Embankment & Crossness, London",
+    "titleFr": "Londres 1858 · La Grande Puanteur et les voûtes de Bazalgette",
+    "titleEn": "London 1858: The Great Stink & Bazalgette’s Brick Vaults",
+    "descFr": "Après l’été irrespirable de 1858, l’ingénieur Joseph Bazalgette fait maçonner trois cent dix-huit millions de briques en galeries ovoïdes au ciment Portland sous les nouveaux quais de la Tamise jusqu’aux pompes à vapeur de Crossness.",
+    "descEn": "Following the Great Stink of 1858, engineer Joseph Bazalgette laid 318 million bricks in self-scouring ovoid tunnels leading to Crossness's giant steam beam engines.",
+    "poster": "S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg",
+    "slides": [
+      "S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg",
+      "S-113/S113-01-ete-caniculaire-1858-londres-berges-vase.jpg",
+      "S-113/S113-02-lingenieur-chef-joseph-bazalgette-presen.jpg"
+    ]
+  },
+  {
+    "id": "S-56",
+    "slug": "pyramides-egypte",
+    "year": -2560,
+    "dur": "01:51",
+    "hasEn": 0,
+    "badgeFr": "Ancien Empire · v. 2560 av. J.-C.",
+    "badgeEn": "Old Kingdom Egypt · c. 2560 BCE",
+    "placeFr": "Plateau et port de crue de Gizeh",
+    "placeEn": "Giza Plateau & Nile Harbor, Egypt",
+    "titleFr": "Pyramides d’Égypte · Le port de crue et le chantier de Gizeh",
+    "titleEn": "Pyramids of Giza: The Nile Harbor & Builders’ City",
+    "descFr": "Pendant la crue annuelle du Nil, les barques d?crites dans le journal du scribe Merer livrent au pied de Gizeh le calcaire blanc de Tourah que des équipes salariées halent sur traîneaux de bois mouillés sans roue ni poulie.",
+    "descEn": "During the annual Nile flood, cedar barges documented in Inspector Merer's papyrus delivered white Tura limestone hauled on wet wooden sledges by skilled work crews.",
+    "poster": "S-56/S56-08-grande-pyramide-gizeh-achevee-2550-av.jpg",
+    "slides": [
+      "S-56/S56-08-grande-pyramide-gizeh-achevee-2550-av.jpg",
+      "S-56/S56-01-administrateurs-scribes-supervisent-logi.jpg",
+      "S-56/S56-02-scribes-ouvriers-organisent-dechargement.jpg"
     ]
   },
   {
@@ -426,7 +678,7 @@ var EPS=[
 window.PE_LATEST_EPISODES=EPS;
 function isEn(){return typeof lang!=='undefined'&&lang==='en';}
 function fmtYr(y,en){return y<0?(Math.abs(y)+(en?' BCE':' av. J.-C.')):String(y);}
-function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219002753';}
+function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219020521';}
 function byId(id){return document.getElementById(id);}
 function syncHeaders(){
   var epS=byId('latestEpisodesSection'),qzS=byId('interactiveQuizSection');

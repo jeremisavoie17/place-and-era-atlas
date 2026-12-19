@@ -1648,6 +1648,18 @@ window.addEventListener('DOMContentLoaded', () => {
 
 /* === EPISODE-VIDEO-START === */
 const EPISODE_R2_FILMS = {
+  'banque-s-56': { fr: 'episodes/pyramides-egypte/film-fr.mp4?v=20261219020521', en: 'episodes/pyramides-egypte/film-fr.mp4?v=20261219020521' },
+  'banque-s-113': { fr: 'episodes/londres-1858-grande/film-fr.mp4?v=20261219020521', en: 'episodes/londres-1858-grande/film-fr.mp4?v=20261219020521' },
+  'banque-s-112': { fr: 'episodes/tenochtitlan-jardins-flottants/film-fr.mp4?v=20261219020521', en: 'episodes/tenochtitlan-jardins-flottants/film-fr.mp4?v=20261219020521' },
+  'banque-s-104': { fr: 'episodes/pont-inca-corde/film-fr.mp4?v=20261219020521', en: 'episodes/pont-inca-corde/film-fr.mp4?v=20261219020521' },
+  'banque-s-103': { fr: 'episodes/tombouctou-bibliotheques-sankore/film-fr.mp4?v=20261219020521', en: 'episodes/tombouctou-bibliotheques-sankore/film-fr.mp4?v=20261219020521' },
+  'banque-s-102': { fr: 'episodes/atelier-gutenberg-mayence/film-fr.mp4?v=20261219020521', en: 'episodes/atelier-gutenberg-mayence/film-fr.mp4?v=20261219020521' },
+  'banque-s-109': { fr: 'episodes/grosse-ile-quai/film-fr.mp4?v=20261219020521', en: 'episodes/grosse-ile-quai/film-fr.mp4?v=20261219020521' },
+  'banque-s-108': { fr: 'episodes/ponts-chevalets-geants/film-fr.mp4?v=20261219020521', en: 'episodes/ponts-chevalets-geants/film-fr.mp4?v=20261219020521' },
+  'banque-s-107': { fr: 'episodes/buxton-terminus-nord/film-fr.mp4?v=20261219020521', en: 'episodes/buxton-terminus-nord/film-fr.mp4?v=20261219020521' },
+  'banque-s-106': { fr: 'episodes/ecluses-taillees-main/film-fr.mp4?v=20261219020521', en: 'episodes/ecluses-taillees-main/film-fr.mp4?v=20261219020521' },
+  'banque-s-101': { fr: 'episodes/grande-paix-montreal/film-fr.mp4?v=20261219020521', en: 'episodes/grande-paix-montreal/film-fr.mp4?v=20261219020521' },
+  'banque-s-100': { fr: 'episodes/isthme-chignectou-fort/film-fr.mp4?v=20261219020521', en: 'episodes/isthme-chignectou-fort/film-fr.mp4?v=20261219020521' },
   'banque-s-111': { fr: 'episodes/athenes-kleroterion-machine/film-fr.mp4?v=20261219004111', en: 'episodes/athenes-kleroterion-machine/film-fr.mp4?v=20261219004111' },
   'banque-s-110': { fr: 'episodes/ur-babylone-calame/film-fr.mp4?v=20261219004111', en: 'episodes/ur-babylone-calame/film-fr.mp4?v=20261219004111' },
   'banque-s-99': { fr: 'episodes/ile-sainte-croix/film-fr.mp4?v=20261219004111', en: 'episodes/ile-sainte-croix/film-fr.mp4?v=20261219004111' },
