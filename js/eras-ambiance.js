@@ -152,7 +152,7 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       year: 1867,
       spanFr: "1780 \u2013 XXe si\u00e8cle",
       spanEn: "1780 \u2013 20th Century",
-      nameFr: "\u00c8re Pr?industrielle & Confins Modernes",
+      nameFr: "\u00c8re Préindustrielle & Confins Modernes",
       nameEn: "Industrial & Polar Frontiers",
       regionBadgeFr: "Prairies \u00b7 Haida Gwaii \u00b7 Atlantique",
       regionBadgeEn: "Prairies \u00b7 Haida Gwaii \u00b7 Atlantic",

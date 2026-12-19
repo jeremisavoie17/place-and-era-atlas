@@ -18,7 +18,9 @@ var EPS=[
     "descEn": "In 1550s Tivoli, Pirro Ligorio channeled the Aniene River underground to power five hundred fountains and a water organ by gravity alone.",
     "poster": "EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
     "slides": [
-      "EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg"
+      "EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
+      "EP-01/EP01-02-cardinal-commanditaire-contemple-paysage.jpg",
+      "EP-01/EP01-03-cette-medaille-bronze-commemore-cardinal.jpg"
     ]
   },
   {
@@ -39,7 +41,7 @@ var EPS=[
     "slides": [
       "S-82/S82-07-ecoulement-controle-eau-douce-aboiteau-b.jpg",
       "S-82/S82-01-acheminement-materiaux-charrettes-barque.jpg",
-      "S-82/S82-08-habitant-contemple-amenagements-marais-a.jpg"
+      "S-82/S82-02-installation-minutieuse-ponceau-bois-mot.jpg"
     ]
   },
   {
@@ -56,10 +58,11 @@ var EPS=[
     "titleEn": "Rani-ki-Vav: The Seven-Story Underground Water Palace",
     "descFr": "Au Gujarat au XIe siècle, la reine Udayamati fait creuser un puits à degrés monumental de 27 mètres de profondeur dont les galeries sculptées offrent ombre et fraîcheur toute l’année.",
     "descEn": "In 11th-century Gujarat, Queen Udayamati commissioned a 27-meter subterranean stepwell whose carved galleries sheltered cool water year-round.",
-    "poster": "EP-02/EP02-03-coupe-architecturale-transversale-revela.jpg",
+    "poster": "EP-02/EP02-10-puits-degres-rani-ki-vav-toute.jpg",
     "slides": [
-      "EP-02/EP02-03-coupe-architecturale-transversale-revela.jpg",
-      "EP-02/EP02-03-coupe-architecturale-transversale-revela.jpg"
+      "EP-02/EP02-10-puits-degres-rani-ki-vav-toute.jpg",
+      "EP-02/EP02-04-commanditaires-architectes-discutant-pla.jpg",
+      "EP-02/EP02-05-reine-commanditaire-inspectant-avancemen.jpg"
     ]
   },
   {
@@ -79,8 +82,8 @@ var EPS=[
     "poster": "PE-RB-001/PERB001-12-station-baleiniere-basque-red-bay-ou.jpg",
     "slides": [
       "PE-RB-001/PERB001-12-station-baleiniere-basque-red-bay-ou.jpg",
-      "PE-RB-001/PERB001-02-tonnelier-basque-ajuste-cercles-baril-ch.jpg",
-      "PE-RB-001/PERB001-01-armateur-basque-son-scribe-comptabilisen.jpg"
+      "PE-RB-001/PERB001-01-armateur-basque-son-scribe-comptabilisen.jpg",
+      "PE-RB-001/PERB001-02-tonnelier-basque-ajuste-cercles-baril-ch.jpg"
     ]
   },
   {
@@ -101,7 +104,7 @@ var EPS=[
     "slides": [
       "S-86/S86-04-sentinelle-francaise-faction-remparts-lo.jpg",
       "S-86/S86-01-charpentiers-marine-travaillant-bois-ext.jpg",
-      "S-86/S86-05-arrivee-chasseurs-mi-kmaq-transportant-f.jpg"
+      "S-86/S86-02-boulangers-roi-enfournant-pain-quotidien.jpg"
     ]
   },
   {
@@ -122,7 +125,7 @@ var EPS=[
     "slides": [
       "S-03/S03-07-cite-ani-s-etale-son-plateau.jpg",
       "S-03/S03-01-artisans-travaillent-echafaudage-bois-or.jpg",
-      "S-03/S03-10-surveillance-doubles-remparts-garantit-s.jpg"
+      "S-03/S03-02-extraction-tuf-volcanique-carrieres-proc.jpg"
     ]
   },
   {
@@ -143,7 +146,7 @@ var EPS=[
     "slides": [
       "S-05/S05-05-cite-cahokia-son-grand-tertre-central.jpg",
       "S-05/S05-01-extraction-manuelle-terre-edification-te.jpg",
-      "S-05/S05-09-atelier-poterie-domestique-ou-argile-est.jpg"
+      "S-05/S05-02-ouvriers-batissant-tertre-ceremoniel-cah.jpg"
     ]
   },
   {
@@ -163,8 +166,8 @@ var EPS=[
     "poster": "S-04/S04-09-vue-generale-restituant-venise-pacifique.jpg",
     "slides": [
       "S-04/S04-09-vue-generale-restituant-venise-pacifique.jpg",
-      "S-04/S04-04-scene-chantier-montrant-transport-materi.jpg",
-      "S-04/S04-13-vie-quotidienne-nan-madol-ou-familles.jpg"
+      "S-04/S04-02-representation-schematique-profil-bathym.jpg",
+      "S-04/S04-04-scene-chantier-montrant-transport-materi.jpg"
     ]
   },
   {
@@ -184,8 +187,8 @@ var EPS=[
     "poster": "S-14/S14-07-interieur-habitation-neolithique-revele.jpg",
     "slides": [
       "S-14/S14-07-interieur-habitation-neolithique-revele.jpg",
-      "S-14/S14-03-faconnage-decoration-minutieuse-poterie.jpg",
-      "S-14/S14-09-scene-vie-quotidienne-sein-habitation-ne.jpg"
+      "S-14/S14-01-vue-schematique-implantation-generale-vi.jpg",
+      "S-14/S14-02-sentier-dalles-pierre-serpente-long-habi.jpg"
     ]
   },
   {
@@ -206,7 +209,7 @@ var EPS=[
     "slides": [
       "S-80/S80-06-scene-vie-familiale-quotidienne-interieu.jpg",
       "S-80/S80-01-fabrication-artisanale-traditionnelle-br.jpg",
-      "S-80/S80-07-menuisiers-faconnant-jalousies-bois-vent.jpg"
+      "S-80/S80-02-application-minutieuse-enduit-protecteur.jpg"
     ]
   },
   {
@@ -227,7 +230,7 @@ var EPS=[
     "slides": [
       "S-83/S83-07-vie-quotidienne-cur-enceinte-royale-entr.jpg",
       "S-83/S83-01-technique-ancestrale-fissuration-thermiq.jpg",
-      "S-83/S83-08-commerce-perles-ceramiques-issues-reseau.jpg"
+      "S-83/S83-02-elevation-enceintes-monumentales-pierre.jpg"
     ]
   },
   {
@@ -247,8 +250,8 @@ var EPS=[
     "poster": "S-84/S84-09-famille-artisans-participe-taches-evapor.jpg",
     "slides": [
       "S-84/S84-09-famille-artisans-participe-taches-evapor.jpg",
-      "S-84/S84-02-artisans-sichuan-fabriquent-canalisation.jpg",
-      "S-84/S84-01-marchands-inspectent-production-sel-il-c.jpg"
+      "S-84/S84-01-marchands-inspectent-production-sel-il-c.jpg",
+      "S-84/S84-02-artisans-sichuan-fabriquent-canalisation.jpg"
     ]
   },
   {
@@ -268,7 +271,7 @@ var EPS=[
     "poster": "S-85/S85-07-horloge-elephant-al-jazari-chef-uvre.jpg",
     "slides": [
       "S-85/S85-07-horloge-elephant-al-jazari-chef-uvre.jpg",
-      "S-85/S85-03-al-jazari-ajuste-flotteurs-soupapes-son.jpg",
+      "S-85/S85-01-imposantes-murailles-fortifiees-diyarbak.jpg",
       "S-85/S85-02-savant-al-jazari-trace-plans-detailles.jpg"
     ]
   },
@@ -289,8 +292,8 @@ var EPS=[
     "poster": "S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
     "slides": [
       "S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
-      "S-06/S06-02-construction-acharnee-fondations-phare-s.jpg",
-      "S-06/S06-06-ravitaillement-perilleux-mer-constitue-s.jpg"
+      "S-06/S06-01-emplacement-isole-hostile-choisi-eriger.jpg",
+      "S-06/S06-02-construction-acharnee-fondations-phare-s.jpg"
     ]
   },
   {
@@ -311,7 +314,7 @@ var EPS=[
     "slides": [
       "S-51/S51-04-pythie-inspiree-vapeurs-sacrees-rendant.jpg",
       "S-51/S51-01-tailleurs-pierre-antiques-assemblant-blo.jpg",
-      "S-51/S51-06-afflux-voyageurs-offrandes-long-chemin-p.jpg"
+      "S-51/S51-02-artisans-grecs-martelant-offrandes-votiv.jpg"
     ]
   },
   {
@@ -332,7 +335,7 @@ var EPS=[
     "slides": [
       "S-30/S30-08-puissantes-murailles-theodosiennes-leurs.jpg",
       "S-30/S30-01-fabrication-terrain-boulets-pierre-spher.jpg",
-      "S-30/S30-11-defense-acharnee-breche-remparts-assiege.jpg"
+      "S-30/S30-02-mise-position-colossale-bombarde-bronze.jpg"
     ]
   }
 ];

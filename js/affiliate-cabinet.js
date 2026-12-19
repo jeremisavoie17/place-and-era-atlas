@@ -114,4 +114,30 @@
       '</div>' +
       '<div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-1">' + cards + '</div>';
   };
+
+  function wireAffiliateAutoHooks() {
+    if (window.__peAffHooked) return;
+    window.__peAffHooked = true;
+    ['renderActivePlaceDossier', 'selectPlace', 'setLanguage', 'stepBookChronicle'].forEach(function (fnName) {
+      var orig = window[fnName];
+      if (typeof orig === 'function' && !orig.__peAffWrapped) {
+        var wrapped = function () {
+          var r = orig.apply(this, arguments);
+          try { window.renderCuratedCabinet(); } catch (e) {}
+          return r;
+        };
+        wrapped.__peAffWrapped = true;
+        window[fnName] = wrapped;
+      }
+    });
+    var titleEl = document.getElementById('dossierTitle');
+    if (titleEl && typeof MutationObserver !== 'undefined') {
+      new MutationObserver(function () { try { window.renderCuratedCabinet(); } catch (e) {} })
+        .observe(titleEl, { childList: true, characterData: true, subtree: true });
+    }
+    try { window.renderCuratedCabinet(); } catch (e) {}
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(wireAffiliateAutoHooks, 60); });
+  else setTimeout(wireAffiliateAutoHooks, 60);
+  setTimeout(function () { try { wireAffiliateAutoHooks(); window.renderCuratedCabinet(); } catch (e) {} }, 450);
 })();
