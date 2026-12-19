@@ -35,10 +35,11 @@ var EPS=[
     "titleEn": "Acadian Aboiteaux of Grand-Pré",
     "descFr": "Dans la baie de Fundy, les marées montent de plus de douze mètres deux fois par jour. Pour gagner des terres fertiles sur l’océan, les Acadiens dressent des digues d’argile percées d’un conduit en bois à clapet battant : l’aboiteau.",
     "descEn": "In the Bay of Fundy, Acadian settlers engineered earthen dykes and wooden clapper valves that drained salt marshes at low tide while holding back giant ocean tides.",
-    "poster": "S-82/S82-01-acheminement-materiaux-charrettes-barque.jpg",
+    "poster": "S-82/S82-07-ecoulement-controle-eau-douce-aboiteau-b.jpg",
     "slides": [
+      "S-82/S82-07-ecoulement-controle-eau-douce-aboiteau-b.jpg",
       "S-82/S82-01-acheminement-materiaux-charrettes-barque.jpg",
-      "S-82/S82-01-acheminement-materiaux-charrettes-barque.jpg"
+      "S-82/S82-08-habitant-contemple-amenagements-marais-a.jpg"
     ]
   },
   {
@@ -78,7 +79,8 @@ var EPS=[
     "poster": "PE-RB-001/PERB001-12-station-baleiniere-basque-red-bay-ou.jpg",
     "slides": [
       "PE-RB-001/PERB001-12-station-baleiniere-basque-red-bay-ou.jpg",
-      "PE-RB-001/PERB001-12-station-baleiniere-basque-red-bay-ou.jpg"
+      "PE-RB-001/PERB001-02-tonnelier-basque-ajuste-cercles-baril-ch.jpg",
+      "PE-RB-001/PERB001-01-armateur-basque-son-scribe-comptabilisen.jpg"
     ]
   },
   {
@@ -95,10 +97,11 @@ var EPS=[
     "titleEn": "Fortress of Louisbourg in Winter",
     "descFr": "Vers dix-sept cent quarante, sur l'Île Royale au Cap-Breton, la banquise referme le port de Louisbourg pendant des mois, isolant pêcheurs, marchands et soldats des Compagnies franches.",
     "descEn": "Facing Atlantic blizzards and sea ice, the fortified port of Louisbourg sustained garrison soldiers, shipwrights, and families behind monumental stone ramparts.",
-    "poster": "S-86/S86-01-charpentiers-marine-travaillant-bois-ext.jpg",
+    "poster": "S-86/S86-04-sentinelle-francaise-faction-remparts-lo.jpg",
     "slides": [
+      "S-86/S86-04-sentinelle-francaise-faction-remparts-lo.jpg",
       "S-86/S86-01-charpentiers-marine-travaillant-bois-ext.jpg",
-      "S-86/S86-01-charpentiers-marine-travaillant-bois-ext.jpg"
+      "S-86/S86-05-arrivee-chasseurs-mi-kmaq-transportant-f.jpg"
     ]
   },
   {
@@ -118,7 +121,8 @@ var EPS=[
     "poster": "S-03/S03-07-cite-ani-s-etale-son-plateau.jpg",
     "slides": [
       "S-03/S03-07-cite-ani-s-etale-son-plateau.jpg",
-      "S-03/S03-07-cite-ani-s-etale-son-plateau.jpg"
+      "S-03/S03-01-artisans-travaillent-echafaudage-bois-or.jpg",
+      "S-03/S03-10-surveillance-doubles-remparts-garantit-s.jpg"
     ]
   },
   {
@@ -138,7 +142,8 @@ var EPS=[
     "poster": "S-05/S05-05-cite-cahokia-son-grand-tertre-central.jpg",
     "slides": [
       "S-05/S05-05-cite-cahokia-son-grand-tertre-central.jpg",
-      "S-05/S05-05-cite-cahokia-son-grand-tertre-central.jpg"
+      "S-05/S05-01-extraction-manuelle-terre-edification-te.jpg",
+      "S-05/S05-09-atelier-poterie-domestique-ou-argile-est.jpg"
     ]
   },
   {
@@ -157,7 +162,9 @@ var EPS=[
     "descEn": "Along Pohnpei’s coral reef, Saudeleur builders stacked monumental prismatic basalt columns to raise a lagoon city linked by tidal canals.",
     "poster": "S-04/S04-09-vue-generale-restituant-venise-pacifique.jpg",
     "slides": [
-      "S-04/S04-09-vue-generale-restituant-venise-pacifique.jpg"
+      "S-04/S04-09-vue-generale-restituant-venise-pacifique.jpg",
+      "S-04/S04-04-scene-chantier-montrant-transport-materi.jpg",
+      "S-04/S04-13-vie-quotidienne-nan-madol-ou-familles.jpg"
     ]
   },
   {
@@ -176,7 +183,9 @@ var EPS=[
     "descEn": "Older than the Great Pyramids, this Orkney Neolithic village linked sunken stone homes via roofed passages complete with stone beds and hearths.",
     "poster": "S-14/S14-07-interieur-habitation-neolithique-revele.jpg",
     "slides": [
-      "S-14/S14-07-interieur-habitation-neolithique-revele.jpg"
+      "S-14/S14-07-interieur-habitation-neolithique-revele.jpg",
+      "S-14/S14-03-faconnage-decoration-minutieuse-poterie.jpg",
+      "S-14/S14-09-scene-vie-quotidienne-sein-habitation-ne.jpg"
     ]
   },
   {
@@ -196,7 +205,8 @@ var EPS=[
     "poster": "S-80/S80-06-scene-vie-familiale-quotidienne-interieu.jpg",
     "slides": [
       "S-80/S80-06-scene-vie-familiale-quotidienne-interieu.jpg",
-      "S-80/S80-06-scene-vie-familiale-quotidienne-interieu.jpg"
+      "S-80/S80-01-fabrication-artisanale-traditionnelle-br.jpg",
+      "S-80/S80-07-menuisiers-faconnant-jalousies-bois-vent.jpg"
     ]
   },
   {
@@ -216,7 +226,8 @@ var EPS=[
     "poster": "S-83/S83-07-vie-quotidienne-cur-enceinte-royale-entr.jpg",
     "slides": [
       "S-83/S83-07-vie-quotidienne-cur-enceinte-royale-entr.jpg",
-      "S-83/S83-07-vie-quotidienne-cur-enceinte-royale-entr.jpg"
+      "S-83/S83-01-technique-ancestrale-fissuration-thermiq.jpg",
+      "S-83/S83-08-commerce-perles-ceramiques-issues-reseau.jpg"
     ]
   },
   {
@@ -236,7 +247,8 @@ var EPS=[
     "poster": "S-84/S84-09-famille-artisans-participe-taches-evapor.jpg",
     "slides": [
       "S-84/S84-09-famille-artisans-participe-taches-evapor.jpg",
-      "S-84/S84-09-famille-artisans-participe-taches-evapor.jpg"
+      "S-84/S84-02-artisans-sichuan-fabriquent-canalisation.jpg",
+      "S-84/S84-01-marchands-inspectent-production-sel-il-c.jpg"
     ]
   },
   {
@@ -256,7 +268,8 @@ var EPS=[
     "poster": "S-85/S85-07-horloge-elephant-al-jazari-chef-uvre.jpg",
     "slides": [
       "S-85/S85-07-horloge-elephant-al-jazari-chef-uvre.jpg",
-      "S-85/S85-07-horloge-elephant-al-jazari-chef-uvre.jpg"
+      "S-85/S85-03-al-jazari-ajuste-flotteurs-soupapes-son.jpg",
+      "S-85/S85-02-savant-al-jazari-trace-plans-detailles.jpg"
     ]
   },
   {
@@ -276,7 +289,8 @@ var EPS=[
     "poster": "S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
     "slides": [
       "S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
-      "S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg"
+      "S-06/S06-02-construction-acharnee-fondations-phare-s.jpg",
+      "S-06/S06-06-ravitaillement-perilleux-mer-constitue-s.jpg"
     ]
   },
   {
@@ -293,10 +307,11 @@ var EPS=[
     "titleEn": "Sanctuary and Oracle of Delphi",
     "descFr": "Du sixième au quatrième siècle avant notre ère, cités rivales, marins et souverains gravissent la Voie Sacrée en lacets de Delphes, considérée comme l'Omphalos, le centre du monde.",
     "descEn": "Clinging to the slopes of Mount Parnassus, Greek architects terraced limestone retaining walls up to Apollo’s temple where the Pythia delivered her prophecies.",
-    "poster": "S-51/S51-05-temple-apollon-son-parvis-sacrificiel-se.jpg",
+    "poster": "S-51/S51-04-pythie-inspiree-vapeurs-sacrees-rendant.jpg",
     "slides": [
-      "S-51/S51-05-temple-apollon-son-parvis-sacrificiel-se.jpg",
-      "S-51/S51-05-temple-apollon-son-parvis-sacrificiel-se.jpg"
+      "S-51/S51-04-pythie-inspiree-vapeurs-sacrees-rendant.jpg",
+      "S-51/S51-01-tailleurs-pierre-antiques-assemblant-blo.jpg",
+      "S-51/S51-06-afflux-voyageurs-offrandes-long-chemin-p.jpg"
     ]
   },
   {
@@ -313,9 +328,11 @@ var EPS=[
     "titleEn": "1453: The Walls of Constantinople",
     "descFr": "Bâties au cinquième siècle, les murailles théodosiennes alternent calcaire blanc et lits de briques rouges parasismiques sur trois lignes de défense, tandis qu'une lourde chaîne de fer verrouille la Corne d'Or.",
     "descEn": "For a thousand years, triple concentric land walls and harbour chains defended Constantinople until giant bronze siege bombards reshaped warfare in 1453.",
-    "poster": "S-30/S30-09-forteresse-rumelihisar-erigee-rives-bosp.jpg",
+    "poster": "S-30/S30-08-puissantes-murailles-theodosiennes-leurs.jpg",
     "slides": [
-      "S-30/S30-09-forteresse-rumelihisar-erigee-rives-bosp.jpg"
+      "S-30/S30-08-puissantes-murailles-theodosiennes-leurs.jpg",
+      "S-30/S30-01-fabrication-terrain-boulets-pierre-spher.jpg",
+      "S-30/S30-11-defense-acharnee-breche-remparts-assiege.jpg"
     ]
   }
 ];

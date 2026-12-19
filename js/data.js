@@ -12,15 +12,15 @@ const PLACES = [
     eraKey: 'renaissance',
     baseHearts: 64,
     keywords: 'eau fontaine pompe gravite tivoli italie renaissance orgue hydraulique pression tunnel aniene water fountain pump gravity organ',
-    map2dDriveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg',
-    relief3dDriveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg',
+    map2dDriveId: 'media/sujets/EP-01/EP01-01-carte-topographique-geographique-ancienn.jpg',
+    relief3dDriveId: null,
     shots: [
-      { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Tivoli · Relief', labelFr: 'Le versant escarpé de Tivoli (1550)', labelEn: 'Steep Slope of Tivoli (1550)' },
-      { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Carte · 1579', labelFr: "Carte ancienne d'Italie (Ortelius, 1579)", labelEn: 'Antique Map of Italy (Ortelius, 1579)' },
-      { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Le Cardinal', labelFr: 'Hippolyte II d’Este face au relief abrupt', labelEn: 'Cardinal Ippolito II Facing the Slope' },
+      { driveId: 'media/sujets/EP-01/EP01-03-cette-medaille-bronze-commemore-cardinal.jpg', code: 'Tivoli · Relief', labelFr: 'Le versant escarpé de Tivoli (1550)', labelEn: 'Steep Slope of Tivoli (1550)' },
+      { driveId: 'media/sujets/EP-01/EP01-01-carte-topographique-geographique-ancienn.jpg', code: 'Carte · 1579', labelFr: "Carte ancienne d'Italie (Ortelius, 1579)", labelEn: 'Antique Map of Italy (Ortelius, 1579)' },
+      { driveId: 'media/sujets/EP-01/EP01-02-cardinal-commanditaire-contemple-paysage.jpg', code: 'Le Cardinal', labelFr: 'Hippolyte II d’Este face au relief abrupt', labelEn: 'Cardinal Ippolito II Facing the Slope' },
       { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Cento Fontane', labelFr: "L'Allée des Cent Fontaines", labelEn: 'Alley of a Hundred Fountains' },
-      { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Gravité · Sans pompe', labelFr: 'Grands jets alimentés par la seule gravité', labelEn: 'Grand Jets Powered by Gravity Alone' },
-      { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Montaigne · 1581', labelFr: 'Michel de Montaigne à Tivoli (1581)', labelEn: 'Michel de Montaigne in Tivoli (1581)' }
+      { driveId: 'media/sujets/EP-01/EP01-05-architecte-pirro-ligorio-examine-topogra.jpg', code: 'Gravité · Sans pompe', labelFr: 'Grands jets alimentés par la seule gravité', labelEn: 'Grand Jets Powered by Gravity Alone' },
+      { driveId: 'media/sujets/EP-01/EP01-18-portrait-grave-philosophe-voyageur-miche.jpg', code: 'Montaigne · 1581', labelFr: 'Michel de Montaigne à Tivoli (1581)', labelEn: 'Michel de Montaigne in Tivoli (1581)' }
     ],
     fr: {
       collection: 'Grandes prouesses humaines',
@@ -123,10 +123,10 @@ const PLACES = [
     eraKey: 'neolithic',
     baseHearts: 58,
     keywords: 'skara brae ecosse orcades neolithique maison pierre sans bois mobilier tempete foyer stone house fire neolithic',
-    map2dDriveId: null,
-    relief3dDriveId: '1YIS0YSuADrLxMEvOsHAOOnqPpnCQwzpI',
+    map2dDriveId: 'media/sujets/S-14/S14-01-vue-schematique-implantation-generale-vi.jpg',
+    relief3dDriveId: null,
     shots: [
-      { driveId: '1YIS0YSuADrLxMEvOsHAOOnqPpnCQwzpI', code: 'Baie de Skaill', labelFr: 'Le village de pierre face aux vents des Orcades', labelEn: 'Stone Village Facing the Orkney Gales' }
+      { driveId: 'media/sujets/S-14/S14-01-vue-schematique-implantation-generale-vi.jpg', code: 'Baie de Skaill', labelFr: 'Le village de pierre face aux vents des Orcades', labelEn: 'Stone Village Facing the Orkney Gales' }
     ],
     fr: {
       collection: 'Vie quotidienne à travers les siècles',
@@ -229,7 +229,7 @@ const PLACES = [
     eraKey: 'medieval',
     baseHearts: 51,
     keywords: 'puits souterrain mousson inde gujarat patan escalier sculpture rani ki vav stepwell underground water',
-    map2dDriveId: null,
+    map2dDriveId: 'media/sujets/EP-02/EP02-01-carte-historique-detaillee-province-guze.jpg',
     relief3dDriveId: null,
     shots: [],
     fr: {
@@ -333,7 +333,7 @@ const PLACES = [
     eraKey: 'medieval',
     baseHearts: 49,
     keywords: 'nan madol pacifique micronesie pohnpei basalte ilots venise lagons pierre megalithe pacific basalt islands',
-    map2dDriveId: null,
+    map2dDriveId: 'media/sujets/S-04/S04-01-schema-topographique-illustrant-implanta.jpg',
     relief3dDriveId: null,
     shots: [],
     fr: {
@@ -437,7 +437,7 @@ const PLACES = [
     eraKey: 'medieval',
     baseHearts: 45,
     keywords: 'ani turquie armenie route de la soie cathedrale arcs brises gothique trdat tuf silk road pointed arches',
-    map2dDriveId: null,
+    map2dDriveId: 'media/sujets/S-03/S03-01-artisans-travaillent-echafaudage-bois-or.jpg',
     relief3dDriveId: null,
     shots: [],
     fr: {
@@ -541,7 +541,7 @@ const PLACES = [
     eraKey: 'medieval',
     baseHearts: 47,
     keywords: 'cahokia amerique mississippi pyramide terre tertre monks mound illinois paniers soleil earth pyramid',
-    map2dDriveId: null,
+    map2dDriveId: 'media/sujets/S-05/S05-01-extraction-manuelle-terre-edification-te.jpg',
     relief3dDriveId: null,
     shots: [],
     fr: {
@@ -713,8 +713,8 @@ const UI_STRINGS = {
     libraryTitle: 'Pour prolonger le voyage',
     affiliateNote: 'Sélection curatée',
     gazetteKicker: 'La Gazette PLACE & ERA · Courrier des Archives',
-    gazetteTitle: 'Recevez les Prochaines Escales & Fiches Éducatives',
-    gazetteDesc: "Chaque semaine, recevez dans votre boîte courriel une nouvelle chronique illustrée, sa carte d'origine et sa fiche imprimable gratuite.",
+    gazetteTitle: 'Recevez les Prochaines Escales & Chroniques Illustr\u00e9es',
+    gazetteDesc: "Chaque semaine, recevez dans votre bo\u00eete courriel une nouvelle chronique illustr\u00e9e, ses rep\u00e8res d\u2019\u00e9poque et ses d\u00e9couvertes documentaires.",
     gazettePlaceholder: 'Votre adresse courriel…',
     gazetteBtn: "S'abonner à la Gazette",
     dirKicker: 'Répertoire des Chroniques & Votes du Public',
@@ -793,8 +793,8 @@ const UI_STRINGS = {
     libraryTitle: 'Extend the Journey',
     affiliateNote: 'Curated picks',
     gazetteKicker: 'The PLACE & ERA Gazette · Archival Dispatch',
-    gazetteTitle: 'Receive Upcoming Expeditions & Activity Sheets',
-    gazetteDesc: 'Get a weekly illustrated chronicle, original antique map, and free printable 1-page worksheet straight to your inbox.',
+    gazetteTitle: 'Receive Upcoming Expeditions & Illustrated Chronicles',
+    gazetteDesc: 'Get a weekly illustrated historical chronicle, period landmarks, and documentary discoveries straight to your inbox.',
     gazettePlaceholder: 'Your email address…',
     gazetteBtn: 'Subscribe to the Gazette',
     dirKicker: 'Chronicle Directory & Audience Votes',

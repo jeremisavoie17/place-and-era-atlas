@@ -772,7 +772,7 @@ function toggleCinemaMotion() {
   if (img) img.classList.toggle('ken-burns-motion', cinemaMotionEnabled);
   if (btn) {
     btn.textContent = cinemaMotionEnabled
-      ? (lang === 'fr' ? '🎬 Mouvement doux' : '🎬 Gentle Motion')
+      ? (lang === 'fr' ? '✦ Mouvement doux' : '✦ Gentle Motion')
       : (lang === 'fr' ? '⏸️ Image fixe' : '⏸️ Still Frame');
   }
 }
@@ -949,7 +949,7 @@ window.addEventListener('keydown', (e) => {
 
 function switchDossierTab(tab) {
   activeDossierTab = tab;
-  ['story', 'games', 'quiz', 'sheet'].forEach(t => {
+  ['story', 'games', 'quiz'].forEach(t => {
     const panel = document.getElementById('panel' + t.charAt(0).toUpperCase() + t.slice(1));
     const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
     if (panel) panel.classList.toggle('hidden', t !== tab);
@@ -962,13 +962,13 @@ function renderActivePlaceDossier() {
   const data = place[lang];
 
   const mapBadge = document.getElementById('mapActiveBadge');
-  if (mapBadge) mapBadge.textContent = `📍 ${data.title} · ${data.coordsText}`;
+  if (mapBadge) mapBadge.textContent = `✦ ${data.title} · ${data.coordsText}`;
 
   const interludeTitle = document.getElementById('interludeActiveTitle');
   if (interludeTitle) {
     interludeTitle.textContent = lang === 'fr'
-      ? `Manuscrit ouvert : ${place.code} · ${data.title} (${data.eraBadge})`
-      : `Open Manuscript: ${place.code} · ${data.title} (${data.eraBadge})`;
+      ? `Manuscrit ouvert : ${place.code} ✦ ${data.title} (${data.eraBadge})`
+      : `Open Manuscript: ${place.code} ✦ ${data.title} (${data.eraBadge})`;
   }
 
   document.getElementById('dossierCode').textContent = place.code;
@@ -1268,45 +1268,7 @@ function resetCurrentQuiz() {
 }
 
 function renderWorksheetAndLibrary(place) {
-  const data = place[lang];
-  const labelsList = document.getElementById('worksheetPreviewLabels');
-  const promptsList = document.getElementById('worksheetPreviewPrompts');
-  if (labelsList) labelsList.innerHTML = data.worksheet.labels.map(l => `<li>${l}</li>`).join('');
-  if (promptsList) promptsList.innerHTML = data.worksheet.prompts.map(p => `<li>${p}</li>`).join('');
-
-  const libContainer = document.getElementById('curatedResourcesList');
-  if (libContainer) {
-    libContainer.innerHTML = data.resources.map(res => `
-      <div class="bg-[#eadec8]/70 border border-[#9e7330]/25 p-4 rounded-2xl flex flex-col justify-between gap-2">
-        <div>
-          <span class="text-[10px] uppercase tracking-wider font-bold text-[#9e7330]">${res.type}</span>
-          <h4 class="font-display font-bold text-base text-[#241b15] mt-0.5">${res.title}</h4>
-          <p class="text-xs text-[#5c4e41] mt-1 leading-relaxed">${res.note}</p>
-        </div>
-        <div class="pt-2 border-t border-[#241b15]/10 flex items-center justify-between text-[11px] text-[#786858]">
-          <span>PLACE & ERA · ${place.code}</span>
-          <span class="font-bold text-[#8b2e24]">${lang === 'fr' ? 'Suggestion' : 'Curated'}</span>
-        </div>
-      </div>
-    `).join('');
-  }
-
-  document.getElementById('printTitle').textContent = `${place.code} · ${data.title}`;
-  document.getElementById('printMeta').textContent = `${data.location} · ${data.era} · ${data.coordsText}`;
-  document.getElementById('printQuestion').textContent = `« ${data.centralQuestion} »`;
-  const printImg = document.getElementById('printImageSlot');
-  if (printImg) printImg.src = customPlaceImages[place.id] || getArtisticSceneDataUrl(place.id);
-  document.getElementById('printCalloutLines').innerHTML = data.worksheet.labels.map(l => `<div>${l}</div>`).join('');
-  document.getElementById('printGeoPrompt').innerHTML = `
-    <div><strong>•</strong> ${data.worksheet.geoPrompt}</div>
-    <div style="margin-top: 4px;">__________________________________________________________________________</div>
-  `;
-  document.getElementById('printPromptsSlot').innerHTML = data.worksheet.prompts.map((pr, idx) => `
-    <div style="margin-bottom: 6px;">
-      <strong>${idx + 1}.</strong> ${pr}<br/>
-      <span style="color:#666;">__________________________________________________________________________</span>
-    </div>
-  `).join('');
+  if (typeof window.renderCuratedCabinet === "function") window.renderCuratedCabinet(place);
 }
 
 function renderQuickPlaceCards() {
@@ -1341,7 +1303,7 @@ function renderQuickPlaceCards() {
           <div class="text-[10px] uppercase tracking-[0.16em] text-[#dfc17b] font-engraved font-bold">
             <span>${p.code} \u00b7 ${data.eraBadge}</span>
           </div>
-          <div class="font-engraved font-bold text-base text-[#fbf4e4] truncate">${data.title}</div>
+          <div class="font-engraved font-bold text-base text-[#fbf4e4] truncate"✦ ${data.title}</div>
           <div class="font-editorial italic text-sm text-[#cbbca4] truncate">${data.location}</div>
         </div>
       </button>
@@ -1372,7 +1334,7 @@ function renderEditorialDirectory() {
               ${p.code} · ${data.eraBadge}
             </span>
             <div class="absolute bottom-3 left-3.5 right-3.5 text-[#fbf7ef]">
-              <h3 class="font-engraved font-bold text-lg sm:text-xl leading-tight">${data.title}</h3>
+              <h3 class="font-engraved font-bold text-lg sm:text-xl leading-tight"✦ ${data.title}</h3>
               <p class="text-[11px] text-[#e6dac6]/90">${data.location}</p>
             </div>
           </div>
@@ -1487,7 +1449,7 @@ function renderFilterPills() {
           ${visualBox}
           <div class="min-w-0">
             <div class="text-[9.5px] font-engraved uppercase tracking-[0.16em] text-[#dfc17b]">${p.code} · ${data.eraBadge}</div>
-            <div class="font-display font-bold text-sm text-[#fbf4e4] truncate">${data.title}</div>
+            <div class="font-display font-bold text-sm text-[#fbf4e4] truncate"✦ ${data.title}</div>
             <div class="font-editorial italic text-xs text-[#cbbca4] truncate">${data.location}</div>
           </div>
         </div>

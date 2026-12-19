@@ -124,7 +124,7 @@
             <input type="file" accept="image/*" onchange="handleLocalStudioImageUpload(event)"
               class="w-full text-xs text-[#f7efe0] file:mr-3 file:py-1.5 file:px-3.5 file:rounded-full file:border-0 file:bg-[#dfc17b] file:text-[#18110c] file:font-semibold" />
             <p class="text-[11px] text-[#cbbca4]">
-              Met à jour la scène principale et le puzzle 3D.
+              Met à jour la scène principale.
             </p>
           </div>
         </div>
@@ -317,9 +317,7 @@
           <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab" class="brass-tab">
             <span id="uiTabQuiz">Quiz</span>
           </button>
-          <button id="tabBtnSheet" onclick="switchDossierTab('sheet')" role="tab" class="brass-tab">
-            <span id="uiTabSheet">Fiche PDF & Boutique</span>
-          </button>
+          
           <button id="tabBtnStrata" onclick="switchDossierTab('strata')" role="tab" class="brass-tab"><span id="uiTabStrata">⏳ L'Époque & Ses Gens</span></button>
           <button id="tabBtnIndex" onclick="switchDossierTab('index')" role="tab" class="brass-tab"><span id="uiTabIndex">☰ Sommaire</span></button>
         </div>
@@ -442,6 +440,7 @@
                 <h3 id="uiAtmosphereTitle" class="font-engraved font-bold text-[10.5px] uppercase tracking-[0.15em] text-[#8b261d]">Atmosphère & trace vivante</h3>
                 <p id="storyAtmosphere" class="font-editorial italic font-medium text-[#22150b]"></p>
               </div>
+            <div id="storyCuratedCabinet" class="pt-3 mt-2 border-t border-[#6e4e22]/30"></div>
             </div>
 
             <div class="book-spacer-col"></div>
@@ -547,41 +546,7 @@
           </div>
         </div>
 
-        <div id="panelSheet" class="hidden">
-          <div class="book-five-col-grid">
-            <div class="book-spacer-col"></div>
-            <div class="book-page-column space-y-4">
-              <div class="border-b border-[#6e4e22]/35 pb-2">
-                <p id="uiWorksheetKicker" class="text-[10px] uppercase tracking-[0.2em] text-[#8b261d] font-bold">Carnet d'Exploration Sans Écran</p>
-                <h3 id="uiWorksheetTitle" class="font-engraved text-xl sm:text-2xl font-bold text-[#1c1108]">Fiche d'Activité 1-Page Imprimable</h3>
-                <p id="uiWorksheetDesc" class="font-editorial italic text-sm text-[#4a3725] mt-1">Inclut la planche du lieu, le repérage géographique et les pistes d'observation.</p>
-              </div>
-              <div class="bg-[#eadec8]/70 border border-[#9e7330]/35 rounded-xl p-3.5 space-y-2">
-                <h4 id="uiBlankLabelsTitle" class="text-xs uppercase tracking-wider font-bold text-[#23170e]">1. Indices d'observation à compléter :</h4>
-                <ul id="worksheetPreviewLabels" class="text-xs sm:text-sm text-[#2e241d] space-y-1.5 font-editorial"></ul>
-              </div>
-              <div class="bg-[#eadec8]/70 border border-[#9e7330]/35 rounded-xl p-3.5 space-y-2">
-                <h4 id="uiDiscussionPreviewTitle" class="text-xs uppercase tracking-wider font-bold text-[#23170e]">2. Questions de curiosité & discussion :</h4>
-                <ul id="worksheetPreviewPrompts" class="text-xs sm:text-sm text-[#2e241d] space-y-1.5 font-editorial"></ul>
-              </div>
-              <button type="button" id="uiPrintWorksheetBtn" onclick="window.print()" class="w-full py-3 rounded-xs bg-[#23170e] hover:bg-[#8b261d] text-[#dfc17b] hover:text-[#fbf4e4] border border-[#c79a46]/70 font-engraved text-xs uppercase tracking-widest font-bold transition-colors">
-                🖨️ Imprimer / Enregistrer en PDF 1-Page
-              </button>
-            </div>
-            <div class="book-spacer-col"></div>
-            <div class="book-page-column book-right-page space-y-4">
-              <div class="border-b border-[#6e4e22]/35 pb-2 flex items-end justify-between gap-2">
-                <div>
-                  <p id="uiLibraryKicker" class="text-[10px] uppercase tracking-[0.2em] text-[#8b261d] font-bold">Sélection Éditoriale · Livres, Atlas & Maquettes</p>
-                  <h3 id="uiLibraryTitle" class="font-engraved text-xl sm:text-2xl font-bold text-[#1c1108]">Pour prolonger le voyage</h3>
-                </div>
-                <span id="uiAffiliateNote" class="text-[10px] italic text-[#6e4e22]">Sélection choisie</span>
-              </div>
-              <div id="curatedResourcesList" class="space-y-3"></div>
-            </div>
-            <div class="book-spacer-col"></div>
-          </div>
-        </div>
+        
 
       </div>
 
@@ -653,10 +618,10 @@
                 La Gazette PLACE & ERA · Courrier des Archives
               </p>
               <h2 id="uiGazetteTitle" class="font-engraved text-2xl sm:text-3xl font-extrabold text-[#f7efe0] leading-snug">
-                Recevez les Prochaines Escales & Fiches Éducatives
+                Recevez les Prochaines Escales & Chroniques Illustrées
               </h2>
               <p id="uiGazetteDesc" class="font-editorial text-lg sm:text-xl text-[#dfd0b2] leading-relaxed">
-                Chaque semaine, recevez dans votre boîte courriel une nouvelle chronique illustrée, sa carte d'origine et sa fiche imprimable gratuite.
+                Chaque semaine, recevez dans votre boîte courriel une nouvelle chronique illustrée, ses repères d’époque et ses découvertes documentaires.
               </p>
             </div>
 
@@ -689,11 +654,11 @@
           <div class="space-y-4 bg-[#18110c]/90 border border-[#dfc17b]/25 rounded-2xl p-4 sm:p-5">
             <div class="flex flex-wrap items-center justify-between gap-3">
               <div class="inline-flex rounded-full bg-[#0c0806] p-1 border border-[#dfc17b]/40">
-                <button type="button" id="scopeBtnAll87" onclick="setDirectoryScope('all87')" class="px-4 py-2 rounded-full text-xs font-engraved font-bold bg-[#dfc17b] text-[#140d08]">Toute la Banque (87)</button>
+                <button type="button" id="scopeBtnAll87" onclick="setDirectoryScope('all87')" class="px-4 py-2 rounded-full text-xs font-engraved font-bold bg-[#dfc17b] text-[#140d08]">Toute la Banque (116)</button>
                 <button type="button" id="scopeBtnGlobe" onclick="setDirectoryScope('globe')" class="px-4 py-2 rounded-full text-xs font-engraved font-bold text-[#f7efe0] hover:text-[#dfc17b]">Escales du Globe (16)</button>
               </div>
               <div class="flex items-center gap-3 flex-1 sm:max-w-xs">
-                <input type="text" oninput="handleDirectoryFilterSearch(this.value)" placeholder="Filtrer les 87 sujets (ex: Pompéi, sel, Maya…)" class="w-full px-3.5 py-2 rounded-full bg-[#0c0806] border border-[#dfc17b]/35 text-xs text-[#fbf4e4] placeholder:text-[#bfa988] focus:outline-none focus:border-[#dfc17b]" />
+                <input type="text" oninput="handleDirectoryFilterSearch(this.value)" placeholder="Filtrer les 116 sujets (ex: Pompéi, sel, Maya…)" class="w-full px-3.5 py-2 rounded-full bg-[#0c0806] border border-[#dfc17b]/35 text-xs text-[#fbf4e4] placeholder:text-[#bfa988] focus:outline-none focus:border-[#dfc17b]" />
                 <span id="banqueVisibleCount" class="text-[11px] font-engraved text-[#dfc17b] shrink-0"></span>
               </div>
             </div>
@@ -741,52 +706,7 @@
   </div>
 
   <!-- GABARIT D'IMPRESSION PROPRE (PDF 1 PAGE) -->
-  <section id="printableWorksheetArea" aria-hidden="true">
-    <div style="border-bottom: 2px solid #231912; padding-bottom: 8px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: flex-end;">
-      <div>
-        <div style="font-size: 9pt; letter-spacing: 2px; text-transform: uppercase; color: #8b261d; font-weight: bold;">
-          PLACE & ERA · CARNET D'EXPLORATION
-        </div>
-        <h1 id="printTitle" style="font-family: 'Cinzel', Georgia, serif; font-size: 19pt; font-weight: 800; margin: 2px 0;"></h1>
-        <div id="printMeta" style="font-size: 9.5pt; color: #333;"></div>
-      </div>
-      <div style="text-align: right; font-size: 9.5pt; line-height: 1.8;">
-        <div>Explorateur / Explorer : ___________________</div>
-        <div>Date : ___________________________________</div>
-      </div>
-    </div>
-
-    <div style="background: #efe3cc; border-left: 4px solid #8b261d; padding: 8px 12px; margin-bottom: 12px;">
-      <div style="font-size: 8.5pt; text-transform: uppercase; font-weight: bold; color: #8b261d;">
-        L'énigme du lieu
-      </div>
-      <div id="printQuestion" style="font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-weight: bold; font-size: 11.5pt;"></div>
-    </div>
-
-    <div style="border: 1px solid #231912; padding: 8px; margin-bottom: 12px;">
-      <div style="font-size: 9pt; text-transform: uppercase; font-weight: bold; margin-bottom: 6px;">
-        Partie 1 · Observation de la scène — Complète les indices :
-      </div>
-      <div style="text-align: center;">
-        <img id="printImageSlot" alt="" style="max-height: 210px; width: auto; margin: 0 auto; border-radius: 6px;" />
-      </div>
-      <div id="printCalloutLines" style="margin-top: 8px; font-size: 10pt; line-height: 1.9;"></div>
-    </div>
-
-    <div style="border: 1px solid #231912; padding: 8px; margin-bottom: 12px; font-size: 10pt;">
-      <div style="font-size: 9pt; text-transform: uppercase; font-weight: bold; margin-bottom: 4px;">
-        Partie 2 · Repérage géographique
-      </div>
-      <div id="printGeoPrompt" style="line-height: 1.7;"></div>
-    </div>
-
-    <div style="border: 1px solid #231912; padding: 8px; font-size: 10pt;">
-      <div style="font-size: 9pt; text-transform: uppercase; font-weight: bold; margin-bottom: 6px;">
-        Partie 3 · Curiosité & discussion
-      </div>
-      <div id="printPromptsSlot" style="line-height: 1.8;"></div>
-    </div>
-  </section>
+  
 
   <!-- Scripts séparés -->
   <!-- MODALE FICHE STUDIO BANQUE DE SUJETS -->
@@ -816,21 +736,22 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261218230335"></script>
-  <script src="js/app.js?v=20261218230335"></script>
-  <script src="js/banque-bridge.js?v=20261218230335"></script>
+  <script src="js/data.js?v=20261219000109"></script>
+  <script src="js/app.js?v=20261219000109"></script>
+  <script src="js/banque-bridge.js?v=20261219000109"></script>
+  <script src="js/affiliate-cabinet.js?v=20261219000109"></script>
   <script src="js/chrono-globe.js?v=20261218133415"></script>
   <script src="js/antique-globe-canvas.js?v=20261213c"></script>
-  <script src="js/book-strata.js?v=20261218133415"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261218230335"></script>
+  <script src="js/book-strata.js?v=20261219000109"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261219000109"></script>
 <script src="js/pascaline-chrono.js?v=20261218133415"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=20261218230335"></script>
-  <script src="js/quiz-bank.js?v=20261218230335"></script>
+  <script src="js/eras-ambiance.js?v=20261219000109"></script>
+  <script src="js/quiz-bank.js?v=20261219000109"></script>
   <script src="js/quiz-engine.js?v=20261213c"></script>
-  <script src="js/latest-episodes.js?v=20261218230335"></script>
+  <script src="js/latest-episodes.js?v=20261219000109"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261213c"></script>
+  <script src="js/escale-slugs.js?v=20261219000109"></script>
   <script src="js/escale-links.js?v=20261213c"></script>
 <script src="js/pe-ux-controls.js?v=20261213c"></script>
 </body>

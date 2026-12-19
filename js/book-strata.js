@@ -1439,7 +1439,7 @@ window.PLACE_ERA_BANK_CODEX = {
       <div class="space-y-2">${renderList(colA)}</div>
     `;
 
-    const bankCount = typeof BANQUE_SUJETS !== 'undefined' ? BANQUE_SUJETS.length : 87;
+    const bankCount = typeof BANQUE_SUJETS !== 'undefined' ? BANQUE_SUJETS.length : 116;
     right.innerHTML = `
       <div class="border-b border-[#6e4e22]/35 pb-2 flex items-center justify-between">
         <div>
@@ -1459,7 +1459,7 @@ window.PLACE_ERA_BANK_CODEX = {
 
   window.switchDossierTab = function (tab) {
     activeDossierTab = tab;
-    ['story', 'games', 'quiz', 'sheet', 'strata', 'index'].forEach(t => {
+    ['story', 'games', 'quiz', 'strata', 'index'].forEach(t => {
       const panel = document.getElementById('panel' + t.charAt(0).toUpperCase() + t.slice(1));
       const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
       if (panel) panel.classList.toggle('hidden', t !== tab);

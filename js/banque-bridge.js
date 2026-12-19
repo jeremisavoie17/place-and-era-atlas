@@ -3864,8 +3864,8 @@ const BANQUE_SUJETS = [
         "featured": false,
         "stage": "1 - Carte & Site au depart",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Dunes balayées par le vent et reg caillouteux du désert c?tier du Namib en 1908 avant l’édification de Kolmanskop.",
-        "labelEn": "Dunes balayées par le vent et reg caillouteux du désert c?tier du Namib en 1908 avant l’édification de Kolmanskop."
+        "labelFr": "Dunes balayées par le vent et reg caillouteux du désert côtier du Namib en 1908 avant l’édification de Kolmanskop.",
+        "labelEn": "Dunes balayées par le vent et reg caillouteux du désert côtier du Namib en 1908 avant l’édification de Kolmanskop."
       },
       {
         "driveId": "media/sujets/S-10/S10-02-avril-1908-luderitz-cheminot-zacharias-l.jpg",
