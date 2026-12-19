@@ -5546,7 +5546,7 @@ window.PLACE_ERA_BANK_CODEX = {
     const place = getCurrentPlace();
     if (!place) return;
     const pData = place[lang] || place.fr;
-    const prof = (window.PLACE_ERA_VERIFIED_CODEX || {})[place.id];
+    const prof = (window.PLACE_ERA_VERIFIED_CODEX || {})[place.id] || (window.PLACE_ERA_BANK_CODEX || {})[String(place.subjectCode || place.code || '').toUpperCase()];
     syncStoryEraMedallion(place, prof);
     if (!prof) return;
 

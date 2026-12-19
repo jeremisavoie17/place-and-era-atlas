@@ -115,6 +115,20 @@
       '<div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 pt-1">' + cards + '</div>';
   };
 
+
+  window.toggleEscFilm = function () {
+    var bx = document.getElementById('escFilmBox');
+    var vd = document.getElementById('escFilmPlayer');
+    if (!bx || !vd) return;
+    if (bx.classList.contains('hidden')) {
+      bx.classList.remove('hidden');
+      if (!vd.getAttribute('src')) vd.setAttribute('src', vd.getAttribute('data-src'));
+      vd.play().catch(function () {});
+    } else {
+      vd.pause();
+      bx.classList.add('hidden');
+    }
+  };
   function wireAffiliateAutoHooks() {
     if (window.__peAffHooked) return;
     window.__peAffHooked = true;

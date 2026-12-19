@@ -1648,6 +1648,10 @@ window.addEventListener('DOMContentLoaded', () => {
 
 /* === EPISODE-VIDEO-START === */
 const EPISODE_R2_FILMS = {
+  'banque-s-111': { fr: 'episodes/athenes-kleroterion-machine/film-fr.mp4?v=20261219004111', en: 'episodes/athenes-kleroterion-machine/film-fr.mp4?v=20261219004111' },
+  'banque-s-110': { fr: 'episodes/ur-babylone-calame/film-fr.mp4?v=20261219004111', en: 'episodes/ur-babylone-calame/film-fr.mp4?v=20261219004111' },
+  'banque-s-99': { fr: 'episodes/ile-sainte-croix/film-fr.mp4?v=20261219004111', en: 'episodes/ile-sainte-croix/film-fr.mp4?v=20261219004111' },
+  'banque-s-105': { fr: 'episodes/grands-chantiers-navals/film-fr.mp4?v=20261219004111', en: 'episodes/grands-chantiers-navals/film-fr.mp4?v=20261219004111' },
   'villa-deste': { fr: 'episodes/villa-deste/film-fr.mp4?v=20261213d', en: 'episodes/villa-deste/film-fr.mp4?v=20261213d' },
   'grand-pre': { fr: 'episodes/grand-pre/film-fr.mp4?v=20261213d', en: 'episodes/grand-pre/film-fr.mp4?v=20261213d' },
   'rani-ki-vav': { fr: 'episodes/rani-ki-vav/film-fr.mp4?v=20261213d', en: 'episodes/rani-ki-vav/film-en.mp4?v=20261213d' },

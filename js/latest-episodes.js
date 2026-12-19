@@ -1,4 +1,4 @@
-/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (16 EPISODES) */
+/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (20 EPISODES) */
 (function(){
 var R2='https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/episodes/',MS='media/sujets/',kbTimer=null,showAll=false;
 var EPS=[
@@ -21,6 +21,90 @@ var EPS=[
       "EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
       "EP-01/EP01-02-cardinal-commanditaire-contemple-paysage.jpg",
       "EP-01/EP01-03-cette-medaille-bronze-commemore-cardinal.jpg"
+    ]
+  },
+  {
+    "id": "S-105",
+    "slug": "grands-chantiers-navals",
+    "year": 1855,
+    "dur": "01:44",
+    "hasEn": 0,
+    "badgeFr": "Nouveau-Brunswick · v. 1855",
+    "badgeEn": "New Brunswick · c. 1855",
+    "placeFr": "Miramichi, Baie des Chaleurs & Saint-Jean",
+    "placeEn": "Miramichi, Chaleur Bay & Saint John, NB",
+    "titleFr": "Les grands chantiers navals en bois du Nouveau-Brunswick",
+    "titleEn": "Great Wooden Shipyards of New Brunswick",
+    "descFr": "Au XIXe siècle, sur les rives de la Miramichi, de la baie des Chaleurs et de Saint-Jean, les charpentiers cintrent l’épinette à la vapeur et chevillent le mélèze pour lancer parmi les plus rapides trois-mâts du monde.",
+    "descEn": "In 19th-century New Brunswick, master shipwrights steam-bent spruce planking onto natural hackmatack knees to launch world-renowned wooden tall ships.",
+    "poster": "S-105/S105-07-grand-trois-mats-carre-bois-nouveau.jpg",
+    "slides": [
+      "S-105/S105-07-grand-trois-mats-carre-bois-nouveau.jpg",
+      "S-105/S105-01-estuaire-forestier-nouveau-brunswick-185.jpg",
+      "S-105/S105-02-maitre-architecte-naval-saint-jean-verif.jpg"
+    ]
+  },
+  {
+    "id": "S-99",
+    "slug": "ile-sainte-croix",
+    "year": 1605,
+    "dur": "01:43",
+    "hasEn": 0,
+    "badgeFr": "Acadie · 1604–1607",
+    "badgeEn": "Acadia · 1604–1607",
+    "placeFr": "Île Sainte-Croix & Port-Royal",
+    "placeEn": "St. Croix Island & Port-Royal",
+    "titleFr": "Île Sainte-Croix et l’Habitation de Port-Royal",
+    "titleEn": "St. Croix Island & the Port-Royal Habitation",
+    "descFr": "Après le terrible hiver glacial de 1604 sur l’île Sainte-Croix, les pionniers bâtissent en 1605 l’Habitation en bois de Port-Royal grâce à l’alliance vitale du chef mi’kmaq Membertou.",
+    "descEn": "Following the brutal winter of 1604 on St. Croix Island, pioneers raised the timber Habitation at Port-Royal in 1605 in vital alliance with Mi'kmaq Grand Chief Membertou.",
+    "poster": "S-99/S99-11-instruments-navigation-cartographie-anci.jpg",
+    "slides": [
+      "S-99/S99-11-instruments-navigation-cartographie-anci.jpg",
+      "S-99/S99-01-etablissement-cotier-acadie-primitive-mo.jpg",
+      "S-99/S99-02-rencontre-entre-colons-europeens-chefs-a.jpg"
+    ]
+  },
+  {
+    "id": "S-110",
+    "slug": "ur-babylone-calame",
+    "year": -1750,
+    "dur": "01:41",
+    "hasEn": 0,
+    "badgeFr": "Mésopotamie · v. 1750 av. J.-C.",
+    "badgeEn": "Mesopotamia · c. 1750 BCE",
+    "placeFr": "Ur & Babylone",
+    "placeEn": "Ur & Babylon, Euphrates Plain",
+    "titleFr": "Ur et Babylone · Le calame, l’argile et les premières lois",
+    "titleEn": "Ur & Babylon: Reed Stylus, Clay & Early Law",
+    "descFr": "Entre le Tigre et l’Euphrate, les scribes impriment les coins du cunéiforme au calame de roseau dans l’argile humide avant que les 282 lois d’Hammurabi ne soient gravées dans le basalte noir.",
+    "descEn": "Across Mesopotamia's alluvial plains, scribes pressed bevel-cut reeds into wet clay tablets and carved Hammurabi's 282 laws onto a black basalt stele.",
+    "poster": "S-110/S110-07-stele-basalte-noir-code-dhammurabi-dress.jpg",
+    "slides": [
+      "S-110/S110-07-stele-basalte-noir-code-dhammurabi-dress.jpg",
+      "S-110/S110-01-plaine-alluviale-leuphrate-2050-av-j.jpg",
+      "S-110/S110-02-roi-hammurabi-babylone-v-1750-av.jpg"
+    ]
+  },
+  {
+    "id": "S-111",
+    "slug": "athenes-kleroterion-machine",
+    "year": -350,
+    "dur": "01:43",
+    "hasEn": 0,
+    "badgeFr": "Athènes classique · IVe s. av. J.-C.",
+    "badgeEn": "Classical Athens · 4th c. BCE",
+    "placeFr": "Agora d’Athènes",
+    "placeEn": "Agora of Athens, Greece",
+    "titleFr": "Athènes · Le Kleroterion, la machine en marbre de la démocratie",
+    "titleEn": "Athens: The Kleroterion Marble Democracy Machine",
+    "descFr": "Chaque matin sur l’Agora d’Athènes, les citoyens glissent leur plaquette dans les fentes en marbre du kleroterion, où la chute aléatoire de billes blanches et noires désigne les jurés sans corruption possible.",
+    "descEn": "Each morning on the Athenian Agora, citizens inserted bronze tickets into the slotted marble kleroterion, where falling white and black balls selected jurors incorruptibly.",
+    "poster": "S-111/S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
+    "slides": [
+      "S-111/S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
+      "S-111/S111-01-lagora-dathenes-laube-ive-siecle-av.jpg",
+      "S-111/S111-02-citoyens-atheniens-toutes-conditions-pre.jpg"
     ]
   },
   {
@@ -325,7 +409,7 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Basculement · Printemps 1453",
     "badgeEn": "Spring 1453",
-    "placeFr": "Murailles théodosiennes et Corne d",
+    "placeFr": "Murailles théodosiennes et Corne d’Or",
     "placeEn": "Theodosian Walls, Constantinople",
     "titleFr": "Chute de Constantinople",
     "titleEn": "1453: The Walls of Constantinople",
@@ -342,7 +426,7 @@ var EPS=[
 window.PE_LATEST_EPISODES=EPS;
 function isEn(){return typeof lang!=='undefined'&&lang==='en';}
 function fmtYr(y,en){return y<0?(Math.abs(y)+(en?' BCE':' av. J.-C.')):String(y);}
-function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261213c';}
+function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219002753';}
 function byId(id){return document.getElementById(id);}
 function syncHeaders(){
   var epS=byId('latestEpisodesSection'),qzS=byId('interactiveQuizSection');
