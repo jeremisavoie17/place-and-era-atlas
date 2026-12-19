@@ -21431,6 +21431,8 @@ window.openBanqueSubjectModal = function openBanqueSubjectModal(code) {
     selectPlaceAndOpenManuscript(s.linkedPlaceId);
     return;
   }
+  const directEsc = (typeof window.peGetEscaleUrl === 'function') ? window.peGetEscaleUrl(s.code) : null;
+  if (directEsc) { window.location.href = directEsc; return; }
   const modal = document.getElementById('banquePreviewModal');
   if (!modal) return;
   const voteKey = s.code;
@@ -21529,7 +21531,7 @@ renderEditorialDirectory = window.renderEditorialDirectory = function renderEdit
           <div>${sHero}<div onclick="openBanqueSubjectModal('${s.code}')" class="cursor-pointer p-5 space-y-2.5">
             <div class="flex items-center justify-between gap-2">
               <span class="px-2.5 py-0.5 rounded-full bg-[#23170e] text-[#dfc17b] text-[10px] font-engraved font-bold uppercase tracking-wider">${s.code}</span>
-              <span class="px-2.5 py-0.5 rounded-full bg-[#eadec8] border border-[#9e7330]/40 text-[#5c4e41] text-[10px] font-bold uppercase tracking-wider">${lang === 'fr' ? 'En préparation' : 'In Studio Queue'}</span>
+              ${(Array.isArray(window.PE_LATEST_EPISODES) && window.PE_LATEST_EPISODES.some(e => String(e.id || '').toUpperCase() === String(s.code || '').toUpperCase())) ? `<span class="px-2.5 py-0.5 rounded-full bg-[#8b261d] border border-[#dfc17b]/60 text-[#fbf4e4] text-[10px] font-engraved font-bold uppercase tracking-wider">\u25b6 ${lang === 'fr' ? 'Film & Chronique' : 'Film & Chronicle'}</span>` : `<span class="px-2.5 py-0.5 rounded-full bg-[#23170e]/15 border border-[#9e7330]/45 text-[#523922] text-[10px] font-engraved font-bold uppercase tracking-wider">\u2726 ${lang === 'fr' ? 'Chronique & Codex' : 'Chronicle & Codex'}</span>`}
             </div>
             <div class="text-[10px] uppercase tracking-wider font-bold text-[#8b2e24]">${s.collection}</div>
             <h3 class="font-engraved font-bold text-lg text-[#1c1108] leading-snug">${s.title}</h3>
@@ -21538,7 +21540,7 @@ renderEditorialDirectory = window.renderEditorialDirectory = function renderEdit
           </div></div>
           <div class="px-4 py-3 bg-[#eadec8]/65 border-t border-[#241b15]/10 flex items-center justify-between">
             <button onclick="openBanqueSubjectModal('${s.code}')" class="text-xs font-bold text-[#23170e] hover:text-[#8b2e24] transition-colors">
-              ${lang === 'fr' ? 'Voir la fiche studio →' : 'View Studio Brief →'}
+              ${(Array.isArray(window.PE_LATEST_EPISODES) && window.PE_LATEST_EPISODES.some(e => String(e.id || '').toUpperCase() === String(s.code || '').toUpperCase())) ? (lang === 'fr' ? '\u25b6 Voir le film & la chronique \u2192' : '\u25b6 Watch Film & Chronicle \u2192') : (lang === 'fr' ? 'Explorer la chronique \u2192' : 'Explore Chronicle \u2192')}
             </button>
             <button onclick="toggleHeartVote('${s.code}')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#8b2e24]/35 text-xs font-bold transition-all ${
               hv.voted ? 'bg-[#8b2e24] text-[#fbf7ef]' : 'bg-[#fbf7ef] text-[#8b2e24] hover:bg-[#8b2e24] hover:text-[#fbf7ef]'
@@ -21611,6 +21613,8 @@ executeBestMatchSearch = window.executeBestMatchSearch = function executeBestMat
   }
   const bankHit = BANQUE_SUJETS.find(s => normalizeStr([s.code, s.title, s.question, s.site, s.eraPlace].join(' ')).includes(q));
   if (bankHit) {
+    const escU = (typeof window.peGetEscaleUrl === 'function') ? window.peGetEscaleUrl(bankHit.code) : null;
+    if (escU) { window.location.href = escU; return; }
     openBanqueSubjectModal(bankHit.code);
     return;
   }
@@ -21873,7 +21877,7 @@ function renderIllustratedBanqueCard(s) {
         </div>
         <div class="px-4 py-3 bg-[#eadec8]/65 border-t border-[#241b15]/10 flex items-center justify-between">
           <button onclick="openBanqueSubjectModal('${s.code}')" class="text-xs font-bold text-[#23170e] hover:text-[#8b2e24] transition-colors">
-            ${lang === 'fr' ? 'Voir la fiche studio \u2192' : 'View Studio Brief \u2192'}
+            ${(Array.isArray(window.PE_LATEST_EPISODES) && window.PE_LATEST_EPISODES.some(e => String(e.id || '').toUpperCase() === String(s.code || '').toUpperCase())) ? (lang === 'fr' ? '\u25b6 Voir le film & la chronique \u2192' : '\u25b6 Watch Film & Chronicle \u2192') : (lang === 'fr' ? 'Explorer la chronique \u2192' : 'Explore Chronicle \u2192')}
           </button>
           <button onclick="toggleHeartVote('${s.code}')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-[#8b2e24]/35 text-xs font-bold transition-all ${
             hv.voted ? 'bg-[#8b2e24] text-[#fbf7ef]' : 'bg-[#fbf7ef] text-[#8b2e24] hover:bg-[#8b2e24] hover:text-[#fbf7ef]'

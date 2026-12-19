@@ -1,4 +1,4 @@
-/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (32 EPISODES) */
+/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (53 EPISODES) */
 (function(){
 var R2='https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/episodes/',MS='media/sujets/',kbTimer=null,showAll=false;
 var EPS=[
@@ -673,12 +673,453 @@ var EPS=[
       "S-30/S30-01-fabrication-terrain-boulets-pierre-spher.jpg",
       "S-30/S30-02-mise-position-colossale-bombarde-bronze.jpg"
     ]
+  },
+  {
+    "id": "S-01",
+    "slug": "craco",
+    "year": 1960,
+    "dur": "01:57",
+    "hasEn": 0,
+    "badgeFr": "Craco, Basilicate · v. 1960",
+    "badgeEn": "Craco, Basilicate · v. 1960",
+    "placeFr": "Craco",
+    "placeEn": "Craco",
+    "titleFr": "Craco",
+    "titleEn": "Craco",
+    "descFr": "Érigé autour d'une tour normande du onzième siècle en Basilicate, Craco domine des collines de blé et d'oliviers mais repose sur des ravines d'argile friable appelées calanchi.",
+    "descEn": "Érigé autour d'une tour normande du onzième siècle en Basilicate, Craco domine des collines de blé et d'oliviers mais repose sur des ravines d'argile friable appelées calanchi.",
+    "poster": "S-01/S01-03-intervention-carabiniers-ouvriers-lors-g.jpg",
+    "slides": [
+      "S-01/S01-03-intervention-carabiniers-ouvriers-lors-g.jpg",
+      "S-01/S01-01-geologues-etudiant-terrains-instables-en.jpg",
+      "S-01/S01-02-travaux-consolidation-manuelle-structure.jpg"
+    ]
+  },
+  {
+    "id": "S-02",
+    "slug": "hashima",
+    "year": 1962,
+    "dur": "01:40",
+    "hasEn": 0,
+    "badgeFr": "Hashima, Nagasaki · v. 1962",
+    "badgeEn": "Hashima, Nagasaki · v. 1962",
+    "placeFr": "Hashima (Gunkanjima)",
+    "placeEn": "Hashima (Gunkanjima)",
+    "titleFr": "Hashima",
+    "titleEn": "Hashima",
+    "descFr": "Suivre un trajet du logement aux lieux de travail et de vie collective à Hashima.",
+    "descEn": "Suivre un trajet du logement aux lieux de travail et de vie collective à Hashima.",
+    "poster": "S-02/S02-04-forteresse-beton-hashima-symbole-expansi.jpg",
+    "slides": [
+      "S-02/S02-04-forteresse-beton-hashima-symbole-expansi.jpg",
+      "S-02/S02-01-mineurs-fond-se-deplacent-installations.jpg",
+      "S-02/S02-02-ouvriers-consolident-infrastructures-ile.jpg"
+    ]
+  },
+  {
+    "id": "S-07",
+    "slug": "centralia",
+    "year": 1962,
+    "dur": "02:05",
+    "hasEn": 0,
+    "badgeFr": "Pennsylvanie · 1962",
+    "badgeEn": "Pennsylvanie · 1962",
+    "placeFr": "Centralia",
+    "placeEn": "Centralia",
+    "titleFr": "Centralia",
+    "titleEn": "Centralia",
+    "descFr": "Fondée au dix-neuvième siècle en Pennsylvanie sur un immense gisement d'anthracite, Centralia prospère avec deux mille habitants au-dessus d'un labyrinthe de galeries minières abandonnées.",
+    "descEn": "Fondée au dix-neuvième siècle en Pennsylvanie sur un immense gisement d'anthracite, Centralia prospère avec deux mille habitants au-dessus d'un labyrinthe de galeries minières abandonnées.",
+    "poster": "S-07/S07-01-section-route-61-detruite-chaleur-intens.jpg",
+    "slides": [
+      "S-07/S07-01-section-route-61-detruite-chaleur-intens.jpg",
+      "S-07/S07-02-travail-soutenement-bois-galeries-etroit.jpg",
+      "S-07/S07-03-events-ventilation-installes-evacuer-gaz.jpg"
+    ]
+  },
+  {
+    "id": "S-08",
+    "slug": "oradour-sur-glane",
+    "year": 1938,
+    "dur": "01:38",
+    "hasEn": 0,
+    "badgeFr": "Limousin, France · v. 1938",
+    "badgeEn": "Limousin, France · v. 1938",
+    "placeFr": "Haute-Vienne",
+    "placeEn": "Haute-Vienne",
+    "titleFr": "Oradour-sur-Glane",
+    "titleEn": "Oradour-sur-Glane",
+    "descFr": "Suivre le parcours commémoratif d’Oradour à partir d’archives et de témoignages documentés.",
+    "descEn": "Suivre le parcours commémoratif d’Oradour à partir d’archives et de témoignages documentés.",
+    "poster": "S-08/S08-02-vue-oradour-glane-1938-montrant-ses.jpg",
+    "slides": [
+      "S-08/S08-02-vue-oradour-glane-1938-montrant-ses.jpg",
+      "S-08/S08-01-forgeron-faconne-outils-fer-forge-main.jpg",
+      "S-08/S08-03-vie-quotidienne-animee-rue-principale-vi.jpg"
+    ]
+  },
+  {
+    "id": "S-09",
+    "slug": "humberstone",
+    "year": 1935,
+    "dur": "01:37",
+    "hasEn": 0,
+    "badgeFr": "Atacama, Chili · v. 1935",
+    "badgeEn": "Atacama, Chili · v. 1935",
+    "placeFr": "Oficina Salitrera Humberstone",
+    "placeEn": "Oficina Salitrera Humberstone",
+    "titleFr": "Humberstone",
+    "titleEn": "Humberstone",
+    "descFr": "Suivre un trajet à Humberstone entre logement, lieu de travail et services du village.",
+    "descEn": "Suivre un trajet à Humberstone entre logement, lieu de travail et services du village.",
+    "poster": "S-09/S09-05-ville-humberstone-centre-nevralgique-ind.jpg",
+    "slides": [
+      "S-09/S09-05-ville-humberstone-centre-nevralgique-ind.jpg",
+      "S-09/S09-01-infrastructures-hydrauliques-reservoirs.jpg",
+      "S-09/S09-02-reseau-wagonnets-rails-servant-transport.jpg"
+    ]
+  },
+  {
+    "id": "S-10",
+    "slug": "kolmanskop",
+    "year": 1910,
+    "dur": "01:46",
+    "hasEn": 0,
+    "badgeFr": "Namibie · v. 1910-1950",
+    "badgeEn": "Namibie · v. 1910-1950",
+    "placeFr": "Kolmanskop",
+    "placeEn": "Kolmanskop",
+    "titleFr": "Kolmanskop",
+    "titleEn": "Kolmanskop",
+    "descFr": "En dix-neuf cent huit, lorsqu'un cheminot ramasse un diamant brut dans le sable près de Lüderitz, des centaines de prospecteurs bâtissent Kolmanskop au cœur du Namib balayé par les vents.",
+    "descEn": "En dix-neuf cent huit, lorsqu'un cheminot ramasse un diamant brut dans le sable près de Lüderitz, des centaines de prospecteurs bâtissent Kolmanskop au cœur du Namib balayé par les vents.",
+    "poster": "S-10/S10-06-interieurs-rudimentaires-kolmanskop-colo.jpg",
+    "slides": [
+      "S-10/S10-06-interieurs-rudimentaires-kolmanskop-colo.jpg",
+      "S-10/S10-01-dunes-balayees-vent-reg-caillouteux-dese.jpg",
+      "S-10/S10-02-avril-1908-luderitz-cheminot-zacharias-l.jpg"
+    ]
+  },
+  {
+    "id": "S-11",
+    "slug": "pompei",
+    "year": 60,
+    "dur": "01:56",
+    "hasEn": 0,
+    "badgeFr": "Campagne romaine, Pompéi · Ier siècle de n. è.",
+    "badgeEn": "Campagne romaine, Pompéi · Ier siècle de n. è.",
+    "placeFr": "Pompéi",
+    "placeEn": "Pompéi",
+    "titleFr": "Pompéi",
+    "titleEn": "Pompéi",
+    "descFr": "Au premier siècle en Campanie, Pompéi bouillonne d'ateliers, de boulangeries et de comptoirs de rue le long de voies pavées de basalte traversées par de hauts blocs-passages pour piétons.",
+    "descEn": "Au premier siècle en Campanie, Pompéi bouillonne d'ateliers, de boulangeries et de comptoirs de rue le long de voies pavées de basalte traversées par de hauts blocs-passages pour piétons.",
+    "poster": "S-11/S11-04-rue-commercante-animee-pompei-ses-passag.jpg",
+    "slides": [
+      "S-11/S11-04-rue-commercante-animee-pompei-ses-passag.jpg",
+      "S-11/S11-01-entretien-canalisations-plomb-sein-caste.jpg",
+      "S-11/S11-02-peintres-romains-appliquent-pigments-col.jpg"
+    ]
+  },
+  {
+    "id": "S-12",
+    "slug": "lignes-nazca",
+    "year": 200,
+    "dur": "01:41",
+    "hasEn": 0,
+    "badgeFr": "Pérou · v. 200 de n. è.",
+    "badgeEn": "Pérou · v. 200 de n. è.",
+    "placeFr": "Pampa de Nazca",
+    "placeEn": "Pampa de Nazca",
+    "titleFr": "Les lignes de Nazca",
+    "titleEn": "Les lignes de Nazca",
+    "descFr": "Passer d’un détail au sol à la vue aérienne, puis montrer un tracé à l’échelle.",
+    "descEn": "Passer d’un détail au sol à la vue aérienne, puis montrer un tracé à l’échelle.",
+    "poster": "S-12/S12-07-creation-minutieuse-immenses-geoglyphes.jpg",
+    "slides": [
+      "S-12/S12-07-creation-minutieuse-immenses-geoglyphes.jpg",
+      "S-12/S12-01-travail-collectif-degagement-pierres-som.jpg",
+      "S-12/S12-02-utilisation-piquets-bois-cordes-assurer.jpg"
+    ]
+  },
+  {
+    "id": "S-13",
+    "slug": "derinkuyu",
+    "year": 1200,
+    "dur": "01:56",
+    "hasEn": 0,
+    "badgeFr": "Cappadoce · Époque byzantine",
+    "badgeEn": "Cappadoce · Époque byzantine",
+    "placeFr": "Derinkuyu",
+    "placeEn": "Derinkuyu",
+    "titleFr": "Derinkuyu",
+    "titleEn": "Derinkuyu",
+    "descFr": "En Cappadoce, sous un plateau de tuf volcanique tendre, les communautés d'époque byzantine agrandissent un labyrinthe de dix-huit niveaux reliés aux maisons du village pour se mettre à l'abri lors des incursion",
+    "descEn": "En Cappadoce, sous un plateau de tuf volcanique tendre, les communautés d'époque byzantine agrandissent un labyrinthe de dix-huit niveaux reliés aux maisons du village pour se mettre à l'abri lors des incursion",
+    "poster": "S-13/S13-05-habitants-leurs-troupeaux-animent-abords.jpg",
+    "slides": [
+      "S-13/S13-05-habitants-leurs-troupeaux-animent-abords.jpg",
+      "S-13/S13-01-plateau-cappadoce-surface-parseme-ouvert.jpg",
+      "S-13/S13-02-mineurs-creusent-tuf-volcanique-aide-pic.jpg"
+    ]
+  },
+  {
+    "id": "S-15",
+    "slug": "pripyat",
+    "year": 1986,
+    "dur": "02:02",
+    "hasEn": 0,
+    "badgeFr": "Ukraine · 1986",
+    "badgeEn": "Ukraine · 1986",
+    "placeFr": "Pripyat",
+    "placeEn": "Pripyat",
+    "titleFr": "Pripyat",
+    "titleEn": "Pripyat",
+    "descFr": "Fondée en dix-neuf cent soixante-dix en Ukraine au bord de la rivière Pripiat, la jeune cité atomique offre avenues arborées, palais de la culture, piscine et parc d'attractions aux familles d'ingénieurs.",
+    "descEn": "Fondée en dix-neuf cent soixante-dix en Ukraine au bord de la rivière Pripiat, la jeune cité atomique offre avenues arborées, palais de la culture, piscine et parc d'attractions aux familles d'ingénieurs.",
+    "poster": "S-15/S15-01-promenade-paisible-habitants-avenues-arb.jpg",
+    "slides": [
+      "S-15/S15-01-promenade-paisible-habitants-avenues-arb.jpg",
+      "S-15/S15-02-entraineur-donnant-consignes-jeunes-nage.jpg",
+      "S-15/S15-03-famille-ukrainienne-partage-repas-tradit.jpg"
+    ]
+  },
+  {
+    "id": "S-16",
+    "slug": "naufrage-endurance",
+    "year": 1914,
+    "dur": "01:48",
+    "hasEn": 0,
+    "badgeFr": "Antarctique · 1914–1916",
+    "badgeEn": "Antarctique · 1914–1916",
+    "placeFr": "Mer de Weddell et île de l'Éléphan",
+    "placeEn": "Mer de Weddell et île de l'Éléphan",
+    "titleFr": "Le naufrage de l'Endurance",
+    "titleEn": "Le naufrage de l'Endurance",
+    "descFr": "En janvier dix-neuf cent quinze, le trois-mâts en chêne et pin Endurance est pris au piège des glaces dérivantes de la mer de Weddell, avant d'être broyé par la pression de la banquise dix mois plus tard.",
+    "descEn": "En janvier dix-neuf cent quinze, le trois-mâts en chêne et pin Endurance est pris au piège des glaces dérivantes de la mer de Weddell, avant d'être broyé par la pression de la banquise dix mois plus tard.",
+    "poster": "S-16/S16-01-janvier-1915-trois-mats-bois-endurance.jpg",
+    "slides": [
+      "S-16/S16-01-janvier-1915-trois-mats-bois-endurance.jpg",
+      "S-16/S16-02-ernest-shackleton-capitaine-frank-worsle.jpg",
+      "S-16/S16-03-equipage-endurance-tente-liberer-navire.jpg"
+    ]
+  },
+  {
+    "id": "S-17",
+    "slug": "bibliotheque-ashurbanipal",
+    "year": -650,
+    "dur": "01:47",
+    "hasEn": 0,
+    "badgeFr": "Mésopotamie · v. 650 av. n. è.",
+    "badgeEn": "Mésopotamie · v. 650 av. n. è.",
+    "placeFr": "Palais Nord",
+    "placeEn": "Palais Nord",
+    "titleFr": "La bibliothèque d'Ashurbanipal",
+    "titleEn": "La bibliothèque d'Ashurbanipal",
+    "descFr": "Suivre une tablette de sa fabrication à sa lecture moderne, en montrant ce que révèlent ses traces.",
+    "descEn": "Suivre une tablette de sa fabrication à sa lecture moderne, en montrant ce que révèlent ses traces.",
+    "poster": "S-17/S17-06-bibliotheque-royale-ashurbanipal-ninive.jpg",
+    "slides": [
+      "S-17/S17-06-bibliotheque-royale-ashurbanipal-ninive.jpg",
+      "S-17/S17-01-souverain-assyrien-consulte-archives-imp.jpg",
+      "S-17/S17-02-classement-rigoureux-textes-administrati.jpg"
+    ]
+  },
+  {
+    "id": "S-18",
+    "slug": "mecanisme-anticythere",
+    "year": -150,
+    "dur": "01:53",
+    "hasEn": 0,
+    "badgeFr": "Grèce · IIe–Ier siècle av. n. è.",
+    "badgeEn": "Grèce · IIe–Ier siècle av. n. è.",
+    "placeFr": "Épave d'Anticythère",
+    "placeEn": "Épave d'Anticythère",
+    "titleFr": "Le mécanisme d'Anticythère",
+    "titleEn": "Le mécanisme d'Anticythère",
+    "descFr": "Vers cent avant notre ère, dans les ateliers astronomiques de Rhodes ou Syracuse héritiers d'Archimède, des horlogers grecs assemblent un calculateur analogique avant que son navire ne sombre près d'Anticythère",
+    "descEn": "Vers cent avant notre ère, dans les ateliers astronomiques de Rhodes ou Syracuse héritiers d'Archimède, des horlogers grecs assemblent un calculateur analogique avant que son navire ne sombre près d'Anticythère",
+    "poster": "S-18/S18-04-mecanisme-anticythere-assemble-revele-se.jpg",
+    "slides": [
+      "S-18/S18-04-mecanisme-anticythere-assemble-revele-se.jpg",
+      "S-18/S18-01-artisan-grec-grave-minutieusement-cadran.jpg",
+      "S-18/S18-02-mecanicien-rhodes-taille-roues-dentees-t.jpg"
+    ]
+  },
+  {
+    "id": "S-19",
+    "slug": "bagan",
+    "year": 1170,
+    "dur": "01:43",
+    "hasEn": 0,
+    "badgeFr": "Plaine de Bagan, Myanmar · XIe-XIIIe s. (v. 1170)",
+    "badgeEn": "Plaine de Bagan, Myanmar · XIe-XIIIe s. (v. 1170)",
+    "placeFr": "Boucle de l'Irrawaddy",
+    "placeEn": "Boucle de l'Irrawaddy",
+    "titleFr": "Bagan",
+    "titleEn": "Bagan",
+    "descFr": "Passer d’une vue d’ensemble à deux édifices, puis relier leur plan aux pratiques documentées.",
+    "descEn": "Passer d’une vue d’ensemble à deux édifices, puis relier leur plan aux pratiques documentées.",
+    "poster": "S-19/S19-10-brume-matinale-plaine-bagan-revelant-amp.jpg",
+    "slides": [
+      "S-19/S19-10-brume-matinale-plaine-bagan-revelant-amp.jpg",
+      "S-19/S19-01-moines-architectes-etudient-plans-constr.jpg",
+      "S-19/S19-02-ouvriers-moines-installant-ornements-ter.jpg"
+    ]
+  },
+  {
+    "id": "S-20",
+    "slug": "village-tyneham",
+    "year": 1943,
+    "dur": "01:50",
+    "hasEn": 0,
+    "badgeFr": "Tyneham, Dorset, Angleterre · 1943",
+    "badgeEn": "Tyneham, Dorset, Angleterre · 1943",
+    "placeFr": "Tyneham",
+    "placeEn": "Tyneham",
+    "titleFr": "Le village de Tyneham",
+    "titleEn": "Le village de Tyneham",
+    "descFr": "Niché dans un vallon verdoyant du Dorset face à la Manche, Tyneham vit paisiblement depuis des siècles de pêche, d'élevage de moutons et de chaumières en pierre de Purbeck.",
+    "descEn": "Niché dans un vallon verdoyant du Dorset face à la Manche, Tyneham vit paisiblement depuis des siècles de pêche, d'élevage de moutons et de chaumières en pierre de Purbeck.",
+    "poster": "S-20/S20-02-berger-guide-son-troupeau-moutons-traver.jpg",
+    "slides": [
+      "S-20/S20-02-berger-guide-son-troupeau-moutons-traver.jpg",
+      "S-20/S20-01-vallon-cotier-tyneham-dorset-lete.jpg",
+      "S-20/S20-03-interieur-cottage-tyneham-avant-evacuati.jpg"
+    ]
+  },
+  {
+    "id": "S-21",
+    "slug": "revolution-bolchevique",
+    "year": 1917,
+    "dur": "01:41",
+    "hasEn": 0,
+    "badgeFr": "Petrograd, Russie · 1917-1920",
+    "badgeEn": "Petrograd, Russie · 1917-1920",
+    "placeFr": "Petrograd (Usine Poutilov & Smolny",
+    "placeEn": "Petrograd (Usine Poutilov & Smolny",
+    "titleFr": "Révolution bolchevique",
+    "titleEn": "Révolution bolchevique",
+    "descFr": "Suivre un ouvrier entre usine, soviet et rue sur une carte de Petrograd, puis comparer février et octobre.",
+    "descEn": "Suivre un ouvrier entre usine, soviet et rue sur une carte de Petrograd, puis comparer février et octobre.",
+    "poster": "S-21/S21-01-circulation-tramway-electrique-ancien-ru.jpg",
+    "slides": [
+      "S-21/S21-01-circulation-tramway-electrique-ancien-ru.jpg",
+      "S-21/S21-02-transport-marchandises-traineau-hippomob.jpg",
+      "S-21/S21-03-atelier-dimprimerie-petrograd-1917-ouvri.jpg"
+    ]
+  },
+  {
+    "id": "S-22",
+    "slug": "eglises-sous-regime",
+    "year": 1925,
+    "dur": "01:45",
+    "hasEn": 0,
+    "badgeFr": "URSS, Moscou & villages russes · 1925-1988",
+    "badgeEn": "URSS, Moscou & villages russes · 1925-1988",
+    "placeFr": "Moscou & villages russes",
+    "placeEn": "Moscou & villages russes",
+    "titleFr": "Églises sous le régime soviétique",
+    "titleEn": "Églises sous le régime soviétique",
+    "descFr": "Suivre le parcours d’un bâtiment sur trois plans datés et comparer les usages.",
+    "descEn": "Suivre le parcours d’un bâtiment sur trois plans datés et comparer les usages.",
+    "poster": "S-22/S22-07-espace-devotion-clandestine-amenage-fide.jpg",
+    "slides": [
+      "S-22/S22-07-espace-devotion-clandestine-amenage-fide.jpg",
+      "S-22/S22-01-collecte-cereales-eglise-orthodoxe-requi.jpg",
+      "S-22/S22-02-demontage-cloches-eglise-rurale-russe-re.jpg"
+    ]
+  },
+  {
+    "id": "S-23",
+    "slug": "mao-petit-livre",
+    "year": 1964,
+    "dur": "01:45",
+    "hasEn": 0,
+    "badgeFr": "Pékin & provinces, Chine · 1964-1972",
+    "badgeEn": "Pékin & provinces, Chine · 1964-1972",
+    "placeFr": "Imprimeries de Pékin & communes",
+    "placeEn": "Imprimeries de Pékin & communes",
+    "titleFr": "Mao et le Petit Livre rouge",
+    "titleEn": "Mao et le Petit Livre rouge",
+    "descFr": "Suivre un exemplaire de l’impression à la lecture collective, avec comparaison des éditions.",
+    "descEn": "Suivre un exemplaire de l’impression à la lecture collective, avec comparaison des éditions.",
+    "poster": "S-23/S23-06-deplacement-quotidien-citoyens-bicyclett.jpg",
+    "slides": [
+      "S-23/S23-06-deplacement-quotidien-citoyens-bicyclett.jpg",
+      "S-23/S23-01-conditionnement-empilement-editions-peti.jpg",
+      "S-23/S23-02-composition-manuelle-caracteres-mobiles.jpg"
+    ]
+  },
+  {
+    "id": "S-24",
+    "slug": "grand-bond-avant",
+    "year": 1958,
+    "dur": "01:43",
+    "hasEn": 0,
+    "badgeFr": "Henan & Shanxi, Chine · 1958-1961",
+    "badgeEn": "Henan & Shanxi, Chine · 1958-1961",
+    "placeFr": "Communes populaires rurales",
+    "placeEn": "Communes populaires rurales",
+    "titleFr": "Grand Bond en avant",
+    "titleEn": "Grand Bond en avant",
+    "descFr": "Suivre le grain du champ aux registres et rendre visibles les écarts entre déclarations et récoltes.",
+    "descEn": "Suivre le grain du champ aux registres et rendre visibles les écarts entre déclarations et récoltes.",
+    "poster": "S-24/S24-11-organisation-collective-travaux-agricole.jpg",
+    "slides": [
+      "S-24/S24-11-organisation-collective-travaux-agricole.jpg",
+      "S-24/S24-01-travaux-communautaires-ruraux-eriger-bar.jpg",
+      "S-24/S24-02-mobilisation-paysanne-massive-transporta.jpg"
+    ]
+  },
+  {
+    "id": "S-25",
+    "slug": "revolution-culturelle-chinoise",
+    "year": 1966,
+    "dur": "01:46",
+    "hasEn": 0,
+    "badgeFr": "Pékin & Campagnes, Chine · 1966-1976",
+    "badgeEn": "Pékin & Campagnes, Chine · 1966-1976",
+    "placeFr": "Universités & villages ruraux",
+    "placeEn": "Universités & villages ruraux",
+    "titleFr": "Révolution culturelle chinoise",
+    "titleEn": "Révolution culturelle chinoise",
+    "descFr": "Suivre une école et un objet culturel à travers témoignages et archives datées.",
+    "descEn": "Suivre une école et un objet culturel à travers témoignages et archives datées.",
+    "poster": "S-25/S25-05-jeunes-gens-attente-quai-gare-rurale.jpg",
+    "slides": [
+      "S-25/S25-05-jeunes-gens-attente-quai-gare-rurale.jpg",
+      "S-25/S25-01-arrivee-massive-jeunes-instruits-gare-ru.jpg",
+      "S-25/S25-02-scene-quai-animee-locomotive-vapeur-tran.jpg"
+    ]
+  },
+  {
+    "id": "S-26",
+    "slug": "revolution-francaise",
+    "year": 1789,
+    "dur": "01:44",
+    "hasEn": 0,
+    "badgeFr": "Paris & Versailles, France · 1789-1793",
+    "badgeEn": "Paris & Versailles, France · 1789-1793",
+    "placeFr": "Salle du Jeu de Paume & Paris",
+    "placeEn": "Salle du Jeu de Paume & Paris",
+    "titleFr": "Révolution française",
+    "titleEn": "Révolution française",
+    "descFr": "Partir d’un panier et d’un cahier de doléances puis comparer prix et salaire journalier.",
+    "descEn": "Partir d’un panier et d’un cahier de doléances puis comparer prix et salaire journalier.",
+    "poster": "S-26/S26-07-citoyens-delegues-se-rassemblent-1789-de.jpg",
+    "slides": [
+      "S-26/S26-07-citoyens-delegues-se-rassemblent-1789-de.jpg",
+      "S-26/S26-01-1789-paris-patriotes-activent-presse-boi.jpg",
+      "S-26/S26-02-revolutionnaires-preparent-proclamations.jpg"
+    ]
   }
 ];
 window.PE_LATEST_EPISODES=EPS;
 function isEn(){return typeof lang!=='undefined'&&lang==='en';}
 function fmtYr(y,en){return y<0?(Math.abs(y)+(en?' BCE':' av. J.-C.')):String(y);}
-function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219020521';}
+function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219084723';}
 function byId(id){return document.getElementById(id);}
 function syncHeaders(){
   var epS=byId('latestEpisodesSection'),qzS=byId('interactiveQuizSection');
