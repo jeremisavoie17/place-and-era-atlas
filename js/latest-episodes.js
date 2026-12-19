@@ -1,4 +1,4 @@
-/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (95 EPISODES) */
+/* PLACE & ERA - CINEMATHEQUE VERTICALE R2 ADAPTATIVE (116 EPISODES) */
 (function(){
 var R2='https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/episodes/',MS='media/sujets/',kbTimer=null,showAll=false;
 var EPS=[
@@ -1996,12 +1996,453 @@ var EPS=[
       "S-71/S71-01-travail-minutieux-moines-horlogers-utili.jpg",
       "S-71/S71-02-moine-faconne-manuellement-engrenages-fe.jpg"
     ]
+  },
+  {
+    "id": "S-72",
+    "slug": "conservation-aliments",
+    "year": 1200,
+    "dur": "01:40",
+    "hasEn": 0,
+    "badgeFr": "Atlantique Nord · Époque moderne",
+    "badgeEn": "Atlantique Nord · Époque moderne",
+    "placeFr": "Bancs de Terre-Neuve et ports de B",
+    "placeEn": "Bancs de Terre-Neuve et ports de B",
+    "titleFr": "Conservation des aliments",
+    "titleEn": "Conservation des aliments",
+    "descFr": "Suivre le poisson du débarquement à la table dans deux filières, salage et froid.",
+    "descEn": "Suivre le poisson du débarquement à la table dans deux filières, salage et froid.",
+    "poster": "S-72/S72-07-debarquement-controle-cargaison-morue-sa.jpg",
+    "slides": [
+      "S-72/S72-07-debarquement-controle-cargaison-morue-sa.jpg",
+      "S-72/S72-01-nettoyage-habillage-immediat-morue-pont.jpg",
+      "S-72/S72-02-technique-traditionnelle-salage-vert-poi.jpg"
+    ]
+  },
+  {
+    "id": "S-73",
+    "slug": "effondrement-age-bronze",
+    "year": -1200,
+    "dur": "01:50",
+    "hasEn": 0,
+    "badgeFr": "Méditerranée orientale · v. 1200 av. J.-C.",
+    "badgeEn": "Méditerranée orientale · v. 1200 av. J.-C.",
+    "placeFr": "Ougarit",
+    "placeEn": "Ougarit",
+    "titleFr": "Effondrement de l’âge du bronze",
+    "titleEn": "Effondrement de l’âge du bronze",
+    "descFr": "Avant la crise, palais mycéniens, cités levantines comme Ougarit, empire hittite et Égypte dépendent d'un réseau maritime fragile mariant le cuivre de Chypre à l'étain venu d'Asie centrale.",
+    "descEn": "Avant la crise, palais mycéniens, cités levantines comme Ougarit, empire hittite et Égypte dépendent d'un réseau maritime fragile mariant le cuivre de Chypre à l'étain venu d'Asie centrale.",
+    "poster": "S-73/S73-03-port-ougarit-dockers-scribes-gerent-comm.jpg",
+    "slides": [
+      "S-73/S73-03-port-ougarit-dockers-scribes-gerent-comm.jpg",
+      "S-73/S73-01-atelier-fonderie-artisans-pesent-metaux.jpg",
+      "S-73/S73-02-effondrement-mur-cyclopeen-lors-seismes.jpg"
+    ]
+  },
+  {
+    "id": "S-74",
+    "slug": "mayas",
+    "year": 850,
+    "dur": "01:56",
+    "hasEn": 0,
+    "badgeFr": "Basses terres mayas · v. IIIe–IXe siècle",
+    "badgeEn": "Basses terres mayas · v. IIIe–IXe siècle",
+    "placeFr": "Tikal et Calakmul",
+    "placeEn": "Tikal et Calakmul",
+    "titleFr": "Mayas",
+    "titleEn": "Mayas",
+    "descFr": "À l'époque classique, entre le troisième et le neuvième siècle dans le Petén, le sol calcaire poreux absorbe aussitôt la pluie, laissant des dizaines de milliers d'habitants sans cours d'eau pendant cinq mois.",
+    "descEn": "À l'époque classique, entre le troisième et le neuvième siècle dans le Petén, le sol calcaire poreux absorbe aussitôt la pluie, laissant des dizaines de milliers d'habitants sans cours d'eau pendant cinq mois.",
+    "poster": "S-74/S74-06-esplanade-monumentale-stuc-rouge-tikal-c.jpg",
+    "slides": [
+      "S-74/S74-06-esplanade-monumentale-stuc-rouge-tikal-c.jpg",
+      "S-74/S74-01-ouvriers-mayas-extrayant-blocs-calcaire.jpg",
+      "S-74/S74-02-production-artisanale-chaux-calcination.jpg"
+    ]
+  },
+  {
+    "id": "S-75",
+    "slug": "angkor",
+    "year": 1250,
+    "dur": "01:54",
+    "hasEn": 0,
+    "badgeFr": "Angkor · v. IXe–XIIIe siècle",
+    "badgeEn": "Angkor · v. IXe–XIIIe siècle",
+    "placeFr": "Angkor",
+    "placeEn": "Angkor",
+    "titleFr": "Angkor",
+    "titleEn": "Angkor",
+    "descFr": "Entre le neuvième et le treizième siècle au nord du lac Tonlé Sap, les ingénieurs khmers transforment toute la plaine forestière en une immense machine hydraulique de canaux et de digues.",
+    "descEn": "Entre le neuvième et le treizième siècle au nord du lac Tonlé Sap, les ingénieurs khmers transforment toute la plaine forestière en une immense machine hydraulique de canaux et de digues.",
+    "poster": "S-75/S75-08-temple-angkor-wat-xiie-siecle-entoure.jpg",
+    "slides": [
+      "S-75/S75-08-temple-angkor-wat-xiie-siecle-entoure.jpg",
+      "S-75/S75-01-extraction-taille-gres-carrieres-monts-k.jpg",
+      "S-75/S75-02-artisans-khmers-pratiquant-fonte-bronze.jpg"
+    ]
+  },
+  {
+    "id": "S-76",
+    "slug": "vikings-groenland",
+    "year": 1350,
+    "dur": "01:52",
+    "hasEn": 0,
+    "badgeFr": "Groenland médiéval · v. Xe–XIVe siècle",
+    "badgeEn": "Groenland médiéval · v. Xe–XIVe siècle",
+    "placeFr": "Eystribyggð (Brattahlíð et Garðar)",
+    "placeEn": "Eystribyggð (Brattahlíð et Garðar)",
+    "titleFr": "Vikings du Groenland",
+    "titleEn": "Vikings du Groenland",
+    "descFr": "Fondés vers neuf cent quatre-vingt-cinq au fond des fjords abrités du sud du Groenland, les établissements nordiques prospèrent grâce aux pâturages d'été et au commerce très lucratif de l'ivoire de morse vers l",
+    "descEn": "Fondés vers neuf cent quatre-vingt-cinq au fond des fjords abrités du sud du Groenland, les établissements nordiques prospèrent grâce aux pâturages d'été et au commerce très lucratif de l'ivoire de morse vers l",
+    "poster": "S-76/S76-03-fermiere-nordique-s-occupe-betail-etable.jpg",
+    "slides": [
+      "S-76/S76-03-fermiere-nordique-s-occupe-betail-etable.jpg",
+      "S-76/S76-01-construction-habitation-traditionnelle-m.jpg",
+      "S-76/S76-02-commerce-ivoire-morse-ressource-precieus.jpg"
+    ]
+  },
+  {
+    "id": "S-77",
+    "slug": "civilisation-indus",
+    "year": -250,
+    "dur": "01:54",
+    "hasEn": 0,
+    "badgeFr": "Vallée de l'Indus · IIIe–IIe millénaire av. n. è.",
+    "badgeEn": "Vallée de l'Indus · IIIe–IIe millénaire av. n. è.",
+    "placeFr": "Mohenjo-daro et Harappa",
+    "placeEn": "Mohenjo-daro et Harappa",
+    "titleFr": "Civilisation de l’Indus",
+    "titleEn": "Civilisation de l’Indus",
+    "descFr": "Vers deux mille cinq cents avant notre ère, dans la vallée de l'Indus, les cités harappéennes s'organisent sur un plan quadrillé bâti en briques cuites de proportions strictement standardisées.",
+    "descEn": "Vers deux mille cinq cents avant notre ère, dans la vallée de l'Indus, les cités harappéennes s'organisent sur un plan quadrillé bâti en briques cuites de proportions strictement standardisées.",
+    "poster": "S-77/S77-07-vue-aerienne-mohenjo-daro-illustrant-urb.jpg",
+    "slides": [
+      "S-77/S77-07-vue-aerienne-mohenjo-daro-illustrant-urb.jpg",
+      "S-77/S77-01-bassin-portuaire-lothal-centre-nevralgiq.jpg",
+      "S-77/S77-02-gestion-stocks-cereales-grenier-mohenjo.jpg"
+    ]
+  },
+  {
+    "id": "S-78",
+    "slug": "nabateens",
+    "year": 1200,
+    "dur": "01:56",
+    "hasEn": 0,
+    "badgeFr": "Pétra et pays nabatéen · Antiquité",
+    "badgeEn": "Pétra et pays nabatéen · Antiquité",
+    "placeFr": "Pétra",
+    "placeEn": "Pétra",
+    "titleFr": "Nabatéens",
+    "titleEn": "Nabatéens",
+    "descFr": "Entre le premier siècle avant notre ère et le premier siècle après, Pétra contrôle les caravanes d'encens et de myrrhe d'Arabie au milieu de gorges arides menacées par de brutales crues éclair.",
+    "descEn": "Entre le premier siècle avant notre ère et le premier siècle après, Pétra contrôle les caravanes d'encens et de myrrhe d'Arabie au milieu de gorges arides menacées par de brutales crues éclair.",
+    "poster": "S-78/S78-05-vue-generale-petra-epoque-nabateenne-mon.jpg",
+    "slides": [
+      "S-78/S78-05-vue-generale-petra-epoque-nabateenne-mon.jpg",
+      "S-78/S78-01-hydrauliciens-nabateens-posant-canalisat.jpg",
+      "S-78/S78-02-ingenieurs-nabateens-inspectant-barrage.jpg"
+    ]
+  },
+  {
+    "id": "S-79",
+    "slug": "gobekli-tepe",
+    "year": -9500,
+    "dur": "01:50",
+    "hasEn": 0,
+    "badgeFr": "Anatolie · v. 9500 av. J.-C.",
+    "badgeEn": "Anatolie · v. 9500 av. J.-C.",
+    "placeFr": "Göbekli Tepe",
+    "placeEn": "Göbekli Tepe",
+    "titleFr": "Göbekli Tepe",
+    "titleEn": "Göbekli Tepe",
+    "descFr": "Au dixième millénaire avant notre ère, sur une crête calcaire de Haute-Mésopotamie dominant la plaine d'Harran, des groupes nomades se réunissent pour bâtir les enceintes circulaires de Göbekli Tepe.",
+    "descEn": "Au dixième millénaire avant notre ère, sur une crête calcaire de Haute-Mésopotamie dominant la plaine d'Harran, des groupes nomades se réunissent pour bâtir les enceintes circulaires de Göbekli Tepe.",
+    "poster": "S-79/S79-06-reunion-rituelle-sein-sanctuaire-neolith.jpg",
+    "slides": [
+      "S-79/S79-06-reunion-rituelle-sein-sanctuaire-neolith.jpg",
+      "S-79/S79-01-extraction-piliers-monolithiques-calcair.jpg",
+      "S-79/S79-02-transport-manuel-pilier-monolithique-enc.jpg"
+    ]
+  },
+  {
+    "id": "S-81",
+    "slug": "pueblo-bonito",
+    "year": 1050,
+    "dur": "01:48",
+    "hasEn": 0,
+    "badgeFr": "Nouveau-Mexique · v. 1050",
+    "badgeEn": "Nouveau-Mexique · v. 1050",
+    "placeFr": "Pueblo Bonito",
+    "placeEn": "Pueblo Bonito",
+    "titleFr": "Pueblo Bonito",
+    "titleEn": "Pueblo Bonito",
+    "descFr": "Entre huit cent cinquante et onze cent cinquante, dans un canyon aride du Nouveau-Mexique, les Ancêtres des Pueblos construisent Pueblo Bonito en demi-cercle orienté avec précision sur la course du soleil.",
+    "descEn": "Entre huit cent cinquante et onze cent cinquante, dans un canyon aride du Nouveau-Mexique, les Ancêtres des Pueblos construisent Pueblo Bonito en demi-cercle orienté avec précision sur la course du soleil.",
+    "poster": "S-81/S81-03-grand-complexe-hemicycle-pueblo-bonito-s.jpg",
+    "slides": [
+      "S-81/S81-03-grand-complexe-hemicycle-pueblo-bonito-s.jpg",
+      "S-81/S81-01-macons-ancestraux-erigeant-murs-gres-pue.jpg",
+      "S-81/S81-02-transport-manuel-poutres-pin-ponderosa-e.jpg"
+    ]
+  },
+  {
+    "id": "S-87",
+    "slug": "metepenagiag-barrages-saumon",
+    "year": 1500,
+    "dur": "01:54",
+    "hasEn": 0,
+    "badgeFr": "Miramichi, Canada · v. 1500",
+    "badgeEn": "Miramichi, Canada · v. 1500",
+    "placeFr": "Metepenagiag (Red Bank)",
+    "placeEn": "Metepenagiag (Red Bank)",
+    "titleFr": "Metepenagiag et les barrages à saumon mi'kmaq",
+    "titleEn": "Metepenagiag et les barrages à saumon mi'kmaq",
+    "descFr": "Ouvrir au ras de l'eau à la jonction des deux bras de la Miramichi, suivre l'entonnoir du barrage en pieux jusqu'aux claies de fumage et à l'intérieur du wigwam d'écorce.",
+    "descEn": "Ouvrir au ras de l'eau à la jonction des deux bras de la Miramichi, suivre l'entonnoir du barrage en pieux jusqu'aux claies de fumage et à l'intérieur du wigwam d'écorce.",
+    "poster": "S-87/S87-18-fabrication-artisanale-outils-peche-trad.jpg",
+    "slides": [
+      "S-87/S87-18-fabrication-artisanale-outils-peche-trad.jpg",
+      "S-87/S87-01-territoire-ancestral-metepenagiag-vallee.jpg",
+      "S-87/S87-02-vallee-miramichi-couverte-forets-denses.jpg"
+    ]
+  },
+  {
+    "id": "S-88",
+    "slug": "portages-ecorce-wolastoq",
+    "year": 1600,
+    "dur": "01:48",
+    "hasEn": 0,
+    "badgeFr": "Wolastoq, Canada · v. 1600",
+    "badgeEn": "Wolastoq, Canada · v. 1600",
+    "placeFr": "Grand-Sault (Malabeam) et vallée d",
+    "placeEn": "Grand-Sault (Malabeam) et vallée d",
+    "titleFr": "Les portages d'écorce du Wolastoq",
+    "titleEn": "Les portages d'écorce du Wolastoq",
+    "descFr": "Partir de la récolte printanière de l'écorce de bouleau blanc, suivre la couture aux racines d'épinette, puis accompagner une famille franchissant le grand portage de Grand-Sault.",
+    "descEn": "Partir de la récolte printanière de l'écorce de bouleau blanc, suivre la couture aux racines d'épinette, puis accompagner une famille franchissant le grand portage de Grand-Sault.",
+    "poster": "S-88/S88-17-flottille-canots-ecorce-progressant-voie.jpg",
+    "slides": [
+      "S-88/S88-17-flottille-canots-ecorce-progressant-voie.jpg",
+      "S-88/S88-01-bassin-fleuve-wolastoq-voie-communicatio.jpg",
+      "S-88/S88-02-chefs-clan-planifient-deplacements-estiv.jpg"
+    ]
+  },
+  {
+    "id": "S-89",
+    "slug": "anse-meadows-forge",
+    "year": 1021,
+    "dur": "02:03",
+    "hasEn": 0,
+    "badgeFr": "Terre-Neuve · v. 1021",
+    "badgeEn": "Terre-Neuve · v. 1021",
+    "placeFr": "L'Anse aux Meadows",
+    "placeEn": "L'Anse aux Meadows",
+    "titleFr": "L'Anse aux Meadows · La forge de tourbe",
+    "titleEn": "L'Anse aux Meadows · La forge de tourbe",
+    "descFr": "Partir d'un rivet de fer rouillé et d'une noix de caryer retrouvés dans la tourbe, reconstruire les maisons de mottes herbeuses, puis montrer la coulée du fer des marais.",
+    "descEn": "Partir d'un rivet de fer rouillé et d'une noix de caryer retrouvés dans la tourbe, reconstruire les maisons de mottes herbeuses, puis montrer la coulée du fer des marais.",
+    "poster": "S-89/S89-06-village-tourbe-reconstitue-anse-meadows.jpg",
+    "slides": [
+      "S-89/S89-06-village-tourbe-reconstitue-anse-meadows.jpg",
+      "S-89/S89-01-artisans-faconnant-main-embarcation-bois.jpg",
+      "S-89/S89-02-construction-entretien-bateaux-bois-riva.jpg"
+    ]
+  },
+  {
+    "id": "S-90",
+    "slug": "maisons-longues-wendat",
+    "year": 1450,
+    "dur": "01:50",
+    "hasEn": 0,
+    "badgeFr": "Wendake (Ontario/Québec) · v. 1450–1600",
+    "badgeEn": "Wendake (Ontario/Québec) · v. 1450–1600",
+    "placeFr": "Wendake (entre le lac Simcoe et la",
+    "placeEn": "Wendake (entre le lac Simcoe et la",
+    "titleFr": "Maisons-longues wendat et agronomie des Trois Sœurs",
+    "titleEn": "Maisons-longues wendat et agronomie des Trois Sœurs",
+    "descFr": "Franchir la triple palissade de pieux, traverser l'allée centrale enfumée d'une maison-longue de trente-cinq mètres, puis sortir dans les champs de buttes des Trois Sœurs.",
+    "descEn": "Franchir la triple palissade de pieux, traverser l'allée centrale enfumée d'une maison-longue de trente-cinq mètres, puis sortir dans les champs de buttes des Trois Sœurs.",
+    "poster": "S-90/S90-02-village-fortifie-wendat-bord-cours-eau.jpg",
+    "slides": [
+      "S-90/S90-02-village-fortifie-wendat-bord-cours-eau.jpg",
+      "S-90/S90-01-construction-collective-maison-longue-re.jpg",
+      "S-90/S90-03-vue-ensemble-village-wendat-ceinture-pal.jpg"
+    ]
+  },
+  {
+    "id": "S-91",
+    "slug": "habitation-quebec-face",
+    "year": 1608,
+    "dur": "01:51",
+    "hasEn": 0,
+    "badgeFr": "Québec · 1608–1635",
+    "badgeEn": "Québec · 1608–1635",
+    "placeFr": "Place-Royale",
+    "placeEn": "Place-Royale",
+    "titleFr": "L'Habitation de Québec face au premier hiver",
+    "titleEn": "L'Habitation de Québec face au premier hiver",
+    "descFr": "Ouvrir sur la planche gravée par Champlain en 1613, entrer dans la cour fermée sous la tempête de janvier, puis suivre la préparation de la décoction salvatrice d'annedda.",
+    "descEn": "Ouvrir sur la planche gravée par Champlain en 1613, entrer dans la cour fermée sous la tempête de janvier, puis suivre la préparation de la décoction salvatrice d'annedda.",
+    "poster": "S-91/S91-05-habitation-quebec-affrontant-son-premier.jpg",
+    "slides": [
+      "S-91/S91-05-habitation-quebec-affrontant-son-premier.jpg",
+      "S-91/S91-01-fondateurs-etudient-plans-habitation-que.jpg",
+      "S-91/S91-02-habitation-quebec-construction-illustran.jpg"
+    ]
+  },
+  {
+    "id": "S-92",
+    "slug": "forges-saint-maurice",
+    "year": 1738,
+    "dur": "01:53",
+    "hasEn": 0,
+    "badgeFr": "Vallée du Saint-Maurice · v. 1738–1760",
+    "badgeEn": "Vallée du Saint-Maurice · v. 1738–1760",
+    "placeFr": "Forges du Saint-Maurice",
+    "placeEn": "Forges du Saint-Maurice",
+    "titleFr": "Les Forges du Saint-Maurice",
+    "titleEn": "Les Forges du Saint-Maurice",
+    "descFr": "Suivre le minerai ramassé dans les marécages et le bois coupé en forêt jusqu'à la roue hydraulique abritée, puis assister à la coulée nocturne d'un poêle en fonte dans le sable.",
+    "descEn": "Suivre le minerai ramassé dans les marécages et le bois coupé en forêt jusqu'à la roue hydraulique abritée, puis assister à la coulée nocturne d'un poêle en fonte dans le sable.",
+    "poster": "S-92/S92-08-coulee-fer-fusion-fondeurs-moules-sable.jpg",
+    "slides": [
+      "S-92/S92-08-coulee-fer-fusion-fondeurs-moules-sable.jpg",
+      "S-92/S92-01-inspection-minutieuse-minerai-marais-mai.jpg",
+      "S-92/S92-02-activite-intense-autour-haut-fourneau-pi.jpg"
+    ]
+  },
+  {
+    "id": "S-93",
+    "slug": "grand-portage-canots",
+    "year": 1785,
+    "dur": "01:51",
+    "hasEn": 0,
+    "badgeFr": "Lac Supérieur · v. 1785–1820",
+    "badgeEn": "Lac Supérieur · v. 1785–1820",
+    "placeFr": "Grand Portage / rivière Pigeon",
+    "placeEn": "Grand Portage / rivière Pigeon",
+    "titleFr": "Grand Portage et les canots de maître",
+    "titleEn": "Grand Portage et les canots de maître",
+    "descFr": "Peser un ballot standard de quatre-vingt-dix livres, le charger dans un canot de maître de trente-six pieds, puis gravir à pied les quatorze kilomètres escarpés du Grand Portage.",
+    "descEn": "Peser un ballot standard de quatre-vingt-dix livres, le charger dans un canot de maître de trente-six pieds, puis gravir à pied les quatorze kilomètres escarpés du Grand Portage.",
+    "poster": "S-93/S93-07-poste-traite-s-anime-echange-fourrures.jpg",
+    "slides": [
+      "S-93/S93-07-poste-traite-s-anime-echange-fourrures.jpg",
+      "S-93/S93-01-voyageurs-transportent-canot-maitre-char.jpg",
+      "S-93/S93-02-artisans-appliquent-resine-coutures-cano.jpg"
+    ]
+  },
+  {
+    "id": "S-94",
+    "slug": "head-smashed-in",
+    "year": 1200,
+    "dur": "01:53",
+    "hasEn": 0,
+    "badgeFr": "Piémont des Rocheuses, Alberta · v. 1200–1700",
+    "badgeEn": "Piémont des Rocheuses, Alberta · v. 1200–1700",
+    "placeFr": "Head-Smashed-In Buffalo Jump",
+    "placeEn": "Head-Smashed-In Buffalo Jump",
+    "titleFr": "Head-Smashed-In Buffalo Jump",
+    "titleEn": "Head-Smashed-In Buffalo Jump",
+    "descFr": "Partir du bassin de pâturage à l'aube, suivre les coureurs à pied le long des couloirs de cairns jusqu'à la rupture invisible de la falaise, puis descendre au camp de fabrication du pemmican.",
+    "descEn": "Partir du bassin de pâturage à l'aube, suivre les coureurs à pied le long des couloirs de cairns jusqu'à la rupture invisible de la falaise, puis descendre au camp de fabrication du pemmican.",
+    "poster": "S-94/S94-06-moment-crucial-chasse-ou-troupeau-est.jpg",
+    "slides": [
+      "S-94/S94-06-moment-crucial-chasse-ou-troupeau-est.jpg",
+      "S-94/S94-01-eclaireurs-autochtones-scrutent-horizon.jpg",
+      "S-94/S94-02-familles-autochtones-transportent-leurs.jpg"
+    ]
+  },
+  {
+    "id": "S-95",
+    "slug": "aisinai-pi-falaises",
+    "year": 1000,
+    "dur": "01:51",
+    "hasEn": 0,
+    "badgeFr": "Rivière Milk, Alberta · v. 1000–1750",
+    "badgeEn": "Rivière Milk, Alberta · v. 1000–1750",
+    "placeFr": "Áísínai'pi (Writing-on-Stone)",
+    "placeEn": "Áísínai'pi (Writing-on-Stone)",
+    "titleFr": "Áísínai'pi · Les falaises gravées Niitsitapi",
+    "titleEn": "Áísínai'pi · Les falaises gravées Niitsitapi",
+    "descFr": "Suivre le méandre encaissé bordé de cheminées de fée face aux collines Sweetgrass, puis approcher à quelques centimètres du grès tendre où la pointe d'os trace un grand bouclier sacré.",
+    "descEn": "Suivre le méandre encaissé bordé de cheminées de fée face aux collines Sweetgrass, puis approcher à quelques centimètres du grès tendre où la pointe d'os trace un grand bouclier sacré.",
+    "poster": "S-95/S95-06-site-sacre-aisinai-pi-abritant-campement.jpg",
+    "slides": [
+      "S-95/S95-06-site-sacre-aisinai-pi-abritant-campement.jpg",
+      "S-95/S95-01-campement-chasseurs-niitsitapi-s-install.jpg",
+      "S-95/S95-02-anciens-guerriers-niitsitapi-se-rassembl.jpg"
+    ]
+  },
+  {
+    "id": "S-96",
+    "slug": "batoche-charrettes-riviere",
+    "year": 1875,
+    "dur": "01:56",
+    "hasEn": 0,
+    "badgeFr": "Rivière Saskatchewan Sud, Saskatchewan · v. 1875–1885",
+    "badgeEn": "Rivière Saskatchewan Sud, Saskatchewan · v. 1875–1885",
+    "placeFr": "Batoche",
+    "placeEn": "Batoche",
+    "titleFr": "Batoche et les charrettes de la rivière Rouge",
+    "titleEn": "Batoche et les charrettes de la rivière Rouge",
+    "descFr": "Partir de la rive de la Saskatchewan Sud pour lire l'alignement des lots riverains, entrer dans une maison en rondins blanchis à la chaux, puis démonter une roue en bois et cuir cru.",
+    "descEn": "Partir de la rive de la Saskatchewan Sud pour lire l'alignement des lots riverains, entrer dans une maison en rondins blanchis à la chaux, puis démonter une roue en bois et cuir cru.",
+    "poster": "S-96/S96-07-campement-batoche-long-riviere-saskatche.jpg",
+    "slides": [
+      "S-96/S96-07-campement-batoche-long-riviere-saskatche.jpg",
+      "S-96/S96-01-voyageurs-familles-metisses-campant-bato.jpg",
+      "S-96/S96-02-traversee-riviere-saskatchewan-sud-batoc.jpg"
+    ]
+  },
+  {
+    "id": "S-97",
+    "slug": "sgang-gwaay-grandes",
+    "year": 1750,
+    "dur": "02:00",
+    "hasEn": 0,
+    "badgeFr": "Haida Gwaii, Colombie-Britannique · v. 1750–1850",
+    "badgeEn": "Haida Gwaii, Colombie-Britannique · v. 1750–1850",
+    "placeFr": "SGang Gwaay (Ninstints)",
+    "placeEn": "SGang Gwaay (Ninstints)",
+    "titleFr": "SGang Gwaay · Grandes maisons de cèdre haïdas",
+    "titleEn": "SGang Gwaay · Grandes maisons de cèdre haïdas",
+    "descFr": "Arriver en pirogue de cèdre monoxyle dans l'anse abritée, longer la rangée monumentale de mâts et de pignons face à la mer, puis entrer autour du foyer encaissé un soir d'hiver.",
+    "descEn": "Arriver en pirogue de cèdre monoxyle dans l'anse abritée, longer la rangée monumentale de mâts et de pignons face à la mer, puis entrer autour du foyer encaissé un soir d'hiver.",
+    "poster": "S-97/S97-05-village-haida-traditionnel-sgang-gwaay-s.jpg",
+    "slides": [
+      "S-97/S97-05-village-haida-traditionnel-sgang-gwaay-s.jpg",
+      "S-97/S97-01-artisan-haida-faconnant-mat-totemique-ce.jpg",
+      "S-97/S97-02-travail-bois-cedre-artisans-haidas-creat.jpg"
+    ]
+  },
+  {
+    "id": "S-98",
+    "slug": "igloolik-qarmaq-iglou",
+    "year": 1300,
+    "dur": "01:57",
+    "hasEn": 0,
+    "badgeFr": "Bassin de Foxe, Nunavut · v. 1300–1800",
+    "badgeEn": "Bassin de Foxe, Nunavut · v. 1300–1800",
+    "placeFr": "Igloolik",
+    "placeEn": "Igloolik",
+    "titleFr": "Igloolik · Qarmaq, iglou et flamme du qulliq",
+    "titleEn": "Igloolik · Qarmaq, iglou et flamme du qulliq",
+    "descFr": "Passer de la nuit polaire balayée par le blizzard à la lueur dorée du qulliq à l'intérieur d'un qarmaq à charpente de baleine et d'un iglou de chasse, en suivant le flux de chaleur.",
+    "descEn": "Passer de la nuit polaire balayée par le blizzard à la lueur dorée du qulliq à l'intérieur d'un qarmaq à charpente de baleine et d'un iglou de chasse, en suivant le flux de chaleur.",
+    "poster": "S-98/S98-03-durant-mois-plus-froids-communautes-inui.jpg",
+    "slides": [
+      "S-98/S98-03-durant-mois-plus-froids-communautes-inui.jpg",
+      "S-98/S98-01-construction-abri-neige-compacte-exige-s.jpg",
+      "S-98/S98-02-preparation-traineau-bois-ligature-artis.jpg"
+    ]
   }
 ];
 window.PE_LATEST_EPISODES=EPS;
 function isEn(){return typeof lang!=='undefined'&&lang==='en';}
 function fmtYr(y,en){return y<0?(Math.abs(y)+(en?' BCE':' av. J.-C.')):String(y);}
-function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219091657';}
+function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219093218';}
 function byId(id){return document.getElementById(id);}
 function syncHeaders(){
   var epS=byId('latestEpisodesSection'),qzS=byId('interactiveQuizSection');
