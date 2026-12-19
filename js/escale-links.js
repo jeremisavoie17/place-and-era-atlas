@@ -28,6 +28,36 @@
     } catch (e) {}
   };
 
+
+  function findEpisodeForKey(key) {
+    var eps = window.PE_LATEST_EPISODES || [];
+    if (!eps.length || !key) return null;
+    var kUp = String(key).toUpperCase();
+    var kLow = String(key).toLowerCase();
+    var slug = (window.PE_ESCALE_SLUGS || {})[key] || (window.PE_ESCALE_SLUGS || {})[kUp] || kLow;
+    for (var i = 0; i < eps.length; i++) {
+      if (String(eps[i].id || '').toUpperCase() === kUp || String(eps[i].slug || '').toLowerCase() === slug) return eps[i];
+    }
+    return null;
+  }
+
+  function decorateCardWithFilmBadge(card, key) {
+    var ep = findEpisodeForKey(key);
+    if (!ep) return;
+    var isEn = (typeof lang !== 'undefined' && lang === 'en');
+    var hero = card.querySelector('div.relative') || card.querySelector('a.relative');
+    if (hero && !hero.querySelector('.pe-dir-film-pill')) {
+      var pill = document.createElement('span');
+      pill.className = 'pe-dir-film-pill absolute bottom-2.5 right-2.5 z-10 px-2.5 py-0.5 rounded-full bg-[#8b261d]/95 border border-[#f0d28a]/80 text-[#fbf4e4] text-[10px] font-engraved font-bold uppercase tracking-wider shadow-md';
+      pill.textContent = '\u25b6 Film \u00b7 ' + (ep.dur || '01:45');
+      hero.appendChild(pill);
+    }
+    var ctaLink = card.querySelector('div.border-t a');
+    if (ctaLink) {
+      ctaLink.textContent = isEn ? '\u25b6 Watch Film & Chronicle \u2192' : '\u25b6 Voir le film & la chronique \u2192';
+    }
+  }
+
   function upgradeDirectoryCardsToLinks() {
     var grid = document.getElementById('editorialDirectoryGrid');
     if (!grid) return;
@@ -50,8 +80,10 @@
       var url = getSlugUrl(key);
       if (!url) return;
       card.dataset.seoLinked = '1';
+      setTimeout(function () { decorateCardWithFilmBadge(card, key); }, 0);
 
       // Convertir chaque zone d'ouverture (image, titre, bouton action, sauf le bouton coeur) en vrai <a href="escales/<slug>/">
+      setTimeout(function () { decorateCardWithFilmBadge(card, key); }, 10);
       els.forEach(function (el) {
         var oc = el.getAttribute('onclick') || '';
         if (oc.indexOf('toggleHeartVote') >= 0) return;
