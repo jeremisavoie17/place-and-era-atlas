@@ -4,7 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="google-site-verification" content="9ztNeulRDJJ56YJitPGfxqYgbivX82IaERps9HYokmk" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <title>PLACE & ERA · Atlas & Manuscrits</title>
+    <title>PLACE &amp; ERA · Atlas Historique, Époques &amp; Récits Documentaires</title>
+  <meta name="description" content="PLACE &amp; ERA — Atlas historique interactif et capsules documentaires bilingues : 120 escales vérifiées, 5 grandes époques, vie quotidienne, Acadie &amp; quiz." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <link rel="canonical" href="https://placeandera.com/" />
+  <link rel="alternate" hreflang="fr" href="https://placeandera.com/" />
+  <link rel="alternate" hreflang="en" href="https://placeandera.com/?lang=en" />
+  <link rel="alternate" hreflang="x-default" href="https://placeandera.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PLACE &amp; ERA" />
+  <meta property="og:title" content="PLACE &amp; ERA · Atlas Historique &amp; Récits Documentaires" />
+  <meta property="og:description" content="Feuilletez les traces laissées par le temps : 120 escales vérifiées, 5 grandes époques, capsules vidéo et quiz d’observation." />
+  <meta property="og:url" content="https://placeandera.com/" />
+  <meta property="og:image" content="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/header-desk.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://placeandera.com/#website", "url": "https://placeandera.com/", "name": "PLACE & ERA", "description": "Atlas historique interactif et capsules documentaires bilingues : 120 escales vérifiées, 5 grandes époques, vie quotidienne, Acadie & quiz.", "inLanguage": ["fr", "en"]}, {"@type": "ItemList", "name": "Les 5 Grandes Époques Historiques — PLACE & ERA", "numberOfItems": 5, "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Préhistoire & Âge du Bronze", "url": "https://placeandera.com/epoques/prehistoire-age-du-bronze/"}, {"@type": "ListItem", "position": 2, "name": "Antiquité Classique", "url": "https://placeandera.com/epoques/antiquite-classique/"}, {"@type": "ListItem", "position": 3, "name": "Mondes Médiévaux", "url": "https://placeandera.com/epoques/mondes-medievaux/"}, {"@type": "ListItem", "position": 4, "name": "Temps Modernes", "url": "https://placeandera.com/epoques/temps-modernes/"}, {"@type": "ListItem", "position": 5, "name": "Ère Industrielle & XXe Siècle", "url": "https://placeandera.com/epoques/ere-industrielle-xxe/"}]}]}</script>
 
   <!-- Balises PWA Mobile & Domaine Principal -->
   <meta name="theme-color" content="#0c0806" />
@@ -21,8 +35,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=block" rel="stylesheet" />
 
   <!-- Feuille de style séparée -->
-  <link rel="stylesheet" href="css/styles.css?v=20261220161659" />
-<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220161659" /><!--PE_CSS_END-->
+  <link rel="stylesheet" href="css/styles.css?v=20261220164241" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220164241" /><!--PE_CSS_END-->
 
 <style id="pe-ux-carousel-earth">
 .pe-latest-wrap{position:relative;display:flex;align-items:center;gap:8px}
@@ -50,11 +64,12 @@
         <span id="uiHeaderSubtitle" class="hidden sm:block text-sm text-[#dfc17b] italic font-editorial tracking-wide">Un lieu · Une époque · Une trace</span>
       </div>
       <div class="flex items-center gap-5 sm:gap-7">
-        <a href="#erasSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavErasText">Époques & Collections</span></a>
-        <!--PE_NAV_START--><a href="#interactiveQuizSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#dfc17b] hover:text-[#fbf4e4] transition-colors"><span id="uiNavQuizText">Quiz</span></a>
-        <a href="#latestEpisodesSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavEpText">Épisodes</span></a>
-        <!--PE_NAV_END--><a href="#gazetteSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavGazetteText">La Gazette</span></a>
-        <div class="inline-flex rounded bg-[#0c0806]/90 p-0.5 border border-[#dfc17b]/50 shadow-md" role="group">
+            <a href="#manuscriptSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavManuscriptText">Le Manuscrit</span></a>
+            <a href="#erasSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavErasText">Époques</span></a>
+            <a href="#canadaEpisodesSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavCanadaText">Acadie &amp; Canada</span></a>
+            <a href="#interactiveQuizSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#dfc17b] hover:text-[#fbf4e4] transition-colors"><span id="uiNavQuizText">Quiz</span></a>
+            <a href="#directoryCatalogSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavAtlasText">L’Atlas</span></a>
+            <div class="inline-flex rounded bg-[#0c0806]/90 p-0.5 border border-[#dfc17b]/50 shadow-md" role="group">
           <button id="langBtnFr" onclick="setLanguage('fr')" class="px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold bg-[#dfc17b] text-[#140d08]">FR</button>
           <button id="langBtnEn" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold text-[#f5ecdc] hover:text-[#dfc17b]">EN</button>
         </div>
@@ -71,17 +86,11 @@
     <p id="uiTagline" class="font-editorial italic text-xl sm:text-[26px] text-[#f6efe2] leading-[1.5] max-w-2xl mx-auto">Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.</p>
   </div>
   <div class="relative z-20 pb-5 text-center">
-    <a href="#manuscriptSection" class="inline-flex flex-col items-center gap-1 text-[#dfc17b]/80 hover:text-[#fbf4e4]"><span class="font-engraved text-[10px] uppercase tracking-[0.28em]">Explorer l'Atlas</span><span class="text-xs">↓</span></a>
-  </div>
-</header>
-
-    <!-- BANDEAU SECRET ATELIER CRÉATEUR (?atelier=1 / Ctrl+Shift+A / 3x clic sur 1581) -->
-    <div id="secretCreatorBar" class="hidden bg-[#08121c] py-6 px-4 sm:px-8 border-b border-[#a67c37]/40">
-      <div class="max-w-6xl mx-auto bg-[#18110c] text-[#f7efe0] border border-[#dfc17b] rounded-2xl p-5 shadow-2xl space-y-4">
-        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-[#dfc17b]/25 pb-3">
-          <div class="flex items-center gap-2.5">
-            <span class="px-2.5 py-1 bg-[#8b261d] text-[#f7efe0] text-[10px] font-bold uppercase tracking-wider rounded-full">Atelier Privé</span>
-            <span class="font-engraved font-bold text-base text-[#dfc17b]">Pilote Studio & Classement des Cœurs (♥)</span>
+    <a href="#manuscriptSection" class="hover:text-[#dfc17b] transition-colors"><span id="uiNavManuscriptText">Le Manuscrit</span></a>
+            <a href="#erasSection" class="hover:text-[#dfc17b] transition-colors"><span id="uiNavErasText">Époques</span></a>
+            <a href="#peCanadaEpisodesSection" class="hover:text-[#dfc17b] transition-colors"><span id="uiNavCanadaText">Acadie &amp; Canada</span></a>
+            <a href="#interactiveQuizSection" class="hover:text-[#dfc17b] transition-colors"><span id="uiNavQuizText">Quiz</span></a>
+            <a href="#atlasCatalogSection" class="hover:text-[#dfc17b] transition-colors"><span id="uiNavAtlasText">L’Atlas</span></a>
           </div>
           <div class="flex items-center gap-2">
             <button onclick="exportStudioOrderJSON()"
@@ -401,34 +410,25 @@
 
   <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
       <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220161659" type="video/mp4" />
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220164241" type="video/mp4" />
         <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
       </video>
       <div class="pe-hearth-backdrop absolute inset-0 z-10 pointer-events-none"></div>
 
       <div class="relative z-20 max-w-5xl mx-auto px-5 pt-14 pb-8 text-center space-y-3">
-        <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.32em] text-[#dfc17b] font-semibold">Repères Chronologiques · Codex de Vie Matérielle</p>
+        <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.32em] text-[#dfc17b] font-semibold">Portails Chronologiques · 5 Mondes Historiques</p>
         <h2 id="uiErasLabel" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4] drop-shadow-lg">Traverser les Époques</h2>
-        <p id="uiErasDesc" class="font-editorial italic text-lg sm:text-xl text-[#e8dcc8] max-w-2xl mx-auto">Choisissez une époque pour explorer sa vie quotidienne et parcourir ses récits vidéo.</p>
+        <p id="uiErasDesc" class="font-editorial italic text-lg sm:text-xl text-[#e8dcc8] max-w-2xl mx-auto">Ouvrez une époque dans un nouvel onglet pour explorer ses scènes reconstituées, ses 6 piliers du quotidien et ses films.</p>
       </div>
 
       <div class="relative z-20 max-w-7xl mx-auto w-full px-4 sm:px-8 pb-10 space-y-3">
-        <div id="eraPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+        <div id="eraPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5"><a href="epoques/prehistoire-age-du-bronze/" target="_blank" rel="noopener">Préhistoire &amp; Âge du Bronze</a><a href="epoques/antiquite-classique/" target="_blank" rel="noopener">Antiquité Classique</a><a href="epoques/mondes-medievaux/" target="_blank" rel="noopener">Mondes Médiévaux</a><a href="epoques/temps-modernes/" target="_blank" rel="noopener">Temps Modernes</a><a href="epoques/ere-industrielle-xxe/" target="_blank" rel="noopener">Ère Industrielle &amp; XXe Siècle</a></div>
         <div class="flex justify-end pt-1">
           
         </div>
       </div>
     </section>
-<section id="latestEpisodesSection" class="pe-episodes-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
-      <div class="max-w-7xl mx-auto space-y-8">
-        <div class="max-w-3xl mx-auto text-center space-y-2.5">
-          <p id="uiEpKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">Nouveautés Vidéo · Cinémathèque Verticale 9:16</p>
-          <h2 id="uiEpTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4]">Nos Derniers Épisodes</h2>
-          <p id="uiEpDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">Découvrez nos dernières capsules en format vertical 9:16 natif (plein écran sur mobile, galerie côte à côte sur ordinateur) et explorez leur fiche d’archive complète.</p>
-        </div>
-        <div id="peEpisodesMount"></div>
-      </div>
-    </section>
+<section id="peCanadaEpisodesSection" class="py-12 sm:py-16 px-4 sm:px-8 border-t border-[#c8a45d]/20 bg-[#080604]"></section>
 
 <section id="canadaEpisodesSection" class="pe-episodes-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
   <div class="max-w-7xl mx-auto space-y-8"><div class="max-w-3xl mx-auto text-center space-y-2.5">
@@ -470,56 +470,25 @@
         <div id="peQuizAppMount"></div>
       </div>
     </section>
-<section id="directoryCatalogSection" class="bg-[#120c08] border-t border-[#a67c37]/40 py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
-  <div class="max-w-7xl mx-auto space-y-16">
-    <div id="directorySection" class="space-y-8">
-          <div class="max-w-2xl mx-auto text-center space-y-2">
-            <p id="uiDirKicker" class="text-xs uppercase tracking-[0.26em] text-[#dfc17b] font-bold">
-              Répertoire des Chroniques & Votes du Public
-            </p>
-            <h2 id="uiDirTitle" class="font-engraved text-3xl sm:text-4xl font-extrabold text-[#f7efe0]">
-              Toutes les Escales de l'Atlas
-            </h2>
-            <p id="uiDirDesc" class="text-xs sm:text-sm text-[#cbbca4]">
-              Soutenez avec un cœur (♥) les lieux qui vous fascinent le plus : vos votes guident nos prochaines productions documentaires.
-            </p>
+<section id="directoryCatalogSection" class="bg-[#090604] border-t border-[#dfc17b]/22 py-16 sm:py-24 px-4 sm:px-8 text-[#f7efe0]">
+      <div class="max-w-7xl mx-auto space-y-12">
+        <div id="directorySection" class="space-y-9">
+          <div class="max-w-3xl mx-auto text-center space-y-3 pt-2">
+            <p id="uiDirKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-bold">L’Atlas Complet · 120 Chroniques Vérifiées</p>
+            <h2 id="uiDirTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4] leading-tight">Explorer Toutes les Escales</h2>
+            <p id="uiDirDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b5]">Choisissez un grand thème ci-dessous ou recherchez un lieu, un métier ou une civilisation.</p>
           </div>
-
-          <div id="collectionsSection" class="cabinet-panel rounded-md p-4 sm:p-5 border border-[#dfc17b]/25 space-y-3">
-          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-[#dfc17b]/15 pb-2">
-            <div class="flex items-center gap-2">
-              <span id="uiCollectionsKicker" class="font-engraved text-[10.5px] uppercase tracking-[0.24em] text-[#dfc17b] font-bold">Catégories & Collections de l'Atlas</span>
-              <span id="uiCollectionsLabel" class="hidden">Collections</span>
-            </div>
-            <span class="font-editorial italic text-sm text-[#cbbca4]">Filtrez les 120 escales par grande thématique</span>
+          <div id="collectionsSection" class="py-2"></div>
+          <div class="max-w-2xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-3.5">
+            <input id="directorySearchInput" type="text" oninput="handleDirectoryFilterSearch(this.value)" placeholder="Rechercher parmi les 120 escales (lieu, époque, peuple, métier…)" class="w-full flex-1 px-5 py-3 rounded-full bg-[#130d08] border border-[#dfc17b]/40 text-[17px] font-editorial text-[#fbf4e4] placeholder:text-[#9f8b6c] focus:outline-none focus:border-[#dfc17b]" />
+            <span id="banqueVisibleCount" class="font-engraved text-[11px] uppercase tracking-[0.16em] text-[#dfc17b] font-bold shrink-0">120 escales</span>
           </div>
-          <div id="collectionPillsBar" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5"></div>
+          <div class="hidden"><button type="button" id="scopeBtnAll87"></button><button type="button" id="scopeBtnGlobe"></button><div id="banqueCollectionBar"></div></div>
+          <div id="editorialDirectoryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
         </div>
-<div class="space-y-4 bg-[#18110c]/90 border border-[#dfc17b]/25 rounded-2xl p-4 sm:p-5">
-            <div class="flex flex-wrap items-center justify-between gap-3">
-              <div class="inline-flex rounded-full bg-[#0c0806] p-1 border border-[#dfc17b]/40">
-                <button type="button" id="scopeBtnAll87" onclick="setDirectoryScope('all87')" class="px-4 py-2 rounded-full text-xs font-engraved font-bold bg-[#dfc17b] text-[#140d08]">Tout l’Atlas (120)</button>
-                <button type="button" id="scopeBtnGlobe" onclick="setDirectoryScope('globe')" class="px-4 py-2 rounded-full text-xs font-engraved font-bold text-[#f7efe0] hover:text-[#dfc17b]">Grands Récits (16)</button>
-              </div>
-              <div class="flex items-center gap-3 flex-1 sm:max-w-xs">
-                <input type="text" oninput="handleDirectoryFilterSearch(this.value)" placeholder="Filtrer les 120 escales (ex: Pompéi, sel, Maya…)" class="w-full px-3.5 py-2 rounded-full bg-[#0c0806] border border-[#dfc17b]/35 text-xs text-[#fbf4e4] placeholder:text-[#bfa988] focus:outline-none focus:border-[#dfc17b]" />
-                <span id="banqueVisibleCount" class="text-[11px] font-engraved text-[#dfc17b] shrink-0"></span>
-              </div>
-            </div>
-            <div id="banqueCollectionBar" class="flex flex-wrap gap-2"></div>
-          </div>
-
-          <div id="editorialDirectoryGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-        </div>
-
-        <!-- Pied de page éditorial -->
-        <footer class="pt-8 border-t border-[#dfc17b]/20 text-center space-y-1.5">
-          <p class="font-engraved font-bold text-base text-[#dfc17b]">
-            PLACE & ERA · Atlas & Manuscrits
-          </p>
-          <p class="text-xs text-[#cbbca4]">
-            Cahier I · <span id="secretYearTrigger" onclick="handleSecretYearTap()" class="cursor-default select-none">1581</span> · placeandera.com
-          </p>
+        <footer class="pt-10 border-t border-[#dfc17b]/18 text-center space-y-1.5">
+          <p class="font-engraved font-bold text-base text-[#dfc17b]">PLACE &amp; ERA · Atlas &amp; Manuscrits</p>
+          <p class="text-xs text-[#cbbca4]">Cahier I · <span id="secretYearTrigger" onclick="handleSecretYearTap()" class="cursor-default select-none">1581</span> · placeandera.com</p>
         </footer>
       </div>
     </section>
@@ -580,21 +549,21 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261220161659"></script>
-  <script src="js/app.js?v=20261220161659"></script>
-  <script src="js/banque-bridge.js?v=20261220161659"></script>
-  <script src="js/affiliate-cabinet.js?v=20261220161659"></script>
-  <script src="js/book-strata.js?v=20261220161659"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261220161659"></script>
-<script src="js/pascaline-chrono.js?v=20261220161659"></script>
+  <script src="js/data.js?v=20261220164241"></script>
+  <script src="js/app.js?v=20261220164241"></script>
+  <script src="js/banque-bridge.js?v=20261220164241"></script>
+  <script src="js/affiliate-cabinet.js?v=20261220164241"></script>
+  <script src="js/book-strata.js?v=20261220164241"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261220164241"></script>
+<script src="js/pascaline-chrono.js?v=20261220164241"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=20261220161659"></script>
-  <script src="js/quiz-bank.js?v=20261220161659"></script>
-  <script src="js/quiz-engine.js?v=20261220161659"></script>
-  <script src="js/latest-episodes.js?v=20261220161659"></script>
+  <script src="js/eras-ambiance.js?v=20261220164241"></script>
+  <script src="js/quiz-bank.js?v=20261220164241"></script>
+  <script src="js/quiz-engine.js?v=20261220164241"></script>
+  <script src="js/latest-episodes.js?v=20261220164241"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261220161659"></script>
-  <script src="js/escale-links.js?v=20261220161659"></script>
-<script src="js/pe-ux-controls.js?v=20261220161659"></script>
+  <script src="js/escale-slugs.js?v=20261220164241"></script>
+  <script src="js/escale-links.js?v=20261220164241"></script>
+<script src="js/pe-ux-controls.js?v=20261220164241"></script>
 </body>
 </html>

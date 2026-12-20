@@ -1360,3 +1360,50 @@ h1.title-mature-gold {
 @media (min-width: 640px) {
   #uiTagline { font-size: 26px; }
 }
+
+/* === PE_CATALOG_OPTION_A_V20 === */
+header nav a[href="#erasSection"],
+header nav a[href="#canadaEpisodesSection"],
+header nav a[href="#directoryCatalogSection"] { display: inline-flex !important; }
+.pe-oa-seals-grid {
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start;
+  gap: 18px 24px; max-width: 1140px; margin: 0 auto; padding: 6px 4px;
+}
+.pe-oa-seal {
+  display: inline-flex; flex-direction: column; align-items: center; gap: 10px;
+  min-width: 112px; padding: 4px 6px 8px 6px; background: transparent !important;
+  border: 0 !important; cursor: pointer; transition: transform 0.22s ease;
+}
+.pe-oa-seal:hover { transform: translateY(-3px); }
+.pe-oa-seal-medallion {
+  display: block; width: 86px; height: 86px; border-radius: 50%;
+  background-image: url('../assets/seals-strip.webp');
+  background-size: 800% 100%; background-repeat: no-repeat;
+  border: 1.5px solid rgba(223, 193, 123, 0.30);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.82);
+  filter: saturate(0.9) brightness(0.96);
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+}
+.pe-oa-seal:hover .pe-oa-seal-medallion {
+  border-color: rgba(223, 193, 123, 0.78); filter: saturate(1.04) brightness(1.06);
+}
+.pe-oa-seal.active .pe-oa-seal-medallion {
+  transform: scale(1.08); border: 2px solid #f2d68d;
+  filter: saturate(1.08) brightness(1.1);
+  box-shadow: 0 12px 26px rgba(0,0,0,0.9), 0 0 0 3px rgba(223,193,123,0.22), 0 0 20px rgba(223,193,123,0.36);
+}
+.pe-oa-seal-title {
+  position: relative; font-family: 'Cinzel', Georgia, serif; font-size: 10.8px; font-weight: 700;
+  letter-spacing: 0.13em; text-transform: uppercase; color: #c8b490;
+  padding-bottom: 5px; white-space: nowrap; transition: color 0.2s ease;
+}
+.pe-oa-seal:hover .pe-oa-seal-title { color: #f2e4c9; }
+.pe-oa-seal.active .pe-oa-seal-title { color: #f8dfa1; }
+.pe-oa-seal.active .pe-oa-seal-title::after {
+  content: ''; position: absolute; left: 10%; right: 10%; bottom: 0; height: 1.5px;
+  background: linear-gradient(90deg, transparent, #dfc17b, transparent);
+}
+#editorialDirectoryGrid .pe-doc-card { background: linear-gradient(180deg, #140e09 0%, #0d0906 100%) !important; }
+#editorialDirectoryGrid .pe-doc-card h3 { color: #fbf3e4 !important; }
+#editorialDirectoryGrid .pe-doc-card:hover h3 { color: #f5da93 !important; }
+#editorialDirectoryGrid .pe-doc-card p { color: #ebe0cc; }

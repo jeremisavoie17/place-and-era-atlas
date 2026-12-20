@@ -94,10 +94,7 @@ st.textContent="#panelArchivePage,#clearBookSearchBtn{display:none!important}"
 +".ix-zero{opacity:.48}";
 document.head.appendChild(st);
 
-var cl=g("collectionsSection");if(cl){cl.className="py-1";cl.innerHTML='<div class="seal-manual-wrap flex items-center justify-center gap-2 mx-auto px-2">'
-+'<button type="button" onclick="scrollSealBar(-1)" class="seal-nav-btn px-2 text-2xl text-[#c8a45d]">\u2039</button>'
-+'<div id="sealManualScroller" class="seal-manual-scroller overflow-x-auto"><div id="sealCarouselTrack" class="seal-carousel-track"></div></div>'
-+'<button type="button" onclick="scrollSealBar(1)" class="seal-nav-btn px-2 text-2xl text-[#c8a45d]">\u203a</button></div>';}
+/* collectionsSection gere par Option A */
 
 var ER=[["all","Toutes les \u00e9poques","All Eras","De la pr\u00e9histoire au XXe s.","Prehistory to 20th c.",-99999,9999,null],
 ["pre","Pr\u00e9histoire & Bronze","Prehistory & Bronze","Avant 1000 av. J.-C.","Before 1000 BCE",-99999,-1000,-2500],
