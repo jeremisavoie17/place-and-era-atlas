@@ -19,8 +19,8 @@ var EPS=[
     "poster": "EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
     "slides": [
       "EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
-      "EP-01/EP01-02-cardinal-commanditaire-contemple-paysage.jpg",
-      "EP-01/EP01-03-cette-medaille-bronze-commemore-cardinal.jpg"
+      "EP-01/EP01-04-cardinal-commanditaire-contemple-relief.jpg",
+      "EP-01/EP01-01-cette-medaille-bronze-commemore-cardinal.jpg"
     ]
   },
   {
@@ -37,11 +37,11 @@ var EPS=[
     "titleEn": "Les grands chantiers navals en bois du Nouveau-Brunswick",
     "descFr": "Au XIXe siècle, des grèves de la baie des Chaleurs et de la Miramichi jusqu’à Saint-Jean, charpentiers, scieurs de long et calfats transforment le pin blanc, l’épinette et les courbes de mélèze en grands trois-",
     "descEn": "Au XIXe siècle, des grèves de la baie des Chaleurs et de la Miramichi jusqu’à Saint-Jean, charpentiers, scieurs de long et calfats transforment le pin blanc, l’épinette et les courbes de mélèze en grands trois-",
-    "poster": "S-105/S105-07-grand-trois-mats-carre-bois-nouveau.jpg",
+    "poster": "S-105/S105-08-grand-trois-mats-carre-bois-nouveau.jpg",
     "slides": [
-      "S-105/S105-07-grand-trois-mats-carre-bois-nouveau.jpg",
-      "S-105/S105-01-estuaire-forestier-nouveau-brunswick-185.jpg",
-      "S-105/S105-02-maitre-architecte-naval-saint-jean-verif.jpg"
+      "S-105/S105-08-grand-trois-mats-carre-bois-nouveau.jpg",
+      "S-105/S105-03-estuaire-forestier-nouveau-brunswick-185.jpg",
+      "S-105/S105-04-maitre-architecte-naval-saint-jean-verif.jpg"
     ]
   },
   {
@@ -58,11 +58,11 @@ var EPS=[
     "titleEn": "Île Sainte-Croix et l’Habitation de Port-Royal",
     "descFr": "Après l’hiver de 1604 sur l’île Sainte-Croix, les charpentiers réassemblent l’Habitation de Port-Royal autour d’une cour abritée, du moulin à eau de Poutrincourt, de l’Ordre de Bon Temps et de l’alliance vitale",
     "descEn": "Après l’hiver de 1604 sur l’île Sainte-Croix, les charpentiers réassemblent l’Habitation de Port-Royal autour d’une cour abritée, du moulin à eau de Poutrincourt, de l’Ordre de Bon Temps et de l’alliance vitale",
-    "poster": "S-99/S99-11-instruments-navigation-cartographie-anci.jpg",
+    "poster": "S-99/S99-07-instruments-navigation-cartographie-xvii.jpg",
     "slides": [
-      "S-99/S99-11-instruments-navigation-cartographie-anci.jpg",
-      "S-99/S99-01-etablissement-cotier-acadie-primitive-mo.jpg",
-      "S-99/S99-02-rencontre-entre-colons-europeens-chefs-a.jpg"
+      "S-99/S99-07-instruments-navigation-cartographie-xvii.jpg",
+      "S-99/S99-01-rencontre-entre-colons-europeens-chefs-a.jpg",
+      "S-99/S99-01-rencontre-entre-colons-europeens-chefs-a.jpg"
     ]
   },
   {
@@ -79,11 +79,11 @@ var EPS=[
     "titleEn": "Fort Beausejour & the Great Upheaval (1755)",
     "descFr": "En juin 1755, sur l’isthme stratégique de Chignectou reliant le Nouveau-Brunswick actuel à la Nouvelle-Écosse, la chute du fort de Beauséjour précipite la déportation des familles acadiennes.",
     "descEn": "In June 1755, along the marshy Chignecto Isthmus linking present-day New Brunswick and Nova Scotia, the fall of Fort Beausejour triggered the Acadian Deportation.",
-    "poster": "S-100/S100-12-troupes-engagees-operations-siege-autour.jpg",
+    "poster": "S-100/S100-01-construction-structure-bois-colons-acadi.jpg",
     "slides": [
-      "S-100/S100-12-troupes-engagees-operations-siege-autour.jpg",
-      "S-100/S100-01-vue-aerienne-vastes-marais-tantramar-mon.jpg",
-      "S-100/S100-02-marais-amenages-habitations-traditionnel.jpg"
+      "S-100/S100-01-construction-structure-bois-colons-acadi.jpg",
+      "S-100/S100-04-vue-aerienne-vastes-marais-tantramar-mon.jpg",
+      "S-100/S100-02-chantier-fortification-militaire-pose-ma.jpg"
     ]
   },
   {
@@ -100,11 +100,11 @@ var EPS=[
     "titleEn": "The Great Peace of Montreal (1701) & Chief Kondiaronk",
     "descFr": "À l’été 1701, mille trois cents délégués de trente-neuf nations autochtones convergent en canot d’écorce vers Montréal pour sceller, par colliers de wampum et totems peints, une paix continentale historique.",
     "descEn": "In summer 1701, 1,300 envoys from 39 Indigenous nations converged by birchbark canoe on Montreal to seal a landmark diplomatic peace with wampum belts and clan totems.",
-    "poster": "S-101/S101-05-parchemin-dessins-animaux-totems-collier.jpg",
+    "poster": "S-101/S101-05-colliers-wampum-coquillage-blanc-violet.jpg",
     "slides": [
-      "S-101/S101-05-parchemin-dessins-animaux-totems-collier.jpg",
-      "S-101/S101-01-centaines-canots-ecorce-bouleau-greve-mo.jpg",
-      "S-101/S101-02-negociations-diplomatiques-entre-colons.jpg"
+      "S-101/S101-05-colliers-wampum-coquillage-blanc-violet.jpg",
+      "S-101/S101-01-construction-grande-enceinte-diplomatiqu.jpg",
+      "S-101/S101-02-4-aout-1701-montreal-presentation-collie.jpg"
     ]
   },
   {
@@ -121,11 +121,11 @@ var EPS=[
     "titleEn": "Hand-Cut Stone Locks of the Rideau Canal",
     "descFr": "Entre 1826 et 1832, des milliers d’artisans canadiens-français, écossais et irlandais dressent quarante-sept écluses en pierre de taille et des portes en chêne actionnées à la manivelle sur deux cent deux kilomètres.",
     "descEn": "Between 1826 and 1832, thousands of French-Canadian, Scottish, and Irish builders carved forty-seven stone locks and hand-cranked oak gates across 202 kilometers.",
-    "poster": "S-106/S106-07-echelle-decluses-pierre-taillee-achevee.jpg",
+    "poster": "S-106/S106-04-echelle-decluses-pierre-taillee-achevee.jpg",
     "slides": [
-      "S-106/S106-07-echelle-decluses-pierre-taillee-achevee.jpg",
-      "S-106/S106-01-rapides-rocheux-foret-boreale-marecageus.jpg",
-      "S-106/S106-02-lieutenant-colonel-john-by-ses-arpenteur.jpg"
+      "S-106/S106-04-echelle-decluses-pierre-taillee-achevee.jpg",
+      "S-106/S106-06-rapides-rocheux-foret-boreale-marecageus.jpg",
+      "S-106/S106-07-lieutenant-colonel-john-by-ses-arpenteur.jpg"
     ]
   },
   {
@@ -145,8 +145,8 @@ var EPS=[
     "poster": "S-107/S107-07-cloche-liberte-bronze-buxton-1850-sonnan.jpg",
     "slides": [
       "S-107/S107-07-cloche-liberte-bronze-buxton-1850-sonnan.jpg",
-      "S-107/S107-01-rive-canadienne-riviere-detroit-brume-la.jpg",
-      "S-107/S107-02-traversee-clandestine-nuit-barque-bois-l.jpg"
+      "S-107/S107-03-rive-canadienne-riviere-detroit-brume-la.jpg",
+      "S-107/S107-04-traversee-clandestine-nuit-barque-bois-l.jpg"
     ]
   },
   {
@@ -163,11 +163,11 @@ var EPS=[
     "titleEn": "Giant Timber Trestles of Rogers Pass & the Rockies",
     "descFr": "Pour franchir les gorges alpines de Colombie-Britannique, des milliers de mineurs du Guangdong et de charpentiers canadiens assemblent des ponts-chevalets en sapin Douglas hauts de vingt-cinq étages et des abris paravalanches.",
     "descEn": "To span deep British Columbia gorges, Chinese miners from Guangdong and Canadian bridgewrights framed towering 25-story Douglas-fir trestles and heavy timber snowsheds.",
-    "poster": "S-108/S108-07-novembre-1885-locomotive-vapeur-4-4.jpg",
+    "poster": "S-108/S108-08-novembre-1885-locomotive-vapeur-4-4.jpg",
     "slides": [
-      "S-108/S108-07-novembre-1885-locomotive-vapeur-4-4.jpg",
-      "S-108/S108-01-gorge-alpine-sauvage-forets-geantes-sapi.jpg",
-      "S-108/S108-02-larpenteur-albert-bowman-rogers-ses-guid.jpg"
+      "S-108/S108-08-novembre-1885-locomotive-vapeur-4-4.jpg",
+      "S-108/S108-04-gorge-alpine-sauvage-forets-geantes-sapi.jpg",
+      "S-108/S108-05-larpenteur-albert-bowman-rogers-ses-guid.jpg"
     ]
   },
   {
@@ -184,11 +184,11 @@ var EPS=[
     "titleEn": "Grosse-Ile & Pier 21 Halifax: Gateways of the Atlantic",
     "descFr": "Des voiliers en quarantaine devant Grosse-Île sur le Saint-Laurent jusqu’aux paquebots accostant directement face aux trains du Quai 21 d’Halifax, des millions de familles entament ici leur vie nord-américaine.",
     "descEn": "From St. Lawrence sailing-ship quarantine at Grosse-Ile to ocean liners docking beside colonist trains at Halifax's Pier 21, millions stepped ashore here.",
-    "poster": "S-109/S109-06-grand-paquebot-transatlantique-accoste-q.jpg",
+    "poster": "S-109/S109-02-grand-paquebot-transatlantique-accoste-q.jpg",
     "slides": [
-      "S-109/S109-06-grand-paquebot-transatlantique-accoste-q.jpg",
-      "S-109/S109-01-estuaire-saint-laurent-1847-grands-voili.jpg",
-      "S-109/S109-02-medecin-surintendant-frederick-montizamb.jpg"
+      "S-109/S109-02-grand-paquebot-transatlantique-accoste-q.jpg",
+      "S-109/S109-03-estuaire-saint-laurent-1847-grands-voili.jpg",
+      "S-109/S109-04-medecin-surintendant-frederick-montizamb.jpg"
     ]
   },
   {
@@ -205,11 +205,11 @@ var EPS=[
     "titleEn": "Gutenberg’s Printing Workshop in Mainz",
     "descFr": "Vers 1450 à Mayence, Johannes Gutenberg combine le moule à main en alliage de plomb-étain-antimoine, l’encre grasse à l’huile de lin et la presse à vis en chêne pour multiplier les livres en Europe.",
     "descEn": "Around 1450 in Mainz, Johannes Gutenberg united his adjustable hand type-mold, linseed-oil ink, and an oak screw press to print the 42-line Bible.",
-    "poster": "S-102/S102-08-maitre-imprimeur-son-apprenti-inspectent.jpg",
+    "poster": "S-102/S102-01-maitre-imprimeur-son-apprenti-inspectent.jpg",
     "slides": [
-      "S-102/S102-08-maitre-imprimeur-son-apprenti-inspectent.jpg",
-      "S-102/S102-01-typographe-assemble-minutieusement-carac.jpg",
-      "S-102/S102-02-imprimeur-actionne-levier-presse-bois-ma.jpg"
+      "S-102/S102-01-maitre-imprimeur-son-apprenti-inspectent.jpg",
+      "S-102/S102-02-typographe-assemble-minutieusement-carac.jpg",
+      "S-102/S102-03-imprimeur-actionne-levier-presse-bois-ma.jpg"
     ]
   },
   {
@@ -229,8 +229,8 @@ var EPS=[
     "poster": "S-103/S103-04-scribe-applique-redige-textes-precieux-f.jpg",
     "slides": [
       "S-103/S103-04-scribe-applique-redige-textes-precieux-f.jpg",
-      "S-103/S103-01-animation-marchande-autour-monuments-ter.jpg",
-      "S-103/S103-02-preparation-arrimage-marchandises-blocs.jpg"
+      "S-103/S103-05-animation-marchande-autour-monuments-ter.jpg",
+      "S-103/S103-01-preparation-arrimage-marchandises-blocs.jpg"
     ]
   },
   {
@@ -247,11 +247,11 @@ var EPS=[
     "titleEn": "Q’eswachaka: The Last Woven Inca Rope Bridge",
     "descFr": "Au-dessus du vertigineux canyon de l’Apurímac, quatre communautés quechuas tressent à la main des kilomètres d’herbe sauvage q’oya pour renouveler en trois jours un pont suspendu inca sans un seul clou de métal.",
     "descEn": "High above the Apurimac Canyon, four Quechua communities hand-twist wild grass fibers to rebuild a 28-meter Inca suspension bridge in three days without a single nail.",
-    "poster": "S-104/S104-05-pont-suspendu-inca-grosses-cordes-herbe.jpg",
+    "poster": "S-104/S104-03-pont-suspendu-inca-grosses-cordes-herbe.jpg",
     "slides": [
-      "S-104/S104-05-pont-suspendu-inca-grosses-cordes-herbe.jpg",
+      "S-104/S104-03-pont-suspendu-inca-grosses-cordes-herbe.jpg",
       "S-104/S104-01-maitres-batisseurs-nouent-tendent-cables.jpg",
-      "S-104/S104-02-artisans-battent-preparent-longues-fibre.jpg"
+      "S-104/S104-04-artisans-battent-preparent-longues-fibre.jpg"
     ]
   },
   {
@@ -268,11 +268,11 @@ var EPS=[
     "titleEn": "Tenochtitlan: Chinampa Gardens & the Great Dike",
     "descFr": "Au cœur du lac Texcoco protégé par la digue de seize kilomètres de Nezahualcóyotl, les agronomes mexicas ancrent par des saules vivants des milliers d’îlots fertiles nourrissant deux cent mille habitants sans roue ni bête de trait.",
     "descEn": "Protected by Nezahualcoyotl's 16-kilometer dike, Mexica farmers rooted fertile chinampa garden plots to the shallow lakebed with living willow trees.",
-    "poster": "S-112/S112-07-damier-luxuriant-jardins-chinampas-borde.jpg",
+    "poster": "S-112/S112-03-damier-luxuriant-jardins-chinampas-borde.jpg",
     "slides": [
-      "S-112/S112-07-damier-luxuriant-jardins-chinampas-borde.jpg",
-      "S-112/S112-01-eaux-peu-profondes-roselieres-lac-texcoc.jpg",
-      "S-112/S112-02-lingenieur-poete-nezahualcoyotl-maitres.jpg"
+      "S-112/S112-03-damier-luxuriant-jardins-chinampas-borde.jpg",
+      "S-112/S112-04-eaux-peu-profondes-roselieres-lac-texcoc.jpg",
+      "S-112/S112-05-lingenieur-poete-nezahualcoyotl-maitres.jpg"
     ]
   },
   {
@@ -292,8 +292,8 @@ var EPS=[
     "poster": "S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg",
     "slides": [
       "S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg",
-      "S-113/S113-01-ete-caniculaire-1858-londres-berges-vase.jpg",
-      "S-113/S113-02-lingenieur-chef-joseph-bazalgette-presen.jpg"
+      "S-113/S113-04-ete-caniculaire-1858-londres-berges-vase.jpg",
+      "S-113/S113-01-lingenieur-chef-joseph-bazalgette-presen.jpg"
     ]
   },
   {
@@ -310,9 +310,9 @@ var EPS=[
     "titleEn": "Pyramids of Giza: The Nile Harbor & Builders’ City",
     "descFr": "Pendant la crue annuelle du Nil, les barques décrites dans le journal du scribe Merer livrent au pied de Gizeh le calcaire blanc de Tourah que des équipes salariées halent sur traîneaux de bois mouillés sans roue ni poulie.",
     "descEn": "During the annual Nile flood, cedar barges documented in Inspector Merer's papyrus delivered white Tura limestone hauled on wet wooden sledges by skilled work crews.",
-    "poster": "S-56/S56-08-grande-pyramide-gizeh-achevee-2550-av.jpg",
+    "poster": "S-56/S56-06-grande-pyramide-gizeh-achevee-2550-av.jpg",
     "slides": [
-      "S-56/S56-08-grande-pyramide-gizeh-achevee-2550-av.jpg",
+      "S-56/S56-06-grande-pyramide-gizeh-achevee-2550-av.jpg",
       "S-56/S56-01-administrateurs-scribes-supervisent-logi.jpg",
       "S-56/S56-02-scribes-ouvriers-organisent-dechargement.jpg"
     ]
@@ -334,8 +334,8 @@ var EPS=[
     "poster": "S-110/S110-07-stele-basalte-noir-code-dhammurabi-dress.jpg",
     "slides": [
       "S-110/S110-07-stele-basalte-noir-code-dhammurabi-dress.jpg",
-      "S-110/S110-01-plaine-alluviale-leuphrate-2050-av-j.jpg",
-      "S-110/S110-02-roi-hammurabi-babylone-v-1750-av.jpg"
+      "S-110/S110-02-plaine-alluviale-leuphrate-2050-av-j.jpg",
+      "S-110/S110-03-roi-hammurabi-babylone-v-1750-av.jpg"
     ]
   },
   {
@@ -373,11 +373,11 @@ var EPS=[
     "titleEn": "Acadian Aboiteaux of Grand-Pré",
     "descFr": "Dans la baie de Fundy, les marées montent de plus de douze mètres deux fois par jour. Pour gagner des terres fertiles sur l’océan, les Acadiens dressent des digues d’argile percées d’un conduit en bois à clapet battant : l’aboiteau.",
     "descEn": "In the Bay of Fundy, Acadian settlers engineered earthen dykes and wooden clapper valves that drained salt marshes at low tide while holding back giant ocean tides.",
-    "poster": "S-82/S82-07-ecoulement-controle-eau-douce-aboiteau-b.jpg",
+    "poster": "S-82/S82-04-ecoulement-controle-eau-douce-aboiteau-b.jpg",
     "slides": [
-      "S-82/S82-07-ecoulement-controle-eau-douce-aboiteau-b.jpg",
+      "S-82/S82-04-ecoulement-controle-eau-douce-aboiteau-b.jpg",
       "S-82/S82-01-acheminement-materiaux-charrettes-barque.jpg",
-      "S-82/S82-02-installation-minutieuse-ponceau-bois-mot.jpg"
+      "S-82/S82-05-installation-minutieuse-ponceau-bois-mot.jpg"
     ]
   },
   {
@@ -397,8 +397,8 @@ var EPS=[
     "poster": "EP-02/EP02-10-puits-degres-rani-ki-vav-toute.jpg",
     "slides": [
       "EP-02/EP02-10-puits-degres-rani-ki-vav-toute.jpg",
-      "EP-02/EP02-04-commanditaires-architectes-discutant-pla.jpg",
-      "EP-02/EP02-05-reine-commanditaire-inspectant-avancemen.jpg"
+      "EP-02/EP02-11-commanditaires-architectes-discutant-pla.jpg",
+      "EP-02/EP02-12-reine-commanditaire-inspectant-avancemen.jpg"
     ]
   },
   {
@@ -415,11 +415,11 @@ var EPS=[
     "titleEn": "Red Bay: Whale Oil Across the Atlantic",
     "descFr": "Chaque été vers quinze cent soixante-cinq, des centaines de marins basques traversent l'Atlantique Nord sur leurs galions pour chasser la baleine boréale dans le détroit de Belle-Isle.",
     "descEn": "Every summer around 1565, Basque mariners crossed the North Atlantic to render whale oil in stone ovens along the icy Strait of Belle Isle.",
-    "poster": "PE-RB-001/PERB001-12-station-baleiniere-basque-red-bay-ou.jpg",
+    "poster": "PE-RB-001/PERB001-07-station-baleiniere-basque-red-bay-ou.jpg",
     "slides": [
-      "PE-RB-001/PERB001-12-station-baleiniere-basque-red-bay-ou.jpg",
+      "PE-RB-001/PERB001-07-station-baleiniere-basque-red-bay-ou.jpg",
       "PE-RB-001/PERB001-01-armateur-basque-son-scribe-comptabilisen.jpg",
-      "PE-RB-001/PERB001-02-tonnelier-basque-ajuste-cercles-baril-ch.jpg"
+      "PE-RB-001/PERB001-08-tonnelier-basque-ajuste-cercles-baril-ch.jpg"
     ]
   },
   {
@@ -436,11 +436,11 @@ var EPS=[
     "titleEn": "Fortress of Louisbourg in Winter",
     "descFr": "Vers dix-sept cent quarante, sur l'Île Royale au Cap-Breton, la banquise referme le port de Louisbourg pendant des mois, isolant pêcheurs, marchands et soldats des Compagnies franches.",
     "descEn": "Facing Atlantic blizzards and sea ice, the fortified port of Louisbourg sustained garrison soldiers, shipwrights, and families behind monumental stone ramparts.",
-    "poster": "S-86/S86-04-sentinelle-francaise-faction-remparts-lo.jpg",
+    "poster": "S-86/S86-05-sentinelle-francaise-faction-remparts-lo.jpg",
     "slides": [
-      "S-86/S86-04-sentinelle-francaise-faction-remparts-lo.jpg",
+      "S-86/S86-05-sentinelle-francaise-faction-remparts-lo.jpg",
       "S-86/S86-01-charpentiers-marine-travaillant-bois-ext.jpg",
-      "S-86/S86-02-boulangers-roi-enfournant-pain-quotidien.jpg"
+      "S-86/S86-06-boulangers-roi-enfournant-pain-quotidien.jpg"
     ]
   },
   {
@@ -457,11 +457,11 @@ var EPS=[
     "titleEn": "Ani: City of a Thousand Churches on the Silk Road",
     "descFr": "Au tournant de l'an mil, sur un plateau volcanique défendu par les gorges de l'Akhourian, les rois bagratides d'Arménie font d'Ani un carrefour caravanier rivalisant avec Constantinople et Bagdad.",
     "descEn": "At the turn of the year 1000, Bagratid rulers and architect Trdat raised seismic-resistant volcanic tuff vaults and double ramparts above a deep frontier canyon.",
-    "poster": "S-03/S03-07-cite-ani-s-etale-son-plateau.jpg",
+    "poster": "S-03/S03-06-cite-ani-s-etale-son-plateau.jpg",
     "slides": [
-      "S-03/S03-07-cite-ani-s-etale-son-plateau.jpg",
-      "S-03/S03-01-artisans-travaillent-echafaudage-bois-or.jpg",
-      "S-03/S03-02-extraction-tuf-volcanique-carrieres-proc.jpg"
+      "S-03/S03-06-cite-ani-s-etale-son-plateau.jpg",
+      "S-03/S03-08-artisans-travaillent-echafaudage-bois-or.jpg",
+      "S-03/S03-01-extraction-tuf-volcanique-carrieres-proc.jpg"
     ]
   },
   {
@@ -499,11 +499,11 @@ var EPS=[
     "titleEn": "Nan Madol: A Hundred Basalt Islets Upon a Coral Reef",
     "descFr": "Au large de Pohnpei, entre le douzième et le quinzième siècle, la dynastie Saudeleur érige Nan Madol directement sur un récif corallien parcouru par les marées.",
     "descEn": "Along Pohnpei’s coral reef, Saudeleur builders stacked monumental prismatic basalt columns to raise a lagoon city linked by tidal canals.",
-    "poster": "S-04/S04-09-vue-generale-restituant-venise-pacifique.jpg",
+    "poster": "S-04/S04-13-vue-generale-restituant-venise-pacifique.jpg",
     "slides": [
-      "S-04/S04-09-vue-generale-restituant-venise-pacifique.jpg",
+      "S-04/S04-13-vue-generale-restituant-venise-pacifique.jpg",
       "S-04/S04-02-representation-schematique-profil-bathym.jpg",
-      "S-04/S04-04-scene-chantier-montrant-transport-materi.jpg"
+      "S-04/S04-07-scene-chantier-montrant-transport-materi.jpg"
     ]
   },
   {
@@ -520,11 +520,11 @@ var EPS=[
     "titleEn": "Skara Brae: Five Thousand Years Sheltered From Northern Gales",
     "descFr": "Aux Orcades, vers trois mille avant notre ère, les familles néolithiques de Skara Brae encastrent leurs maisons de dalles sèches sous un tertre isolant de tourbe et de cendres.",
     "descEn": "Older than the Great Pyramids, this Orkney Neolithic village linked sunken stone homes via roofed passages complete with stone beds and hearths.",
-    "poster": "S-14/S14-07-interieur-habitation-neolithique-revele.jpg",
+    "poster": "S-14/S14-09-interieur-habitation-neolithique-revele.jpg",
     "slides": [
-      "S-14/S14-07-interieur-habitation-neolithique-revele.jpg",
+      "S-14/S14-09-interieur-habitation-neolithique-revele.jpg",
       "S-14/S14-01-vue-schematique-implantation-generale-vi.jpg",
-      "S-14/S14-02-sentier-dalles-pierre-serpente-long-habi.jpg"
+      "S-14/S14-11-sentier-dalles-pierre-serpente-long-habi.jpg"
     ]
   },
   {
@@ -541,11 +541,11 @@ var EPS=[
     "titleEn": "Shibam: Mudbrick Skyscrapers of the Desert",
     "descFr": "Au seizième siècle, dans la vallée de l'Hadramaout au Yémen, la cité fortifiée de Shibam élève près de cinq cents maisons-tours pour protéger ses habitants des crues et des raids.",
     "descEn": "In the Hadramawt Valley, master masons raised five hundred seven-story sun-dried mudbrick tower houses sealed with gleaming white lime plaster.",
-    "poster": "S-80/S80-06-scene-vie-familiale-quotidienne-interieu.jpg",
+    "poster": "S-80/S80-04-scene-vie-familiale-quotidienne-interieu.jpg",
     "slides": [
-      "S-80/S80-06-scene-vie-familiale-quotidienne-interieu.jpg",
-      "S-80/S80-01-fabrication-artisanale-traditionnelle-br.jpg",
-      "S-80/S80-02-application-minutieuse-enduit-protecteur.jpg"
+      "S-80/S80-04-scene-vie-familiale-quotidienne-interieu.jpg",
+      "S-80/S80-05-fabrication-artisanale-traditionnelle-br.jpg",
+      "S-80/S80-06-application-minutieuse-enduit-protecteur.jpg"
     ]
   },
   {
@@ -562,11 +562,11 @@ var EPS=[
     "titleEn": "Great Zimbabwe: Monumental Granite Without Mortar",
     "descFr": "Entre le onzième et le quinzième siècle, Grand Zimbabwe rayonne comme capitale royale et marchande des communautés Shona, reliée aux comptoirs de l'océan Indien.",
     "descEn": "Across southern Africa’s high plateau, Shona stonecutters split and stacked nearly a million granite blocks without a drop of mortar.",
-    "poster": "S-83/S83-07-vie-quotidienne-cur-enceinte-royale-entr.jpg",
+    "poster": "S-83/S83-05-vie-quotidienne-cur-enceinte-royale-entr.jpg",
     "slides": [
-      "S-83/S83-07-vie-quotidienne-cur-enceinte-royale-entr.jpg",
+      "S-83/S83-05-vie-quotidienne-cur-enceinte-royale-entr.jpg",
       "S-83/S83-01-technique-ancestrale-fissuration-thermiq.jpg",
-      "S-83/S83-02-elevation-enceintes-monumentales-pierre.jpg"
+      "S-83/S83-06-elevation-enceintes-monumentales-pierre.jpg"
     ]
   },
   {
@@ -583,11 +583,11 @@ var EPS=[
     "titleEn": "Zigong: Thousand-Meter Wells & Bamboo Pipelines",
     "descFr": "En dix-huit cent trente-cinq, à Zigong dans le Sichuan, le puits Shenhai franchit pour la première fois au monde le cap des mille mètres de profondeur sous un derrick de sapin ligaturé.",
     "descEn": "In 1835, Sichuan drillers reached brine and natural gas a kilometer underground using bamboo derricks and sealed bamboo pipelines.",
-    "poster": "S-84/S84-09-famille-artisans-participe-taches-evapor.jpg",
+    "poster": "S-84/S84-06-famille-artisans-participe-taches-evapor.jpg",
     "slides": [
-      "S-84/S84-09-famille-artisans-participe-taches-evapor.jpg",
-      "S-84/S84-01-marchands-inspectent-production-sel-il-c.jpg",
-      "S-84/S84-02-artisans-sichuan-fabriquent-canalisation.jpg"
+      "S-84/S84-06-famille-artisans-participe-taches-evapor.jpg",
+      "S-84/S84-07-marchands-inspectent-production-sel-il-c.jpg",
+      "S-84/S84-08-artisans-sichuan-fabriquent-canalisation.jpg"
     ]
   },
   {
@@ -604,11 +604,11 @@ var EPS=[
     "titleEn": "Al-Jazari’s Elephant Water Clock",
     "descFr": "À Amid, en Haute-Mésopotamie, l'ingénieur Badi al-Zaman al-Jazari conçoit pour la cour artuqide un automate monumental réunissant éléphant indien, dragons chinois et phénix.",
     "descEn": "In 1206, engineer Al-Jazari united Indian, Greek, Egyptian, and Chinese traditions in a self-resetting hydraulic automaton clock.",
-    "poster": "S-85/S85-07-horloge-elephant-al-jazari-chef-uvre.jpg",
+    "poster": "S-85/S85-02-horloge-elephant-al-jazari-chef-uvre.jpg",
     "slides": [
-      "S-85/S85-07-horloge-elephant-al-jazari-chef-uvre.jpg",
-      "S-85/S85-01-imposantes-murailles-fortifiees-diyarbak.jpg",
-      "S-85/S85-02-savant-al-jazari-trace-plans-detailles.jpg"
+      "S-85/S85-02-horloge-elephant-al-jazari-chef-uvre.jpg",
+      "S-85/S85-03-imposantes-murailles-fortifiees-diyarbak.jpg",
+      "S-85/S85-04-savant-al-jazari-trace-plans-detailles.jpg"
     ]
   },
   {
@@ -625,11 +625,11 @@ var EPS=[
     "titleEn": "Tévennec Lighthouse Amid Atlantic Gales",
     "descFr": "Allumé en dix-huit cent soixante-quinze au nord du redoutable raz de Sein, Tévennec se dresse sur un écueil sans arbre ni port où les tempêtes déferlent parfois par-dessus le toit.",
     "descEn": "Perched on a wave-battered reef off Brittany, keepers endured isolation and towering equinox storms to guard one of Europe’s fiercest straits.",
-    "poster": "S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
+    "poster": "S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
     "slides": [
-      "S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
-      "S-06/S06-01-emplacement-isole-hostile-choisi-eriger.jpg",
-      "S-06/S06-02-construction-acharnee-fondations-phare-s.jpg"
+      "S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
+      "S-06/S06-04-emplacement-isole-hostile-choisi-eriger.jpg",
+      "S-06/S06-01-construction-acharnee-fondations-phare-s.jpg"
     ]
   },
   {
@@ -646,11 +646,11 @@ var EPS=[
     "titleEn": "Sanctuary and Oracle of Delphi",
     "descFr": "Du sixième au quatrième siècle avant notre ère, cités rivales, marins et souverains gravissent la Voie Sacrée en lacets de Delphes, considérée comme l'Omphalos, le centre du monde.",
     "descEn": "Clinging to the slopes of Mount Parnassus, Greek architects terraced limestone retaining walls up to Apollo’s temple where the Pythia delivered her prophecies.",
-    "poster": "S-51/S51-04-pythie-inspiree-vapeurs-sacrees-rendant.jpg",
+    "poster": "S-51/S51-03-pythie-inspiree-vapeurs-sacrees-rendant.jpg",
     "slides": [
-      "S-51/S51-04-pythie-inspiree-vapeurs-sacrees-rendant.jpg",
+      "S-51/S51-03-pythie-inspiree-vapeurs-sacrees-rendant.jpg",
       "S-51/S51-01-tailleurs-pierre-antiques-assemblant-blo.jpg",
-      "S-51/S51-02-artisans-grecs-martelant-offrandes-votiv.jpg"
+      "S-51/S51-04-artisans-grecs-martelant-offrandes-votiv.jpg"
     ]
   },
   {
@@ -667,9 +667,9 @@ var EPS=[
     "titleEn": "1453: The Walls of Constantinople",
     "descFr": "Bâties au cinquième siècle, les murailles théodosiennes alternent calcaire blanc et lits de briques rouges parasismiques sur trois lignes de défense, tandis qu'une lourde chaîne de fer verrouille la Corne d'Or.",
     "descEn": "For a thousand years, triple concentric land walls and harbour chains defended Constantinople until giant bronze siege bombards reshaped warfare in 1453.",
-    "poster": "S-30/S30-08-puissantes-murailles-theodosiennes-leurs.jpg",
+    "poster": "S-30/S30-07-puissantes-murailles-theodosiennes-leurs.jpg",
     "slides": [
-      "S-30/S30-08-puissantes-murailles-theodosiennes-leurs.jpg",
+      "S-30/S30-07-puissantes-murailles-theodosiennes-leurs.jpg",
       "S-30/S30-01-fabrication-terrain-boulets-pierre-spher.jpg",
       "S-30/S30-02-mise-position-colossale-bombarde-bronze.jpg"
     ]
@@ -688,11 +688,11 @@ var EPS=[
     "titleEn": "Craco",
     "descFr": "Érigé autour d'une tour normande du onzième siècle en Basilicate, Craco domine des collines de blé et d'oliviers mais repose sur des ravines d'argile friable appelées calanchi.",
     "descEn": "Érigé autour d'une tour normande du onzième siècle en Basilicate, Craco domine des collines de blé et d'oliviers mais repose sur des ravines d'argile friable appelées calanchi.",
-    "poster": "S-01/S01-03-intervention-carabiniers-ouvriers-lors-g.jpg",
+    "poster": "S-01/S01-02-intervention-carabiniers-ouvriers-lors-g.jpg",
     "slides": [
-      "S-01/S01-03-intervention-carabiniers-ouvriers-lors-g.jpg",
-      "S-01/S01-01-geologues-etudiant-terrains-instables-en.jpg",
-      "S-01/S01-02-travaux-consolidation-manuelle-structure.jpg"
+      "S-01/S01-02-intervention-carabiniers-ouvriers-lors-g.jpg",
+      "S-01/S01-03-geologues-etudiant-terrains-instables-en.jpg",
+      "S-01/S01-04-travaux-consolidation-manuelle-structure.jpg"
     ]
   },
   {
@@ -709,11 +709,11 @@ var EPS=[
     "titleEn": "Hashima",
     "descFr": "Suivre un trajet du logement aux lieux de travail et de vie collective à Hashima.",
     "descEn": "Suivre un trajet du logement aux lieux de travail et de vie collective à Hashima.",
-    "poster": "S-02/S02-04-forteresse-beton-hashima-symbole-expansi.jpg",
+    "poster": "S-02/S02-02-forteresse-beton-hashima-symbole-expansi.jpg",
     "slides": [
-      "S-02/S02-04-forteresse-beton-hashima-symbole-expansi.jpg",
+      "S-02/S02-02-forteresse-beton-hashima-symbole-expansi.jpg",
       "S-02/S02-01-mineurs-fond-se-deplacent-installations.jpg",
-      "S-02/S02-02-ouvriers-consolident-infrastructures-ile.jpg"
+      "S-02/S02-03-ouvriers-consolident-infrastructures-ile.jpg"
     ]
   },
   {
@@ -751,11 +751,11 @@ var EPS=[
     "titleEn": "Oradour-sur-Glane",
     "descFr": "Suivre le parcours commémoratif d’Oradour à partir d’archives et de témoignages documentés.",
     "descEn": "Suivre le parcours commémoratif d’Oradour à partir d’archives et de témoignages documentés.",
-    "poster": "S-08/S08-02-vue-oradour-glane-1938-montrant-ses.jpg",
+    "poster": "S-08/S08-03-vue-oradour-glane-1938-montrant-ses.jpg",
     "slides": [
-      "S-08/S08-02-vue-oradour-glane-1938-montrant-ses.jpg",
-      "S-08/S08-01-forgeron-faconne-outils-fer-forge-main.jpg",
-      "S-08/S08-03-vie-quotidienne-animee-rue-principale-vi.jpg"
+      "S-08/S08-03-vue-oradour-glane-1938-montrant-ses.jpg",
+      "S-08/S08-04-forgeron-faconne-outils-fer-forge-main.jpg",
+      "S-08/S08-05-vie-quotidienne-animee-rue-principale-vi.jpg"
     ]
   },
   {
@@ -772,11 +772,11 @@ var EPS=[
     "titleEn": "Humberstone",
     "descFr": "Suivre un trajet à Humberstone entre logement, lieu de travail et services du village.",
     "descEn": "Suivre un trajet à Humberstone entre logement, lieu de travail et services du village.",
-    "poster": "S-09/S09-05-ville-humberstone-centre-nevralgique-ind.jpg",
+    "poster": "S-09/S09-02-ville-humberstone-centre-nevralgique-ind.jpg",
     "slides": [
-      "S-09/S09-05-ville-humberstone-centre-nevralgique-ind.jpg",
-      "S-09/S09-01-infrastructures-hydrauliques-reservoirs.jpg",
-      "S-09/S09-02-reseau-wagonnets-rails-servant-transport.jpg"
+      "S-09/S09-02-ville-humberstone-centre-nevralgique-ind.jpg",
+      "S-09/S09-03-infrastructures-hydrauliques-reservoirs.jpg",
+      "S-09/S09-01-reseau-wagonnets-rails-servant-transport.jpg"
     ]
   },
   {
@@ -793,11 +793,11 @@ var EPS=[
     "titleEn": "Kolmanskop",
     "descFr": "En dix-neuf cent huit, lorsqu'un cheminot ramasse un diamant brut dans le sable près de Lüderitz, des centaines de prospecteurs bâtissent Kolmanskop au cœur du Namib balayé par les vents.",
     "descEn": "En dix-neuf cent huit, lorsqu'un cheminot ramasse un diamant brut dans le sable près de Lüderitz, des centaines de prospecteurs bâtissent Kolmanskop au cœur du Namib balayé par les vents.",
-    "poster": "S-10/S10-06-interieurs-rudimentaires-kolmanskop-colo.jpg",
+    "poster": "S-10/S10-02-interieurs-rudimentaires-kolmanskop-colo.jpg",
     "slides": [
-      "S-10/S10-06-interieurs-rudimentaires-kolmanskop-colo.jpg",
-      "S-10/S10-01-dunes-balayees-vent-reg-caillouteux-dese.jpg",
-      "S-10/S10-02-avril-1908-luderitz-cheminot-zacharias-l.jpg"
+      "S-10/S10-02-interieurs-rudimentaires-kolmanskop-colo.jpg",
+      "S-10/S10-03-dunes-balayees-vent-reg-caillouteux-dese.jpg",
+      "S-10/S10-04-avril-1908-luderitz-cheminot-zacharias-l.jpg"
     ]
   },
   {
@@ -814,11 +814,11 @@ var EPS=[
     "titleEn": "Pompéi",
     "descFr": "Au premier siècle en Campanie, Pompéi bouillonne d'ateliers, de boulangeries et de comptoirs de rue le long de voies pavées de basalte traversées par de hauts blocs-passages pour piétons.",
     "descEn": "Au premier siècle en Campanie, Pompéi bouillonne d'ateliers, de boulangeries et de comptoirs de rue le long de voies pavées de basalte traversées par de hauts blocs-passages pour piétons.",
-    "poster": "S-11/S11-04-rue-commercante-animee-pompei-ses-passag.jpg",
+    "poster": "S-11/S11-02-rue-commercante-animee-pompei-ses-passag.jpg",
     "slides": [
-      "S-11/S11-04-rue-commercante-animee-pompei-ses-passag.jpg",
-      "S-11/S11-01-entretien-canalisations-plomb-sein-caste.jpg",
-      "S-11/S11-02-peintres-romains-appliquent-pigments-col.jpg"
+      "S-11/S11-02-rue-commercante-animee-pompei-ses-passag.jpg",
+      "S-11/S11-04-entretien-canalisations-plomb-sein-caste.jpg",
+      "S-11/S11-05-peintres-romains-appliquent-pigments-col.jpg"
     ]
   },
   {
@@ -835,11 +835,11 @@ var EPS=[
     "titleEn": "Les lignes de Nazca",
     "descFr": "Passer d’un détail au sol à la vue aérienne, puis montrer un tracé à l’échelle.",
     "descEn": "Passer d’un détail au sol à la vue aérienne, puis montrer un tracé à l’échelle.",
-    "poster": "S-12/S12-07-creation-minutieuse-immenses-geoglyphes.jpg",
+    "poster": "S-12/S12-05-creation-minutieuse-immenses-geoglyphes.jpg",
     "slides": [
-      "S-12/S12-07-creation-minutieuse-immenses-geoglyphes.jpg",
-      "S-12/S12-01-travail-collectif-degagement-pierres-som.jpg",
-      "S-12/S12-02-utilisation-piquets-bois-cordes-assurer.jpg"
+      "S-12/S12-05-creation-minutieuse-immenses-geoglyphes.jpg",
+      "S-12/S12-06-travail-collectif-degagement-pierres-som.jpg",
+      "S-12/S12-07-utilisation-piquets-bois-cordes-assurer.jpg"
     ]
   },
   {
@@ -856,11 +856,11 @@ var EPS=[
     "titleEn": "Derinkuyu",
     "descFr": "En Cappadoce, sous un plateau de tuf volcanique tendre, les communautés d'époque byzantine agrandissent un labyrinthe de dix-huit niveaux reliés aux maisons du village pour se mettre à l'abri lors des incursion",
     "descEn": "En Cappadoce, sous un plateau de tuf volcanique tendre, les communautés d'époque byzantine agrandissent un labyrinthe de dix-huit niveaux reliés aux maisons du village pour se mettre à l'abri lors des incursion",
-    "poster": "S-13/S13-05-habitants-leurs-troupeaux-animent-abords.jpg",
+    "poster": "S-13/S13-02-habitants-leurs-troupeaux-animent-abords.jpg",
     "slides": [
-      "S-13/S13-05-habitants-leurs-troupeaux-animent-abords.jpg",
-      "S-13/S13-01-plateau-cappadoce-surface-parseme-ouvert.jpg",
-      "S-13/S13-02-mineurs-creusent-tuf-volcanique-aide-pic.jpg"
+      "S-13/S13-02-habitants-leurs-troupeaux-animent-abords.jpg",
+      "S-13/S13-03-plateau-cappadoce-surface-parseme-ouvert.jpg",
+      "S-13/S13-04-mineurs-creusent-tuf-volcanique-aide-pic.jpg"
     ]
   },
   {
@@ -919,11 +919,11 @@ var EPS=[
     "titleEn": "La bibliothèque d'Ashurbanipal",
     "descFr": "Suivre une tablette de sa fabrication à sa lecture moderne, en montrant ce que révèlent ses traces.",
     "descEn": "Suivre une tablette de sa fabrication à sa lecture moderne, en montrant ce que révèlent ses traces.",
-    "poster": "S-17/S17-06-bibliotheque-royale-ashurbanipal-ninive.jpg",
+    "poster": "S-17/S17-03-bibliotheque-royale-ashurbanipal-ninive.jpg",
     "slides": [
-      "S-17/S17-06-bibliotheque-royale-ashurbanipal-ninive.jpg",
-      "S-17/S17-01-souverain-assyrien-consulte-archives-imp.jpg",
-      "S-17/S17-02-classement-rigoureux-textes-administrati.jpg"
+      "S-17/S17-03-bibliotheque-royale-ashurbanipal-ninive.jpg",
+      "S-17/S17-04-souverain-assyrien-consulte-archives-imp.jpg",
+      "S-17/S17-01-classement-rigoureux-textes-administrati.jpg"
     ]
   },
   {
@@ -940,11 +940,11 @@ var EPS=[
     "titleEn": "Le mécanisme d'Anticythère",
     "descFr": "Vers cent avant notre ère, dans les ateliers astronomiques de Rhodes ou Syracuse héritiers d'Archimède, des horlogers grecs assemblent un calculateur analogique avant que son navire ne sombre près d'Anticythère",
     "descEn": "Vers cent avant notre ère, dans les ateliers astronomiques de Rhodes ou Syracuse héritiers d'Archimède, des horlogers grecs assemblent un calculateur analogique avant que son navire ne sombre près d'Anticythère",
-    "poster": "S-18/S18-04-mecanisme-anticythere-assemble-revele-se.jpg",
+    "poster": "S-18/S18-02-mecanisme-anticythere-assemble-revele-se.jpg",
     "slides": [
-      "S-18/S18-04-mecanisme-anticythere-assemble-revele-se.jpg",
-      "S-18/S18-01-artisan-grec-grave-minutieusement-cadran.jpg",
-      "S-18/S18-02-mecanicien-rhodes-taille-roues-dentees-t.jpg"
+      "S-18/S18-02-mecanisme-anticythere-assemble-revele-se.jpg",
+      "S-18/S18-03-artisan-grec-grave-minutieusement-cadran.jpg",
+      "S-18/S18-04-mecanicien-rhodes-taille-roues-dentees-t.jpg"
     ]
   },
   {
@@ -961,9 +961,9 @@ var EPS=[
     "titleEn": "Bagan",
     "descFr": "Passer d’une vue d’ensemble à deux édifices, puis relier leur plan aux pratiques documentées.",
     "descEn": "Passer d’une vue d’ensemble à deux édifices, puis relier leur plan aux pratiques documentées.",
-    "poster": "S-19/S19-10-brume-matinale-plaine-bagan-revelant-amp.jpg",
+    "poster": "S-19/S19-09-brume-matinale-plaine-bagan-revelant-amp.jpg",
     "slides": [
-      "S-19/S19-10-brume-matinale-plaine-bagan-revelant-amp.jpg",
+      "S-19/S19-09-brume-matinale-plaine-bagan-revelant-amp.jpg",
       "S-19/S19-01-moines-architectes-etudient-plans-constr.jpg",
       "S-19/S19-02-ouvriers-moines-installant-ornements-ter.jpg"
     ]
@@ -982,11 +982,11 @@ var EPS=[
     "titleEn": "Le village de Tyneham",
     "descFr": "Niché dans un vallon verdoyant du Dorset face à la Manche, Tyneham vit paisiblement depuis des siècles de pêche, d'élevage de moutons et de chaumières en pierre de Purbeck.",
     "descEn": "Niché dans un vallon verdoyant du Dorset face à la Manche, Tyneham vit paisiblement depuis des siècles de pêche, d'élevage de moutons et de chaumières en pierre de Purbeck.",
-    "poster": "S-20/S20-02-berger-guide-son-troupeau-moutons-traver.jpg",
+    "poster": "S-20/S20-02-hauteur-yeux-habitant-decouvrant-village.jpg",
     "slides": [
-      "S-20/S20-02-berger-guide-son-troupeau-moutons-traver.jpg",
-      "S-20/S20-01-vallon-cotier-tyneham-dorset-lete.jpg",
-      "S-20/S20-03-interieur-cottage-tyneham-avant-evacuati.jpg"
+      "S-20/S20-02-hauteur-yeux-habitant-decouvrant-village.jpg",
+      "S-20/S20-10-vallon-c-tier-tyneham-dorset-lete.jpg",
+      "S-20/S20-03-vallon-paisible-tyneham-dorset-avant-gue.jpg"
     ]
   },
   {
@@ -1003,10 +1003,10 @@ var EPS=[
     "titleEn": "Révolution bolchevique",
     "descFr": "Suivre un ouvrier entre usine, soviet et rue sur une carte de Petrograd, puis comparer février et octobre.",
     "descEn": "Suivre un ouvrier entre usine, soviet et rue sur une carte de Petrograd, puis comparer février et octobre.",
-    "poster": "S-21/S21-01-circulation-tramway-electrique-ancien-ru.jpg",
+    "poster": "S-21/S21-02-circulation-tramway-electrique-ancien-ru.jpg",
     "slides": [
-      "S-21/S21-01-circulation-tramway-electrique-ancien-ru.jpg",
-      "S-21/S21-02-transport-marchandises-traineau-hippomob.jpg",
+      "S-21/S21-02-circulation-tramway-electrique-ancien-ru.jpg",
+      "S-21/S21-01-transport-marchandises-traineau-hippomob.jpg",
       "S-21/S21-03-atelier-dimprimerie-petrograd-1917-ouvri.jpg"
     ]
   },
@@ -1024,11 +1024,11 @@ var EPS=[
     "titleEn": "Églises sous le régime soviétique",
     "descFr": "Suivre le parcours d’un bâtiment sur trois plans datés et comparer les usages.",
     "descEn": "Suivre le parcours d’un bâtiment sur trois plans datés et comparer les usages.",
-    "poster": "S-22/S22-07-espace-devotion-clandestine-amenage-fide.jpg",
+    "poster": "S-22/S22-01-espace-devotion-clandestine-amenage-fide.jpg",
     "slides": [
-      "S-22/S22-07-espace-devotion-clandestine-amenage-fide.jpg",
-      "S-22/S22-01-collecte-cereales-eglise-orthodoxe-requi.jpg",
-      "S-22/S22-02-demontage-cloches-eglise-rurale-russe-re.jpg"
+      "S-22/S22-01-espace-devotion-clandestine-amenage-fide.jpg",
+      "S-22/S22-02-collecte-cereales-eglise-orthodoxe-requi.jpg",
+      "S-22/S22-03-demontage-cloches-eglise-rurale-russe-re.jpg"
     ]
   },
   {
@@ -1045,11 +1045,11 @@ var EPS=[
     "titleEn": "Mao et le Petit Livre rouge",
     "descFr": "Suivre un exemplaire de l’impression à la lecture collective, avec comparaison des éditions.",
     "descEn": "Suivre un exemplaire de l’impression à la lecture collective, avec comparaison des éditions.",
-    "poster": "S-23/S23-06-deplacement-quotidien-citoyens-bicyclett.jpg",
+    "poster": "S-23/S23-02-deplacement-quotidien-citoyens-bicyclett.jpg",
     "slides": [
-      "S-23/S23-06-deplacement-quotidien-citoyens-bicyclett.jpg",
-      "S-23/S23-01-conditionnement-empilement-editions-peti.jpg",
-      "S-23/S23-02-composition-manuelle-caracteres-mobiles.jpg"
+      "S-23/S23-02-deplacement-quotidien-citoyens-bicyclett.jpg",
+      "S-23/S23-03-conditionnement-empilement-editions-peti.jpg",
+      "S-23/S23-04-composition-manuelle-caracteres-mobiles.jpg"
     ]
   },
   {
@@ -1066,11 +1066,11 @@ var EPS=[
     "titleEn": "Grand Bond en avant",
     "descFr": "Suivre le grain du champ aux registres et rendre visibles les écarts entre déclarations et récoltes.",
     "descEn": "Suivre le grain du champ aux registres et rendre visibles les écarts entre déclarations et récoltes.",
-    "poster": "S-24/S24-11-organisation-collective-travaux-agricole.jpg",
+    "poster": "S-24/S24-04-organisation-collective-travaux-agricole.jpg",
     "slides": [
-      "S-24/S24-11-organisation-collective-travaux-agricole.jpg",
-      "S-24/S24-01-travaux-communautaires-ruraux-eriger-bar.jpg",
-      "S-24/S24-02-mobilisation-paysanne-massive-transporta.jpg"
+      "S-24/S24-04-organisation-collective-travaux-agricole.jpg",
+      "S-24/S24-05-travaux-communautaires-ruraux-eriger-bar.jpg",
+      "S-24/S24-01-mobilisation-paysanne-massive-transporta.jpg"
     ]
   },
   {
@@ -1087,11 +1087,11 @@ var EPS=[
     "titleEn": "Révolution culturelle chinoise",
     "descFr": "Suivre une école et un objet culturel à travers témoignages et archives datées.",
     "descEn": "Suivre une école et un objet culturel à travers témoignages et archives datées.",
-    "poster": "S-25/S25-05-jeunes-gens-attente-quai-gare-rurale.jpg",
+    "poster": "S-25/S25-03-jeunes-gens-attente-quai-gare-rurale.jpg",
     "slides": [
-      "S-25/S25-05-jeunes-gens-attente-quai-gare-rurale.jpg",
-      "S-25/S25-01-arrivee-massive-jeunes-instruits-gare-ru.jpg",
-      "S-25/S25-02-scene-quai-animee-locomotive-vapeur-tran.jpg"
+      "S-25/S25-03-jeunes-gens-attente-quai-gare-rurale.jpg",
+      "S-25/S25-04-arrivee-massive-jeunes-instruits-gare-ru.jpg",
+      "S-25/S25-01-scene-quai-animee-locomotive-vapeur-tran.jpg"
     ]
   },
   {
@@ -1108,11 +1108,11 @@ var EPS=[
     "titleEn": "Révolution française",
     "descFr": "Partir d’un panier et d’un cahier de doléances puis comparer prix et salaire journalier.",
     "descEn": "Partir d’un panier et d’un cahier de doléances puis comparer prix et salaire journalier.",
-    "poster": "S-26/S26-07-citoyens-delegues-se-rassemblent-1789-de.jpg",
+    "poster": "S-26/S26-01-citoyens-delegues-se-rassemblent-1789-de.jpg",
     "slides": [
-      "S-26/S26-07-citoyens-delegues-se-rassemblent-1789-de.jpg",
-      "S-26/S26-01-1789-paris-patriotes-activent-presse-boi.jpg",
-      "S-26/S26-02-revolutionnaires-preparent-proclamations.jpg"
+      "S-26/S26-01-citoyens-delegues-se-rassemblent-1789-de.jpg",
+      "S-26/S26-02-1789-paris-patriotes-activent-presse-boi.jpg",
+      "S-26/S26-03-revolutionnaires-preparent-proclamations.jpg"
     ]
   },
   {
@@ -1129,11 +1129,11 @@ var EPS=[
     "titleEn": "Révolution industrielle",
     "descFr": "Juxtaposer atelier domestique et filature, avec une horloge et une carte des approvisionnements.",
     "descEn": "Juxtaposer atelier domestique et filature, avec une horloge et une carte des approvisionnements.",
-    "poster": "S-27/S27-06-paysage-urbain-britannique-dix-neuvieme.jpg",
+    "poster": "S-27/S27-05-paysage-urbain-britannique-dix-neuvieme.jpg",
     "slides": [
-      "S-27/S27-06-paysage-urbain-britannique-dix-neuvieme.jpg",
+      "S-27/S27-05-paysage-urbain-britannique-dix-neuvieme.jpg",
       "S-27/S27-01-canaux-industriels-manchester-assurent-t.jpg",
-      "S-27/S27-02-dechargement-matieres-premieres-quais-s.jpg"
+      "S-27/S27-06-dechargement-matieres-premieres-quais-s.jpg"
     ]
   },
   {
@@ -1150,11 +1150,11 @@ var EPS=[
     "titleEn": "Restauration de Meiji",
     "descFr": "L’école dans le temple. Partir d’une ardoise et du trajet d’une enfant pour montrer comment des locaux existants ont servi aux écoles au début des réformes de Meiji.",
     "descEn": "L’école dans le temple. Partir d’une ardoise et du trajet d’une enfant pour montrer comment des locaux existants ont servi aux écoles au début des réformes de Meiji.",
-    "poster": "S-28/S28-03-port-yokohama-durant-ere-meiji-temoignan.jpg",
+    "poster": "S-28/S28-05-port-yokohama-durant-ere-meiji-temoignan.jpg",
     "slides": [
-      "S-28/S28-03-port-yokohama-durant-ere-meiji-temoignan.jpg",
-      "S-28/S28-01-filature-soie-tomioka-utilisant-technolo.jpg",
-      "S-28/S28-02-chantier-construction-urbaine-utilisant.jpg"
+      "S-28/S28-05-port-yokohama-durant-ere-meiji-temoignan.jpg",
+      "S-28/S28-06-filature-soie-tomioka-utilisant-technolo.jpg",
+      "S-28/S28-01-chantier-construction-urbaine-utilisant.jpg"
     ]
   },
   {
@@ -1171,11 +1171,11 @@ var EPS=[
     "titleEn": "Révolution haïtienne",
     "descFr": "Suivre plusieurs acteurs sur une carte des plantations, des ports et des alliances changeantes.",
     "descEn": "Suivre plusieurs acteurs sur une carte des plantations, des ports et des alliances changeantes.",
-    "poster": "S-29/S29-08-artillerie-lourde-fer-forge-positionnee.jpg",
+    "poster": "S-29/S29-04-artillerie-lourde-fer-forge-positionnee.jpg",
     "slides": [
-      "S-29/S29-08-artillerie-lourde-fer-forge-positionnee.jpg",
-      "S-29/S29-01-rassemblement-population-troupes-proclam.jpg",
-      "S-29/S29-02-exploitation-sucrerie-traditionnelle-pie.jpg"
+      "S-29/S29-04-artillerie-lourde-fer-forge-positionnee.jpg",
+      "S-29/S29-05-rassemblement-population-troupes-proclam.jpg",
+      "S-29/S29-06-exploitation-sucrerie-traditionnelle-pie.jpg"
     ]
   },
   {
@@ -1192,11 +1192,11 @@ var EPS=[
     "titleEn": "Mines d’or de Las Médulas",
     "descFr": "Remonter l’eau sur une carte puis utiliser une coupe du relief pour expliquer son rôle.",
     "descEn": "Remonter l’eau sur une carte puis utiliser une coupe du relief pour expliquer son rôle.",
-    "poster": "S-31/S31-10-village-exploitation-s-organise-autour-a.jpg",
+    "poster": "S-31/S31-03-village-exploitation-s-organise-autour-a.jpg",
     "slides": [
-      "S-31/S31-10-village-exploitation-s-organise-autour-a.jpg",
-      "S-31/S31-01-controle-topographique-pentes-hydrauliqu.jpg",
-      "S-31/S31-02-separation-aurifere-courants-eau-canalis.jpg"
+      "S-31/S31-03-village-exploitation-s-organise-autour-a.jpg",
+      "S-31/S31-04-controle-topographique-pentes-hydrauliqu.jpg",
+      "S-31/S31-05-separation-aurifere-courants-eau-canalis.jpg"
     ]
   },
   {
@@ -1213,11 +1213,11 @@ var EPS=[
     "titleEn": "Mines d’argent de Potosí",
     "descFr": "Suivre le minerai, les travailleurs et la monnaie sur une coupe puis une carte commerciale.",
     "descEn": "Suivre le minerai, les travailleurs et la monnaie sur une coupe puis une carte commerciale.",
-    "poster": "S-32/S32-08-paysage-urbain-potosi-marque-ses-infrast.jpg",
+    "poster": "S-32/S32-05-paysage-urbain-potosi-marque-ses-infrast.jpg",
     "slides": [
-      "S-32/S32-08-paysage-urbain-potosi-marque-ses-infrast.jpg",
+      "S-32/S32-05-paysage-urbain-potosi-marque-ses-infrast.jpg",
       "S-32/S32-01-extraction-artisanale-transport-minerai.jpg",
-      "S-32/S32-02-mineur-extrait-minerai-argent-main-galer.jpg"
+      "S-32/S32-06-mineur-extrait-minerai-argent-main-galer.jpg"
     ]
   },
   {
@@ -1234,11 +1234,11 @@ var EPS=[
     "titleEn": "Le sel comme ressource stratégique",
     "descFr": "Mettre un sac de sel à l’échelle d’un ménage puis montrer les frontières fiscales.",
     "descEn": "Mettre un sac de sel à l’échelle d’un ménage puis montrer les frontières fiscales.",
-    "poster": "S-33/S33-18-paysage-marais-salants-domine-grenier-se.jpg",
+    "poster": "S-33/S33-03-paysage-marais-salants-domine-grenier-se.jpg",
     "slides": [
-      "S-33/S33-18-paysage-marais-salants-domine-grenier-se.jpg",
-      "S-33/S33-01-surveillance-marais-salants-gardes-royau.jpg",
-      "S-33/S33-02-recolte-traditionnelle-sel-marais-gueran.jpg"
+      "S-33/S33-03-paysage-marais-salants-domine-grenier-se.jpg",
+      "S-33/S33-03-paysage-marais-salants-domine-grenier-se.jpg",
+      "S-33/S33-04-recolte-traditionnelle-sel-marais-gueran.jpg"
     ]
   },
   {
@@ -1255,11 +1255,11 @@ var EPS=[
     "titleEn": "Le bois des grandes flottes",
     "descFr": "Suivre un chêne de la forêt au chantier et comparer des volumes de bois utilisable.",
     "descEn": "Suivre un chêne de la forêt au chantier et comparer des volumes de bois utilisable.",
-    "poster": "S-34/S34-02-ouvriers-charpentiers-s-activant-autour.jpg",
+    "poster": "S-34/S34-05-ouvriers-charpentiers-s-activant-autour.jpg",
     "slides": [
-      "S-34/S34-02-ouvriers-charpentiers-s-activant-autour.jpg",
-      "S-34/S34-01-inspection-rigoureuse-grumes-chene-offic.jpg",
-      "S-34/S34-03-maitres-charpentiers-ajustant-piece-stru.jpg"
+      "S-34/S34-05-ouvriers-charpentiers-s-activant-autour.jpg",
+      "S-34/S34-06-inspection-rigoureuse-grumes-chene-offic.jpg",
+      "S-34/S34-03-debitage-manuel-madriers-chene-grand-pas.jpg"
     ]
   },
   {
@@ -1276,11 +1276,11 @@ var EPS=[
     "titleEn": "Cuivre, étain et âge du bronze",
     "descFr": "Décomposer un objet en matières premières et cartographier les origines possibles.",
     "descEn": "Décomposer un objet en matières premières et cartographier les origines possibles.",
-    "poster": "S-35/S35-19-artisan-faconnant-lame-bronze-aide-pierr.jpg",
+    "poster": "S-35/S35-02-artisan-faconnant-lame-bronze-aide-pierr.jpg",
     "slides": [
-      "S-35/S35-19-artisan-faconnant-lame-bronze-aide-pierr.jpg",
-      "S-35/S35-01-atelier-fonderie-construction-navale-pla.jpg",
-      "S-35/S35-02-manipulation-lingots-cuivre-caracteristi.jpg"
+      "S-35/S35-02-artisan-faconnant-lame-bronze-aide-pierr.jpg",
+      "S-35/S35-01-preparation-logistique-transport-lingots.jpg",
+      "S-35/S35-09-chargement-lingots-cuivre-forme-peau-buf.jpg"
     ]
   },
   {
@@ -1297,11 +1297,11 @@ var EPS=[
     "titleEn": "Le fer et les sociétés",
     "descFr": "Comparer deux outils, leurs matières premières et leurs chaînes de fabrication.",
     "descEn": "Comparer deux outils, leurs matières premières et leurs chaînes de fabrication.",
-    "poster": "S-36/S36-01-agriculture-metallurgie-fer-se-developpe.jpg",
+    "poster": "S-36/S36-03-agriculture-metallurgie-fer-se-developpe.jpg",
     "slides": [
-      "S-36/S36-01-agriculture-metallurgie-fer-se-developpe.jpg",
-      "S-36/S36-02-reduction-minerai-fer-bas-fourneau-requi.jpg",
-      "S-36/S36-03-maintien-temperature-fourneau-s-effectue.jpg"
+      "S-36/S36-03-agriculture-metallurgie-fer-se-developpe.jpg",
+      "S-36/S36-04-reduction-minerai-fer-bas-fourneau-requi.jpg",
+      "S-36/S36-05-maintien-temperature-fourneau-s-effectue.jpg"
     ]
   },
   {
@@ -1318,11 +1318,11 @@ var EPS=[
     "titleEn": "Charbon et industrialisation",
     "descFr": "Relier mine, canal et usine sur une carte, puis comparer l’énergie du charbon et du bois.",
     "descEn": "Relier mine, canal et usine sur une carte, puis comparer l’énergie du charbon et du bois.",
-    "poster": "S-37/S37-10-ateliers-finition-grues-levage-permetten.jpg",
+    "poster": "S-37/S37-04-ateliers-finition-grues-levage-permetten.jpg",
     "slides": [
-      "S-37/S37-10-ateliers-finition-grues-levage-permetten.jpg",
+      "S-37/S37-04-ateliers-finition-grues-levage-permetten.jpg",
       "S-37/S37-01-ouvriers-coalbrookdale-transportent-char.jpg",
-      "S-37/S37-02-activite-intense-autour-fourneaux-mobili.jpg"
+      "S-37/S37-05-activite-intense-autour-fourneaux-mobili.jpg"
     ]
   },
   {
@@ -1339,9 +1339,9 @@ var EPS=[
     "titleEn": "Pétrole et monde moderne",
     "descFr": "Suivre les fractions d’un baril par un schéma et situer leurs usages dans le temps.",
     "descEn": "Suivre les fractions d’un baril par un schéma et situer leurs usages dans le temps.",
-    "poster": "S-38/S38-10-travailleurs-petrole-pennsylvanie-entour.jpg",
+    "poster": "S-38/S38-08-travailleurs-petrole-pennsylvanie-entour.jpg",
     "slides": [
-      "S-38/S38-10-travailleurs-petrole-pennsylvanie-entour.jpg",
+      "S-38/S38-08-travailleurs-petrole-pennsylvanie-entour.jpg",
       "S-38/S38-01-chantier-extraction-petroliere-titusvill.jpg",
       "S-38/S38-02-assemblage-manuel-derrick-bois-equipe-ou.jpg"
     ]
@@ -1360,11 +1360,11 @@ var EPS=[
     "titleEn": "Guano du Pérou",
     "descFr": "Suivre un chargement du littoral au champ et comparer son apport fertilisant.",
     "descEn": "Suivre un chargement du littoral au champ et comparer son apport fertilisant.",
-    "poster": "S-39/S39-01-goulottes-bois-descendaient-guano-falais.jpg",
+    "poster": "S-39/S39-05-goulottes-bois-descendaient-guano-falais.jpg",
     "slides": [
-      "S-39/S39-01-goulottes-bois-descendaient-guano-falais.jpg",
-      "S-39/S39-02-extraction-chargement-guano-falaises-ile.jpg",
-      "S-39/S39-03-ouvriers-extrayaient-pioche-guano-pentes.jpg"
+      "S-39/S39-05-goulottes-bois-descendaient-guano-falais.jpg",
+      "S-39/S39-01-extraction-chargement-guano-falaises-ile.jpg",
+      "S-39/S39-06-ouvriers-extrayaient-pioche-guano-pentes.jpg"
     ]
   },
   {
@@ -1381,11 +1381,11 @@ var EPS=[
     "titleEn": "Commerce des épices",
     "descFr": "Suivre le poivre à travers ports, intermédiaires et cartes saisonnières.",
     "descEn": "Suivre le poivre à travers ports, intermédiaires et cartes saisonnières.",
-    "poster": "S-40/S40-07-negoce-epices-attire-marchands-etrangers.jpg",
+    "poster": "S-40/S40-03-negoce-epices-attire-marchands-etrangers.jpg",
     "slides": [
-      "S-40/S40-07-negoce-epices-attire-marchands-etrangers.jpg",
-      "S-40/S40-01-marchands-locaux-etalent-trient-precieus.jpg",
-      "S-40/S40-02-cueillette-minutieuse-poivre-noir-se-fai.jpg"
+      "S-40/S40-03-negoce-epices-attire-marchands-etrangers.jpg",
+      "S-40/S40-04-marchands-locaux-etalent-trient-precieus.jpg",
+      "S-40/S40-05-cueillette-minutieuse-poivre-noir-se-fai.jpg"
     ]
   },
   {
@@ -1402,11 +1402,11 @@ var EPS=[
     "titleEn": "Glace naturelle",
     "descFr": "Coupe d’une glacière et suivi d’un chargement depuis le lac jusqu’au client.",
     "descEn": "Coupe d’une glacière et suivi d’un chargement depuis le lac jusqu’au client.",
-    "poster": "S-41/S41-09-glace-importee-est-debarquee-ports-tropi.jpg",
+    "poster": "S-41/S41-03-glace-importee-est-debarquee-ports-tropi.jpg",
     "slides": [
-      "S-41/S41-09-glace-importee-est-debarquee-ports-tropi.jpg",
-      "S-41/S41-01-marquage-glace-chevaux-permet-decouper-b.jpg",
-      "S-41/S41-02-ouvriers-decoupent-glace-blocs-uniformes.jpg"
+      "S-41/S41-03-glace-importee-est-debarquee-ports-tropi.jpg",
+      "S-41/S41-04-marquage-glace-chevaux-permet-decouper-b.jpg",
+      "S-41/S41-05-ouvriers-decoupent-glace-blocs-uniformes.jpg"
     ]
   },
   {
@@ -1423,11 +1423,11 @@ var EPS=[
     "titleEn": "Irrigation en Mésopotamie",
     "descFr": "Maquette de canaux et carte du calendrier agricole, avec comparaison des surfaces irriguées.",
     "descEn": "Maquette de canaux et carte du calendrier agricole, avec comparaison des surfaces irriguées.",
-    "poster": "S-42/S42-08-systeme-irrigation-sumerien-acheve-assur.jpg",
+    "poster": "S-42/S42-03-systeme-irrigation-sumerien-acheve-assur.jpg",
     "slides": [
-      "S-42/S42-08-systeme-irrigation-sumerien-acheve-assur.jpg",
-      "S-42/S42-01-scribe-sumerien-supervise-travaux-irriga.jpg",
-      "S-42/S42-02-ouvriers-sumeriens-consolidant-berges-ca.jpg"
+      "S-42/S42-03-systeme-irrigation-sumerien-acheve-assur.jpg",
+      "S-42/S42-04-scribe-sumerien-supervise-travaux-irriga.jpg",
+      "S-42/S42-05-ouvriers-sumeriens-consolidant-berges-ca.jpg"
     ]
   },
   {
@@ -1444,11 +1444,11 @@ var EPS=[
     "titleEn": "Ressources sur Rapa Nui",
     "descFr": "Montrer un jardin de pierres, cartographier les sols et rapprocher plusieurs indices environnementaux.",
     "descEn": "Montrer un jardin de pierres, cartographier les sols et rapprocher plusieurs indices environnementaux.",
-    "poster": "S-43/S43-05-habitants-cultivent-leurs-terres-protege.jpg",
+    "poster": "S-43/S43-04-habitants-cultivent-leurs-terres-protege.jpg",
     "slides": [
-      "S-43/S43-05-habitants-cultivent-leurs-terres-protege.jpg",
+      "S-43/S43-04-habitants-cultivent-leurs-terres-protege.jpg",
       "S-43/S43-01-sculpteur-artisan-rapa-nui-presente-ses.jpg",
-      "S-43/S43-02-communaute-s-affaire-preparation-repas-c.jpg"
+      "S-43/S43-05-communaute-s-affaire-preparation-repas-c.jpg"
     ]
   },
   {
@@ -1465,10 +1465,10 @@ var EPS=[
     "titleEn": "Odyssée et voyage d’Ulysse",
     "descFr": "Faire alterner épisodes racontés, carte à repères attestés et exercice de navigation par les vents.",
     "descEn": "Faire alterner épisodes racontés, carte à repères attestés et exercice de navigation par les vents.",
-    "poster": "S-44/S44-02-navire-mycenien-bois-cedre-naviguant-cot.jpg",
+    "poster": "S-44/S44-01-navire-mycenien-bois-cedre-naviguant-cot.jpg",
     "slides": [
-      "S-44/S44-02-navire-mycenien-bois-cedre-naviguant-cot.jpg",
-      "S-44/S44-01-amarrage-galere-mycenienne-cote-rocheuse.jpg",
+      "S-44/S44-01-navire-mycenien-bois-cedre-naviguant-cot.jpg",
+      "S-44/S44-02-amarrage-galere-mycenienne-cote-rocheuse.jpg",
       "S-44/S44-03-galere-antique-manuvree-rameurs-long-fal.jpg"
     ]
   },
@@ -1486,11 +1486,11 @@ var EPS=[
     "titleEn": "Guerre de Troie",
     "descFr": "Superposer les couches du site et faire lire un passage de l’épopée.",
     "descEn": "Superposer les couches du site et faire lire un passage de l’épopée.",
-    "poster": "S-45/S45-04-vue-generale-imposantes-fortifications-p.jpg",
+    "poster": "S-45/S45-01-vue-generale-imposantes-fortifications-p.jpg",
     "slides": [
-      "S-45/S45-04-vue-generale-imposantes-fortifications-p.jpg",
-      "S-45/S45-01-ane-bat-chemine-chemin-pave-menant.jpg",
-      "S-45/S45-02-bateaux-bois-sont-echoues-plage-pied.jpg"
+      "S-45/S45-01-vue-generale-imposantes-fortifications-p.jpg",
+      "S-45/S45-05-ane-bat-chemine-chemin-pave-menant.jpg",
+      "S-45/S45-06-bateaux-bois-sont-echoues-plage-pied.jpg"
     ]
   },
   {
@@ -1528,11 +1528,11 @@ var EPS=[
     "titleEn": "Atlantide",
     "descFr": "Distinguer le monde du dialogue et une carte de contexte grecque, puis lire un court passage.",
     "descEn": "Distinguer le monde du dialogue et une carte de contexte grecque, puis lire un court passage.",
-    "poster": "S-47/S47-04-galeres-antiques-naviguant-baie-santorin.jpg",
+    "poster": "S-47/S47-03-galeres-antiques-naviguant-baie-santorin.jpg",
     "slides": [
-      "S-47/S47-04-galeres-antiques-naviguant-baie-santorin.jpg",
-      "S-47/S47-01-architecte-antique-consultant-plans-geom.jpg",
-      "S-47/S47-02-chantier-naval-antique-ou-ouvriers-assem.jpg"
+      "S-47/S47-03-galeres-antiques-naviguant-baie-santorin.jpg",
+      "S-47/S47-04-architecte-antique-consultant-plans-geom.jpg",
+      "S-47/S47-01-chantier-naval-antique-ou-ouvriers-assem.jpg"
     ]
   },
   {
@@ -1570,9 +1570,9 @@ var EPS=[
     "titleEn": "Mont Olympe et dieux grecs",
     "descFr": "Passer d’un relief réel à une scène mythique puis situer un sanctuaire attesté.",
     "descEn": "Passer d’un relief réel à une scène mythique puis situer un sanctuaire attesté.",
-    "poster": "S-49/S49-07-stands-offrandes-poteries-disposes-dalle.jpg",
+    "poster": "S-49/S49-06-stands-offrandes-poteries-disposes-dalle.jpg",
     "slides": [
-      "S-49/S49-07-stands-offrandes-poteries-disposes-dalle.jpg",
+      "S-49/S49-06-stands-offrandes-poteries-disposes-dalle.jpg",
       "S-49/S49-01-sculpteurs-faconnent-statue-divine-abri.jpg",
       "S-49/S49-02-transport-pose-blocs-calcaire-animent-ch.jpg"
     ]
@@ -1591,9 +1591,9 @@ var EPS=[
     "titleEn": "Hadès et monde souterrain",
     "descFr": "Comparer une scène textuelle, un vase et un rite documenté.",
     "descEn": "Comparer une scène textuelle, un vase et un rite documenté.",
-    "poster": "S-50/S50-13-crypte-souterraine-nekromanteion-lieu-ri.jpg",
+    "poster": "S-50/S50-10-crypte-souterraine-nekromanteion-lieu-ri.jpg",
     "slides": [
-      "S-50/S50-13-crypte-souterraine-nekromanteion-lieu-ri.jpg",
+      "S-50/S50-10-crypte-souterraine-nekromanteion-lieu-ri.jpg",
       "S-50/S50-01-construction-nekromanteion-rives-acheron.jpg",
       "S-50/S50-02-transport-fluvial-materiaux-site-sanctua.jpg"
     ]
@@ -1612,11 +1612,11 @@ var EPS=[
     "titleEn": "Prométhée et le feu",
     "descFr": "Comparer des versions et montrer les usages matériels du feu par trois objets.",
     "descEn": "Comparer des versions et montrer les usages matériels du feu par trois objets.",
-    "poster": "S-52/S52-10-potiers-grecs-rangent-amphores-terre-cui.jpg",
+    "poster": "S-52/S52-03-potiers-grecs-rangent-amphores-terre-cui.jpg",
     "slides": [
-      "S-52/S52-10-potiers-grecs-rangent-amphores-terre-cui.jpg",
+      "S-52/S52-03-potiers-grecs-rangent-amphores-terre-cui.jpg",
       "S-52/S52-01-artisan-grec-utilisant-tige-ferule-trans.jpg",
-      "S-52/S52-02-ouvriers-antiques-activant-soufflets-cui.jpg"
+      "S-52/S52-04-ouvriers-antiques-activant-soufflets-cui.jpg"
     ]
   },
   {
@@ -1633,11 +1633,11 @@ var EPS=[
     "titleEn": "Dédale et Icare",
     "descFr": "Illustrer le vol comme scène mythique, puis relier l’itinéraire au relief et aux vents réels.",
     "descEn": "Illustrer le vol comme scène mythique, puis relier l’itinéraire au relief et aux vents réels.",
-    "poster": "S-53/S53-09-assemblage-final-prend-forme-alors-que.jpg",
+    "poster": "S-53/S53-03-assemblage-final-prend-forme-alors-que.jpg",
     "slides": [
-      "S-53/S53-09-assemblage-final-prend-forme-alors-que.jpg",
-      "S-53/S53-01-maitre-artisan-mesure-assemble-premiers.jpg",
-      "S-53/S53-02-artisan-prepare-elements-bois-roseau-nec.jpg"
+      "S-53/S53-03-assemblage-final-prend-forme-alors-que.jpg",
+      "S-53/S53-04-maitre-artisan-mesure-assemble-premiers.jpg",
+      "S-53/S53-01-artisan-prepare-elements-bois-roseau-nec.jpg"
     ]
   },
   {
@@ -1654,11 +1654,11 @@ var EPS=[
     "titleEn": "Perséphone et les saisons",
     "descFr": "Le tiers de Perséphone. Partir d’une grenade, comparer le tiers de l’année dans l’Hymne à Déméter à la moitié chez Ovide, puis revenir aux vestiges d’Éleusis.",
     "descEn": "Le tiers de Perséphone. Partir d’une grenade, comparer le tiers de l’année dans l’Hymne à Déméter à la moitié chez Ovide, puis revenir aux vestiges d’Éleusis.",
-    "poster": "S-54/S54-05-kernos-cultuel-terre-cuite-silos-grains.jpg",
+    "poster": "S-54/S54-01-kernos-cultuel-terre-cuite-silos-grains.jpg",
     "slides": [
-      "S-54/S54-05-kernos-cultuel-terre-cuite-silos-grains.jpg",
-      "S-54/S54-01-moisson-ble-pied-ploutonion-sanctuaire-e.jpg",
-      "S-54/S54-02-taille-blocs-marbre-levage-colonnes-edif.jpg"
+      "S-54/S54-01-kernos-cultuel-terre-cuite-silos-grains.jpg",
+      "S-54/S54-02-moisson-ble-pied-ploutonion-sanctuaire-e.jpg",
+      "S-54/S54-03-taille-blocs-marbre-levage-colonnes-edif.jpg"
     ]
   },
   {
@@ -1675,11 +1675,11 @@ var EPS=[
     "titleEn": "Jason et Toison d’or",
     "descFr": "Comparer carte des routes maritimes et trajet raconté, avec légendes distinctes.",
     "descEn": "Comparer carte des routes maritimes et trajet raconté, avec légendes distinctes.",
-    "poster": "S-55/S55-09-orpailleurs-utilisent-toisons-mouton-cap.jpg",
+    "poster": "S-55/S55-05-orpailleurs-utilisent-toisons-mouton-cap.jpg",
     "slides": [
-      "S-55/S55-09-orpailleurs-utilisent-toisons-mouton-cap.jpg",
-      "S-55/S55-01-technique-ancestrale-recuperation-or-imm.jpg",
-      "S-55/S55-02-construction-navale-artisanale-littoral.jpg"
+      "S-55/S55-05-orpailleurs-utilisent-toisons-mouton-cap.jpg",
+      "S-55/S55-06-technique-ancestrale-recuperation-or-imm.jpg",
+      "S-55/S55-01-construction-navale-artisanale-littoral.jpg"
     ]
   },
   {
@@ -1696,11 +1696,11 @@ var EPS=[
     "titleEn": "Aqueducs romains",
     "descFr": "Au premier siècle de notre ère, l'aqueduc de Nîmes achemine chaque jour trente-cinq mille mètres cubes d'eau de source avec seulement douze mètres de dénivelé total d'un bout à l'autre du parcours.",
     "descEn": "Au premier siècle de notre ère, l'aqueduc de Nîmes achemine chaque jour trente-cinq mille mètres cubes d'eau de source avec seulement douze mètres de dénivelé total d'un bout à l'autre du parcours.",
-    "poster": "S-57/S57-07-bassin-distribution-repartit-eau-aqueduc.jpg",
+    "poster": "S-57/S57-06-bassin-distribution-repartit-eau-aqueduc.jpg",
     "slides": [
-      "S-57/S57-07-bassin-distribution-repartit-eau-aqueduc.jpg",
+      "S-57/S57-06-bassin-distribution-repartit-eau-aqueduc.jpg",
       "S-57/S57-01-ingenieurs-romains-ou-libratores-utilise.jpg",
-      "S-57/S57-02-technicien-romain-ajuste-son-niveau-eau.jpg"
+      "S-57/S57-07-technicien-romain-ajuste-son-niveau-eau.jpg"
     ]
   },
   {
@@ -1717,11 +1717,11 @@ var EPS=[
     "titleEn": "Terrasses agricoles incas",
     "descFr": "Au quinzième siècle dans la Vallée Sacrée des Andes, à plus de trois mille mètres d'altitude, les pentes abruptes et les gelées nocturnes menacent chaque récolte.",
     "descEn": "Au quinzième siècle dans la Vallée Sacrée des Andes, à plus de trois mille mètres d'altitude, les pentes abruptes et les gelées nocturnes menacent chaque récolte.",
-    "poster": "S-58/S58-05-murs-soutenement-pierre-drainante-emmaga.jpg",
+    "poster": "S-58/S58-05-devant-greniers-ventiles-etat-qullqas-co.jpg",
     "slides": [
-      "S-58/S58-05-murs-soutenement-pierre-drainante-emmaga.jpg",
-      "S-58/S58-01-ingenieurs-ouvriers-incas-erigeant-murs.jpg",
-      "S-58/S58-02-exploitation-traditionnelle-salines-terr.jpg"
+      "S-58/S58-05-devant-greniers-ventiles-etat-qullqas-co.jpg",
+      "S-58/S58-01-chantier-terrasse-inca-anden-vallee-sacr.jpg",
+      "S-58/S58-06-terrasses-salines-maras-vallee-sacree-re.jpg"
     ]
   },
   {
@@ -1738,11 +1738,11 @@ var EPS=[
     "titleEn": "Cathédrales médiévales",
     "descFr": "Après l'incendie de onze cent quatre-vingt-quatorze, maîtres d'œuvre, charpentiers et bourgeois de Chartres rebâtissent en trente ans une nef monumentale financée par les foires aux blés de Beauce et les métier",
     "descEn": "Après l'incendie de onze cent quatre-vingt-quatorze, maîtres d'œuvre, charpentiers et bourgeois de Chartres rebâtissent en trente ans une nef monumentale financée par les foires aux blés de Beauce et les métier",
-    "poster": "S-59/S59-09-fideles-traversent-labyrinthe-cathedrale.jpg",
+    "poster": "S-59/S59-07-fideles-traversent-labyrinthe-cathedrale.jpg",
     "slides": [
-      "S-59/S59-09-fideles-traversent-labyrinthe-cathedrale.jpg",
-      "S-59/S59-01-maitre-uvre-presente-avancees-vitraux-co.jpg",
-      "S-59/S59-02-maitre-uvre-prepare-traces-geometriques.jpg"
+      "S-59/S59-07-fideles-traversent-labyrinthe-cathedrale.jpg",
+      "S-59/S59-08-maitre-uvre-presente-avancees-vitraux-co.jpg",
+      "S-59/S59-09-maitre-uvre-prepare-traces-geometriques.jpg"
     ]
   },
   {
@@ -1759,9 +1759,9 @@ var EPS=[
     "titleEn": "Statues de Rapa Nui",
     "descFr": "Entre le treizième et le seizième siècle sur l'île volcanique la plus isolée du Pacifique, les clans sculptent dans le tuf du cratère Rano Raraku les visages protecteurs de leurs ancêtres, les moai.",
     "descEn": "Entre le treizième et le seizième siècle sur l'île volcanique la plus isolée du Pacifique, les clans sculptent dans le tuf du cratère Rano Raraku les visages protecteurs de leurs ancêtres, les moai.",
-    "poster": "S-60/S60-05-chefs-clans-communaute-se-rassemblent-de.jpg",
+    "poster": "S-60/S60-06-chefs-clans-communaute-se-rassemblent-de.jpg",
     "slides": [
-      "S-60/S60-05-chefs-clans-communaute-se-rassemblent-de.jpg",
+      "S-60/S60-06-chefs-clans-communaute-se-rassemblent-de.jpg",
       "S-60/S60-01-sculpteur-faconne-outil-pierre-taillee-i.jpg",
       "S-60/S60-02-maitres-sculpteurs-extraient-moai-flancs.jpg"
     ]
@@ -1780,11 +1780,11 @@ var EPS=[
     "titleEn": "Routes romaines",
     "descFr": "Dès le quatrième siècle avant notre ère avec la Via Appia, Rome tisse un réseau de quatre-vingt mille kilomètres de grandes voies pavées reliant provinces, ports et garnisons.",
     "descEn": "Dès le quatrième siècle avant notre ère avec la Via Appia, Rome tisse un réseau de quatre-vingt mille kilomètres de grandes voies pavées reliant provinces, ports et garnisons.",
-    "poster": "S-61/S61-06-vue-voie-romaine-achevee-artere-vitale.jpg",
+    "poster": "S-61/S61-04-vue-voie-romaine-achevee-artere-vitale.jpg",
     "slides": [
-      "S-61/S61-06-vue-voie-romaine-achevee-artere-vitale.jpg",
-      "S-61/S61-01-arpenteurs-militaires-romains-utilisant.jpg",
-      "S-61/S61-02-chantier-construction-voie-romaine-montr.jpg"
+      "S-61/S61-04-vue-voie-romaine-achevee-artere-vitale.jpg",
+      "S-61/S61-05-arpenteurs-militaires-romains-utilisant.jpg",
+      "S-61/S61-01-chantier-construction-voie-romaine-montr.jpg"
     ]
   },
   {
@@ -1801,11 +1801,11 @@ var EPS=[
     "titleEn": "Polders néerlandais",
     "descFr": "Au Siècle d'or, dans le Beemster et le Schermer en Hollande-Septentrionale, ingénieurs comme Jan Adriaanszoon Leeghwater transforment des mers intérieures menaçantes en damiers agricoles fertiles.",
     "descEn": "Au Siècle d'or, dans le Beemster et le Schermer en Hollande-Septentrionale, ingénieurs comme Jan Adriaanszoon Leeghwater transforment des mers intérieures menaçantes en damiers agricoles fertiles.",
-    "poster": "S-62/S62-08-reseau-geometrique-canaux-parcelles-asse.jpg",
+    "poster": "S-62/S62-04-reseau-geometrique-canaux-parcelles-asse.jpg",
     "slides": [
-      "S-62/S62-08-reseau-geometrique-canaux-parcelles-asse.jpg",
-      "S-62/S62-01-ingenieurs-commanditaires-neerlandais-pl.jpg",
-      "S-62/S62-02-batterie-moulins-vent-exhaure-releve-eau.jpg"
+      "S-62/S62-04-reseau-geometrique-canaux-parcelles-asse.jpg",
+      "S-62/S62-05-ingenieurs-commanditaires-neerlandais-pl.jpg",
+      "S-62/S62-06-batterie-moulins-vent-exhaure-releve-eau.jpg"
     ]
   },
   {
@@ -1822,11 +1822,11 @@ var EPS=[
     "titleEn": "Qanats persans",
     "descFr": "Depuis trois mille ans sur le plateau aride d'Iran, la chaleur évapore aussitôt l'eau en surface tandis que les nappes phréatiques dorment au pied des montagnes lointaines.",
     "descEn": "Depuis trois mille ans sur le plateau aride d'Iran, la chaleur évapore aussitôt l'eau en surface tandis que les nappes phréatiques dorment au pied des montagnes lointaines.",
-    "poster": "S-63/S63-05-meunerie-souterraine-actionnee-puissance.jpg",
+    "poster": "S-63/S63-03-meunerie-souterraine-actionnee-puissance.jpg",
     "slides": [
-      "S-63/S63-05-meunerie-souterraine-actionnee-puissance.jpg",
+      "S-63/S63-03-meunerie-souterraine-actionnee-puissance.jpg",
       "S-63/S63-01-extraction-deblais-puisatiers-persans-ai.jpg",
-      "S-63/S63-02-pose-minutieuse-anneaux-ovales-terre-cui.jpg"
+      "S-63/S63-04-pose-minutieuse-anneaux-ovales-terre-cui.jpg"
     ]
   },
   {
@@ -1864,11 +1864,11 @@ var EPS=[
     "titleEn": "Chauffage",
     "descFr": "Suivre bois, foyer et fumée en coupe puis comparer chaleur utile et ventilation.",
     "descEn": "Suivre bois, foyer et fumée en coupe puis comparer chaleur utile et ventilation.",
-    "poster": "S-65/S65-07-poele-ceramique-ou-kachelofen-permet-dif.jpg",
+    "poster": "S-65/S65-02-poele-ceramique-ou-kachelofen-permet-dif.jpg",
     "slides": [
-      "S-65/S65-07-poele-ceramique-ou-kachelofen-permet-dif.jpg",
-      "S-65/S65-01-corvee-bois-hivernale-foret-alimenter-fo.jpg",
-      "S-65/S65-02-comparaison-technique-entre-foyer-ouvert.jpg"
+      "S-65/S65-02-poele-ceramique-ou-kachelofen-permet-dif.jpg",
+      "S-65/S65-03-corvee-bois-hivernale-foret-alimenter-fo.jpg",
+      "S-65/S65-04-comparaison-technique-entre-foyer-ouvert.jpg"
     ]
   },
   {
@@ -1885,11 +1885,11 @@ var EPS=[
     "titleEn": "Éclairage",
     "descFr": "Comparer la zone éclairée par lampe à huile et éclairage au gaz pour un même usage.",
     "descEn": "Comparer la zone éclairée par lampe à huile et éclairage au gaz pour un même usage.",
-    "poster": "S-66/S66-05-lanterne-rue-fer-forge-vitrage-installee.jpg",
+    "poster": "S-66/S66-02-lanterne-rue-fer-forge-vitrage-installee.jpg",
     "slides": [
-      "S-66/S66-05-lanterne-rue-fer-forge-vitrage-installee.jpg",
-      "S-66/S66-01-potier-antique-faconne-lampes-huile-terr.jpg",
-      "S-66/S66-02-coulage-cire-fondue-moules-bois-producti.jpg"
+      "S-66/S66-02-lanterne-rue-fer-forge-vitrage-installee.jpg",
+      "S-66/S66-03-potier-antique-faconne-lampes-huile-terr.jpg",
+      "S-66/S66-04-coulage-cire-fondue-moules-bois-producti.jpg"
     ]
   },
   {
@@ -1906,11 +1906,11 @@ var EPS=[
     "titleEn": "Hygiène",
     "descFr": "Suivre le même geste en deux lieux, comparer accès et distance de portage.",
     "descEn": "Suivre le même geste en deux lieux, comparer accès et distance de portage.",
-    "poster": "S-67/S67-02-lavandieres-s-affairent-vestiges-thermes.jpg",
+    "poster": "S-67/S67-02-sol-hypocauste-romain-pilettes-briques-c.jpg",
     "slides": [
-      "S-67/S67-02-lavandieres-s-affairent-vestiges-thermes.jpg",
-      "S-67/S67-01-fonctionnement-dun-hypocauste-romain-ier.jpg",
-      "S-67/S67-03-vaste-salle-voutee-sert-atelier-lavage.jpg"
+      "S-67/S67-02-sol-hypocauste-romain-pilettes-briques-c.jpg",
+      "S-67/S67-10-fonctionnement-dun-hypocauste-romain-ier.jpg",
+      "S-67/S67-03-salle-tiede-tepidarium-voutes-enduites-b.jpg"
     ]
   },
   {
@@ -1927,11 +1927,11 @@ var EPS=[
     "titleEn": "Agriculture",
     "descFr": "Mettre deux parcelles à l’échelle et comparer le calendrier des travaux.",
     "descEn": "Mettre deux parcelles à l’échelle et comparer le calendrier des travaux.",
-    "poster": "S-68/S68-06-paysage-dassolement-triennal-europe-1750.jpg",
+    "poster": "S-68/S68-01-paysage-dassolement-triennal-europe-1750.jpg",
     "slides": [
-      "S-68/S68-06-paysage-dassolement-triennal-europe-1750.jpg",
-      "S-68/S68-01-crue-fertile-nil-deposant-limon-noir.jpg",
-      "S-68/S68-02-laboureur-legypte-antique-guidant-araire.jpg"
+      "S-68/S68-01-paysage-dassolement-triennal-europe-1750.jpg",
+      "S-68/S68-02-crue-fertile-nil-deposant-limon-noir.jpg",
+      "S-68/S68-03-laboureur-legypte-antique-guidant-araire.jpg"
     ]
   },
   {
@@ -1948,11 +1948,11 @@ var EPS=[
     "titleEn": "Enfance et éducation",
     "descFr": "Comparer deux emplois du temps à partir de registres et de cahiers.",
     "descEn": "Comparer deux emplois du temps à partir de registres et de cahiers.",
-    "poster": "S-69/S69-02-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
+    "poster": "S-69/S69-01-jeune-apprenti-menuisier-apprenant-rabot.jpg",
     "slides": [
-      "S-69/S69-02-jeune-apprenti-faconnant-piece-bois-rabo.jpg",
-      "S-69/S69-01-matin-dautomne-1820-enfants-sabots-bois.jpg",
-      "S-69/S69-03-maitre-ecole-taillant-plume-oie-premier.jpg"
+      "S-69/S69-01-jeune-apprenti-menuisier-apprenant-rabot.jpg",
+      "S-69/S69-02-matin-dautomne-1820-enfants-sabots-bois.jpg",
+      "S-69/S69-03-maitre-ecole-taillant-plume-oie-canif.jpg"
     ]
   },
   {
@@ -1969,11 +1969,11 @@ var EPS=[
     "titleEn": "Voyages et déplacements",
     "descFr": "Comparer deux trajets, arrêts compris, sur une carte assortie d’une frise.",
     "descEn": "Comparer deux trajets, arrêts compris, sur une carte assortie d’une frise.",
-    "poster": "S-70/S70-02-diligence-ses-voyageurs-font-halte-devan.jpg",
+    "poster": "S-70/S70-02-route-royale-empierree-bordee-dormes-bor.jpg",
     "slides": [
-      "S-70/S70-02-diligence-ses-voyageurs-font-halte-devan.jpg",
-      "S-70/S70-01-route-royale-empierree-bordee-dormes-bor.jpg",
-      "S-70/S70-03-coche-voyage-traverse-campagne-francaise.jpg"
+      "S-70/S70-02-route-royale-empierree-bordee-dormes-bor.jpg",
+      "S-70/S70-02-route-royale-empierree-bordee-dormes-bor.jpg",
+      "S-70/S70-03-borne-milliaire-romaine-pierre-bord-voie.jpg"
     ]
   },
   {
@@ -1990,11 +1990,11 @@ var EPS=[
     "titleEn": "Mesure du temps",
     "descFr": "Faire comparer cadran solaire, heure locale et horaire ferroviaire.",
     "descEn": "Faire comparer cadran solaire, heure locale et horaire ferroviaire.",
-    "poster": "S-71/S71-06-moine-consulte-cadran-solaire-monastere.jpg",
+    "poster": "S-71/S71-02-moine-consulte-cadran-solaire-monastere.jpg",
     "slides": [
-      "S-71/S71-06-moine-consulte-cadran-solaire-monastere.jpg",
-      "S-71/S71-01-travail-minutieux-moines-horlogers-utili.jpg",
-      "S-71/S71-02-moine-faconne-manuellement-engrenages-fe.jpg"
+      "S-71/S71-02-moine-consulte-cadran-solaire-monastere.jpg",
+      "S-71/S71-03-travail-minutieux-moines-horlogers-utili.jpg",
+      "S-71/S71-01-moine-faconne-manuellement-engrenages-fe.jpg"
     ]
   },
   {
@@ -2011,11 +2011,11 @@ var EPS=[
     "titleEn": "Conservation des aliments",
     "descFr": "Suivre le poisson du débarquement à la table dans deux filières, salage et froid.",
     "descEn": "Suivre le poisson du débarquement à la table dans deux filières, salage et froid.",
-    "poster": "S-72/S72-07-debarquement-controle-cargaison-morue-sa.jpg",
+    "poster": "S-72/S72-02-debarquement-controle-cargaison-morue-sa.jpg",
     "slides": [
-      "S-72/S72-07-debarquement-controle-cargaison-morue-sa.jpg",
-      "S-72/S72-01-nettoyage-habillage-immediat-morue-pont.jpg",
-      "S-72/S72-02-technique-traditionnelle-salage-vert-poi.jpg"
+      "S-72/S72-02-debarquement-controle-cargaison-morue-sa.jpg",
+      "S-72/S72-03-nettoyage-habillage-immediat-morue-pont.jpg",
+      "S-72/S72-04-technique-traditionnelle-salage-vert-poi.jpg"
     ]
   },
   {
@@ -2032,11 +2032,11 @@ var EPS=[
     "titleEn": "Effondrement de l’âge du bronze",
     "descFr": "Avant la crise, palais mycéniens, cités levantines comme Ougarit, empire hittite et Égypte dépendent d'un réseau maritime fragile mariant le cuivre de Chypre à l'étain venu d'Asie centrale.",
     "descEn": "Avant la crise, palais mycéniens, cités levantines comme Ougarit, empire hittite et Égypte dépendent d'un réseau maritime fragile mariant le cuivre de Chypre à l'étain venu d'Asie centrale.",
-    "poster": "S-73/S73-03-port-ougarit-dockers-scribes-gerent-comm.jpg",
+    "poster": "S-73/S73-01-port-ougarit-dockers-scribes-gerent-comm.jpg",
     "slides": [
-      "S-73/S73-03-port-ougarit-dockers-scribes-gerent-comm.jpg",
-      "S-73/S73-01-atelier-fonderie-artisans-pesent-metaux.jpg",
-      "S-73/S73-02-effondrement-mur-cyclopeen-lors-seismes.jpg"
+      "S-73/S73-01-port-ougarit-dockers-scribes-gerent-comm.jpg",
+      "S-73/S73-03-atelier-fonderie-artisans-pesent-metaux.jpg",
+      "S-73/S73-04-effondrement-mur-cyclopeen-lors-seismes.jpg"
     ]
   },
   {
@@ -2053,11 +2053,11 @@ var EPS=[
     "titleEn": "Mayas",
     "descFr": "À l'époque classique, entre le troisième et le neuvième siècle dans le Petén, le sol calcaire poreux absorbe aussitôt la pluie, laissant des dizaines de milliers d'habitants sans cours d'eau pendant cinq mois.",
     "descEn": "À l'époque classique, entre le troisième et le neuvième siècle dans le Petén, le sol calcaire poreux absorbe aussitôt la pluie, laissant des dizaines de milliers d'habitants sans cours d'eau pendant cinq mois.",
-    "poster": "S-74/S74-06-esplanade-monumentale-stuc-rouge-tikal-c.jpg",
+    "poster": "S-74/S74-04-esplanade-monumentale-stuc-rouge-tikal-c.jpg",
     "slides": [
-      "S-74/S74-06-esplanade-monumentale-stuc-rouge-tikal-c.jpg",
+      "S-74/S74-04-esplanade-monumentale-stuc-rouge-tikal-c.jpg",
       "S-74/S74-01-ouvriers-mayas-extrayant-blocs-calcaire.jpg",
-      "S-74/S74-02-production-artisanale-chaux-calcination.jpg"
+      "S-74/S74-05-production-artisanale-chaux-calcination.jpg"
     ]
   },
   {
@@ -2074,11 +2074,11 @@ var EPS=[
     "titleEn": "Angkor",
     "descFr": "Entre le neuvième et le treizième siècle au nord du lac Tonlé Sap, les ingénieurs khmers transforment toute la plaine forestière en une immense machine hydraulique de canaux et de digues.",
     "descEn": "Entre le neuvième et le treizième siècle au nord du lac Tonlé Sap, les ingénieurs khmers transforment toute la plaine forestière en une immense machine hydraulique de canaux et de digues.",
-    "poster": "S-75/S75-08-temple-angkor-wat-xiie-siecle-entoure.jpg",
+    "poster": "S-75/S75-07-temple-angkor-wat-xiie-siecle-entoure.jpg",
     "slides": [
-      "S-75/S75-08-temple-angkor-wat-xiie-siecle-entoure.jpg",
+      "S-75/S75-07-temple-angkor-wat-xiie-siecle-entoure.jpg",
       "S-75/S75-01-extraction-taille-gres-carrieres-monts-k.jpg",
-      "S-75/S75-02-artisans-khmers-pratiquant-fonte-bronze.jpg"
+      "S-75/S75-08-artisans-khmers-pratiquant-fonte-bronze.jpg"
     ]
   },
   {
@@ -2095,9 +2095,9 @@ var EPS=[
     "titleEn": "Vikings du Groenland",
     "descFr": "Fondés vers neuf cent quatre-vingt-cinq au fond des fjords abrités du sud du Groenland, les établissements nordiques prospèrent grâce aux pâturages d'été et au commerce très lucratif de l'ivoire de morse vers l",
     "descEn": "Fondés vers neuf cent quatre-vingt-cinq au fond des fjords abrités du sud du Groenland, les établissements nordiques prospèrent grâce aux pâturages d'été et au commerce très lucratif de l'ivoire de morse vers l",
-    "poster": "S-76/S76-03-fermiere-nordique-s-occupe-betail-etable.jpg",
+    "poster": "S-76/S76-05-fermiere-nordique-s-occupe-betail-etable.jpg",
     "slides": [
-      "S-76/S76-03-fermiere-nordique-s-occupe-betail-etable.jpg",
+      "S-76/S76-05-fermiere-nordique-s-occupe-betail-etable.jpg",
       "S-76/S76-01-construction-habitation-traditionnelle-m.jpg",
       "S-76/S76-02-commerce-ivoire-morse-ressource-precieus.jpg"
     ]
@@ -2116,11 +2116,11 @@ var EPS=[
     "titleEn": "Civilisation de l’Indus",
     "descFr": "Vers deux mille cinq cents avant notre ère, dans la vallée de l'Indus, les cités harappéennes s'organisent sur un plan quadrillé bâti en briques cuites de proportions strictement standardisées.",
     "descEn": "Vers deux mille cinq cents avant notre ère, dans la vallée de l'Indus, les cités harappéennes s'organisent sur un plan quadrillé bâti en briques cuites de proportions strictement standardisées.",
-    "poster": "S-77/S77-07-vue-aerienne-mohenjo-daro-illustrant-urb.jpg",
+    "poster": "S-77/S77-03-vue-aerienne-mohenjo-daro-illustrant-urb.jpg",
     "slides": [
-      "S-77/S77-07-vue-aerienne-mohenjo-daro-illustrant-urb.jpg",
-      "S-77/S77-01-bassin-portuaire-lothal-centre-nevralgiq.jpg",
-      "S-77/S77-02-gestion-stocks-cereales-grenier-mohenjo.jpg"
+      "S-77/S77-03-vue-aerienne-mohenjo-daro-illustrant-urb.jpg",
+      "S-77/S77-05-bassin-portuaire-lothal-centre-nevralgiq.jpg",
+      "S-77/S77-06-gestion-stocks-cereales-grenier-mohenjo.jpg"
     ]
   },
   {
@@ -2137,11 +2137,11 @@ var EPS=[
     "titleEn": "Nabatéens",
     "descFr": "Entre le premier siècle avant notre ère et le premier siècle après, Pétra contrôle les caravanes d'encens et de myrrhe d'Arabie au milieu de gorges arides menacées par de brutales crues éclair.",
     "descEn": "Entre le premier siècle avant notre ère et le premier siècle après, Pétra contrôle les caravanes d'encens et de myrrhe d'Arabie au milieu de gorges arides menacées par de brutales crues éclair.",
-    "poster": "S-78/S78-05-vue-generale-petra-epoque-nabateenne-mon.jpg",
+    "poster": "S-78/S78-03-vue-generale-petra-epoque-nabateenne-mon.jpg",
     "slides": [
-      "S-78/S78-05-vue-generale-petra-epoque-nabateenne-mon.jpg",
-      "S-78/S78-01-hydrauliciens-nabateens-posant-canalisat.jpg",
-      "S-78/S78-02-ingenieurs-nabateens-inspectant-barrage.jpg"
+      "S-78/S78-03-vue-generale-petra-epoque-nabateenne-mon.jpg",
+      "S-78/S78-04-hydrauliciens-nabateens-posant-canalisat.jpg",
+      "S-78/S78-05-ingenieurs-nabateens-inspectant-barrage.jpg"
     ]
   },
   {
@@ -2158,9 +2158,9 @@ var EPS=[
     "titleEn": "Göbekli Tepe",
     "descFr": "Au dixième millénaire avant notre ère, sur une crête calcaire de Haute-Mésopotamie dominant la plaine d'Harran, des groupes nomades se réunissent pour bâtir les enceintes circulaires de Göbekli Tepe.",
     "descEn": "Au dixième millénaire avant notre ère, sur une crête calcaire de Haute-Mésopotamie dominant la plaine d'Harran, des groupes nomades se réunissent pour bâtir les enceintes circulaires de Göbekli Tepe.",
-    "poster": "S-79/S79-06-reunion-rituelle-sein-sanctuaire-neolith.jpg",
+    "poster": "S-79/S79-05-reunion-rituelle-sein-sanctuaire-neolith.jpg",
     "slides": [
-      "S-79/S79-06-reunion-rituelle-sein-sanctuaire-neolith.jpg",
+      "S-79/S79-05-reunion-rituelle-sein-sanctuaire-neolith.jpg",
       "S-79/S79-01-extraction-piliers-monolithiques-calcair.jpg",
       "S-79/S79-02-transport-manuel-pilier-monolithique-enc.jpg"
     ]
@@ -2200,11 +2200,11 @@ var EPS=[
     "titleEn": "Metepenagiag et les barrages à saumon mi'kmaq",
     "descFr": "Ouvrir au ras de l'eau à la jonction des deux bras de la Miramichi, suivre l'entonnoir du barrage en pieux jusqu'aux claies de fumage et à l'intérieur du wigwam d'écorce.",
     "descEn": "Ouvrir au ras de l'eau à la jonction des deux bras de la Miramichi, suivre l'entonnoir du barrage en pieux jusqu'aux claies de fumage et à l'intérieur du wigwam d'écorce.",
-    "poster": "S-87/S87-18-fabrication-artisanale-outils-peche-trad.jpg",
+    "poster": "S-87/S87-06-fabrication-artisanale-outils-peche-trad.jpg",
     "slides": [
-      "S-87/S87-18-fabrication-artisanale-outils-peche-trad.jpg",
+      "S-87/S87-06-fabrication-artisanale-outils-peche-trad.jpg",
       "S-87/S87-01-territoire-ancestral-metepenagiag-vallee.jpg",
-      "S-87/S87-02-vallee-miramichi-couverte-forets-denses.jpg"
+      "S-87/S87-07-paysage-automnal-vallee-miramichi-revela.jpg"
     ]
   },
   {
@@ -2221,11 +2221,11 @@ var EPS=[
     "titleEn": "Les portages d'écorce du Wolastoq",
     "descFr": "Partir de la récolte printanière de l'écorce de bouleau blanc, suivre la couture aux racines d'épinette, puis accompagner une famille franchissant le grand portage de Grand-Sault.",
     "descEn": "Partir de la récolte printanière de l'écorce de bouleau blanc, suivre la couture aux racines d'épinette, puis accompagner une famille franchissant le grand portage de Grand-Sault.",
-    "poster": "S-88/S88-17-flottille-canots-ecorce-progressant-voie.jpg",
+    "poster": "S-88/S88-01-construction-collective-canot-ecorce-bou.jpg",
     "slides": [
-      "S-88/S88-17-flottille-canots-ecorce-progressant-voie.jpg",
-      "S-88/S88-01-bassin-fleuve-wolastoq-voie-communicatio.jpg",
-      "S-88/S88-02-chefs-clan-planifient-deplacements-estiv.jpg"
+      "S-88/S88-01-construction-collective-canot-ecorce-bou.jpg",
+      "S-88/S88-01-construction-collective-canot-ecorce-bou.jpg",
+      "S-88/S88-02-outillage-traditionnel-comprend-poincons.jpg"
     ]
   },
   {
@@ -2242,11 +2242,11 @@ var EPS=[
     "titleEn": "L'Anse aux Meadows · La forge de tourbe",
     "descFr": "Partir d'un rivet de fer rouillé et d'une noix de caryer retrouvés dans la tourbe, reconstruire les maisons de mottes herbeuses, puis montrer la coulée du fer des marais.",
     "descEn": "Partir d'un rivet de fer rouillé et d'une noix de caryer retrouvés dans la tourbe, reconstruire les maisons de mottes herbeuses, puis montrer la coulée du fer des marais.",
-    "poster": "S-89/S89-06-village-tourbe-reconstitue-anse-meadows.jpg",
+    "poster": "S-89/S89-09-village-tourbe-reconstitue-anse-meadows.jpg",
     "slides": [
-      "S-89/S89-06-village-tourbe-reconstitue-anse-meadows.jpg",
-      "S-89/S89-01-artisans-faconnant-main-embarcation-bois.jpg",
-      "S-89/S89-02-construction-entretien-bateaux-bois-riva.jpg"
+      "S-89/S89-09-village-tourbe-reconstitue-anse-meadows.jpg",
+      "S-89/S89-10-artisans-faconnant-main-embarcation-bois.jpg",
+      "S-89/S89-01-construction-entretien-bateaux-bois-riva.jpg"
     ]
   },
   {
@@ -2263,11 +2263,11 @@ var EPS=[
     "titleEn": "Maisons-longues wendat et agronomie des Trois Sœurs",
     "descFr": "Franchir la triple palissade de pieux, traverser l'allée centrale enfumée d'une maison-longue de trente-cinq mètres, puis sortir dans les champs de buttes des Trois Sœurs.",
     "descEn": "Franchir la triple palissade de pieux, traverser l'allée centrale enfumée d'une maison-longue de trente-cinq mètres, puis sortir dans les champs de buttes des Trois Sœurs.",
-    "poster": "S-90/S90-02-village-fortifie-wendat-bord-cours-eau.jpg",
+    "poster": "S-90/S90-03-village-fortifie-wendat-bord-cours-eau.jpg",
     "slides": [
-      "S-90/S90-02-village-fortifie-wendat-bord-cours-eau.jpg",
+      "S-90/S90-03-village-fortifie-wendat-bord-cours-eau.jpg",
       "S-90/S90-01-construction-collective-maison-longue-re.jpg",
-      "S-90/S90-03-vue-ensemble-village-wendat-ceinture-pal.jpg"
+      "S-90/S90-04-vue-ensemble-village-wendat-ceinture-pal.jpg"
     ]
   },
   {
@@ -2284,9 +2284,9 @@ var EPS=[
     "titleEn": "L'Habitation de Québec face au premier hiver",
     "descFr": "Ouvrir sur la planche gravée par Champlain en 1613, entrer dans la cour fermée sous la tempête de janvier, puis suivre la préparation de la décoction salvatrice d'annedda.",
     "descEn": "Ouvrir sur la planche gravée par Champlain en 1613, entrer dans la cour fermée sous la tempête de janvier, puis suivre la préparation de la décoction salvatrice d'annedda.",
-    "poster": "S-91/S91-05-habitation-quebec-affrontant-son-premier.jpg",
+    "poster": "S-91/S91-06-habitation-quebec-affrontant-son-premier.jpg",
     "slides": [
-      "S-91/S91-05-habitation-quebec-affrontant-son-premier.jpg",
+      "S-91/S91-06-habitation-quebec-affrontant-son-premier.jpg",
       "S-91/S91-01-fondateurs-etudient-plans-habitation-que.jpg",
       "S-91/S91-02-habitation-quebec-construction-illustran.jpg"
     ]
@@ -2305,11 +2305,11 @@ var EPS=[
     "titleEn": "Les Forges du Saint-Maurice",
     "descFr": "Suivre le minerai ramassé dans les marécages et le bois coupé en forêt jusqu'à la roue hydraulique abritée, puis assister à la coulée nocturne d'un poêle en fonte dans le sable.",
     "descEn": "Suivre le minerai ramassé dans les marécages et le bois coupé en forêt jusqu'à la roue hydraulique abritée, puis assister à la coulée nocturne d'un poêle en fonte dans le sable.",
-    "poster": "S-92/S92-08-coulee-fer-fusion-fondeurs-moules-sable.jpg",
+    "poster": "S-92/S92-04-coulee-fer-fusion-fondeurs-moules-sable.jpg",
     "slides": [
-      "S-92/S92-08-coulee-fer-fusion-fondeurs-moules-sable.jpg",
-      "S-92/S92-01-inspection-minutieuse-minerai-marais-mai.jpg",
-      "S-92/S92-02-activite-intense-autour-haut-fourneau-pi.jpg"
+      "S-92/S92-04-coulee-fer-fusion-fondeurs-moules-sable.jpg",
+      "S-92/S92-05-inspection-minutieuse-minerai-marais-mai.jpg",
+      "S-92/S92-06-activite-intense-autour-haut-fourneau-pi.jpg"
     ]
   },
   {
@@ -2326,11 +2326,11 @@ var EPS=[
     "titleEn": "Grand Portage et les canots de maître",
     "descFr": "Peser un ballot standard de quatre-vingt-dix livres, le charger dans un canot de maître de trente-six pieds, puis gravir à pied les quatorze kilomètres escarpés du Grand Portage.",
     "descEn": "Peser un ballot standard de quatre-vingt-dix livres, le charger dans un canot de maître de trente-six pieds, puis gravir à pied les quatorze kilomètres escarpés du Grand Portage.",
-    "poster": "S-93/S93-07-poste-traite-s-anime-echange-fourrures.jpg",
+    "poster": "S-93/S93-03-poste-traite-s-anime-echange-fourrures.jpg",
     "slides": [
-      "S-93/S93-07-poste-traite-s-anime-echange-fourrures.jpg",
+      "S-93/S93-03-poste-traite-s-anime-echange-fourrures.jpg",
       "S-93/S93-01-voyageurs-transportent-canot-maitre-char.jpg",
-      "S-93/S93-02-artisans-appliquent-resine-coutures-cano.jpg"
+      "S-93/S93-04-artisans-appliquent-resine-coutures-cano.jpg"
     ]
   },
   {
@@ -2347,11 +2347,11 @@ var EPS=[
     "titleEn": "Head-Smashed-In Buffalo Jump",
     "descFr": "Partir du bassin de pâturage à l'aube, suivre les coureurs à pied le long des couloirs de cairns jusqu'à la rupture invisible de la falaise, puis descendre au camp de fabrication du pemmican.",
     "descEn": "Partir du bassin de pâturage à l'aube, suivre les coureurs à pied le long des couloirs de cairns jusqu'à la rupture invisible de la falaise, puis descendre au camp de fabrication du pemmican.",
-    "poster": "S-94/S94-06-moment-crucial-chasse-ou-troupeau-est.jpg",
+    "poster": "S-94/S94-04-moment-crucial-chasse-ou-troupeau-est.jpg",
     "slides": [
-      "S-94/S94-06-moment-crucial-chasse-ou-troupeau-est.jpg",
-      "S-94/S94-01-eclaireurs-autochtones-scrutent-horizon.jpg",
-      "S-94/S94-02-familles-autochtones-transportent-leurs.jpg"
+      "S-94/S94-04-moment-crucial-chasse-ou-troupeau-est.jpg",
+      "S-94/S94-05-eclaireurs-autochtones-scrutent-horizon.jpg",
+      "S-94/S94-01-familles-autochtones-transportent-leurs.jpg"
     ]
   },
   {
@@ -2368,11 +2368,11 @@ var EPS=[
     "titleEn": "Áísínai'pi · Les falaises gravées Niitsitapi",
     "descFr": "Suivre le méandre encaissé bordé de cheminées de fée face aux collines Sweetgrass, puis approcher à quelques centimètres du grès tendre où la pointe d'os trace un grand bouclier sacré.",
     "descEn": "Suivre le méandre encaissé bordé de cheminées de fée face aux collines Sweetgrass, puis approcher à quelques centimètres du grès tendre où la pointe d'os trace un grand bouclier sacré.",
-    "poster": "S-95/S95-06-site-sacre-aisinai-pi-abritant-campement.jpg",
+    "poster": "S-95/S95-03-site-sacre-aisinai-pi-abritant-campement.jpg",
     "slides": [
-      "S-95/S95-06-site-sacre-aisinai-pi-abritant-campement.jpg",
-      "S-95/S95-01-campement-chasseurs-niitsitapi-s-install.jpg",
-      "S-95/S95-02-anciens-guerriers-niitsitapi-se-rassembl.jpg"
+      "S-95/S95-03-site-sacre-aisinai-pi-abritant-campement.jpg",
+      "S-95/S95-04-campement-chasseurs-niitsitapi-s-install.jpg",
+      "S-95/S95-05-anciens-guerriers-niitsitapi-se-rassembl.jpg"
     ]
   },
   {
@@ -2389,11 +2389,11 @@ var EPS=[
     "titleEn": "Batoche et les charrettes de la rivière Rouge",
     "descFr": "Partir de la rive de la Saskatchewan Sud pour lire l'alignement des lots riverains, entrer dans une maison en rondins blanchis à la chaux, puis démonter une roue en bois et cuir cru.",
     "descEn": "Partir de la rive de la Saskatchewan Sud pour lire l'alignement des lots riverains, entrer dans une maison en rondins blanchis à la chaux, puis démonter une roue en bois et cuir cru.",
-    "poster": "S-96/S96-07-campement-batoche-long-riviere-saskatche.jpg",
+    "poster": "S-96/S96-05-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
     "slides": [
-      "S-96/S96-07-campement-batoche-long-riviere-saskatche.jpg",
-      "S-96/S96-01-voyageurs-familles-metisses-campant-bato.jpg",
-      "S-96/S96-02-traversee-riviere-saskatchewan-sud-batoc.jpg"
+      "S-96/S96-05-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
+      "S-96/S96-01-convoi-charrettes-riviere-rouge-tirees-b.jpg",
+      "S-96/S96-05-riviere-saskatchewan-sud-batoche-1880-lo.jpg"
     ]
   },
   {
@@ -2410,11 +2410,11 @@ var EPS=[
     "titleEn": "SGang Gwaay · Grandes maisons de cèdre haïdas",
     "descFr": "Arriver en pirogue de cèdre monoxyle dans l'anse abritée, longer la rangée monumentale de mâts et de pignons face à la mer, puis entrer autour du foyer encaissé un soir d'hiver.",
     "descEn": "Arriver en pirogue de cèdre monoxyle dans l'anse abritée, longer la rangée monumentale de mâts et de pignons face à la mer, puis entrer autour du foyer encaissé un soir d'hiver.",
-    "poster": "S-97/S97-05-village-haida-traditionnel-sgang-gwaay-s.jpg",
+    "poster": "S-97/S97-02-village-haida-traditionnel-sgang-gwaay-s.jpg",
     "slides": [
-      "S-97/S97-05-village-haida-traditionnel-sgang-gwaay-s.jpg",
-      "S-97/S97-01-artisan-haida-faconnant-mat-totemique-ce.jpg",
-      "S-97/S97-02-travail-bois-cedre-artisans-haidas-creat.jpg"
+      "S-97/S97-02-village-haida-traditionnel-sgang-gwaay-s.jpg",
+      "S-97/S97-03-artisan-haida-faconnant-mat-totemique-ce.jpg",
+      "S-97/S97-04-travail-bois-cedre-artisans-haidas-creat.jpg"
     ]
   },
   {
@@ -2431,11 +2431,11 @@ var EPS=[
     "titleEn": "Igloolik · Qarmaq, iglou et flamme du qulliq",
     "descFr": "Passer de la nuit polaire balayée par le blizzard à la lueur dorée du qulliq à l'intérieur d'un qarmaq à charpente de baleine et d'un iglou de chasse, en suivant le flux de chaleur.",
     "descEn": "Passer de la nuit polaire balayée par le blizzard à la lueur dorée du qulliq à l'intérieur d'un qarmaq à charpente de baleine et d'un iglou de chasse, en suivant le flux de chaleur.",
-    "poster": "S-98/S98-03-durant-mois-plus-froids-communautes-inui.jpg",
+    "poster": "S-98/S98-05-durant-mois-plus-froids-communautes-inui.jpg",
     "slides": [
-      "S-98/S98-03-durant-mois-plus-froids-communautes-inui.jpg",
-      "S-98/S98-01-construction-abri-neige-compacte-exige-s.jpg",
-      "S-98/S98-02-preparation-traineau-bois-ligature-artis.jpg"
+      "S-98/S98-05-durant-mois-plus-froids-communautes-inui.jpg",
+      "S-98/S98-02-construction-abri-neige-compacte-exige-s.jpg",
+      "S-98/S98-03-preparation-traineau-bois-ligature-artis.jpg"
     ]
   }
 ];
