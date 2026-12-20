@@ -21,8 +21,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Feuille de style séparée -->
-  <link rel="stylesheet" href="css/styles.css?v=20261220151846" />
-<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220151846" /><!--PE_CSS_END-->
+  <link rel="stylesheet" href="css/styles.css?v=20261220154053" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220154053" /><!--PE_CSS_END-->
 
 <style id="pe-ux-carousel-earth">
 .pe-latest-wrap{position:relative;display:flex;align-items:center;gap:8px}
@@ -190,16 +190,17 @@
                     <span class="absolute bottom-2 right-2 px-2 py-0.5 bg-[#140d08]/80 text-[#fbf4e4] border border-[#dfc17b]/45 text-[9.5px] font-engraved tracking-wider opacity-85 group-hover:opacity-100">⤢ Plein écran</span>
                   </div>
                 </div>
-                <div class="mt-2 flex items-center justify-between gap-2 text-xs text-[#3d2b1b]">
-                  <div class="min-w-0 truncate">
-                    <strong id="storyPlateTitle" class="font-display text-xs sm:text-sm text-[#1c1108]"></strong>
-                    <span class="mx-1">·</span>
-                    <span id="storyShotBadge" class="italic font-editorial text-xs sm:text-sm">Planche I</span>
+                <div class="mt-2 space-y-1.5 text-xs text-[#3d2b1b]">
+                  <div class="min-w-0 leading-snug break-words">
+                    <strong id="storyPlateTitle" class="hidden"></strong>
+                    <span id="storyShotBadge" class="italic font-editorial text-[13.5px] font-semibold text-[#1c1108]">Planche I</span>
                     <span id="storyPlateSource" class="hidden"></span>
                   </div>
-                  <div class="flex items-center gap-1.5 shrink-0"><button type="button" onclick="toggleStoryEpisodeVideo(event)" id="watchEpisodeBtn" class="hidden shrink-0 px-2.5 py-0.5 rounded-xs bg-[#23170e] hover:bg-[#8b261d] text-[#dfc17b] hover:text-[#fbf4e4] border border-[#c79a46]/70 text-[10.5px] font-engraved font-bold transition-colors">▶ Voir le Film</button><button type="button" onclick="toggleSlideshowAuto()" id="slideshowBtn" class="hidden shrink-0 px-2.5 py-0.5 rounded-xs bg-[#8b261d]/12 hover:bg-[#8b261d] text-[#8b261d] hover:text-[#fbf4e4] border border-[#8b261d]/45 text-[10.5px] font-engraved font-bold transition-colors">
-                    ▶ Séquence
-                  </button></div>
+                  <div class="flex flex-wrap items-center gap-1.5">
+                    <button type="button" onclick="toggleStoryEpisodeVideo(event)" id="watchEpisodeBtn" class="hidden shrink-0 px-2.5 py-0.5 rounded-xs bg-[#23170e] hover:bg-[#8b261d] text-[#dfc17b] hover:text-[#fbf4e4] border border-[#c79a46]/70 text-[10px] font-engraved font-bold uppercase tracking-wider transition-colors cursor-pointer">▶ Voir le Film</button>
+                    <button type="button" onclick="toggleSlideshowAuto()" id="slideshowBtn" class="hidden shrink-0 px-2.5 py-0.5 rounded-xs bg-[#8b261d]/12 hover:bg-[#8b261d] text-[#8b261d] hover:text-[#fbf4e4] border border-[#8b261d]/45 text-[10px] font-engraved font-bold uppercase tracking-wider transition-colors cursor-pointer">▶ Séquence</button>
+                    <a id="manuscriptEscalePageBtn" href="escales/villa-deste/" class="shrink-0 px-2.5 py-0.5 rounded-xs border border-[#6e4e22]/50 bg-[#efe1c2]/80 hover:bg-[#8b261d] text-[#23170e] hover:text-[#fbf4e4] font-engraved text-[10px] font-bold uppercase tracking-wider transition-colors no-underline">Fiche ↗</a>
+                  </div>
                 </div>
                 <div id="storyThumbnailsStrip"></div>
               </figure>
@@ -220,32 +221,41 @@
             <div class="book-spacer-col"></div>
 
             <div class="book-page-column book-right-page space-y-3">
-              <header class="border-b border-[#6e4e22]/35 pb-2">
-                <div class="flex items-center justify-between gap-2">
-                  <div class="flex items-center gap-1.5 text-[9.5px] uppercase tracking-[0.13em] text-[#593e25] font-bold min-w-0 truncate">
-                    <span id="dossierEraBadge" onclick="switchDossierTab('strata')" title="Découvrir la vie des gens à cette époque" class="text-[#8b261d] shrink-0 cursor-pointer underline decoration-dotted hover:text-[#52130c]">Renaissance</span>
-                    <span>•</span>
-                    <span id="dossierCollection" class="truncate">Collection</span>
-                    <span class="hidden xl:inline">•</span>
-                    <span id="dossierUnesco" class="hidden xl:inline shrink-0">UNESCO</span>
-                  </div>
-                  <button id="dossierHeartBtn" onclick="toggleHeartVote(selectedPlaceId)" class="shrink-0 text-xs font-bold">
-                    <span id="dossierHeartIcon">♡</span>
-                    <span id="dossierHeartCount">64</span>
-                    <span id="uiHeartLabel" class="hidden">Soutenir</span>
-                  </button>
+              <header class="border-b border-[#6e4e22]/35 pb-2.5">
+              <div class="flex items-start justify-between gap-2">
+                <div class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 text-[9.5px] uppercase tracking-[0.12em] text-[#593e25] font-bold min-w-0">
+                  <span id="dossierEraBadge" onclick="switchDossierTab('strata')" title="Découvrir la vie des gens à cette époque" class="text-[#8b261d] cursor-pointer underline decoration-dotted hover:text-[#52130c]">Renaissance</span>
+                  <span>•</span>
+                  <span id="dossierCollection">Collection</span>
+                  <span>•</span>
+                  <span id="dossierUnesco">UNESCO</span>
                 </div>
-                <h2 class="font-engraved font-extrabold tracking-wide leading-tight mt-1">
-                  <span id="dossierCode" class="text-[#8b261d]">N°1</span>
-                  <span class="text-[#8b261d] mx-0.5">·</span>
-                  <span id="dossierTitle" class="text-[#1c1108]">Villa d'Este</span>
-                </h2>
-                <p class="font-editorial italic font-medium text-[14.5px] text-[#3d2b1b] mt-0.5 truncate">
-                  <span id="dossierLocation"></span> — <span id="dossierEra"></span> · <span id="dossierCoords" class="text-xs"></span>
-                </p>
-              
-                <div class="pt-2"><button type="button" id="storyEraCodexCta" onclick="switchDossierTab('strata')" class="group w-full sm:w-auto inline-flex items-center justify-between gap-3 px-3.5 py-2 rounded-xs bg-gradient-to-r from-[#23170e] to-[#342012] hover:from-[#8b261d] hover:to-[#5e1711] text-[#fbf4e4] border-[1.5px] border-[#dfc17b]/85 shadow-md transition-all cursor-pointer"><span class="flex items-center gap-2.5 min-w-0"><span class="w-6 h-6 rounded-xs bg-[#140d08]/80 border border-[#dfc17b]/50 flex items-center justify-center text-[#dfc17b] text-xs shrink-0">&#9203;</span><span class="text-left leading-tight min-w-0"><span id="storyEraCodexBadge" class="block font-engraved font-bold text-[10.5px] uppercase tracking-[0.15em] text-[#dfc17b] group-hover:text-[#fbf4e4] truncate">Explorer l’Époque &amp; le Mode de Vie ›</span><span id="storyEraCodexSub" class="block font-editorial italic text-xs text-[#efe3ce] truncate">Table &amp; alimentation, foyer, chauffage, chasse, outils &amp; habitants</span></span></span></button></div>
-              </header>
+                <button id="dossierHeartBtn" onclick="toggleHeartVote(selectedPlaceId)" class="shrink-0 text-xs font-bold">
+                  <span id="dossierHeartIcon">♡</span>
+                  <span id="dossierHeartCount">64</span>
+                  <span id="uiHeartLabel" class="hidden">Soutenir</span>
+                </button>
+              </div>
+              <h2 id="dossierTitleHeading" class="font-engraved font-extrabold tracking-wide leading-snug mt-1 break-words">
+                <span id="dossierCode" class="text-[#8b261d]">N°1</span>
+                <span class="text-[#8b261d] mx-0.5">·</span>
+                <span id="dossierTitle" class="text-[#1c1108]">Villa d'Este</span>
+              </h2>
+              <p class="font-editorial italic font-medium text-[14px] leading-snug text-[#3d2b1b] mt-0.5 break-words">
+                <span id="dossierLocation"></span> — <span id="dossierEra"></span> · <span id="dossierCoords" class="text-xs not-italic"></span>
+              </p>
+              <div class="pt-2">
+                <button type="button" id="storyEraCodexCta" onclick="switchDossierTab('strata')" class="group w-full max-w-full flex items-center justify-between gap-2 px-3 py-2 rounded-xs bg-gradient-to-r from-[#23170e] to-[#342012] hover:from-[#8b261d] hover:to-[#5e1711] text-[#fbf4e4] border-[1.5px] border-[#dfc17b]/85 shadow-md transition-all cursor-pointer text-left">
+                  <span class="flex items-start gap-2.5 min-w-0 flex-1">
+                    <span class="w-6 h-6 mt-0.5 rounded-xs bg-[#140d08]/80 border border-[#dfc17b]/50 flex items-center justify-center text-[#dfc17b] text-xs shrink-0">&#9203;</span>
+                    <span class="text-left leading-snug min-w-0 flex-1 break-words">
+                      <span id="storyEraCodexBadge" class="block font-engraved font-bold text-[10px] uppercase tracking-[0.11em] text-[#dfc17b] group-hover:text-[#fbf4e4]">Explorer l’Époque &amp; le Mode de Vie ›</span>
+                      <span id="storyEraCodexSub" class="block font-editorial italic text-[12px] text-[#efe3ce] mt-0.5">Table &amp; alimentation, foyer, chauffage, chasse, outils &amp; habitants</span>
+                    </span>
+                  </span>
+                </button>
+              </div>
+            </header>
 
               <p id="storyNarrative" class="font-editorial font-medium text-[#1c1108] drop-cap"></p>
 
@@ -293,7 +303,7 @@
                   </div>
                 </div>
                 <figcaption class="flex items-center justify-between gap-2">
-                  <span id="puzzleSubjectCaption" class="font-editorial italic font-semibold text-base text-[#1c1108] truncate"></span>
+                  <span id="puzzleSubjectCaption" class="font-editorial italic font-semibold text-sm sm:text-base text-[#1c1108] leading-snug break-words"></span>
                   <span class="text-[11px] font-editorial italic text-[#523922] shrink-0">Cliquez pour agrandir</span>
                 </figcaption>
               </figure>
@@ -392,7 +402,7 @@
 
   <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
       <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220151846" type="video/mp4" />
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220154053" type="video/mp4" />
         <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
       </video>
       <div class="pe-hearth-backdrop absolute inset-0 z-10 pointer-events-none"></div>
@@ -571,21 +581,21 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261220151846"></script>
-  <script src="js/app.js?v=20261220151846"></script>
-  <script src="js/banque-bridge.js?v=20261220151846"></script>
-  <script src="js/affiliate-cabinet.js?v=20261220151846"></script>
-  <script src="js/book-strata.js?v=20261220151846"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261220151846"></script>
-<script src="js/pascaline-chrono.js?v=20261220151846"></script>
+  <script src="js/data.js?v=20261220154053"></script>
+  <script src="js/app.js?v=20261220154053"></script>
+  <script src="js/banque-bridge.js?v=20261220154053"></script>
+  <script src="js/affiliate-cabinet.js?v=20261220154053"></script>
+  <script src="js/book-strata.js?v=20261220154053"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261220154053"></script>
+<script src="js/pascaline-chrono.js?v=20261220154053"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=20261220151846"></script>
-  <script src="js/quiz-bank.js?v=20261220151846"></script>
-  <script src="js/quiz-engine.js?v=20261220151846"></script>
-  <script src="js/latest-episodes.js?v=20261220151846"></script>
+  <script src="js/eras-ambiance.js?v=20261220154053"></script>
+  <script src="js/quiz-bank.js?v=20261220154053"></script>
+  <script src="js/quiz-engine.js?v=20261220154053"></script>
+  <script src="js/latest-episodes.js?v=20261220154053"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261220151846"></script>
-  <script src="js/escale-links.js?v=20261220151846"></script>
-<script src="js/pe-ux-controls.js?v=20261220151846"></script>
+  <script src="js/escale-slugs.js?v=20261220154053"></script>
+  <script src="js/escale-links.js?v=20261220154053"></script>
+<script src="js/pe-ux-controls.js?v=20261220154053"></script>
 </body>
 </html>

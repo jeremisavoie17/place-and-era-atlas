@@ -976,7 +976,21 @@ function renderActivePlaceDossier() {
   document.getElementById('dossierEraBadge').textContent = data.eraBadge;
   document.getElementById('dossierCollection').textContent = data.collection;
   document.getElementById('dossierUnesco').textContent = place.unesco;
-  document.getElementById('dossierTitle').textContent = data.title;
+  const _dtEl = document.getElementById('dossierTitle');
+  _dtEl.textContent = data.title;
+  const _tLen = String(data.title || '').length;
+  _dtEl.dataset.lenTier = _tLen > 54 ? 'long' : (_tLen > 30 ? 'mid' : 'short'); /* peAdaptiveDossierTitle */
+  const _escBtn = document.getElementById('manuscriptEscalePageBtn');
+  if (_escBtn && typeof window.peGetEscaleUrl === 'function') {
+    const _eu = window.peGetEscaleUrl(place.subjectCode || place.code || place.id);
+    if (_eu) {
+      _escBtn.href = _eu + (lang === 'en' ? '?lang=en' : '');
+      _escBtn.textContent = lang === 'en' ? 'Full Page \u2197' : 'Fiche \u2197';
+      _escBtn.classList.remove('hidden');
+    } else {
+      _escBtn.classList.add('hidden');
+    }
+  }
   document.getElementById('dossierLocation').textContent = data.location;
   document.getElementById('dossierEra').textContent = data.era;
   document.getElementById('dossierCoords').textContent = data.coordsText;

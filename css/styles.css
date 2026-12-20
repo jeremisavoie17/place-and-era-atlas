@@ -1071,12 +1071,12 @@ box-shadow:0 8px 18px rgba(0,0,0,.8),inset 0 3px 6px rgba(255,190,165,.28),inset
   .pe-bare-mech-anchor {
     position: absolute !important;
     left: 50% !important;
-    top: 3.6% !important;
+    top: 1.55% !important;
     transform: translateX(-50%) !important;
     z-index: 32 !important;
   }
   #pascalinePlateWrap.pe-bare-pascaline {
-    width: clamp(174px, 13.4vw, 196px) !important;
+    width: clamp(164px, 12.4vw, 184px) !important;
     margin: 0 !important;
   }
   #pascalinePlateWrap.pe-bare-pascaline .pasc-cell {
@@ -1093,7 +1093,7 @@ box-shadow:0 8px 18px rgba(0,0,0,.8),inset 0 3px 6px rgba(255,190,165,.28),inset
   #panelStrata:not(.hidden),
   #panelIndex:not(.hidden) {
     position: absolute !important;
-    top: 8.3% !important;
+    top: 8.65% !important;
     bottom: 8.9% !important;
     left: 0 !important;
     right: 0 !important;
@@ -1216,4 +1216,53 @@ box-shadow:0 8px 18px rgba(0,0,0,.8),inset 0 3px 6px rgba(255,190,165,.28),inset
   #bookTabBar.pe-fore-edge-tabs > button.brass-tab-active::after {
     border-color: rgba(255, 241, 204, 0.52);
   }
+}
+
+/* === PE_MANUSCRIPT_TEXT_FIT_V18 === */
+/* Ajustement intelligent des titres longs et bandeaux dans le Manuscrit : 0 texte coupé, 0 scroll horizontal */
+#manuscriptSection .book-page-column {
+  overflow-x: hidden !important;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+#manuscriptSection #dossierTitleHeading {
+  font-size: 22.5px !important;
+  line-height: 1.22 !important;
+}
+#manuscriptSection #dossierTitle[data-len-tier="short"] {
+  font-size: 22.5px !important;
+}
+#manuscriptSection #dossierTitle[data-len-tier="mid"] {
+  font-size: 19px !important;
+}
+#manuscriptSection #dossierTitle[data-len-tier="long"] {
+  font-size: 16.5px !important;
+}
+#manuscriptSection #storyEraCodexCta {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+#manuscriptSection #storyEraCodexBadge,
+#manuscriptSection #storyEraCodexSub {
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  overflow-wrap: anywhere;
+}
+#manuscriptSection #indexLeftPage .ix-r,
+#manuscriptSection #indexRightPage .ix-r {
+  align-items: center;
+  padding: 8px 10px !important;
+}
+#manuscriptSection #indexLeftPage .ix-b,
+#manuscriptSection #indexRightPage .ix-b {
+  white-space: normal !important;
+  line-height: 1.26 !important;
+  font-size: 11.2px !important;
+}
+#manuscriptSection #indexLeftPage .ix-s,
+#manuscriptSection #indexRightPage .ix-s {
+  white-space: normal !important;
+  line-height: 1.25 !important;
 }

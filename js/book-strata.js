@@ -1011,7 +1011,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Maîtres tailleurs de pierre assemblant le tuf volcanique en voûtes à arcs brisés et doubles remparts.) ; Dirigeants (Rois bagratides et gouverneurs fortifiant la cité pour rivaliser avec Constantinople.) ; Familles (Tisseurs et marchands partageant pain lavash et abricots secs dans les demeures urbaines.) ; Apprentis (Jeunes manœuvres actionnant les chèvres de levage et transportant le mortier sur les chantiers.)",
     "tools": "Ciseaux et bouchardes en fer forgé, chèvres de charpente, meules en basalte, métiers à tapis verticaux.",
     "forbidden": "Sans échafaudage tubulaire en acier, sans moteur ni pompe électrique, sans architecture gothique française.",
-    "sources": "https://whc.unesco.org/en/list/1518/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 1518"
   },
   "S-04": {
     "code": "S-04",
@@ -1051,7 +1051,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Tailleurs de prismes basaltiques et constructeurs d'îlots artificiels en corail.) ; Dirigeants (Seigneurs de la dynastie Saudeleur centralisant le pouvoir politique et religieux.) ; Familles (Communautés vivant dans des sanctuaires et habitats traditionnels autour des canaux.) ; Apprentis (Jeunes insulaires participant au halage des radeaux et au tressage des fibres de coco.)",
     "tools": "Herminettes en basalte ou en coquillage bénitier géant, leviers en bois dur, cordages en sennit.",
     "forbidden": "Sans métal, sans roue, sans animal de trait, sans ciment ni navire européen moderne.",
-    "sources": "https://whc.unesco.org/en/list/1503/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 1503"
   },
   "S-05": {
     "code": "S-05",
@@ -1091,7 +1091,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Porteurs de terre et tailleurs de silex façonnant les grands tertres et outils agricoles.) ; Dirigeants (Chefs et prêtres administrant la cité depuis les sommets des tertres solaires.) ; Familles (Agriculteurs cultivant maïs et courges autour des places et des habitations en clayonnage.) ; Apprentis (Jeunes gens participant au transport des hottes de terre et à l'entretien du calendrier Woodhenge.)",
     "tools": "Houes en silex Mill Creek, haches en pierre verte polie, paniers de canne tressée, outillage en os.",
     "forbidden": "Sans cheval, sans bœuf ni mulet, sans roue ni charrette, sans outil en fer ou en acier.",
-    "sources": "https://whc.unesco.org/en/list/198/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 198"
   },
   "S-06": {
     "code": "S-06",
@@ -1131,7 +1131,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Maçons maritimes scellant les blocs de granit dans la roche vive lors des marées basses.) ; Dirigeants (Ingénieurs des Ponts et Chaussées supervisant le chantier de la IIIe République.) ; Familles (Proches des gardiens attendant à terre le ravitaillement incertain par tempête.) ; Apprentis (Jeunes aides-gardiens s'initiant à l'entretien minutieux de l'optique et des brûleurs.)",
     "tools": "Optique de Fresnel à prismes de cristal, mouvements d'horlogerie à contrepoids, baromètre en laiton.",
     "forbidden": "Sans smartphone, sans LED, sans plastique moderne, sans hélicoptère ni moteur hors-bord.",
-    "sources": "https://fr.wikipedia.org/wiki/Phare_de_T%C3%A9vennec"
+    "sources": "Corpus documentaire (Phare de Tévennec)"
   },
   "S-07": {
     "code": "S-07",
@@ -1171,7 +1171,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Ouvriers du bâtiment et techniciens creusant des tranchées pour endiguer le feu.) ; Dirigeants (Ingénieurs du Bureau of Mines et édiles municipaux gérant la crise environnementale.) ; Familles (Résidents des corons boisés colmatant les fissures fumantes dans leurs caves.) ; Apprentis (Jeunes gens observant l'affaissement des rues et l'abandon progressif de la ville.)",
     "tools": "Sondes thermiques en acier, cheminées d'évent, pelles, pioches et matériel de forage minier.",
     "forbidden": "Sans smartphone moderne dans les scènes 1962, sans lave volcanique en surface, sans artéfact post-1980.",
-    "sources": "https://en.wikipedia.org/wiki/Centralia,_Pennsylvania"
+    "sources": "Corpus documentaire (Centralia),_Pennsylvania"
   },
   "S-08": {
     "code": "S-08",
@@ -1211,7 +1211,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Artisans (Forgerons et menuisiers travaillant le chêne et le fer forgé.) ; Dirigeants (Le maire et le conseil municipal gérant la vie du bourg.) ; Familles (Foyers paysans vivant au rythme des saisons et des foires.) ; Apprentis (Jeunes garçons en apprentissage dans les ateliers de charronnage.)",
     "tools": "Outils manuels en acier trempé, scies à main, rabots en bois, enclumes.",
     "forbidden": "Sans smartphone, sans LED, sans plastique, sans véhicule postérieur à 1938, sans ligne électrique apparente.",
-    "sources": "https://en.wikipedia.org/wiki/Vernacular_architecture"
+    "sources": "Corpus documentaire (Vernacular architecture)"
   },
   "S-09": {
     "code": "S-09",
@@ -1251,7 +1251,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Mineurs (Ouvriers pampinos extrayant le caliche dans les carrières.) ; Dirigeants (Administrateurs de la compagnie gérant la pulpería.) ; Familles (Épouses organisant la vie domestique dans les logements en bois.) ; Apprentis (Jeunes travailleurs aux tâches de maintenance des concasseurs.)",
     "tools": "Concasseurs à vapeur, pelles en fer, tamis, chariots sur rails.",
     "forbidden": "Sans smartphone, sans LED, sans plastique, sans véhicule moderne, sans touriste.",
-    "sources": "https://en.wikipedia.org/wiki/Humberstone_and_Santa_Laura_Saltpeter_Works"
+    "sources": "Corpus documentaire (Humberstone and Santa Laura Saltpeter Works)"
   },
   "S-10": {
     "code": "S-10",
@@ -1291,7 +1291,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Prospecteurs (Chercheurs de diamants fouillant le sable à la main.) ; Dirigeants (Directeurs de la mine et autorités coloniales allemandes.) ; Familles (Familles allemandes vivant dans le confort importé du désert.) ; Apprentis (Jeunes techniciens assurant la production de glace.)",
     "tools": "Tamis manuels, pelles, machinerie ferroviaire à vapeur.",
     "forbidden": "Sans smartphone, sans LED, sans plastique, sans échafaudage moderne, sans extraction industrielle contemporaine.",
-    "sources": "https://en.wikipedia.org/wiki/Kolmanskop"
+    "sources": "Corpus documentaire (Kolmanskop)"
   },
   "S-11": {
     "code": "S-11",
@@ -1331,7 +1331,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Meuniers, boulangers et maçons assemblant le béton romain et taillant les blocs de basalte.) ; Figures et dirigeants (Magistrats municipaux gérant l'édilité, prêtres des cultes impériaux et riches négociants en vin.) ; Femmes et familles (Matrones gérant l'atrium, boulangères au fournil et commerçantes des échoppes de rue.) ; Jeunes et apprentis (Apprentis artisans assistant aux ateliers de poterie et valets de thermopolium.)",
     "tools": "Grues en bois à moufles polyspaston, meules en lave, outils de fer forgé et lampes à huile en terre cuite.",
     "forbidden": "Sans ruine antique déjà brisée avant l'éruption, sans plante du Nouveau Monde (tomate, maïs) et sans touriste moderne.",
-    "sources": "https://whc.unesco.org/en/list/829/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 829"
   },
   "S-12": {
     "code": "S-12",
@@ -1371,7 +1371,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Artisans (Potiers et arpenteurs déplaçant les pierres sombres pour révéler le sol clair.) ; Dirigeants (Élites religieuses coordonnant les rituels liés à l'eau et aux divinités du ciel.) ; Familles (Communautés agricoles vivant dans les vallées fertiles adjacentes à la pampa.) ; Apprentis (Jeunes assistants utilisant des piquets de bois et des cordes pour le tracé géométrique.)",
     "tools": "Outils en pierre, os, bois de huarango et fibres végétales pour le cordage.",
     "forbidden": "Sans outils en métal, sans chevaux, sans roues, sans tours de guet modernes.",
-    "sources": "https://en.wikipedia.org/wiki/Nazca_Lines"
+    "sources": "Corpus documentaire (Nazca Lines)"
   },
   "S-13": {
     "code": "S-13",
@@ -1411,7 +1411,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Artisans (Tailleurs de pierre creusant les galeries et les pressoirs à vin.) ; Dirigeants (Notables locaux organisant la défense et le stockage des ressources vitales.) ; Familles (Familles byzantines se réfugiant dans les niveaux inférieurs lors des incursions.) ; Apprentis (Jeunes gardiens apprenant à manœuvrer les portes-meules en pierre.)",
     "tools": "Pics en fer, ciseaux, meules en pierre, récipients en terre cuite.",
     "forbidden": "Sans électricité, sans gaines métalliques modernes, sans ouverture extérieure des portes-meules.",
-    "sources": "https://whc.unesco.org/en/list/357/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 357"
   },
   "S-14": {
     "code": "S-14",
@@ -1451,7 +1451,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Tailleurs de silex et constructeurs de murets en pierre sèche agencés sous des tertres de tourbe et de cendres.) ; Figures et dirigeants (Anciens de la communauté et chefs de clan familiaux régissant le partage des ressources côtières.) ; Femmes et familles (Mères de famille façonnant la poterie rainurée et entretenant les foyers centraux à la tourbe.) ; Jeunes et apprentis (Enfants participant à la collecte des patelles à marée basse et au ramassage du bois flotté.)",
     "tools": "Pics en bois de cerf, pelles en omoplate de bœuf, poinçons en os de mouton et grattoirs de silex.",
     "forbidden": "Sans aucun métal (fer, bronze ou cuivre), sans roue ni charrette, sans livre ni papier, sans cheminée maçonnée moderne.",
-    "sources": "https://whc.unesco.org/en/list/514/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 514"
   },
   "S-15": {
     "code": "S-15",
@@ -1491,7 +1491,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Ingénieurs civils et ouvriers du combinat énergétique ayant érigé les grands ensembles en béton armé.) ; Figures et dirigeants (Directeurs de la centrale Lénine et secrétaires locaux du Parti communiste d'Ukraine.) ; Femmes et familles (Enseignantes, médecins et mères de famille profitant des infrastructures modernes de la ville nouvelle.) ; Jeunes et apprentis (Écoliers et adolescents fréquentant le parc d'attractions et sa grande roue emblématique.)",
     "tools": "Outillage industriel moderne, équipements de mesure radiologique au compteur Geiger et véhicules Lada.",
     "forbidden": "Sans smartphone, sans LED, sans plastique moderne post-soviétique, sans vêtement fluo contemporain.",
-    "sources": "https://en.wikipedia.org/wiki/Pripyat"
+    "sources": "Corpus documentaire (Pripyat)"
   },
   "S-16": {
     "code": "S-16",
@@ -1531,7 +1531,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Charpentier de marine McNish transformant les canots de sauvetage face au désastre.) ; Figures et dirigeants (Sir Ernest Shackleton et le capitaine Frank Worsley menant l'équipage avec un sang-froid légendaire.) ; Femmes et familles (Absentes de cette expédition polaire exclusivement masculine mandatée par l'Amirauté britannique.) ; Jeunes et apprentis (Marins subalternes et scientifiques juniors participant au halage des lourds traîneaux.)",
     "tools": "Sextant en laiton, réchaud Primus à graisse de phoque, piolets, haches et scies à glace.",
     "forbidden": "Sans doudoune synthétique fluo moderne, sans radio GPS, sans brise-glace moderne, sans plastique contemporain.",
-    "sources": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition"
+    "sources": "Corpus documentaire (Imperial Trans-Antarctic Expedition)"
   },
   "S-17": {
     "code": "S-17",
@@ -1571,7 +1571,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Fourniers façonnant l'argile pure et scribes ummanu gravant les tablettes cunéiformes.) ; Figures et dirigeants (Le roi assyrien Ashurbanipal commandant la collecte universelle des savoirs de son empire.) ; Femmes et familles (Reines et dames de la cour résidant dans les appartements somptueux du palais royal.) ; Jeunes et apprentis (Jeunes scribes s'exerçant au calame sur l'argile tendre sous la férule des maîtres.)",
     "tools": "Calames en roseau biseauté, fours en terre cuite pour la cuisson des tablettes, tablettes de consignation en argile.",
     "forbidden": "Sans livre de poche moderne en papier, sans caractères latins, sans touristes, sans pelles mécaniques en acier.",
-    "sources": "https://en.wikipedia.org/wiki/Library_of_Ashurbanipal"
+    "sources": "Corpus documentaire (Library of Ashurbanipal)"
   },
   "S-18": {
     "code": "S-18",
@@ -1611,7 +1611,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Horlogers et bronziers grecs limant à la main des dizaines de roues dentées triangulaires.) ; Figures et dirigeants (Mathématiciens et astronomes héritiers directs des théories géométriques d'Archimède.) ; Femmes et familles (Épouses et artisans des cités portuaires égéennes gérant les ateliers domestiques et les échoppes.) ; Jeunes et apprentis (Jeunes disciples apprenant l'art de la fonte du bronze et le tracé des cercles trigonométriques.)",
     "tools": "Compas en bronze, limes de coutelier, burins de graveur et moules de fonderie à cire perdue.",
     "forbidden": "Sans bouteille de plongée autonome Cousteau (uniquement scaphandre casque cuivre à tuyau d'air en 1901), sans tour d'usinage moderne.",
-    "sources": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+    "sources": "Corpus documentaire (Antikythera mechanism)"
   },
   "S-19": {
     "code": "S-19",
@@ -1651,7 +1651,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Maçons et architectes birmans (Maîtres d'œuvre concevant des voûtes en brique rouge sans mortier de ciment.) ; Moines theravada (Gardiens des textes sacrés et conseillers spirituels du pouvoir royal.) ; Paysans et cultivateurs (Assurant la subsistance et l'entretien des bassins de mousson et rizières.) ; Laqueurs et artisans (Confectionnant les offrandes et objets rituels en bois et résine.)",
     "tools": "Échafaudages en bambou ligaturé, truelles en fer forgé, roues d'écureuil humaines.",
     "forbidden": "Sans échafaudage tubulaire en acier, sans moteur ou pompe électrique, sans montgolfière ni touriste.",
-    "sources": "https://en.wikipedia.org/wiki/Bagan"
+    "sources": "Corpus documentaire (Bagan)"
   },
   "S-20": {
     "code": "S-20",
@@ -1691,7 +1691,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Villageois et agriculteurs (Pêcheurs et éleveurs quittant leurs terres ancestrales à regret.) ; Militaires britanniques (Officiers et soldats préparant les manœuvres de chars pour la Normandie.) ; Écoliers et instituteurs (Derniers élèves dont les noms restent inscrits sur les tableaux de l'école.) ; Artisans locaux (Forgerons et charpentiers maintenant l'autonomie des chaumières en pierre de Purbeck.)",
     "tools": "Charrues tirées par des chevaux ou tracteurs d'époque, outils manuels de forge et de menuiserie.",
     "forbidden": "Sans smartphone, sans LED, sans plastique moderne ni véhicule postérieur à l'année 1943.",
-    "sources": "https://en.wikipedia.org/wiki/Tyneham"
+    "sources": "Corpus documentaire (Tyneham)"
   },
   "S-21": {
     "code": "S-21",
@@ -1731,7 +1731,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Ouvriers métallurgistes (Travailleurs des usines Poutilov formant le noyau dur des milices ouvrières.) ; Typographes et agitateurs (Imprimant des tracts révolutionnaires et des journaux d'opinions.) ; Militantes et ouvrières (Mobilisées pour les grèves de la faim et le ravitaillement des quartiers.) ; Marins et soldats bolcheviks (Garnison de Kronstadt et régiments basés au palais de Tauride.)",
     "tools": "Machines-outils à vapeur ou électriques anciennes, presses typographiques manuelles.",
     "forbidden": "Sans violence graphique anachronique, sans voiture moderne ni vêtement synthétique contemporain.",
-    "sources": "https://en.wikipedia.org/wiki/Kirov_Plant"
+    "sources": "Corpus documentaire (Kirov Plant)"
   },
   "S-22": {
     "code": "S-22",
@@ -1771,7 +1771,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Artisans et démolisseurs (Chargés de retirer les croix et de transformer les coupoles des églises.) ; Paysans locaux (Utilisant les nefs transformées comme greniers à blé ou entrepôts collectifs.) ; Conservateurs de musée (Tentant de sauver des icônes anciennes pour les transférer dans les galeries d'État.) ; Fidèles clandestins (Maintenant des cultes secrets dans les isbas et les cimetières ruraux.)",
     "tools": "Outils agricoles collectifs (kolkhoze), scies mécaniques rudimentaires et échafaudages en bois.",
     "forbidden": "Sans voiture moderne, sans touriste contemporain ni équipement électronique récent.",
-    "sources": "https://en.wikipedia.org/wiki/Russian_Orthodox_architecture"
+    "sources": "Corpus documentaire (Russian Orthodox architecture)"
   },
   "S-23": {
     "code": "S-23",
@@ -1811,7 +1811,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Ouvriers typographes (Employés des imprimeries d'État composant les caractères mobiles en continu.) ; Gardes rouges (Jeunes étudiants militant pour la révolution culturelle et brandissant les citations.) ; Paysans des communes (Étudiant les maximes du Président Mao lors des pauses aux champs.) ; Cadres du Parti (Supervision idéologique de la distribution des ouvrages dans tout le pays.)",
     "tools": "Presses d'imprimerie rotatives, machines à coudre pour les vestes de coton, bicyclettes.",
     "forbidden": "Sans gratte-ciel moderne, sans touriste ni équipement numérique contemporain.",
-    "sources": "https://en.wikipedia.org/wiki/Movable_type"
+    "sources": "Corpus documentaire (Movable type)"
   },
   "S-24": {
     "code": "S-24",
@@ -1851,7 +1851,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Terrassiers (Paysans mobilisés pour le terrassement manuel des champs et la construction de barrages en terre.) ; Fondeurs ruraux (Ouvriers improvisés opérant des fourneaux en argile pour la production locale d'acier.) ; Familles (Ménages contraints de manger dans des cantines collectives pour centraliser les ressources.) ; Cadres locaux (Responsables des communes populaires chargés de la collecte des grains et des quotas de production.)",
     "tools": "Pelles en bois renforcé, paniers en bambou pour le transport de terre, soufflets manuels pour les fourneaux.",
     "forbidden": "Sans smartphone, LED, plastique moderne, vêtement fluo contemporain ou véhicule postérieur à 1961.",
-    "sources": "https://en.wikipedia.org/wiki/Terrace_(earthworks)"
+    "sources": "Corpus documentaire (Terrace (earthworks))"
   },
   "S-25": {
     "code": "S-25",
@@ -1891,7 +1891,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Étudiants (Jeunes activistes rédigeant des dazibaos pour dénoncer les structures traditionnelles.) ; Zhiqing (Jeunes urbains envoyés dans les campagnes pour être rééduqués par le travail agricole.) ; Paysans (Communautés rurales accueillant les jeunes urbains et partageant les tâches des champs.) ; Artistes (Acteurs et musiciens produisant des opéras modernes à la gloire du prolétariat.)",
     "tools": "Pinceaux et encre pour calligraphie, outils agricoles manuels, haut-parleurs à pavillon.",
     "forbidden": "Sans smartphone, LED, plastique moderne, vêtement fluo contemporain ou violence graphique.",
-    "sources": "https://en.wikipedia.org/wiki/Down_to_the_Countryside_Movement"
+    "sources": "Corpus documentaire (Down to the Countryside Movement)"
   },
   "S-26": {
     "code": "S-26",
@@ -1931,7 +1931,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Députés (Représentants du Tiers État rédigeant les cahiers de doléances et la Constitution.) ; Imprimeurs (Artisans utilisant des presses en bois pour diffuser pamphlets et nouvelles.) ; Artisans (Boulangers et ouvriers parisiens subissant la hausse du prix du pain.) ; Citoyens (Militants portant la cocarde de laine, symbolisant l'adhésion aux idées nouvelles.)",
     "tools": "Presse en bois, plumes d'oie, balances en laiton, outils de forge en fer battu.",
     "forbidden": "Sans machine à vapeur, béton gris, vanne métallique industrielle ou pelle moderne en acier.",
-    "sources": "https://en.wikipedia.org/wiki/Tennis_Court_Oath"
+    "sources": "Corpus documentaire (Tennis Court Oath)"
   },
   "S-27": {
     "code": "S-27",
@@ -1971,7 +1971,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Fileurs (Ouvriers travaillant dans les filatures au rythme des machines à vapeur.) ; Mécaniciens (Techniciens ajustant les courroies et les engrenages des métiers à tisser.) ; Bateliers (Transporteurs acheminant le coton brut et le charbon via le réseau des canaux.) ; Familles (Ménages ouvriers vivant dans des cités en briques rouges près des usines.)",
     "tools": "Machine à vapeur de Watt, métiers à tisser en fonte et bois, courroies en cuir.",
     "forbidden": "Sans smartphone, LED, plastique moderne, camions motorisés ou éclairage électrique.",
-    "sources": "https://en.wikipedia.org/wiki/Ancoats"
+    "sources": "Corpus documentaire (Ancoats)"
   },
   "S-28": {
     "code": "S-28",
@@ -2011,7 +2011,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Ingénieurs (Spécialistes japonais adaptant les techniques de filature européennes.) ; Ouvrières (Jeunes femmes travaillant dans les filatures de soie pour financer l'effort national.) ; Artisans (Charpentiers mêlant techniques de construction japonaises et briques occidentales.) ; Écoliers (Enfants utilisant des ardoises dans des temples reconvertis en salles de classe.)",
     "tools": "Machines à filer importées, ardoises, outils de menuiserie traditionnels en acier forgé.",
     "forbidden": "Sans smartphone, LED, plastique moderne, gratte-ciel ou voitures motorisées.",
-    "sources": "https://en.wikipedia.org/wiki/Tomioka_Silk_Mill"
+    "sources": "Corpus documentaire (Tomioka Silk Mill)"
   },
   "S-29": {
     "code": "S-29",
@@ -2051,7 +2051,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs (Ouvriers haïtiens érigeant la Citadelle Laferrière avec des blocs de pierre taillée.) ; Officiers (Commandants de l'armée révolutionnaire supervisant la défense du territoire.) ; Cultivateurs (Familles travaillant les terres libérées et les moulins à canne en pierre.) ; Apprentis (Jeunes aides sur les chantiers de fortification transportant chaux et matériaux.)",
     "tools": "Moulins à canne en pierre, leviers en fer forgé, burins, marteaux et truelles en acier.",
     "forbidden": "Sans smartphone, sans LED, sans plastique, sans véhicule à moteur, sans vêtement synthétique.",
-    "sources": "https://en.wikipedia.org/wiki/Citadelle_Laferri%C3%A8re"
+    "sources": "Corpus documentaire (Citadelle Laferrière)"
   },
   "S-30": {
     "code": "S-30",
@@ -2091,7 +2091,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Défenseurs (Soldats byzantins colmatant les brèches des murailles avec des tonneaux de terre.) ; Ingénieurs (Artisans du sultan Mehmed II coulant des bombardes en bronze sur le site.) ; Civils (Familles réfugiées dans les églises, rationnant les vivres pendant le siège.) ; Apprentis (Jeunes porteurs de fascines et de matériaux pour les réparations nocturnes.)",
     "tools": "Bombardes en bronze, arbalètes à treuil, outils de maçonnerie en fer forgé.",
     "forbidden": "Sans minaret ottoman, sans fusil à baïonnette, sans obus explosif, sans moteur électrique.",
-    "sources": "https://whc.unesco.org/en/list/356/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 356"
   },
   "S-31": {
     "code": "S-31",
@@ -2131,7 +2131,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Ingénieurs (Techniciens romains concevant les aqueducs et les réservoirs de pression.) ; Mineurs (Ouvriers astures creusant les galeries et gérant les flux d'eau.) ; Familles (Communautés locales vivant dans des habitats en pierre et bois près des mines.) ; Apprentis (Jeunes aides assurant l'entretien des canaux et le lavage sur bruyère.)",
     "tools": "Grues en bois à moufles (polyspaston), pics en fer, canaux en pierre et bois.",
     "forbidden": "Sans explosifs, sans machinerie moderne, sans plantes du Nouveau Monde, sans touristes.",
-    "sources": "https://en.wikipedia.org/wiki/Las_M%C3%A9dulas"
+    "sources": "Corpus documentaire (Las Médulas)"
   },
   "S-32": {
     "code": "S-32",
@@ -2171,7 +2171,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Mineurs (Mitayos andins travaillant dans les galeries sombres du Cerro Rico.) ; Monnayeurs (Artisans frappant les pièces de huit à la Casa de Moneda.) ; Familles (Femmes andines gérant le commerce local et la subsistance familiale.) ; Apprentis (Jeunes porteurs de minerai et aides aux moulins hydrauliques.)",
     "tools": "Pics en fer, moulins hydrauliques en bois et pierre, balances de précision.",
     "forbidden": "Sans machine à vapeur, sans béton Portland, sans vanne métallique industrielle, sans casque en plastique.",
-    "sources": "https://en.wikipedia.org/wiki/Potos%C3%AD"
+    "sources": "Corpus documentaire (Potosí)"
   },
   "S-33": {
     "code": "S-33",
@@ -2211,7 +2211,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Paludiers (Artisans récoltant le sel avec des las en bois dans les œillets.) ; Gabelous (Agents fiscaux surveillant le stockage et la circulation du sel.) ; Familles (Familles de paludiers vivant au rythme des marées et des saisons.) ; Apprentis (Jeunes aides apprenant la gestion des niveaux d'eau et le ratissage.)",
     "tools": "Las en bois, pelles en bois, brouettes en bois, outils en fer forgé.",
     "forbidden": "Sans tracteur, sans plastique, sans machine à vapeur, sans pelle moderne en acier.",
-    "sources": "https://en.wikipedia.org/wiki/Gabelle"
+    "sources": "Corpus documentaire (Gabelle)"
   },
   "S-34": {
     "code": "S-34",
@@ -2251,7 +2251,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Charpentiers de marine (Maîtres d'œuvre façonnant les membrures à la hache et à la scie de long.) ; Intendants de la Marine (Administrateurs royaux supervisant l'approvisionnement en bois de la forêt de Tronçais.) ; Familles d'ouvriers (Communautés logées dans les faubourgs de l'arsenal, dépendant du rythme des marées.) ; Apprentis calfats (Jeunes ouvriers apprenant l'étanchéité des coques avec l'étoupe et le brai.)",
     "tools": "Haches, herminettes, scies de long, tarières et maillets en bois dur.",
     "forbidden": "Sans machine à vapeur, sans béton Portland, sans vannes métalliques industrielles, sans acier moderne.",
-    "sources": "https://en.wikipedia.org/wiki/Rochefort_Arsenal"
+    "sources": "Corpus documentaire (Rochefort Arsenal)"
   },
   "S-35": {
     "code": "S-35",
@@ -2291,7 +2291,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Fondeurs (Artisans spécialisés dans la réduction du minerai de cuivre en lingots.) ; Marchands marins (Navigateurs reliant les ports du Levant avec des navires chargés de cuivre.) ; Familles de potiers (Producteurs de céramiques servant de conteneurs pour les échanges.) ; Apprentis fondeurs (Jeunes initiés à la manipulation des soufflets en peau et des moules en stéatite.)",
     "tools": "Ciseaux en bronze, percuteurs en dolérite, soufflets en terre cuite.",
     "forbidden": "Sans fer, sans acier, sans étrier, sans béton moderne.",
-    "sources": "https://en.wikipedia.org/wiki/Uluburun_shipwreck"
+    "sources": "Corpus documentaire (Uluburun shipwreck)"
   },
   "S-36": {
     "code": "S-36",
@@ -2331,7 +2331,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Forgerons (Maîtres du feu transformant la loupe de fer en outils tranchants.) ; Laboureurs (Paysans adoptant progressivement le soc en fer pour les terres dures.) ; Familles artisanales (Groupes familiaux vivant près des gisements de minerai de fer.) ; Apprentis forgerons (Jeunes chargés de l'entretien des soufflets et du tri du charbon de bois.)",
     "tools": "Bas-fourneaux en argile, enclumes en pierre, marteaux en fer forgé.",
     "forbidden": "Sans usine moderne, sans charbon minéral, sans plantes du Nouveau Monde, sans touristes.",
-    "sources": "https://en.wikipedia.org/wiki/Iron_Age"
+    "sources": "Corpus documentaire (Iron Age)"
   },
   "S-37": {
     "code": "S-37",
@@ -2371,7 +2371,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Fondeurs (Techniciens utilisant le coke pour produire de la fonte de qualité.) ; Mineurs (Ouvriers extrayant le charbon des veines superficielles.) ; Familles ouvrières (Familles logées dans des cités ouvrières rudimentaires près des usines.) ; Apprentis mécaniciens (Jeunes surveillant les premières machines à vapeur de pompage.)",
     "tools": "Hauts-fourneaux en brique, rails en fonte, outils en acier au carbone.",
     "forbidden": "Sans plastique, sans LED, sans camions modernes, sans smartphone.",
-    "sources": "https://en.wikipedia.org/wiki/Coalbrookdale"
+    "sources": "Corpus documentaire (Coalbrookdale)"
   },
   "S-38": {
     "code": "S-38",
@@ -2411,7 +2411,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Foreurs (Pionniers utilisant des derricks en bois pour atteindre les nappes.) ; Tonneliers (Artisans fabriquant les barils en chêne pour le transport du brut.) ; Familles de colons (Familles vivant dans des campements temporaires autour des puits.) ; Charretiers (Conducteurs de chariots transportant le pétrole vers les raffineries.)",
     "tools": "Derricks en bois, trépans à vapeur, barils en chêne cerclés de fer.",
     "forbidden": "Sans acier moderne, sans camions, sans plastique, sans électronique.",
-    "sources": "https://en.wikipedia.org/wiki/Drake_Well"
+    "sources": "Corpus documentaire (Drake Well)"
   },
   "S-39": {
     "code": "S-39",
@@ -2451,7 +2451,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Ouvriers (Main-d'œuvre contractuelle chinoise et andine extrayant le guano à la pioche.) ; Capitaines (Officiers de marine marchande supervisant le chargement des clippers.) ; Familles (Communautés précaires vivant dans des baraquements de bois sur les îles.) ; Apprentis (Mousses chargés de l'entretien des cordages et du nettoyage des ponts.)",
     "tools": "Pioches en fer, pelles en acier, manches en toile mangueras.",
     "forbidden": "Sans moteur diesel, sans grue moderne, sans plastique, sans éclairage LED.",
-    "sources": "https://en.wikipedia.org/wiki/Chincha_Islands"
+    "sources": "Corpus documentaire (Chincha Islands)"
   },
   "S-40": {
     "code": "S-40",
@@ -2491,7 +2491,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Marchands (Négociants malabars et arabes gérant les stocks de poivre.) ; Dirigeants (Le Zamorin de Calicut et ses administrateurs portuaires.) ; Familles (Artisans locaux tissant les nattes pour le séchage des épices.) ; Apprentis (Jeunes porteurs acheminant les sacs depuis les entrepôts.)",
     "tools": "Balances en cuivre, couteaux en fer forgé, nattes de fibres.",
     "forbidden": "Sans machine à vapeur, sans béton Portland, sans acier moderne, sans plastique.",
-    "sources": "https://en.wikipedia.org/wiki/Spice_trade"
+    "sources": "Corpus documentaire (Spice trade)"
   },
   "S-41": {
     "code": "S-41",
@@ -2531,7 +2531,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Scieurs (Ouvriers saisonniers découpant la glace sur les lacs gelés.) ; Dirigeants (Frederic Tudor, pionnier de l'industrie de la glace.) ; Familles (Familles rurales vivant de la récolte hivernale.) ; Apprentis (Jeunes aides manipulant les scies à glace et les chevaux.)",
     "tools": "Scies à glace, crochets en fer, chevaux de trait, traîneaux.",
     "forbidden": "Sans électricité, sans réfrigération mécanique, sans plastique, sans smartphone.",
-    "sources": "https://en.wikipedia.org/wiki/Ice_trade"
+    "sources": "Corpus documentaire (Ice trade)"
   },
   "S-42": {
     "code": "S-42",
@@ -2571,7 +2571,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Intendants (Scribes gérant les registres d'irrigation et les récoltes.) ; Dirigeants (Gouverneurs des cités d'Ur et Lagash.) ; Familles (Cultivateurs travaillant les champs irrigués par canaux.) ; Apprentis (Jeunes aides apprenant le tracé des canaux et le chadouf.)",
     "tools": "Araires en bois, faucilles en argile cuite ou cuivre, chadouf.",
     "forbidden": "Sans fer, sans acier, sans moteur, sans béton, sans étrier.",
-    "sources": "https://en.wikipedia.org/wiki/Sumer#Agriculture"
+    "sources": "Corpus documentaire (Sumer#Agriculture)"
   },
   "S-43": {
     "code": "S-43",
@@ -2611,7 +2611,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Sculpteurs (Artisans façonnant les Moaï avec des outils en basalte.) ; Dirigeants (Chefs Ariki supervisant la gestion des ressources insulaires.) ; Familles (Jardiniers cultivant les manavai pour protéger les cultures.) ; Apprentis (Jeunes apprentis apprenant le tressage des fibres de coco.)",
     "tools": "Pics en basalte (toki), herminettes en coquillage, cordes en fibre.",
     "forbidden": "Sans métal, sans roue, sans animal de trait, sans ciment, sans bateau moderne.",
-    "sources": "https://en.wikipedia.org/wiki/Rapa_Nui"
+    "sources": "Corpus documentaire (Rapa Nui)"
   },
   "S-44": {
     "code": "S-44",
@@ -2651,7 +2651,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Charpentiers naviguant le cèdre et tailleurs de pierre calcaire dressant les murs cyclopéens du mégaron.) ; Figures et dirigeants (Basileis locaux et capitaines de navires exerçant leur autorité sur les communautés insulaires.) ; Femmes et familles (Épouses et parentes gérant les domaines, tissant la laine sur des métiers verticaux à pesons.) ; Jeunes et apprentis (Gabariers et jeunes aides initiés au maniement de la rame et à la transmission orale des chants.)",
     "tools": "Lames et ciseaux en bronze coulé, percuteurs en dolérite, poinçons en os et tablettes d'argile crue.",
     "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.",
-    "sources": "https://en.wikipedia.org/wiki/Mycenaean_Greece"
+    "sources": "Corpus documentaire (Mycenaean Greece)"
   },
   "S-45": {
     "code": "S-45",
@@ -2691,7 +2691,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Maçons dressant les grands murs en calcaire à fruit incliné et potiers façonnant de grands pithoi de stockage.) ; Figures et dirigeants (Wanax troyens et chefs militaires protégeant les portes fortifiées de la citadelle haute.) ; Femmes et familles (Femmes de la haute société supervisant l'artisanat textile et la conservation des denrées en réserve.) ; Jeunes et apprentis (Guerriers en formation s'exerçant au combat au javelot et au port du casque en défenses de sanglier.)",
     "tools": "Couteaux et haches en bronze coulé, meules en grès, poinçons en bronze et en os.",
     "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.",
-    "sources": "https://en.wikipedia.org/wiki/Troy"
+    "sources": "Corpus documentaire (Troy)"
   },
   "S-46": {
     "code": "S-46",
@@ -2731,7 +2731,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Architectes et fresquistes appliquant les enduits colorés et dressant les colonnes rouges évasées en bois.) ; Figures et dirigeants (Prêtres-rois et élites palatiales administrant le stockage centralisé des denrées.) ; Femmes et familles (Prêtresses et nobles dames participant aux rituels publics et encadrant les cérémonies du taureau.) ; Jeunes et apprentis (Acrobates s'entraînant au saut périlleux par-dessus les taureaux et jeunes scribes en formation.)",
     "tools": "Lames en bronze, doubles haches (labrys) rituelles, stylets pour tablettes d'argile en linéaire A.",
     "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.",
-    "sources": "https://en.wikipedia.org/wiki/Minoan_civilization"
+    "sources": "Corpus documentaire (Minoan civilization)"
   },
   "S-47": {
     "code": "S-47",
@@ -2771,7 +2771,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Charpentiers navals du Pirée construisant les trières et maçons réparant les murs en pierre.) ; Figures et dirigeants (Philosophes de l'Académie (dont Platon) et magistrats de la cité d'Athènes.) ; Femmes et familles (Citoyennes athéniennes gérant l'œkos et familles égéennes ancrées dans les traditions insulaires.) ; Jeunes et apprentis (Éphèbes athéniens et jeunes disciples étudiant la géométrie et la rhétorique sous les oliviers.)",
     "tools": "CCalames en roseau, rouleaux de papyrus, ciseaux de fer forgé ancien, scies et marteaux.",
     "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.",
-    "sources": "https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)"
+    "sources": "Corpus documentaire (Akrotiri (prehistoric city))"
   },
   "S-48": {
     "code": "S-48",
@@ -2811,7 +2811,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Sculpteurs sur marbre et céramistes tournant de grandes amphores à figures noires et rouges.) ; Figures et dirigeants (Prêtres d'Olympie, juges des concours (hellanodiques) et rois ou tyrans locaux.) ; Femmes et familles (Mères et épouses assistant aux fêtes religieuses et assistant aux cultes locaux de Némée et Tirynthe.) ; Jeunes et apprentis (Athlètes s'entraînant nus dans les palestres et apprentis tailleurs de pierre.)",
     "tools": "Ciseaux de sculpteur en bronze et fer forgé, percuteurs en pierre, strigiles en bronze pour les athlètes.",
     "forbidden": "Sans ruine antique déjà brisée/effondrée pendant son apogée, sans plante du Nouveau Monde (tomate, maïs, pomme de terre), sans touriste moderne.",
-    "sources": "https://en.wikipedia.org/wiki/Tiryns"
+    "sources": "Corpus documentaire (Tiryns)"
   },
   "S-49": {
     "code": "S-49",
@@ -2850,8 +2850,8 @@ window.PLACE_ERA_BANK_CODEX = {
     },
     "strataText": "Bronziers et tailleurs de pierre (Artisans façonnant les offrandes votives et dressant les blocs monumentaux des temples.) ; Prêtres et magistrats (Dignitaires administrant le sanctuaire de Zeus Olympien et réglant les sacrifices rituels.) ; Familles de pèlerins (Groupes familiaux venus des cités grecques pour déposer leurs requêtes et participer aux festivités.) ; Jeunes éphèbes (Novices et assistants participant aux concours athlétiques et religieux lors des Olympiades macédoniennes.)",
     "tools": "Ciseaux de fer, pointerolles, grues en bois à poufles et maillets de bois dur.",
-    "forbidden": "['Sans dieux lumineux de type super-héros sortis de fictions modernes.', 'Sans randonneurs contemporains équipés de vestes en gore-tex ou de chaussures de marche modernes.', 'Sans câbles de téléphérique ni infrastructures métalliques actuelles sur les sommets.']",
-    "sources": "['https://en.wikipedia.org/wiki/Dion,_Pieria', \"Rapports de fouilles archéologiques de l'Université de Thessalonique sur le site de Dion.\"]"
+    "forbidden": "Sans dieux lumineux de type super-héros sortis de fictions modernes. Sans randonneurs contemporains équipés de vestes en gore-tex ou de chaussures de marche modernes. Sans câbles de téléphérique ni infrastructures métalliques actuelles sur les sommets.",
+    "sources": "Corpus documentaire (Dion),_Pieria · Rapports de fouilles archéologiques de l'Université de Thessalonique sur le site de Dion."
   },
   "S-50": {
     "code": "S-50",
@@ -2890,8 +2890,8 @@ window.PLACE_ERA_BANK_CODEX = {
     },
     "strataText": "Maîtres d'œuvre et maçons (Constructeurs des cryptes souterraines aux murs cyclopéens assemblés sans mortier.) ; Prêtres de l'Achéron (Officiants guidant les consultants dans les labyrinthes obscurs du Nekromanteion.) ; Familles athéniennes en deuil (Visiteurs cherchant à entrer en contact avec l'esprit de leurs défunts par des rites stricts.) ; Jeunes serviteurs du temple (Apprentis transportant les offrandes de miel, d'orge et les vases à libations.)",
     "tools": "Lécythes blancs funéraires, lampes à huile en terre cuite, oboles de bronze et couteaux sacrificiels en fer.",
-    "forbidden": "['Sans squelettes animés de type horreur cinématographique ni démons fantastiques.', 'Sans touristes contemporains munis de lampes torches électriques ou de smartphones.', \"Sans ruines antiques déjà effondrées ou brisées lors de leur période d'activité classique.\"]",
-    "sources": "['https://en.wikipedia.org/wiki/Necromanteion_of_Acheron', \"Études sur les cultes chtoniens dans la Grèce antique et topographie de l'Épire.\"]"
+    "forbidden": "Sans squelettes animés de type horreur cinématographique ni démons fantastiques. Sans touristes contemporains munis de lampes torches électriques ou de smartphones. Sans ruines antiques déjà effondrées ou brisées lors de leur période d'activité classique.",
+    "sources": "Corpus documentaire (Necromanteion of Acheron) · Études sur les cultes chtoniens dans la Grèce antique et topographie de l'Épire."
   },
   "S-51": {
     "code": "S-51",
@@ -2930,8 +2930,8 @@ window.PLACE_ERA_BANK_CODEX = {
     },
     "strataText": "Tailleurs de pierre et architectes (Artisans dressant les murs polygonaux monumentaux et assemblant les trésors des cités.) ; Prêtres et la Pythie (Garants du verbe d'Apollon transmettant les prophéties assise sur le trône de bronze.) ; Délégations des cités (Théores) (Ambassadeurs et pèlerins venus offrir des trésors artistiques au dieu.) ; Jeunes porteurs d'eau (Enfants purifiant les abords de la source Castalie et assistant les sacrificateurs.)",
     "tools": "Ciseaux de fer, goujons de bronze scellés au plomb, stylets sur tablettes de cire.",
-    "forbidden": "['Sans colonnes brisées ou temples en ruine (les monuments sont intacts, polychromes et couverts).', 'Sans chevaliers médiévaux, chameaux ou éléments anachroniques sur les chemins sacrés.', 'Sans touristes en tenue moderne, appareils photo ou guides munis de haut-parleurs.']",
-    "sources": "['https://whc.unesco.org/en/list/393/', \"Fouilles de l'École française d'Athènes à Delphes.\"]"
+    "forbidden": "Sans colonnes brisées ou temples en ruine (les monuments sont intacts, polychromes et couverts). Sans chevaliers médiévaux, chameaux ou éléments anachroniques sur les chemins sacrés. Sans touristes en tenue moderne, appareils photo ou guides munis de haut-parleurs.",
+    "sources": "Dossier Patrimoine mondial UNESCO n° 393 · Fouilles de l'École française d'Athènes à Delphes."
   },
   "S-52": {
     "code": "S-52",
@@ -2970,8 +2970,8 @@ window.PLACE_ERA_BANK_CODEX = {
     },
     "strataText": "Bronziers et forgerons (Maîtres du feu transformant le minerai en statues d'apparat et en vaisselle ciselée.) ; Archontes et citoyens (Organisateurs des concours de course aux flambeaux (Lampadédromies) en l'honneur de Prométhée.) ; Femmes et fileuses (Artisanes utilisant le foyer domestique pour la cuisson des aliments et le travail du textile.) ; Jeunes coureurs de stade (Éphèbes transmettant le feu sacré de flambeau en flambeau lors des fêtes civiques.)",
     "tools": "Soufflets en cuir, pinces en fer forgé, tiges creuses de férule (narthex), creusets en argile réfractaire.",
-    "forbidden": "['Sans feu magique de type science-fiction ou effets numériques fluorescents.', \"Sans postes de soudure à l'arc modernes ni outils mécaniques contemporains.\", 'Sans plantes du Nouveau Monde telles que le maïs, la tomate ou la pomme de terre.']",
-    "sources": "['https://en.wikipedia.org/wiki/Berlin_Foundry_Cup', \"Études sur l'artisanat et la métallurgie dans la Grèce antique.\"]"
+    "forbidden": "Sans feu magique de type science-fiction ou effets numériques fluorescents. Sans postes de soudure à l'arc modernes ni outils mécaniques contemporains. Sans plantes du Nouveau Monde telles que le maïs, la tomate ou la pomme de terre.",
+    "sources": "Corpus documentaire (Berlin Foundry Cup) · Études sur l'artisanat et la métallurgie dans la Grèce antique."
   },
   "S-53": {
     "code": "S-53",
@@ -3010,8 +3010,8 @@ window.PLACE_ERA_BANK_CODEX = {
     },
     "strataText": "Charpentiers et bronziers (Artisans façonnant les membrures de navires et les outils de précision en bronze.) ; Maîtres artisans (Dédale) (Concepteurs légendaires de machines ingénieuses, de statues articulées et d'automates.) ; Familles de marins crétois (Communautés vivant du commerce maritime et observant les courants de la mer Égée.) ; Jeunes apprentis (Icare) (Novices manipulant la cire d'abeille, le lin et les plumes sous la direction des maîtres.)",
     "tools": "Établis en bois, herminettes en bronze, scies à main, pains de cire d'abeille et lattes de roseau.",
-    "forbidden": "['Sans engrenages de type mécanique moderne ou inspirés de Léonard de Vinci.', 'Sans lunettes de vol de style steampunk ni équipements aéronautiques contemporains.', 'Sans bateaux à moteur ou embarcations modernes sur les côtes égéennes.']",
-    "sources": "['https://en.wikipedia.org/wiki/Icaria', \"Rapports archéologiques sur l'artisanat minoen et l'histoire maritime de la mer Égée.\"]"
+    "forbidden": "Sans engrenages de type mécanique moderne ou inspirés de Léonard de Vinci. Sans lunettes de vol de style steampunk ni équipements aéronautiques contemporains. Sans bateaux à moteur ou embarcations modernes sur les côtes égéennes.",
+    "sources": "Corpus documentaire (Icaria) · Rapports archéologiques sur l'artisanat minoen et l'histoire maritime de la mer Égée."
   },
   "S-54": {
     "code": "S-54",
@@ -3051,7 +3051,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Hiérophantes (Gardiens des rites sacrés et interprètes des symboles agraires.) ; Cultivateurs (Paysans de la plaine Rarienne assurant la récolte de l'orge sacrée.) ; Potiers (Artisans façonnant les vases rituels et les silos de stockage en terre cuite.) ; Inities (Pèlerins participant aux processions nocturnes guidées par des porteurs de torches.)",
     "tools": "Faucilles en bronze, outils en fer forgé, meules en pierre volcanique.",
     "forbidden": "Sans plantes du Nouveau Monde, sans machinerie agricole moderne, sans touristes.",
-    "sources": "https://en.wikipedia.org/wiki/Eleusis"
+    "sources": "Corpus documentaire (Eleusis)"
   },
   "S-55": {
     "code": "S-55",
@@ -3091,7 +3091,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Charpentiers (Constructeurs navals assemblant les pentécontères en bois de pin.) ; Rameurs (Hommes libres manœuvrant les cinquante rames de l'Argo.) ; Orpailleurs (Colches utilisant des toisons de mouton pour piéger les paillettes d'or.) ; Orfèvres (Artisans de Vani travaillant les métaux précieux par martelage.)",
     "tools": "Ciseaux en bronze, percuteurs en dolérite, toisons de laine.",
     "forbidden": "Sans outils en acier moderne, sans étriers, sans dragons CGI.",
-    "sources": "https://en.wikipedia.org/wiki/Colchis"
+    "sources": "Corpus documentaire (Colchis)"
   },
   "S-56": {
     "code": "S-56",
@@ -3131,7 +3131,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Inspecteurs (Administrateurs comme Merer supervisant le transport des blocs.) ; Ouvriers (Équipes organisées taillant le calcaire avec des ciseaux en cuivre.) ; Boulangers (Personnel de la cité ouvrière produisant le pain en moules bedja.) ; Apprentis (Jeunes tailleurs de pierre apprenant le travail du granit à la dolérite.)",
     "tools": "Ciseaux en cuivre arsénié, percuteurs en dolérite, cordes de papyrus.",
     "forbidden": "Sans esclaves fouettés, sans outils en fer, sans chameaux.",
-    "sources": "https://whc.unesco.org/en/list/86/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 86"
   },
   "S-57": {
     "code": "S-57",
@@ -3171,7 +3171,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Arpenteurs (Techniciens utilisant le chorobate pour mesurer le dénivelé.) ; Maçons (Ouvriers assemblant les blocs de calcaire à joints vifs.) ; Mainteneurs (Équipes curant le calcaire du canal pour assurer le débit.) ; Apprentis (Jeunes manœuvres opérant les grues à cage d'écureuil.)",
     "tools": "Chorobate, polyspaston, louves en fer, mortier de tuileau.",
     "forbidden": "Sans grues métalliques modernes, sans voitures sur le pont, sans ruines.",
-    "sources": "https://whc.unesco.org/en/list/344/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 344"
   },
   "S-58": {
     "code": "S-58",
@@ -3211,7 +3211,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs (Maçons ajustant les pierres sèches pour le drainage.) ; Paysans (Cultivateurs utilisant la bêche à pied chakitaklla.) ; Administrateurs (Gestionnaires des stocks de chuño dans les entrepôts (qollqas).) ; Jeunes (Apprentis apprenant la sélection des variétés de pommes de terre.)",
     "tools": "Bêche chakitaklla en bronze, outils en pierre et obsidienne.",
     "forbidden": "Sans chevaux, sans bœufs, sans roues, sans outils en fer.",
-    "sources": "https://whc.unesco.org/en/list/273/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 273"
   },
   "S-59": {
     "code": "S-59",
@@ -3251,7 +3251,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Maîtres d'œuvre et tailleurs (Des hommes façonnent les blocs de calcaire au cordeau et à l'équerre au pied du chantier.) ; Charpentiers et manœuvres (Dans les combles, les ouvriers marchent dans de grandes roues d'écureuil pour hisser les matériaux.) ; Maîtres verriers (Les artisans sertissent au plomb les fragments de verre teinté au bleu de cobalt.) ; Bourgeois et donateurs (Les corporations de métiers et les paysans financent l'élévation grâce aux foires aux blés.)",
     "tools": "Grandes roues de levage à écureuil humain, compas, équerres, ciseaux de fer forgé et maillets en bois.",
     "forbidden": "Sans échafaudage tubulaire en acier moderne, sans moteur électrique, sans casque de chantier en plastique.",
-    "sources": "https://whc.unesco.org/en/list/81/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 81"
   },
   "S-60": {
     "code": "S-60",
@@ -3291,7 +3291,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Sculpteurs de moai (Les tailleurs de pierre extraient les statues directement dans la paroi du cratère volcanique.) ; Équipes de halage (Des groupes coordonnés font avancer les colosses debout en les balançant avec des cordes.) ; Chefs de clan (ariki) (Les dirigeants ordonnent l'érection des monolithes sur les plateformes côtières ahu.) ; Familles et agriculteurs (Les foyers cultivent des jardins protégés par des murets de pierre contre les vents salés.)",
     "tools": "Pics en basalte compact toki, herminettes en pierre, cordes en fibres d'écorce de hau-hau.",
     "forbidden": "Sans métal, sans roue, sans animal de trait, sans bateau européen moderne.",
-    "sources": "https://whc.unesco.org/en/list/715/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 715"
   },
   "S-61": {
     "code": "S-61",
@@ -3331,7 +3331,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Arpenteurs (agrimensores) (Les techniciens fixent les alignements rectilignes à l'aide de la groma et des mires.) ; Légionnaires bâtisseurs (Les soldats creusent les tranchées et superposent les couches de fondation empierrées.) ; Voyageurs et courriers (Fonctionnaires impériaux et marchands parcourent les étapes entre les relais de poste.) ; Artisans carriers (Les ouvriers taillent les dalles polygonales de roulement et les bornes milliaires.)",
     "tools": "Groma, pics, truelles en fer, pelles en bois renforcé, grues à moufles en bois (polyspaston).",
     "forbidden": "Sans goudron ni asphalte moderne, sans signalétique métallique contemporaine, sans véhicules motorisés.",
-    "sources": "https://fr.wikipedia.org/wiki/Voie_romaine"
+    "sources": "Corpus documentaire (Voie romaine)"
   },
   "S-62": {
     "code": "S-62",
@@ -3371,7 +3371,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Ingénieurs et géomètres (Les concepteurs calculent les pentes et l'implantation des réseaux de drainage.) ; Charpentiers de moulins (Les artisans assemblent les charpentes mobiles et les mécanismes en bois pour les roues à aubes.) ; Meuniers et exploitants (Les familles régulent la rotation des ailes selon les vents pour évacuer l'eau en continu.) ; Bateliers et fermiers (Ils cultivent les parcelles rectangulaires asséchées et acheminent les récoltes par les canaux.)",
     "tools": "Treuils extérieurs de calotte, scies à bois, tarières, maillets et vis d'Archimède en chêne.",
     "forbidden": "Sans machine à vapeur, sans béton gris Portland, sans vanne métallique industrielle moderne.",
-    "sources": "https://whc.unesco.org/en/list/899/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 899"
   },
   "S-63": {
     "code": "S-63",
@@ -3411,7 +3411,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Maîtres puisatiers (muqannis) (Les experts creusent et étayent les galeries profondes au péril de leur vie.) ; Arpenteurs des pentes (Ils calculent les déclivités infimes pour guider l'eau sur des kilomètres sans pompe.) ; Agriculteurs des oasis (Les familles partagent l'eau selon des tours de rôle précis pour irriguer les vergers.) ; Jeunes apprentis (Ils descendent les matériaux et remontent la terre extraite des puits à l'aide de treuils.)",
     "tools": "Pioches courtes, paniers tressés, treuils en bois charkh, lampes à huile de ricin et anneaux en terre cuite.",
     "forbidden": "Sans pompe immergée électrique, sans tuyau en plastique moderne, sans moteur à combustion.",
-    "sources": "https://whc.unesco.org/en/list/1506/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 1506"
   },
   "S-64": {
     "code": "S-64",
@@ -3451,7 +3451,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Boulangers et artisans (Meuniers actionnant des meules en basalte et fournuriers façonnant le pain dans les boulangeries de Pompéi et les âtres médiévaux.) ; Édiles et magistrats (Responsables de l'annone à Rome et officiers municipaux contrôlant les poids, mesures et prix des denrées sur les marchés.) ; Femmes et familles (Mères de famille gérant l'approvisionnement quotidien, la conservation au sel et la cuisson dans des chaudrons suspendus.) ; Apprentis (Jeunes aides transportant l'eau de source, le bois de chauffage et triant les céréales avant la mouture.)",
     "tools": "Meules en basalte volcanique, chaudrons en bronze ou en fer forgé, poteries en terre cuite, couteaux à lame de fer.",
     "forbidden": "Sans tomates, sans pommes de terre, sans maïs, sans acier moderne, sans machine à vapeur et sans béton gris Portland.",
-    "sources": "https://en.wikipedia.org/wiki/Food_history"
+    "sources": "Corpus documentaire (Food history)"
   },
   "S-65": {
     "code": "S-65",
@@ -3491,7 +3491,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bûcherons et fendeurs (Hommes abattant le hêtre et le chêne à la hache et au passe-partout pour alimenter les foyers urbains et ruraux.) ; Maîtres poêliers et ramoneurs (Artisans façonnant les poêles de céramique et spécialistes nettoyant les conduits de fumée suiffeux.) ; Femmes au foyer (Gardiennes du foyer gérant l'âtre, le séchage du bois vert et la cuisson lente dans les braises.) ; Apprentis charpentiers (Jeunes compagnons apprenant à assembler les cloisons à colombages autour des âtres maçonnés.)",
     "tools": "Haches à fendre, scies à montures de bois, pelles en fer forgé et pinces à tisons.",
     "forbidden": "Sans radiateur électrique, sans fuel, sans laine de verre, sans machine à vapeur et sans acier inoxydable.",
-    "sources": "https://en.wikipedia.org/wiki/Masonry_heater"
+    "sources": "Corpus documentaire (Masonry heater)"
   },
   "S-66": {
     "code": "S-66",
@@ -3531,7 +3531,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Potiers et chandeliers (Artisans moulant des lampes à bec en terre cuite et ciriers produisant les chandelles de suif.) ; Lieutenant de police et édiles (Administrateurs supervisant l'éclairage public des rues de Paris et la sécurité nocturne.) ; Vendeuses à la lueur (Commerçantes ambulantes tenant l'étal à la lueur tremblante d'une mèche flottante dans l'huile.) ; Allumeurs de réverbères (Agents municipaux parcourant la ville à la tombée de la nuit avec leur perche et leur lanterne d'allumage.)",
     "tools": "Lampes en argile cuite ou en bronze, moules à bougies, pinces à mèche et réverbères suspendus à câbles.",
     "forbidden": "Sans ampoule électrique, sans néon, sans interrupteur, sans plastique et sans caisse en bois moderne clouée.",
-    "sources": "https://en.wikipedia.org/wiki/History_of_street_lighting"
+    "sources": "Corpus documentaire (History of street lighting)"
   },
   "S-67": {
     "code": "S-67",
@@ -3571,7 +3571,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Chauffeurs de thermes (Esclaves et ouvriers alimentant les fours à bois des hypocaustes pour chauffer l'eau et les sols.) ; Curateurs et lavandières (Magistrats surveillant les bains publics romains et femmes de métier blanchissant le linge au bord de l'eau.) ; Baigneuses et familles (Citadins fréquentant les bains pour l'hygiène et la santé, et mères lavant le textile familial.) ; Aides et porteurs (Jeunes valets transportant le bois de chauffe, l'huile parfumée et les seaux de lessive.)",
     "tools": "Strigiles en bronze pour racler la peau, bassines en cuivre, cuviers en bois pour la cendre et battoirs à linge.",
     "forbidden": "Sans robinet chromé, sans plastique, sans savon moderne moulé industriel, sans machine à laver et sans carrelage en faïence moderne.",
-    "sources": "https://en.wikipedia.org/wiki/Thermae"
+    "sources": "Corpus documentaire (Thermae)"
   },
   "S-68": {
     "code": "S-68",
@@ -3611,7 +3611,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Paysans et laboureurs (Hommes guidant l'araire en bois dans la limoneuse vallée du Nil ou la charrue lourde à roues en Beauce.) ; Scribes et intendants (Fonctionnaires mesurant les parcelles après la crue et régisseurs prélevant la dîme seigneuriale.) ; Femmes et glaneuses (Travailleuses fauchant les épis à la main et récupérant les restes de grains après la moisson.) ; Bouviers (Jeunes bergers et conducteurs de bœufs guidant les attelages lourds le long des sillons.)",
     "tools": "Araire en bois renforcé de bronze, charrue à versoir en fer forgé, faucilles à dents et fléaux à battre le blé.",
     "forbidden": "Sans tracteur, sans fil barbelé, sans engrais chimique de synthèse, sans moissonneuse-batteuse et sans mélange géographique incohérent.",
-    "sources": "https://en.wikipedia.org/wiki/History_of_agriculture"
+    "sources": "Corpus documentaire (History of agriculture)"
   },
   "S-69": {
     "code": "S-69",
@@ -3651,7 +3651,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Maître d'école (Instituteur communal assurant l'instruction religieuse et les rudiments du calcul.) ; Artisan maître (Maître d'atelier transmettant le savoir-faire technique par le compagnonnage.) ; Familles paysannes (Mères organisant le travail domestique et la garde des enfants en bas âge.) ; Apprentis (Enfants de 10 ans apprenant le métier à l'établi sous la tutelle d'un aîné.)",
     "tools": "Ardoises encadrées de bois, plumes d'oie, encriers en terre cuite et outils de menuiserie en fer forgé.",
     "forbidden": "Sans stylo à bille, sans éclairage électrique, sans plastique, sans vêtement synthétique.",
-    "sources": "https://en.wikipedia.org/wiki/History_of_education_in_France"
+    "sources": "Corpus documentaire (History of education in France)"
   },
   "S-70": {
     "code": "S-70",
@@ -3691,7 +3691,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Postillon (Conducteur de chevaux assurant la vitesse des relais de poste.) ; Ingénieur romain (Maître d'œuvre supervisant le pavage des voies milliaires.) ; Voyageurs (Marchands et nobles utilisant les diligences sur soupentes de cuir.) ; Charretiers (Conducteurs de chariots lourds transportant les marchandises.)",
     "tools": "Bornes milliaires, outils de forge, soupentes de cuir, roues cerclées de fer.",
     "forbidden": "Sans voiture, sans asphalte, sans train, sans moteur à vapeur.",
-    "sources": "https://en.wikipedia.org/wiki/Stagecoach"
+    "sources": "Corpus documentaire (Stagecoach)"
   },
   "S-71": {
     "code": "S-71",
@@ -3731,7 +3731,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Horloger (Artisan ajustant les rouages en fer forgé et laiton.) ; Moine (Religieux réglant la vie monastique sur les heures canoniales.) ; Marin (Navigateur utilisant le sablier pour estimer la vitesse en mer.) ; Apprenti (Jeune assistant apprenant la taille des engrenages à la lime.)",
     "tools": "Cadran solaire, sablier, foliot en fer forgé, pendule en laiton.",
     "forbidden": "Sans montre à quartz, sans écran numérique, sans électricité.",
-    "sources": "https://en.wikipedia.org/wiki/History_of_timekeeping_devices"
+    "sources": "Corpus documentaire (History of timekeeping devices)"
   },
   "S-72": {
     "code": "S-72",
@@ -3771,7 +3771,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Terre-neuvas (Pêcheurs endurcis pratiquant la pêche à la ligne sur les bancs.) ; Saleur (Ouvrier spécialisé dans le traitement du poisson en cale.) ; Marchand (Négociant organisant l'exportation du poisson salé vers l'Europe.) ; Mousses (Jeunes marins chargés de l'entretien et de l'habillage du poisson.)",
     "tools": "Couteaux en fer forgé, sel marin, tonneaux en bois, cordages en chanvre.",
     "forbidden": "Sans acier moderne, sans béton, sans moteur, sans réfrigération électrique.",
-    "sources": "https://en.wikipedia.org/wiki/Dried_and_salted_cod"
+    "sources": "Corpus documentaire (Dried and salted cod)"
   },
   "S-73": {
     "code": "S-73",
@@ -3811,7 +3811,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Scribe (Administrateur consignant les stocks sur tablettes d'argile.) ; Artisan (Forgeron travaillant le bronze et le cuivre pour les élites.) ; Survivants (Paysans fuyant les cités en ruines pour les villages montagnards.) ; Guerrier (Combattant des Peuples de la Mer utilisant des armes en bronze.)",
     "tools": "Lingots de cuivre, balances à poids de pierre, ciseaux en bronze.",
     "forbidden": "Sans outil en fer moderne, sans étrier, sans béton, sans arme à feu.",
-    "sources": "https://en.wikipedia.org/wiki/Late_Bronze_Age_collapse"
+    "sources": "Corpus documentaire (Late Bronze Age collapse)"
   },
   "S-74": {
     "code": "S-74",
@@ -3851,7 +3851,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et tailleurs de pierre (Ils façonnent l'obsidienne et le silex sans métaux et appliquent le stuc de chaux sur les places.) ; Élites et prêtres-rois (Ils commandent les rituels le long des chaussées sacrées (sacbeob) et gèrent les réserves d'eau.) ; Familles paysannes (Elles cultivent maïs, haricots, courges et cacao sur des buttes drainées au cœur du Petén.) ; Apprentis et porteurs (Ils acheminent les charges lourdes sur le front grâce à des bandes de portage (tumplines).)",
     "tools": "Lames d'obsidienne, ciseaux de silex, percuteurs en pierre, outillage en os et bois.",
     "forbidden": "Sans cheval, bœuf ou charrette à roues, sans outil en fer ou acier, sans arme à feu.",
-    "sources": "https://whc.unesco.org/en/list/64/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 64"
   },
   "S-75": {
     "code": "S-75",
@@ -3891,7 +3891,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Sculpteurs et tailleurs de grès (Ils assemblent les blocs de pierre sans mortier, rodés pierre contre pierre.) ; Ingénieurs hydrauliques (Ils conçoivent les barays et les réseaux de canaux pour réguler la mousson.) ; Familles paysannes (Elles assurent trois récoltes de riz par an et vivent le long des voies d'eau.) ; Corvéables et porteurs (Ils halent les radeaux de bambou transportant les matériaux depuis les monts Kulen.)",
     "tools": "Ciseaux et outils en fer forgé à la main, leviers en bois, cordages tressés.",
     "forbidden": "Sans échafaudage tubulaire en acier, sans moteur ou pompe électrique, sans béton moderne.",
-    "sources": "https://whc.unesco.org/en/list/668/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 668"
   },
   "S-76": {
     "code": "S-76",
@@ -3932,7 +3932,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Fermiers et éleveurs (Ils construisent des fermes aux murs de tourbe pour abriter bétail et provisions d'hiver.) ; Navigateurs et marchands (Ils arment des navires à clin pour commercer l'ivoire de morse avec l'Europe.) ; Femmes nordiques (Elles fabriquent les produits laitiers comme le skyr et cousent les vêtements chauds.) ; Chasseurs et trappeurs (Ils affrontent le froid pour capturer phoques et morses le long des fjords.)",
     "tools": "Récipients sculptés en stéatite, outils en fer forgé, couteaux et équipements en os ou bois.",
     "forbidden": "",
-    "sources": "https://whc.unesco.org/en/list/1536/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 1536"
   },
   "S-77": {
     "code": "S-77",
@@ -3972,7 +3972,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Briques et briquetiers (Ils cuisent des briques aux proportions rigoureusement standardisées pour les constructions.) ; Artisans de la cornaline (Ils taillent les perles précieuses et gravent les sceaux aux motifs d'animaux.) ; Marchands et peseurs (Ils utilisent des poids cubiques en chert ultra-précis pour le commerce fluvial et terrestre.) ; Familles urbaines (Elles profitent d'un système d'égouts couverts et de salles de bains domestiques.)",
     "tools": "Ciseaux et lames en cuivre ou bronze coulé, percuteurs en dolérite, poids en pierre.",
     "forbidden": "Sans outil ni arme en fer ou acier, sans cheval, sans béton moderne.",
-    "sources": "https://whc.unesco.org/en/list/138/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 138"
   },
   "S-78": {
     "code": "S-78",
@@ -4012,7 +4012,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Tailleurs de grès (Ils sculptent les façades monumentales du Khazneh et du Deir de haut en bas.) ; Ingénieurs hydrauliques (Ils conçoivent les barrages, les citernes et les conduites en terre cuite dans les gorges.) ; Chameliers et caravaniers (Ils acheminent l'encens et les épices le long des pistes arides d'Arabie.) ; Familles agricultrices (Elles cultivent vignes, oliviers et blé sur des terrasses arides irriguées.)",
     "tools": "Pics en fer forgé antique, ciseaux de tailleur de pierre, grues en bois à moufles (polyspaston).",
     "forbidden": "Sans ruine antique déjà brisée pendant son apogée, sans plante du Nouveau Monde, sans touriste moderne.",
-    "sources": "https://whc.unesco.org/en/list/326/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 326"
   },
   "S-79": {
     "code": "S-79",
@@ -4052,7 +4052,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et tailleurs de pierre (Ils détachent et dressent des monolithes de calcaire de plusieurs tonnes sur la crête de la Haute-Mésopotamie.) ; Chasseurs et pourvoyeurs (Ils traquent les gazelles sauvages et les aurochs dans la steppe pour nourrir les chantiers collectifs.) ; Artisans du foyer (Elles et ils broient le blé engrain sauvage et les pistaches dans de grandes cuves en basalte pour la fermentation.) ; Apprentis et porteurs (Les plus jeunes acheminent l'eau, les galets et les charges végétales nécessaires aux rituels et aux sols en terrazzo.)",
     "tools": "Pics et burins en silex taillé, coins en bois vert, leviers et masses en calcaire, paniers en vannerie.",
     "forbidden": "Sans poterie en terre cuite, sans métal ni roue, sans animaux domestiques de trait ni écriture.",
-    "sources": "https://whc.unesco.org/en/list/1572/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 1572"
   },
   "S-80": {
     "code": "S-80",
@@ -4092,7 +4092,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Maîtres maçons (Ils dirigent l'élévation des maisons-tours en briques de limon et paille séchées au soleil.) ; Paysans et cultivateurs (Ils irriguent les champs de sorgho et de palmeraies dans la vallée encaissée grâce aux crues saisonnières.) ; Familles et tisseurs (Elles gèrent le stockage des denrées au rez-de-chaussée et l'habitat ventilé dans les étages supérieurs.) ; Apprentis maçons (Ils préparent le mortier de boue et l'enduit de chaux blanche, la noora, pour protéger les façades.)",
     "tools": "Cadres en bois à mouler, battoirs et galets lisses, herminettes et truelles en fer forgé.",
     "forbidden": "Sans machine à vapeur ni béton gris Portland, sans climatiseur ni vitre moderne industrielle.",
-    "sources": "https://whc.unesco.org/en/list/192/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 192"
   },
   "S-81": {
     "code": "S-81",
@@ -4132,7 +4132,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et tailleurs de grès (Ils assemblent des millions de plaquettes de grès pour ériger des façades monumentales en hémicycle.) ; Porteurs et forestiers (Ils acheminent à dos d'homme des milliers de pins ponderosa sur des dizaines de kilomètres.) ; Agricultrices et potières (Elles cultivent le maïs, les haricots et les courges, et façonnent une céramique fine peinte.) ; Artisans du turquoise (Ils taillent et polissent des parures précieuses échangées à travers tout le Sud-Ouest américain.)",
     "tools": "Percuteurs en pierre dure, forets en silex, meules en grès (*metates*) et bois sculpté.",
     "forbidden": "Sans cheval ni bœuf, mulet ou âne, sans roue de transport ni outil en fer.",
-    "sources": "https://whc.unesco.org/en/list/353/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 353"
   },
   "S-82": {
     "code": "S-82",
@@ -4172,7 +4172,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Charpentiers et digueurs (Ils façonnent les conduites en bois d'épinette et dressent de robustes digues d'argile contre la mer.) ; Laboureurs acadiens (Ils attendent le dessalement des marais pour ensemencer le blé et récolter l'herbe des grands foins.) ; Femmes et foyers (Elles transforment les récoltes, tissent le lin et la laine, et gèrent la vie quotidienne des fermes.) ; Jeunes manœuvres (Ils transportent la glaise humide sur des civières à bras pour consolider les ouvrages avant la marée.)",
     "tools": "Pelles ferrées étroites (*dyking spades*), herminettes, scies passe-partout et civières en bois.",
     "forbidden": "Sans tracteur ni excavatrice mécanique, sans buse en béton, clapet en acier ou route asphaltée.",
-    "sources": "https://whc.unesco.org/en/list/1404/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 1404"
   },
   "S-83": {
     "code": "S-83",
@@ -4212,7 +4212,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Carriers et tailleurs de granit (Ils débitent par le feu des dômes rocheux et empilent les blocs de pierre sans mortier pour ériger les enceintes.) ; Métallurgistes et forgerons (Ils fondent le fer et le cuivre à l'aide de soufflets en cuir pour façonner houes, sagaies et parures.) ; Agricultrices et potières (Elles cultivent le sorgho et le mil, modèlent l'argile des maisons rondes (*dhaka*) et cuisinent les bouillies.) ; Éleveurs et bergers (Ils gèrent les grands troupeaux de bovins Sanga qui constituent la base de la richesse royale.)",
     "tools": "Marteaux-percuteurs en dolérite, ciseaux et houes en fer forgé, soufflets à tuyères en terre cuite.",
     "forbidden": "Sans échafaudage tubulaire en acier, sans moteur ni pompe électrique, sans mortier de ciment.",
-    "sources": "https://whc.unesco.org/en/list/364/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 364"
   },
   "S-84": {
     "code": "S-84",
@@ -4252,7 +4252,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Sauniers (Familles exploitant les poêles de fonte pour la cristallisation du sel.) ; Foreurs (Techniciens manœuvrant les balanciers de bois pour actionner les tréteaux de forage.) ; Conducteurs (Hommes guidant les buffles actionnant les treuils de remontée de saumure.) ; Apprentis (Jeunes chargés de l'entretien des pipelines en bambou et du calfatage à l'huile d'abrasin.)",
     "tools": "Trépans en fer forgé de 150 kg, câbles en lanières de bambou, tubes-puisoirs en bambou.",
     "forbidden": "Sans moteur diesel, sans acier riveté moderne, sans plastique, sans électricité.",
-    "sources": "https://cseg.ca/ancient-chinese-drilling/"
+    "sources": "Archives documentaires du lieu"
   },
   "S-85": {
     "code": "S-85",
@@ -4292,7 +4292,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Dinandiers (Artisans du cuivre façonnant les engrenages et les réservoirs de l'automate.) ; Al-Jazari (Ingénieur en chef concevant les mécanismes de précision pour le sultan.) ; Musiciens (Artistes de cour accompagnant les cycles de l'horloge par leurs chants.) ; Apprentis (Jeunes assistants rodant les soupapes coniques à l'émeri.)",
     "tools": "Tours à archet, compas de proportion, bigornes, brasage au cuivre.",
     "forbidden": "Sans pendule, sans ressort moderne, sans soudure électrique, sans affichage numérique.",
-    "sources": "https://en.wikipedia.org/wiki/Elephant_clock"
+    "sources": "Corpus documentaire (Elephant clock)"
   },
   "S-86": {
     "code": "S-86",
@@ -4332,7 +4332,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Soldats (Membres des Compagnies franches de la Marine assurant la garde des remparts.) ; Charretiers (Hommes livrant le bois de chauffage par traîneaux à bœufs sur la neige.) ; Femmes (Épouses gérant les foyers et la conservation des vivres dans les maisons de pierre.) ; Pêcheurs (Travailleurs saisonniers réparant les filets durant la fermeture du port par les glaces.)",
     "tools": "Haches de bûcheron, scies passe-partout, pelles en bois ferré, crémaillères en fer.",
     "forbidden": "Sans machine à vapeur, sans béton Portland, sans plastique, sans éclairage électrique.",
-    "sources": "https://parks.canada.ca/lhn-nhs/ns/louisbourg"
+    "sources": "Archives historiques · Parcs Canada"
   },
   "S-87": {
     "code": "S-87",
@@ -4372,7 +4372,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Aînés (Maîtres de la pêche supervisant la construction des barrages en pieux.) ; Pêcheurs (Hommes manœuvrant les canots d'écorce pour la capture du saumon.) ; Femmes (Expertes du fumage et de la préparation des poissons pour l'hiver.) ; Enfants (Apprentis apprenant la lecture des courants et le tressage des nasses.)",
     "tools": "Outillage en pierre, os, bois et cuivre natif, nasses en bois.",
     "forbidden": "Sans cheval, sans roue, sans outil en fer ou acier, sans arme à feu.",
-    "sources": "https://en.wikipedia.org/wiki/Metepenagiag_Heritage_Park"
+    "sources": "Corpus documentaire (Metepenagiag Heritage Park)"
   },
   "S-88": {
     "code": "S-88",
@@ -4412,7 +4412,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Facteurs (Artisans spécialisés dans la structure et l'étanchéité des canots.) ; Voyageurs (Familles assurant le transport des biens sur les réseaux fluviaux.) ; Femmes (Artistes décorant les boîtes d'écorce avec des piquants de porc-épic.) ; Apprentis (Jeunes récoltant l'écorce et les racines d'épinette pour la couture.)",
     "tools": "Couteaux en pierre, alênes en os, résine de conifère, watap.",
     "forbidden": "Sans cheval, sans roue, sans outil en fer, sans smartphone.",
-    "sources": "https://en.wikipedia.org/wiki/Wolastoqiyik"
+    "sources": "Corpus documentaire (Wolastoqiyik)"
   },
   "S-89": {
     "code": "S-89",
@@ -4652,7 +4652,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Concepteurs des cairns de pierre et fabricants de pointes de flèches en silex et os.) ; Figures et dirigeants (Aînés stratèges du vent niitsitapi qui planifient l'alignement des couloirs de rabattage.) ; Femmes et familles (Communauté entière transformant les carcasses en pemmican riche en graisses et baies.) ; Jeunes et apprentis (Jeunes coureurs rapides guidant le troupeau le long des entonnoirs topographiques.)",
     "tools": "Outillage en pierre taillée, os de bison, bois et bois de cervidé, sans métal ni fer.",
     "forbidden": "Sans cheval, sans bœuf ni âne, sans charrette ni roue de transport, sans outil en fer, acier ou arme à feu, sans smartphone.",
-    "sources": "['Head-Smashed-In Buffalo Jump UNESCO World Heritage Centre', 'Parcs Canada - Dossier archéologique des plaines du Nord']"
+    "sources": "Head-Smashed-In Buffalo Jump UNESCO World Heritage Centre · Parcs Canada - Dossier archéologique des plaines du Nord"
   },
   "S-95": {
     "code": "S-95",
@@ -4692,7 +4692,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Graveurs et peintres utilisant des pointes en os dur et des pigments d'ocre rouge.) ; Figures et dirigeants (Aînés gardiens de récits sacrés et chamans transmettant la mémoire des esprits.) ; Femmes et familles (Groupes familiaux s'établissant temporairement dans les anneaux de tipis de la coulée.) ; Jeunes et apprentis (Quêteurs de vision s'isolant sur les terrasses pour recevoir des enseignements spirituels.)",
     "tools": "Pointeaux en os, galets de grès, pinceaux en fibres végétales et ocres naturelles broyées.",
     "forbidden": "Sans cheval, sans bœuf ni âne, sans charrette ni roue de transport, sans outil en fer ou en acier, sans smartphone.",
-    "sources": "[\"Writing-on-Stone Provincial Park / Áísínai'pi - UNESCO\", 'Archaeological Survey of Alberta - Rock Art Records']"
+    "sources": "Writing-on-Stone Provincial Park / Áísínai'pi - UNESCO · Archaeological Survey of Alberta - Rock Art Records"
   },
   "S-96": {
     "code": "S-96",
@@ -4732,7 +4732,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Charrons métis assemblant les charrettes en frêne et lanières de cuir cru sans clous métalliques.) ; Figures et dirigeants (Dirigeants communautaires et chefs de file défendant les droits fonciers et culturels.) ; Femmes et familles (Mères brodant les motifs floraux perlés et préparant la bannock sur le feu de camp.) ; Jeunes et apprentis (Charretiers menant les convois le long des pistes de transport vers les comptoirs.)",
     "tools": "Scies à main, haches d'acier, couteaux de poche, outils de forge artisanale et aiguilles à perles.",
     "forbidden": "Sans smartphone, sans LED, sans plastique moderne, sans vêtement fluo, sans véhicule motorisé postérieur à 1885.",
-    "sources": "['Parcs Canada - Lieu historique national de Batoche', 'Société historique de la Saskatchewan - Archives des Métis']"
+    "sources": "Parcs Canada - Lieu historique national de Batoche · Société historique de la Saskatchewan - Archives des Métis"
   },
   "S-97": {
     "code": "S-97",
@@ -4772,7 +4772,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Maîtres sculpteurs taillant les mâts totémiques et les pirogues à l'herminette de pierre et de fer.) ; Figures et dirigeants (Chefs héréditaires (Gitans) dirigeant les grandes maisons lignagères et les cérémonies du potlatch.) ; Femmes et familles (Tisserandes préparant l'écorce de cèdre jaune et maîtresses de maison gérant les boîtes de cuisson.) ; Jeunes et apprentis (Apprentis sculpteurs et jeunes pagayeurs formés à la navigation hauturière par gros temps.)",
     "tools": "Herminettes à lame de pierre ou de fer forgé, coins en if, maillets en bois dur et couteaux à plier.",
     "forbidden": "Sans machine à vapeur, sans béton gris Portland, sans vanne métallique industrielle, sans pelle moderne en acier embouti, sans smartphone.",
-    "sources": "['SGang Gwaay UNESCO World Heritage Centre', 'Musée Royal de la Colombie-Britannique - Collections Haïdas']"
+    "sources": "SGang Gwaay UNESCO World Heritage Centre · Musée Royal de la Colombie-Britannique - Collections Haïdas"
   },
   "S-98": {
     "code": "S-98",
@@ -4812,7 +4812,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Bâtisseurs façonnant les blocs de neige compacte et assemblant les ossatures de baleine.) ; Figures et dirigeants (Anciens (Angakkuq et aînés) détenant la connaissance des glaces, du climat et des esprits.) ; Femmes et familles (Mères entretenant la flamme du qulliq, cousant les vêtements en peau de caribou et préparant les repas.) ; Jeunes et apprentis (Jeunes chasseurs apprenant le pistage sur la banquise et la construction des abris d'urgence.)",
     "tools": "Couteaux à neige en os de baleine, lampes en stéatite (qulliq), arcs composites et harpons à tête détachable.",
     "forbidden": "Sans cheval, sans bœuf ni âne, sans charrette ni roue de transport, sans outil en fer ou en acier, sans arme à feu, sans smartphone.",
-    "sources": "['Parcs Canada - Patrimoine arctique thuléen', \"Musée canadien de l'histoire - Collection archéologique du Nunavut\"]"
+    "sources": "Parcs Canada - Patrimoine arctique thuléen · Musée canadien de l'histoire - Collection archéologique du Nunavut"
   },
   "S-99": {
     "code": "S-99",
@@ -4892,7 +4892,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Artisans (Charpentiers et constructeurs d'aboiteaux en bois.) ; Dirigeants (Officiers de garnison français et députés acadiens.) ; Familles (Familles acadiennes cultivant les marais endigués.) ; Apprentis (Jeunes Mi'kmaq et Acadiens apprenant le commerce des fourrures.)",
     "tools": "Outils en fer forgé, haches, scies, pelles en bois ferré.",
     "forbidden": "Sans machine à vapeur, sans béton, sans vanne métallique, sans pelle moderne.",
-    "sources": "https://parcs.canada.ca/lhn-nhs/nb/beausejour"
+    "sources": "Archives historiques · Parcs Canada"
   },
   "S-101": {
     "code": "S-101",
@@ -4932,7 +4932,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Artisans (Fabricants de canots d'écorce et de colliers de wampum.) ; Dirigeants (Chef Kondiaronk, gouverneur de Callière, chefs des 39 nations.) ; Familles (Délégations autochtones voyageant avec leurs familles.) ; Apprentis (Jeunes interprètes et messagers entre les nations.)",
     "tools": "Plumes d'oie, parchemin, encre, colliers de wampum.",
     "forbidden": "Sans coiffes à plumes hollywoodiennes, sans gratte-ciel, sans drapeaux modernes, sans collage.",
-    "sources": "https://pacmusee.qc.ca/fr/histoires-de-montreal/article/la-grande-paix-de-montreal/"
+    "sources": "Musée Pointe-à-Callière (Montréal)"
   },
   "S-102": {
     "code": "S-102",
@@ -4972,7 +4972,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Fondeurs de caractères (Artisans experts coulant chaque lettre en miroir dans le moule à main réglable en bois et laiton.) ; Johannes Gutenberg (Orfèvre et inventeur dirigeant l'atelier, concevant la presse à vis et l'encre grasse à l'huile de lin.) ; Enlumineurs et relieurs (Femmes et hommes ajoutant à la main les lettrines peintes et assemblant les cahiers de la Bible à 42 lignes.) ; Apprentis pressiers (Jeunes aides manipulant les balles de cuir pour encrer les formes et actionnant le barreau de la presse.)",
     "tools": "Moule à main en bois et laiton, alliage de plomb, étain et antimoine, composteur de composition et presse à vis en chêne massif.",
     "forbidden": "Sans presse rotative métallique du XIXe siècle en fonte, sans rouleaux en caoutchouc, sans éclairage électrique.",
-    "sources": "['https://whc.unesco.org/fr/activities/418/']"
+    "sources": "Archives documentaires du lieu"
   },
   "S-103": {
     "code": "S-103",
@@ -5012,7 +5012,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Maîtres-maçons du banco (Bâtisseurs érigeant les mosquées en terre crue armées de poutres saillantes en bois de rônier.) ; Ahmed Baba (Grand savant, jurisconsulte et figure majeure de l'enseignement au sein des universités de Tombouctou.) ; Relieurs maroquiniers (Artisans façonnant des étuis et des reliures en cuir souple pour protéger les précieux manuscrits.) ; Étudiants des cercles (Jeunes lettrés mémorisant les traités de théologie, de droit, de mathématiques et d'astronomie.)",
     "tools": "Calames en roseau, encres végétales et minérales, papiers importés, outils de maçonnerie en bois et fer forgé.",
     "forbidden": "Sans échafaudage tubulaire en acier, sans moteur ou pompe électrique, sans coupoles en faïence bleue persane.",
-    "sources": "['https://whc.unesco.org/fr/list/119/']"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 119"
   },
   "S-104": {
     "code": "S-104",
@@ -5052,7 +5052,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Maîtres-pontonniers chakaruwak (Anciens dirigeant les rituels et coordonnant la pose et la tension des grands câbles de fibres.) ; Femmes quechuas (Artisanes récoltant, battant au galet et filant les brins d'herbe sauvage q’oya pour les transformer en cordes.) ; Hommes tisseurs (Villageois assemblant et tressant les câbles porteurs et les garde-corps suspendus au-dessus du vide.) ; Caravaniers de lamas (Voyageurs transportant les charges le long du réseau routier impérial du Qhapaq Ñan.)",
     "tools": "Galets en pierre, maillets en bois, fibres végétales de q'oya et sacs en tissage de laine d'alpagua.",
     "forbidden": "Sans câble en acier, sans boulon métallique, sans pilier en béton, sans cheval ni charrette à roues à l'époque inca.",
-    "sources": "['https://ich.unesco.org/fr/RL/les-connaissances-techniques-et-rituels-lies-a-la-renovation-annuelle-du-pont-qeswachaka-00594']"
+    "sources": "Patrimoine culturel immatériel UNESCO"
   },
   "S-105": {
     "code": "S-105",
@@ -5092,7 +5092,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Maîtres charpentiers de marine (Artisans acadiens, écossais et irlandais façonnant les membrures en mélèze et posant les bordages de pin.) ; Armateurs et capitaines (Hommes d'affaires et navigateurs commandant les navires pour le commerce transatlantique de bois.) ; Familles portuaires (Femmes et enfants cousant les voiles de lin, préparant les repas et gérant la vie quotidienne des cales.) ; Apprentis scieurs (Jeunes hommes maniant la scie de long au fond de la fosse pour débiter les grumes en planches.)",
     "tools": "Haches d'abattage, scies de long, herminettes, tarières à main, maillets de calfat et coffre à vapeur en bois.",
     "forbidden": "Sans coque en acier soudé, sans grue motorisée moderne, sans tronçonneuse, sans plastique ni vêtement fluorescent.",
-    "sources": "['https://www.thecanadianencyclopedia.ca/fr/article/marco-polo']"
+    "sources": "L’Encyclopédie canadienne"
   },
   "S-106": {
     "code": "S-106",
@@ -5132,7 +5132,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Tailleurs de pierre écossais (Maçons dressant et ajustant au ciseau les grands blocs de calcaire gris pour les bajoyers d'écluses.) ; Colonel John By (Officier du Genie royal dirigeant la conception et l'ensemble du chantier titanesque du canal.) ; Familles de terrassiers (Femmes irlandaises et canadiennes-françaises tenant les camps de forestiers et cuisinant pour les ouvriers.) ; Jeunes forgerons (Apprentis battant sur l'enclume les crampons de fer, les pentures et les mécanismes de vannes.)",
     "tools": "Barres à mine, masses de forgeron, truelles, ciseaux de maçon, grues-derricks en bois à treuil manuel.",
     "forbidden": "Sans béton gris coulé moderne, sans vérins hydrauliques électriques, sans excavatrices mécaniques.",
-    "sources": "['https://whc.unesco.org/fr/list/1221/']"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 1221"
   },
   "S-107": {
     "code": "S-107",
@@ -5172,7 +5172,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Charpentiers et menuisiers locaux élevant les fermes carrées en bois équri de l'établissement Elgin.) ; Figures et dirigeants (Harriet Tubman guidant les fugitifs et Mary Ann Shadd Cary maniant la presse d'imprimerie pour l'émancipation.) ; Femmes et familles (Mères cultivant les parcelles modèles et veillant à l'instruction des enfants autour de la cloche de liberté.) ; Jeunes et apprentis (Écoliers assidus sur les bancs de l'école renommée de Buxton, formés aux métiers de la terre et de l'artisanat.)",
     "tools": "Scies à main, haches en acier forgé, lanternes à huile et barques en bois.",
     "forbidden": "Sans smartphone, sans LED, sans plastique moderne, sans vêtement fluo contemporain et sans véhicule postérieur à 1865.",
-    "sources": "https://parcs.canada.ca/lhn-nhs/on/buxton"
+    "sources": "Archives historiques · Parcs Canada"
   },
   "S-108": {
     "code": "S-108",
@@ -5212,7 +5212,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Ouvriers et mineurs chinois du Guangdong taillant la roche et assemblant les ponts-chevalets.) ; Figures et dirigeants (Arpenteurs ferroviaires et maîtres charpentiers planifiant le tracé périlleux à travers les passes.) ; Femmes et familles (Épouses de contremaîtres tenant les cantines de chantier et les postes de secours isolés.) ; Jeunes et apprentis (Jeunes journaliers et porteurs de matériel employés sur les chantiers de pose des voies.)",
     "tools": "Pelles, pioches, marteaux de forge, boulons en fer et treuils mécaniques à vapeur.",
     "forbidden": "Sans locomotive diesel moderne, sans casques en plastique jaune, sans viaduc en béton et sans vêtement de synthèse contemporain.",
-    "sources": "https://parcs.canada.ca/lhn-nhs/bc/rogers"
+    "sources": "Archives historiques · Parcs Canada"
   },
   "S-109": {
     "code": "S-109",
@@ -5252,7 +5252,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Chauffeurs d'étuves, mécaniciens et cheminots assurant la maintenance des équipements de transport.) ; Figures et dirigeants (Dr Frederick Montizambert dirigeant les mesures sanitaires et administrateurs du Quai 21.) ; Femmes et familles (Mères voyageant avec leurs enfants, serrant leurs malles en bois et surveillant les bagages.) ; Jeunes et apprentis (Jeunes immigrants découvrant les protocoles d'embarquement et les rames de trains.)",
     "tools": "Autoclaves à vapeur sous pression, malles en bois cerclées de fer et tampons encreurs administratifs.",
     "forbidden": "Sans valises à roulettes en plastique, sans sacs en nylon moderne, sans écrans d'aéroport et sans vêtement fluo.",
-    "sources": "https://quai21.ca/"
+    "sources": "Musée canadien de l’immigration du Quai 21"
   },
   "S-110": {
     "code": "S-110",
@@ -5292,7 +5292,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Potiers et briquetiers façonnant l'argile des rives et graveurs de sceaux-cylindres.) ; Figures et dirigeants (Roi Hammurabi dictant ses lois, juges babyloniens et prêtres des ziggurats.) ; Femmes et familles (Mères supervisant le foyer, fileuses de lin et épouses de marchands gérant les biens familiaux.) ; Jeunes et apprentis (Apprentis scribes de l'edubba s'exerçant à imprimer le roseau biseauté sur l'argile fraîche.)",
     "tools": "Calames en roseau biseauté, ciseaux en bronze coulé, percuteurs en dolérite et sceaux-cylindres.",
     "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans alphabet latin et sans béton moderne.",
-    "sources": "https://collections.louvre.fr/ark:/53355/cl010174436"
+    "sources": "Collections du Musée du Louvre"
   },
   "S-111": {
     "code": "S-111",
@@ -5332,7 +5332,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Artisans (Tailleurs de marbre et potiers façonnant les clepsydres et les pinakia nominatives.) ; Dirigeants (Archontes supervisant le tirage au sort des jurés pour garantir l'impartialité des tribunaux.) ; Familles (Citoyens athéniens se rendant sur l'Agora pour participer à la vie publique et aux affaires judiciaires.) ; Apprentis (Jeunes citoyens observant le fonctionnement des machines de vote avant leur entrée dans la vie civique.)",
     "tools": "Ciseaux en bronze et fer, maillets en bois, balances de précision et instruments de mesure en pierre.",
     "forbidden": "Sans ruines effondrées, sans plantes du Nouveau Monde, sans technologie moderne ou plastique.",
-    "sources": "https://www.agathe.gr/"
+    "sources": "Archives documentaires du lieu"
   },
   "S-112": {
     "code": "S-112",
@@ -5372,7 +5372,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Artisans (Chinamperos cultivant les parcelles et vanniers tressant les structures de roseaux.) ; Dirigeants (Nezahualcóyotl, l'ingénieur royal ayant conçu la digue séparant les eaux douces et salées.) ; Familles (Familles de Tlatelolco vivant sur les îlots et commerçant via le réseau de canaux.) ; Apprentis (Jeunes agriculteurs apprenant la gestion des cycles de l'eau et la culture de l'amarante.)",
     "tools": "Outils en obsidienne, silex, bois dur et cuivre natif pour le travail de la terre.",
     "forbidden": "Sans chevaux, sans bœufs, sans roues de transport, sans outils en fer ou acier.",
-    "sources": "https://whc.unesco.org/fr/list/412/"
+    "sources": "Dossier Patrimoine mondial UNESCO n° 412"
   },
   "S-113": {
     "code": "S-113",
@@ -5412,12 +5412,168 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Artisans (Navvies et briquetiers construisant les collecteurs ovoïdes sous les quais.) ; Dirigeants (Joseph Bazalgette, ingénieur en chef du Metropolitan Board of Works.) ; Familles (Familles ouvrières londoniennes bénéficiant de l'assainissement urbain.) ; Apprentis (Mécaniciens apprenant la maintenance des pompes à vapeur à balancier.)",
     "tools": "Outils en acier, ciment Portland, briques cuites, machines à vapeur en fonte.",
     "forbidden": "Sans électricité, sans plastique, sans véhicules motorisés modernes, sans outils numériques.",
-    "sources": "https://www.crossness.org.uk/"
+    "sources": "Archives documentaires du lieu"
+  },
+  "S-114": {
+    "code": "S-114",
+    "placeId": "banque-s-114",
+    "subject": "Gaspé & Baie des Chaleurs 1534 — La rencontre de Donnacona et Cartier",
+    "eraBadgeFr": "Baie des Chaleurs & Gaspé · Été 1534",
+    "eraBadgeEn": "Chaleur Bay & Gaspé · Summer 1534",
+    "eraTitleFr": "Golfe du Saint-Laurent (Mi’kma’ki & Honguedo) — Échanges côtiers en Baie des Chaleurs et diplomatie stadaconienne à Gaspé (juillet 1534)",
+    "eraTitleEn": "Gulf of St. Lawrence (Mi'kma'ki & Honguedo) — Chaleur Bay Fur Exchanges & Stadaconan Diplomacy at Gaspé (July 1534)",
+    "strata": [
+      {
+        "role": "Chef Donnacona & Pêcheurs d’Honguedo",
+        "detail": "Venus de Stadaconé avec plus de quarante canots pour la grande pêche estivale au maquereau dans la baie de Gaspé, ils protestent devant l’érection de la croix sans accord préalable."
+      },
+      {
+        "role": "Familles & Traiteurs Mi’kmaq (Baie des Chaleurs)",
+        "detail": "Accueillent les barques en brandissant des pelleteries au bout d’avirons dans la Baie des Chaleurs, initiant la traite atlantique des fourrures."
+      },
+      {
+        "role": "Jacques Cartier & Pilotes Malouins",
+        "detail": "Soixante et un marins bretons sur deux navires d’environ 60 tonneaux sondent les passes du golfe et consignent la rencontre de juillet 1534."
+      },
+      {
+        "role": "Domagaya, Taignoagny & Jeunes Pagayeurs",
+        "detail": "Les deux fils de Donnacona embarquent avec Cartier sous promesse de retour l’année suivante, devenant les premiers interprètes franco-iroquoiens."
+      }
+    ],
+    "daily": {
+      "housing": "Campements estivaux de pêche couverts d’écorce de bouleau ou sous leurs grands canots renversés sur la grève ; entreponts exigus en chêne des deux navires malouins.",
+      "food": "Maquereau abondant pris aux filets de chanvre sauvage, saumon, phoque, maïs séché rapporté de la vallée du Saint-Laurent, baies sauvages ; biscuit de mer, lard salé et cidre à bord.",
+      "tools": "Filets tressés en fibres végétales, hameçons d’os, couteaux de pierre et premiers couteaux, hachettes et perles de fer/verre échangés sur la grève ; astrolabe marin, sonde à plomb et compas.",
+      "transport": "Canots d’écorce de bouleau cousus de racines d’épinette (watap) et étanchéifiés à la gomme, face aux deux petits voiliers bretons à trois mâts et leurs barques à avirons.",
+      "discoveries": "Identification de la Baie des Chaleurs (nommée pour la douceur de juillet 1534), premiers vocabulaires iroquoiens notés par écrit et protocole diplomatique maritime autochtone.",
+      "notables": "Le chef stadaconien Donnacona, ses fils Domagaya et Taignoagny, les chefs Mi’kmaq de la Baie des Chaleurs et le navigateur malouin Jacques Cartier.",
+      "economy": "Complémentarité immédiate entre le réseau saisonnier autochtone de pêche/fourrures dans le golfe et la quête européenne de passage et de pelleteries.",
+      "pleasures": "Danses et chants d’accueil des femmes et familles Mi’kmaq sur les rives de la Baie des Chaleurs après l’échange complet de leurs fourrures."
+    },
+    "forbidden": "Sans bastion en pierre du XVIIe siècle, sans uniforme militaire régulier tardif, sans cheval en Gaspésie en 1534, sans bateau à vapeur ni moteur.",
+    "sources": "Jacques Cartier, Relation originale du voyage de 1534 · Parcs Canada (Lieu historique national de Gaspé) · Musée de la Gaspésie."
+  },
+  "S-115": {
+    "code": "S-115",
+    "placeId": "banque-s-115",
+    "subject": "Traités de paix et d’amitié (1725–1779) — Diplomatie wampum en Wolastokuk et Mi’kma’ki",
+    "eraBadgeFr": "Wolastokuk & Mi’kma’ki · 1725–1779",
+    "eraBadgeEn": "Wolastokuk & Mi'kma'ki · 1725–1779",
+    "eraTitleFr": "Maritimes (Wolastoq, Annapolis Royal, Halifax & Miramichi) — Traités de paix et d’amitié sans cession de territoire (1725–1779)",
+    "eraTitleEn": "The Maritimes (Wolastoq, Annapolis Royal, Halifax & Miramichi) — Peace and Friendship Treaties Without Land Surrender (1725–1779)",
+    "strata": [
+      {
+        "role": "Sakamowk Mi’kmaq, Wolastoqiyik & Peskotomuhkati",
+        "detail": "Chefs et orateurs de la Confédération Wabanaki négociant d’égal à égal la liberté perpétuelle de chasse, de pêche et de commerce sans jamais céder leurs terres."
+      },
+      {
+        "role": "Gardiennes & Tisseuses de Wampum",
+        "detail": "Façonnent à partir des coquillages quahog (violet) et buccin (blanc) les ceintures diplomatiques qui scellent la mémoire vivante des alliances."
+      },
+      {
+        "role": "Gouverneurs & Commissaires Britanniques",
+        "detail": "À Boston (1725), Annapolis Royal (1726), Halifax (1752, 1760–1761) et Windsor/Miramichi (1778–1779), cosignent sur parchemin les articles de paix et de postes de traite (truckhouses)."
+      },
+      {
+        "role": "Interprètes, Familles & Canotiers des Rivières",
+        "detail": "Assurent la traduction entre langues algonquiennes, français et anglais et maintiennent la circulation familiale sur le fleuve Wolastoq et les côtes du Nouveau-Brunswick."
+      }
+    ],
+    "daily": {
+      "housing": "Villages riverains de wigwams coniques ou allongés en écorce de bouleau cousue sur perches d’épinette ; maisons de charpente et salles de conseil coloniales à Annapolis Royal et Halifax.",
+      "food": "Saumon de l’Atlantique, anguille fumée, esturgeon, orignal, gibier d’eau, sirop d’érable, noix cendrées et pain de traite partagé lors des festins de ratification.",
+      "tools": "Colliers et ceintures de perles de wampum tubulaires percées finement, calumet de pierre, plumes d’oie, cire à cacheter rouge et parchemins bilingues à marques totémiques.",
+      "transport": "Canots d’écorce de bouleau de rivière et de haute mer (à franc-bord relevé pour la baie de Fundy et le golfe), raquettes hivernales et sloops côtiers.",
+      "discoveries": "Droit diplomatique original fondé sur la coexistence, la réciprocité commerciale (truckhouses) et l’absence de cession foncière — toujours reconnu par la Cour suprême du Canada.",
+      "notables": "Jean-Baptiste Cope (grand chef Mi’kmaq signataire du traité de 1752), les chefs Wolastoqiyik et Peskotomuhkati du traité Dummer (1725–1726), Paul Laurent et Michael Francklin.",
+      "economy": "Régulation pacifique de la traite des fourrures, des pêcheries côtières et de la neutralité stratégique le long du fleuve Saint-Jean (Wolastoq) et de la côte acadienne.",
+      "pleasures": "Cérémonie solennelle d’enterrement de la hache (Burial of the Hatchet à Halifax en juin 1761), discours rythmés, chants d’alliance et banquets diplomatiques."
+    },
+    "forbidden": "Sans coiffes à plumes des Plaines de l’Ouest du XIXe siècle, sans gratte-ciel moderne, sans cession de réserves du XIXe siècle tardif.",
+    "sources": "Archives de la Nouvelle-Écosse & du Nouveau-Brunswick (Textes originaux des Traités de 1725, 1752 et 1760–1761) · William C. Wicken · Cour suprême du Canada (arrêt Marshall)."
+  },
+  "S-116": {
+    "code": "S-116",
+    "placeId": "banque-s-116",
+    "subject": "Confédération canadienne (1864–1867) — De Charlottetown à l’union fédérale",
+    "eraBadgeFr": "Charlottetown, Québec & Ottawa · 1864–1867",
+    "eraBadgeEn": "Charlottetown, Québec & Ottawa · 1864–1867",
+    "eraTitleFr": "Amérique du Nord britannique — Des conférences des Maritimes et de Québec à la naissance de la fédération (septembre 1864 – 1er juillet 1867)",
+    "eraTitleEn": "British North America — From the Charlottetown & Québec Conferences to Federal Union (September 1864 – July 1, 1867)",
+    "strata": [
+      {
+        "role": "Délégués des Maritimes & du Canada-Uni",
+        "detail": "Réunis à Province House (Charlottetown) en septembre 1864 puis à Québec en octobre (72 Résolutions), ils négocient le partage des pouvoirs et le chemin de fer Intercolonial."
+      },
+      {
+        "role": "Électeurs, Journaux & Opposants du N.-B. et N.-É.",
+        "detail": "Albert James Smith au Nouveau-Brunswick et Joseph Howe en Nouvelle-Écosse débattent vivement dans la presse de la protection du commerce maritime face au Canada central."
+      },
+      {
+        "role": "Femmes, Hôtesses & Observatrices Politiques",
+        "detail": "Mercy Anne Coles tient son célèbre journal intime détaillant les coulisses des conférences de 1864, tandis que les familles animent les réceptions et débats civiques."
+      },
+      {
+        "role": "Typographes, Télégraphistes & Charpentiers",
+        "detail": "Composent au plomb les éditions spéciales, transmettent par télégraphe Morse les résolutions et bâtissent les nouveaux édifices gothiques du Parlement à Ottawa."
+      }
+    ],
+    "daily": {
+      "housing": "Édifices néoclassiques en grès de Wallace (Province House à Charlottetown), maisons urbaines victoriennes en brique ou bois à clin chauffées au poêle de fonte et éclairées au gaz.",
+      "food": "Huîtres de Malpeque, homard et saumon des Maritimes, bœuf rôti, pain de froment, pommes et banquets officiels accompagnés de toasts lors de la visite du vapeur Queen Victoria.",
+      "tools": "Télégraphe électrique Morse sur fil de fer, presses typographiques à cylindre, appareils photographiques à plaques de verre au collodion humide (studio de Jules-Isaïe Benoît dit Livernois).",
+      "transport": "Navire à vapeur en bois et fer Queen Victoria reliant Québec à Charlottetown et Halifax, voitures à chevaux et premiers tronçons ferroviaires (avant l’achèvement de l’Intercolonial en 1876).",
+      "discoveries": "Compromis constitutionnel fédéral (compétences provinciales sur l’éducation et le droit civil, péréquation financière et engagement constitutionnel de bâtir le chemin de fer Intercolonial traversant le Nord du N.-B.).",
+      "notables": "Samuel Leonard Tilley et Albert J. Smith (Nouveau-Brunswick), George-Étienne Cartier, John A. Macdonald, Charles Tupper, Thomas D’Arcy McGee et la diariste Mercy Anne Coles.",
+      "economy": "Fin du traité de réciprocité avec les États-Unis (1866), guerre de Sécession au sud et transition des économies maritimes du bois/voile vers le marché ferroviaire continental.",
+      "pleasures": "Grands bals civiques à Province House, régates portuaires, feux d’artifice et salves d’artillerie du 1er juillet 1867."
+    },
+    "forbidden": "Sans drapeau unifolié rouge et blanc de 1965, sans automobile, sans microphone électrique ni éclairage LED moderne.",
+    "sources": "Bibliothèque et Archives Canada (Journal de Mercy Anne Coles, 1864 & 72 Résolutions de Québec) · Parcs Canada (Province House, Charlottetown) · P. B. Waite."
+  },
+  "S-117": {
+    "code": "S-117",
+    "placeId": "banque-s-117",
+    "subject": "Memramcook 1881 — La première Convention nationale et la renaissance acadienne",
+    "eraBadgeFr": "Vallée de Memramcook, N.-B. · 20–21 juillet 1881",
+    "eraBadgeEn": "Memramcook Valley, N.B. · July 20–21, 1881",
+    "eraTitleFr": "Vallée de Memramcook (Nouveau-Brunswick) — Première Convention nationale acadienne au Collège Saint-Joseph (20–21 juillet 1881)",
+    "eraTitleEn": "Memramcook Valley (New Brunswick) — First Acadian National Convention at Collège Saint-Joseph (July 20–21, 1881)",
+    "strata": [
+      {
+        "role": "Cinq mille Délégués des Paroisses Acadiennes",
+        "detail": "Agriculteurs, pêcheurs, enseignants et artisans venus de Caraquet, Bathurst, Shédiac, Madawaska, Î.-P.-É. et Nouvelle-Écosse convergent vers le Collège Saint-Joseph."
+      },
+      {
+        "role": "Orateurs, Éducateurs & Fondateurs",
+        "detail": "Le père Camille Lefebvre (fondateur du Collège Saint-Joseph en 1864), Pierre-Amand Landry, Pascal Poirier et Marcel-François Richard débattent de l’avenir collectif et du choix d’une fête nationale."
+      },
+      {
+        "role": "Femmes Acadiennes, Familles & Hospitalité",
+        "detail": "Préparent pendant des jours les vivres, accueillent des centaines de visiteurs dans chaque ferme de la vallée de Memramcook et assurent la transmission scolaire et linguistique."
+      },
+      {
+        "role": "Typographes du Moniteur Acadien & Étudiants",
+        "detail": "Les élèves du collège bilingue et les journalistes du Moniteur Acadien (fondé à Shédiac en 1867) impriment et diffusent les résolutions dans toutes les Maritimes."
+      }
+    ],
+    "daily": {
+      "housing": "Édifices institutionnels en pierre et bois du Collège Saint-Joseph dominant la vallée endiguée d’aboiteaux de Memramcook ; fermes acadiennes en bois à bardeaux et grandes tentes dressées sur le campus.",
+      "food": "Soupe au poulet, fricot acadien, pain de ménage cuit au four, poisson salé et fumé, pâtés à la viande, beurre de ferme, baies d’été et thé chaud servi aux délégations.",
+      "tools": "Presses à imprimer du Moniteur Acadien, estrades en charpente de sapin ornées de verdure, carnets sténographiques des débats, violons et instruments de fanfare du collège.",
+      "transport": "Trains à vapeur du tout nouveau chemin de fer Intercolonial (reliant le Nord du N.-B., Moncton et Memramcook depuis 1876 !), voitures à chevaux et goélettes côtières.",
+      "discoveries": "Adoption démocratique du 15 août (Assomption) comme fête nationale distincte des Acadiens — ouvrant la voie au drapeau étoilé et à l’Ave Maris Stella adoptés à Miscouche en 1884 — et structuration de l’éducation, de la colonisation agricole et de la presse.",
+      "notables": "Camille Lefebvre, Pierre-Amand Landry (premier Acadien juge et chevalier), Marcel-François Richard, Pascal Poirier, Philéas-Frédéric Bourgeois et Ferdinand Robidoux.",
+      "economy": "Essor conjugué de l’agriculture, de la pêche (morue, homard), de la foresterie et de l’accès ferroviaire permettant pour la première fois de réunir les communautés dispersées depuis 1755.",
+      "pleasures": "Discours enflammés applaudis en plein air, retrouvailles de familles séparées entre régions des Maritimes, concerts de la fanfare du Collège Saint-Joseph et chants collectifs."
+    },
+    "forbidden": "Sans microphone électrique, sans automobile, sans haut-parleur moderne (et noter que le drapeau tricolore étoilé est adopté trois ans plus tard à Miscouche en 1884).",
+    "sources": "Ferdinand Robidoux, Conventions nationales des Acadiens (Recueil officiel des débats de Memramcook 1881) · Centre d’études acadiennes Anselme-Chiasson (Université de Moncton) · Nicolas Landry & Nicole Lang."
   }
 };
 
 (function () {
-  let bookOrderMode = 'code'; // 'code' (N 1..N 16) | 'chrono' | 'collection'
+  let bookOrderMode = 'chrono'; // 'code' (N 1..N 16) | 'chrono' | 'collection'
 
   const PLACE_MID_YEARS = {
     'skara-brae': -2900,
@@ -5612,11 +5768,11 @@ window.PLACE_ERA_BANK_CODEX = {
     `;
 
     const pillars = [
-      ['1. Table & Alimentation r\u00e9elle', prof.daily.food],
-      ['2. Foyer, Chauffage, \u00c9clairage & Habitat', prof.daily.housing],
-      ['3. Chasse, P\u00eache, R\u00e9colte & Subsistance', `${prof.daily.economy || ''} ${prof.daily.pleasures ? '\u2014 ' + prof.daily.pleasures : ''}`],
-      ['4. Outils, Ing\u00e9nierie & Moyens de transport', `${prof.daily.tools || ''} \u00b7 Transport : ${prof.daily.transport || ''}`],
-      ['\u2726 Savoirs techniques & Figures attest\u00e9es', `${prof.daily.discoveries || ''} (${prof.daily.notables || ''})`]
+      [isEn ? '1. Table & Real Diet' : '1. Table & Alimentation r\u00e9elle', prof.daily.food],
+      [isEn ? '2. Hearth, Heating, Lighting & Housing' : '2. Foyer, Chauffage, \u00c9clairage & Habitat', prof.daily.housing],
+      [isEn ? '3. Subsistance, Economy & Community Life' : '3. Chasse, P\u00eache, R\u00e9colte & Subsistance', `${prof.daily.economy || ''} ${prof.daily.pleasures ? '\u2014 ' + prof.daily.pleasures : ''}`],
+      [isEn ? '4. Tools, Engineering & Transport' : '4. Outils, Ing\u00e9nierie & Moyens de transport', `${prof.daily.tools || ''} \u00b7 Transport : ${prof.daily.transport || ''}`],
+      [isEn ? '\u2726 Technical Know-How & Attested Figures' : '\u2726 Savoirs techniques & Figures attest\u00e9es', `${prof.daily.discoveries || ''} (${prof.daily.notables || ''})`]
     ];
 
     right.innerHTML = `
@@ -5711,7 +5867,7 @@ window.PLACE_ERA_BANK_CODEX = {
       if (btn) btn.className = (t === tab ? 'brass-tab-active' : 'brass-tab') + ' transition-all shrink-0';
     });
     if (tab === 'strata') renderStrataSpread();
-    if (tab === 'index') renderIndexSpread();
+    if (tab === 'index') { if (window.__peDrawMsIndex) window.__peDrawMsIndex(); else renderIndexSpread(); }
     updateBookNavRibbon();
   };
 
@@ -5720,9 +5876,9 @@ window.PLACE_ERA_BANK_CODEX = {
     if (_origRenderDossier) _origRenderDossier();
     updateBookNavRibbon();
     const _cp = (typeof getCurrentPlace === 'function') ? getCurrentPlace() : null;
-    if (_cp) syncStoryEraMedallion(_cp, (window.PLACE_ERA_VERIFIED_CODEX || {})[_cp.id]);
+    if (_cp) syncStoryEraMedallion(_cp, (window.PLACE_ERA_VERIFIED_CODEX || {})[_cp.id] || (window.PLACE_ERA_BANK_CODEX || {})[String(_cp.subjectCode || _cp.code || '').toUpperCase()]);
     if (activeDossierTab === 'strata') renderStrataSpread();
-    if (activeDossierTab === 'index') renderIndexSpread();
+    if (activeDossierTab === 'index') { if (window.__peDrawMsIndex) window.__peDrawMsIndex(); else renderIndexSpread(); }
   };
 
   window.addEventListener('DOMContentLoaded', () => {
@@ -5735,6 +5891,6 @@ window.PLACE_ERA_BANK_CODEX = {
   setTimeout(() => {
     updateBookNavRibbon();
     renderStrataSpread();
-    renderIndexSpread();
+    if (window.__peDrawMsIndex) window.__peDrawMsIndex();
   }, 350);
 })();
