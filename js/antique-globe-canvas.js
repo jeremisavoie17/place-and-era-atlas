@@ -263,7 +263,7 @@
     }
   };
 
-  window.renderAtlasMap = function () {
+  window.renderAtlasMap = function () { var gs=document.getElementById('globeSection');if(gs&&getComputedStyle(gs).display==='none')return;
     const host = initWebGLGlobe();
     const svgEl = document.getElementById('atlasSvg');
     if (!is2DMode && globe && host) {

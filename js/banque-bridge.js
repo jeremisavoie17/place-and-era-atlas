@@ -2249,8 +2249,8 @@ const BANQUE_SUJETS = [
         "featured": false,
         "stage": "2 - Personnages & Visionnaires",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Ernest Shackleton et le capitaine Frank Worsley relevant leur d?rive au sextant en laiton sur la banquise en 1915.",
-        "labelEn": "Ernest Shackleton et le capitaine Frank Worsley relevant leur d?rive au sextant en laiton sur la banquise en 1915."
+        "labelFr": "Ernest Shackleton et le capitaine Frank Worsley relevant leur dérive au sextant en laiton sur la banquise en 1915.",
+        "labelEn": "Ernest Shackleton et le capitaine Frank Worsley relevant leur dérive au sextant en laiton sur la banquise en 1915."
       },
       {
         "driveId": "media/sujets/S-16/S16-03-equipage-endurance-tente-liberer-navire.jpg",
@@ -15339,8 +15339,8 @@ const BANQUE_SUJETS = [
         "featured": false,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Le 4 août 1701 à Montréal : présentation des colliers de wampum dans la grande enceinte diplomatique en bois r?unissant trente-neuf nations.",
-        "labelEn": "Le 4 août 1701 à Montréal : présentation des colliers de wampum dans la grande enceinte diplomatique en bois r?unissant trente-neuf nations."
+        "labelFr": "Le 4 août 1701 à Montréal : présentation des colliers de wampum dans la grande enceinte diplomatique en bois réunissant trente-neuf nations.",
+        "labelEn": "Le 4 août 1701 à Montréal : présentation des colliers de wampum dans la grande enceinte diplomatique en bois réunissant trente-neuf nations."
       },
       {
         "driveId": "media/sujets/S-101/S101-09-habits-francais-tricorne-justaucorps-170.jpg",
@@ -16465,8 +16465,8 @@ const BANQUE_SUJETS = [
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Préparation du support d’écriture à Ur : apprentis filtrant le limon du fleuve et façonnant à la main les tablettes-coussinets d’argile fra?che.",
-        "labelEn": "Préparation du support d’écriture à Ur : apprentis filtrant le limon du fleuve et façonnant à la main les tablettes-coussinets d’argile fra?che."
+        "labelFr": "Préparation du support d’écriture à Ur : apprentis filtrant le limon du fleuve et façonnant à la main les tablettes-coussinets d’argile fraîche.",
+        "labelEn": "Préparation du support d’écriture à Ur : apprentis filtrant le limon du fleuve et façonnant à la main les tablettes-coussinets d’argile fraîche."
       },
       {
         "driveId": "media/sujets/S-110/S110-04-geste-exact-cuneiforme-scribe-presse-bia.jpg",
@@ -16487,8 +16487,8 @@ const BANQUE_SUJETS = [
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Inviolabilité des contrats babyloniens : marchand faisant rouler son sceau-cylindre en lapis-lazuli sur l’enveloppe d’argile fra?che.",
-        "labelEn": "Inviolabilité des contrats babyloniens : marchand faisant rouler son sceau-cylindre en lapis-lazuli sur l’enveloppe d’argile fra?che."
+        "labelFr": "Inviolabilité des contrats babyloniens : marchand faisant rouler son sceau-cylindre en lapis-lazuli sur l’enveloppe d’argile fraîche.",
+        "labelEn": "Inviolabilité des contrats babyloniens : marchand faisant rouler son sceau-cylindre en lapis-lazuli sur l’enveloppe d’argile fraîche."
       },
       {
         "driveId": "media/sujets/S-110/S110-06-sculpteurs-royaux-babylone-gravant-cisea.jpg",
@@ -16714,8 +16714,8 @@ const BANQUE_SUJETS = [
         "featured": false,
         "stage": "2 - Personnages & Visionnaires",
         "pixelType": "Reconstitution HD",
-        "labelFr": "L’ingénieur-poète Nezahualcóyotl et les maîtres hydrauliciens mexicas étudiant en 1449 le tracé de la grande digue s?parant eaux douces et salées.",
-        "labelEn": "L’ingénieur-poète Nezahualcóyotl et les maîtres hydrauliciens mexicas étudiant en 1449 le tracé de la grande digue s?parant eaux douces et salées."
+        "labelFr": "L’ingénieur-poète Nezahualcóyotl et les maîtres hydrauliciens mexicas étudiant en 1449 le tracé de la grande digue séparant eaux douces et salées.",
+        "labelEn": "L’ingénieur-poète Nezahualcóyotl et les maîtres hydrauliciens mexicas étudiant en 1449 le tracé de la grande digue séparant eaux douces et salées."
       },
       {
         "driveId": "media/sujets/S-112/S112-03-fertilite-perpetuelle-agronomes-chinampe.jpg",

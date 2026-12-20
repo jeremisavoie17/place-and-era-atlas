@@ -308,7 +308,7 @@ var EPS=[
     "placeEn": "Giza Plateau & Nile Harbor, Egypt",
     "titleFr": "Pyramides d’Égypte · Le port de crue et le chantier de Gizeh",
     "titleEn": "Pyramids of Giza: The Nile Harbor & Builders’ City",
-    "descFr": "Pendant la crue annuelle du Nil, les barques d?crites dans le journal du scribe Merer livrent au pied de Gizeh le calcaire blanc de Tourah que des équipes salariées halent sur traîneaux de bois mouillés sans roue ni poulie.",
+    "descFr": "Pendant la crue annuelle du Nil, les barques décrites dans le journal du scribe Merer livrent au pied de Gizeh le calcaire blanc de Tourah que des équipes salariées halent sur traîneaux de bois mouillés sans roue ni poulie.",
     "descEn": "During the annual Nile flood, cedar barges documented in Inspector Merer's papyrus delivered white Tura limestone hauled on wet wooden sledges by skilled work crews.",
     "poster": "S-56/S56-08-grande-pyramide-gizeh-achevee-2550-av.jpg",
     "slides": [

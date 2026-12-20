@@ -16,8 +16,7 @@ else{const n=e.raw;if(["panelStory","panelGames","panelQuiz","panelSheet","panel
 t&&t.classList.add("hidden")})),t){t.classList.remove("hidden");const e=document.getElementById("archiveLeftPage"),
 a=document.getElementById("archiveRightPage");e&&a&&(e.innerHTML='<div class="arch-p-hdr"><p class="arch-p-kicker">Archive \xb7 '+(n.code||"")+
 '</p><p class="arch-p-sub">'+(n.eraPlace||"")+'</p></div><div class="arch-p-box"><p class="arch-p-kicker">L\'\xc9nigme</p><p class="arch-p-q">'+
-(n.question||n.title)+"</p></div>"+("number"==typeof n.lat?'<button type="button" onclick="openUnifiedSubject(\''+n.code+
-'\',false)" class="arch-p-btn">\u2922 Voir sur le Globe</button>':""),a.innerHTML='<div class="arch-p-hdr"><span class="arch-p-kicker">Page '+(s+1)+" / "+
+(n.question||n.title)+"</p></div>"+"",a.innerHTML='<div class="arch-p-hdr"><span class="arch-p-kicker">Page '+(s+1)+" / "+
 i.length+'</span></div><h2 class="arch-p-title">'+(n.title||"")+'</h2><p class="arch-p-body">'+(n.summary||n.pitch||n.angle||n.eraPlace||"")+
 '</p><div class="arch-p-nav"><button type="button" onclick="stepBookChronicle(-1)">\u2039 Pr\xe9c\xe9dente</button>'+
 '<button type="button" onclick="stepBookChronicle(1)" class="arch-p-next">Page suivante \u203a</button></div>')
@@ -85,40 +84,37 @@ document.querySelectorAll('#bookNavRibbon [onclick*="switchDossierTab"]').forEac
 }
 var p=window.setLanguage;window.setLanguage=function(l){if(p)p(l);ui();};
 var c=window.clearYearFilter;window.clearYearFilter=function(){if(c)c();setTimeout(ui,20);};setTimeout(ui,160);})();
-/*DOM_V6*/ ;(function(){
-var g=function(i){return document.getElementById(i);},q=function(s){return document.querySelector(s);};
-var cs=g("chronoSection");if(cs){cs.className="lg:col-span-4 flex flex-col items-center justify-center p-4";
-cs.innerHTML="<p id=\"chronoEraLabel\" class=\"text-xs uppercase tracking-widest text-[#c8a45d] mb-3\">Chronologie</p>"
-+"<p id=\"chronoEraSubLabel\" class=\"hidden\"></p>"
-+"<div id=\"pascalinePlateWrap\" class=\"pascaline-wrap relative w-full max-w-[390px] mx-auto select-none\">"
-+"<img src=\"assets/pascaline-plate.webp\" class=\"w-full h-auto block pointer-events-none\"></div>"
-+"<input id=\"chronoYearInput\" type=\"hidden\"><div class=\"flex items-center gap-5 mt-4\">"
-+"<button onclick=\"spinRandomYearAndPlace()\" class=\"px-3 py-1.5 border border-[#c8a45d]/40 text-[#e2c792] text-xs\">\u2726 AU HASARD</button>"
-+"<button onclick=\"clearYearFilter()\" class=\"px-3 py-1.5 text-[#c8a45d] text-xs\">\u2756 TOUT VOIR</button></div>";}
-var cl=g("collectionsSection");if(cl){cl.className="mt-6 pt-2";
-cl.innerHTML="<div class=\"seal-manual-wrap flex items-center justify-center gap-2 mx-auto px-2\">"
-+"<button onclick=\"scrollSealBar(-1)\" class=\"seal-nav-btn px-2 text-2xl text-[#c8a45d]\">\u2039</button>"
-+"<div id=\"sealManualScroller\" class=\"seal-manual-scroller overflow-x-auto\">"
-+"<div id=\"sealCarouselTrack\" class=\"seal-carousel-track\"></div></div>"
-+"<button onclick=\"scrollSealBar(1)\" class=\"seal-nav-btn px-2 text-2xl text-[#c8a45d]\">\u203a</button></div>";}
-/*P2*/ document.head.insertAdjacentHTML("beforeend",
-"<style>header{border:0!important}#globeSection,#atlasViewport{background:#030201!important}</style>");
-var e=g("heroQuickPrompts");if(e)e.remove();e=q(".interlude-ornament-wrap");if(e)e.remove();
-e=q(".book-divider-stage");if(e)e.style.height="480px";
-var i=g("questionSearchInput"),s=i&&i.closest(".pt-3"),t=g("bookTabBar");
-if(s&&t){t.parentNode.insertAdjacentElement("beforebegin",s);s.className="max-w-xl mx-auto px-3 pt-4 mb-4";
-if(!g("clearBookSearchBtn"))i.insertAdjacentHTML("afterend",
-"<button id=\"clearBookSearchBtn\" onclick=\"clearBookSearchSequence(false)\" class=\"hidden text-xs text-[#c8a45d] px-2\">\u2715</button>");}
-var w=g("panelStory");if(w&&!g("panelArchivePage"))w.insertAdjacentHTML("beforebegin",
-"<div id=\"panelArchivePage\" class=\"hidden grid grid-cols-1 lg:grid-cols-2 gap-8 relative z-10\">"
-+"<div id=\"archiveLeftPage\"></div><div id=\"archiveRightPage\"></div></div>");})();
-/*V8_LB*/ ;(function(){function f(){var e=(typeof lang!=="undefined"&&lang==="en"),g=function(i){return document.getElementById(i);};
-if(g("uiTabStory"))g("uiTabStory").textContent=e?"Story":"R\u00e9cit";
-if(g("uiTabIndex"))g("uiTabIndex").textContent=e?"Contents":"Sommaire";
-if(g("uiKicker"))g("uiKicker").textContent=e?"Interactive Globe \u00b7 Timeline \u00b7 Manuscripts"
-: "Globe Interactif \u00b7 Chronologie \u00b7 Manuscrits";
-if(g("uiTagline"))g("uiTagline").textContent=e?"Explore the world through fact-based historical reconstructions."
-: "Explorez le monde \u00e0 travers des reconstitutions historiques fond\u00e9es sur les faits.";}
+/*DOM_V6*/ ;(function(){var g=function(i){return document.getElementById(i);},q=function(s){return document.querySelector(s);};
+var cs=g("chronoSection"),b="px-3.5 py-1.5 rounded-xs border font-engraved text-[11px] uppercase tracking-wider cursor-pointer ";
+if(cs){cs.className="flex flex-col items-center justify-center py-2 px-3";cs.innerHTML=
+'<p id="chronoEraLabel" class="font-engraved text-[11px] uppercase tracking-[0.24em] text-[#dfc17b] mb-3">Chronologie</p>'
++'<p id="chronoEraSubLabel" class="hidden"></p><div class="flex items-center justify-center gap-3 w-full">'
++'<button type="button" onclick="window.peStepChronoYear&&peStepChronoYear(-1)" class="pe-ep-arrow shrink-0">\u2039</button>'
++'<div id="pascalinePlateWrap" class="pascaline-wrap relative w-full max-w-[360px] select-none">'
++'<img src="assets/pascaline-plate.webp" alt="" class="w-full h-auto block pointer-events-none"></div>'
++'<button type="button" onclick="window.peStepChronoYear&&peStepChronoYear(1)" class="pe-ep-arrow shrink-0">\u203a</button></div>'
++'<input id="chronoYearInput" type="hidden"><div class="flex items-center gap-4 mt-3.5">'
++'<button id="chronoRandomBtn" type="button" onclick="window.peSpinRandomEpisodeYear?peSpinRandomEpisodeYear():spinRandomYearAndPlace()" '
++'class="'+b+'border-[#c8a45d]/45 bg-[#17100a] hover:bg-[#8b261d] text-[#f0d8a4]">\u2726 Au hasard</button>'
++'<button id="chronoResetBtn" type="button" onclick="clearYearFilter()" class="'+b+'border-[#c8a45d]/25 text-[#c8a45d] hover:text-[#fbf4e4]">'
++'\u2756 Tout voir</button></div>';}
+var cl=g("collectionsSection");if(cl){cl.className="py-1";cl.innerHTML='<div class="seal-manual-wrap flex items-center '
++'justify-center gap-2 mx-auto px-2"><button type="button" onclick="scrollSealBar(-1)" class="seal-nav-btn px-2 text-2xl text-[#c8a45d]">'
++'\u2039</button><div id="sealManualScroller" class="seal-manual-scroller overflow-x-auto"><div id="sealCarouselTrack" class="seal-carousel-track">'
++'</div></div><button type="button" onclick="scrollSealBar(1)" class="seal-nav-btn px-2 text-2xl text-[#c8a45d]">\u203a</button></div>';}
+document.head.insertAdjacentHTML("beforeend","<style>header{border:0!important}</style>");var e=g("heroQuickPrompts");if(e)e.remove();
+e=q(".interlude-ornament-wrap");if(e)e.remove();e=q(".book-divider-stage");if(e)e.style.height="320px";var i=g("questionSearchInput"),
+s=i&&i.closest(".pt-3"),t=g("bookTabBar");if(s&&t){t.parentNode.insertAdjacentElement("beforebegin",s);s.className="max-w-xl mx-auto px-3 pt-4 mb-4";
+if(!g("clearBookSearchBtn"))i.insertAdjacentHTML("afterend",'<button id="clearBookSearchBtn" onclick="clearBookSearchSequence(false)" class="hidden '
++'text-xs text-[#c8a45d] px-2">\u2715</button>');}var w=g("panelStory");if(w&&!g("panelArchivePage"))w.insertAdjacentHTML(
+"beforebegin",'<div id="panelArchivePage" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-8 relative z-10"><div id="archiveLeftPage"></div>'
++'<div id="archiveRightPage"></div></div>');})();
+/*V8_LB*/ ;(function(){function f(){var e=(typeof lang!=="undefined"&&lang==="en"),g=function(k){return document.getElementById(k);};
+var T=function(k,a,b){if(g(k))g(k).textContent=e?a:b;};T("uiTabStory","Story","R\u00e9cit");T("uiTabIndex","Contents","Sommaire");
+T("uiKicker","Historical Films \u00b7 Timeline \u00b7 Manuscripts","R\u00e9cits Vid\u00e9o \u00b7 Chronologie \u00b7 Manuscrits");
+T("uiTagline","Explore the world through fact-based historical reconstructions.","Explorez le monde \u00e0 travers des reconstitutions "
++"historiques fond\u00e9es sur les faits.");T("chronoRandomBtn","\u2726 Random Year","\u2726 Au hasard");
+T("chronoResetBtn","\u2756 Show All","\u2756 Tout voir");if(window.peSyncChrono)window.peSyncChrono();}
 f();setTimeout(f,190);var s=window.setLanguage;window.setLanguage=function(l){if(s)s(l);setTimeout(f,25);};})();
 /*V10A*/ ;(function(){window.PE_RG=[["all","Tout l\x27Atlas","Complete Atlas","Tous les continents","All continents"],["eu","Europe","Europe","Atlantique, M\u00e9diterran\u00e9e & Bosphore","Atlantic, Mediterranean & Bosphorus"],["as","Asie & Proche-Orient","Asia & Near East","Anatolie, Arabie, Inde & Chine","Anatolia, Arabia, India & China"],["na","Am\u00e9rique du Nord","North America","Acadie, Labrador & Mississippi","Acadia, Labrador & Mississippi"],["af","Afrique","Africa","Afrique australe & Vall\u00e9es","Southern Africa & Valleys"],["oc","Oc\u00e9anie","Oceania","Archipels du Pacifique","Pacific Archipelagos"]];window.peReg=function(p){var a=p.lat||0,o=p.lon||0;return o<-25?"na":(o>130||(a<10&&o>110))?"oc":(a<35&&o<36)?"af":(a>=35&&o<32)?"eu":"as";};window.peYr=function(s){var t=String(s||""),b=/av\.\s*J|BC/i.test(t);var m=t.split(/[\u2014\u00b7]/).pop().match(/\b(\d{3,4})\b/)||t.match(/v\.\s*(\d{3,4})/);if(m)return(b?-1:1)*+m[1];var R={IV:4,V:5,VI:6,X:10,XI:11,XII:12,XIII:13,XV:15,XVI:16,XVII:17,XVIII:18},c=t.match(/\b(XVIII|XVII|XVI|XIII|XII|XI|XV|VI|IV|X|V)(?:e|th)\b/);return c?(b?-1:1)*((R[c[1]]-1)*100+50):1500;};})();
 /*V10B*/ ;(function(){var rg="all";function H(k,t){return"<div class=\"arch-p-hdr\"><span class=\"arch-p-kicker\">"+k+"</span></div><h3 class=\"arch-p-title\">"+t+"</h3>";}function dw(){var L=document.getElementById("indexLeftPage"),R=document.getElementById("indexRightPage");if(!L||!R||typeof PLACES==="undefined"||!window.PE_RG)return;var e=(typeof lang!=="undefined"&&lang==="en");var al=PLACES.slice().sort(function(a,b){return peYr((a.fr||a).era)-peYr((b.fr||b).era);}),ct={all:al.length};al.forEach(function(p){var k=peReg(p);ct[k]=(ct[k]||0)+1;});var hL=H(e?"Geographic Index":"Index G\u00e9ographique",e?"World Regions":"R\u00e9gions du Monde");PE_RG.forEach(function(g){var o=(rg===g[0]);hL+="<button type=\"button\" onclick=\"setIdxReg(\x27"+g[0]+"\x27)\" class=\"ix-r"+(o?" ix-on":"")+"\">"+"<div><div class=\"ix-b uppercase\">"+(e?g[2]:g[1])+"</div><div class=\"ix-s\">"+(e?g[4]:g[3])+"</div></div>"+"<span class=\"ix-n\">"+(ct[g[0]]||0)+"</span></button>";});L.innerHTML=hL;var cu=PE_RG.filter(function(x){return x[0]===rg;})[0]||PE_RG[0],ci=(typeof selectedPlaceId!=="undefined")?selectedPlaceId:"";var ls=(rg==="all")?al:al.filter(function(p){return peReg(p)===rg;});var hR=H(e?cu[2]:cu[1],(e?"Chronicles":"Chroniques")+" ("+ls.length+")")+"<div class=\"max-h-[420px] overflow-y-auto atlas-scroll pr-1\">";ls.forEach(function(p){var d=(e&&p.en)?p.en:p.fr,o=(p.id===ci);hR+="<button type=\"button\" onclick=\"selectPlace(\x27"+p.id+"\x27,true);switchDossierTab(\x27story\x27)\" class=\"ix-r"+(o?" ix-on":"")+"\">"+"<div class=\"min-w-0\"><div class=\"ix-b truncate\">"+d.title+"</div><div class=\"ix-s truncate\">"+d.location+" \u2014 "+d.era+"</div></div>"+"<span class=\"ix-b shrink-0\">"+(e?"Read \u203a":"Lire \u203a")+"</span></button>";});R.innerHTML=hR+"</div>";}window.setIdxReg=function(k){rg=k;dw();};var st=window.switchDossierTab;window.switchDossierTab=function(t){if(st)st(t);if(t==="index")dw();};var rd=window.renderActivePlaceDossier;window.renderActivePlaceDossier=function(){if(rd)rd();var p=document.getElementById("panelIndex");if(p&&!p.classList.contains("hidden"))dw();};var sl=window.setLanguage;window.setLanguage=function(l){if(sl)sl(l);setTimeout(dw,30);};setTimeout(dw,420);})();

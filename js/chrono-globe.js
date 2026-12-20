@@ -1,5 +1,5 @@
 /* ==========================================================================
-   PLACE & ERA ? ATLAS CARTOGRAPHIQUE PAR CONTINENT (SANS FRONTIERES MODERNES)
+   PLACE & ERA - ATLAS CARTOGRAPHIQUE PAR CONTINENT (SANS FRONTIERES MODERNES)
    Vue 1 : Mappemonde d'Archive -> Clic Continent -> Vue 2 : Planche du Continent
    Chaque sujet est separe anti-collision et 100 % cliquable + Bouton Retour
    ========================================================================== */

@@ -4514,7 +4514,7 @@ window.PLACE_ERA_TRAVERSER_DATA = {
         const val = firstClause(fieldFn(other), 92);
         if (val && val !== truth && !pool.includes(val)) pool.push(val);
       }
-      // Distracteurs tri?s de fa?on stable par rapport au place.id
+      // Distracteurs triés de façon stable par rapport au place.id
       const seed = place.id.split('').reduce((a, c) => a + c.charCodeAt(0), 0);
       const d1 = pool[seed % Math.max(1, pool.length)] || 'Conserves industrielles en fer-blanc et pain blanc raffin\u00e9';
       const d2 = pool[(seed + 5) % Math.max(1, pool.length)] || 'Radiateurs en fonte aliment\u00e9s au charbon min\u00e9ral et lampes au k\u00e9ros\u00e8ne';

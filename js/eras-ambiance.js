@@ -1,17 +1,17 @@
-/* PLACE & ERA ? TRAVERSER LES EPOQUES EN CARTES VERTICALES 9:16 & 6 PILIERS DE VIE MATERIELLE */
+/* PLACE & ERA - TRAVERSER LES EPOQUES EN CARTES VERTICALES 9:16 & 6 PILIERS DE VIE MATERIELLE */
 window.PE_CUSTOM_ERAS_AMBIANCE = true;
 (function () {
-  var activeIdx = 3; // Renaissance / Acadie par defaut ou cliquable
+  var activeIdx = 0, eraEpPage = 0; // Renaissance / Acadie par defaut ou cliquable
   var ERAS = [
     {
-      key: "prehistory",
+      key: "prehistory", yMin: -10000, yMax: -1100,
       year: -2600,
       spanFr: "9500 \u2013 1100 av. J.-C.",
       spanEn: "9500 \u2013 1100 BCE",
       nameFr: "Pr\u00e9histoire & \u00c2ge du Bronze",
       nameEn: "Prehistory & Bronze Age",
-      regionBadgeFr: "Orcades \u00b7 Mi\u2019kma\u2019ki \u00b7 Indus",
-      regionBadgeEn: "Orkney \u00b7 Mi\u2019kma\u2019ki \u00b7 Indus",
+      regionBadgeFr: "Orcades \u00b7 M\u00e9sopotamie \u00b7 Indus",
+      regionBadgeEn: "Orkney \u00b7 Mesopotamia \u00b7 Indus",
       tagFr: "Premiers foyers de pierre, barrages de p\u00eache et cit\u00e9s de brique",
       tagEn: "Stone hearths, woven river weirs, and Bronze Age cities",
       poster: "media/sujets/S-14/S14-07-interieur-habitation-neolithique-revele.jpg",
@@ -20,11 +20,11 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
         "media/sujets/S-77/S77-07-vue-aerienne-mohenjo-daro-illustrant-urb.jpg",
         "media/sujets/S-73/S73-03-port-ougarit-dockers-scribes-gerent-comm.jpg"
       ],
-      introFr: "Avant le fer forg\u00e9 et la monnaie frapp\u00e9e, les soci\u00e9t\u00e9s humaines ma\u00eetrisent d\u00e9j\u00e0 leur environnement : maisons semi-enterr\u00e9es des Orcades, barrages \u00e0 saumon mill\u00e9naires sur la Miramichi et cit\u00e9s drain\u00e9es de l\u2019Indus.",
-      introEn: "Long before iron or coinage, communities engineered resilient worlds\u2014semi-subterranean Orkney homes, millennia-old Mi\u2019kmaq fish weirs, and brick-drained Indus cities.",
+      introFr: "Avant le fer forg\u00e9 et la monnaie frapp\u00e9e, les soci\u00e9t\u00e9s humaines ma\u00eetrisent d\u00e9j\u00e0 leur environnement : maisons semi-enterr\u00e9es des Orcades, premi\u00e8res cit\u00e9s d\u2019argile de M\u00e9sopotamie et cit\u00e9s drain\u00e9es de l\u2019Indus.",
+      introEn: "Long before iron or coinage, communities engineered resilient worlds\u2014semi-subterranean Orkney homes, Mesopotamian cities, and brick-drained Indus cities.",
       pillarsFr: [
         ["1. Table & Alimentation", "Galettes d\u2019orge sur pierre chaude, saumon et anguille fum\u00e9s, coquillages (patelles), gibier et cuisson par pierres br\u00fblantes plong\u00e9es dans des r\u00e9cipients."],
-        ["2. Foyer, Chauffage & \u00c9clairage", "Foyer central carré bord\u00e9 de dalles aliment\u00e9 \u00e0 la tourbe, aux algues s\u00e9ch\u00e9es ou au bois flott\u00e9 ; lampes en pierre creus\u00e9e \u00e0 graisse animale."],
+        ["2. Foyer, Chauffage & \u00c9clairage", "Foyer central carr\u00e9 bord\u00e9 de dalles aliment\u00e9 \u00e0 la tourbe, aux algues s\u00e9ch\u00e9es ou au bois flott\u00e9 ; lampes en pierre creus\u00e9e \u00e0 graisse animale."],
         ["3. Chasse, P\u00eache & R\u00e9colte", "Barrages de pieux tress\u00e9s dans les rivi\u00e8res, fo\u00ebnes en os, lignes lest\u00e9es en pierre, cueillette saisonni\u00e8re et premiers troupeaux d\u2019orge et moutons."],
         ["4. Outils, Ing\u00e9nierie & Transport", "Pics en bois de cervid\u00e9, herminettes de pierre polie, silex taill\u00e9, premiers alliages cuivre-\u00e9tain, pirogues et canots d\u2019\u00e9corce ou de peaux."],
         ["5. V\u00eatements & Strates sociales", "Peaux cousues \u00e0 l\u2019aiguille d\u2019os et au tendon, fibres v\u00e9g\u00e9tales tress\u00e9es, parures en os et ocre rouge ; entraide communautaire interg\u00e9n\u00e9rationnelle."],
@@ -40,14 +40,14 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       ]
     },
     {
-      key: "antiquity",
+      key: "antiquity", yMin: -1099, yMax: 499,
       year: 50,
       spanFr: "1100 av. J.-C. \u2013 500",
       spanEn: "1100 BCE \u2013 500 CE",
-      nameFr: "Antiquit\u00e9",
-      nameEn: "Antiquity",
-      regionBadgeFr: "M\u00e9diterran\u00e9e \u00b7 Gaule \u00b7 Orient",
-      regionBadgeEn: "Mediterranean \u00b7 Gaul \u00b7 Near East",
+      nameFr: "Antiquit\u00e9 & Mondes Classiques",
+      nameEn: "Antiquity & Classical Worlds",
+      regionBadgeFr: "M\u00e9diterran\u00e9e \u00b7 Asie \u00b7 Proche-Orient",
+      regionBadgeEn: "Mediterranean \u00b7 Asia \u00b7 Near East",
       tagFr: "Aqueducs gravitaires, voies dall\u00e9es et ateliers civiques",
       tagEn: "Gravity aqueducts, paved highways, and civic workshops",
       poster: "media/sujets/S-11/S11-04-rue-commercante-animee-pompei-ses-passag.jpg",
@@ -76,12 +76,12 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       ]
     },
     {
-      key: "medieval",
+      key: "medieval", yMin: 500, yMax: 1449,
       year: 1200,
       spanFr: "500 \u2013 1450",
       spanEn: "500 \u2013 1450",
-      nameFr: "Moyen \u00c2ge & Mondes Anciens",
-      nameEn: "Middle Ages & Global Worlds",
+      nameFr: "Moyen \u00c2ge & Cit\u00e9s Anciennes",
+      nameEn: "Middle Ages & Ancient Cities",
       regionBadgeFr: "Am\u00e9riques \u00b7 Inde \u00b7 Eurasie",
       regionBadgeEn: "Americas \u00b7 India \u00b7 Eurasia",
       tagFr: "Maisons-longues, cit\u00e9s autochtones, puits sculpt\u00e9s et routes de la soie",
@@ -111,193 +111,90 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
         ["6. Anti-Anachronism Guardrails", "No horses or firearms on the Plains before 1700, no horned Viking helmets, and no wood fires inside igloos."]
       ]
     },
-    {
-      key: "earlymodern",
-      year: 1710,
-      spanFr: "1450 \u2013 1780",
-      spanEn: "1450 \u2013 1780",
-      nameFr: "Renaissance, Acadie & Temps Modernes",
-      nameEn: "Renaissance, Acadia & Early Modern Era",
-      regionBadgeFr: "Acadie \u00b7 Nouvelle-France \u00b7 Europe",
-      regionBadgeEn: "Acadia \u00b7 New France \u00b7 Europe",
-      tagFr: "Aboiteaux de Grand-Pr\u00e9, portages d\u2019\u00e9corce, forges et g\u00e9nie hydraulique",
-      tagEn: "Acadian aboiteaux, birchbark portages, ironworks, and gravity gardens",
-      poster: "media/sujets/S-82/S82-01-acheminement-materiaux-charrettes-barque.jpg",
-      imgs: [
-        "media/sujets/S-82/S82-01-acheminement-materiaux-charrettes-barque.jpg",
-        "media/sujets/S-86/S86-01-charpentiers-marine-travaillant-bois-ext.jpg",
-        "media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg"
-      ],
-      introFr: "Sur la baie de Fundy, le Wolastoq et le Saint-Laurent, alliances autochtones, digues \u00e0 aboiteaux, havres baleiniers basques et premi\u00e8res forges fa\u00e7onnent un mode de vie r\u00e9silient face aux hivers et aux mar\u00e9es.",
-      introEn: "Along the Bay of Fundy, the Wolastoq, and the St. Lawrence, Indigenous alliances, tidal aboiteaux dykes, Basque whaling stations, and charcoal ironworks shaped resilient winter societies.",
-      pillarsFr: [
-        ["1. Table & Alimentation", "Pain de bl\u00e9 des terres gagn\u00e9es sur la mer, soupe aux pois et lard sal\u00e9, morue s\u00e9ch\u00e9e, pommes d\u2019Acadie, sucre d\u2019\u00e9rable et tisane d\u2019annedda contre le scorbut."],
-        ["2. Foyer, Chauffage & \u00c9clairage", "\u00c2tre ouvert avec cr\u00e9maill\u00e8re en fer forg\u00e9, puis premiers po\u00eales en fonte coul\u00e9s aux Forges du Saint-Maurice (1738) ; chandelles de suif et huile de baleine de Red Bay."],
-        ["3. Chasse, P\u00eache & R\u00e9colte", "P\u00eache sur les vigneaux, r\u00e9colte du foin sal\u00e9 des marais, chasse hivernale en raquettes de fr\u00eane et babiche, chasse baleini\u00e8re en chaloupe txalupa."],
-        ["4. Outils, Ing\u00e9nierie & Transport", "Pelle \u00e0 ferrer acadienne, clapet d\u2019aboiteau en bois chevill\u00e9, canot d\u2019\u00e9corce scell\u00e9 \u00e0 la gomme d\u2019\u00e9pinette, sangle frontale de portage et charrette \u00e0 b\u0153ufs."],
-        ["5. V\u00eatements & Strates sociales", "\u00c9toffe du pays (laine foul\u00e9e et lin domestique), sabots de bois dans la glaise, capots de laine, ceintures fl\u00e9ch\u00e9es et artisanat aux piquants de porc-\u00e9pic."],
-        ["6. Rep\u00e8res anti-anachronisme", "Aucune lampe au k\u00e9ros\u00e8ne, aucun moteur ni pompe sur les fontaines ou marais, aucune scie circulaire ni clou tr\u00e9fil\u00e9 industriel."]
-      ],
-      pillarsEn: [
-        ["1. Food & Table", "Dykeland wheat bread, pea soup with salt pork, dried cod, Acadian orchard apples, maple sugar, and scurvy-curing annedda cedar tea."],
-        ["2. Hearth, Heating & Light", "Open stone hearths with wrought-iron trammels, early Saint-Maurice cast-iron stoves (1738), tallow candles, and Red Bay whale-oil lamps."],
-        ["3. Hunting, Fishing & Harvest", "Salt-marsh haying, cod drying on wooden flakes, winter snowshoe tracking, and Basque txalupa whaling."],
-        ["4. Tools, Engineering & Transport", "Iron-shod dyking spades, wooden clapper-valve sluices (aboiteaux), spruce-gummed birchbark canoes, leather tumplines, and oxcarts."],
-        ["5. Garments & Social Fabric", "Homespun wool and linen, wooden clogs on tidal mud, finger-woven sashes, and dyed porcupine-quillwork."],
-        ["6. Anti-Anachronism Guardrails", "No kerosene lamps, no motorized pumps, no circular-sawn lumber, and no modern wire nails."]
-      ]
-    },
-    {
-      key: "modern",
-      year: 1867,
-      spanFr: "1780 \u2013 XXe si\u00e8cle",
-      spanEn: "1780 \u2013 20th Century",
-      nameFr: "\u00c8re Préindustrielle & Confins Modernes",
-      nameEn: "Industrial & Polar Frontiers",
-      regionBadgeFr: "Prairies \u00b7 Haida Gwaii \u00b7 Atlantique",
-      regionBadgeEn: "Prairies \u00b7 Haida Gwaii \u00b7 Atlantic",
-      tagFr: "Grandes maisons ha\u00efdas, charrettes m\u00e9tisses, puits profonds et phares en mer",
-      tagEn: "Haida cedar houses, M\u00e9tis river lots, deep brine wells, and rock lighthouses",
-      poster: "media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
-      imgs: [
-        "media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
-        "media/sujets/S-84/S84-09-famille-artisans-participe-taches-evapor.jpg",
-        "media/sujets/S-16/S16-07-photographe-frank-hurley-prepare-son-mat.jpg"
-      ],
-      introFr: "Des lots riverains m\u00e9tis de Batoche et des grandes demeures de c\u00e8dre de Haida Gwaii jusqu\u2019aux forages de bambou de mille m\u00e8tres \u00e0 Zigong et aux phares battus par l\u2019oc\u00e9an.",
-      introEn: "From M\u00e9tis river lots at Batoche and monumental Haida cedar houses to kilometer-deep bamboo wells in Zigong and wave-swept Atlantic lighthouses.",
-      pillarsFr: [
-        ["1. Table & Alimentation", "Bannock cuite \u00e0 la po\u00eale et pemmican dans les Prairies, huile d\u2019eulakane et saumon cuit en coffre de c\u00e8dre sur la C\u00f4te Nord-Ouest, rations polaires scell\u00e9es."],
-        ["2. Foyer, Chauffage & \u00c9clairage", "Po\u00eales en fonte dans les maisons pi\u00e8ce sur pi\u00e8ce blanchies \u00e0 la chaux, lampes \u00e0 p\u00e9trole, optique de Fresnel des phares et br\u00fbleurs de gaz naturel sur bambou."],
-        ["3. Chasse, P\u00eache & R\u00e9colte", "Convois saisonniers dans la prairie, grandes p\u00eaches hauturi\u00e8res, commerce transcontinental en canots de ma\u00eetre de onze m\u00e8tres."],
-        ["4. Outils, Ing\u00e9nierie & Transport", "Charrette de la rivi\u00e8re Rouge 100 % bois et cuir cru sans fer, coins d\u2019if pour fendre le c\u00e8dre g\u00e9ant, tr\u00e9pans \u00e0 percussion, rail et vapeur."],
-        ["5. V\u00eatements & Strates sociales", "Broderies florales m\u00e9tisses en perles, capes tiss\u00e9es d\u2019\u00e9corce de c\u00e8dre jaune, cir\u00e9s de gardiens de phare et familles d\u2019artisans."],
-        ["6. Rep\u00e8res anti-anachronisme", "Aucun boulon ni cercle de fer sur une charrette de la rivi\u00e8re Rouge, aucune peinture acrylique vive sur les m\u00e2ts anciens de SGang Gwaay."]
-      ],
-      pillarsEn: [
-        ["1. Food & Table", "Skillet bannock and pemmican on the Prairies, eulachon grease and bentwood-box stews on Haida Gwaii, and soldered polar rations."],
-        ["2. Hearth, Heating & Light", "Cast-iron stoves inside lime-washed log homes, oil lamps, Fresnel lighthouse lenses, and bamboo-piped natural gas burners."],
-        ["3. Hunting, Fishing & Harvest", "Prairie cart brigades, offshore cod fleets, and 36-foot freighter canoes over Grand Portage."],
-        ["4. Tools, Engineering & Transport", "Iron-free wooden Red River carts bound in rawhide, yew wedges splitting giant red cedar, cable-tool percussion rigs, and early steam."],
-        ["5. Garments & Social Fabric", "M\u00e9tis floral beadwork, woven yellow-cedar bark cloaks, keepers\u2019 oilskins, and salt-boiling crews."],
-        ["6. Anti-Anachronism Guardrails", "Zero iron tires or bolts on a Red River cart, and zero glossy acrylic paint on 19th-century SGang Gwaay poles."]
-      ]
-    }
-  ];
-
-  window.peSelectAmbianceEra = function (idx) {
-    activeIdx = idx;
-    window.peRenderErasAmbiance();
-  };
-
-  window.peJumpEraToGlobe = function (idx) {
-    var era = ERAS[idx];
-    if (!era) return;
-    var g = document.getElementById("globeSection");
-    if (g) g.scrollIntoView({ behavior: "smooth", block: "start" });
-    if (typeof window.applyTypedYear === "function") window.applyTypedYear(era.year);
-  };
-
-  window.peRenderErasAmbiance = function () {
-    var mount = document.getElementById("eraPillsBar");
-    if (!mount) return;
-    var isEn = (typeof lang !== "undefined" && lang === "en");
-    var kEl = document.getElementById("uiErasKicker");
-    var lEl = document.getElementById("uiErasLabel");
-    var dEl = document.getElementById("uiErasDesc");
-    if (kEl) kEl.textContent = isEn ? "Chronological Landmarks \u00b7 Material Life Codex" : "Rep\u00e8res Chronologiques \u00b7 Codex de Vie Mat\u00e9rielle";
-    if (lEl) lEl.textContent = isEn ? "Journey Through the Eras" : "Traverser les \u00c9poques";
-    if (dEl) dEl.textContent = isEn
-      ? "Choose a vertical era card below to explore its food, hearth & heating, hunting, tools, garments, and anti-anachronism markers."
-      : "Choisissez une carte verticale d\u2019\u00e9poque pour explorer son alimentation, son chauffage, sa chasse, ses outils et ses rep\u00e8res v\u00e9rifi\u00e9s.";
-
-    mount.className = "space-y-8";
-
-    // Grille de 5 cartes verticales 9:16 identiques au langage visuel de Nos Derniers Episodes (.pe-vcard)
-    var cardsHtml = '<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4">' + ERAS.map(function (item, idx) {
-      var isAct = (idx === activeIdx);
-      return (
-        '<article onclick="peSelectAmbianceEra(' + idx + ')" class="pe-vcard cursor-pointer group ' + (isAct ? 'pe-era-card-active' : 'opacity-90 hover:opacity-100') + '">' +
-          '<img src="' + item.poster + '" alt="' + (isEn ? item.nameEn : item.nameFr) + '" loading="lazy" class="pe-vmedia" />' +
-          '<div class="pe-vshade"></div>' +
-          '<div class="absolute inset-x-0 top-0 p-3 flex items-center justify-between gap-1.5 z-10">' +
-            '<span class="px-2 py-0.5 rounded bg-[#0e0906]/88 border border-[#dfc17b]/45 font-engraved text-[9px] uppercase tracking-wider text-[#f3dfb6] truncate">' +
-              (isEn ? item.spanEn : item.spanFr) +
-            '</span>' +
-            (isAct ? '<span class="px-2 py-0.5 rounded bg-[#8b261d] border border-[#fde68a] font-engraved text-[8.5px] font-bold uppercase text-[#fbf4e4]">Ouvert</span>' : '') +
-          '</div>' +
-          '<div class="absolute inset-x-0 bottom-0 p-3.5 sm:p-4 space-y-1.5 z-10 text-left">' +
-            '<p class="font-engraved text-[9.5px] uppercase tracking-[0.16em] text-[#dfc17b] truncate">' + (isEn ? item.regionBadgeEn : item.regionBadgeFr) + '</p>' +
-            '<h3 class="font-engraved font-bold text-sm sm:text-base text-[#fbf4e4] leading-snug">' + (isEn ? item.nameEn : item.nameFr) + '</h3>' +
-            '<p class="font-editorial italic text-xs text-[#dfd0b5] line-clamp-2 leading-snug">' + (isEn ? item.tagEn : item.tagFr) + '</p>' +
-          '</div>' +
-        '</article>'
-      );
-    }).join("") + '</div>';
-
-    var cur = ERAS[activeIdx] || ERAS[3];
-    var pillars = isEn ? cur.pillarsEn : cur.pillarsFr;
-
-    var thumbsHtml = cur.imgs.map(function (src) {
-      return (
-        '<div class="relative aspect-[16/10] rounded-lg overflow-hidden border border-[#dfc17b]/35 bg-[#090604]">' +
-          '<img src="' + src + '" alt="" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />' +
-        '</div>'
-      );
-    }).join("");
-
-    var pillarsHtml = pillars.map(function (pair, pIdx) {
-      var isGuard = (pIdx === 5);
-      return (
-        '<div class="p-4 rounded-xl border space-y-1.5 ' + (isGuard ? 'bg-[#22110d]/92 border-[#e08b6b]/45' : 'bg-[#170f0a]/92 border-[#dfc17b]/25') + '">' +
-          '<div class="font-engraved text-[10.5px] font-bold uppercase tracking-[0.18em] ' + (isGuard ? 'text-[#f8b49a]' : 'text-[#dfc17b]') + '">' + pair[0] + '</div>' +
-          '<p class="font-editorial text-[15px] text-[#efe3ce] leading-snug">' + pair[1] + '</p>' +
-        '</div>'
-      );
-    }).join("");
-
-    var detailHtml = (
-      '<div class="rounded-2xl bg-[#0e0906]/95 border border-[#dfc17b]/45 p-5 sm:p-8 shadow-2xl space-y-6">' +
-        '<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-[#dfc17b]/25 pb-4">' +
-          '<div class="space-y-1">' +
-            '<span class="font-engraved text-[11px] uppercase tracking-[0.24em] text-[#dfc17b]">' + (isEn ? cur.spanEn : cur.spanFr) + ' \u00b7 ' + (isEn ? cur.regionBadgeEn : cur.regionBadgeFr) + '</span>' +
-            '<h3 class="font-engraved text-2xl sm:text-3xl font-bold text-[#fbf4e4]">' + (isEn ? cur.nameEn : cur.nameFr) + '</h3>' +
-          '</div>' +
-          '<div class="flex flex-wrap items-center gap-2.5">' +
-            '<a href="#interactiveQuizSection" class="px-4 py-2 rounded-lg bg-[#8b261d] border border-[#dfc17b]/60 font-engraved text-[10.5px] font-bold uppercase tracking-wider text-[#fbf4e4] hover:bg-[#6e1c15]">' +
-              (isEn ? 'Test Observations in Quiz \u203a' : 'Tester ces rep\u00e8res au Quiz \u203a') +
-            '</a>' +
-            '<button type="button" onclick="peJumpEraToGlobe(' + activeIdx + ')" class="px-4 py-2 rounded-lg bg-[#1d130b] border border-[#dfc17b]/55 font-engraved text-[10.5px] font-bold uppercase tracking-wider text-[#f6e0b3] hover:bg-[#2c1d11] cursor-pointer">' +
-              '\u2191 ' + (isEn ? 'See on Atlas' : 'Voir sur l\u2019Atlas') +
-            '</button>' +
-          '</div>' +
-        '</div>' +
-        '<p class="font-editorial text-lg sm:text-xl text-[#efe3ce] leading-relaxed">' + (isEn ? cur.introEn : cur.introFr) + '</p>' +
-        '<div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">' + thumbsHtml + '</div>' +
-        '<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 pt-1">' + pillarsHtml + '</div>' +
-      '</div>'
-    );
-
-    mount.innerHTML = cardsHtml + detailHtml;
-  };
-
-  function boot() {
-    window.peRenderErasAmbiance();
-    window.renderTraverserCodexSection = window.peRenderErasAmbiance;
-    var origSetLang = window.setLanguage;
-    if (typeof origSetLang === "function" && !origSetLang._peErasV2) {
-      var wrapped = function (l) {
-        origSetLang(l);
-        setTimeout(window.peRenderErasAmbiance, 25);
-      };
-      wrapped._peErasV2 = true;
-      window.setLanguage = wrapped;
-    }
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () { setTimeout(boot, 60); });
-  } else {
-    setTimeout(boot, 60);
-  }
-})();
+    {key:"earlymodern",yMin:1450,yMax:1779,year:1550,spanFr:"1450 \u2013 1780",spanEn:"1450 \u2013 1780",nameFr:"Renaissance & Premi\u00e8res Travers\u00e9es",
+nameEn:"Renaissance & Global Voyages",regionBadgeFr:"Europe \u00b7 Tombouctou \u00b7 Andes & Mexique",regionBadgeEn:"Europe \u00b7 Timbuktu \u00b7 Andes",
+tagFr:"Imprimerie, jardins hydrauliques, manuscrits du d\u00e9sert et cit\u00e9s lacustres",tagEn:"Printing presses, gravity gardens, desert libraries",
+poster:"media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
+imgs:["media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg","media/sujets/S-102/S102-08-maitre-imprimeur-son-apprenti-inspectent.jpg",
+"media/sujets/S-112/S112-07-damier-luxuriant-jardins-chinampas-borde.jpg"],introFr:"De l\u2019atelier de Gutenberg et des fontaines gravitaires de Tivoli "
++"aux manuscrits de Tombouctou et aux chinampas de Tenochtitlan, savoirs techniques et routes maritimes relient les continents.",
+introEn:"From Gutenberg\u2019s press and Tivoli\u2019s gravity fountains to Timbuktu\u2019s libraries and Tenochtitlan\u2019s chinampas, craftsmanship "
++"and ocean routes linked every continent.",pillarsFr:[["1. Table & Alimentation","Pain de froment, \u00e9pices maritimes, ma\u00efs et cacao, salaisons."],
+["2. Foyer, Chauffage & \u00c9clairage","Chemin\u00e9es ma\u00e7onn\u00e9es, po\u00eales de fa\u00efence, chandelles de cire ou de suif."],
+["3. Chasse, P\u00eache & R\u00e9colte","Jardins flottants chinampas, terrasses andines et grandes p\u00eaches de l\u2019Atlantique Nord."],
+["4. Outils, Ing\u00e9nierie & Transport","Presse \u00e0 vis en plomb-\u00e9tain, hydraulique sans pompe, ponts de corde incas et astrolabes."],
+["5. V\u00eatements & Strates sociales","Draps et velours des cit\u00e9s marchandes, coton teint \u00e0 l\u2019indigo, tissages d\u2019agave."],
+["6. Rep\u00e8res anti-anachronisme","Aucune machine \u00e0 vapeur, aucune lampe au k\u00e9ros\u00e8ne ni pompe motoris\u00e9e sur les fontaines."]],
+pillarsEn:[["1. Food & Table","Wheat loaves, maritime spices, Mesoamerican maize and cacao, and salted fish."],["2. Hearth, Heating & Light",
+"Masonry fireplaces, glazed tile stoves, and beeswax candles."],["3. Hunting, Fishing & Harvest","Chinampa gardens, Andean terraces, and ocean fleets."],
+["4. Tools, Engineering & Transport","Movable-type screw presses, gravity waterworks, Inca rope bridges, and astrolabes."],["5. Garments & Social Fabric",
+"Merchant woolens, indigo-dyed cotton robes in Timbuktu, and woven agave cloaks."],["6. Anti-Anachronism Guardrails","No steam engines, no kerosene lamps,"
++" and zero motorized fountain pumps."]]},
+{key:"modern",yMin:1780,yMax:(new Date).getFullYear(),year:1865,spanFr:"1780 \u2013 XXe si\u00e8cle",spanEn:"1780 \u2013 20th Century",
+nameFr:"\u00c8re Industrielle & Mondes Modernes",nameEn:"Industrial Era & Modern Worlds",
+regionBadgeFr:"Europe \u00b7 Asie \u00b7 Am\u00e9riques & P\u00f4les",regionBadgeEn:"Europe \u00b7 Asia \u00b7 Americas & Poles",
+tagFr:"Vapeur, grands ouvrages civils, forages profonds, phares en mer et exp\u00e9ditions polaires",tagEn:"Steam works, deep wells, and polar voyages",
+poster:"media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
+imgs:["media/sujets/S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg","media/sujets/S-84/S84-09-famille-artisans-participe-taches-evapor.jpg",
+"media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg"],introFr:"Des pompes \u00e0 vapeur de Londres aux forages de bambou de Zigong, "
++"phares en mer et navires polaires, l\u2019ing\u00e9nierie relie les confins du globe.",introEn:"From London\u2019s steam pumping halls and Zigong\u2019s "
++"deep bamboo wells to rock lighthouses and polar ships, engineering reshaped cities and frontiers.",pillarsFr:[["1. Table & Alimentation","Conserves "
++"en fer-blanc, pain urbain, sel \u00e9vapor\u00e9 au gaz et rations polaires."],["2. Foyer, Chauffage & \u00c9clairage","Po\u00eales en fonte, charbon, "
++"lampes \u00e0 p\u00e9trole et lentilles de Fresnel."],["3. Chasse, P\u00eache & R\u00e9colte","Flottes hauturi\u00e8res, moissons m\u00e9canis\u00e9es "
++"et convois ferroviaires."],["4. Outils, Ing\u00e9nierie & Transport","Machines \u00e0 vapeur, pipelines de bambou, ponts-chevalets et plaques sur verre."],
+["5. V\u00eatements & Strates sociales","Ouvriers des fonderies, artisans sauniers, gardiens en cir\u00e9 huil\u00e9 et marins polaires."],
+["6. Rep\u00e8res anti-anachronisme","Aucun plastique moderne, aucun \u00e9clairage LED ou n\u00e9on ni soudure \u00e9lectrique au XIXe si\u00e8cle."]],
+pillarsEn:[["1. Food & Table","Soldered tin rations, urban bakeries, natural-gas evaporated salt, and polar provisions."],["2. Hearth, Heating & Light",
+"Cast-iron coal stoves, kerosene lamps, and Fresnel lighthouse optics."],["3. Hunting, Fishing & Harvest","Offshore fleets, mechanized harvests, rail."],
+["4. Tools, Engineering & Transport","Beam steam engines, bamboo pipelines, timber trestle bridges, and wet-plate cameras."],["5. Garments & Social Fabric",
+"Foundry crews, salt-boiling guilds, oilskin lighthouse keepers, and wool-clad explorers."],["6. Anti-Anachronism Guardrails","Zero modern plastics, "
++"zero LED lighting, and no electric arc welding in the 1800s."]]}];
+  window.peSelectAmbianceEra = function (idx) { activeIdx = idx; eraEpPage = 0; window.peRenderErasAmbiance(); };
+window.peStepEraEpisodes = function (d) { eraEpPage += d; window.peRenderErasAmbiance(); };
+window.peRenderErasAmbiance = function () { var mount = document.getElementById("eraPillsBar"); if (!mount) return;
+  var isEn = (typeof lang !== "undefined" && lang === "en"), g = function (i) { return document.getElementById(i); };
+  if (g("uiErasKicker")) g("uiErasKicker").textContent = isEn ? "Chronological Landmarks \u00b7 Material Life Codex"
+    : "Rep\u00e8res Chronologiques \u00b7 Codex de Vie Mat\u00e9rielle";
+  if (g("uiErasLabel")) g("uiErasLabel").textContent = isEn ? "Journey Through the Eras" : "Traverser les \u00c9poques";
+  if (g("uiErasDesc")) g("uiErasDesc").textContent = isEn ? "Choose an era to explore daily life and browse its video chronicles."
+    : "Choisissez une \u00e9poque pour explorer sa vie quotidienne et parcourir ses r\u00e9cits vid\u00e9o."; mount.className = "space-y-8";
+  var cardsHtml = '<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4">' + ERAS.map(function (it, idx) {
+    var on = (idx === activeIdx), b = on ? '<span class="px-2 py-0.5 rounded bg-[#8b261d] border border-[#fde68a] font-engraved '
+      + 'text-[8.5px] font-bold uppercase text-[#fbf4e4]">' + (isEn ? "Open" : "Ouvert") + '</span>' : '';
+    return '<article onclick="peSelectAmbianceEra(' + idx + ')" class="pe-vcard cursor-pointer group ' + (on ? 'pe-era-card-active'
+      : 'opacity-90 hover:opacity-100') + '"><img src="' + it.poster + '" alt="' + (isEn ? it.nameEn : it.nameFr) + '" loading="lazy"'
+      + ' class="pe-vmedia" /><div class="pe-vshade"></div><div class="absolute inset-x-0 top-0 p-3 flex items-center justify-between'
+      + ' gap-1.5 z-10"><span class="px-2 py-0.5 rounded bg-[#0e0906]/88 border border-[#dfc17b]/45 font-engraved text-[9px] uppercase'
+      + ' tracking-wider text-[#f6e0b3]">' + (isEn ? it.spanEn : it.spanFr) + '</span>' + b + '</div><div class="absolute inset-x-0'
+      + ' bottom-0 p-3.5 sm:p-4 space-y-1.5 z-10 text-left"><p class="font-engraved text-[9.5px] uppercase tracking-[0.16em] text-[#dfc17b]'
+      + ' truncate">' + (isEn ? it.regionBadgeEn : it.regionBadgeFr) + '</p><h3 class="font-engraved font-bold text-sm sm:text-base'
+      + ' text-[#fbf4e4] leading-snug">' + (isEn ? it.nameEn : it.nameFr) + '</h3><p class="font-editorial italic text-xs text-[#dfd0b5]'
+      + ' line-clamp-2 leading-snug">' + (isEn ? it.tagEn : it.tagFr) + '</p></div></article>'; }).join("") + '</div>';
+  var cur = ERAS[activeIdx] || ERAS[0], pillars = isEn ? cur.pillarsEn : cur.pillarsFr, thumbs = cur.imgs.map(function (s) {
+    return '<div class="relative aspect-[16/10] rounded-lg overflow-hidden border border-[#dfc17b]/35 bg-[#090604]"><img src="' + s
+      + '" alt="" loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" /></div>'; }).join("");
+  var pHtml = pillars.map(function (pr, pi) { var gd = (pi === 5); return '<div class="p-4 rounded-xl border space-y-1.5 '
+    + (gd ? 'bg-[#22110d]/92 border-[#e08b6b]/45' : 'bg-[#170f0a]/92 border-[#dfc17b]/25') + '"><div class="font-engraved text-[10.5px] '
+    + 'font-bold uppercase tracking-[0.18em] ' + (gd ? 'text-[#f8b49a]' : 'text-[#dfc17b]') + '">' + pr[0] + '</div><p class="font-editorial'
+    + ' text-[15px] text-[#efe3ce] leading-snug">' + pr[1] + '</p></div>'; }).join(""), allE = window.PE_LATEST_EPISODES || [], list = [];
+  allE.forEach(function (ep, i) { if (ep.year >= cur.yMin && ep.year <= cur.yMax) list.push({ ep: ep, idx: i }); });
+  list.sort(function (a, b) { return a.ep.year - b.ep.year; }); var rail = '';
+  if (list.length && typeof window.peBuildEpisodeCardHtml === 'function') { var PS = 4, tp = Math.max(1, Math.ceil(list.length / PS));
+    if (eraEpPage >= tp) eraEpPage = 0; if (eraEpPage < 0) eraEpPage = tp - 1; var st = eraEpPage * PS, sl = list.slice(st, st + PS);
+    var ind = (st + 1) + '\u2013' + Math.min(list.length, st + PS) + ' / ' + list.length; rail = '<div class="pt-5 border-t border-[#dfc17b]/25'
+      + ' space-y-4"><div class="flex flex-wrap items-center justify-between gap-3"><h4 class="font-engraved text-sm sm:text-base font-bold'
+      + ' uppercase tracking-[0.18em] text-[#f6e0b3]">' + (isEn ? 'Chronicles from This Era' : 'R\u00e9cits de cette \u00e9poque') + ' ('
+      + list.length + ')</h4><div class="pe-ep-nav-bar" style="margin:0"><button type="button" onclick="peStepEraEpisodes(-1)" class="pe-ep-arrow">'
+      + '\u2039</button><span class="pe-ep-page-ind">' + ind + '</span><button type="button" onclick="peStepEraEpisodes(1)" class="pe-ep-arrow">'
+      + '\u203a</button></div></div><div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">'
+      + sl.map(function (x) { return window.peBuildEpisodeCardHtml(x.ep, x.idx, isEn); }).join('') + '</div></div>'; }
+  mount.innerHTML = cardsHtml + '<div class="rounded-2xl bg-[#0e0906]/95 border border-[#dfc17b]/45 p-5 sm:p-8 shadow-2xl space-y-6">'
+    + '<div class="border-b border-[#dfc17b]/25 pb-4 space-y-1"><span class="font-engraved text-[11px] uppercase tracking-[0.24em] text-[#dfc17b]">'
+    + (isEn ? cur.spanEn : cur.spanFr) + ' \u00b7 ' + (isEn ? cur.regionBadgeEn : cur.regionBadgeFr) + '</span><h3 class="font-engraved text-2xl'
+    + ' sm:text-3xl font-bold text-[#fbf4e4]">' + (isEn ? cur.nameEn : cur.nameFr) + '</h3></div><p class="font-editorial text-lg sm:text-xl'
+    + ' text-[#efe3ce] leading-relaxed">' + (isEn ? cur.introEn : cur.introFr) + '</p><div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">'
+    + thumbs + '</div><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 pt-1">' + pHtml + '</div>' + rail + '</div>'; };
+function boot() { window.peRenderErasAmbiance(); window.renderTraverserCodexSection = window.peRenderErasAmbiance; var o = window.setLanguage;
+  if (typeof o === "function" && !o._peV3) { var w = function (l) { o(l); setTimeout(window.peRenderErasAmbiance, 25); }; w._peV3 = true; window.setLanguage = w; } }
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { setTimeout(boot, 140); }); else setTimeout(boot, 140);
+setTimeout(boot, 460); })();
