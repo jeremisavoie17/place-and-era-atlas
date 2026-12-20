@@ -15,19 +15,14 @@
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- D3.js & TopoJSON pour le Globe 3D Orthographique + Carte Régionale 2D Natural Earth -->
-  <script src="https://d3js.org/d3.v7.min.js"></script>
-  <script src="https://unpkg.com/topojson-client@3"></script>
-  <script src="https://unpkg.com/globe.gl@2.32.1/dist/globe.gl.min.js"></script>
-
   <!-- Polices de manuscrit ancien & typographie gravée -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Feuille de style séparée -->
-  <link rel="stylesheet" href="css/styles.css?v=20261219201125" />
-<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261219201125" /><!--PE_CSS_END-->
+  <link rel="stylesheet" href="css/styles.css?v=20261220144813" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220144813" /><!--PE_CSS_END-->
 
 <style id="pe-ux-carousel-earth">
 .pe-latest-wrap{position:relative;display:flex;align-items:center;gap:8px}
@@ -56,7 +51,6 @@
         <span id="uiHeaderSubtitle" class="hidden sm:block text-sm text-[#dfc17b] italic font-editorial tracking-wide">Un lieu · Une époque · Une trace</span>
       </div>
       <div class="flex items-center gap-5 sm:gap-7">
-        <a href="#globeSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavGlobeText">Le Globe</span></a>
         <a href="#erasSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavErasText">Époques & Collections</span></a>
         <!--PE_NAV_START--><a href="#interactiveQuizSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#dfc17b] hover:text-[#fbf4e4] transition-colors"><span id="uiNavQuizText">Quiz</span></a>
         <a href="#latestEpisodesSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavEpText">Épisodes</span></a>
@@ -76,7 +70,6 @@
     </div>
     <h1 class="font-engraved title-mature-gold text-5xl sm:text-7xl lg:text-[82px] font-bold tracking-[0.14em] leading-none">PLACE & ERA</h1>
     <p id="uiTagline" class="font-editorial italic text-xl sm:text-[26px] text-[#f6efe2] leading-[1.5] max-w-2xl mx-auto">Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.</p>
-    <input id="questionSearchInput" type="hidden" />
   </div>
   <div class="relative z-20 pb-5 text-center">
     <a href="#manuscriptSection" class="inline-flex flex-col items-center gap-1 text-[#dfc17b]/80 hover:text-[#fbf4e4]"><span class="font-engraved text-[10px] uppercase tracking-[0.28em]">Explorer l'Atlas</span><span class="text-xs">↓</span></a>
@@ -130,53 +123,7 @@
       <div id="globalToastText" class="bg-[#18110c] text-[#f7efe0] border border-[#dfc17b]/70 text-xs font-medium px-4 py-3 rounded-xl shadow-2xl"></div>
     </div>
 
-    <!-- ======================================================================
-         ACTE I : LE GRAND GLOBE TERRESTRE EN PLEIN ÉCRAN (ATMOSPHÈRE NOCTURNE)
-         ====================================================================== -->
-            <section id="globeSection" style="display:none !important" aria-hidden="true" class="hidden midnight-globe-section py-12 sm:py-16 px-4 sm:px-8 text-[#f7efe0]">
-      <div class="max-w-7xl mx-auto w-full space-y-6">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-[#dfc17b]/20 pb-4">
-          <div>
-            <p id="uiMapKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#dfc17b] font-semibold">Exploration Géographique</p>
-            <div class="flex flex-wrap items-center gap-3 mt-1">
-              <h2 id="uiMapTitle" class="font-engraved font-bold text-2xl sm:text-4xl tracking-wide text-[#fbf4e4]">Atlas Historique Mondial</h2>
-              <span id="mapModeBadge" class="px-2.5 py-0.5 bg-[#8b261d] border border-[#dfc17b]/50 text-[#f7efe0] text-[10px] uppercase tracking-widest font-engraved font-bold rounded-xs">Globe 3D</span>
-              <span id="activeYearHeaderBadge" class="px-2.5 py-0.5 bg-[#231912] border border-[#dfc17b]/40 text-[#dfc17b] text-[10px] uppercase tracking-widest font-engraved font-bold rounded-xs">Toutes les époques</span>
-            </div>
-          </div>
-          <p id="uiMapHint" class="font-editorial italic text-base sm:text-lg text-[#cbbca4]">Cliquez sur un continent pour ouvrir sa planche régionale, ou verrouillez une année à droite pour révéler ses archives</p>
-        </div>
-
-        <div id="peAtlasContinentBar" class="flex flex-wrap items-center gap-1.5 pt-1"></div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-          <div id="atlasViewport" class="lg:col-span-8 antique-globe-stage relative w-full h-[470px] sm:h-[580px] rounded-md overflow-hidden border border-[#dfc17b]/35 shadow-2xl">
-            <svg id="atlasSvg" viewBox="0 0 760 500" class="w-full h-full block"></svg>
-
-            <div class="absolute top-4 left-4 pointer-events-none flex flex-col gap-1">
-              <span id="globeZoomHintPill" class="hidden px-3 py-1 rounded-xs bg-[#140d08]/85 border border-[#dfc17b]/35 text-[10.5px] font-engraved uppercase tracking-[0.16em] text-[#dfc17b]">Vue Continentale · Cliquez sur un chiffre pour zoomer</span>
-            </div>
-
-            <div class="absolute top-4 right-4 flex items-center gap-1.5">
-              <button id="backToGlobeBtn" onclick="switchToGlobeMode()" class="hidden brass-label-plaque px-3 h-9 rounded-xs font-engraved text-[11px] font-bold hover:border-[#dfc17b]">Globe 3D</button>
-              <button onclick="resetGlobeOverview()" title="Vue d'ensemble des continents" class="brass-label-plaque px-2.5 h-9 rounded-xs font-engraved text-[10px] font-bold hover:border-[#dfc17b]">Vue Monde</button>
-              <button onclick="adjustAtlasZoom(1.32)" aria-label="Zoomer" class="brass-label-plaque w-9 h-9 rounded-xs font-bold text-base hover:border-[#dfc17b]">+</button>
-              <button onclick="adjustAtlasZoom(0.76)" aria-label="Dézoomer" class="brass-label-plaque w-9 h-9 rounded-xs font-bold text-base hover:border-[#dfc17b]">−</button>
-            </div>
-
-            <div class="absolute bottom-4 left-4 right-4 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
-              <span id="mapActiveBadge" class="brass-label-plaque px-3.5 py-1.5 rounded-xs text-xs font-semibold truncate max-w-full">Villa d'Este · 1550</span>
-              <button id="toggleRegionalBtn" onclick="toggleRegional2DView()" class="pointer-events-auto ivory-pill px-3.5 py-1.5 rounded-xs font-engraved text-[11px] font-bold">Carte 2D</button>
-            </div>
-            <div class="mt-2 flex flex-wrap gap-3 text-[11px] font-engraved text-[#dfd0b2]"><span><strong class="text-[#e05a47]">▲</strong> Cités</span><span><strong class="text-[#dfc17b]">◎</strong> Procédés</span><span><strong class="text-[#d89b3c]">➤</strong> Routes</span><span><strong class="text-[#b88644]">◆</strong> Lieux oubliés</span></div>
-          </div>
-
-          
-        </div>
-
-        
-      </div>
-    </section>
+    <!-- Globe 3D / Cartes 2D retires pour alleger le chargement (~1.7 Mo economises) -->
 
 <!-- ======================================================================
          SÉPARATEUR VIVANT : LA VIDÉO DU LIVRE ANCIEN QUI S'OUVRE (PLEINE LARGEUR)
@@ -184,123 +131,36 @@
     <!-- ======================================================================
          ACTE II : LE GRAND MANUSCRIT OUVERT EN DOUBLE PAGE (RELIURE CUIR)
          ====================================================================== -->
-                    <main id="manuscriptSection" class="desk-wood-section py-10 sm:py-14 px-1 sm:px-3 overflow-hidden">
-
-      <div class="max-w-7xl mx-auto px-3 mb-3 flex justify-center">
-        <div id="bookTabBar" class="external-book-tabs book-tab-bar inline-flex flex-wrap items-center justify-center gap-2 px-3 py-2 rounded-xs" role="tablist">
-          <button id="tabBtnStory" onclick="switchDossierTab('story')" role="tab" class="brass-tab-active">
-            <span id="uiTabStory">L'Épisode & Récit</span>
-          </button>
-          <button id="tabBtnGames" onclick="switchDossierTab('games')" role="tab" class="brass-tab">
-            <span id="uiTabGames">Puzzle</span>
-          </button>
-          <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab" class="brass-tab">
-            <span id="uiTabQuiz">Quiz</span>
-          </button>
-          
-          <button id="tabBtnStrata" onclick="switchDossierTab('strata')" role="tab" class="brass-tab"><span id="uiTabStrata">⏳ L'Époque & Ses Gens</span></button>
-          <button id="tabBtnIndex" onclick="switchDossierTab('index')" role="tab" class="brass-tab"><span id="uiTabIndex">☰ Sommaire</span></button>
+                    <main id="manuscriptSection" class="desk-wood-section py-8 sm:py-12 px-1 sm:px-3 overflow-x-hidden">
+      <div id="peManuscriptChronoBar" class="pe-book-clasp-mount">
+        <div id="peChronoDock">
+          <aside id="chronoSection"></aside>
         </div>
       </div>
 
-            <div id="peManuscriptChronoBar" class="max-w-3xl mx-auto px-3 mb-3"><div id="peChronoDock" class="max-w-xl mx-auto"><aside id="chronoSection" class="lg:col-span-4 cabinet-panel rounded-md p-5 flex flex-col justify-between gap-4 border border-[#dfc17b]/35">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between border-b border-[#dfc17b]/25 pb-2">
-                <span class="font-engraved text-[10.5px] uppercase tracking-[0.24em] text-[#dfc17b] font-bold">Serrure des Siècles</span>
-                <button type="button" onclick="clearYearFilter()" id="resetYearBtn" class="text-[9.5px] font-engraved uppercase tracking-[0.18em] text-[#cbbca4] hover:text-[#dfc17b] cursor-pointer">❖ Tout déverrouiller</button>
-              </div>
-
-              <div class="cryptex-vault-frame rounded-md p-4 space-y-3">
-                <span class="cryptex-corner-rivet" style="top:7px;left:7px"></span>
-                <span class="cryptex-corner-rivet" style="top:7px;right:7px"></span>
-                <span class="cryptex-corner-rivet" style="bottom:7px;left:7px"></span>
-                <span class="cryptex-corner-rivet" style="bottom:7px;right:7px"></span>
-
-                <div class="text-center space-y-0.5">
-                  <p id="chronoEraSubLabel" class="font-engraved text-[9.5px] uppercase tracking-[0.26em] text-[#dfc17b]">Toutes les Archives du Monde</p>
-                  <p id="chronoWindowHint" class="font-editorial italic text-xs text-[#cbbca4]">Tournez les tambours de laiton pour verrouiller une année</p>
-                </div>
-
-                <div class="cryptex-brass-housing">
-                  <div class="cryptex-window-slot">
-                    <div class="cryptex-sightline"></div>
-                    <div class="grid grid-cols-5 gap-1.5 relative z-10">
-                      <div class="flex flex-col items-center gap-1 select-none">
-                        <button type="button" onclick="spinCryptexEra()" class="cryptex-step-btn" title="Changer Avant / Après J.-C.">▲</button>
-                        <div onwheel="wheelCryptexEra(event)" onclick="spinCryptexEra()" class="cryptex-drum-wheel cryptex-drum-era" title="Ère : Avant J.-C. ou An de grâce">
-                          <span id="drumEraPrev" class="cryptex-drum-prev">AV.</span>
-                          <span id="drumEraVal" class="cryptex-drum-active">ÈRE</span>
-                          <span id="drumEraNext" class="cryptex-drum-next">AN</span>
-                        </div>
-                        <button type="button" onclick="spinCryptexEra()" class="cryptex-step-btn">▼</button>
-                      </div>
-                      <div class="flex flex-col items-center gap-1 select-none">
-                        <button type="button" onclick="spinCryptexDigit(0, 1)" class="cryptex-step-btn">▲</button>
-                        <div onwheel="wheelCryptexDigit(event, 0)" class="cryptex-drum-wheel" id="drumWheel0">
-                          <span id="drumD0Prev" class="cryptex-drum-prev">0</span>
-                          <span id="drumD0Val" class="cryptex-drum-active">✦</span>
-                          <span id="drumD0Next" class="cryptex-drum-next">2</span>
-                        </div>
-                        <button type="button" onclick="spinCryptexDigit(0, -1)" class="cryptex-step-btn">▼</button>
-                      </div>
-                      <div class="flex flex-col items-center gap-1 select-none">
-                        <button type="button" onclick="spinCryptexDigit(1, 1)" class="cryptex-step-btn">▲</button>
-                        <div onwheel="wheelCryptexDigit(event, 1)" class="cryptex-drum-wheel" id="drumWheel1">
-                          <span id="drumD1Prev" class="cryptex-drum-prev">4</span>
-                          <span id="drumD1Val" class="cryptex-drum-active">✦</span>
-                          <span id="drumD1Next" class="cryptex-drum-next">6</span>
-                        </div>
-                        <button type="button" onclick="spinCryptexDigit(1, -1)" class="cryptex-step-btn">▼</button>
-                      </div>
-                      <div class="flex flex-col items-center gap-1 select-none">
-                        <button type="button" onclick="spinCryptexDigit(2, 1)" class="cryptex-step-btn">▲</button>
-                        <div onwheel="wheelCryptexDigit(event, 2)" class="cryptex-drum-wheel" id="drumWheel2">
-                          <span id="drumD2Prev" class="cryptex-drum-prev">7</span>
-                          <span id="drumD2Val" class="cryptex-drum-active">✦</span>
-                          <span id="drumD2Next" class="cryptex-drum-next">9</span>
-                        </div>
-                        <button type="button" onclick="spinCryptexDigit(2, -1)" class="cryptex-step-btn">▼</button>
-                      </div>
-                      <div class="flex flex-col items-center gap-1 select-none">
-                        <button type="button" onclick="spinCryptexDigit(3, 1)" class="cryptex-step-btn">▲</button>
-                        <div onwheel="wheelCryptexDigit(event, 3)" class="cryptex-drum-wheel" id="drumWheel3">
-                          <span id="drumD3Prev" class="cryptex-drum-prev">0</span>
-                          <span id="drumD3Val" class="cryptex-drum-active">✦</span>
-                          <span id="drumD3Next" class="cryptex-drum-next">2</span>
-                        </div>
-                        <button type="button" onclick="spinCryptexDigit(3, -1)" class="cryptex-step-btn">▼</button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="grid grid-cols-12 gap-2 pt-0.5">
-                  <button type="button" onclick="spinRandomYearAndPlace()" class="col-span-7 bg-gradient-to-b from-[#7c2219] to-[#4d120c] hover:from-[#962a20] hover:to-[#611710] border border-[#dfc17b]/65 text-[#fbf4e4] h-8 rounded-xs font-engraved text-[9.5px] uppercase tracking-[0.16em] font-bold cursor-pointer shadow-md transition-all">✦ Combinaison Secrète</button>
-                  <input id="chronoYearInput" type="number" min="-9999" max="2025" placeholder="An (1740)" onkeydown="if(event.key==='Enter') applyTypedYear(this.value)" onchange="applyTypedYear(this.value)" class="col-span-5 bg-[#120b06] border border-[#a67c37]/55 rounded-xs px-2 h-8 text-center font-engraved text-[11px] text-[#dfc17b] placeholder-[#cbbca4]/45 focus:outline-none focus:border-[#dfc17b]" />
-                </div>
-              </div>
-            </div>
-
-            <div class="space-y-2 flex-1 flex flex-col min-h-0">
-              <div class="flex items-center justify-between text-[10px] font-engraved uppercase tracking-[0.2em] text-[#cbbca4]">
-                <span>Archives Révélées</span>
-                <span id="globeStopsCount" class="text-[#dfc17b]">16 lieux</span>
-              </div>
-              <div id="globeCollectionStops" class="atlas-scroll space-y-2 overflow-y-auto max-h-[195px] pr-1"></div>
-            </div>
-          </aside></div></div>
-      <div id="bookNavRibbon" class="max-w-5xl mx-auto px-4 mb-2.5 flex flex-wrap items-center justify-between gap-2 text-[10.5px] font-engraved uppercase tracking-[0.18em] text-[#dfc17b]">
-        <div class="flex items-center gap-2">
-          <span id="bookSeqLabel">Fil Chronologique · Récit 1 / 6</span>
-          <button type="button" onclick="toggleBookOrderMode()" id="bookOrderModeBtn" class="px-2 py-0.5 rounded-xs bg-[#1b120b] border border-[#dfc17b]/40 text-[#fbf4e4] hover:border-[#dfc17b] cursor-pointer text-[9.5px]">Ordre : Chronologique</button>
-        </div>
-        <div class="flex items-center gap-3">
-          <button type="button" onclick="switchDossierTab('strata')" class="hover:text-[#fbf4e4] underline cursor-pointer">⏳ Lire sur l'époque</button>
-          <button type="button" onclick="switchDossierTab('index')" class="hover:text-[#fbf4e4] underline cursor-pointer">☰ Aller au Sommaire</button>
-        </div>
+      <div id="bookNavRibbon" class="hidden">
+        <span id="bookSeqLabel"></span>
+        <button type="button" id="bookOrderModeBtn" onclick="toggleBookOrderMode()"></button>
       </div>
 
-            <div class="real-book-stage relative pt-3">
+      <div class="real-book-stage relative mx-auto">
+        <div id="bookTabBar" class="pe-fore-edge-tabs book-tab-bar" role="tablist" aria-label="Sections du manuscrit">
+          <button id="tabBtnIndex" onclick="switchDossierTab('index')" role="tab" class="brass-tab" title="Table des matières (120 escales)">
+            <span class="pe-tab-notch">☰</span><span id="uiTabIndex">Sommaire</span>
+          </button>
+          <button id="tabBtnStory" onclick="switchDossierTab('story')" role="tab" class="brass-tab-active" title="Lire le récit et voir le film">
+            <span class="pe-tab-notch">✦</span><span id="uiTabStory">Récit</span>
+          </button>
+          <button id="tabBtnStrata" onclick="switchDossierTab('strata')" role="tab" class="brass-tab" title="Vie quotidienne, alimentation, outils et habitants">
+            <span class="pe-tab-notch">⏳</span><span id="uiTabStrata">Époque</span>
+          </button>
+          <button id="tabBtnGames" onclick="switchDossierTab('games')" role="tab" class="brass-tab" title="Assembler le puzzle d'observation">
+            <span class="pe-tab-notch">❖</span><span id="uiTabGames">Puzzle</span>
+          </button>
+          <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab" class="brass-tab" title="Quiz de l'escale">
+            <span class="pe-tab-notch">★</span><span id="uiTabQuiz">Quiz</span>
+          </button>
+        </div>
         <div id="book-PhysicalRibbons" class="book-ribbons-dock">
           <button type="button" onclick="switchDossierTab('index')" id="ribbonIndexBtn" class="book-silk-ribbon ribbon-crimson" title="Ouvrir la Table des Matières">
             <span>☰ Sommaire & Index</span>
@@ -530,7 +390,7 @@
 
   <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
       <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261213c" type="video/mp4" />
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220144813" type="video/mp4" />
         <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
       </video>
       <div class="pe-hearth-backdrop absolute inset-0 z-10 pointer-events-none"></div>
@@ -553,7 +413,7 @@
         <div class="max-w-3xl mx-auto text-center space-y-2.5">
           <p id="uiEpKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">Nouveautés Vidéo · Cinémathèque Verticale 9:16</p>
           <h2 id="uiEpTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4]">Nos Derniers Épisodes</h2>
-          <p id="uiEpDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">Découvrez nos dernières capsules en format vertical 9:16 natif (plein écran sur mobile, galerie côte à côte sur ordinateur) et plongez directement à leur année sur le Globe.</p>
+          <p id="uiEpDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">Découvrez nos dernières capsules en format vertical 9:16 natif (plein écran sur mobile, galerie côte à côte sur ordinateur) et explorez leur fiche d’archive complète.</p>
         </div>
         <div id="peEpisodesMount"></div>
       </div>
@@ -594,7 +454,7 @@
         <div class="max-w-3xl mx-auto text-center space-y-2.5">
           <p id="uiCardsQuizKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">Cartes d’Époque Interactives · Mémoire &amp; Observation</p>
           <h2 id="uiQuizTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4]">Défiez Vos Repères Historiques</h2>
-          <p id="uiQuizDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">Choisissez un palier d’observation, une région (Acadie, Premières Nations, Canada, Europe, Asie) ou une époque. Chaque carte possède son son, ses explications et son point exact sur le Globe 3D.</p>
+          <p id="uiQuizDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">Choisissez un palier d’observation, une région (Acadie, Premières Nations, Canada, Europe, Asie) ou une époque. Chaque carte possède son son, ses explications et son lien direct vers l’archive du lieu.</p>
         </div>
         <div id="peQuizAppMount"></div>
       </div>
@@ -620,15 +480,15 @@
               <span id="uiCollectionsKicker" class="font-engraved text-[10.5px] uppercase tracking-[0.24em] text-[#dfc17b] font-bold">Catégories & Collections de l'Atlas</span>
               <span id="uiCollectionsLabel" class="hidden">Collections</span>
             </div>
-            <span class="font-editorial italic text-sm text-[#cbbca4]">Filtrez les pastilles du globe par thématique</span>
+            <span class="font-editorial italic text-sm text-[#cbbca4]">Filtrez les 120 escales par grande thématique</span>
           </div>
           <div id="collectionPillsBar" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5"></div>
         </div>
 <div class="space-y-4 bg-[#18110c]/90 border border-[#dfc17b]/25 rounded-2xl p-4 sm:p-5">
             <div class="flex flex-wrap items-center justify-between gap-3">
               <div class="inline-flex rounded-full bg-[#0c0806] p-1 border border-[#dfc17b]/40">
-                <button type="button" id="scopeBtnAll87" onclick="setDirectoryScope('all87')" class="px-4 py-2 rounded-full text-xs font-engraved font-bold bg-[#dfc17b] text-[#140d08]">Toute la Banque (116)</button>
-                <button type="button" id="scopeBtnGlobe" onclick="setDirectoryScope('globe')" class="px-4 py-2 rounded-full text-xs font-engraved font-bold text-[#f7efe0] hover:text-[#dfc17b]">Escales du Globe (16)</button>
+                <button type="button" id="scopeBtnAll87" onclick="setDirectoryScope('all87')" class="px-4 py-2 rounded-full text-xs font-engraved font-bold bg-[#dfc17b] text-[#140d08]">Tout l’Atlas (120)</button>
+                <button type="button" id="scopeBtnGlobe" onclick="setDirectoryScope('globe')" class="px-4 py-2 rounded-full text-xs font-engraved font-bold text-[#f7efe0] hover:text-[#dfc17b]">Grands Récits (16)</button>
               </div>
               <div class="flex items-center gap-3 flex-1 sm:max-w-xs">
                 <input type="text" oninput="handleDirectoryFilterSearch(this.value)" placeholder="Filtrer les 120 escales (ex: Pompéi, sel, Maya…)" class="w-full px-3.5 py-2 rounded-full bg-[#0c0806] border border-[#dfc17b]/35 text-xs text-[#fbf4e4] placeholder:text-[#bfa988] focus:outline-none focus:border-[#dfc17b]" />
@@ -709,23 +569,21 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261220101046"></script>
-  <script src="js/app.js?v=20261220ux"></script>
-  <script src="js/banque-bridge.js?v=20261220ux"></script>
-  <script src="js/affiliate-cabinet.js?v=20261219201125"></script>
-  <script src="js/chrono-globe.js?v=20261220ux"></script>
-  <script src="js/antique-globe-canvas.js?v=20261220ux"></script>
-  <script src="js/book-strata.js?v=20261220101046"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261219201125"></script>
-<script src="js/pascaline-chrono.js?v=20261220ux"></script>
+  <script src="js/data.js?v=20261220144813"></script>
+  <script src="js/app.js?v=20261220144813"></script>
+  <script src="js/banque-bridge.js?v=20261220144813"></script>
+  <script src="js/affiliate-cabinet.js?v=20261220144813"></script>
+  <script src="js/book-strata.js?v=20261220144813"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261220144813"></script>
+<script src="js/pascaline-chrono.js?v=20261220144813"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=20261219201125"></script>
-  <script src="js/quiz-bank.js?v=20261219201125"></script>
-  <script src="js/quiz-engine.js?v=20261219201125"></script>
-  <script src="js/latest-episodes.js?v=20261220ux"></script>
+  <script src="js/eras-ambiance.js?v=20261220144813"></script>
+  <script src="js/quiz-bank.js?v=20261220144813"></script>
+  <script src="js/quiz-engine.js?v=20261220144813"></script>
+  <script src="js/latest-episodes.js?v=20261220144813"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261220ux"></script>
-  <script src="js/escale-links.js?v=20261219201125"></script>
-<script src="js/pe-ux-controls.js?v=20261220ux"></script>
+  <script src="js/escale-slugs.js?v=20261220144813"></script>
+  <script src="js/escale-links.js?v=20261220144813"></script>
+<script src="js/pe-ux-controls.js?v=20261220144813"></script>
 </body>
 </html>

@@ -716,7 +716,7 @@ const UI_STRINGS = {
     gazetteTitle: 'Recevez les Prochaines Escales & Chroniques Illustr\u00e9es',
     gazetteDesc: "Chaque semaine, recevez dans votre bo\u00eete courriel une nouvelle chronique illustr\u00e9e, ses rep\u00e8res d\u2019\u00e9poque et ses d\u00e9couvertes documentaires.",
     gazettePlaceholder: 'Votre adresse courriel…',
-    gazetteBtn: "S'abonner à la Gazette",
+    gazetteBtn: "Sceller",
     dirKicker: 'Répertoire des Chroniques & Votes du Public',
     dirTitle: "Toutes les Escales de l'Atlas",
     dirDesc: 'Soutenez avec un cœur (\u2665) les lieux qui vous fascinent le plus : vos votes guident nos prochaines productions documentaires.'

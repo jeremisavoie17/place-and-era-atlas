@@ -25,7 +25,7 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       pillarsFr: [
         ["1. Table & Alimentation", "Galettes d\u2019orge sur pierre chaude, saumon et anguille fum\u00e9s, coquillages (patelles), gibier et cuisson par pierres br\u00fblantes plong\u00e9es dans des r\u00e9cipients."],
         ["2. Foyer, Chauffage & \u00c9clairage", "Foyer central carr\u00e9 bord\u00e9 de dalles aliment\u00e9 \u00e0 la tourbe, aux algues s\u00e9ch\u00e9es ou au bois flott\u00e9 ; lampes en pierre creus\u00e9e \u00e0 graisse animale."],
-        ["3. Chasse, P\u00eache & R\u00e9colte", "Barrages de pieux tress\u00e9s dans les rivi\u00e8res, fo\u00ebnes en os, lignes lest\u00e9es en pierre, cueillette saisonni\u00e8re et premiers troupeaux d\u2019orge et moutons."],
+        ["3. Chasse, P\u00eache & R\u00e9colte", "Barrages de pieux tress\u00e9s dans les rivi\u00e8res, fo\u00ebnes en os, lignes lest\u00e9es en pierre, cueillette saisonni\u00e8re et premiers champs d’orge et troupeaux de moutons."],
         ["4. Outils, Ing\u00e9nierie & Transport", "Pics en bois de cervid\u00e9, herminettes de pierre polie, silex taill\u00e9, premiers alliages cuivre-\u00e9tain, pirogues et canots d\u2019\u00e9corce ou de peaux."],
         ["5. V\u00eatements & Strates sociales", "Peaux cousues \u00e0 l\u2019aiguille d\u2019os et au tendon, fibres v\u00e9g\u00e9tales tress\u00e9es, parures en os et ocre rouge ; entraide communautaire interg\u00e9n\u00e9rationnelle."],
         ["6. Rep\u00e8res anti-anachronisme", "Aucun outil en fer ou acier, aucune chemin\u00e9e ma\u00e7onn\u00e9e en brique, aucune vitre aux ouvertures ni roue cercl\u00e9e de m\u00e9tal."]

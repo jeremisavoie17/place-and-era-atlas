@@ -15,13 +15,13 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/EP-01/EP01-01-cette-medaille-bronze-commemore-cardinal.jpg",
         "r2Url": "media/sujets/EP-01/EP01-01-cette-medaille-bronze-commemore-cardinal.jpg",
-        "code": "01 · Cette médaille",
+        "code": "01 · Médaille de bronze",
         "fileName": "EP01-01-cette-medaille-bronze-commemore-cardinal.jpg",
         "featured": false,
         "stage": "1 - Carte & Site au depart",
         "pixelType": "Schema/Carte 2D",
         "labelFr": "Cette médaille de bronze commémore le cardinal Hippolyte d'Este, commanditaire visionnaire du domaine de Tivoli.",
-        "labelEn": "This bronze medal commemorates Cardinal Ippolito d'Este, visionary patron of the Tivoli estate."
+        "labelEn": "Steep Slope of Tivoli (1550)"
       },
       {
         "driveId": "media/sujets/EP-01/EP01-02-carte-ancienne-italie-ortelius-1579.jpg",
@@ -46,20 +46,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The steep slope of Tivoli before the gardens"
       },
       {
-        "driveId": "media/sujets/EP-01/EP01-04-cardinal-commanditaire-contemple-relief.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-04-cardinal-commanditaire-contemple-relief.jpg",
-        "code": "04 · Cardinal et comman.",
-        "fileName": "EP01-04-cardinal-commanditaire-contemple-relief.jpg",
-        "featured": false,
-        "stage": "2 - Personnages & Visionnaires",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Le cardinal et commanditaire contemple le relief abrupt de Tivoli dans le Latium avant l'aménagement monumental des jardins de Tivoli.",
-        "labelEn": "The cardinal and patron contemplates the steep terrain of Tivoli in Latium before the monumental landscaping of the Tivoli gardens."
-      },
-      {
         "driveId": "media/sujets/EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg",
         "r2Url": "media/sujets/EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg",
-        "code": "05 · Cardinal face",
+        "code": "04 · Cardinal face",
         "fileName": "EP01-05-cardinal-face-relief-abrupt-1550.jpg",
         "featured": false,
         "stage": "2 - Personnages & Visionnaires",
@@ -70,7 +59,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/EP-01/EP01-06-pirro-ligorio-architecte-hydraulicien.jpg",
         "r2Url": "media/sujets/EP-01/EP01-06-pirro-ligorio-architecte-hydraulicien.jpg",
-        "code": "06 · Pirro Ligorio, arc.",
+        "code": "05 · Pirro Ligorio, arc.",
         "fileName": "EP01-06-pirro-ligorio-architecte-hydraulicien.jpg",
         "featured": false,
         "stage": "2 - Personnages & Visionnaires",
@@ -79,15 +68,26 @@ const BANQUE_SUJETS = [
         "labelEn": "Pirro Ligorio, hydraulic architect"
       },
       {
-        "driveId": "media/sujets/EP-01/EP01-07-medaille-hippolyte-ii-este-1538.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-07-medaille-hippolyte-ii-este-1538.jpg",
-        "code": "07 · Médaille d'Hippoly.",
-        "fileName": "EP01-07-medaille-hippolyte-ii-este-1538.jpg",
+        "driveId": "media/sujets/EP-01/EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
+        "r2Url": "media/sujets/EP-01/EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
+        "code": "06 · Visite du chantier",
+        "fileName": "EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
         "featured": false,
         "stage": "2 - Personnages & Visionnaires",
-        "pixelType": "Archive >100 ans",
-        "labelFr": "Médaille d'Hippolyte II d'Este (1538)",
-        "labelEn": "Medal of Ippolito II d'Este (1538)"
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Visite du chantier de la Villa d'Este par l'architecte Pirro Ligorio et le commanditaire.",
+        "labelEn": "Inspection of the Villa d'Este construction site by the architect Pirro Ligorio and the patron."
+      },
+      {
+        "driveId": "media/sujets/EP-01/EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
+        "r2Url": "media/sujets/EP-01/EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
+        "code": "07 · Architecte Pirro L.",
+        "fileName": "EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
+        "featured": false,
+        "stage": "2 - Personnages & Visionnaires",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L'architecte Pirro Ligorio examine la topographie de la vallée avant les grands travaux de la villa.",
+        "labelEn": "Grand Jets Powered by Gravity Alone"
       },
       {
         "driveId": "media/sujets/EP-01/EP01-08-chantier-construction-villa-este-xvie-si.jpg",
@@ -101,48 +101,48 @@ const BANQUE_SUJETS = [
         "labelEn": "Construction site of the Villa d'Este in the 16th century with stonemasons and a crane."
       },
       {
-        "driveId": "media/sujets/EP-01/EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
-        "code": "09 · Visite du chantier",
-        "fileName": "EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
+        "driveId": "media/sujets/EP-01/EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
+        "r2Url": "media/sujets/EP-01/EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
+        "code": "09 · Grands travaux",
+        "fileName": "EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Visite du chantier de la Villa d'Este par l'architecte Pirro Ligorio et le commanditaire.",
-        "labelEn": "Inspection of the Villa d'Este construction site by the architect Pirro Ligorio and the patron."
+        "labelFr": "Grands travaux de terrassement et de maçonnerie pour façonner les superbes jardins en terrasses de la villa.",
+        "labelEn": "Major earthmoving and masonry works to shape the superb terraced gardens of the villa."
       },
       {
-        "driveId": "media/sujets/EP-01/EP01-10-transport-fluvial-blocs-travertin-tivoli.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-10-transport-fluvial-blocs-travertin-tivoli.jpg",
-        "code": "10 · Transport fluvial",
-        "fileName": "EP01-10-transport-fluvial-blocs-travertin-tivoli.jpg",
+        "driveId": "media/sujets/EP-01/EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
+        "r2Url": "media/sujets/EP-01/EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
+        "code": "10 · Percement et étaya.",
+        "fileName": "EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Transport fluvial de blocs de travertin de Tivoli au port de Ponte Lucano sous la Renaissance.",
-        "labelEn": "River transport of travertine blocks from Tivoli to the port of Ponte Lucano during the Renaissance."
+        "labelFr": "Percement et étayage du tunnel souterrain destiné à alimenter les futures fontaines de la propriété.",
+        "labelEn": "Excavation and shoring of the underground tunnel intended to supply the future fountains of the estate."
+      },
+      {
+        "driveId": "media/sujets/EP-01/EP01-20-pose-scellement-mortier-canalisations-te.jpg",
+        "r2Url": "media/sujets/EP-01/EP01-20-pose-scellement-mortier-canalisations-te.jpg",
+        "code": "11 · Pose et scellement",
+        "fileName": "EP01-20-pose-scellement-mortier-canalisations-te.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pose et scellement au mortier des canalisations en terre cuite pour le réseau hydraulique des jardins.",
+        "labelEn": "Installation and mortar sealing of the terracotta pipes for the garden's hydraulic network."
       },
       {
         "driveId": "media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
         "r2Url": "media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
-        "code": "11 · ★ Allée des Cent",
+        "code": "12 · ★ Allée des Cent",
         "fileName": "EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "L'allée des Cent Fontaines illustre l'ingéniosité hydraulique de la Renaissance italienne alimentée par simple gravité.",
-        "labelEn": "L'allée des Cent Fontaines illustre l'ingéniosité hydraulique de la Renaissance italienne alimentée par simple gravité."
-      },
-      {
-        "driveId": "media/sujets/EP-01/EP01-12-allee-cent-fontaines-renaissance.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-12-allee-cent-fontaines-renaissance.jpg",
-        "code": "12 · Allée des Cent",
-        "fileName": "EP01-12-allee-cent-fontaines-renaissance.jpg",
-        "featured": false,
-        "stage": "4 - Resultat final acheve",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "L'Allée des Cent Fontaines à la Renaissance",
-        "labelEn": "The Avenue of the Hundred Fountains during the Renaissance"
+        "labelEn": "Alley of a Hundred Fountains"
       },
       {
         "driveId": "media/sujets/EP-01/EP01-13-grands-jets-alimentes-seule-gravite.jpg",
@@ -156,9 +156,20 @@ const BANQUE_SUJETS = [
         "labelEn": "The grand jets supplied by gravity alone"
       },
       {
+        "driveId": "media/sujets/EP-01/EP01-12-allee-cent-fontaines-renaissance.jpg",
+        "r2Url": "media/sujets/EP-01/EP01-12-allee-cent-fontaines-renaissance.jpg",
+        "code": "14 · Allée des Cent",
+        "fileName": "EP01-12-allee-cent-fontaines-renaissance.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "L'Allée des Cent Fontaines à la Renaissance",
+        "labelEn": "The Avenue of the Hundred Fountains during the Renaissance"
+      },
+      {
         "driveId": "media/sujets/EP-01/EP01-14-gravure-jardins-etienne-duperac-1573.jpg",
         "r2Url": "media/sujets/EP-01/EP01-14-gravure-jardins-etienne-duperac-1573.jpg",
-        "code": "14 · Gravure des jardins",
+        "code": "15 · Gravure des jardins",
         "fileName": "EP01-14-gravure-jardins-etienne-duperac-1573.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
@@ -167,119 +178,31 @@ const BANQUE_SUJETS = [
         "labelEn": "Engraving of the gardens by Étienne Dupérac (1573)"
       },
       {
-        "driveId": "media/sujets/EP-01/EP01-15-carte-topographique-geographique-ancienn.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-15-carte-topographique-geographique-ancienn.jpg",
-        "code": "15 · Carte topographique",
-        "fileName": "EP01-15-carte-topographique-geographique-ancienn.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Carte topographique et géographique ancienne de l'Italie datant du seizième siècle pour replacer le site.",
-        "labelEn": "Ancient topographical and geographical map of Italy dating from the sixteenth century to set the site in context."
-      },
-      {
-        "driveId": "media/sujets/EP-01/EP01-16-ce-portrait-epoque-represente-architecte.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-16-ce-portrait-epoque-represente-architecte.jpg",
-        "code": "16 · Ce portrait d'époq.",
-        "fileName": "EP01-16-ce-portrait-epoque-represente-architecte.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Ce portrait d'époque représente l'architecte Pirro Ligorio, concepteur visionnaire des fontaines et jardins.",
-        "labelEn": "This period portrait depicts the architect Pirro Ligorio, visionary designer of the fountains and gardens."
-      },
-      {
-        "driveId": "media/sujets/EP-01/EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
-        "code": "17 · Architecte Pirro L.",
-        "fileName": "EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "L'architecte Pirro Ligorio examine la topographie de la vallée avant les grands travaux de la villa.",
-        "labelEn": "The architect Pirro Ligorio examines the topography of the valley before the major works of the villa."
-      },
-      {
-        "driveId": "media/sujets/EP-01/EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
-        "code": "18 · Grands travaux",
-        "fileName": "EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Grands travaux de terrassement et de maçonnerie pour façonner les superbes jardins en terrasses de la villa.",
-        "labelEn": "Major earthmoving and masonry works to shape the superb terraced gardens of the villa."
-      },
-      {
-        "driveId": "media/sujets/EP-01/EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
-        "code": "19 · Percement et étaya.",
-        "fileName": "EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Percement et étayage du tunnel souterrain destiné à alimenter les futures fontaines de la propriété.",
-        "labelEn": "Excavation and shoring of the underground tunnel intended to supply the future fountains of the estate."
-      },
-      {
-        "driveId": "media/sujets/EP-01/EP01-20-pose-scellement-mortier-canalisations-te.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-20-pose-scellement-mortier-canalisations-te.jpg",
-        "code": "20 · Pose et scellement",
-        "fileName": "EP01-20-pose-scellement-mortier-canalisations-te.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Pose et scellement au mortier des canalisations en terre cuite pour le réseau hydraulique des jardins.",
-        "labelEn": "Installation and mortar sealing of the terracotta pipes for the garden's hydraulic network."
-      },
-      {
-        "driveId": "media/sujets/EP-01/EP01-21-dames-cour-tenue-renaissance-se-promenen.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-21-dames-cour-tenue-renaissance-se-promenen.jpg",
-        "code": "21 · Des dames",
-        "fileName": "EP01-21-dames-cour-tenue-renaissance-se-promenen.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Des dames de la cour en tenue de la Renaissance se promènent dans les magnifiques jardins de Tivoli.",
-        "labelEn": "Court ladies in Renaissance attire stroll through the magnificent gardens of Tivoli."
-      },
-      {
-        "driveId": "media/sujets/EP-01/EP01-22-eau-limpide-jaillissant-vasque-sculptee.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-22-eau-limpide-jaillissant-vasque-sculptee.jpg",
-        "code": "22 · Eau limpide jailli.",
-        "fileName": "EP01-22-eau-limpide-jaillissant-vasque-sculptee.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Eau limpide jaillissant d'une vasque sculptée en pierre de taille selon les techniques hydrauliques d'époque.",
-        "labelEn": "Clear water gushing from a sculpted cut-stone basin using period hydraulic techniques."
-      },
-      {
         "driveId": "media/sujets/EP-01/EP01-23-vue-ensemble-panoramique-villa-ses-jardi.jpg",
         "r2Url": "media/sujets/EP-01/EP01-23-vue-ensemble-panoramique-villa-ses-jardi.jpg",
-        "code": "23 · Vue d'ensemble pan.",
+        "code": "16 · Vue d'ensemble pan.",
         "fileName": "EP01-23-vue-ensemble-panoramique-villa-ses-jardi.jpg",
         "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
+        "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "Vue d'ensemble panoramique de la villa et de ses jardins en terrasses aménagés à flanc de colline.",
         "labelEn": "Panoramic overview of the villa and its terraced gardens laid out on the hillside."
       },
       {
-        "driveId": "media/sujets/EP-01/EP01-24-artisans-epoque-utilisaient-cuves-bois-t.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-24-artisans-epoque-utilisaient-cuves-bois-t.jpg",
-        "code": "24 · Artisans de l'époq.",
-        "fileName": "EP01-24-artisans-epoque-utilisaient-cuves-bois-t.jpg",
+        "driveId": "media/sujets/EP-01/EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
+        "r2Url": "media/sujets/EP-01/EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
+        "code": "17 · Gravure ancienne d.",
+        "fileName": "EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
         "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
+        "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Les artisans de l'époque utilisaient des cuves en bois et des teintures naturelles pour les étoffes précieuses.",
-        "labelEn": "The artisans of the era used wooden vats and natural dyes for precious fabrics."
+        "labelFr": "Cette gravure ancienne détaille l'organisation géométrique remarquable des terrasses et bassins de la villa d'Este.",
+        "labelEn": "This ancient engraving details the remarkable geometric organization of the terraces and pools of the Villa d'Este."
       },
       {
         "driveId": "media/sujets/EP-01/EP01-25-activite-quotidienne-long-riviere-aniene.jpg",
         "r2Url": "media/sujets/EP-01/EP01-25-activite-quotidienne-long-riviere-aniene.jpg",
-        "code": "25 · Activité quotidien.",
+        "code": "18 · Activité quotidien.",
         "fileName": "EP01-25-activite-quotidienne-long-riviere-aniene.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -288,58 +211,14 @@ const BANQUE_SUJETS = [
         "labelEn": "Daily activity along the Aniene River in Tivoli with mills and washerwomen at work."
       },
       {
-        "driveId": "media/sujets/EP-01/EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
-        "code": "26 · Cette gravure anci.",
-        "fileName": "EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Cette gravure ancienne détaille l'organisation géométrique remarquable des terrasses et bassins de la villa d'Este.",
-        "labelEn": "This ancient engraving details the remarkable geometric organization of the terraces and pools of the Villa d'Este."
-      },
-      {
-        "driveId": "media/sujets/EP-01/EP01-27-promenade-cour-long-bassins.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-27-promenade-cour-long-bassins.jpg",
-        "code": "27 · Promenade de cour",
-        "fileName": "EP01-27-promenade-cour-long-bassins.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Promenade de cour le long des bassins",
-        "labelEn": "Court stroll along the pools"
-      },
-      {
-        "driveId": "media/sujets/EP-01/EP01-28-atelier-teinturiers-alimente-eau.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-28-atelier-teinturiers-alimente-eau.jpg",
-        "code": "28 · Atelier des teintu.",
-        "fileName": "EP01-28-atelier-teinturiers-alimente-eau.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Atelier des teinturiers alimenté par l'eau",
-        "labelEn": "Dyers' workshop powered by water"
-      },
-      {
         "driveId": "media/sujets/EP-01/EP01-29-portrait-grave-michel-montaigne-visiteur.jpg",
         "r2Url": "media/sujets/EP-01/EP01-29-portrait-grave-michel-montaigne-visiteur.jpg",
-        "code": "29 · Portrait gravé",
+        "code": "19 · Portrait gravé",
         "fileName": "EP01-29-portrait-grave-michel-montaigne-visiteur.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
         "pixelType": "Reconstitution HD",
         "labelFr": "Portrait gravé de Michel de Montaigne, visiteur admiratif des jeux d'eau de la Villa d'Este en 1581.",
-        "labelEn": "Engraved portrait of Michel de Montaigne, admiring visitor of the water displays of the Villa d'Este in 1581."
-      },
-      {
-        "driveId": "media/sujets/EP-01/EP01-30-michel-montaigne-tivoli-1581.jpg",
-        "r2Url": "media/sujets/EP-01/EP01-30-michel-montaigne-tivoli-1581.jpg",
-        "code": "30 · Michel de Montaigne",
-        "fileName": "EP01-30-michel-montaigne-tivoli-1581.jpg",
-        "featured": false,
-        "stage": "6 - Archives & Heritage",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Michel de Montaigne à Tivoli (1581)",
         "labelEn": "Michel de Montaigne in Tivoli (1581)"
       }
     ],
@@ -393,20 +272,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Principle diagram showing the layout of the ground and water table before the start of construction."
       },
       {
-        "driveId": "media/sujets/EP-02/EP02-03-carte-historique-gujarat-1896.jpg",
-        "r2Url": "media/sujets/EP-02/EP02-03-carte-historique-gujarat-1896.jpg",
-        "code": "03 · Carte historique",
-        "fileName": "EP02-03-carte-historique-gujarat-1896.jpg",
-        "featured": false,
-        "stage": "1 - Carte & Site au depart",
-        "pixelType": "Archive >100 ans",
-        "labelFr": "Carte historique du Gujarat (1896)",
-        "labelEn": "Historical map of Gujarat (1896)"
-      },
-      {
         "driveId": "media/sujets/EP-02/EP02-04-mecenat-hydraulique-reine-udayamati.jpg",
         "r2Url": "media/sujets/EP-02/EP02-04-mecenat-hydraulique-reine-udayamati.jpg",
-        "code": "04 · Mécénat hydraulique",
+        "code": "03 · Mécénat hydraulique",
         "fileName": "EP02-04-mecenat-hydraulique-reine-udayamati.jpg",
         "featured": false,
         "stage": "2 - Personnages & Visionnaires",
@@ -417,7 +285,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/EP-02/EP02-05-coupe-architecturale-transversale-revela.jpg",
         "r2Url": "media/sujets/EP-02/EP02-05-coupe-architecturale-transversale-revela.jpg",
-        "code": "05 · Coupe architectura.",
+        "code": "04 · Coupe architectura.",
         "fileName": "EP02-05-coupe-architecturale-transversale-revela.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -428,7 +296,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/EP-02/EP02-06-transport-bloc-gres-chantier-puits-degre.jpg",
         "r2Url": "media/sujets/EP-02/EP02-06-transport-bloc-gres-chantier-puits-degre.jpg",
-        "code": "06 · Transport d'un bloc",
+        "code": "05 · Transport d'un bloc",
         "fileName": "EP02-06-transport-bloc-gres-chantier-puits-degre.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -439,7 +307,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/EP-02/EP02-07-sculpteurs-maru-gurjara-faconnant-frises.jpg",
         "r2Url": "media/sujets/EP-02/EP02-07-sculpteurs-maru-gurjara-faconnant-frises.jpg",
-        "code": "07 · Sculpteurs maru-gu.",
+        "code": "06 · Sculpteurs maru-gu.",
         "fileName": "EP02-07-sculpteurs-maru-gurjara-faconnant-frises.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -448,20 +316,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Maru-Gurjara sculptors shaping decorative friezes on the walls of the monument under construction."
       },
       {
-        "driveId": "media/sujets/EP-02/EP02-08-coupe-souterraine-descente-nappe.jpg",
-        "r2Url": "media/sujets/EP-02/EP02-08-coupe-souterraine-descente-nappe.jpg",
-        "code": "08 · Coupe souterraine",
-        "fileName": "EP02-08-coupe-souterraine-descente-nappe.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Schema/Carte 2D",
-        "labelFr": "Coupe souterraine de la descente vers la nappe",
-        "labelEn": "Subterranean cross-section of the descent toward the water table"
-      },
-      {
         "driveId": "media/sujets/EP-02/EP02-09-chantier-tailleurs-gres-xie-siecle.jpg",
         "r2Url": "media/sujets/EP-02/EP02-09-chantier-tailleurs-gres-xie-siecle.jpg",
-        "code": "09 · Chantier des taill.",
+        "code": "07 · Chantier des taill.",
         "fileName": "EP02-09-chantier-tailleurs-gres-xie-siecle.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -472,7 +329,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/EP-02/EP02-10-puits-degres-rani-ki-vav-toute.jpg",
         "r2Url": "media/sujets/EP-02/EP02-10-puits-degres-rani-ki-vav-toute.jpg",
-        "code": "10 · ★ Puits à degrés",
+        "code": "08 · ★ Puits à degrés",
         "fileName": "EP02-10-puits-degres-rani-ki-vav-toute.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -481,20 +338,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The stepwell of Rani-ki-Vav in all its splendor, a masterpiece of medieval Indian hydraulic architecture."
       },
       {
-        "driveId": "media/sujets/EP-02/EP02-11-commanditaires-architectes-discutant-pla.jpg",
-        "r2Url": "media/sujets/EP-02/EP02-11-commanditaires-architectes-discutant-pla.jpg",
-        "code": "11 · Commanditaires et.",
-        "fileName": "EP02-11-commanditaires-architectes-discutant-pla.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Commanditaires et architectes discutant des plans du monument à l'aide d'une maquette en pierre finement sculptée.",
-        "labelEn": "Patrons and architects discussing the monument's plans using a finely sculpted stone model."
-      },
-      {
         "driveId": "media/sujets/EP-02/EP02-12-reine-commanditaire-inspectant-avancemen.jpg",
         "r2Url": "media/sujets/EP-02/EP02-12-reine-commanditaire-inspectant-avancemen.jpg",
-        "code": "12 · Reine commanditair.",
+        "code": "09 · Reine commanditair.",
         "fileName": "EP02-12-reine-commanditaire-inspectant-avancemen.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -503,20 +349,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The reigning patron queen inspecting the progress of the monumental works surrounded by her advisors on the carved balconies."
       },
       {
-        "driveId": "media/sujets/EP-02/EP02-13-ouvriers-erigeant-structures-complexes-p.jpg",
-        "r2Url": "media/sujets/EP-02/EP02-13-ouvriers-erigeant-structures-complexes-p.jpg",
-        "code": "13 · Ouvriers érigeant",
-        "fileName": "EP02-13-ouvriers-erigeant-structures-complexes-p.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Ouvriers érigeant les structures complexes du puits à degrés en utilisant des échafaudages en bois et outils traditionnels.",
-        "labelEn": "Workers erecting the complex structures of the stepwell using wooden scaffolding and traditional tools."
-      },
-      {
         "driveId": "media/sujets/EP-02/EP02-14-artisans-faconnant-blocs-pierre-ciseaux.jpg",
         "r2Url": "media/sujets/EP-02/EP02-14-artisans-faconnant-blocs-pierre-ciseaux.jpg",
-        "code": "14 · Artisans façonnant",
+        "code": "10 · Artisans façonnant",
         "fileName": "EP02-14-artisans-faconnant-blocs-pierre-ciseaux.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -527,7 +362,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/EP-02/EP02-15-galeries-souterraines-ornees-sculptures.jpg",
         "r2Url": "media/sujets/EP-02/EP02-15-galeries-souterraines-ornees-sculptures.jpg",
-        "code": "15 · Galeries souterrai.",
+        "code": "11 · Galeries souterrai.",
         "fileName": "EP02-15-galeries-souterraines-ornees-sculptures.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -538,7 +373,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/EP-02/EP02-16-vie-quotidienne-autour-puits-degres-ou.jpg",
         "r2Url": "media/sujets/EP-02/EP02-16-vie-quotidienne-autour-puits-degres-ou.jpg",
-        "code": "16 · Vie quotidienne au.",
+        "code": "12 · Vie quotidienne au.",
         "fileName": "EP02-16-vie-quotidienne-autour-puits-degres-ou.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -549,7 +384,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/EP-02/EP02-17-scene-vie-quotidienne-montrant-femmes-pu.jpg",
         "r2Url": "media/sujets/EP-02/EP02-17-scene-vie-quotidienne-montrant-femmes-pu.jpg",
-        "code": "17 · Scène",
+        "code": "13 · Scène",
         "fileName": "EP02-17-scene-vie-quotidienne-montrant-femmes-pu.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -560,7 +395,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/EP-02/EP02-18-habitants-cite-se-rassemblant-gradins-mo.jpg",
         "r2Url": "media/sujets/EP-02/EP02-18-habitants-cite-se-rassemblant-gradins-mo.jpg",
-        "code": "18 · Habitants",
+        "code": "14 · Habitants",
         "fileName": "EP02-18-habitants-cite-se-rassemblant-gradins-mo.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -571,24 +406,13 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/EP-02/EP02-19-veillee-nocturne-recueillement-fond-puit.jpg",
         "r2Url": "media/sujets/EP-02/EP02-19-veillee-nocturne-recueillement-fond-puit.jpg",
-        "code": "19 · Veillée nocturne",
+        "code": "15 · Veillée nocturne",
         "fileName": "EP02-19-veillee-nocturne-recueillement-fond-puit.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Veillée nocturne et recueillement au fond du puits à degrés par des habitants médiévaux.",
         "labelEn": "Night vigil and quiet reflection at the bottom of the stepwell by medieval inhabitants."
-      },
-      {
-        "driveId": "media/sujets/EP-02/EP02-20-puisage-quotidien-degres-xie-siecle.jpg",
-        "r2Url": "media/sujets/EP-02/EP02-20-puisage-quotidien-degres-xie-siecle.jpg",
-        "code": "20 · Puisage quotidien",
-        "fileName": "EP02-20-puisage-quotidien-degres-xie-siecle.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Puisage quotidien sur les degrés au XIe siècle",
-        "labelEn": "Daily water drawing on the steps in the 11th century"
       }
     ],
     "code": "EP-02",
@@ -630,20 +454,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The Basque shipowner and his scribe tally barrels of oil before the ships depart for Europe."
       },
       {
-        "driveId": "media/sujets/PE-RB-001/PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
-        "r2Url": "media/sujets/PE-RB-001/PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
-        "code": "02 · Transmission du sa.",
-        "fileName": "PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Transmission du savoir-faire de la tonnellerie entre un maître artisan et son apprenti sur le site baleinier.",
-        "labelEn": "Transmission of cooperage expertise between a master craftsman and his apprentice at the whaling site."
-      },
-      {
         "driveId": "media/sujets/PE-RB-001/PERB001-03-transport-terrestre-barils-huile-baleine.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-03-transport-terrestre-barils-huile-baleine.jpg",
-        "code": "03 · Transport terrestre",
+        "code": "02 · Transport terrestre",
         "fileName": "PERB001-03-transport-terrestre-barils-huile-baleine.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -654,7 +467,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/PE-RB-001/PERB001-04-fabrication-cerclage-barriques-tonnelier.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-04-fabrication-cerclage-barriques-tonnelier.jpg",
-        "code": "04 · Fabrication et cer.",
+        "code": "03 · Fabrication et cer.",
         "fileName": "PERB001-04-fabrication-cerclage-barriques-tonnelier.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -665,7 +478,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/PE-RB-001/PERB001-05-decoupe-manipulation-lard-cetace-quai-bo.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-05-decoupe-manipulation-lard-cetace-quai-bo.jpg",
-        "code": "05 · Découpe et manipul.",
+        "code": "04 · Découpe et manipul.",
         "fileName": "PERB001-05-decoupe-manipulation-lard-cetace-quai-bo.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -676,7 +489,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/PE-RB-001/PERB001-06-embarquement-barils-huile-baleine-fin-pr.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-06-embarquement-barils-huile-baleine-fin-pr.jpg",
-        "code": "06 · Embarquement des b.",
+        "code": "05 · Embarquement des b.",
         "fileName": "PERB001-06-embarquement-barils-huile-baleine-fin-pr.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -687,7 +500,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/PE-RB-001/PERB001-07-station-baleiniere-basque-red-bay-ou.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-07-station-baleiniere-basque-red-bay-ou.jpg",
-        "code": "07 · ★ Station baleiniè.",
+        "code": "06 · ★ Station baleiniè.",
         "fileName": "PERB001-07-station-baleiniere-basque-red-bay-ou.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -696,9 +509,20 @@ const BANQUE_SUJETS = [
         "labelEn": "Basque whaling station at Red Bay, where workers prepare whale oil in copper cauldrons."
       },
       {
+        "driveId": "media/sujets/PE-RB-001/PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
+        "code": "07 · Transmission du sa.",
+        "fileName": "PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Transmission du savoir-faire de la tonnellerie entre un maître artisan et son apprenti sur le site baleinier.",
+        "labelEn": "Transmission of cooperage expertise between a master craftsman and his apprentice at the whaling site."
+      },
+      {
         "driveId": "media/sujets/PE-RB-001/PERB001-08-tonnelier-basque-ajuste-cercles-baril-ch.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-08-tonnelier-basque-ajuste-cercles-baril-ch.jpg",
-        "code": "08 · Un tonnelier basque",
+        "code": "08 · Tonnelier basque a.",
         "fileName": "PERB001-08-tonnelier-basque-ajuste-cercles-baril-ch.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -782,17 +606,6 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Marins basques rédigeant un testament dans une cabane en bois à Red Bay au XVIe siècle.",
         "labelEn": "Basque sailors drafting a will inside a wooden cabin at Red Bay in the 16th century."
-      },
-      {
-        "driveId": "media/sujets/PE-RB-001/PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
-        "r2Url": "media/sujets/PE-RB-001/PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
-        "code": "16 · Reconstitution doc.",
-        "fileName": "PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
-        "labelEn": "Red Bay · Light in a Barrel: period documentary reconstruction (10)"
       }
     ],
     "code": "PE-RB-001",
@@ -985,7 +798,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-02/S02-03-ouvriers-consolident-infrastructures-ile.jpg",
         "r2Url": "media/sujets/S-02/S02-03-ouvriers-consolident-infrastructures-ile.jpg",
-        "code": "03 · Des ouvriers conso.",
+        "code": "03 · Ouvriers consolide.",
         "fileName": "S02-03-ouvriers-consolident-infrastructures-ile.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -1143,20 +956,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Medieval construction at Ani, utilizing wooden scaffolding and iron tools to carve volcanic tuff."
       },
       {
-        "driveId": "media/sujets/S-03/S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
-        "r2Url": "media/sujets/S-03/S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
-        "code": "05 · Savoir-faire artis.",
-        "fileName": "S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Les savoir-faire artisanaux familiaux s'exercent dans les cours intérieures, entre teinture naturelle et tissage de tapis.",
-        "labelEn": "Family craft skills were practiced in interior courtyards, between natural dyeing and carpet weaving."
-      },
-      {
         "driveId": "media/sujets/S-03/S03-06-cite-ani-s-etale-son-plateau.jpg",
         "r2Url": "media/sujets/S-03/S03-06-cite-ani-s-etale-son-plateau.jpg",
-        "code": "06 · ★ Cité d'Ani s'éta.",
+        "code": "05 · ★ Cité d'Ani s'éta.",
         "fileName": "S03-06-cite-ani-s-etale-son-plateau.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -1167,7 +969,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-03/S03-07-surveillance-doubles-remparts-garantit-s.jpg",
         "r2Url": "media/sujets/S-03/S03-07-surveillance-doubles-remparts-garantit-s.jpg",
-        "code": "07 · Surveillance des d.",
+        "code": "06 · Surveillance des d.",
         "fileName": "S03-07-surveillance-doubles-remparts-garantit-s.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
@@ -1176,9 +978,20 @@ const BANQUE_SUJETS = [
         "labelEn": "Guarding the double ramparts ensured the safety of the resident population at twilight."
       },
       {
+        "driveId": "media/sujets/S-03/S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
+        "r2Url": "media/sujets/S-03/S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
+        "code": "07 · Savoir-faire artis.",
+        "fileName": "S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Les savoir-faire artisanaux familiaux s'exercent dans les cours intérieures, entre teinture naturelle et tissage de tapis.",
+        "labelEn": "Family craft skills were practiced in interior courtyards, between natural dyeing and carpet weaving."
+      },
+      {
         "driveId": "media/sujets/S-03/S03-08-artisans-travaillent-echafaudage-bois-or.jpg",
         "r2Url": "media/sujets/S-03/S03-08-artisans-travaillent-echafaudage-bois-or.jpg",
-        "code": "08 · Des artisans trava.",
+        "code": "08 · Artisans travaille.",
         "fileName": "S03-08-artisans-travaillent-echafaudage-bois-or.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -1303,15 +1116,15 @@ const BANQUE_SUJETS = [
         "labelEn": "Topographic diagram illustrating the layout of the artificial islets of Nan Madol on the coral reef."
       },
       {
-        "driveId": "media/sujets/S-04/S04-02-representation-schematique-profil-bathym.jpg",
-        "r2Url": "media/sujets/S-04/S04-02-representation-schematique-profil-bathym.jpg",
-        "code": "02 · Représentation sch.",
-        "fileName": "S04-02-representation-schematique-profil-bathym.jpg",
+        "driveId": "media/sujets/S-04/S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
+        "r2Url": "media/sujets/S-04/S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
+        "code": "02 · Plateforme récifale",
+        "fileName": "S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
         "featured": false,
         "stage": "1 - Carte & Site au depart",
         "pixelType": "Schema/Carte 2D",
-        "labelFr": "Représentation schématique du profil bathymétrique de la plateforme récifale côtière à Pohnpei.",
-        "labelEn": "Schematic representation of the bathymetric profile of the coastal reef platform at Pohnpei."
+        "labelFr": "Plateforme récifale et canaux de marée à Pohnpei",
+        "labelEn": "Reef platform and tidal canals at Pohnpei"
       },
       {
         "driveId": "media/sujets/S-04/S04-03-releve-cartographique-historique-site-na.jpg",
@@ -1325,42 +1138,20 @@ const BANQUE_SUJETS = [
         "labelEn": "Historical cartographic survey of the Nan Madol site established in 1910 during German explorations."
       },
       {
-        "driveId": "media/sujets/S-04/S04-04-nan-madol-recif-epoque-saudeleur-v.jpg",
-        "r2Url": "media/sujets/S-04/S04-04-nan-madol-recif-epoque-saudeleur-v.jpg",
-        "code": "04 · Nan Madol",
-        "fileName": "S04-04-nan-madol-recif-epoque-saudeleur-v.jpg",
-        "featured": false,
-        "stage": "1 - Carte & Site au depart",
-        "pixelType": "Schema/Carte 2D",
-        "labelFr": "Nan Madol sur le récif à l'époque des Saudeleur (v. 1200–1500)",
-        "labelEn": "Nan Madol on the reef during the Saudeleur era (c. 1200–1500)"
-      },
-      {
-        "driveId": "media/sujets/S-04/S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
-        "r2Url": "media/sujets/S-04/S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
-        "code": "05 · Plateforme récifale",
-        "fileName": "S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
-        "featured": false,
-        "stage": "1 - Carte & Site au depart",
-        "pixelType": "Schema/Carte 2D",
-        "labelFr": "Plateforme récifale et canaux de marée à Pohnpei",
-        "labelEn": "Reef platform and tidal canals at Pohnpei"
-      },
-      {
-        "driveId": "media/sujets/S-04/S04-06-coupe-schematique-montrant-empilement-pr.jpg",
-        "r2Url": "media/sujets/S-04/S04-06-coupe-schematique-montrant-empilement-pr.jpg",
-        "code": "06 · Coupe schématique.",
-        "fileName": "S04-06-coupe-schematique-montrant-empilement-pr.jpg",
+        "driveId": "media/sujets/S-04/S04-12-coupe-ilot-artificiel-basalte-corail.jpg",
+        "r2Url": "media/sujets/S-04/S04-12-coupe-ilot-artificiel-basalte-corail.jpg",
+        "code": "04 · Coupe d'un îlot",
+        "fileName": "S04-12-coupe-ilot-artificiel-basalte-corail.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
         "pixelType": "Schema/Carte 2D",
-        "labelFr": "Coupe schématique montrant l'empilement des prismes de basalte et le remplissage de corail concassé.",
-        "labelEn": "Schematic cross-section showing the stacking of basalt prisms and the crushed coral fill."
+        "labelFr": "Coupe d'un îlot artificiel en basalte et corail",
+        "labelEn": "Cross-section of an artificial basalt and coral islet"
       },
       {
         "driveId": "media/sujets/S-04/S04-07-scene-chantier-montrant-transport-materi.jpg",
         "r2Url": "media/sujets/S-04/S04-07-scene-chantier-montrant-transport-materi.jpg",
-        "code": "07 · Scène de chantier",
+        "code": "05 · Scène de chantier",
         "fileName": "S04-07-scene-chantier-montrant-transport-materi.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -1371,7 +1162,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-04/S04-08-transport-vivres-pirogues-balancier-long.jpg",
         "r2Url": "media/sujets/S-04/S04-08-transport-vivres-pirogues-balancier-long.jpg",
-        "code": "08 · Transport de vivres",
+        "code": "06 · Transport de vivres",
         "fileName": "S04-08-transport-vivres-pirogues-balancier-long.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -1382,7 +1173,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-04/S04-09-techniques-construction-utilisant-levier.jpg",
         "r2Url": "media/sujets/S-04/S04-09-techniques-construction-utilisant-levier.jpg",
-        "code": "09 · Techniques de cons.",
+        "code": "07 · Techniques de cons.",
         "fileName": "S04-09-techniques-construction-utilisant-levier.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -1393,7 +1184,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-04/S04-10-transport-lourds-prismes-basalte-noir-s.jpg",
         "r2Url": "media/sujets/S-04/S04-10-transport-lourds-prismes-basalte-noir-s.jpg",
-        "code": "10 · Transport des lour.",
+        "code": "08 · Transport des lour.",
         "fileName": "S04-10-transport-lourds-prismes-basalte-noir-s.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -1404,7 +1195,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-04/S04-11-transport-maritime-materiaux-constructio.jpg",
         "r2Url": "media/sujets/S-04/S04-11-transport-maritime-materiaux-constructio.jpg",
-        "code": "11 · Transport maritime",
+        "code": "09 · Transport maritime",
         "fileName": "S04-11-transport-maritime-materiaux-constructio.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -1413,20 +1204,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The maritime transport of building materials was essential for erecting the monumental structures of the island city."
       },
       {
-        "driveId": "media/sujets/S-04/S04-12-coupe-ilot-artificiel-basalte-corail.jpg",
-        "r2Url": "media/sujets/S-04/S04-12-coupe-ilot-artificiel-basalte-corail.jpg",
-        "code": "12 · Coupe d'un îlot",
-        "fileName": "S04-12-coupe-ilot-artificiel-basalte-corail.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Schema/Carte 2D",
-        "labelFr": "Coupe d'un îlot artificiel en basalte et corail",
-        "labelEn": "Cross-section of an artificial basalt and coral islet"
-      },
-      {
         "driveId": "media/sujets/S-04/S04-13-vue-generale-restituant-venise-pacifique.jpg",
         "r2Url": "media/sujets/S-04/S04-13-vue-generale-restituant-venise-pacifique.jpg",
-        "code": "13 · ★ Vue générale res.",
+        "code": "10 · ★ Vue générale res.",
         "fileName": "S04-13-vue-generale-restituant-venise-pacifique.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -1437,7 +1217,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-04/S04-14-cite-nan-madol-complexe-monumental-bati.jpg",
         "r2Url": "media/sujets/S-04/S04-14-cite-nan-madol-complexe-monumental-bati.jpg",
-        "code": "14 · Cité de Nan",
+        "code": "11 · Cité de Nan",
         "fileName": "S04-14-cite-nan-madol-complexe-monumental-bati.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -1448,7 +1228,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-04/S04-15-cite-nan-madol-batie-ilots-artificiels.jpg",
         "r2Url": "media/sujets/S-04/S04-15-cite-nan-madol-batie-ilots-artificiels.jpg",
-        "code": "15 · Cité de Nan",
+        "code": "12 · Cité de Nan",
         "fileName": "S04-15-cite-nan-madol-batie-ilots-artificiels.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -1459,7 +1239,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-04/S04-16-murs-massifs-prismes-basalte-protegent-i.jpg",
         "r2Url": "media/sujets/S-04/S04-16-murs-massifs-prismes-basalte-protegent-i.jpg",
-        "code": "16 · Murs massifs",
+        "code": "13 · Murs massifs",
         "fileName": "S04-16-murs-massifs-prismes-basalte-protegent-i.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -1470,7 +1250,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-04/S04-17-vie-quotidienne-nan-madol-ou-familles.jpg",
         "r2Url": "media/sujets/S-04/S04-17-vie-quotidienne-nan-madol-ou-familles.jpg",
-        "code": "17 · Vie quotidienne",
+        "code": "14 · Vie quotidienne",
         "fileName": "S04-17-vie-quotidienne-nan-madol-ou-familles.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -1481,7 +1261,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-04/S04-18-preparation-rituelle-sakau-pierres-sonor.jpg",
         "r2Url": "media/sujets/S-04/S04-18-preparation-rituelle-sakau-pierres-sonor.jpg",
-        "code": "18 · Préparation rituel.",
+        "code": "15 · Préparation rituel.",
         "fileName": "S04-18-preparation-rituelle-sakau-pierres-sonor.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -1492,7 +1272,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-04/S04-19-preparation-rituelle-sakau-pierres-sonor.jpg",
         "r2Url": "media/sujets/S-04/S04-19-preparation-rituelle-sakau-pierres-sonor.jpg",
-        "code": "19 · Préparation rituel.",
+        "code": "16 · Préparation rituel.",
         "fileName": "S04-19-preparation-rituelle-sakau-pierres-sonor.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -1503,24 +1283,13 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-04/S04-20-releves-topographiques-historiques-site.jpg",
         "r2Url": "media/sujets/S-04/S04-20-releves-topographiques-historiques-site.jpg",
-        "code": "20 · Relevés topographi.",
+        "code": "17 · Relevés topographi.",
         "fileName": "S04-20-releves-topographiques-historiques-site.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
         "pixelType": "Archive >100 ans",
         "labelFr": "Relevés topographiques historiques sur le site de Nan Madol, témoignant de la redécouverte archéologique du site.",
         "labelEn": "Historical topographical surveys of the Nan Madol site, testifying to the archaeological rediscovery of the site."
-      },
-      {
-        "driveId": "media/sujets/S-04/S04-21-releve-archeologique-historique-paul-ham.jpg",
-        "r2Url": "media/sujets/S-04/S04-21-releve-archeologique-historique-paul-ham.jpg",
-        "code": "21 · Relevé archéologiq.",
-        "fileName": "S04-21-releve-archeologique-historique-paul-ham.jpg",
-        "featured": false,
-        "stage": "6 - Archives & Heritage",
-        "pixelType": "Archive >100 ans",
-        "labelFr": "Relevé archéologique historique de Paul Hambruch (1910)",
-        "labelEn": "Historical archaeological survey by Paul Hambruch (1910)"
       }
     ],
     "code": "S-04",
@@ -1852,17 +1621,6 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Le gardien de quart surveille la mer et les navires depuis la balustrade métallique du phare de Tévennec.",
         "labelEn": "The keeper on watch monitors the sea and ships from the metal balcony of the Tévennec lighthouse."
-      },
-      {
-        "driveId": "media/sujets/S-06/S06-11-fevrier-1910-tevennec-techniciens-phares.jpg",
-        "r2Url": "media/sujets/S-06/S06-11-fevrier-1910-tevennec-techniciens-phares.jpg",
-        "code": "11 · Février 1910",
-        "fileName": "S06-11-fevrier-1910-tevennec-techniciens-phares.jpg",
-        "featured": false,
-        "stage": "6 - Archives & Heritage",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Février 1910 à Tévennec : techniciens des Phares installant les cuves de gaz comprimé du premier feu permanent sans gardien",
-        "labelEn": "February 1910 at Tévennec: Lighthouse technicians installing the compressed gas tanks of the first keeperless permanent light."
       }
     ],
     "code": "S-06",
@@ -1972,7 +1730,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-07/S07-08-famille-centralia-partage-repas-pendant.jpg",
         "r2Url": "media/sujets/S-07/S07-08-famille-centralia-partage-repas-pendant.jpg",
-        "code": "08 · Une famille",
+        "code": "08 · Famille de Central.",
         "fileName": "S07-08-famille-centralia-partage-repas-pendant.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2044,7 +1802,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-08/S08-02-boulanger-livre-ses-pains-frais-charrett.jpg",
         "r2Url": "media/sujets/S-08/S08-02-boulanger-livre-ses-pains-frais-charrett.jpg",
-        "code": "02 · Un boulanger livre",
+        "code": "02 · Boulanger livre ses",
         "fileName": "S08-02-boulanger-livre-ses-pains-frais-charrett.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -2066,7 +1824,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-08/S08-04-forgeron-faconne-outils-fer-forge-main.jpg",
         "r2Url": "media/sujets/S-08/S08-04-forgeron-faconne-outils-fer-forge-main.jpg",
-        "code": "04 · Un forgeron façonne",
+        "code": "04 · Forgeron façonne",
         "fileName": "S08-04-forgeron-faconne-outils-fer-forge-main.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2329,9 +2087,20 @@ const BANQUE_SUJETS = [
         "labelEn": "Inside the rudimentary interiors of Kolmanskop, the colonists organize to preserve their foodstuffs despite the arid climate."
       },
       {
+        "driveId": "media/sujets/S-10/S10-10-vue-ensemble-cite-fantome-kolmanskop-ou.jpg",
+        "r2Url": "media/sujets/S-10/S10-10-vue-ensemble-cite-fantome-kolmanskop-ou.jpg",
+        "code": "03 · Vue d'ensemble",
+        "fileName": "S10-10-vue-ensemble-cite-fantome-kolmanskop-ou.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Vue d'ensemble de la cité fantôme de Kolmanskop, où les sables du désert engloutissent lentement l'architecture coloniale.",
+        "labelEn": "Overview of the ghost town of Kolmanskop, where the desert sands are slowly swallowing the colonial architecture."
+      },
+      {
         "driveId": "media/sujets/S-10/S10-03-dunes-balayees-vent-reg-caillouteux-dese.jpg",
         "r2Url": "media/sujets/S-10/S10-03-dunes-balayees-vent-reg-caillouteux-dese.jpg",
-        "code": "03 · Dunes balayées",
+        "code": "04 · Dunes balayées",
         "fileName": "S10-03-dunes-balayees-vent-reg-caillouteux-dese.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2342,7 +2111,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-10/S10-04-avril-1908-luderitz-cheminot-zacharias-l.jpg",
         "r2Url": "media/sujets/S-10/S10-04-avril-1908-luderitz-cheminot-zacharias-l.jpg",
-        "code": "04 · Le cheminot Zachar.",
+        "code": "05 · Cheminot Zacharias.",
         "fileName": "S10-04-avril-1908-luderitz-cheminot-zacharias-l.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2353,7 +2122,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-10/S10-05-equipe-prospecteurs-criblant-manuellemen.jpg",
         "r2Url": "media/sujets/S-10/S10-05-equipe-prospecteurs-criblant-manuellemen.jpg",
-        "code": "05 · Équipe de prospect.",
+        "code": "06 · Équipe de prospect.",
         "fileName": "S10-05-equipe-prospecteurs-criblant-manuellemen.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2364,7 +2133,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-10/S10-06-ravitaillement-vital-kolmanskop-1914-liv.jpg",
         "r2Url": "media/sujets/S-10/S10-06-ravitaillement-vital-kolmanskop-1914-liv.jpg",
-        "code": "06 · Livraison des bari.",
+        "code": "07 · Livraison des bari.",
         "fileName": "S10-06-ravitaillement-vital-kolmanskop-1914-liv.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2375,7 +2144,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-10/S10-07-exode-habitants-quittant-kolmanskop-marq.jpg",
         "r2Url": "media/sujets/S-10/S10-07-exode-habitants-quittant-kolmanskop-marq.jpg",
-        "code": "07 · Exode des habitants",
+        "code": "08 · Exode des habitants",
         "fileName": "S10-07-exode-habitants-quittant-kolmanskop-marq.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2386,7 +2155,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-10/S10-08-hopital-kolmanskop-1915-examen-dun-clich.jpg",
         "r2Url": "media/sujets/S-10/S10-08-hopital-kolmanskop-1915-examen-dun-clich.jpg",
-        "code": "08 · Examen d’un clich?",
+        "code": "09 · Examen d’un clich?",
         "fileName": "S10-08-hopital-kolmanskop-1915-examen-dun-clich.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2397,24 +2166,13 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-10/S10-09-desert-progresse-inexorablement-interieu.jpg",
         "r2Url": "media/sujets/S-10/S10-09-desert-progresse-inexorablement-interieu.jpg",
-        "code": "09 · Désert progresse i.",
+        "code": "10 · Désert progresse i.",
         "fileName": "S10-09-desert-progresse-inexorablement-interieu.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Le désert progresse inexorablement à l'intérieur des demeures abandonnées, recouvrant peu à peu le mobilier des colons.",
         "labelEn": "The desert progresses inexorably inside the abandoned homes, gradually covering the colonists' furniture."
-      },
-      {
-        "driveId": "media/sujets/S-10/S10-10-vue-ensemble-cite-fantome-kolmanskop-ou.jpg",
-        "r2Url": "media/sujets/S-10/S10-10-vue-ensemble-cite-fantome-kolmanskop-ou.jpg",
-        "code": "10 · Vue d'ensemble",
-        "fileName": "S10-10-vue-ensemble-cite-fantome-kolmanskop-ou.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Vue d'ensemble de la cité fantôme de Kolmanskop, où les sables du désert engloutissent lentement l'architecture coloniale.",
-        "labelEn": "Overview of the ghost town of Kolmanskop, where the desert sands are slowly swallowing the colonial architecture."
       }
     ],
     "code": "S-10",
@@ -2456,9 +2214,20 @@ const BANQUE_SUJETS = [
         "labelEn": "The river port of Pompeii teems with activity involving the transport of goods and amphorae before the eruption."
       },
       {
+        "driveId": "media/sujets/S-11/S11-04-entretien-canalisations-plomb-sein-caste.jpg",
+        "r2Url": "media/sujets/S-11/S11-04-entretien-canalisations-plomb-sein-caste.jpg",
+        "code": "02 · Entretien des cana.",
+        "fileName": "S11-04-entretien-canalisations-plomb-sein-caste.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Entretien des canalisations en plomb au sein du castellum aquae pour assurer la distribution d'eau urbaine.",
+        "labelEn": "Maintenance of lead pipes within the castellum aquae to ensure urban water distribution."
+      },
+      {
         "driveId": "media/sujets/S-11/S11-02-rue-commercante-animee-pompei-ses-passag.jpg",
         "r2Url": "media/sujets/S-11/S11-02-rue-commercante-animee-pompei-ses-passag.jpg",
-        "code": "02 · ★ Une rue commerça.",
+        "code": "03 · ★ Rue commerçante.",
         "fileName": "S11-02-rue-commercante-animee-pompei-ses-passag.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -2469,7 +2238,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-11/S11-03-forum-dalle-pompei-pleine-vie-avant.jpg",
         "r2Url": "media/sujets/S-11/S11-03-forum-dalle-pompei-pleine-vie-avant.jpg",
-        "code": "03 · Portiques intacts",
+        "code": "04 · Portiques intacts",
         "fileName": "S11-03-forum-dalle-pompei-pleine-vie-avant.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
@@ -2478,20 +2247,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The paved forum of Pompeii teeming with life before the year 79: intact two-story porticoes and Vesuvius still verdant."
       },
       {
-        "driveId": "media/sujets/S-11/S11-04-entretien-canalisations-plomb-sein-caste.jpg",
-        "r2Url": "media/sujets/S-11/S11-04-entretien-canalisations-plomb-sein-caste.jpg",
-        "code": "04 · Entretien des cana.",
-        "fileName": "S11-04-entretien-canalisations-plomb-sein-caste.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Entretien des canalisations en plomb au sein du castellum aquae pour assurer la distribution d'eau urbaine.",
-        "labelEn": "Maintenance of lead pipes within the castellum aquae to ensure urban water distribution."
-      },
-      {
         "driveId": "media/sujets/S-11/S11-05-peintres-romains-appliquent-pigments-col.jpg",
         "r2Url": "media/sujets/S-11/S11-05-peintres-romains-appliquent-pigments-col.jpg",
-        "code": "05 · Des peintres romai.",
+        "code": "05 · Peintres romains a.",
         "fileName": "S11-05-peintres-romains-appliquent-pigments-col.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2502,7 +2260,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-11/S11-06-thermopolium-romain-typique-son-comptoir.jpg",
         "r2Url": "media/sujets/S-11/S11-06-thermopolium-romain-typique-son-comptoir.jpg",
-        "code": "06 · Un thermopolium ro.",
+        "code": "06 · Thermopolium romai.",
         "fileName": "S11-06-thermopolium-romain-typique-son-comptoir.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2513,7 +2271,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-11/S11-07-boulanger-pompeien-utilise-meule-lave-ac.jpg",
         "r2Url": "media/sujets/S-11/S11-07-boulanger-pompeien-utilise-meule-lave-ac.jpg",
-        "code": "07 · Un boulanger pompé.",
+        "code": "07 · Boulanger pompéien.",
         "fileName": "S11-07-boulanger-pompeien-utilise-meule-lave-ac.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2524,7 +2282,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-11/S11-08-marchand-utilise-balance-romaine-bronze.jpg",
         "r2Url": "media/sujets/S-11/S11-08-marchand-utilise-balance-romaine-bronze.jpg",
-        "code": "08 · Un marchand utilise",
+        "code": "08 · Marchand utilise",
         "fileName": "S11-08-marchand-utilise-balance-romaine-bronze.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2535,7 +2293,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-11/S11-09-foulons-s-activent-teinturerie-utilisant.jpg",
         "r2Url": "media/sujets/S-11/S11-09-foulons-s-activent-teinturerie-utilisant.jpg",
-        "code": "09 · Des foulons s'acti.",
+        "code": "09 · Foulons s'activent",
         "fileName": "S11-09-foulons-s-activent-teinturerie-utilisant.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2605,20 +2363,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Construction of a spiral well by the Nazca people to access groundwater in the arid pampa."
       },
       {
-        "driveId": "media/sujets/S-12/S12-03-artisans-nazca-decorant-ceramiques-polyc.jpg",
-        "r2Url": "media/sujets/S-12/S12-03-artisans-nazca-decorant-ceramiques-polyc.jpg",
-        "code": "03 · Artisans Nazca déc.",
-        "fileName": "S12-03-artisans-nazca-decorant-ceramiques-polyc.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Artisans Nazca décorant des céramiques polychromes, témoignant de leur savoir-faire technique et artistique au cœur du désert.",
-        "labelEn": "Nazca artisans decorating polychrome ceramics, bearing witness to their technical and artistic expertise in the heart of the desert."
-      },
-      {
         "driveId": "media/sujets/S-12/S12-04-caravane-lamas-transportant-ressources-t.jpg",
         "r2Url": "media/sujets/S-12/S12-04-caravane-lamas-transportant-ressources-t.jpg",
-        "code": "04 · Caravane de lamas",
+        "code": "03 · Caravane de lamas",
         "fileName": "S12-04-caravane-lamas-transportant-ressources-t.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -2629,13 +2376,24 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-12/S12-05-creation-minutieuse-immenses-geoglyphes.jpg",
         "r2Url": "media/sujets/S-12/S12-05-creation-minutieuse-immenses-geoglyphes.jpg",
-        "code": "05 · ★ Création minutie.",
+        "code": "04 · ★ Création minutie.",
         "fileName": "S12-05-creation-minutieuse-immenses-geoglyphes.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "La création minutieuse des immenses géoglyphes de Nazca dans la pampa aride par les populations anciennes.",
         "labelEn": "The meticulous creation of the immense Nazca geoglyphs in the arid pampa by ancient populations."
+      },
+      {
+        "driveId": "media/sujets/S-12/S12-03-artisans-nazca-decorant-ceramiques-polyc.jpg",
+        "r2Url": "media/sujets/S-12/S12-03-artisans-nazca-decorant-ceramiques-polyc.jpg",
+        "code": "05 · Artisans Nazca déc.",
+        "fileName": "S12-03-artisans-nazca-decorant-ceramiques-polyc.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Artisans Nazca décorant des céramiques polychromes, témoignant de leur savoir-faire technique et artistique au cœur du désert.",
+        "labelEn": "Nazca artisans decorating polychrome ceramics, bearing witness to their technical and artistic expertise in the heart of the desert."
       },
       {
         "driveId": "media/sujets/S-12/S12-06-travail-collectif-degagement-pierres-som.jpg",
@@ -2682,20 +2440,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Nazca workers tracing the famous geoglyphs by clearing dark stones to expose the lighter soil beneath."
       },
       {
-        "driveId": "media/sujets/S-12/S12-10-geoglyphe-acheve-colibri-s-etend-majestu.jpg",
-        "r2Url": "media/sujets/S-12/S12-10-geoglyphe-acheve-colibri-s-etend-majestu.jpg",
-        "code": "10 · Géoglyphe achevé",
-        "fileName": "S12-10-geoglyphe-acheve-colibri-s-etend-majestu.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Le géoglyphe achevé du colibri s'étend majestueusement dans l'immensité désertique sous le regard des concepteurs.",
-        "labelEn": "The completed hummingbird geoglyph stretching majestically across the desert immensity under the gaze of its creators."
-      },
-      {
         "driveId": "media/sujets/S-12/S12-11-vie-quotidienne-campement-nazca-ou-eleva.jpg",
         "r2Url": "media/sujets/S-12/S12-11-vie-quotidienne-campement-nazca-ou-eleva.jpg",
-        "code": "11 · Vie quotidienne",
+        "code": "10 · Vie quotidienne",
         "fileName": "S12-11-vie-quotidienne-campement-nazca-ou-eleva.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2767,7 +2514,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-13/S13-04-mineurs-creusent-tuf-volcanique-aide-pic.jpg",
         "r2Url": "media/sujets/S-13/S13-04-mineurs-creusent-tuf-volcanique-aide-pic.jpg",
-        "code": "04 · Des mineurs creuse.",
+        "code": "04 · Mineurs creusent",
         "fileName": "S13-04-mineurs-creusent-tuf-volcanique-aide-pic.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2778,7 +2525,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-13/S13-05-gardiens-manipulent-lourde-porte-meule-c.jpg",
         "r2Url": "media/sujets/S-13/S13-05-gardiens-manipulent-lourde-porte-meule-c.jpg",
-        "code": "05 · Des gardiens manip.",
+        "code": "05 · Gardiens manipulent",
         "fileName": "S13-05-gardiens-manipulent-lourde-porte-meule-c.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2789,7 +2536,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-13/S13-06-habitant-communique-etage-superieur-trav.jpg",
         "r2Url": "media/sujets/S-13/S13-06-habitant-communique-etage-superieur-trav.jpg",
-        "code": "06 · Un habitant commun.",
+        "code": "06 · Habitant communique",
         "fileName": "S13-06-habitant-communique-etage-superieur-trav.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2800,7 +2547,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-13/S13-07-familles-cappadociennes-se-reunissent-pr.jpg",
         "r2Url": "media/sujets/S-13/S13-07-familles-cappadociennes-se-reunissent-pr.jpg",
-        "code": "07 · Des familles cappa.",
+        "code": "07 · Familles cappadoci.",
         "fileName": "S13-07-familles-cappadociennes-se-reunissent-pr.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2822,7 +2569,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-13/S13-09-gardien-surveille-couloirs-travers-illet.jpg",
         "r2Url": "media/sujets/S-13/S13-09-gardien-surveille-couloirs-travers-illet.jpg",
-        "code": "09 · Un gardien surveil.",
+        "code": "09 · Gardien surveille",
         "fileName": "S13-09-gardien-surveille-couloirs-travers-illet.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2833,7 +2580,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-13/S13-10-couple-puise-eau-vitale-fond-grand.jpg",
         "r2Url": "media/sujets/S-13/S13-10-couple-puise-eau-vitale-fond-grand.jpg",
-        "code": "10 · Un couple puise",
+        "code": "10 · Couple puise l'eau",
         "fileName": "S13-10-couple-puise-eau-vitale-fond-grand.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2844,7 +2591,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-13/S13-11-jeune-berger-nourrit-betail-abrite-vaste.jpg",
         "r2Url": "media/sujets/S-13/S13-11-jeune-berger-nourrit-betail-abrite-vaste.jpg",
-        "code": "11 · Un jeune berger",
+        "code": "11 · Jeune berger nourr.",
         "fileName": "S13-11-jeune-berger-nourrit-betail-abrite-vaste.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2855,7 +2602,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-13/S13-12-familles-cappadociennes-preparent-repas.jpg",
         "r2Url": "media/sujets/S-13/S13-12-familles-cappadociennes-preparent-repas.jpg",
-        "code": "12 · Des familles cappa.",
+        "code": "12 · Familles cappadoci.",
         "fileName": "S13-12-familles-cappadociennes-preparent-repas.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -2922,12 +2669,23 @@ const BANQUE_SUJETS = [
         "stage": "1 - Carte & Site au depart",
         "pixelType": "Schema/Carte 2D",
         "labelFr": "Vue schématique de l'implantation générale du village néolithique de Skara Brae et de ses passages souterrains.",
-        "labelEn": "Vue schématique de l'implantation générale du village néolithique de Skara Brae et de ses passages souterrains."
+        "labelEn": "Stone Village Facing the Orkney Gales"
+      },
+      {
+        "driveId": "media/sujets/S-14/S14-04-carte-ancienne-orcades-joan-blaeu-1654.jpg",
+        "r2Url": "media/sujets/S-14/S14-04-carte-ancienne-orcades-joan-blaeu-1654.jpg",
+        "code": "02 · Carte ancienne",
+        "fileName": "S14-04-carte-ancienne-orcades-joan-blaeu-1654.jpg",
+        "featured": false,
+        "stage": "1 - Carte & Site au depart",
+        "pixelType": "Archive >100 ans",
+        "labelFr": "Carte ancienne des Orcades (Joan Blaeu, 1654)",
+        "labelEn": "Early map of Orkney (Joan Blaeu, 1654)"
       },
       {
         "driveId": "media/sujets/S-14/S14-02-communaute-neolithique-recoltant-ressour.jpg",
         "r2Url": "media/sujets/S-14/S14-02-communaute-neolithique-recoltant-ressour.jpg",
-        "code": "02 · Communauté néolith.",
+        "code": "03 · Communauté néolith.",
         "fileName": "S14-02-communaute-neolithique-recoltant-ressour.jpg",
         "featured": false,
         "stage": "1 - Carte & Site au depart",
@@ -2936,26 +2694,15 @@ const BANQUE_SUJETS = [
         "labelEn": "Neolithic community harvesting marine resources on the Orkney coastline near the village of Skara Brae."
       },
       {
-        "driveId": "media/sujets/S-14/S14-03-skara-brae-lac-v-31002500-av.jpg",
-        "r2Url": "media/sujets/S-14/S14-03-skara-brae-lac-v-31002500-av.jpg",
-        "code": "03 · Skara Brae",
-        "fileName": "S14-03-skara-brae-lac-v-31002500-av.jpg",
+        "driveId": "media/sujets/S-14/S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
+        "r2Url": "media/sujets/S-14/S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
+        "code": "04 · Pièce, trois usages",
+        "fileName": "S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
         "featured": false,
-        "stage": "1 - Carte & Site au depart",
+        "stage": "3 - Construction & Ingenierie",
         "pixelType": "Schema/Carte 2D",
-        "labelFr": "Skara Brae près du lac (v. 3100–2500 av. n. è.)",
-        "labelEn": "Skara Brae near the loch (c. 3100–2500 BCE)"
-      },
-      {
-        "driveId": "media/sujets/S-14/S14-04-carte-ancienne-orcades-joan-blaeu-1654.jpg",
-        "r2Url": "media/sujets/S-14/S14-04-carte-ancienne-orcades-joan-blaeu-1654.jpg",
-        "code": "04 · Carte ancienne",
-        "fileName": "S14-04-carte-ancienne-orcades-joan-blaeu-1654.jpg",
-        "featured": false,
-        "stage": "1 - Carte & Site au depart",
-        "pixelType": "Archive >100 ans",
-        "labelFr": "Carte ancienne des Orcades (Joan Blaeu, 1654)",
-        "labelEn": "Early map of Orkney (Joan Blaeu, 1654)"
+        "labelFr": "Une pièce, trois usages : mobilier de pierre néolithique",
+        "labelEn": "One room, three uses: Neolithic stone furniture"
       },
       {
         "driveId": "media/sujets/S-14/S14-05-communaute-neolithique-transporte-materi.jpg",
@@ -2980,31 +2727,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Transporting stone slabs for the construction of Neolithic dwellings using a wooden sledge."
       },
       {
-        "driveId": "media/sujets/S-14/S14-07-plan-schematique-habitation-neolithique.jpg",
-        "r2Url": "media/sujets/S-14/S14-07-plan-schematique-habitation-neolithique.jpg",
-        "code": "07 · Plan schématique d.",
-        "fileName": "S14-07-plan-schematique-habitation-neolithique.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Schema/Carte 2D",
-        "labelFr": "Plan schématique d'une habitation néolithique des Orcades illustrant l'agencement standardisé du foyer et du mobilier en pierre.",
-        "labelEn": "Schematic plan of a Neolithic Orkney dwelling illustrating the standardized layout of the hearth and stone furniture."
-      },
-      {
-        "driveId": "media/sujets/S-14/S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
-        "r2Url": "media/sujets/S-14/S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
-        "code": "08 · Une pièce, trois",
-        "fileName": "S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Schema/Carte 2D",
-        "labelFr": "Une pièce, trois usages : mobilier de pierre néolithique",
-        "labelEn": "One room, three uses: Neolithic stone furniture"
-      },
-      {
         "driveId": "media/sujets/S-14/S14-09-interieur-habitation-neolithique-revele.jpg",
         "r2Url": "media/sujets/S-14/S14-09-interieur-habitation-neolithique-revele.jpg",
-        "code": "09 · ★ Intérieur d'une.",
+        "code": "07 · ★ Intérieur d'une.",
         "fileName": "S14-09-interieur-habitation-neolithique-revele.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -3015,7 +2740,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-14/S14-10-vestiges-soigneusement-fouilles-proteges.jpg",
         "r2Url": "media/sujets/S-14/S14-10-vestiges-soigneusement-fouilles-proteges.jpg",
-        "code": "10 · Vestiges soigneuse.",
+        "code": "08 · Vestiges soigneuse.",
         "fileName": "S14-10-vestiges-soigneusement-fouilles-proteges.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
@@ -3026,7 +2751,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-14/S14-11-sentier-dalles-pierre-serpente-long-habi.jpg",
         "r2Url": "media/sujets/S-14/S14-11-sentier-dalles-pierre-serpente-long-habi.jpg",
-        "code": "11 · Un sentier",
+        "code": "09 · Sentier de dalles",
         "fileName": "S14-11-sentier-dalles-pierre-serpente-long-habi.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3037,7 +2762,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-14/S14-12-faconnage-decoration-minutieuse-poterie.jpg",
         "r2Url": "media/sujets/S-14/S14-12-faconnage-decoration-minutieuse-poterie.jpg",
-        "code": "12 · Façonnage et décor.",
+        "code": "10 · Façonnage et décor.",
         "fileName": "S14-12-faconnage-decoration-minutieuse-poterie.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3048,7 +2773,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-14/S14-13-artisan-neolithique-faconnant-poterie-ca.jpg",
         "r2Url": "media/sujets/S-14/S14-13-artisan-neolithique-faconnant-poterie-ca.jpg",
-        "code": "13 · Artisan néolithiqu.",
+        "code": "11 · Artisan néolithiqu.",
         "fileName": "S14-13-artisan-neolithique-faconnant-poterie-ca.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3059,7 +2784,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-14/S14-14-scene-vie-quotidienne-sein-habitation-ne.jpg",
         "r2Url": "media/sujets/S-14/S14-14-scene-vie-quotidienne-sein-habitation-ne.jpg",
-        "code": "14 · Scène de vie",
+        "code": "12 · Scène de vie",
         "fileName": "S14-14-scene-vie-quotidienne-sein-habitation-ne.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3070,7 +2795,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-14/S14-15-habitant-navigue-couloirs-pierre-seche-e.jpg",
         "r2Url": "media/sujets/S-14/S14-15-habitant-navigue-couloirs-pierre-seche-e.jpg",
-        "code": "15 · Un habitant navigue",
+        "code": "13 · Habitant navigue",
         "fileName": "S14-15-habitant-navigue-couloirs-pierre-seche-e.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3081,7 +2806,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-14/S14-16-vie-quotidienne-interieur-maison-neolith.jpg",
         "r2Url": "media/sujets/S-14/S14-16-vie-quotidienne-interieur-maison-neolith.jpg",
-        "code": "16 · Vie quotidienne",
+        "code": "14 · Vie quotidienne",
         "fileName": "S14-16-vie-quotidienne-interieur-maison-neolith.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3092,7 +2817,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-14/S14-17-circulation-passages-pierre-seche-relian.jpg",
         "r2Url": "media/sujets/S-14/S14-17-circulation-passages-pierre-seche-relian.jpg",
-        "code": "17 · Circulation",
+        "code": "15 · Circulation",
         "fileName": "S14-17-circulation-passages-pierre-seche-relian.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3101,20 +2826,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Movement through the dry-stone passageways connecting the dwellings of the Skara Brae Neolithic site."
       },
       {
-        "driveId": "media/sujets/S-14/S14-18-representation-cartographique-historique.jpg",
-        "r2Url": "media/sujets/S-14/S14-18-representation-cartographique-historique.jpg",
-        "code": "18 · Représentation car.",
-        "fileName": "S14-18-representation-cartographique-historique.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Représentation cartographique historique ancienne des archipels écossais nordiques témoignant des premières descriptions géographiques des îles.",
-        "labelEn": "Historical early cartographic representation of the northern Scottish archipelagos bearing witness to the earliest geographical descriptions of the islands."
-      },
-      {
         "driveId": "media/sujets/S-14/S14-19-observateurs-xixe-siecle-examinent-ruine.jpg",
         "r2Url": "media/sujets/S-14/S14-19-observateurs-xixe-siecle-examinent-ruine.jpg",
-        "code": "19 · Des observateurs",
+        "code": "16 · Observateurs du XI.",
         "fileName": "S14-19-observateurs-xixe-siecle-examinent-ruine.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3175,7 +2889,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-15/S15-03-famille-ukrainienne-partage-repas-tradit.jpg",
         "r2Url": "media/sujets/S-15/S15-03-famille-ukrainienne-partage-repas-tradit.jpg",
-        "code": "03 · Une famille ukrain.",
+        "code": "03 · Famille ukrainienn.",
         "fileName": "S15-03-famille-ukrainienne-partage-repas-tradit.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3197,7 +2911,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-15/S15-05-liquidateurs-mesurent-radioactivite-sols.jpg",
         "r2Url": "media/sujets/S-15/S15-05-liquidateurs-mesurent-radioactivite-sols.jpg",
-        "code": "05 · Des liquidateurs m.",
+        "code": "05 · Liquidateurs mesur.",
         "fileName": "S15-05-liquidateurs-mesurent-radioactivite-sols.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3388,20 +3102,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Austral winter 1916 on Elephant Island: survival of the twenty-two castaways beneath two overturned wooden whaleboats."
       },
       {
-        "driveId": "media/sujets/S-16/S16-10-traversee-georgie-sud-mai-1916-frank.jpg",
-        "r2Url": "media/sujets/S-16/S16-10-traversee-georgie-sud-mai-1916-frank.jpg",
-        "code": "10 · Frank Worsley visa.",
-        "fileName": "S16-10-traversee-georgie-sud-mai-1916-frank.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Traversée vers la Géorgie du Sud (mai 1916) : Frank Worsley visant une éclaircie au sextant depuis le canot James Caird",
-        "labelEn": "Crossing to South Georgia (May 1916): Frank Worsley sighting a break in the clouds with a sextant from the lifeboat James Caird."
-      },
-      {
         "driveId": "media/sujets/S-16/S16-11-octobre-1915-lendurance-broye-cretes-gla.jpg",
         "r2Url": "media/sujets/S-16/S16-11-octobre-1915-lendurance-broye-cretes-gla.jpg",
-        "code": "11 · Octobre 1915",
+        "code": "10 · Octobre 1915",
         "fileName": "S16-11-octobre-1915-lendurance-broye-cretes-gla.jpg",
         "featured": false,
         "stage": "6 - Archives & Heritage",
@@ -3438,20 +3141,9 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-17/S17-01-classement-rigoureux-textes-administrati.jpg",
-        "r2Url": "media/sujets/S-17/S17-01-classement-rigoureux-textes-administrati.jpg",
-        "code": "01 · Classement rigoure.",
-        "fileName": "S17-01-classement-rigoureux-textes-administrati.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Le classement rigoureux des textes administratifs et littéraires garantit la conservation du savoir assyrien.",
-        "labelEn": "The rigorous classification of administrative and literary texts ensures the preservation of Assyrian knowledge."
-      },
-      {
         "driveId": "media/sujets/S-17/S17-02-arrivee-nouvelles-tablettes-argile-niniv.jpg",
         "r2Url": "media/sujets/S-17/S17-02-arrivee-nouvelles-tablettes-argile-niniv.jpg",
-        "code": "02 · Arrivée de nouvell.",
+        "code": "01 · Arrivée de nouvell.",
         "fileName": "S17-02-arrivee-nouvelles-tablettes-argile-niniv.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -3462,13 +3154,24 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-17/S17-03-bibliotheque-royale-ashurbanipal-ninive.jpg",
         "r2Url": "media/sujets/S-17/S17-03-bibliotheque-royale-ashurbanipal-ninive.jpg",
-        "code": "03 · ★ Bibliothèque roy.",
+        "code": "02 · ★ Bibliothèque roy.",
         "fileName": "S17-03-bibliotheque-royale-ashurbanipal-ninive.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "La bibliothèque royale d'Ashurbanipal à Ninive abrite des milliers de tablettes cunéiformes en argile soigneusement classées.",
         "labelEn": "The Royal Library of Ashurbanipal in Nineveh houses thousands of carefully cataloged cuneiform clay tablets."
+      },
+      {
+        "driveId": "media/sujets/S-17/S17-01-classement-rigoureux-textes-administrati.jpg",
+        "r2Url": "media/sujets/S-17/S17-01-classement-rigoureux-textes-administrati.jpg",
+        "code": "03 · Classement rigoure.",
+        "fileName": "S17-01-classement-rigoureux-textes-administrati.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le classement rigoureux des textes administratifs et littéraires garantit la conservation du savoir assyrien.",
+        "labelEn": "The rigorous classification of administrative and literary texts ensures the preservation of Assyrian knowledge."
       },
       {
         "driveId": "media/sujets/S-17/S17-04-souverain-assyrien-consulte-archives-imp.jpg",
@@ -3528,7 +3231,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-17/S17-09-savant-etudie-textes-medicaux-tablettes.jpg",
         "r2Url": "media/sujets/S-17/S17-09-savant-etudie-textes-medicaux-tablettes.jpg",
-        "code": "09 · Un savant étudie",
+        "code": "09 · Savant étudie",
         "fileName": "S17-09-savant-etudie-textes-medicaux-tablettes.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3578,7 +3281,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-18/S18-01-astronomes-ecole-rhodes-testent-cadrans.jpg",
         "r2Url": "media/sujets/S-18/S18-01-astronomes-ecole-rhodes-testent-cadrans.jpg",
-        "code": "01 · Des astronomes",
+        "code": "01 · Astronomes de l'éc.",
         "fileName": "S18-01-astronomes-ecole-rhodes-testent-cadrans.jpg",
         "featured": false,
         "stage": "2 - Personnages & Visionnaires",
@@ -3600,7 +3303,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-18/S18-03-artisan-grec-grave-minutieusement-cadran.jpg",
         "r2Url": "media/sujets/S-18/S18-03-artisan-grec-grave-minutieusement-cadran.jpg",
-        "code": "03 · Un artisan grec",
+        "code": "03 · Artisan grec grave",
         "fileName": "S18-03-artisan-grec-grave-minutieusement-cadran.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3611,7 +3314,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-18/S18-04-mecanicien-rhodes-taille-roues-dentees-t.jpg",
         "r2Url": "media/sujets/S-18/S18-04-mecanicien-rhodes-taille-roues-dentees-t.jpg",
-        "code": "04 · Un mécanicien",
+        "code": "04 · Mécanicien de Rhod.",
         "fileName": "S18-04-mecanicien-rhodes-taille-roues-dentees-t.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3622,7 +3325,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-18/S18-05-marins-s-affairent-chargement-caisses-am.jpg",
         "r2Url": "media/sujets/S-18/S18-05-marins-s-affairent-chargement-caisses-am.jpg",
-        "code": "05 · Des marins s'affai.",
+        "code": "05 · Marins s'affairent",
         "fileName": "S18-05-marins-s-affairent-chargement-caisses-am.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3633,7 +3336,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-18/S18-06-artisans-mecaniciens-grecs-partagent-rep.jpg",
         "r2Url": "media/sujets/S-18/S18-06-artisans-mecaniciens-grecs-partagent-rep.jpg",
-        "code": "06 · Des artisans",
+        "code": "06 · Artisans et mécani.",
         "fileName": "S18-06-artisans-mecaniciens-grecs-partagent-rep.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3716,7 +3419,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-19/S19-01-moines-architectes-etudient-plans-constr.jpg",
         "r2Url": "media/sujets/S-19/S19-01-moines-architectes-etudient-plans-constr.jpg",
-        "code": "01 · Des moines archite.",
+        "code": "01 · Moines architectes.",
         "fileName": "S19-01-moines-architectes-etudient-plans-constr.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -3758,20 +3461,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The intense manual labor of masons erecting red-brick structures beneath the sun of medieval Burma."
       },
       {
-        "driveId": "media/sujets/S-19/S19-05-ouvriers-moines-installant-ornements-ter.jpg",
-        "r2Url": "media/sujets/S-19/S19-05-ouvriers-moines-installant-ornements-ter.jpg",
-        "code": "05 · Ouvriers et moines",
-        "fileName": "S19-05-ouvriers-moines-installant-ornements-ter.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Ouvriers et moines installant des ornements en terre cuite sur un stupa en construction à Bagan au XIIe siècle.",
-        "labelEn": "Workers and monks installing terracotta ornaments on a stupa under construction in 12th-century Bagan."
-      },
-      {
         "driveId": "media/sujets/S-19/S19-06-chantier-construction-stupas-briques-rou.jpg",
         "r2Url": "media/sujets/S-19/S19-06-chantier-construction-stupas-briques-rou.jpg",
-        "code": "06 · Chantier de constr.",
+        "code": "05 · Chantier de constr.",
         "fileName": "S19-06-chantier-construction-stupas-briques-rou.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -3782,7 +3474,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-19/S19-07-travailleurs-creusant-canal-irrigation-t.jpg",
         "r2Url": "media/sujets/S-19/S19-07-travailleurs-creusant-canal-irrigation-t.jpg",
-        "code": "07 · Travailleurs creus.",
+        "code": "06 · Travailleurs creus.",
         "fileName": "S19-07-travailleurs-creusant-canal-irrigation-t.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -3793,7 +3485,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-19/S19-08-transport-materiaux-construction-charret.jpg",
         "r2Url": "media/sujets/S-19/S19-08-transport-materiaux-construction-charret.jpg",
-        "code": "08 · Transport de matér.",
+        "code": "07 · Transport de matér.",
         "fileName": "S19-08-transport-materiaux-construction-charret.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -3804,7 +3496,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-19/S19-09-brume-matinale-plaine-bagan-revelant-amp.jpg",
         "r2Url": "media/sujets/S-19/S19-09-brume-matinale-plaine-bagan-revelant-amp.jpg",
-        "code": "09 · ★ Brume matinale",
+        "code": "08 · ★ Brume matinale",
         "fileName": "S19-09-brume-matinale-plaine-bagan-revelant-amp.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -3815,7 +3507,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-19/S19-10-artisan-sculpte-precision-details-orneme.jpg",
         "r2Url": "media/sujets/S-19/S19-10-artisan-sculpte-precision-details-orneme.jpg",
-        "code": "10 · Un artisan sculpte",
+        "code": "09 · Artisan sculpte",
         "fileName": "S19-10-artisan-sculpte-precision-details-orneme.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3826,7 +3518,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-19/S19-11-artisans-locaux-faconnant-laquant-bols-r.jpg",
         "r2Url": "media/sujets/S-19/S19-11-artisans-locaux-faconnant-laquant-bols-r.jpg",
-        "code": "11 · Artisans locaux fa.",
+        "code": "10 · Artisans locaux fa.",
         "fileName": "S19-11-artisans-locaux-faconnant-laquant-bols-r.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -3876,7 +3568,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-20/S20-02-hauteur-yeux-habitant-decouvrant-village.jpg",
         "r2Url": "media/sujets/S-20/S20-02-hauteur-yeux-habitant-decouvrant-village.jpg",
-        "code": "02 · Village de Tyneham",
+        "code": "02 · À hauteur d'yeux",
         "fileName": "S20-02-hauteur-yeux-habitant-decouvrant-village.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
@@ -3909,7 +3601,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-20/S20-05-petite-ecole-pierre-tyneham-automne-1943.jpg",
         "r2Url": "media/sujets/S-20/S20-05-petite-ecole-pierre-tyneham-automne-1943.jpg",
-        "code": "05 · L'institutrice",
+        "code": "05 · Institutrice",
         "fileName": "S20-05-petite-ecole-pierre-tyneham-automne-1943.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -4080,7 +3772,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-21/S21-08-tramway-epoque-circule-rues-enneigees-pe.jpg",
         "r2Url": "media/sujets/S-21/S21-08-tramway-epoque-circule-rues-enneigees-pe.jpg",
-        "code": "08 · Un tramway d'époque",
+        "code": "08 · Tramway d'époque c.",
         "fileName": "S21-08-tramway-epoque-circule-rues-enneigees-pe.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -4091,7 +3783,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-21/S21-09-habitants-petrograd-font-queue-froid-hiv.jpg",
         "r2Url": "media/sujets/S-21/S21-09-habitants-petrograd-font-queue-froid-hiv.jpg",
-        "code": "09 · Des habitants",
+        "code": "09 · Habitants de Petro.",
         "fileName": "S21-09-habitants-petrograd-font-queue-froid-hiv.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -4196,7 +3888,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-22/S22-06-artisans-reparent-toiture-bois-eglise-or.jpg",
         "r2Url": "media/sujets/S-22/S22-06-artisans-reparent-toiture-bois-eglise-or.jpg",
-        "code": "06 · Des artisans répar.",
+        "code": "06 · Artisans réparent",
         "fileName": "S22-06-artisans-reparent-toiture-bois-eglise-or.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -4207,7 +3899,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-22/S22-07-travailleurs-manipulent-caisses-bois-dev.jpg",
         "r2Url": "media/sujets/S-22/S22-07-travailleurs-manipulent-caisses-bois-dev.jpg",
-        "code": "07 · Des travailleurs m.",
+        "code": "07 · Travailleurs manip.",
         "fileName": "S22-07-travailleurs-manipulent-caisses-bois-dev.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -4218,7 +3910,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-22/S22-08-fidele-allume-bougie-milieu-fresques-deg.jpg",
         "r2Url": "media/sujets/S-22/S22-08-fidele-allume-bougie-milieu-fresques-deg.jpg",
-        "code": "08 · Une fidèle allume",
+        "code": "08 · Fidèle allume",
         "fileName": "S22-08-fidele-allume-bougie-milieu-fresques-deg.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -4229,7 +3921,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-22/S22-09-livres-anciens-archives-sont-preserves-c.jpg",
         "r2Url": "media/sujets/S-22/S22-09-livres-anciens-archives-sont-preserves-c.jpg",
-        "code": "09 · Des livres anciens",
+        "code": "09 · Livres anciens",
         "fileName": "S22-09-livres-anciens-archives-sont-preserves-c.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -4523,17 +4215,6 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Travailleurs alimentant les fourneaux artisanaux en combustible lors du mouvement populaire de sidérurgie rurale.",
         "labelEn": "Workers feeding fuel into artisanal furnaces during the popular rural steelmaking movement."
-      },
-      {
-        "driveId": "media/sujets/S-24/S24-11-implantation-petits-ateliers-metallurgiq.jpg",
-        "r2Url": "media/sujets/S-24/S24-11-implantation-petits-ateliers-metallurgiq.jpg",
-        "code": "11 · Implantation de pe.",
-        "fileName": "S24-11-implantation-petits-ateliers-metallurgiq.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Implantation de petits ateliers métallurgiques le long des cours d'eau pour répondre aux quotas de production.",
-        "labelEn": "Establishment of small metallurgical workshops along waterways to meet production quotas."
       }
     ],
     "code": "S-24",
@@ -4726,7 +4407,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-26/S26-03-revolutionnaires-preparent-proclamations.jpg",
         "r2Url": "media/sujets/S-26/S26-03-revolutionnaires-preparent-proclamations.jpg",
-        "code": "03 · Des révolutionnair.",
+        "code": "03 · Révolutionnaires p.",
         "fileName": "S26-03-revolutionnaires-preparent-proclamations.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -4781,7 +4462,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-26/S26-08-artisan-confectionne-cocardes-laine-tiss.jpg",
         "r2Url": "media/sujets/S-26/S26-08-artisan-confectionne-cocardes-laine-tiss.jpg",
-        "code": "08 · Un artisan confect.",
+        "code": "08 · Artisan confection.",
         "fileName": "S26-08-artisan-confectionne-cocardes-laine-tiss.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -5011,26 +4692,26 @@ const BANQUE_SUJETS = [
         "labelEn": "Modernized commercial street in Tokyo during the Meiji era, blending brick architecture with traditional transport."
       },
       {
-        "driveId": "media/sujets/S-28/S28-04-atelier-typographique-ere-meiji-associan.jpg",
-        "r2Url": "media/sujets/S-28/S28-04-atelier-typographique-ere-meiji-associan.jpg",
-        "code": "04 · Atelier typographi.",
-        "fileName": "S28-04-atelier-typographique-ere-meiji-associan.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Atelier typographique de l'ère Meiji associant machinerie occidentale moderne et savoir-faire traditionnel japonais.",
-        "labelEn": "Meiji-era printing workshop combining modern Western machinery with traditional Japanese craftsmanship."
-      },
-      {
         "driveId": "media/sujets/S-28/S28-05-port-yokohama-durant-ere-meiji-temoignan.jpg",
         "r2Url": "media/sujets/S-28/S28-05-port-yokohama-durant-ere-meiji-temoignan.jpg",
-        "code": "05 · ★ Port de Yokohama",
+        "code": "04 · ★ Port de Yokohama",
         "fileName": "S28-05-port-yokohama-durant-ere-meiji-temoignan.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "Le port de Yokohama durant l'ère Meiji, témoignant de l'ouverture commerciale et de l'architecture hybride brique et bois.",
         "labelEn": "The port of Yokohama during the Meiji era, bearing witness to commercial openness and hybrid brick-and-wood architecture."
+      },
+      {
+        "driveId": "media/sujets/S-28/S28-04-atelier-typographique-ere-meiji-associan.jpg",
+        "r2Url": "media/sujets/S-28/S28-04-atelier-typographique-ere-meiji-associan.jpg",
+        "code": "05 · Atelier typographi.",
+        "fileName": "S28-04-atelier-typographique-ere-meiji-associan.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Atelier typographique de l'ère Meiji associant machinerie occidentale moderne et savoir-faire traditionnel japonais.",
+        "labelEn": "Meiji-era printing workshop combining modern Western machinery with traditional Japanese craftsmanship."
       },
       {
         "driveId": "media/sujets/S-28/S28-06-filature-soie-tomioka-utilisant-technolo.jpg",
@@ -5309,26 +4990,26 @@ const BANQUE_SUJETS = [
         "labelEn": "Construction of a barrel bridge across the Golden Horn to facilitate the transport of Ottoman troops."
       },
       {
-        "driveId": "media/sujets/S-30/S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
-        "r2Url": "media/sujets/S-30/S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
-        "code": "06 · Mineurs creusant",
-        "fileName": "S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
-        "featured": false,
-        "stage": "4 - Resultat final acheve",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Mineurs creusant une sape sous les remparts de Constantinople, utilisant des étais en bois et des outils manuels.",
-        "labelEn": "Miners digging a sapping tunnel beneath the walls of Constantinople, using wooden props and manual tools."
-      },
-      {
         "driveId": "media/sujets/S-30/S30-07-puissantes-murailles-theodosiennes-leurs.jpg",
         "r2Url": "media/sujets/S-30/S30-07-puissantes-murailles-theodosiennes-leurs.jpg",
-        "code": "07 · ★ Puissantes murai.",
+        "code": "06 · ★ Puissantes murai.",
         "fileName": "S30-07-puissantes-murailles-theodosiennes-leurs.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "Les puissantes murailles théodosiennes et leurs fossés protégeant la grande cité impériale contre les assauts extérieurs.",
         "labelEn": "The powerful Theodosian walls and their moats protecting the great imperial city against external assaults."
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
+        "r2Url": "media/sujets/S-30/S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
+        "code": "07 · Mineurs creusant",
+        "fileName": "S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mineurs creusant une sape sous les remparts de Constantinople, utilisant des étais en bois et des outils manuels.",
+        "labelEn": "Miners digging a sapping tunnel beneath the walls of Constantinople, using wooden props and manual tools."
       },
       {
         "driveId": "media/sujets/S-30/S30-08-defense-acharnee-breche-remparts-assiege.jpg",
@@ -5438,7 +5119,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-31/S31-01-soldats-romains-montent-garde-pendant-qu.jpg",
         "r2Url": "media/sujets/S-31/S31-01-soldats-romains-montent-garde-pendant-qu.jpg",
-        "code": "01 · Des soldats romains",
+        "code": "01 · Soldats romains mo.",
         "fileName": "S31-01-soldats-romains-montent-garde-pendant-qu.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -5598,7 +5279,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-32/S32-03-convois-lamas-transportent-charges-miner.jpg",
         "r2Url": "media/sujets/S-32/S32-03-convois-lamas-transportent-charges-miner.jpg",
-        "code": "03 · Des convois",
+        "code": "03 · Convois de lamas",
         "fileName": "S32-03-convois-lamas-transportent-charges-miner.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -5631,7 +5312,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-32/S32-06-mineur-extrait-minerai-argent-main-galer.jpg",
         "r2Url": "media/sujets/S-32/S32-06-mineur-extrait-minerai-argent-main-galer.jpg",
-        "code": "06 · Un mineur extrait",
+        "code": "06 · Mineur extrait",
         "fileName": "S32-06-mineur-extrait-minerai-argent-main-galer.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -5664,7 +5345,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-32/S32-09-bassin-retenue-pierre-alimente-gravite-r.jpg",
         "r2Url": "media/sujets/S-32/S32-09-bassin-retenue-pierre-alimente-gravite-r.jpg",
-        "code": "09 · Un bassin",
+        "code": "09 · Bassin de retenue",
         "fileName": "S32-09-bassin-retenue-pierre-alimente-gravite-r.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -6214,20 +5895,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The rapid cooling of forged iron in a wooden trough is a crucial step in early metallurgy."
       },
       {
-        "driveId": "media/sujets/S-36/S36-09-utilisation-soufflets-manuels-permet-att.jpg",
-        "r2Url": "media/sujets/S-36/S36-09-utilisation-soufflets-manuels-permet-att.jpg",
-        "code": "09 · Utilisation de sou.",
-        "fileName": "S36-09-utilisation-soufflets-manuels-permet-att.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "L'utilisation de soufflets manuels permet d'atteindre les températures nécessaires à la réduction du minerai de fer.",
-        "labelEn": "The use of manual bellows allows artisans to reach the temperatures necessary for reducing iron ore."
-      },
-      {
         "driveId": "media/sujets/S-36/S36-10-preparation-faconnage-outils-fer-sein-at.jpg",
         "r2Url": "media/sujets/S-36/S36-10-preparation-faconnage-outils-fer-sein-at.jpg",
-        "code": "10 · Préparation et faç.",
+        "code": "09 · Préparation et faç.",
         "fileName": "S36-10-preparation-faconnage-outils-fer-sein-at.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -6238,7 +5908,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-36/S36-11-bas-fourneau-argile-est-alimente-charbon.jpg",
         "r2Url": "media/sujets/S-36/S36-11-bas-fourneau-argile-est-alimente-charbon.jpg",
-        "code": "11 · Bas fourneau",
+        "code": "10 · Bas fourneau",
         "fileName": "S36-11-bas-fourneau-argile-est-alimente-charbon.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -6597,7 +6267,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-39/S39-05-goulottes-bois-descendaient-guano-falais.jpg",
         "r2Url": "media/sujets/S-39/S39-05-goulottes-bois-descendaient-guano-falais.jpg",
-        "code": "05 · ★ Des goulottes",
+        "code": "05 · ★ Goulottes en bois",
         "fileName": "S39-05-goulottes-bois-descendaient-guano-falais.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -6608,7 +6278,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-39/S39-06-ouvriers-extrayaient-pioche-guano-pentes.jpg",
         "r2Url": "media/sujets/S-39/S39-06-ouvriers-extrayaient-pioche-guano-pentes.jpg",
-        "code": "06 · Des ouvriers extra.",
+        "code": "06 · Ouvriers extrayaie.",
         "fileName": "S39-06-ouvriers-extrayaient-pioche-guano-pentes.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7000,7 +6670,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-42/S42-04-scribe-sumerien-supervise-travaux-irriga.jpg",
         "r2Url": "media/sujets/S-42/S42-04-scribe-sumerien-supervise-travaux-irriga.jpg",
-        "code": "04 · Un scribe sumérien",
+        "code": "04 · Scribe sumérien su.",
         "fileName": "S42-04-scribe-sumerien-supervise-travaux-irriga.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7044,7 +6714,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-42/S42-08-chadouf-bois-permet-elever-eau-canal.jpg",
         "r2Url": "media/sujets/S-42/S42-08-chadouf-bois-permet-elever-eau-canal.jpg",
-        "code": "08 · Un chadouf",
+        "code": "08 · Chadouf en bois",
         "fileName": "S42-08-chadouf-bois-permet-elever-eau-canal.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7105,7 +6775,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-43/S43-01-sculpteur-artisan-rapa-nui-presente-ses.jpg",
         "r2Url": "media/sujets/S-43/S43-01-sculpteur-artisan-rapa-nui-presente-ses.jpg",
-        "code": "01 · Un sculpteur",
+        "code": "01 · Sculpteur et artis.",
         "fileName": "S43-01-sculpteur-artisan-rapa-nui-presente-ses.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -7171,7 +6841,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-43/S43-07-habitants-cultivent-vegetaux-proteges-ve.jpg",
         "r2Url": "media/sujets/S-43/S43-07-habitants-cultivent-vegetaux-proteges-ve.jpg",
-        "code": "07 · Des habitants cult.",
+        "code": "07 · Habitants cultivent",
         "fileName": "S43-07-habitants-cultivent-vegetaux-proteges-ve.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7392,7 +7062,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-45/S45-02-chef-guerrier-armure-bronze-pose-fiereme.jpg",
         "r2Url": "media/sujets/S-45/S45-02-chef-guerrier-armure-bronze-pose-fiereme.jpg",
-        "code": "02 · Un chef guerrier",
+        "code": "02 · Chef guerrier",
         "fileName": "S45-02-chef-guerrier-armure-bronze-pose-fiereme.jpg",
         "featured": false,
         "stage": "4 - Resultat final acheve",
@@ -7425,7 +7095,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-45/S45-05-ane-bat-chemine-chemin-pave-menant.jpg",
         "r2Url": "media/sujets/S-45/S45-05-ane-bat-chemine-chemin-pave-menant.jpg",
-        "code": "05 · Un âne",
+        "code": "05 · Âne de bât",
         "fileName": "S45-05-ane-bat-chemine-chemin-pave-menant.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7436,7 +7106,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-45/S45-06-bateaux-bois-sont-echoues-plage-pied.jpg",
         "r2Url": "media/sujets/S-45/S45-06-bateaux-bois-sont-echoues-plage-pied.jpg",
-        "code": "06 · Des bateaux",
+        "code": "06 · Bateaux en bois",
         "fileName": "S45-06-bateaux-bois-sont-echoues-plage-pied.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7458,7 +7128,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-45/S45-08-guerriers-armes-lances-surveillent-entre.jpg",
         "r2Url": "media/sujets/S-45/S45-08-guerriers-armes-lances-surveillent-entre.jpg",
-        "code": "08 · Des guerriers armés",
+        "code": "08 · Guerriers armés",
         "fileName": "S45-08-guerriers-armes-lances-surveillent-entre.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7469,7 +7139,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-45/S45-09-soldats-equipes-boucliers-cuir-lances-se.jpg",
         "r2Url": "media/sujets/S-45/S45-09-soldats-equipes-boucliers-cuir-lances-se.jpg",
-        "code": "09 · Des soldats équipés",
+        "code": "09 · Soldats équipés",
         "fileName": "S45-09-soldats-equipes-boucliers-cuir-lances-se.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7618,7 +7288,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-46/S46-10-artisan-minoen-peignant-fresque-murale-p.jpg",
         "r2Url": "media/sujets/S-46/S46-10-artisan-minoen-peignant-fresque-murale-p.jpg",
-        "code": "10 · Un artisan minoen",
+        "code": "10 · Artisan minoen pei.",
         "fileName": "S46-10-artisan-minoen-peignant-fresque-murale-p.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7732,20 +7402,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Scribes and scholars at work in a coastal city, using traditional writing tools and wooden furniture."
       },
       {
-        "driveId": "media/sujets/S-47/S47-08-reunion-erudits-terrasse-surplombant-mer.jpg",
-        "r2Url": "media/sujets/S-47/S47-08-reunion-erudits-terrasse-surplombant-mer.jpg",
-        "code": "08 · Réunion d'érudits",
-        "fileName": "S47-08-reunion-erudits-terrasse-surplombant-mer.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Réunion d'érudits sur une terrasse surplombant la mer, illustrant la vie intellectuelle dans une cité antique prospère.",
-        "labelEn": "Gathering of scholars on a terrace overlooking the sea, illustrating intellectual life in a prosperous ancient city."
-      },
-      {
         "driveId": "media/sujets/S-47/S47-09-scene-vie-quotidienne-cite-portuaire-mon.jpg",
         "r2Url": "media/sujets/S-47/S47-09-scene-vie-quotidienne-cite-portuaire-mon.jpg",
-        "code": "09 · Scène de vie",
+        "code": "08 · Scène de vie",
         "fileName": "S47-09-scene-vie-quotidienne-cite-portuaire-mon.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7756,7 +7415,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-47/S47-10-erudits-analysant-documents-historiques.jpg",
         "r2Url": "media/sujets/S-47/S47-10-erudits-analysant-documents-historiques.jpg",
-        "code": "10 · Érudits analysant",
+        "code": "09 · Érudits analysant",
         "fileName": "S47-10-erudits-analysant-documents-historiques.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7767,7 +7426,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-47/S47-11-sages-erudits-lisant-parchemins-terrasse.jpg",
         "r2Url": "media/sujets/S-47/S47-11-sages-erudits-lisant-parchemins-terrasse.jpg",
-        "code": "11 · Sages et érudits",
+        "code": "10 · Sages et érudits",
         "fileName": "S47-11-sages-erudits-lisant-parchemins-terrasse.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -7806,7 +7465,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-48/S48-01-tailleurs-pierre-s-activent-couloir-murs.jpg",
         "r2Url": "media/sujets/S-48/S48-01-tailleurs-pierre-s-activent-couloir-murs.jpg",
-        "code": "01 · Des tailleurs",
+        "code": "01 · Tailleurs de pierre",
         "fileName": "S48-01-tailleurs-pierre-s-activent-couloir-murs.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -7817,7 +7476,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-48/S48-02-chantier-antique-anime-montre-taille-blo.jpg",
         "r2Url": "media/sujets/S-48/S48-02-chantier-antique-anime-montre-taille-blo.jpg",
-        "code": "02 · Un chantier antique",
+        "code": "02 · Chantier antique a.",
         "fileName": "S48-02-chantier-antique-anime-montre-taille-blo.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -7828,7 +7487,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-48/S48-03-sculpteurs-faconnent-reliefs-classiques.jpg",
         "r2Url": "media/sujets/S-48/S48-03-sculpteurs-faconnent-reliefs-classiques.jpg",
-        "code": "03 · Des sculpteurs faç.",
+        "code": "03 · Sculpteurs façonne.",
         "fileName": "S48-03-sculpteurs-faconnent-reliefs-classiques.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -7850,7 +7509,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-48/S48-05-sculpteur-detaille-minutieusement-metope.jpg",
         "r2Url": "media/sujets/S-48/S48-05-sculpteur-detaille-minutieusement-metope.jpg",
-        "code": "05 · Un sculpteur détai.",
+        "code": "05 · Sculpteur détaille.",
         "fileName": "S48-05-sculpteur-detaille-minutieusement-metope.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -7883,7 +7542,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-48/S48-08-potier-decore-habilement-amphore-figures.jpg",
         "r2Url": "media/sujets/S-48/S48-08-potier-decore-habilement-amphore-figures.jpg",
-        "code": "08 · ★ Un potier décore",
+        "code": "08 · ★ Potier décore ha.",
         "fileName": "S48-08-potier-decore-habilement-amphore-figures.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -7944,7 +7603,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-49/S49-01-sculpteurs-faconnent-statue-divine-abri.jpg",
         "r2Url": "media/sujets/S-49/S49-01-sculpteurs-faconnent-statue-divine-abri.jpg",
-        "code": "01 · Des sculpteurs faç.",
+        "code": "01 · Sculpteurs façonne.",
         "fileName": "S49-01-sculpteurs-faconnent-statue-divine-abri.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -7966,7 +7625,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-49/S49-03-roue-hydraulique-bois-assiste-tailleurs.jpg",
         "r2Url": "media/sujets/S-49/S49-03-roue-hydraulique-bois-assiste-tailleurs.jpg",
-        "code": "03 · Une roue hydrauliq.",
+        "code": "03 · Roue hydraulique",
         "fileName": "S49-03-roue-hydraulique-bois-assiste-tailleurs.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -7977,7 +7636,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-49/S49-04-voie-pavee-permet-acheminement-materiaux.jpg",
         "r2Url": "media/sujets/S-49/S49-04-voie-pavee-permet-acheminement-materiaux.jpg",
-        "code": "04 · Une voie pavée",
+        "code": "04 · Voie pavée permet",
         "fileName": "S49-04-voie-pavee-permet-acheminement-materiaux.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -8008,20 +7667,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Offering stalls and pottery arranged on stone slabs within the ancient sanctuary of Olympus."
       },
       {
-        "driveId": "media/sujets/S-49/S49-07-artisans-sculptant-grande-statue-divine.jpg",
-        "r2Url": "media/sujets/S-49/S49-07-artisans-sculptant-grande-statue-divine.jpg",
-        "code": "07 · Artisans sculptant",
-        "fileName": "S49-07-artisans-sculptant-grande-statue-divine.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Artisans sculptant une grande statue divine sous un abri en bois avec des outils traditionnels.",
-        "labelEn": "Artisans carving a large divine statue under a wooden shelter using traditional tools."
-      },
-      {
         "driveId": "media/sujets/S-49/S49-08-sanctuaire-monumental-grec-niche-vallee.jpg",
         "r2Url": "media/sujets/S-49/S49-08-sanctuaire-monumental-grec-niche-vallee.jpg",
-        "code": "08 · Sanctuaire monumen.",
+        "code": "07 · Sanctuaire monumen.",
         "fileName": "S49-08-sanctuaire-monumental-grec-niche-vallee.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8032,7 +7680,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-49/S49-09-fideles-s-affairent-autour-autel-pierre.jpg",
         "r2Url": "media/sujets/S-49/S49-09-fideles-s-affairent-autour-autel-pierre.jpg",
-        "code": "09 · Des fidèles s'affa.",
+        "code": "08 · Fidèles s'affairen.",
         "fileName": "S49-09-fideles-s-affairent-autour-autel-pierre.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8043,7 +7691,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-49/S49-10-procession-religieuse-gravit-sentier-boi.jpg",
         "r2Url": "media/sujets/S-49/S49-10-procession-religieuse-gravit-sentier-boi.jpg",
-        "code": "10 · Une procession rel.",
+        "code": "09 · Procession religie.",
         "fileName": "S49-10-procession-religieuse-gravit-sentier-boi.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8054,7 +7702,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-49/S49-11-offrande-rituelle-vin-autel-pierre-pied.jpg",
         "r2Url": "media/sujets/S-49/S49-11-offrande-rituelle-vin-autel-pierre-pied.jpg",
-        "code": "11 · Offrande rituelle",
+        "code": "10 · Offrande rituelle",
         "fileName": "S49-11-offrande-rituelle-vin-autel-pierre-pied.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8352,7 +8000,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-51/S51-02-caravane-mulets-bufs-transportant-blocs.jpg",
         "r2Url": "media/sujets/S-51/S51-02-caravane-mulets-bufs-transportant-blocs.jpg",
-        "code": "02 · Une caravane",
+        "code": "02 · Caravane de mulets",
         "fileName": "S51-02-caravane-mulets-bufs-transportant-blocs.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -8429,7 +8077,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-51/S51-09-pelerins-se-desalterent-fontaine-sacree.jpg",
         "r2Url": "media/sujets/S-51/S51-09-pelerins-se-desalterent-fontaine-sacree.jpg",
-        "code": "09 · Des pèlerins se",
+        "code": "09 · Pèlerins se désalt.",
         "fileName": "S51-09-pelerins-se-desalterent-fontaine-sacree.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8440,7 +8088,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-51/S51-10-foule-nombreuse-assiste-representations.jpg",
         "r2Url": "media/sujets/S-51/S51-10-foule-nombreuse-assiste-representations.jpg",
-        "code": "10 · Une foule nombreuse",
+        "code": "10 · Foule nombreuse as.",
         "fileName": "S51-10-foule-nombreuse-assiste-representations.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8488,20 +8136,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Greek artisan using a fennel stalk to transport sacred fire within an ancient ceramic workshop."
       },
       {
-        "driveId": "media/sujets/S-52/S52-02-artisan-grec-manipulant-tige-ferule-tran.jpg",
-        "r2Url": "media/sujets/S-52/S52-02-artisan-grec-manipulant-tige-ferule-tran.jpg",
-        "code": "02 · Artisan grec manip.",
-        "fileName": "S52-02-artisan-grec-manipulant-tige-ferule-tran.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Artisan grec manipulant une tige de férule pour transporter le feu dans un atelier de poterie traditionnelle.",
-        "labelEn": "Greek artisan handling a fennel stalk to transport fire in a traditional pottery workshop."
-      },
-      {
         "driveId": "media/sujets/S-52/S52-03-potiers-grecs-rangent-amphores-terre-cui.jpg",
         "r2Url": "media/sujets/S-52/S52-03-potiers-grecs-rangent-amphores-terre-cui.jpg",
-        "code": "03 · ★ Des potiers grecs",
+        "code": "02 · ★ Potiers grecs ra.",
         "fileName": "S52-03-potiers-grecs-rangent-amphores-terre-cui.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -8512,7 +8149,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-52/S52-04-ouvriers-antiques-activant-soufflets-cui.jpg",
         "r2Url": "media/sujets/S-52/S52-04-ouvriers-antiques-activant-soufflets-cui.jpg",
-        "code": "04 · Ouvriers antiques.",
+        "code": "03 · Ouvriers antiques.",
         "fileName": "S52-04-ouvriers-antiques-activant-soufflets-cui.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8523,7 +8160,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-52/S52-05-atelier-fonderie-antique-ou-artisans-uti.jpg",
         "r2Url": "media/sujets/S-52/S52-05-atelier-fonderie-antique-ou-artisans-uti.jpg",
-        "code": "05 · Atelier de fonderie",
+        "code": "04 · Atelier de fonderie",
         "fileName": "S52-05-atelier-fonderie-antique-ou-artisans-uti.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8534,7 +8171,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-52/S52-06-artisans-grecs-extrayant-creuset-metal-f.jpg",
         "r2Url": "media/sujets/S-52/S52-06-artisans-grecs-extrayant-creuset-metal-f.jpg",
-        "code": "06 · Artisans grecs ext.",
+        "code": "05 · Artisans grecs ext.",
         "fileName": "S52-06-artisans-grecs-extrayant-creuset-metal-f.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8545,7 +8182,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-52/S52-07-coulee-metal-fusion-moule-terre-cuite.jpg",
         "r2Url": "media/sujets/S-52/S52-07-coulee-metal-fusion-moule-terre-cuite.jpg",
-        "code": "07 · Coulée de métal",
+        "code": "06 · Coulée de métal",
         "fileName": "S52-07-coulee-metal-fusion-moule-terre-cuite.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8556,7 +8193,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-52/S52-08-artisan-antique-faconne-metal-chaud-atel.jpg",
         "r2Url": "media/sujets/S-52/S52-08-artisan-antique-faconne-metal-chaud-atel.jpg",
-        "code": "08 · Un artisan antique",
+        "code": "07 · Artisan antique fa.",
         "fileName": "S52-08-artisan-antique-faconne-metal-chaud-atel.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8567,7 +8204,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-52/S52-09-artisans-attisent-flammes-four-antique-u.jpg",
         "r2Url": "media/sujets/S-52/S52-09-artisans-attisent-flammes-four-antique-u.jpg",
-        "code": "09 · Des artisans attis.",
+        "code": "08 · Artisans attisent",
         "fileName": "S52-09-artisans-attisent-flammes-four-antique-u.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8578,7 +8215,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-52/S52-10-verriers-ou-fondeurs-preparent-foyer-att.jpg",
         "r2Url": "media/sujets/S-52/S52-10-verriers-ou-fondeurs-preparent-foyer-att.jpg",
-        "code": "10 · Des verriers ou",
+        "code": "09 · Verriers ou fondeu.",
         "fileName": "S52-10-verriers-ou-fondeurs-preparent-foyer-att.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8589,7 +8226,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-52/S52-11-messager-traverse-atelier-poterie-portan.jpg",
         "r2Url": "media/sujets/S-52/S52-11-messager-traverse-atelier-poterie-portan.jpg",
-        "code": "11 · Un messager traver.",
+        "code": "10 · Messager traverse.",
         "fileName": "S52-11-messager-traverse-atelier-poterie-portan.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8628,7 +8265,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-53/S53-01-artisan-prepare-elements-bois-roseau-nec.jpg",
         "r2Url": "media/sujets/S-53/S53-01-artisan-prepare-elements-bois-roseau-nec.jpg",
-        "code": "01 · Un artisan prépare",
+        "code": "01 · Artisan prépare",
         "fileName": "S53-01-artisan-prepare-elements-bois-roseau-nec.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -8639,7 +8276,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-53/S53-02-sculpteur-travaille-son-atelier-cotier-i.jpg",
         "r2Url": "media/sujets/S-53/S53-02-sculpteur-travaille-son-atelier-cotier-i.jpg",
-        "code": "02 · Un sculpteur trava.",
+        "code": "02 · Sculpteur travaille",
         "fileName": "S53-02-sculpteur-travaille-son-atelier-cotier-i.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -8766,7 +8403,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-54/S54-01-kernos-cultuel-terre-cuite-silos-grains.jpg",
         "r2Url": "media/sujets/S-54/S54-01-kernos-cultuel-terre-cuite-silos-grains.jpg",
-        "code": "01 · ★ Un kernos cultuel",
+        "code": "01 · ★ Kernos cultuel",
         "fileName": "S54-01-kernos-cultuel-terre-cuite-silos-grains.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -8865,7 +8502,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-54/S54-10-procession-flambeaux-fideles-grecs-conve.jpg",
         "r2Url": "media/sujets/S-54/S54-10-procession-flambeaux-fideles-grecs-conve.jpg",
-        "code": "10 · Une procession",
+        "code": "10 · Procession aux fla.",
         "fileName": "S54-10-procession-flambeaux-fideles-grecs-conve.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8948,7 +8585,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-55/S55-05-orpailleurs-utilisent-toisons-mouton-cap.jpg",
         "r2Url": "media/sujets/S-55/S55-05-orpailleurs-utilisent-toisons-mouton-cap.jpg",
-        "code": "05 · ★ Des orpailleurs.",
+        "code": "05 · ★ Orpailleurs util.",
         "fileName": "S55-05-orpailleurs-utilisent-toisons-mouton-cap.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -8957,20 +8594,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Prospectors use sheepfleeces to capture gold flakes in the rivers of Colchis."
       },
       {
-        "driveId": "media/sujets/S-55/S55-06-technique-ancestrale-recuperation-or-imm.jpg",
-        "r2Url": "media/sujets/S-55/S55-06-technique-ancestrale-recuperation-or-imm.jpg",
-        "code": "06 · Technique ancestra.",
-        "fileName": "S55-06-technique-ancestrale-recuperation-or-imm.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Technique ancestrale de récupération de l'or par immersion de toisons de mouton dans les courants aurifères de Colchide.",
-        "labelEn": "Ancestral technique of gold recovery by submerging sheepfleeces in the gold-bearing currents of Colchis."
-      },
-      {
         "driveId": "media/sujets/S-55/S55-07-preparation-toisons-mouton-recolte-or-pr.jpg",
         "r2Url": "media/sujets/S-55/S55-07-preparation-toisons-mouton-recolte-or-pr.jpg",
-        "code": "07 · Préparation des to.",
+        "code": "06 · Préparation des to.",
         "fileName": "S55-07-preparation-toisons-mouton-recolte-or-pr.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8981,7 +8607,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-55/S55-08-marins-age-bronze-lavent-peaux-mouton.jpg",
         "r2Url": "media/sujets/S-55/S55-08-marins-age-bronze-lavent-peaux-mouton.jpg",
-        "code": "08 · Des marins",
+        "code": "07 · Marins de l'âge",
         "fileName": "S55-08-marins-age-bronze-lavent-peaux-mouton.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -8992,7 +8618,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-55/S55-09-equipage-galere-s-active-berge-exploiter.jpg",
         "r2Url": "media/sujets/S-55/S55-09-equipage-galere-s-active-berge-exploiter.jpg",
-        "code": "09 · Équipage",
+        "code": "08 · Équipage",
         "fileName": "S55-09-equipage-galere-s-active-berge-exploiter.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9003,7 +8629,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-55/S55-10-navigation-galere-bois-long-cotes-escarp.jpg",
         "r2Url": "media/sujets/S-55/S55-10-navigation-galere-bois-long-cotes-escarp.jpg",
-        "code": "10 · Navigation d'une g.",
+        "code": "09 · Navigation d'une g.",
         "fileName": "S55-10-navigation-galere-bois-long-cotes-escarp.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9014,7 +8640,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-55/S55-11-orfevre-faconne-bijou-metal-precieux-par.jpg",
         "r2Url": "media/sujets/S-55/S55-11-orfevre-faconne-bijou-metal-precieux-par.jpg",
-        "code": "11 · Un orfèvre façonne",
+        "code": "10 · Orfèvre façonne",
         "fileName": "S55-11-orfevre-faconne-bijou-metal-precieux-par.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9189,20 +8815,9 @@ const BANQUE_SUJETS = [
   {
     "shots": [
       {
-        "driveId": "media/sujets/S-57/S57-01-ingenieurs-romains-ou-libratores-utilise.jpg",
-        "r2Url": "media/sujets/S-57/S57-01-ingenieurs-romains-ou-libratores-utilise.jpg",
-        "code": "01 · Ingénieurs romains.",
-        "fileName": "S57-01-ingenieurs-romains-ou-libratores-utilise.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Les ingénieurs romains ou libratores utilisent un chorbate pour vérifier minutieusement la pente de l'aqueduc en construction.",
-        "labelEn": "Roman engineers, or libratores, use a chorobates to meticulously check the slope of the aqueduct under construction."
-      },
-      {
         "driveId": "media/sujets/S-57/S57-02-macons-appliquent-soigneusement-enduit-h.jpg",
         "r2Url": "media/sujets/S-57/S57-02-macons-appliquent-soigneusement-enduit-h.jpg",
-        "code": "02 · Maçons appliquent.",
+        "code": "01 · Maçons appliquent.",
         "fileName": "S57-02-macons-appliquent-soigneusement-enduit-h.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -9213,7 +8828,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-57/S57-03-carriere-estel-tailleurs-pierre-extraien.jpg",
         "r2Url": "media/sujets/S-57/S57-03-carriere-estel-tailleurs-pierre-extraien.jpg",
-        "code": "03 · Dans la carrière",
+        "code": "02 · Dans la carrière",
         "fileName": "S57-03-carriere-estel-tailleurs-pierre-extraien.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -9224,7 +8839,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-57/S57-04-transport-fluvial-terrestre-lourds-mater.jpg",
         "r2Url": "media/sujets/S-57/S57-04-transport-fluvial-terrestre-lourds-mater.jpg",
-        "code": "04 · Transport fluvial",
+        "code": "03 · Transport fluvial",
         "fileName": "S57-04-transport-fluvial-terrestre-lourds-mater.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -9235,7 +8850,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-57/S57-05-batisseurs-romains-prennent-pause-bien-m.jpg",
         "r2Url": "media/sujets/S-57/S57-05-batisseurs-romains-prennent-pause-bien-m.jpg",
-        "code": "05 · Bâtisseurs romains.",
+        "code": "04 · Bâtisseurs romains.",
         "fileName": "S57-05-batisseurs-romains-prennent-pause-bien-m.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -9246,7 +8861,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-57/S57-06-bassin-distribution-repartit-eau-aqueduc.jpg",
         "r2Url": "media/sujets/S-57/S57-06-bassin-distribution-repartit-eau-aqueduc.jpg",
-        "code": "06 · ★ Bassin de distri.",
+        "code": "05 · ★ Bassin de distri.",
         "fileName": "S57-06-bassin-distribution-repartit-eau-aqueduc.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -9257,7 +8872,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-57/S57-07-technicien-romain-ajuste-son-niveau-eau.jpg",
         "r2Url": "media/sujets/S-57/S57-07-technicien-romain-ajuste-son-niveau-eau.jpg",
-        "code": "07 · Un technicien roma.",
+        "code": "06 · Technicien romain.",
         "fileName": "S57-07-technicien-romain-ajuste-son-niveau-eau.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9268,7 +8883,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-57/S57-08-grue-monumentale-double-cage-ecureuil-mo.jpg",
         "r2Url": "media/sujets/S-57/S57-08-grue-monumentale-double-cage-ecureuil-mo.jpg",
-        "code": "08 · Une grue monumenta.",
+        "code": "07 · Grue monumentale",
         "fileName": "S57-08-grue-monumentale-double-cage-ecureuil-mo.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9279,7 +8894,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-57/S57-09-pont-gard-acheve-domine-vallee-illustran.jpg",
         "r2Url": "media/sujets/S-57/S57-09-pont-gard-acheve-domine-vallee-illustran.jpg",
-        "code": "09 · Pont du Gard",
+        "code": "08 · Pont du Gard",
         "fileName": "S57-09-pont-gard-acheve-domine-vallee-illustran.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9290,7 +8905,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-57/S57-10-ouvriers-specialises-descendent-canal-ob.jpg",
         "r2Url": "media/sujets/S-57/S57-10-ouvriers-specialises-descendent-canal-ob.jpg",
-        "code": "10 · Des ouvriers spéci.",
+        "code": "09 · Ouvriers spécialis.",
         "fileName": "S57-10-ouvriers-specialises-descendent-canal-ob.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9301,7 +8916,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-57/S57-11-familles-gallo-romaines-profitent-quotid.jpg",
         "r2Url": "media/sujets/S-57/S57-11-familles-gallo-romaines-profitent-quotid.jpg",
-        "code": "11 · Familles gallo-rom.",
+        "code": "10 · Familles gallo-rom.",
         "fileName": "S57-11-familles-gallo-romaines-profitent-quotid.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9384,7 +8999,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-58/S58-05-devant-greniers-ventiles-etat-qullqas-co.jpg",
         "r2Url": "media/sujets/S-58/S58-05-devant-greniers-ventiles-etat-qullqas-co.jpg",
-        "code": "05 · Le comptable impér.",
+        "code": "05 · Comptable impérial",
         "fileName": "S58-05-devant-greniers-ventiles-etat-qullqas-co.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9439,7 +9054,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-58/S58-10-crepuscule-glacial-andes-epais-murs-pier.jpg",
         "r2Url": "media/sujets/S-58/S58-10-crepuscule-glacial-andes-epais-murs-pier.jpg",
-        "code": "10 · Les épais murs",
+        "code": "10 · Épais murs",
         "fileName": "S58-10-crepuscule-glacial-andes-epais-murs-pier.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9489,7 +9104,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-59/S59-02-convoi-bufs-achemine-peniblement-bloc-ma.jpg",
         "r2Url": "media/sujets/S-59/S59-02-convoi-bufs-achemine-peniblement-bloc-ma.jpg",
-        "code": "02 · Un convoi",
+        "code": "02 · Convoi de bœufs",
         "fileName": "S59-02-convoi-bufs-achemine-peniblement-bloc-ma.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -9522,7 +9137,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-59/S59-05-batisseurs-utilisent-roue-ecureuil-bois.jpg",
         "r2Url": "media/sujets/S-59/S59-05-batisseurs-utilisent-roue-ecureuil-bois.jpg",
-        "code": "05 · Des bâtisseurs uti.",
+        "code": "05 · Bâtisseurs utilise.",
         "fileName": "S59-05-batisseurs-utilisent-roue-ecureuil-bois.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -9544,7 +9159,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-59/S59-07-fideles-traversent-labyrinthe-cathedrale.jpg",
         "r2Url": "media/sujets/S-59/S59-07-fideles-traversent-labyrinthe-cathedrale.jpg",
-        "code": "07 · ★ Des fidèles trav.",
+        "code": "07 · ★ Fidèles traverse.",
         "fileName": "S59-07-fideles-traversent-labyrinthe-cathedrale.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -9616,7 +9231,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-60/S60-01-sculpteur-faconne-outil-pierre-taillee-i.jpg",
         "r2Url": "media/sujets/S-60/S60-01-sculpteur-faconne-outil-pierre-taillee-i.jpg",
-        "code": "01 · Un sculpteur façon.",
+        "code": "01 · Sculpteur façonne",
         "fileName": "S60-01-sculpteur-faconne-outil-pierre-taillee-i.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -9649,7 +9264,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-60/S60-04-equipes-transporteurs-font-avancer-moai.jpg",
         "r2Url": "media/sujets/S-60/S60-04-equipes-transporteurs-font-avancer-moai.jpg",
-        "code": "04 · Des équipes",
+        "code": "04 · Équipes de transpo.",
         "fileName": "S60-04-equipes-transporteurs-font-avancer-moai.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -9658,20 +9273,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Teams of transporters advance an upright moai through a coordinated rocking motion."
       },
       {
-        "driveId": "media/sujets/S-60/S60-05-transmission-savoirs-traditions-se-derou.jpg",
-        "r2Url": "media/sujets/S-60/S60-05-transmission-savoirs-traditions-se-derou.jpg",
-        "code": "05 · Transmission des s.",
-        "fileName": "S60-05-transmission-savoirs-traditions-se-derou.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "La transmission des savoirs et des traditions se déroule au sein de la communauté familiale élargie.",
-        "labelEn": "The transmission of knowledge and traditions takes place within the extended family community."
-      },
-      {
         "driveId": "media/sujets/S-60/S60-06-chefs-clans-communaute-se-rassemblent-de.jpg",
         "r2Url": "media/sujets/S-60/S60-06-chefs-clans-communaute-se-rassemblent-de.jpg",
-        "code": "06 · ★ Chefs de clans",
+        "code": "05 · ★ Chefs de clans",
         "fileName": "S60-06-chefs-clans-communaute-se-rassemblent-de.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -9680,9 +9284,20 @@ const BANQUE_SUJETS = [
         "labelEn": "Clan chiefs and the community gather before the majestic statues erected on the ahu."
       },
       {
+        "driveId": "media/sujets/S-60/S60-05-transmission-savoirs-traditions-se-derou.jpg",
+        "r2Url": "media/sujets/S-60/S60-05-transmission-savoirs-traditions-se-derou.jpg",
+        "code": "06 · Transmission des s.",
+        "fileName": "S60-05-transmission-savoirs-traditions-se-derou.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "La transmission des savoirs et des traditions se déroule au sein de la communauté familiale élargie.",
+        "labelEn": "The transmission of knowledge and traditions takes place within the extended family community."
+      },
+      {
         "driveId": "media/sujets/S-60/S60-07-equipes-travailleurs-installent-coiffe-r.jpg",
         "r2Url": "media/sujets/S-60/S60-07-equipes-travailleurs-installent-coiffe-r.jpg",
-        "code": "07 · Des équipes",
+        "code": "07 · Équipes de travail.",
         "fileName": "S60-07-equipes-travailleurs-installent-coiffe-r.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9693,7 +9308,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-60/S60-08-insulaires-ramenent-leur-pirogue-balanci.jpg",
         "r2Url": "media/sujets/S-60/S60-08-insulaires-ramenent-leur-pirogue-balanci.jpg",
-        "code": "08 · Des insulaires ram.",
+        "code": "08 · Insulaires ramènen.",
         "fileName": "S60-08-insulaires-ramenent-leur-pirogue-balanci.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9820,7 +9435,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-61/S61-07-ouvrier-romain-peint-indications-distanc.jpg",
         "r2Url": "media/sujets/S-61/S61-07-ouvrier-romain-peint-indications-distanc.jpg",
-        "code": "07 · Un ouvrier romain",
+        "code": "07 · Ouvrier romain pei.",
         "fileName": "S61-07-ouvrier-romain-peint-indications-distanc.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -9947,7 +9562,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-62/S62-06-batterie-moulins-vent-exhaure-releve-eau.jpg",
         "r2Url": "media/sujets/S-62/S62-06-batterie-moulins-vent-exhaure-releve-eau.jpg",
-        "code": "06 · Une batterie",
+        "code": "06 · Batterie de moulins",
         "fileName": "S62-06-batterie-moulins-vent-exhaure-releve-eau.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -10013,7 +9628,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-62/S62-12-reseau-complexe-canaux-moulins-asseche-t.jpg",
         "r2Url": "media/sujets/S-62/S62-12-reseau-complexe-canaux-moulins-asseche-t.jpg",
-        "code": "12 · Un réseau complexe",
+        "code": "12 · Réseau complexe",
         "fileName": "S62-12-reseau-complexe-canaux-moulins-asseche-t.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -10096,7 +9711,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-63/S63-02-muqannis-transportent-anneaux-terre-cuit.jpg",
         "r2Url": "media/sujets/S-63/S63-02-muqannis-transportent-anneaux-terre-cuit.jpg",
-        "code": "02 · Des muqannis trans.",
+        "code": "02 · Muqannis transport.",
         "fileName": "S63-02-muqannis-transportent-anneaux-terre-cuit.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -10140,7 +9755,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-63/S63-06-oasis-fortifiee-prospere-grace-systeme-h.jpg",
         "r2Url": "media/sujets/S-63/S63-06-oasis-fortifiee-prospere-grace-systeme-h.jpg",
-        "code": "06 · Une oasis fortifiée",
+        "code": "06 · Oasis fortifiée pr.",
         "fileName": "S63-06-oasis-fortifiee-prospere-grace-systeme-h.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -10173,7 +9788,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-63/S63-09-famille-persane-partage-repas-traditionn.jpg",
         "r2Url": "media/sujets/S-63/S63-09-famille-persane-partage-repas-traditionn.jpg",
-        "code": "09 · Une famille persane",
+        "code": "09 · Famille persane pa.",
         "fileName": "S63-09-famille-persane-partage-repas-traditionn.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -10416,7 +10031,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-65/S65-06-ouvriers-preparent-coupent-bois-chauffag.jpg",
         "r2Url": "media/sujets/S-65/S65-06-ouvriers-preparent-coupent-bois-chauffag.jpg",
-        "code": "06 · Des ouvriers prépa.",
+        "code": "06 · Ouvriers préparent",
         "fileName": "S65-06-ouvriers-preparent-coupent-bois-chauffag.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -10427,7 +10042,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-65/S65-07-artisan-utilise-outils-traditionnels-mac.jpg",
         "r2Url": "media/sujets/S-65/S65-07-artisan-utilise-outils-traditionnels-mac.jpg",
-        "code": "07 · Un artisan utilise",
+        "code": "07 · Artisan utilise",
         "fileName": "S65-07-artisan-utilise-outils-traditionnels-mac.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -10521,7 +10136,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-66/S66-03-potier-antique-faconne-lampes-huile-terr.jpg",
         "r2Url": "media/sujets/S-66/S66-03-potier-antique-faconne-lampes-huile-terr.jpg",
-        "code": "03 · Un potier antique",
+        "code": "03 · Potier antique faç.",
         "fileName": "S66-03-potier-antique-faconne-lampes-huile-terr.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -10574,20 +10189,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Handcrafted production of wax candles and glass lanterns in a Parisian workshop around 1765."
       },
       {
-        "driveId": "media/sujets/S-66/S66-08-fabrication-artisanale-bougies-cire-lant.jpg",
-        "r2Url": "media/sujets/S-66/S66-08-fabrication-artisanale-bougies-cire-lant.jpg",
-        "code": "08 · Fabrication artisa.",
-        "fileName": "S66-08-fabrication-artisanale-bougies-cire-lant.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Fabrication artisanale de bougies de cire et de lanternes vitrées dans un atelier parisien vers 1765.",
-        "labelEn": "Handcrafted production of wax candles and glass lanterns in a Parisian workshop around 1765."
-      },
-      {
         "driveId": "media/sujets/S-66/S66-09-artisan-parisien-xviiie-siecle-entoure-s.jpg",
         "r2Url": "media/sujets/S-66/S66-09-artisan-parisien-xviiie-siecle-entoure-s.jpg",
-        "code": "09 · Artisan parisien",
+        "code": "08 · Artisan parisien",
         "fileName": "S66-09-artisan-parisien-xviiie-siecle-entoure-s.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -10598,7 +10202,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-66/S66-10-atelier-artisan-specialise-fabrication-e.jpg",
         "r2Url": "media/sujets/S-66/S66-10-atelier-artisan-specialise-fabrication-e.jpg",
-        "code": "10 · Atelier d'artisan.",
+        "code": "09 · Atelier d'artisan.",
         "fileName": "S66-10-atelier-artisan-specialise-fabrication-e.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -11189,7 +10793,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-71/S71-01-moine-faconne-manuellement-engrenages-fe.jpg",
         "r2Url": "media/sujets/S-71/S71-01-moine-faconne-manuellement-engrenages-fe.jpg",
-        "code": "01 · Un moine façonne",
+        "code": "01 · Moine façonne manu.",
         "fileName": "S71-01-moine-faconne-manuellement-engrenages-fe.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -11200,7 +10804,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-71/S71-02-moine-consulte-cadran-solaire-monastere.jpg",
         "r2Url": "media/sujets/S-71/S71-02-moine-consulte-cadran-solaire-monastere.jpg",
-        "code": "02 · ★ Un moine consulte",
+        "code": "02 · ★ Moine consulte",
         "fileName": "S71-02-moine-consulte-cadran-solaire-monastere.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -11277,7 +10881,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-71/S71-09-horloger-fabrique-mecanismes-precision-s.jpg",
         "r2Url": "media/sujets/S-71/S71-09-horloger-fabrique-mecanismes-precision-s.jpg",
-        "code": "09 · Un horloger fabriq.",
+        "code": "09 · Horloger fabrique",
         "fileName": "S71-09-horloger-fabrique-mecanismes-precision-s.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -11288,7 +10892,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-71/S71-10-ecclesiastique-etudie-traites-scientifiq.jpg",
         "r2Url": "media/sujets/S-71/S71-10-ecclesiastique-etudie-traites-scientifiq.jpg",
-        "code": "10 · Un ecclésiastique.",
+        "code": "10 · Ecclésiastique étu.",
         "fileName": "S71-10-ecclesiastique-etudie-traites-scientifiq.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -11531,7 +11135,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-73/S73-07-familles-migrantes-fuient-cites-effondre.jpg",
         "r2Url": "media/sujets/S-73/S73-07-familles-migrantes-fuient-cites-effondre.jpg",
-        "code": "07 · Des familles migra.",
+        "code": "07 · Familles migrantes.",
         "fileName": "S73-07-familles-migrantes-fuient-cites-effondre.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -11623,26 +11227,26 @@ const BANQUE_SUJETS = [
         "labelEn": "Maya artisans shaping obsidian blades and preparing lime mortar for construction."
       },
       {
-        "driveId": "media/sujets/S-74/S74-03-scribe-maya-consigne-savoirs-astronomiqu.jpg",
-        "r2Url": "media/sujets/S-74/S74-03-scribe-maya-consigne-savoirs-astronomiqu.jpg",
-        "code": "03 · Un scribe maya",
-        "fileName": "S74-03-scribe-maya-consigne-savoirs-astronomiqu.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Un scribe maya consigne des savoirs astronomiques sur un codex en écorce au cœur d'une cité classique.",
-        "labelEn": "A Maya scribe recording astronomical knowledge on a bark codex in the heart of a Classic city."
-      },
-      {
         "driveId": "media/sujets/S-74/S74-04-esplanade-monumentale-stuc-rouge-tikal-c.jpg",
         "r2Url": "media/sujets/S-74/S74-04-esplanade-monumentale-stuc-rouge-tikal-c.jpg",
-        "code": "04 · ★ Esplanade monume.",
+        "code": "03 · ★ Esplanade monume.",
         "fileName": "S74-04-esplanade-monumentale-stuc-rouge-tikal-c.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "Esplanade monumentale en stuc rouge à Tikal, conçue pour drainer les eaux de pluie vers les réservoirs urbains.",
         "labelEn": "Monumental red stucco esplanade in Tikal, designed to drain rainwater toward urban reservoirs."
+      },
+      {
+        "driveId": "media/sujets/S-74/S74-03-scribe-maya-consigne-savoirs-astronomiqu.jpg",
+        "r2Url": "media/sujets/S-74/S74-03-scribe-maya-consigne-savoirs-astronomiqu.jpg",
+        "code": "04 · Scribe maya consig.",
+        "fileName": "S74-03-scribe-maya-consigne-savoirs-astronomiqu.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Un scribe maya consigne des savoirs astronomiques sur un codex en écorce au cœur d'une cité classique.",
+        "labelEn": "A Maya scribe recording astronomical knowledge on a bark codex in the heart of a Classic city."
       },
       {
         "driveId": "media/sujets/S-74/S74-05-production-artisanale-chaux-calcination.jpg",
@@ -11757,7 +11361,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-74/S74-15-pere-son-fils-puisent-eau-chultun.jpg",
         "r2Url": "media/sujets/S-74/S74-15-pere-son-fils-puisent-eau-chultun.jpg",
-        "code": "15 · Un père",
+        "code": "15 · Père et son",
         "fileName": "S74-15-pere-son-fils-puisent-eau-chultun.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -11807,7 +11411,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-75/S75-02-immense-bloc-gres-transporte-voie-eau.jpg",
         "r2Url": "media/sujets/S-75/S75-02-immense-bloc-gres-transporte-voie-eau.jpg",
-        "code": "02 · Un immense bloc",
+        "code": "02 · Immense bloc",
         "fileName": "S75-02-immense-bloc-gres-transporte-voie-eau.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -11818,7 +11422,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-75/S75-03-artisans-sculpteurs-ciselant-bas-reliefs.jpg",
         "r2Url": "media/sujets/S-75/S75-03-artisans-sculpteurs-ciselant-bas-reliefs.jpg",
-        "code": "03 · Des artisans sculp.",
+        "code": "03 · Artisans sculpteur.",
         "fileName": "S75-03-artisans-sculpteurs-ciselant-bas-reliefs.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -11829,7 +11433,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-75/S75-04-pont-laterite-typique-architecture-khmer.jpg",
         "r2Url": "media/sujets/S-75/S75-04-pont-laterite-typique-architecture-khmer.jpg",
-        "code": "04 · Un pont",
+        "code": "04 · Pont en latérite",
         "fileName": "S75-04-pont-laterite-typique-architecture-khmer.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -11840,7 +11444,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-75/S75-05-dignitaire-khmer-transporte-estrade-port.jpg",
         "r2Url": "media/sujets/S-75/S75-05-dignitaire-khmer-transporte-estrade-port.jpg",
-        "code": "05 · Un dignitaire khmer",
+        "code": "05 · Dignitaire khmer t.",
         "fileName": "S75-05-dignitaire-khmer-transporte-estrade-port.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -11895,7 +11499,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-75/S75-10-ouvriers-extrayants-blocs-laterite-rouge.jpg",
         "r2Url": "media/sujets/S-75/S75-10-ouvriers-extrayants-blocs-laterite-rouge.jpg",
-        "code": "10 · Des ouvriers extra.",
+        "code": "10 · Ouvriers extrayants",
         "fileName": "S75-10-ouvriers-extrayants-blocs-laterite-rouge.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -11928,7 +11532,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-75/S75-13-famille-riziculteurs-partageant-repas-tr.jpg",
         "r2Url": "media/sujets/S-75/S75-13-famille-riziculteurs-partageant-repas-tr.jpg",
-        "code": "13 · Une famille",
+        "code": "13 · Famille de rizicul.",
         "fileName": "S75-13-famille-riziculteurs-partageant-repas-tr.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -11939,7 +11543,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-75/S75-14-pecheurs-utilisant-nasses-traditionnelle.jpg",
         "r2Url": "media/sujets/S-75/S75-14-pecheurs-utilisant-nasses-traditionnelle.jpg",
-        "code": "14 · Des pêcheurs utili.",
+        "code": "14 · Pêcheurs utilisant",
         "fileName": "S75-14-pecheurs-utilisant-nasses-traditionnelle.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -11950,7 +11554,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-75/S75-15-paysans-khmers-cultivent-riz-inonde-prox.jpg",
         "r2Url": "media/sujets/S-75/S75-15-paysans-khmers-cultivent-riz-inonde-prox.jpg",
-        "code": "15 · Des paysans khmers",
+        "code": "15 · Paysans khmers cul.",
         "fileName": "S75-15-paysans-khmers-cultivent-riz-inonde-prox.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -12009,20 +11613,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The trade of walrus ivory, a precious resource, was central to the economic exchanges of the Greenlandic Norse settlements."
       },
       {
-        "driveId": "media/sujets/S-76/S76-03-transmission-savoir-faire-travail-laine.jpg",
-        "r2Url": "media/sujets/S-76/S76-03-transmission-savoir-faire-travail-laine.jpg",
-        "code": "03 · Transmission des s.",
-        "fileName": "S76-03-transmission-savoir-faire-travail-laine.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Transmission des savoir-faire et travail de la laine au cœur d'une exploitation agricole médiévale au Groenland.",
-        "labelEn": "Transmission of traditional skills and wool processing at the heart of a medieval agricultural estate in Greenland."
-      },
-      {
         "driveId": "media/sujets/S-76/S76-04-vestiges-etablissement-est-abandonne-der.jpg",
         "r2Url": "media/sujets/S-76/S76-04-vestiges-etablissement-est-abandonne-der.jpg",
-        "code": "04 · Vestiges de l'étab.",
+        "code": "03 · Vestiges de l'étab.",
         "fileName": "S76-04-vestiges-etablissement-est-abandonne-der.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -12033,13 +11626,24 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-76/S76-05-fermiere-nordique-s-occupe-betail-etable.jpg",
         "r2Url": "media/sujets/S-76/S76-05-fermiere-nordique-s-occupe-betail-etable.jpg",
-        "code": "05 · ★ Une fermière nor.",
+        "code": "04 · ★ Fermière nordiqu.",
         "fileName": "S76-05-fermiere-nordique-s-occupe-betail-etable.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "Une fermière nordique s'occupe du bétail dans une étable traditionnelle aux murs épais, typique des établissements du Groenland médiéval.",
         "labelEn": "A Norse female farmer tending to livestock in a traditional thick-walled stable, typical of medieval Greenlandic settlements."
+      },
+      {
+        "driveId": "media/sujets/S-76/S76-03-transmission-savoir-faire-travail-laine.jpg",
+        "r2Url": "media/sujets/S-76/S76-03-transmission-savoir-faire-travail-laine.jpg",
+        "code": "05 · Transmission des s.",
+        "fileName": "S76-03-transmission-savoir-faire-travail-laine.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Transmission des savoir-faire et travail de la laine au cœur d'une exploitation agricole médiévale au Groenland.",
+        "labelEn": "Transmission of traditional skills and wool processing at the heart of a medieval agricultural estate in Greenland."
       },
       {
         "driveId": "media/sujets/S-76/S76-06-artisans-nordiques-travaillant-steatite.jpg",
@@ -12163,7 +11767,7 @@ const BANQUE_SUJETS = [
         "code": "04 · Grand Bain",
         "fileName": "S77-04-grand-bain-mohenjo-daro-prouesse-ingenie.jpg",
         "featured": false,
-        "stage": "4 - Resultat final acheve",
+        "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Le Grand Bain de Mohenjo-Daro, prouesse d'ingénierie hydraulique étanchéifiée au bitume naturel pour les rituels collectifs.",
         "labelEn": "The Great Bath of Mohenjo-Daro, a masterpiece of hydraulic engineering sealed with natural bitumen for communal rituals."
@@ -12340,9 +11944,31 @@ const BANQUE_SUJETS = [
         "labelEn": "Caravaneers transporting incense and myrrh into the heart of the merchant city of Petra, a crossroads of trade routes."
       },
       {
+        "driveId": "media/sujets/S-78/S78-04-hydrauliciens-nabateens-posant-canalisat.jpg",
+        "r2Url": "media/sujets/S-78/S78-04-hydrauliciens-nabateens-posant-canalisat.jpg",
+        "code": "03 · Hydrauliciens naba.",
+        "fileName": "S78-04-hydrauliciens-nabateens-posant-canalisat.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Hydrauliciens nabatéens posant les canalisations en terre cuite pour alimenter la cité en eau.",
+        "labelEn": "Nabataean hydraulic engineers laying terracotta pipes to supply the city with water."
+      },
+      {
+        "driveId": "media/sujets/S-78/S78-06-pose-minutieuse-canalisations-terre-cuit.jpg",
+        "r2Url": "media/sujets/S-78/S78-06-pose-minutieuse-canalisations-terre-cuit.jpg",
+        "code": "04 · Pose minutieuse",
+        "fileName": "S78-06-pose-minutieuse-canalisations-terre-cuit.jpg",
+        "featured": false,
+        "stage": "3 - Construction & Ingenierie",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Pose minutieuse de canalisations en terre cuite pour acheminer l'eau potable à travers les parois rocheuses du canyon.",
+        "labelEn": "Meticulous installation of terracotta piping to route drinking water through the rocky canyon walls."
+      },
+      {
         "driveId": "media/sujets/S-78/S78-03-vue-generale-petra-epoque-nabateenne-mon.jpg",
         "r2Url": "media/sujets/S-78/S78-03-vue-generale-petra-epoque-nabateenne-mon.jpg",
-        "code": "03 · ★ Vue générale",
+        "code": "05 · ★ Vue générale",
         "fileName": "S78-03-vue-generale-petra-epoque-nabateenne-mon.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -12351,37 +11977,15 @@ const BANQUE_SUJETS = [
         "labelEn": "General view of Petra during the Nabataean era, showing the intact monuments and the layout of the valley."
       },
       {
-        "driveId": "media/sujets/S-78/S78-04-hydrauliciens-nabateens-posant-canalisat.jpg",
-        "r2Url": "media/sujets/S-78/S78-04-hydrauliciens-nabateens-posant-canalisat.jpg",
-        "code": "04 · Hydrauliciens naba.",
-        "fileName": "S78-04-hydrauliciens-nabateens-posant-canalisat.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Hydrauliciens nabatéens posant les canalisations en terre cuite pour alimenter la cité en eau.",
-        "labelEn": "Nabataean hydraulic engineers laying terracotta pipes to supply the city with water."
-      },
-      {
         "driveId": "media/sujets/S-78/S78-05-ingenieurs-nabateens-inspectant-barrage.jpg",
         "r2Url": "media/sujets/S-78/S78-05-ingenieurs-nabateens-inspectant-barrage.jpg",
-        "code": "05 · Ingénieurs nabatée.",
+        "code": "06 · Ingénieurs nabatée.",
         "fileName": "S78-05-ingenieurs-nabateens-inspectant-barrage.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Ingénieurs nabatéens inspectant un barrage de dérivation des crues dans le Siq pour protéger la cité de Pétra.",
         "labelEn": "Nabataean engineers inspecting a flood diversion dam in the Siq to protect the city of Petra."
-      },
-      {
-        "driveId": "media/sujets/S-78/S78-06-pose-minutieuse-canalisations-terre-cuit.jpg",
-        "r2Url": "media/sujets/S-78/S78-06-pose-minutieuse-canalisations-terre-cuit.jpg",
-        "code": "06 · Pose minutieuse",
-        "fileName": "S78-06-pose-minutieuse-canalisations-terre-cuit.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Pose minutieuse de canalisations en terre cuite pour acheminer l'eau potable à travers les parois rocheuses du canyon.",
-        "labelEn": "Meticulous installation of terracotta piping to route drinking water through the rocky canyon walls."
       },
       {
         "driveId": "media/sujets/S-78/S78-07-somptueux-bassins-monumentaux-jardins-ir.jpg",
@@ -12397,7 +12001,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-78/S78-08-caravanier-emergeant-siq-decouvre-khazne.jpg",
         "r2Url": "media/sujets/S-78/S78-08-caravanier-emergeant-siq-decouvre-khazne.jpg",
-        "code": "08 · Un caravanier émer.",
+        "code": "08 · Caravanier émergea.",
         "fileName": "S78-08-caravanier-emergeant-siq-decouvre-khazne.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -12888,7 +12492,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-81/S81-09-femmes-autochtones-broient-mais-ancestra.jpg",
         "r2Url": "media/sujets/S-81/S81-09-femmes-autochtones-broient-mais-ancestra.jpg",
-        "code": "09 · Des femmes autocht.",
+        "code": "09 · Femmes autochtones.",
         "fileName": "S81-09-femmes-autochtones-broient-mais-ancestra.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -13015,7 +12619,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-82/S82-08-habitant-contemple-amenagements-marais-a.jpg",
         "r2Url": "media/sujets/S-82/S82-08-habitant-contemple-amenagements-marais-a.jpg",
-        "code": "08 · Un habitant contem.",
+        "code": "08 · Habitant contemple",
         "fileName": "S82-08-habitant-contemple-amenagements-marais-a.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -13236,7 +12840,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-84/S84-03-forgerons-fabriquent-trepans-outils-fer.jpg",
         "r2Url": "media/sujets/S-84/S84-03-forgerons-fabriquent-trepans-outils-fer.jpg",
-        "code": "03 · Des forgerons fabr.",
+        "code": "03 · Forgerons fabrique.",
         "fileName": "S84-03-forgerons-fabriquent-trepans-outils-fer.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -13247,7 +12851,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-84/S84-04-derrick-traditionnel-bois-zigong-surplom.jpg",
         "r2Url": "media/sujets/S-84/S84-04-derrick-traditionnel-bois-zigong-surplom.jpg",
-        "code": "04 · Un derrick traditi.",
+        "code": "04 · Derrick traditionn.",
         "fileName": "S84-04-derrick-traditionnel-bois-zigong-surplom.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -13269,7 +12873,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-84/S84-06-famille-artisans-participe-taches-evapor.jpg",
         "r2Url": "media/sujets/S-84/S84-06-famille-artisans-participe-taches-evapor.jpg",
-        "code": "06 · ★ Une famille d'ar.",
+        "code": "06 · ★ Famille d'artisa.",
         "fileName": "S84-06-famille-artisans-participe-taches-evapor.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -13278,31 +12882,20 @@ const BANQUE_SUJETS = [
         "labelEn": "An artisan family taking part in salt evaporation and packaging tasks in the workshops of Sichuan."
       },
       {
-        "driveId": "media/sujets/S-84/S84-07-marchands-inspectent-production-sel-il-c.jpg",
-        "r2Url": "media/sujets/S-84/S84-07-marchands-inspectent-production-sel-il-c.jpg",
-        "code": "07 · Des marchands insp.",
-        "fileName": "S84-07-marchands-inspectent-production-sel-il-c.jpg",
+        "driveId": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "r2Url": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "code": "07 · Marchand de sel",
+        "fileName": "S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Des marchands inspectent la production de sel sous l'œil de contremaîtres dans les salines historiques de Zigong.",
-        "labelEn": "Merchants inspecting salt production under the watchful eye of foremen in the historic salt works of Zigong."
-      },
-      {
-        "driveId": "media/sujets/S-84/S84-08-artisans-sichuan-fabriquent-canalisation.jpg",
-        "r2Url": "media/sujets/S-84/S84-08-artisans-sichuan-fabriquent-canalisation.jpg",
-        "code": "08 · Des artisans",
-        "fileName": "S84-08-artisans-sichuan-fabriquent-canalisation.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Des artisans du Sichuan fabriquent des canalisations en bambou pour acheminer la saumure vers les fours de cuisson.",
-        "labelEn": "Sichuan artisans making bamboo pipelines to convey brine to the cooking kilns."
+        "labelFr": "Marchand de sel du Sichuan et commis au boulier inspectant les sauniers et porteurs de paniers a Zigong",
+        "labelEn": "Sichuan salt merchant and clerk with an abacus inspecting salt workers and basket porters in Zigong."
       },
       {
         "driveId": "media/sujets/S-84/S84-09-utilisation-force-animale-actionner-giga.jpg",
         "r2Url": "media/sujets/S-84/S84-09-utilisation-force-animale-actionner-giga.jpg",
-        "code": "09 · Utilisation",
+        "code": "08 · Utilisation",
         "fileName": "S84-09-utilisation-force-animale-actionner-giga.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -13313,35 +12906,13 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-84/S84-10-paysage-minier-zigong-xixe-siecle-montra.jpg",
         "r2Url": "media/sujets/S-84/S84-10-paysage-minier-zigong-xixe-siecle-montra.jpg",
-        "code": "10 · Paysage minier",
+        "code": "09 · Paysage minier",
         "fileName": "S84-10-paysage-minier-zigong-xixe-siecle-montra.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Le paysage minier de Zigong au XIXe siècle, montrant l'intensite de l'exploitation sauniere le long des cours d'eau.",
         "labelEn": "The mining landscape of Zigong in the 19th century, showing the intensity of salt operations along the waterways."
-      },
-      {
-        "driveId": "media/sujets/S-84/S84-11-chargement-paniers-sel-blanc-jonques-boi.jpg",
-        "r2Url": "media/sujets/S-84/S84-11-chargement-paniers-sel-blanc-jonques-boi.jpg",
-        "code": "11 · Chargement des pan.",
-        "fileName": "S84-11-chargement-paniers-sel-blanc-jonques-boi.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Chargement des paniers de sel blanc sur les jonques en bois de la riviere Fuxi au pied des derricks de Zigong",
-        "labelEn": "Loading baskets of white salt onto the wooden junks of the Fuxi River at the foot of the Zigong derricks."
-      },
-      {
-        "driveId": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
-        "r2Url": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
-        "code": "12 · Marchand de sel",
-        "fileName": "S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Marchand de sel du Sichuan et commis au boulier inspectant les sauniers et porteurs de paniers a Zigong",
-        "labelEn": "Sichuan salt merchant and clerk with an abacus inspecting salt workers and basket porters in Zigong."
       }
     ],
     "code": "S-84",
@@ -13473,7 +13044,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-85/S85-10-artisans-ouvriers-medievaux-se-reposent.jpg",
         "r2Url": "media/sujets/S-85/S85-10-artisans-ouvriers-medievaux-se-reposent.jpg",
-        "code": "10 · Des artisans",
+        "code": "10 · Artisans et ouvrie.",
         "fileName": "S85-10-artisans-ouvriers-medievaux-se-reposent.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -13523,7 +13094,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-86/S86-02-habitants-utilisent-bufs-transporter-boi.jpg",
         "r2Url": "media/sujets/S-86/S86-02-habitants-utilisent-bufs-transporter-boi.jpg",
-        "code": "02 · Des habitants util.",
+        "code": "02 · Habitants utilisent",
         "fileName": "S86-02-habitants-utilisent-bufs-transporter-boi.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -13600,7 +13171,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-86/S86-09-officier-commis-inspectent-provisions-st.jpg",
         "r2Url": "media/sujets/S-86/S86-09-officier-commis-inspectent-provisions-st.jpg",
-        "code": "09 · Un officier",
+        "code": "09 · Officier",
         "fileName": "S86-09-officier-commis-inspectent-provisions-st.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -13692,20 +13263,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Preparation of watercraft and river transport of fishery resources along the valley."
       },
       {
-        "driveId": "media/sujets/S-87/S87-05-vie-quotidienne-transmission-savoirs-art.jpg",
-        "r2Url": "media/sujets/S-87/S87-05-vie-quotidienne-transmission-savoirs-art.jpg",
-        "code": "05 · Vie quotidienne",
-        "fileName": "S87-05-vie-quotidienne-transmission-savoirs-art.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Vie quotidienne et transmission des savoirs artisanaux au sein d'une habitation traditionnelle mi'kmaq.",
-        "labelEn": "Daily life and transmission of craft knowledge within a traditional Mi'kmaq dwelling."
-      },
-      {
         "driveId": "media/sujets/S-87/S87-06-fabrication-artisanale-outils-peche-trad.jpg",
         "r2Url": "media/sujets/S-87/S87-06-fabrication-artisanale-outils-peche-trad.jpg",
-        "code": "06 · ★ Fabrication arti.",
+        "code": "05 · ★ Fabrication arti.",
         "fileName": "S87-06-fabrication-artisanale-outils-peche-trad.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -13714,20 +13274,20 @@ const BANQUE_SUJETS = [
         "labelEn": "Handcrafting traditional fishing tools with stone points and wood."
       },
       {
-        "driveId": "media/sujets/S-87/S87-07-paysage-automnal-vallee-miramichi-revela.jpg",
-        "r2Url": "media/sujets/S-87/S87-07-paysage-automnal-vallee-miramichi-revela.jpg",
-        "code": "07 · Paysage automnal",
-        "fileName": "S87-07-paysage-automnal-vallee-miramichi-revela.jpg",
+        "driveId": "media/sujets/S-87/S87-05-vie-quotidienne-transmission-savoirs-art.jpg",
+        "r2Url": "media/sujets/S-87/S87-05-vie-quotidienne-transmission-savoirs-art.jpg",
+        "code": "06 · Vie quotidienne",
+        "fileName": "S87-05-vie-quotidienne-transmission-savoirs-art.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Paysage automnal de la vallee de la Miramichi revelant l'emplacement historique du site de Metepenagiag.",
-        "labelEn": "Autumn landscape of the Miramichi Valley revealing the historical location of the Metepenagiag site."
+        "labelFr": "Vie quotidienne et transmission des savoirs artisanaux au sein d'une habitation traditionnelle mi'kmaq.",
+        "labelEn": "Daily life and transmission of craft knowledge within a traditional Mi'kmaq dwelling."
       },
       {
         "driveId": "media/sujets/S-87/S87-08-peche-saumon-riviere-miramichi-aide-pieg.jpg",
         "r2Url": "media/sujets/S-87/S87-08-peche-saumon-riviere-miramichi-aide-pieg.jpg",
-        "code": "08 · Pêche au saumon",
+        "code": "07 · Pêche au saumon",
         "fileName": "S87-08-peche-saumon-riviere-miramichi-aide-pieg.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -13738,7 +13298,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-87/S87-09-aines-mi-kmaq-inspectant-barrage-saumon.jpg",
         "r2Url": "media/sujets/S-87/S87-09-aines-mi-kmaq-inspectant-barrage-saumon.jpg",
-        "code": "09 · Aînés mi'kmaq insp.",
+        "code": "08 · Aînés mi'kmaq insp.",
         "fileName": "S87-09-aines-mi-kmaq-inspectant-barrage-saumon.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -13749,7 +13309,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-87/S87-10-systeme-sophistique-barrages-saumons-exp.jpg",
         "r2Url": "media/sujets/S-87/S87-10-systeme-sophistique-barrages-saumons-exp.jpg",
-        "code": "10 · Système sophistiqué",
+        "code": "09 · Système sophistiqué",
         "fileName": "S87-10-systeme-sophistique-barrages-saumons-exp.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -13760,7 +13320,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-87/S87-11-transformation-fumage-saumon-femmes-mi-k.jpg",
         "r2Url": "media/sujets/S-87/S87-11-transformation-fumage-saumon-femmes-mi-k.jpg",
-        "code": "11 · Transformation et.",
+        "code": "10 · Transformation et.",
         "fileName": "S87-11-transformation-fumage-saumon-femmes-mi-k.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -13832,7 +13392,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-88/S88-04-wolastoqiyik-effectuent-portage-traditio.jpg",
         "r2Url": "media/sujets/S-88/S88-04-wolastoqiyik-effectuent-portage-traditio.jpg",
-        "code": "04 · Des Wolastoqiyik e.",
+        "code": "04 · Wolastoqiyik effec.",
         "fileName": "S88-04-wolastoqiyik-effectuent-portage-traditio.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -13979,20 +13539,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Loading provisions and extracted resources onto the ship for maritime transport along the coast."
       },
       {
-        "driveId": "media/sujets/S-89/S89-05-etablissement-cotier-historique-nordique.jpg",
-        "r2Url": "media/sujets/S-89/S89-05-etablissement-cotier-historique-nordique.jpg",
-        "code": "05 · Établissement côti.",
-        "fileName": "S89-05-etablissement-cotier-historique-nordique.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Établissement côtier historique nordique dressé sur la pointe nord de Terre-Neuve.",
-        "labelEn": "Historic Norse coastal settlement established on the northern tip of Newfoundland."
-      },
-      {
         "driveId": "media/sujets/S-89/S89-06-vue-panoramique-etablissement-anse-meado.jpg",
         "r2Url": "media/sujets/S-89/S89-06-vue-panoramique-etablissement-anse-meado.jpg",
-        "code": "06 · Vue panoramique",
+        "code": "05 · Vue panoramique",
         "fileName": "S89-06-vue-panoramique-etablissement-anse-meado.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -14003,7 +13552,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-89/S89-07-activites-quotidiennes-transformation-bo.jpg",
         "r2Url": "media/sujets/S-89/S89-07-activites-quotidiennes-transformation-bo.jpg",
-        "code": "07 · Activités quotidie.",
+        "code": "06 · Activités quotidie.",
         "fileName": "S89-07-activites-quotidiennes-transformation-bo.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -14012,20 +13561,9 @@ const BANQUE_SUJETS = [
         "labelEn": "Daily wood-working activities and community life within the Norse settlement of Newfoundland."
       },
       {
-        "driveId": "media/sujets/S-89/S89-08-charpentiers-marine-nordiques-reparant-b.jpg",
-        "r2Url": "media/sujets/S-89/S89-08-charpentiers-marine-nordiques-reparant-b.jpg",
-        "code": "08 · Charpentiers de ma.",
-        "fileName": "S89-08-charpentiers-marine-nordiques-reparant-b.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Charpentiers de marine nordiques reparant les bordages a clins d'un knarr sur la greve",
-        "labelEn": "Norse shipwrights repairing the clinker strakes of a knarr on the shore."
-      },
-      {
         "driveId": "media/sujets/S-89/S89-09-village-tourbe-reconstitue-anse-meadows.jpg",
         "r2Url": "media/sujets/S-89/S89-09-village-tourbe-reconstitue-anse-meadows.jpg",
-        "code": "09 · ★ Village de tourbe",
+        "code": "07 · ★ Village de tourbe",
         "fileName": "S89-09-village-tourbe-reconstitue-anse-meadows.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -14036,7 +13574,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-89/S89-10-artisans-faconnant-main-embarcation-bois.jpg",
         "r2Url": "media/sujets/S-89/S89-10-artisans-faconnant-main-embarcation-bois.jpg",
-        "code": "10 · Artisans façonnant",
+        "code": "08 · Artisans façonnant",
         "fileName": "S89-10-artisans-faconnant-main-embarcation-bois.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -14047,7 +13585,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-89/S89-11-travail-forge-traditionnelle-reduction-m.jpg",
         "r2Url": "media/sujets/S-89/S89-11-travail-forge-traditionnelle-reduction-m.jpg",
-        "code": "11 · Travail",
+        "code": "09 · Travail",
         "fileName": "S89-11-travail-forge-traditionnelle-reduction-m.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -14058,7 +13596,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-89/S89-12-scene-vie-interieure-montrant-tissage-pr.jpg",
         "r2Url": "media/sujets/S-89/S89-12-scene-vie-interieure-montrant-tissage-pr.jpg",
-        "code": "12 · Scène de vie",
+        "code": "10 · Scène de vie",
         "fileName": "S89-12-scene-vie-interieure-montrant-tissage-pr.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -14106,20 +13644,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The collective construction of a longhouse requires the meticulous assembly of poles and large sheets of bark."
       },
       {
-        "driveId": "media/sujets/S-90/S90-02-faconnage-ceramique-utilisation-outils-t.jpg",
-        "r2Url": "media/sujets/S-90/S90-02-faconnage-ceramique-utilisation-outils-t.jpg",
-        "code": "02 · Façonnage",
-        "fileName": "S90-02-faconnage-ceramique-utilisation-outils-t.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Le façonnage de la céramique et l'utilisation d'outils traditionnels illustrent le savoir-faire artisanal local.",
-        "labelEn": "Ceramic shaping and the use of traditional tools illustrate local artisanal expertise."
-      },
-      {
         "driveId": "media/sujets/S-90/S90-03-village-fortifie-wendat-bord-cours-eau.jpg",
         "r2Url": "media/sujets/S-90/S90-03-village-fortifie-wendat-bord-cours-eau.jpg",
-        "code": "03 · ★ Village fortifié.",
+        "code": "02 · ★ Village fortifié.",
         "fileName": "S90-03-village-fortifie-wendat-bord-cours-eau.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -14130,18 +13657,29 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-90/S90-04-vue-ensemble-village-wendat-ceinture-pal.jpg",
         "r2Url": "media/sujets/S-90/S90-04-vue-ensemble-village-wendat-ceinture-pal.jpg",
-        "code": "04 · Vue d'ensemble d'un",
+        "code": "03 · Vue d'ensemble d'un",
         "fileName": "S90-04-vue-ensemble-village-wendat-ceinture-pal.jpg",
         "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
+        "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "Vue d'ensemble d'un village wendat ceinturé de palissades en bois et de ses maisons-longues.",
         "labelEn": "Overview of a Wendat village encircled by wooden palisades and its longhouses."
       },
       {
+        "driveId": "media/sujets/S-90/S90-02-faconnage-ceramique-utilisation-outils-t.jpg",
+        "r2Url": "media/sujets/S-90/S90-02-faconnage-ceramique-utilisation-outils-t.jpg",
+        "code": "04 · Façonnage",
+        "fileName": "S90-02-faconnage-ceramique-utilisation-outils-t.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Le façonnage de la céramique et l'utilisation d'outils traditionnels illustrent le savoir-faire artisanal local.",
+        "labelEn": "Ceramic shaping and the use of traditional tools illustrate local artisanal expertise."
+      },
+      {
         "driveId": "media/sujets/S-90/S90-05-village-wendat-fortifie-palissade-abrite.jpg",
         "r2Url": "media/sujets/S-90/S90-05-village-wendat-fortifie-palissade-abrite.jpg",
-        "code": "05 · Un village wendat",
+        "code": "05 · Village wendat for.",
         "fileName": "S90-05-village-wendat-fortifie-palissade-abrite.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -14511,7 +14049,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-93/S93-01-voyageurs-transportent-canot-maitre-char.jpg",
         "r2Url": "media/sujets/S-93/S93-01-voyageurs-transportent-canot-maitre-char.jpg",
-        "code": "01 · Des voyageurs tran.",
+        "code": "01 · Voyageurs transpor.",
         "fileName": "S93-01-voyageurs-transportent-canot-maitre-char.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -14522,7 +14060,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-93/S93-02-employe-consigne-marchandises-tandis-que.jpg",
         "r2Url": "media/sujets/S-93/S93-02-employe-consigne-marchandises-tandis-que.jpg",
-        "code": "02 · Un employé consigne",
+        "code": "02 · Employé consigne",
         "fileName": "S93-02-employe-consigne-marchandises-tandis-que.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -14544,7 +14082,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-93/S93-04-artisans-appliquent-resine-coutures-cano.jpg",
         "r2Url": "media/sujets/S-93/S93-04-artisans-appliquent-resine-coutures-cano.jpg",
-        "code": "04 · Des artisans appli.",
+        "code": "04 · Artisans appliquent",
         "fileName": "S93-04-artisans-appliquent-resine-coutures-cano.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -14555,7 +14093,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-93/S93-05-voyageur-s-apprete-porter-lourds-ballots.jpg",
         "r2Url": "media/sujets/S-93/S93-05-voyageur-s-apprete-porter-lourds-ballots.jpg",
-        "code": "05 · Un voyageur s'appr.",
+        "code": "05 · Voyageur s'apprête",
         "fileName": "S93-05-voyageur-s-apprete-porter-lourds-ballots.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -14566,7 +14104,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-93/S93-06-homme-gravit-sentier-escarpe-grand-porta.jpg",
         "r2Url": "media/sujets/S-93/S93-06-homme-gravit-sentier-escarpe-grand-porta.jpg",
-        "code": "06 · Un homme gravit",
+        "code": "06 · Homme gravit",
         "fileName": "S93-06-homme-gravit-sentier-escarpe-grand-porta.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -14577,7 +14115,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-93/S93-07-voyageurs-pagayent-intensement-bord-gran.jpg",
         "r2Url": "media/sujets/S-93/S93-07-voyageurs-pagayent-intensement-bord-gran.jpg",
-        "code": "07 · Des voyageurs paga.",
+        "code": "07 · Voyageurs pagayent.",
         "fileName": "S93-07-voyageurs-pagayent-intensement-bord-gran.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -14588,7 +14126,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-93/S93-08-porteurs-plient-poids-lourds-ballots-lor.jpg",
         "r2Url": "media/sujets/S-93/S93-08-porteurs-plient-poids-lourds-ballots-lor.jpg",
-        "code": "08 · Des porteurs plient",
+        "code": "08 · Porteurs plient",
         "fileName": "S93-08-porteurs-plient-poids-lourds-ballots-lor.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -14610,7 +14148,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-93/S93-10-campement-fortune-s-organise-coque-prote.jpg",
         "r2Url": "media/sujets/S-93/S93-10-campement-fortune-s-organise-coque-prote.jpg",
-        "code": "10 · Un campement",
+        "code": "10 · Campement de fortu.",
         "fileName": "S93-10-campement-fortune-s-organise-coque-prote.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -14649,7 +14187,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-94/S94-01-familles-autochtones-transportent-leurs.jpg",
         "r2Url": "media/sujets/S-94/S94-01-familles-autochtones-transportent-leurs.jpg",
-        "code": "01 · Des familles autoc.",
+        "code": "01 · Familles autochton.",
         "fileName": "S94-01-familles-autochtones-transportent-leurs.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -14693,7 +14231,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-94/S94-05-eclaireurs-autochtones-scrutent-horizon.jpg",
         "r2Url": "media/sujets/S-94/S94-05-eclaireurs-autochtones-scrutent-horizon.jpg",
-        "code": "05 · Des éclaireurs aut.",
+        "code": "05 · Éclaireurs autocht.",
         "fileName": "S94-05-eclaireurs-autochtones-scrutent-horizon.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -14796,26 +14334,26 @@ const BANQUE_SUJETS = [
         "labelEn": "Movement of an Indigenous group using dog-pulled travois to transport their belongings through the valley."
       },
       {
-        "driveId": "media/sujets/S-95/S95-02-transmission-savoir-ancestral-devant-fal.jpg",
-        "r2Url": "media/sujets/S-95/S95-02-transmission-savoir-ancestral-devant-fal.jpg",
-        "code": "02 · Transmission du sa.",
-        "fileName": "S95-02-transmission-savoir-ancestral-devant-fal.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Transmission du savoir ancestral devant les falaises gravées d'Áísínai'pi, témoignant de l'histoire spirituelle des Premières Nations.",
-        "labelEn": "Transmission of ancestral knowledge before the engraved cliffs of Áísínai'pi, bearing witness to the spiritual history of the First Nations."
-      },
-      {
         "driveId": "media/sujets/S-95/S95-03-site-sacre-aisinai-pi-abritant-campement.jpg",
         "r2Url": "media/sujets/S-95/S95-03-site-sacre-aisinai-pi-abritant-campement.jpg",
-        "code": "03 · ★ Site sacré d'Áís.",
+        "code": "02 · ★ Site sacré d'Áís.",
         "fileName": "S95-03-site-sacre-aisinai-pi-abritant-campement.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "Le site sacré d'Áísínai'pi abritant un campement saisonnier, parfaitement intégré dans le paysage naturel des falaises gravées.",
         "labelEn": "The sacred site of Áísínai'pi harboring a seasonal encampment, perfectly integrated into the natural landscape of the engraved cliffs."
+      },
+      {
+        "driveId": "media/sujets/S-95/S95-02-transmission-savoir-ancestral-devant-fal.jpg",
+        "r2Url": "media/sujets/S-95/S95-02-transmission-savoir-ancestral-devant-fal.jpg",
+        "code": "03 · Transmission du sa.",
+        "fileName": "S95-02-transmission-savoir-ancestral-devant-fal.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Transmission du savoir ancestral devant les falaises gravées d'Áísínai'pi, témoignant de l'histoire spirituelle des Premières Nations.",
+        "labelEn": "Transmission of ancestral knowledge before the engraved cliffs of Áísínai'pi, bearing witness to the spiritual history of the First Nations."
       },
       {
         "driveId": "media/sujets/S-95/S95-04-campement-chasseurs-niitsitapi-s-install.jpg",
@@ -14842,7 +14380,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-95/S95-06-artiste-niitsitapi-incise-profondement-p.jpg",
         "r2Url": "media/sujets/S-95/S95-06-artiste-niitsitapi-incise-profondement-p.jpg",
-        "code": "06 · Un artiste niitsit.",
+        "code": "06 · Artiste niitsitapi.",
         "fileName": "S95-06-artiste-niitsitapi-incise-profondement-p.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -15370,20 +14908,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The fortified settlement of Port-Royal under the snow in Acadia during the early seventeenth century."
       },
       {
-        "driveId": "media/sujets/S-99/S99-04-echange-savoirs-medicinaux-botaniques-en.jpg",
-        "r2Url": "media/sujets/S-99/S99-04-echange-savoirs-medicinaux-botaniques-en.jpg",
-        "code": "04 · Échange de savoirs",
-        "fileName": "S99-04-echange-savoirs-medicinaux-botaniques-en.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Échange de savoirs médicinaux et botaniques entre un colon européen et un guérisseur mi'kmaq.",
-        "labelEn": "Exchange of medicinal and botanical knowledge between a European settler and a Mi'kmaq healer."
-      },
-      {
         "driveId": "media/sujets/S-99/S99-05-implantation-cotiere-melant-architecture.jpg",
         "r2Url": "media/sujets/S-99/S99-05-implantation-cotiere-melant-architecture.jpg",
-        "code": "05 · ★ Implantation côt.",
+        "code": "04 · ★ Implantation côt.",
         "fileName": "S99-05-implantation-cotiere-melant-architecture.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -15392,9 +14919,20 @@ const BANQUE_SUJETS = [
         "labelEn": "Coastal settlement blending traditional squared-timber architecture, Indigenous dwellings, and a colonial-era sailing ship."
       },
       {
+        "driveId": "media/sujets/S-99/S99-04-echange-savoirs-medicinaux-botaniques-en.jpg",
+        "r2Url": "media/sujets/S-99/S99-04-echange-savoirs-medicinaux-botaniques-en.jpg",
+        "code": "05 · Échange de savoirs",
+        "fileName": "S99-04-echange-savoirs-medicinaux-botaniques-en.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Échange de savoirs médicinaux et botaniques entre un colon européen et un guérisseur mi'kmaq.",
+        "labelEn": "Exchange of medicinal and botanical knowledge between a European settler and a Mi'kmaq healer."
+      },
+      {
         "driveId": "media/sujets/S-99/S99-06-moulin-eau-bois-equarri-moud-grain.jpg",
         "r2Url": "media/sujets/S-99/S99-06-moulin-eau-bois-equarri-moud-grain.jpg",
-        "code": "06 · Un moulin",
+        "code": "06 · Moulin à eau",
         "fileName": "S99-06-moulin-eau-bois-equarri-moud-grain.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -15521,7 +15059,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-100/S100-05-colons-acadiens-habits-traditionnels-exa.jpg",
         "r2Url": "media/sujets/S-100/S100-05-colons-acadiens-habits-traditionnels-exa.jpg",
-        "code": "05 · Des colons acadiens",
+        "code": "05 · Colons acadiens",
         "fileName": "S100-05-colons-acadiens-habits-traditionnels-exa.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -15714,7 +15252,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-101/S101-10-memoire-grande-paix-1701-fleuve-saint.jpg",
         "r2Url": "media/sujets/S-101/S101-10-memoire-grande-paix-1701-fleuve-saint.jpg",
-        "code": "10 · Le fleuve Saint-La.",
+        "code": "10 · Fleuve Saint-Laure.",
         "fileName": "S101-10-memoire-grande-paix-1701-fleuve-saint.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -15762,15 +15300,15 @@ const BANQUE_SUJETS = [
         "labelEn": "The master printer and his apprentice inspect the print quality of a page from the Bible."
       },
       {
-        "driveId": "media/sujets/S-102/S102-02-typographe-assemble-minutieusement-carac.jpg",
-        "r2Url": "media/sujets/S-102/S102-02-typographe-assemble-minutieusement-carac.jpg",
-        "code": "02 · Un typographe asse.",
-        "fileName": "S102-02-typographe-assemble-minutieusement-carac.jpg",
+        "driveId": "media/sujets/S-102/S102-05-typographe-compose-page-placant-caracter.jpg",
+        "r2Url": "media/sujets/S-102/S102-05-typographe-compose-page-placant-caracter.jpg",
+        "code": "02 · Typographe compose",
+        "fileName": "S102-05-typographe-compose-page-placant-caracter.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Un typographe assemble minutieusement les caractères mobiles en plomb dans une casse en bois pour la composition manuelle.",
-        "labelEn": "A typographer meticulously assembles lead movable type in a wooden case for manual typesetting."
+        "labelFr": "Un typographe compose une page en plaçant des caractères mobiles en plomb dans une casse en bois traditionnelle.",
+        "labelEn": "A typographer composes a page by placing lead movable type into a traditional wooden type case."
       },
       {
         "driveId": "media/sujets/S-102/S102-03-imprimeur-actionne-levier-presse-bois-ma.jpg",
@@ -15795,20 +15333,9 @@ const BANQUE_SUJETS = [
         "labelEn": "The founder pours the molten alloy into a manual mould to produce the characters needed for printing."
       },
       {
-        "driveId": "media/sujets/S-102/S102-05-typographe-compose-page-placant-caracter.jpg",
-        "r2Url": "media/sujets/S-102/S102-05-typographe-compose-page-placant-caracter.jpg",
-        "code": "05 · Un typographe comp.",
-        "fileName": "S102-05-typographe-compose-page-placant-caracter.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Un typographe compose une page en plaçant des caractères mobiles en plomb dans une casse en bois traditionnelle.",
-        "labelEn": "A typographer composes a page by placing lead movable type into a traditional wooden type case."
-      },
-      {
         "driveId": "media/sujets/S-102/S102-06-imprimeur-actionne-levier-presse-bois-ma.jpg",
         "r2Url": "media/sujets/S-102/S102-06-imprimeur-actionne-levier-presse-bois-ma.jpg",
-        "code": "06 · Imprimeur actionne",
+        "code": "05 · Imprimeur actionne",
         "fileName": "S102-06-imprimeur-actionne-levier-presse-bois-ma.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -15819,7 +15346,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-102/S102-07-compagnon-encreur-applique-encre-noire-a.jpg",
         "r2Url": "media/sujets/S-102/S102-07-compagnon-encreur-applique-encre-noire-a.jpg",
-        "code": "07 · Un compagnon encre.",
+        "code": "06 · Compagnon encreur.",
         "fileName": "S102-07-compagnon-encreur-applique-encre-noire-a.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -15830,7 +15357,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-102/S102-08-composition-manuelle-textes-s-effectue-l.jpg",
         "r2Url": "media/sujets/S-102/S102-08-composition-manuelle-textes-s-effectue-l.jpg",
-        "code": "08 · Composition manuel.",
+        "code": "07 · Composition manuel.",
         "fileName": "S102-08-composition-manuelle-textes-s-effectue-l.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -15841,7 +15368,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-102/S102-09-feuilles-imprimees-sechent-suspendues-co.jpg",
         "r2Url": "media/sujets/S-102/S102-09-feuilles-imprimees-sechent-suspendues-co.jpg",
-        "code": "09 · Feuilles imprimées.",
+        "code": "08 · Feuilles imprimées.",
         "fileName": "S102-09-feuilles-imprimees-sechent-suspendues-co.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -15852,7 +15379,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-102/S102-10-artisan-typographe-inspecte-caractere-mo.jpg",
         "r2Url": "media/sujets/S-102/S102-10-artisan-typographe-inspecte-caractere-mo.jpg",
-        "code": "10 · Un artisan typogra.",
+        "code": "09 · Artisan typographe.",
         "fileName": "S102-10-artisan-typographe-inspecte-caractere-mo.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -15863,7 +15390,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-102/S102-11-enlumineur-ajoute-lettrines-decors-coule.jpg",
         "r2Url": "media/sujets/S-102/S102-11-enlumineur-ajoute-lettrines-decors-coule.jpg",
-        "code": "11 · Un enlumineur ajou.",
+        "code": "10 · Enlumineur ajoute",
         "fileName": "S102-11-enlumineur-ajoute-lettrines-decors-coule.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -15922,26 +15449,26 @@ const BANQUE_SUJETS = [
         "labelEn": "Intense commercial activity on the riverbanks, where canoes transport riches toward the markets."
       },
       {
-        "driveId": "media/sujets/S-103/S103-03-outils-savoir-manuscrit-ancien-calame-sa.jpg",
-        "r2Url": "media/sujets/S-103/S103-03-outils-savoir-manuscrit-ancien-calame-sa.jpg",
-        "code": "03 · Outils du savoir",
-        "fileName": "S103-03-outils-savoir-manuscrit-ancien-calame-sa.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Outils du savoir : manuscrit ancien, calame et sacoche en cuir au cœur d'une cité de lettrés.",
-        "labelEn": "Tools of knowledge: an ancient manuscript, calamus pen, and leather satchel at the heart of a city of scholars."
-      },
-      {
         "driveId": "media/sujets/S-103/S103-04-scribe-applique-redige-textes-precieux-f.jpg",
         "r2Url": "media/sujets/S-103/S103-04-scribe-applique-redige-textes-precieux-f.jpg",
-        "code": "04 · ★ Un scribe appliq.",
+        "code": "03 · ★ Scribe appliqué.",
         "fileName": "S103-04-scribe-applique-redige-textes-precieux-f.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "Un scribe appliqué rédige des textes précieux sur des feuillets anciens devant l'architecture monumentale du Sahel.",
         "labelEn": "A diligent scribe writes precious texts on ancient folios before the monumental architecture of the Sahel."
+      },
+      {
+        "driveId": "media/sujets/S-103/S103-03-outils-savoir-manuscrit-ancien-calame-sa.jpg",
+        "r2Url": "media/sujets/S-103/S103-03-outils-savoir-manuscrit-ancien-calame-sa.jpg",
+        "code": "04 · Outils du savoir",
+        "fileName": "S103-03-outils-savoir-manuscrit-ancien-calame-sa.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Outils du savoir : manuscrit ancien, calame et sacoche en cuir au cœur d'une cité de lettrés.",
+        "labelEn": "Tools of knowledge: an ancient manuscript, calamus pen, and leather satchel at the heart of a city of scholars."
       },
       {
         "driveId": "media/sujets/S-103/S103-05-animation-marchande-autour-monuments-ter.jpg",
@@ -16095,7 +15622,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-104/S104-06-fois-ouvrage-acheve-passage-suspendu-sec.jpg",
         "r2Url": "media/sujets/S-104/S104-06-fois-ouvrage-acheve-passage-suspendu-sec.jpg",
-        "code": "06 · Une fois l'ouvrage",
+        "code": "06 · Fois l'ouvrage ach.",
         "fileName": "S104-06-fois-ouvrage-acheve-passage-suspendu-sec.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -16476,7 +16003,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-107/S107-03-rive-canadienne-riviere-detroit-brume-la.jpg",
         "r2Url": "media/sujets/S-107/S107-03-rive-canadienne-riviere-detroit-brume-la.jpg",
-        "code": "03 · La frontière aquat.",
+        "code": "03 · Frontière aquatique",
         "fileName": "S107-03-rive-canadienne-riviere-detroit-brume-la.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -16956,7 +16483,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-110/S110-09-comptabilite-quotidienne-quais-leuphrate.jpg",
         "r2Url": "media/sujets/S-110/S110-09-comptabilite-quotidienne-quais-leuphrate.jpg",
-        "code": "09 · Un intendant note",
+        "code": "09 · Intendant note",
         "fileName": "S110-09-comptabilite-quotidienne-quais-leuphrate.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -17061,7 +16588,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-111/S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
         "r2Url": "media/sujets/S-111/S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
-        "code": "06 · Une bille blanche",
+        "code": "06 · Bille blanche dési.",
         "fileName": "S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -17072,7 +16599,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-111/S111-07-egalite-temps-parole-tribunal-lheliee-le.jpg",
         "r2Url": "media/sujets/S-111/S111-07-egalite-temps-parole-tribunal-lheliee-le.jpg",
-        "code": "07 · L’eau s’écoulant e.",
+        "code": "07 · Eau s’écoulant ent.",
         "fileName": "S111-07-egalite-temps-parole-tribunal-lheliee-le.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -17083,7 +16610,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-111/S111-08-vote-secret-jures-atheniens-citoyen-couv.jpg",
         "r2Url": "media/sujets/S-111/S111-08-vote-secret-jures-atheniens-citoyen-couv.jpg",
-        "code": "08 · Le citoyen couvre",
+        "code": "08 · Citoyen couvre",
         "fileName": "S111-08-vote-secret-jures-atheniens-citoyen-couv.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -17094,7 +16621,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-111/S111-09-apres-laudience-lagora-modeste-artisan-j.jpg",
         "r2Url": "media/sujets/S-111/S111-09-apres-laudience-lagora-modeste-artisan-j.jpg",
-        "code": "09 · Un modeste artisan",
+        "code": "09 · Modeste artisan ju.",
         "fileName": "S111-09-apres-laudience-lagora-modeste-artisan-j.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -17155,7 +16682,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-112/S112-02-chantier-grande-digue-nezahualcoyotl-cen.jpg",
         "r2Url": "media/sujets/S-112/S112-02-chantier-grande-digue-nezahualcoyotl-cen.jpg",
-        "code": "02 · Des centaines",
+        "code": "02 · Centaines de bâtis.",
         "fileName": "S112-02-chantier-grande-digue-nezahualcoyotl-cen.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -17293,7 +16820,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-113/S113-02-chantier-titanique-londres-1860-centaine.jpg",
         "r2Url": "media/sujets/S-113/S113-02-chantier-titanique-londres-1860-centaine.jpg",
-        "code": "02 · Des centaines",
+        "code": "02 · Centaines de terra.",
         "fileName": "S113-02-chantier-titanique-londres-1860-centaine.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -17348,7 +16875,7 @@ const BANQUE_SUJETS = [
       {
         "driveId": "media/sujets/S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg",
         "r2Url": "media/sujets/S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg",
-        "code": "07 · La « cathédrale",
+        "code": "07 · « cathédrale »",
         "fileName": "S113-07-inauguration-crossness-avril-1865-cathed.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -17823,20 +17350,9 @@ const EXTRA_PLACES = [
         "labelEn": "The Basque shipowner and his scribe tally barrels of oil before the ships depart for Europe."
       },
       {
-        "driveId": "media/sujets/PE-RB-001/PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
-        "r2Url": "media/sujets/PE-RB-001/PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
-        "code": "02 · Transmission du sa.",
-        "fileName": "PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
-        "featured": false,
-        "stage": "3 - Construction & Ingenierie",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Transmission du savoir-faire de la tonnellerie entre un maître artisan et son apprenti sur le site baleinier.",
-        "labelEn": "Transmission of cooperage expertise between a master craftsman and his apprentice at the whaling site."
-      },
-      {
         "driveId": "media/sujets/PE-RB-001/PERB001-03-transport-terrestre-barils-huile-baleine.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-03-transport-terrestre-barils-huile-baleine.jpg",
-        "code": "03 · Transport terrestre",
+        "code": "02 · Transport terrestre",
         "fileName": "PERB001-03-transport-terrestre-barils-huile-baleine.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -17847,7 +17363,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/PE-RB-001/PERB001-04-fabrication-cerclage-barriques-tonnelier.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-04-fabrication-cerclage-barriques-tonnelier.jpg",
-        "code": "04 · Fabrication et cer.",
+        "code": "03 · Fabrication et cer.",
         "fileName": "PERB001-04-fabrication-cerclage-barriques-tonnelier.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -17858,7 +17374,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/PE-RB-001/PERB001-05-decoupe-manipulation-lard-cetace-quai-bo.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-05-decoupe-manipulation-lard-cetace-quai-bo.jpg",
-        "code": "05 · Découpe et manipul.",
+        "code": "04 · Découpe et manipul.",
         "fileName": "PERB001-05-decoupe-manipulation-lard-cetace-quai-bo.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -17869,7 +17385,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/PE-RB-001/PERB001-06-embarquement-barils-huile-baleine-fin-pr.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-06-embarquement-barils-huile-baleine-fin-pr.jpg",
-        "code": "06 · Embarquement des b.",
+        "code": "05 · Embarquement des b.",
         "fileName": "PERB001-06-embarquement-barils-huile-baleine-fin-pr.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -17880,7 +17396,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/PE-RB-001/PERB001-07-station-baleiniere-basque-red-bay-ou.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-07-station-baleiniere-basque-red-bay-ou.jpg",
-        "code": "07 · ★ Station baleiniè.",
+        "code": "06 · ★ Station baleiniè.",
         "fileName": "PERB001-07-station-baleiniere-basque-red-bay-ou.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -17889,9 +17405,20 @@ const EXTRA_PLACES = [
         "labelEn": "Basque whaling station at Red Bay, where workers prepare whale oil in copper cauldrons."
       },
       {
+        "driveId": "media/sujets/PE-RB-001/PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
+        "r2Url": "media/sujets/PE-RB-001/PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
+        "code": "07 · Transmission du sa.",
+        "fileName": "PERB001-02-transmission-savoir-faire-tonnellerie-en.jpg",
+        "featured": false,
+        "stage": "5 - Vie quotidienne sur place",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Transmission du savoir-faire de la tonnellerie entre un maître artisan et son apprenti sur le site baleinier.",
+        "labelEn": "Transmission of cooperage expertise between a master craftsman and his apprentice at the whaling site."
+      },
+      {
         "driveId": "media/sujets/PE-RB-001/PERB001-08-tonnelier-basque-ajuste-cercles-baril-ch.jpg",
         "r2Url": "media/sujets/PE-RB-001/PERB001-08-tonnelier-basque-ajuste-cercles-baril-ch.jpg",
-        "code": "08 · Un tonnelier basque",
+        "code": "08 · Tonnelier basque a.",
         "fileName": "PERB001-08-tonnelier-basque-ajuste-cercles-baril-ch.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -17975,17 +17502,6 @@ const EXTRA_PLACES = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Marins basques rédigeant un testament dans une cabane en bois à Red Bay au XVIe siècle.",
         "labelEn": "Basque sailors drafting a will inside a wooden cabin at Red Bay in the 16th century."
-      },
-      {
-        "driveId": "media/sujets/PE-RB-001/PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
-        "r2Url": "media/sujets/PE-RB-001/PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
-        "code": "16 · Reconstitution doc.",
-        "fileName": "PERB001-16-red-bay-lumiere-baril-reconstitution-doc.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Red Bay · La lumière en baril : reconstitution documentaire d'epoque (10)",
-        "labelEn": "Red Bay · Light in a Barrel: period documentary reconstruction (10)"
       }
     ],
     "fr": {
@@ -18231,7 +17747,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/S-82/S82-08-habitant-contemple-amenagements-marais-a.jpg",
         "r2Url": "media/sujets/S-82/S82-08-habitant-contemple-amenagements-marais-a.jpg",
-        "code": "08 · Un habitant contem.",
+        "code": "08 · Habitant contemple",
         "fileName": "S82-08-habitant-contemple-amenagements-marais-a.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -18726,7 +18242,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/S-84/S84-03-forgerons-fabriquent-trepans-outils-fer.jpg",
         "r2Url": "media/sujets/S-84/S84-03-forgerons-fabriquent-trepans-outils-fer.jpg",
-        "code": "03 · Des forgerons fabr.",
+        "code": "03 · Forgerons fabrique.",
         "fileName": "S84-03-forgerons-fabriquent-trepans-outils-fer.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -18737,7 +18253,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/S-84/S84-04-derrick-traditionnel-bois-zigong-surplom.jpg",
         "r2Url": "media/sujets/S-84/S84-04-derrick-traditionnel-bois-zigong-surplom.jpg",
-        "code": "04 · Un derrick traditi.",
+        "code": "04 · Derrick traditionn.",
         "fileName": "S84-04-derrick-traditionnel-bois-zigong-surplom.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -18759,7 +18275,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/S-84/S84-06-famille-artisans-participe-taches-evapor.jpg",
         "r2Url": "media/sujets/S-84/S84-06-famille-artisans-participe-taches-evapor.jpg",
-        "code": "06 · ★ Une famille d'ar.",
+        "code": "06 · ★ Famille d'artisa.",
         "fileName": "S84-06-famille-artisans-participe-taches-evapor.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
@@ -18768,31 +18284,20 @@ const EXTRA_PLACES = [
         "labelEn": "An artisan family taking part in salt evaporation and packaging tasks in the workshops of Sichuan."
       },
       {
-        "driveId": "media/sujets/S-84/S84-07-marchands-inspectent-production-sel-il-c.jpg",
-        "r2Url": "media/sujets/S-84/S84-07-marchands-inspectent-production-sel-il-c.jpg",
-        "code": "07 · Des marchands insp.",
-        "fileName": "S84-07-marchands-inspectent-production-sel-il-c.jpg",
+        "driveId": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "r2Url": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
+        "code": "07 · Marchand de sel",
+        "fileName": "S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
-        "labelFr": "Des marchands inspectent la production de sel sous l'œil de contremaîtres dans les salines historiques de Zigong.",
-        "labelEn": "Merchants inspecting salt production under the watchful eye of foremen in the historic salt works of Zigong."
-      },
-      {
-        "driveId": "media/sujets/S-84/S84-08-artisans-sichuan-fabriquent-canalisation.jpg",
-        "r2Url": "media/sujets/S-84/S84-08-artisans-sichuan-fabriquent-canalisation.jpg",
-        "code": "08 · Des artisans",
-        "fileName": "S84-08-artisans-sichuan-fabriquent-canalisation.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Des artisans du Sichuan fabriquent des canalisations en bambou pour acheminer la saumure vers les fours de cuisson.",
-        "labelEn": "Sichuan artisans making bamboo pipelines to convey brine to the cooking kilns."
+        "labelFr": "Marchand de sel du Sichuan et commis au boulier inspectant les sauniers et porteurs de paniers a Zigong",
+        "labelEn": "Sichuan salt merchant and clerk with an abacus inspecting salt workers and basket porters in Zigong."
       },
       {
         "driveId": "media/sujets/S-84/S84-09-utilisation-force-animale-actionner-giga.jpg",
         "r2Url": "media/sujets/S-84/S84-09-utilisation-force-animale-actionner-giga.jpg",
-        "code": "09 · Utilisation",
+        "code": "08 · Utilisation",
         "fileName": "S84-09-utilisation-force-animale-actionner-giga.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -18803,35 +18308,13 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/S-84/S84-10-paysage-minier-zigong-xixe-siecle-montra.jpg",
         "r2Url": "media/sujets/S-84/S84-10-paysage-minier-zigong-xixe-siecle-montra.jpg",
-        "code": "10 · Paysage minier",
+        "code": "09 · Paysage minier",
         "fileName": "S84-10-paysage-minier-zigong-xixe-siecle-montra.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
         "pixelType": "Reconstitution HD",
         "labelFr": "Le paysage minier de Zigong au XIXe siècle, montrant l'intensite de l'exploitation sauniere le long des cours d'eau.",
         "labelEn": "The mining landscape of Zigong in the 19th century, showing the intensity of salt operations along the waterways."
-      },
-      {
-        "driveId": "media/sujets/S-84/S84-11-chargement-paniers-sel-blanc-jonques-boi.jpg",
-        "r2Url": "media/sujets/S-84/S84-11-chargement-paniers-sel-blanc-jonques-boi.jpg",
-        "code": "11 · Chargement des pan.",
-        "fileName": "S84-11-chargement-paniers-sel-blanc-jonques-boi.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Chargement des paniers de sel blanc sur les jonques en bois de la riviere Fuxi au pied des derricks de Zigong",
-        "labelEn": "Loading baskets of white salt onto the wooden junks of the Fuxi River at the foot of the Zigong derricks."
-      },
-      {
-        "driveId": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
-        "r2Url": "media/sujets/S-84/S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
-        "code": "12 · Marchand de sel",
-        "fileName": "S84-12-marchand-sel-sichuan-commis-boulier-insp.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Marchand de sel du Sichuan et commis au boulier inspectant les sauniers et porteurs de paniers a Zigong",
-        "labelEn": "Sichuan salt merchant and clerk with an abacus inspecting salt workers and basket porters in Zigong."
       }
     ],
     "fr": {
@@ -19099,7 +18582,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/S-85/S85-10-artisans-ouvriers-medievaux-se-reposent.jpg",
         "r2Url": "media/sujets/S-85/S85-10-artisans-ouvriers-medievaux-se-reposent.jpg",
-        "code": "10 · Des artisans",
+        "code": "10 · Artisans et ouvrie.",
         "fileName": "S85-10-artisans-ouvriers-medievaux-se-reposent.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -19285,7 +18768,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/S-86/S86-02-habitants-utilisent-bufs-transporter-boi.jpg",
         "r2Url": "media/sujets/S-86/S86-02-habitants-utilisent-bufs-transporter-boi.jpg",
-        "code": "02 · Des habitants util.",
+        "code": "02 · Habitants utilisent",
         "fileName": "S86-02-habitants-utilisent-bufs-transporter-boi.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -19362,7 +18845,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/S-86/S86-09-officier-commis-inspectent-provisions-st.jpg",
         "r2Url": "media/sujets/S-86/S86-09-officier-commis-inspectent-provisions-st.jpg",
-        "code": "09 · Un officier",
+        "code": "09 · Officier",
         "fileName": "S86-09-officier-commis-inspectent-provisions-st.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -19656,17 +19139,6 @@ const EXTRA_PLACES = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Le gardien de quart surveille la mer et les navires depuis la balustrade métallique du phare de Tévennec.",
         "labelEn": "The keeper on watch monitors the sea and ships from the metal balcony of the Tévennec lighthouse."
-      },
-      {
-        "driveId": "media/sujets/S-06/S06-11-fevrier-1910-tevennec-techniciens-phares.jpg",
-        "r2Url": "media/sujets/S-06/S06-11-fevrier-1910-tevennec-techniciens-phares.jpg",
-        "code": "11 · Février 1910",
-        "fileName": "S06-11-fevrier-1910-tevennec-techniciens-phares.jpg",
-        "featured": false,
-        "stage": "6 - Archives & Heritage",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Février 1910 à Tévennec : techniciens des Phares installant les cuves de gaz comprimé du premier feu permanent sans gardien",
-        "labelEn": "February 1910 at Tévennec: Lighthouse technicians installing the compressed gas tanks of the first keeperless permanent light."
       }
     ],
     "fr": {
@@ -19846,7 +19318,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/S-51/S51-02-caravane-mulets-bufs-transportant-blocs.jpg",
         "r2Url": "media/sujets/S-51/S51-02-caravane-mulets-bufs-transportant-blocs.jpg",
-        "code": "02 · Une caravane",
+        "code": "02 · Caravane de mulets",
         "fileName": "S51-02-caravane-mulets-bufs-transportant-blocs.jpg",
         "featured": false,
         "stage": "3 - Construction & Ingenierie",
@@ -19923,7 +19395,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/S-51/S51-09-pelerins-se-desalterent-fontaine-sacree.jpg",
         "r2Url": "media/sujets/S-51/S51-09-pelerins-se-desalterent-fontaine-sacree.jpg",
-        "code": "09 · Des pèlerins se",
+        "code": "09 · Pèlerins se désalt.",
         "fileName": "S51-09-pelerins-se-desalterent-fontaine-sacree.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -19934,7 +19406,7 @@ const EXTRA_PLACES = [
       {
         "driveId": "media/sujets/S-51/S51-10-foule-nombreuse-assiste-representations.jpg",
         "r2Url": "media/sujets/S-51/S51-10-foule-nombreuse-assiste-representations.jpg",
-        "code": "10 · Une foule nombreuse",
+        "code": "10 · Foule nombreuse as.",
         "fileName": "S51-10-foule-nombreuse-assiste-representations.jpg",
         "featured": false,
         "stage": "5 - Vie quotidienne sur place",
@@ -20162,26 +19634,26 @@ const EXTRA_PLACES = [
         "labelEn": "Construction of a barrel bridge across the Golden Horn to facilitate the transport of Ottoman troops."
       },
       {
-        "driveId": "media/sujets/S-30/S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
-        "r2Url": "media/sujets/S-30/S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
-        "code": "06 · Mineurs creusant",
-        "fileName": "S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
-        "featured": false,
-        "stage": "4 - Resultat final acheve",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Mineurs creusant une sape sous les remparts de Constantinople, utilisant des étais en bois et des outils manuels.",
-        "labelEn": "Miners digging a sapping tunnel beneath the walls of Constantinople, using wooden props and manual tools."
-      },
-      {
         "driveId": "media/sujets/S-30/S30-07-puissantes-murailles-theodosiennes-leurs.jpg",
         "r2Url": "media/sujets/S-30/S30-07-puissantes-murailles-theodosiennes-leurs.jpg",
-        "code": "07 · ★ Puissantes murai.",
+        "code": "06 · ★ Puissantes murai.",
         "fileName": "S30-07-puissantes-murailles-theodosiennes-leurs.jpg",
         "featured": true,
         "stage": "4 - Resultat final acheve",
         "pixelType": "Reconstitution HD",
         "labelFr": "Les puissantes murailles théodosiennes et leurs fossés protégeant la grande cité impériale contre les assauts extérieurs.",
         "labelEn": "The powerful Theodosian walls and their moats protecting the great imperial city against external assaults."
+      },
+      {
+        "driveId": "media/sujets/S-30/S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
+        "r2Url": "media/sujets/S-30/S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
+        "code": "07 · Mineurs creusant",
+        "fileName": "S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
+        "featured": false,
+        "stage": "4 - Resultat final acheve",
+        "pixelType": "Reconstitution HD",
+        "labelFr": "Mineurs creusant une sape sous les remparts de Constantinople, utilisant des étais en bois et des outils manuels.",
+        "labelEn": "Miners digging a sapping tunnel beneath the walls of Constantinople, using wooden props and manual tools."
       },
       {
         "driveId": "media/sujets/S-30/S30-08-defense-acharnee-breche-remparts-assiege.jpg",
@@ -20426,7 +19898,7 @@ const EXTRA_SHOTS = {
       "stage": "1 - Carte & Site au depart",
       "pixelType": "Schema/Carte 2D",
       "labelFr": "Carte historique détaillée de la province de Guzerat, illustrant le contexte géographique du site de Rani-ki-Vav.",
-      "labelEn": "Carte historique détaillée de la province de Guzerat, illustrant le contexte géographique du site de Rani-ki-Vav."
+      "labelEn": "Detailed historical map of the province of Gujarat, illustrating the geographical context of the Rani-ki-Vav site."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-02-schema-principe-montrant-disposition-sol.jpg",
@@ -20437,205 +19909,150 @@ const EXTRA_SHOTS = {
       "stage": "1 - Carte & Site au depart",
       "pixelType": "Schema/Carte 2D",
       "labelFr": "Schéma de principe montrant la disposition du sol et de la nappe phréatique avant le début des travaux.",
-      "labelEn": "Schéma de principe montrant la disposition du sol et de la nappe phréatique avant le début des travaux."
-    },
-    {
-      "driveId": "media/sujets/EP-02/EP02-03-carte-historique-gujarat-1896.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-03-carte-historique-gujarat-1896.jpg",
-      "code": "03 · Carte historique",
-      "fileName": "EP02-03-carte-historique-gujarat-1896.jpg",
-      "featured": false,
-      "stage": "1 - Carte & Site au depart",
-      "pixelType": "Archive >100 ans",
-      "labelFr": "Carte historique du Gujarat (1896)",
-      "labelEn": "Carte historique du Gujarat (1896)"
+      "labelEn": "Principle diagram showing the layout of the ground and water table before the start of construction."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-04-mecenat-hydraulique-reine-udayamati.jpg",
       "r2Url": "media/sujets/EP-02/EP02-04-mecenat-hydraulique-reine-udayamati.jpg",
-      "code": "04 · Mécénat hydraulique",
+      "code": "03 · Mécénat hydraulique",
       "fileName": "EP02-04-mecenat-hydraulique-reine-udayamati.jpg",
       "featured": false,
       "stage": "2 - Personnages & Visionnaires",
       "pixelType": "Reconstitution HD",
       "labelFr": "Mécénat hydraulique de la reine Udayamati",
-      "labelEn": "Mécénat hydraulique de la reine Udayamati"
+      "labelEn": "Hydraulic patronage of Queen Udayamati"
     },
     {
       "driveId": "media/sujets/EP-02/EP02-05-coupe-architecturale-transversale-revela.jpg",
       "r2Url": "media/sujets/EP-02/EP02-05-coupe-architecturale-transversale-revela.jpg",
-      "code": "05 · Coupe architectura.",
+      "code": "04 · Coupe architectura.",
       "fileName": "EP02-05-coupe-architecturale-transversale-revela.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Coupe architecturale transversale révélant la complexité souterraine et l'étagement des bassins du puits à degrés médiéval.",
-      "labelEn": "Coupe architecturale transversale révélant la complexité souterraine et l'étagement des bassins du puits à degrés médiéval."
+      "labelEn": "Cross-sectional architectural drawing revealing the subterranean complexity and tiering of the medieval stepwell's basins."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-06-transport-bloc-gres-chantier-puits-degre.jpg",
       "r2Url": "media/sujets/EP-02/EP02-06-transport-bloc-gres-chantier-puits-degre.jpg",
-      "code": "06 · Transport d'un bloc",
+      "code": "05 · Transport d'un bloc",
       "fileName": "EP02-06-transport-bloc-gres-chantier-puits-degre.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Transport d'un bloc de grès pour le chantier du puits à degrés de Rani-ki-Vav.",
-      "labelEn": "Transport d'un bloc de grès pour le chantier du puits à degrés de Rani-ki-Vav."
+      "labelEn": "Transport of a sandstone block for the construction of the Rani-ki-Vav stepwell."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-07-sculpteurs-maru-gurjara-faconnant-frises.jpg",
       "r2Url": "media/sujets/EP-02/EP02-07-sculpteurs-maru-gurjara-faconnant-frises.jpg",
-      "code": "07 · Sculpteurs maru-gu.",
+      "code": "06 · Sculpteurs maru-gu.",
       "fileName": "EP02-07-sculpteurs-maru-gurjara-faconnant-frises.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Sculpteurs maru-gurjara façonnant les frises décoratives sur les parois du monument en construction.",
-      "labelEn": "Sculpteurs maru-gurjara façonnant les frises décoratives sur les parois du monument en construction."
-    },
-    {
-      "driveId": "media/sujets/EP-02/EP02-08-coupe-souterraine-descente-nappe.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-08-coupe-souterraine-descente-nappe.jpg",
-      "code": "08 · Coupe souterraine",
-      "fileName": "EP02-08-coupe-souterraine-descente-nappe.jpg",
-      "featured": false,
-      "stage": "3 - Construction & Ingenierie",
-      "pixelType": "Schema/Carte 2D",
-      "labelFr": "Coupe souterraine de la descente vers la nappe",
-      "labelEn": "Coupe souterraine de la descente vers la nappe"
+      "labelEn": "Maru-Gurjara sculptors shaping decorative friezes on the walls of the monument under construction."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-09-chantier-tailleurs-gres-xie-siecle.jpg",
       "r2Url": "media/sujets/EP-02/EP02-09-chantier-tailleurs-gres-xie-siecle.jpg",
-      "code": "09 · Chantier des taill.",
+      "code": "07 · Chantier des taill.",
       "fileName": "EP02-09-chantier-tailleurs-gres-xie-siecle.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Chantier des tailleurs de grès au XIe siècle",
-      "labelEn": "Chantier des tailleurs de grès au XIe siècle"
+      "labelEn": "Sandstone stonemasons' worksite in the 11th century"
     },
     {
       "driveId": "media/sujets/EP-02/EP02-10-puits-degres-rani-ki-vav-toute.jpg",
       "r2Url": "media/sujets/EP-02/EP02-10-puits-degres-rani-ki-vav-toute.jpg",
-      "code": "10 · ★ Puits à degrés",
+      "code": "08 · ★ Puits à degrés",
       "fileName": "EP02-10-puits-degres-rani-ki-vav-toute.jpg",
       "featured": true,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
       "labelFr": "Le puits à degrés de Rani-ki-Vav dans toute sa splendeur, chef-d'œuvre de l'architecture hydraulique médiévale indienne.",
-      "labelEn": "Le puits à degrés de Rani-ki-Vav dans toute sa splendeur, chef-d'œuvre de l'architecture hydraulique médiévale indienne."
-    },
-    {
-      "driveId": "media/sujets/EP-02/EP02-11-commanditaires-architectes-discutant-pla.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-11-commanditaires-architectes-discutant-pla.jpg",
-      "code": "11 · Commanditaires et.",
-      "fileName": "EP02-11-commanditaires-architectes-discutant-pla.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Commanditaires et architectes discutant des plans du monument à l'aide d'une maquette en pierre finement sculptée.",
-      "labelEn": "Commanditaires et architectes discutant des plans du monument à l'aide d'une maquette en pierre finement sculptée."
+      "labelEn": "The stepwell of Rani-ki-Vav in all its splendor, a masterpiece of medieval Indian hydraulic architecture."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-12-reine-commanditaire-inspectant-avancemen.jpg",
       "r2Url": "media/sujets/EP-02/EP02-12-reine-commanditaire-inspectant-avancemen.jpg",
-      "code": "12 · Reine commanditair.",
+      "code": "09 · Reine commanditair.",
       "fileName": "EP02-12-reine-commanditaire-inspectant-avancemen.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "La reine commanditaire inspectant l'avancement des travaux monumentaux entourée de ses conseillers sur les balcons sculptés.",
-      "labelEn": "La reine commanditaire inspectant l'avancement des travaux monumentaux entourée de ses conseillers sur les balcons sculptés."
-    },
-    {
-      "driveId": "media/sujets/EP-02/EP02-13-ouvriers-erigeant-structures-complexes-p.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-13-ouvriers-erigeant-structures-complexes-p.jpg",
-      "code": "13 · Ouvriers érigeant",
-      "fileName": "EP02-13-ouvriers-erigeant-structures-complexes-p.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Ouvriers érigeant les structures complexes du puits à degrés en utilisant des échafaudages en bois et outils traditionnels.",
-      "labelEn": "Ouvriers érigeant les structures complexes du puits à degrés en utilisant des échafaudages en bois et outils traditionnels."
+      "labelEn": "The reigning patron queen inspecting the progress of the monumental works surrounded by her advisors on the carved balconies."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-14-artisans-faconnant-blocs-pierre-ciseaux.jpg",
       "r2Url": "media/sujets/EP-02/EP02-14-artisans-faconnant-blocs-pierre-ciseaux.jpg",
-      "code": "14 · Artisans façonnant",
+      "code": "10 · Artisans façonnant",
       "fileName": "EP02-14-artisans-faconnant-blocs-pierre-ciseaux.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Artisans façonnant les blocs de pierre avec des ciseaux en fer forgé et des massettes en bois.",
-      "labelEn": "Artisans façonnant les blocs de pierre avec des ciseaux en fer forgé et des massettes en bois."
+      "labelEn": "Artisans shaping stone blocks with forged iron chisels and wooden mallets."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-15-galeries-souterraines-ornees-sculptures.jpg",
       "r2Url": "media/sujets/EP-02/EP02-15-galeries-souterraines-ornees-sculptures.jpg",
-      "code": "15 · Galeries souterrai.",
+      "code": "11 · Galeries souterrai.",
       "fileName": "EP02-15-galeries-souterraines-ornees-sculptures.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Galeries souterraines ornées de sculptures monumentales dédiées aux divinités hindoues dans les profondeurs du sanctuaire aquatique.",
-      "labelEn": "Galeries souterraines ornées de sculptures monumentales dédiées aux divinités hindoues dans les profondeurs du sanctuaire aquatique."
+      "labelEn": "Subterranean galleries adorned with monumental sculptures dedicated to Hindu deities in the depths of the aquatic sanctuary."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-16-vie-quotidienne-autour-puits-degres-ou.jpg",
       "r2Url": "media/sujets/EP-02/EP02-16-vie-quotidienne-autour-puits-degres-ou.jpg",
-      "code": "16 · Vie quotidienne au.",
+      "code": "12 · Vie quotidienne au.",
       "fileName": "EP02-16-vie-quotidienne-autour-puits-degres-ou.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Vie quotidienne autour du puits à degrés, où les habitants viennent puiser l'eau dans des cruches traditionnelles.",
-      "labelEn": "Vie quotidienne autour du puits à degrés, où les habitants viennent puiser l'eau dans des cruches traditionnelles."
+      "labelEn": "Daily life around the stepwell, where locals come to draw water in traditional pitchers."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-17-scene-vie-quotidienne-montrant-femmes-pu.jpg",
       "r2Url": "media/sujets/EP-02/EP02-17-scene-vie-quotidienne-montrant-femmes-pu.jpg",
-      "code": "17 · Scène",
+      "code": "13 · Scène",
       "fileName": "EP02-17-scene-vie-quotidienne-montrant-femmes-pu.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Scène de la vie quotidienne montrant des femmes puisant l'eau pure dans le grand bassin souterrain inférieur.",
-      "labelEn": "Scène de la vie quotidienne montrant des femmes puisant l'eau pure dans le grand bassin souterrain inférieur."
+      "labelEn": "Scene of daily life showing women drawing pure water in the large lower subterranean basin."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-18-habitants-cite-se-rassemblant-gradins-mo.jpg",
       "r2Url": "media/sujets/EP-02/EP02-18-habitants-cite-se-rassemblant-gradins-mo.jpg",
-      "code": "18 · Habitants",
+      "code": "14 · Habitants",
       "fileName": "EP02-18-habitants-cite-se-rassemblant-gradins-mo.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Habitants de la cité se rassemblant sur les gradins monumentaux pour partager les moments de la vie quotidienne.",
-      "labelEn": "Habitants de la cité se rassemblant sur les gradins monumentaux pour partager les moments de la vie quotidienne."
+      "labelEn": "City residents gathering on the monumental steps to share moments of daily life."
     },
     {
       "driveId": "media/sujets/EP-02/EP02-19-veillee-nocturne-recueillement-fond-puit.jpg",
       "r2Url": "media/sujets/EP-02/EP02-19-veillee-nocturne-recueillement-fond-puit.jpg",
-      "code": "19 · Veillée nocturne",
+      "code": "15 · Veillée nocturne",
       "fileName": "EP02-19-veillee-nocturne-recueillement-fond-puit.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Veillée nocturne et recueillement au fond du puits à degrés par des habitants médiévaux.",
-      "labelEn": "Veillée nocturne et recueillement au fond du puits à degrés par des habitants médiévaux."
-    },
-    {
-      "driveId": "media/sujets/EP-02/EP02-20-puisage-quotidien-degres-xie-siecle.jpg",
-      "r2Url": "media/sujets/EP-02/EP02-20-puisage-quotidien-degres-xie-siecle.jpg",
-      "code": "20 · Puisage quotidien",
-      "fileName": "EP02-20-puisage-quotidien-degres-xie-siecle.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Puisage quotidien sur les degrés au XIe siècle",
-      "labelEn": "Puisage quotidien sur les degrés au XIe siècle"
+      "labelEn": "Night vigil and quiet reflection at the bottom of the stepwell by medieval inhabitants."
     }
   ],
   "nan-madol": [
@@ -20648,18 +20065,18 @@ const EXTRA_SHOTS = {
       "stage": "1 - Carte & Site au depart",
       "pixelType": "Schema/Carte 2D",
       "labelFr": "Schéma topographique illustrant l'implantation des îlots artificiels de Nan Madol sur le récif corallien.",
-      "labelEn": "Schéma topographique illustrant l'implantation des îlots artificiels de Nan Madol sur le récif corallien."
+      "labelEn": "Topographic diagram illustrating the layout of the artificial islets of Nan Madol on the coral reef."
     },
     {
-      "driveId": "media/sujets/S-04/S04-02-representation-schematique-profil-bathym.jpg",
-      "r2Url": "media/sujets/S-04/S04-02-representation-schematique-profil-bathym.jpg",
-      "code": "02 · Représentation sch.",
-      "fileName": "S04-02-representation-schematique-profil-bathym.jpg",
+      "driveId": "media/sujets/S-04/S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
+      "r2Url": "media/sujets/S-04/S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
+      "code": "02 · Plateforme récifale",
+      "fileName": "S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
       "featured": false,
       "stage": "1 - Carte & Site au depart",
       "pixelType": "Schema/Carte 2D",
-      "labelFr": "Représentation schématique du profil bathymétrique de la plateforme récifale côtière à Pohnpei.",
-      "labelEn": "Représentation schématique du profil bathymétrique de la plateforme récifale côtière à Pohnpei."
+      "labelFr": "Plateforme récifale et canaux de marée à Pohnpei",
+      "labelEn": "Reef platform and tidal canals at Pohnpei"
     },
     {
       "driveId": "media/sujets/S-04/S04-03-releve-cartographique-historique-site-na.jpg",
@@ -20670,205 +20087,161 @@ const EXTRA_SHOTS = {
       "stage": "1 - Carte & Site au depart",
       "pixelType": "Schema/Carte 2D",
       "labelFr": "Relevé cartographique historique du site de Nan Madol établi en 1910 lors des explorations allemandes.",
-      "labelEn": "Relevé cartographique historique du site de Nan Madol établi en 1910 lors des explorations allemandes."
-    },
-    {
-      "driveId": "media/sujets/S-04/S04-04-nan-madol-recif-epoque-saudeleur-v.jpg",
-      "r2Url": "media/sujets/S-04/S04-04-nan-madol-recif-epoque-saudeleur-v.jpg",
-      "code": "04 · Nan Madol",
-      "fileName": "S04-04-nan-madol-recif-epoque-saudeleur-v.jpg",
-      "featured": false,
-      "stage": "1 - Carte & Site au depart",
-      "pixelType": "Schema/Carte 2D",
-      "labelFr": "Nan Madol sur le récif à l'époque des Saudeleur (v. 1200–1500)",
-      "labelEn": "Nan Madol sur le récif à l'époque des Saudeleur (v. 1200–1500)"
-    },
-    {
-      "driveId": "media/sujets/S-04/S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
-      "r2Url": "media/sujets/S-04/S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
-      "code": "05 · Plateforme récifale",
-      "fileName": "S04-05-plateforme-recifale-canaux-maree-pohnpei.jpg",
-      "featured": false,
-      "stage": "1 - Carte & Site au depart",
-      "pixelType": "Schema/Carte 2D",
-      "labelFr": "Plateforme récifale et canaux de marée à Pohnpei",
-      "labelEn": "Plateforme récifale et canaux de marée à Pohnpei"
-    },
-    {
-      "driveId": "media/sujets/S-04/S04-06-coupe-schematique-montrant-empilement-pr.jpg",
-      "r2Url": "media/sujets/S-04/S04-06-coupe-schematique-montrant-empilement-pr.jpg",
-      "code": "06 · Coupe schématique.",
-      "fileName": "S04-06-coupe-schematique-montrant-empilement-pr.jpg",
-      "featured": false,
-      "stage": "3 - Construction & Ingenierie",
-      "pixelType": "Schema/Carte 2D",
-      "labelFr": "Coupe schématique montrant l'empilement des prismes de basalte et le remplissage de corail concassé.",
-      "labelEn": "Coupe schématique montrant l'empilement des prismes de basalte et le remplissage de corail concassé."
-    },
-    {
-      "driveId": "media/sujets/S-04/S04-07-scene-chantier-montrant-transport-materi.jpg",
-      "r2Url": "media/sujets/S-04/S04-07-scene-chantier-montrant-transport-materi.jpg",
-      "code": "07 · Scène de chantier",
-      "fileName": "S04-07-scene-chantier-montrant-transport-materi.jpg",
-      "featured": false,
-      "stage": "3 - Construction & Ingenierie",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Scène de chantier montrant le transport de matériaux lourds par pirogue à balancier et l'édification des murs mégalithiques.",
-      "labelEn": "Scène de chantier montrant le transport de matériaux lourds par pirogue à balancier et l'édification des murs mégalithiques."
-    },
-    {
-      "driveId": "media/sujets/S-04/S04-08-transport-vivres-pirogues-balancier-long.jpg",
-      "r2Url": "media/sujets/S-04/S04-08-transport-vivres-pirogues-balancier-long.jpg",
-      "code": "08 · Transport de vivres",
-      "fileName": "S04-08-transport-vivres-pirogues-balancier-long.jpg",
-      "featured": false,
-      "stage": "3 - Construction & Ingenierie",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Transport de vivres par pirogues à balancier le long des canaux séparant les îlots de basalte noir.",
-      "labelEn": "Transport de vivres par pirogues à balancier le long des canaux séparant les îlots de basalte noir."
-    },
-    {
-      "driveId": "media/sujets/S-04/S04-09-techniques-construction-utilisant-levier.jpg",
-      "r2Url": "media/sujets/S-04/S04-09-techniques-construction-utilisant-levier.jpg",
-      "code": "09 · Techniques de cons.",
-      "fileName": "S04-09-techniques-construction-utilisant-levier.jpg",
-      "featured": false,
-      "stage": "3 - Construction & Ingenierie",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Techniques de construction utilisant des leviers en bois et des cordages en fibre de coco tressée.",
-      "labelEn": "Techniques de construction utilisant des leviers en bois et des cordages en fibre de coco tressée."
-    },
-    {
-      "driveId": "media/sujets/S-04/S04-10-transport-lourds-prismes-basalte-noir-s.jpg",
-      "r2Url": "media/sujets/S-04/S04-10-transport-lourds-prismes-basalte-noir-s.jpg",
-      "code": "10 · Transport des lour.",
-      "fileName": "S04-10-transport-lourds-prismes-basalte-noir-s.jpg",
-      "featured": false,
-      "stage": "3 - Construction & Ingenierie",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Le transport des lourds prismes de basalte noir s'effectuait par la force humaine et des leviers en bois.",
-      "labelEn": "Le transport des lourds prismes de basalte noir s'effectuait par la force humaine et des leviers en bois."
-    },
-    {
-      "driveId": "media/sujets/S-04/S04-11-transport-maritime-materiaux-constructio.jpg",
-      "r2Url": "media/sujets/S-04/S04-11-transport-maritime-materiaux-constructio.jpg",
-      "code": "11 · Transport maritime",
-      "fileName": "S04-11-transport-maritime-materiaux-constructio.jpg",
-      "featured": false,
-      "stage": "3 - Construction & Ingenierie",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Le transport maritime des matériaux de construction était essentiel pour ériger les structures monumentales de la cité insulaire.",
-      "labelEn": "Le transport maritime des matériaux de construction était essentiel pour ériger les structures monumentales de la cité insulaire."
+      "labelEn": "Historical cartographic survey of the Nan Madol site established in 1910 during German explorations."
     },
     {
       "driveId": "media/sujets/S-04/S04-12-coupe-ilot-artificiel-basalte-corail.jpg",
       "r2Url": "media/sujets/S-04/S04-12-coupe-ilot-artificiel-basalte-corail.jpg",
-      "code": "12 · Coupe d'un îlot",
+      "code": "04 · Coupe d'un îlot",
       "fileName": "S04-12-coupe-ilot-artificiel-basalte-corail.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Schema/Carte 2D",
       "labelFr": "Coupe d'un îlot artificiel en basalte et corail",
-      "labelEn": "Coupe d'un îlot artificiel en basalte et corail"
+      "labelEn": "Cross-section of an artificial basalt and coral islet"
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-07-scene-chantier-montrant-transport-materi.jpg",
+      "r2Url": "media/sujets/S-04/S04-07-scene-chantier-montrant-transport-materi.jpg",
+      "code": "05 · Scène de chantier",
+      "fileName": "S04-07-scene-chantier-montrant-transport-materi.jpg",
+      "featured": false,
+      "stage": "3 - Construction & Ingenierie",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Scène de chantier montrant le transport de matériaux lourds par pirogue à balancier et l'édification des murs mégalithiques.",
+      "labelEn": "Construction site scene showing the transport of heavy materials by outrigger canoe and the erection of megalithic walls."
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-08-transport-vivres-pirogues-balancier-long.jpg",
+      "r2Url": "media/sujets/S-04/S04-08-transport-vivres-pirogues-balancier-long.jpg",
+      "code": "06 · Transport de vivres",
+      "fileName": "S04-08-transport-vivres-pirogues-balancier-long.jpg",
+      "featured": false,
+      "stage": "3 - Construction & Ingenierie",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Transport de vivres par pirogues à balancier le long des canaux séparant les îlots de basalte noir.",
+      "labelEn": "Transport of provisions by outrigger canoes along the canals separating the black basalt islets."
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-09-techniques-construction-utilisant-levier.jpg",
+      "r2Url": "media/sujets/S-04/S04-09-techniques-construction-utilisant-levier.jpg",
+      "code": "07 · Techniques de cons.",
+      "fileName": "S04-09-techniques-construction-utilisant-levier.jpg",
+      "featured": false,
+      "stage": "3 - Construction & Ingenierie",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Techniques de construction utilisant des leviers en bois et des cordages en fibre de coco tressée.",
+      "labelEn": "Construction techniques using wooden levers and braided coconut fiber ropes."
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-10-transport-lourds-prismes-basalte-noir-s.jpg",
+      "r2Url": "media/sujets/S-04/S04-10-transport-lourds-prismes-basalte-noir-s.jpg",
+      "code": "08 · Transport des lour.",
+      "fileName": "S04-10-transport-lourds-prismes-basalte-noir-s.jpg",
+      "featured": false,
+      "stage": "3 - Construction & Ingenierie",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Le transport des lourds prismes de basalte noir s'effectuait par la force humaine et des leviers en bois.",
+      "labelEn": "The transport of heavy black basalt prisms was carried out using human power and wooden levers."
+    },
+    {
+      "driveId": "media/sujets/S-04/S04-11-transport-maritime-materiaux-constructio.jpg",
+      "r2Url": "media/sujets/S-04/S04-11-transport-maritime-materiaux-constructio.jpg",
+      "code": "09 · Transport maritime",
+      "fileName": "S04-11-transport-maritime-materiaux-constructio.jpg",
+      "featured": false,
+      "stage": "3 - Construction & Ingenierie",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Le transport maritime des matériaux de construction était essentiel pour ériger les structures monumentales de la cité insulaire.",
+      "labelEn": "The maritime transport of building materials was essential for erecting the monumental structures of the island city."
     },
     {
       "driveId": "media/sujets/S-04/S04-13-vue-generale-restituant-venise-pacifique.jpg",
       "r2Url": "media/sujets/S-04/S04-13-vue-generale-restituant-venise-pacifique.jpg",
-      "code": "13 · ★ Vue générale res.",
+      "code": "10 · ★ Vue générale res.",
       "fileName": "S04-13-vue-generale-restituant-venise-pacifique.jpg",
       "featured": true,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
       "labelFr": "Vue générale restituant la Venise du Pacifique au cœur de son réseau de canaux et d'îlots fortifiés.",
-      "labelEn": "Vue générale restituant la Venise du Pacifique au cœur de son réseau de canaux et d'îlots fortifiés."
+      "labelEn": "General view reconstructing the Venice of the Pacific at the heart of its network of canals and fortified islets."
     },
     {
       "driveId": "media/sujets/S-04/S04-14-cite-nan-madol-complexe-monumental-bati.jpg",
       "r2Url": "media/sujets/S-04/S04-14-cite-nan-madol-complexe-monumental-bati.jpg",
-      "code": "14 · Cité de Nan",
+      "code": "11 · Cité de Nan",
       "fileName": "S04-14-cite-nan-madol-complexe-monumental-bati.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "La cité de Nan Madol, complexe monumental bâti sur des îlots artificiels au cœur du lagon micronésien.",
-      "labelEn": "La cité de Nan Madol, complexe monumental bâti sur des îlots artificiels au cœur du lagon micronésien."
+      "labelEn": "The city of Nan Madol, a monumental complex built on artificial islets in the heart of the Micronesian lagoon."
     },
     {
       "driveId": "media/sujets/S-04/S04-15-cite-nan-madol-batie-ilots-artificiels.jpg",
       "r2Url": "media/sujets/S-04/S04-15-cite-nan-madol-batie-ilots-artificiels.jpg",
-      "code": "15 · Cité de Nan",
+      "code": "12 · Cité de Nan",
       "fileName": "S04-15-cite-nan-madol-batie-ilots-artificiels.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "La cité de Nan Madol, bâtie sur des îlots artificiels, témoigne de l'ingéniosité architecturale des anciens peuples micronésiens.",
-      "labelEn": "La cité de Nan Madol, bâtie sur des îlots artificiels, témoigne de l'ingéniosité architecturale des anciens peuples micronésiens."
+      "labelEn": "The city of Nan Madol, built on artificial islets, bears witness to the architectural ingenuity of ancient Micronesian peoples."
     },
     {
       "driveId": "media/sujets/S-04/S04-16-murs-massifs-prismes-basalte-protegent-i.jpg",
       "r2Url": "media/sujets/S-04/S04-16-murs-massifs-prismes-basalte-protegent-i.jpg",
-      "code": "16 · Murs massifs",
+      "code": "13 · Murs massifs",
       "fileName": "S04-16-murs-massifs-prismes-basalte-protegent-i.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Les murs massifs en prismes de basalte protègent les îlots sacrés de la cité maritime de Nan Madol.",
-      "labelEn": "Les murs massifs en prismes de basalte protègent les îlots sacrés de la cité maritime de Nan Madol."
+      "labelEn": "Massive walls of basalt prisms protect the sacred islets of the maritime city of Nan Madol."
     },
     {
       "driveId": "media/sujets/S-04/S04-17-vie-quotidienne-nan-madol-ou-familles.jpg",
       "r2Url": "media/sujets/S-04/S04-17-vie-quotidienne-nan-madol-ou-familles.jpg",
-      "code": "17 · Vie quotidienne",
+      "code": "14 · Vie quotidienne",
       "fileName": "S04-17-vie-quotidienne-nan-madol-ou-familles.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Vie quotidienne à Nan Madol, où les familles utilisent des fibres de coco et des coquillages locaux.",
-      "labelEn": "Vie quotidienne à Nan Madol, où les familles utilisent des fibres de coco et des coquillages locaux."
+      "labelEn": "Daily life in Nan Madol, where families use coconut fibers and local shells."
     },
     {
       "driveId": "media/sujets/S-04/S04-18-preparation-rituelle-sakau-pierres-sonor.jpg",
       "r2Url": "media/sujets/S-04/S04-18-preparation-rituelle-sakau-pierres-sonor.jpg",
-      "code": "18 · Préparation rituel.",
+      "code": "15 · Préparation rituel.",
       "fileName": "S04-18-preparation-rituelle-sakau-pierres-sonor.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Préparation rituelle du sakau sur des pierres sonores au sein de l'enceinte monumentale de Nan Madol.",
-      "labelEn": "Préparation rituelle du sakau sur des pierres sonores au sein de l'enceinte monumentale de Nan Madol."
+      "labelEn": "Ritual preparation of sakau on resonant stones within the monumental enclosure of Nan Madol."
     },
     {
       "driveId": "media/sujets/S-04/S04-19-preparation-rituelle-sakau-pierres-sonor.jpg",
       "r2Url": "media/sujets/S-04/S04-19-preparation-rituelle-sakau-pierres-sonor.jpg",
-      "code": "19 · Préparation rituel.",
+      "code": "16 · Préparation rituel.",
       "fileName": "S04-19-preparation-rituelle-sakau-pierres-sonor.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "La préparation rituelle du sakau sur des pierres sonores est au cœur de la vie sociale des insulaires.",
-      "labelEn": "La préparation rituelle du sakau sur des pierres sonores est au cœur de la vie sociale des insulaires."
+      "labelEn": "The ritual preparation of sakau on resonant stones is central to the social life of the islanders."
     },
     {
       "driveId": "media/sujets/S-04/S04-20-releves-topographiques-historiques-site.jpg",
       "r2Url": "media/sujets/S-04/S04-20-releves-topographiques-historiques-site.jpg",
-      "code": "20 · Relevés topographi.",
+      "code": "17 · Relevés topographi.",
       "fileName": "S04-20-releves-topographiques-historiques-site.jpg",
       "featured": false,
       "stage": "6 - Archives & Heritage",
       "pixelType": "Archive >100 ans",
       "labelFr": "Relevés topographiques historiques sur le site de Nan Madol, témoignant de la redécouverte archéologique du site.",
-      "labelEn": "Relevés topographiques historiques sur le site de Nan Madol, témoignant de la redécouverte archéologique du site."
-    },
-    {
-      "driveId": "media/sujets/S-04/S04-21-releve-archeologique-historique-paul-ham.jpg",
-      "r2Url": "media/sujets/S-04/S04-21-releve-archeologique-historique-paul-ham.jpg",
-      "code": "21 · Relevé archéologiq.",
-      "fileName": "S04-21-releve-archeologique-historique-paul-ham.jpg",
-      "featured": false,
-      "stage": "6 - Archives & Heritage",
-      "pixelType": "Archive >100 ans",
-      "labelFr": "Relevé archéologique historique de Paul Hambruch (1910)",
-      "labelEn": "Relevé archéologique historique de Paul Hambruch (1910)"
+      "labelEn": "Historical topographical surveys of the Nan Madol site, testifying to the archaeological rediscovery of the site."
     }
   ],
   "skara-brae": [
@@ -20881,40 +20254,40 @@ const EXTRA_SHOTS = {
       "stage": "1 - Carte & Site au depart",
       "pixelType": "Schema/Carte 2D",
       "labelFr": "Vue schématique de l'implantation générale du village néolithique de Skara Brae et de ses passages souterrains.",
-      "labelEn": "Vue schématique de l'implantation générale du village néolithique de Skara Brae et de ses passages souterrains."
-    },
-    {
-      "driveId": "media/sujets/S-14/S14-02-communaute-neolithique-recoltant-ressour.jpg",
-      "r2Url": "media/sujets/S-14/S14-02-communaute-neolithique-recoltant-ressour.jpg",
-      "code": "02 · Communauté néolith.",
-      "fileName": "S14-02-communaute-neolithique-recoltant-ressour.jpg",
-      "featured": false,
-      "stage": "1 - Carte & Site au depart",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Communauté néolithique récoltant des ressources marines sur le littoral des Orcades près du village de Skara Brae.",
-      "labelEn": "Communauté néolithique récoltant des ressources marines sur le littoral des Orcades près du village de Skara Brae."
-    },
-    {
-      "driveId": "media/sujets/S-14/S14-03-skara-brae-lac-v-31002500-av.jpg",
-      "r2Url": "media/sujets/S-14/S14-03-skara-brae-lac-v-31002500-av.jpg",
-      "code": "03 · Skara Brae",
-      "fileName": "S14-03-skara-brae-lac-v-31002500-av.jpg",
-      "featured": false,
-      "stage": "1 - Carte & Site au depart",
-      "pixelType": "Schema/Carte 2D",
-      "labelFr": "Skara Brae près du lac (v. 3100–2500 av. n. è.)",
-      "labelEn": "Skara Brae près du lac (v. 3100–2500 av. n. è.)"
+      "labelEn": "Stone Village Facing the Orkney Gales"
     },
     {
       "driveId": "media/sujets/S-14/S14-04-carte-ancienne-orcades-joan-blaeu-1654.jpg",
       "r2Url": "media/sujets/S-14/S14-04-carte-ancienne-orcades-joan-blaeu-1654.jpg",
-      "code": "04 · Carte ancienne",
+      "code": "02 · Carte ancienne",
       "fileName": "S14-04-carte-ancienne-orcades-joan-blaeu-1654.jpg",
       "featured": false,
       "stage": "1 - Carte & Site au depart",
       "pixelType": "Archive >100 ans",
       "labelFr": "Carte ancienne des Orcades (Joan Blaeu, 1654)",
-      "labelEn": "Carte ancienne des Orcades (Joan Blaeu, 1654)"
+      "labelEn": "Early map of Orkney (Joan Blaeu, 1654)"
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-02-communaute-neolithique-recoltant-ressour.jpg",
+      "r2Url": "media/sujets/S-14/S14-02-communaute-neolithique-recoltant-ressour.jpg",
+      "code": "03 · Communauté néolith.",
+      "fileName": "S14-02-communaute-neolithique-recoltant-ressour.jpg",
+      "featured": false,
+      "stage": "1 - Carte & Site au depart",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Communauté néolithique récoltant des ressources marines sur le littoral des Orcades près du village de Skara Brae.",
+      "labelEn": "Neolithic community harvesting marine resources on the Orkney coastline near the village of Skara Brae."
+    },
+    {
+      "driveId": "media/sujets/S-14/S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
+      "r2Url": "media/sujets/S-14/S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
+      "code": "04 · Pièce, trois usages",
+      "fileName": "S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
+      "featured": false,
+      "stage": "3 - Construction & Ingenierie",
+      "pixelType": "Schema/Carte 2D",
+      "labelFr": "Une pièce, trois usages : mobilier de pierre néolithique",
+      "labelEn": "One room, three uses: Neolithic stone furniture"
     },
     {
       "driveId": "media/sujets/S-14/S14-05-communaute-neolithique-transporte-materi.jpg",
@@ -20925,7 +20298,7 @@ const EXTRA_SHOTS = {
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "La communauté néolithique transporte des matériaux de construction sur un traîneau en bois et des hottes traditionnelles.",
-      "labelEn": "La communauté néolithique transporte des matériaux de construction sur un traîneau en bois et des hottes traditionnelles."
+      "labelEn": "The Neolithic community transporting building materials on a wooden sledge and traditional baskets."
     },
     {
       "driveId": "media/sujets/S-14/S14-06-transport-dalles-pierre-construction-hab.jpg",
@@ -20936,163 +20309,130 @@ const EXTRA_SHOTS = {
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Transport de dalles de pierre pour la construction des habitations néolithiques à l'aide d'un traîneau en bois.",
-      "labelEn": "Transport de dalles de pierre pour la construction des habitations néolithiques à l'aide d'un traîneau en bois."
-    },
-    {
-      "driveId": "media/sujets/S-14/S14-07-plan-schematique-habitation-neolithique.jpg",
-      "r2Url": "media/sujets/S-14/S14-07-plan-schematique-habitation-neolithique.jpg",
-      "code": "07 · Plan schématique d.",
-      "fileName": "S14-07-plan-schematique-habitation-neolithique.jpg",
-      "featured": false,
-      "stage": "3 - Construction & Ingenierie",
-      "pixelType": "Schema/Carte 2D",
-      "labelFr": "Plan schématique d'une habitation néolithique des Orcades illustrant l'agencement standardisé du foyer et du mobilier en pierre.",
-      "labelEn": "Plan schématique d'une habitation néolithique des Orcades illustrant l'agencement standardisé du foyer et du mobilier en pierre."
-    },
-    {
-      "driveId": "media/sujets/S-14/S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
-      "r2Url": "media/sujets/S-14/S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
-      "code": "08 · Une pièce, trois",
-      "fileName": "S14-08-piece-trois-usages-mobilier-pierre-neoli.jpg",
-      "featured": false,
-      "stage": "3 - Construction & Ingenierie",
-      "pixelType": "Schema/Carte 2D",
-      "labelFr": "Une pièce, trois usages : mobilier de pierre néolithique",
-      "labelEn": "Une pièce, trois usages : mobilier de pierre néolithique"
+      "labelEn": "Transporting stone slabs for the construction of Neolithic dwellings using a wooden sledge."
     },
     {
       "driveId": "media/sujets/S-14/S14-09-interieur-habitation-neolithique-revele.jpg",
       "r2Url": "media/sujets/S-14/S14-09-interieur-habitation-neolithique-revele.jpg",
-      "code": "09 · ★ Intérieur d'une.",
+      "code": "07 · ★ Intérieur d'une.",
       "fileName": "S14-09-interieur-habitation-neolithique-revele.jpg",
       "featured": true,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
       "labelFr": "L'intérieur d'une habitation néolithique révèle un foyer central, des lits de pierre et un vaisselier traditionnel.",
-      "labelEn": "L'intérieur d'une habitation néolithique révèle un foyer central, des lits de pierre et un vaisselier traditionnel."
+      "labelEn": "The interior of a Neolithic dwelling reveals a central hearth, stone beds, and a traditional dresser."
     },
     {
       "driveId": "media/sujets/S-14/S14-10-vestiges-soigneusement-fouilles-proteges.jpg",
       "r2Url": "media/sujets/S-14/S14-10-vestiges-soigneusement-fouilles-proteges.jpg",
-      "code": "10 · Vestiges soigneuse.",
+      "code": "08 · Vestiges soigneuse.",
       "fileName": "S14-10-vestiges-soigneusement-fouilles-proteges.jpg",
       "featured": false,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
       "labelFr": "Les vestiges soigneusement fouillés et protégés du village néolithique de Skara Brae sur la côte écossaise.",
-      "labelEn": "Les vestiges soigneusement fouillés et protégés du village néolithique de Skara Brae sur la côte écossaise."
+      "labelEn": "The carefully excavated and protected remains of the Neolithic village of Skara Brae on the Scottish coast."
     },
     {
       "driveId": "media/sujets/S-14/S14-11-sentier-dalles-pierre-serpente-long-habi.jpg",
       "r2Url": "media/sujets/S-14/S14-11-sentier-dalles-pierre-serpente-long-habi.jpg",
-      "code": "11 · Un sentier",
+      "code": "09 · Sentier de dalles",
       "fileName": "S14-11-sentier-dalles-pierre-serpente-long-habi.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Un sentier de dalles de pierre serpente le long des habitations néolithiques semi-enterrées de Skara Brae.",
-      "labelEn": "Un sentier de dalles de pierre serpente le long des habitations néolithiques semi-enterrées de Skara Brae."
+      "labelEn": "A flagstone path winds along the semi-subterranean Neolithic dwellings of Skara Brae."
     },
     {
       "driveId": "media/sujets/S-14/S14-12-faconnage-decoration-minutieuse-poterie.jpg",
       "r2Url": "media/sujets/S-14/S14-12-faconnage-decoration-minutieuse-poterie.jpg",
-      "code": "12 · Façonnage et décor.",
+      "code": "10 · Façonnage et décor.",
       "fileName": "S14-12-faconnage-decoration-minutieuse-poterie.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Façonnage et décoration minutieuse d'une poterie néolithique à l'aide d'outils en os et de silex taillé.",
-      "labelEn": "Façonnage et décoration minutieuse d'une poterie néolithique à l'aide d'outils en os et de silex taillé."
+      "labelEn": "Shaping and meticulous decoration of Neolithic pottery using bone tools and chipped flint."
     },
     {
       "driveId": "media/sujets/S-14/S14-13-artisan-neolithique-faconnant-poterie-ca.jpg",
       "r2Url": "media/sujets/S-14/S14-13-artisan-neolithique-faconnant-poterie-ca.jpg",
-      "code": "13 · Artisan néolithiqu.",
+      "code": "11 · Artisan néolithiqu.",
       "fileName": "S14-13-artisan-neolithique-faconnant-poterie-ca.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Artisan néolithique façonnant une poterie à cannelures avec des outils en os et en pierre taillée.",
-      "labelEn": "Artisan néolithique façonnant une poterie à cannelures avec des outils en os et en pierre taillée."
+      "labelEn": "Neolithic artisan shaping Grooved Ware pottery using bone and chipped stone tools."
     },
     {
       "driveId": "media/sujets/S-14/S14-14-scene-vie-quotidienne-sein-habitation-ne.jpg",
       "r2Url": "media/sujets/S-14/S14-14-scene-vie-quotidienne-sein-habitation-ne.jpg",
-      "code": "14 · Scène de vie",
+      "code": "12 · Scène de vie",
       "fileName": "S14-14-scene-vie-quotidienne-sein-habitation-ne.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Scène de vie quotidienne au sein d'une habitation néolithique semi-enterrée de Skara Brae chauffée par un foyer central.",
-      "labelEn": "Scène de vie quotidienne au sein d'une habitation néolithique semi-enterrée de Skara Brae chauffée par un foyer central."
+      "labelEn": "Scene of daily life inside a semi-subterranean Neolithic dwelling at Skara Brae warmed by a central hearth."
     },
     {
       "driveId": "media/sujets/S-14/S14-15-habitant-navigue-couloirs-pierre-seche-e.jpg",
       "r2Url": "media/sujets/S-14/S14-15-habitant-navigue-couloirs-pierre-seche-e.jpg",
-      "code": "15 · Un habitant navigue",
+      "code": "13 · Habitant navigue",
       "fileName": "S14-15-habitant-navigue-couloirs-pierre-seche-e.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Un habitant navigue dans les couloirs en pierre sèche éclairés par une lampe à graisse en argile.",
-      "labelEn": "Un habitant navigue dans les couloirs en pierre sèche éclairés par une lampe à graisse en argile."
+      "labelEn": "A resident navigates the dry-stone corridors illuminated by a clay fat lamp."
     },
     {
       "driveId": "media/sujets/S-14/S14-16-vie-quotidienne-interieur-maison-neolith.jpg",
       "r2Url": "media/sujets/S-14/S14-16-vie-quotidienne-interieur-maison-neolith.jpg",
-      "code": "16 · Vie quotidienne",
+      "code": "14 · Vie quotidienne",
       "fileName": "S14-16-vie-quotidienne-interieur-maison-neolith.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Vie quotidienne à l'intérieur d'une maison néolithique, foyer central et outils en os et pierre, Orcades anciennes.",
-      "labelEn": "Vie quotidienne à l'intérieur d'une maison néolithique, foyer central et outils en os et pierre, Orcades anciennes."
+      "labelEn": "Daily life inside a Neolithic house, central hearth and bone and stone tools, ancient Orkney."
     },
     {
       "driveId": "media/sujets/S-14/S14-17-circulation-passages-pierre-seche-relian.jpg",
       "r2Url": "media/sujets/S-14/S14-17-circulation-passages-pierre-seche-relian.jpg",
-      "code": "17 · Circulation",
+      "code": "15 · Circulation",
       "fileName": "S14-17-circulation-passages-pierre-seche-relian.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Circulation dans les passages en pierre sèche reliant les habitations du site néolithique de Skara Brae.",
-      "labelEn": "Circulation dans les passages en pierre sèche reliant les habitations du site néolithique de Skara Brae."
-    },
-    {
-      "driveId": "media/sujets/S-14/S14-18-representation-cartographique-historique.jpg",
-      "r2Url": "media/sujets/S-14/S14-18-representation-cartographique-historique.jpg",
-      "code": "18 · Représentation car.",
-      "fileName": "S14-18-representation-cartographique-historique.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Représentation cartographique historique ancienne des archipels écossais nordiques témoignant des premières descriptions géographiques des îles.",
-      "labelEn": "Représentation cartographique historique ancienne des archipels écossais nordiques témoignant des premières descriptions géographiques des îles."
+      "labelEn": "Movement through the dry-stone passageways connecting the dwellings of the Skara Brae Neolithic site."
     },
     {
       "driveId": "media/sujets/S-14/S14-19-observateurs-xixe-siecle-examinent-ruine.jpg",
       "r2Url": "media/sujets/S-14/S14-19-observateurs-xixe-siecle-examinent-ruine.jpg",
-      "code": "19 · Des observateurs",
+      "code": "16 · Observateurs du XI.",
       "fileName": "S14-19-observateurs-xixe-siecle-examinent-ruine.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Des observateurs du XIXe siècle examinent les ruines de Skara Brae découvertes après une violente tempête côtière.",
-      "labelEn": "Des observateurs du XIXe siècle examinent les ruines de Skara Brae découvertes après une violente tempête côtière."
+      "labelEn": "19th-century observers examine the ruins of Skara Brae discovered after a violent coastal storm."
     }
   ],
   "villa-deste": [
     {
       "driveId": "media/sujets/EP-01/EP01-01-cette-medaille-bronze-commemore-cardinal.jpg",
       "r2Url": "media/sujets/EP-01/EP01-01-cette-medaille-bronze-commemore-cardinal.jpg",
-      "code": "01 · Cette médaille",
+      "code": "01 · Médaille de bronze",
       "fileName": "EP01-01-cette-medaille-bronze-commemore-cardinal.jpg",
       "featured": false,
       "stage": "1 - Carte & Site au depart",
       "pixelType": "Schema/Carte 2D",
       "labelFr": "Cette médaille de bronze commémore le cardinal Hippolyte d'Este, commanditaire visionnaire du domaine de Tivoli.",
-      "labelEn": "Cette médaille de bronze commémore le cardinal Hippolyte d'Este, commanditaire visionnaire du domaine de Tivoli."
+      "labelEn": "Steep Slope of Tivoli (1550)"
     },
     {
       "driveId": "media/sujets/EP-01/EP01-02-carte-ancienne-italie-ortelius-1579.jpg",
@@ -21103,7 +20443,7 @@ const EXTRA_SHOTS = {
       "stage": "1 - Carte & Site au depart",
       "pixelType": "Archive >100 ans",
       "labelFr": "Carte ancienne d'Italie (Ortelius, 1579)",
-      "labelEn": "Carte ancienne d'Italie (Ortelius, 1579)"
+      "labelEn": "Old map of Italy (Ortelius, 1579)"
     },
     {
       "driveId": "media/sujets/EP-01/EP01-03-versant-escarpe-tivoli-avant-jardins.jpg",
@@ -21114,51 +20454,51 @@ const EXTRA_SHOTS = {
       "stage": "1 - Carte & Site au depart",
       "pixelType": "Reconstitution HD",
       "labelFr": "Le versant escarpé de Tivoli avant les jardins",
-      "labelEn": "Le versant escarpé de Tivoli avant les jardins"
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-04-cardinal-commanditaire-contemple-relief.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-04-cardinal-commanditaire-contemple-relief.jpg",
-      "code": "04 · Cardinal et comman.",
-      "fileName": "EP01-04-cardinal-commanditaire-contemple-relief.jpg",
-      "featured": false,
-      "stage": "2 - Personnages & Visionnaires",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Le cardinal et commanditaire contemple le relief abrupt de Tivoli dans le Latium avant l'aménagement monumental des jardins de Tivoli.",
-      "labelEn": "Le cardinal et commanditaire contemple le relief abrupt de Tivoli dans le Latium avant l'aménagement monumental des jardins de Tivoli."
+      "labelEn": "The steep slope of Tivoli before the gardens"
     },
     {
       "driveId": "media/sujets/EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg",
       "r2Url": "media/sujets/EP-01/EP01-05-cardinal-face-relief-abrupt-1550.jpg",
-      "code": "05 · Cardinal face",
+      "code": "04 · Cardinal face",
       "fileName": "EP01-05-cardinal-face-relief-abrupt-1550.jpg",
       "featured": false,
       "stage": "2 - Personnages & Visionnaires",
       "pixelType": "Reconstitution HD",
       "labelFr": "Le Cardinal face au relief abrupt (1550)",
-      "labelEn": "Le Cardinal face au relief abrupt (1550)"
+      "labelEn": "The Cardinal facing the steep terrain (1550)"
     },
     {
       "driveId": "media/sujets/EP-01/EP01-06-pirro-ligorio-architecte-hydraulicien.jpg",
       "r2Url": "media/sujets/EP-01/EP01-06-pirro-ligorio-architecte-hydraulicien.jpg",
-      "code": "06 · Pirro Ligorio, arc.",
+      "code": "05 · Pirro Ligorio, arc.",
       "fileName": "EP01-06-pirro-ligorio-architecte-hydraulicien.jpg",
       "featured": false,
       "stage": "2 - Personnages & Visionnaires",
       "pixelType": "Reconstitution HD",
       "labelFr": "Pirro Ligorio, architecte hydraulicien",
-      "labelEn": "Pirro Ligorio, architecte hydraulicien"
+      "labelEn": "Pirro Ligorio, hydraulic architect"
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-07-medaille-hippolyte-ii-este-1538.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-07-medaille-hippolyte-ii-este-1538.jpg",
-      "code": "07 · Médaille d'Hippoly.",
-      "fileName": "EP01-07-medaille-hippolyte-ii-este-1538.jpg",
+      "driveId": "media/sujets/EP-01/EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
+      "code": "06 · Visite du chantier",
+      "fileName": "EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
       "featured": false,
       "stage": "2 - Personnages & Visionnaires",
-      "pixelType": "Archive >100 ans",
-      "labelFr": "Médaille d'Hippolyte II d'Este (1538)",
-      "labelEn": "Médaille d'Hippolyte II d'Este (1538)"
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Visite du chantier de la Villa d'Este par l'architecte Pirro Ligorio et le commanditaire.",
+      "labelEn": "Inspection of the Villa d'Este construction site by the architect Pirro Ligorio and the patron."
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
+      "code": "07 · Architecte Pirro L.",
+      "fileName": "EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
+      "featured": false,
+      "stage": "2 - Personnages & Visionnaires",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "L'architecte Pirro Ligorio examine la topographie de la vallée avant les grands travaux de la villa.",
+      "labelEn": "Grand Jets Powered by Gravity Alone"
     },
     {
       "driveId": "media/sujets/EP-01/EP01-08-chantier-construction-villa-este-xvie-si.jpg",
@@ -21169,51 +20509,51 @@ const EXTRA_SHOTS = {
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Chantier de construction de la Villa d'Este au XVIe siècle avec des tailleurs de pierre et une grue.",
-      "labelEn": "Chantier de construction de la Villa d'Este au XVIe siècle avec des tailleurs de pierre et une grue."
+      "labelEn": "Construction site of the Villa d'Este in the 16th century with stonemasons and a crane."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
-      "code": "09 · Visite du chantier",
-      "fileName": "EP01-09-visite-chantier-villa-este-architecte-pi.jpg",
+      "driveId": "media/sujets/EP-01/EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
+      "code": "09 · Grands travaux",
+      "fileName": "EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
-      "labelFr": "Visite du chantier de la Villa d'Este par l'architecte Pirro Ligorio et le commanditaire.",
-      "labelEn": "Visite du chantier de la Villa d'Este par l'architecte Pirro Ligorio et le commanditaire."
+      "labelFr": "Grands travaux de terrassement et de maçonnerie pour façonner les superbes jardins en terrasses de la villa.",
+      "labelEn": "Major earthmoving and masonry works to shape the superb terraced gardens of the villa."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-10-transport-fluvial-blocs-travertin-tivoli.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-10-transport-fluvial-blocs-travertin-tivoli.jpg",
-      "code": "10 · Transport fluvial",
-      "fileName": "EP01-10-transport-fluvial-blocs-travertin-tivoli.jpg",
+      "driveId": "media/sujets/EP-01/EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
+      "code": "10 · Percement et étaya.",
+      "fileName": "EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
       "featured": false,
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
-      "labelFr": "Transport fluvial de blocs de travertin de Tivoli au port de Ponte Lucano sous la Renaissance.",
-      "labelEn": "Transport fluvial de blocs de travertin de Tivoli au port de Ponte Lucano sous la Renaissance."
+      "labelFr": "Percement et étayage du tunnel souterrain destiné à alimenter les futures fontaines de la propriété.",
+      "labelEn": "Excavation and shoring of the underground tunnel intended to supply the future fountains of the estate."
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-20-pose-scellement-mortier-canalisations-te.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-20-pose-scellement-mortier-canalisations-te.jpg",
+      "code": "11 · Pose et scellement",
+      "fileName": "EP01-20-pose-scellement-mortier-canalisations-te.jpg",
+      "featured": false,
+      "stage": "3 - Construction & Ingenierie",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Pose et scellement au mortier des canalisations en terre cuite pour le réseau hydraulique des jardins.",
+      "labelEn": "Installation and mortar sealing of the terracotta pipes for the garden's hydraulic network."
     },
     {
       "driveId": "media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
       "r2Url": "media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
-      "code": "11 · ★ Allée des Cent",
+      "code": "12 · ★ Allée des Cent",
       "fileName": "EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
       "featured": true,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
       "labelFr": "L'allée des Cent Fontaines illustre l'ingéniosité hydraulique de la Renaissance italienne alimentée par simple gravité.",
-      "labelEn": "L'allée des Cent Fontaines illustre l'ingéniosité hydraulique de la Renaissance italienne alimentée par simple gravité."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-12-allee-cent-fontaines-renaissance.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-12-allee-cent-fontaines-renaissance.jpg",
-      "code": "12 · Allée des Cent",
-      "fileName": "EP01-12-allee-cent-fontaines-renaissance.jpg",
-      "featured": false,
-      "stage": "4 - Resultat final acheve",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "L'Allée des Cent Fontaines à la Renaissance",
-      "labelEn": "L'Allée des Cent Fontaines à la Renaissance"
+      "labelEn": "Alley of a Hundred Fountains"
     },
     {
       "driveId": "media/sujets/EP-01/EP01-13-grands-jets-alimentes-seule-gravite.jpg",
@@ -21224,194 +20564,73 @@ const EXTRA_SHOTS = {
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
       "labelFr": "Les grands jets alimentés par seule gravité",
-      "labelEn": "Les grands jets alimentés par seule gravité"
+      "labelEn": "The grand jets supplied by gravity alone"
+    },
+    {
+      "driveId": "media/sujets/EP-01/EP01-12-allee-cent-fontaines-renaissance.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-12-allee-cent-fontaines-renaissance.jpg",
+      "code": "14 · Allée des Cent",
+      "fileName": "EP01-12-allee-cent-fontaines-renaissance.jpg",
+      "featured": false,
+      "stage": "4 - Resultat final acheve",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "L'Allée des Cent Fontaines à la Renaissance",
+      "labelEn": "The Avenue of the Hundred Fountains during the Renaissance"
     },
     {
       "driveId": "media/sujets/EP-01/EP01-14-gravure-jardins-etienne-duperac-1573.jpg",
       "r2Url": "media/sujets/EP-01/EP01-14-gravure-jardins-etienne-duperac-1573.jpg",
-      "code": "14 · Gravure des jardins",
+      "code": "15 · Gravure des jardins",
       "fileName": "EP01-14-gravure-jardins-etienne-duperac-1573.jpg",
       "featured": false,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Archive >100 ans",
       "labelFr": "Gravure des jardins d'Étienne Dupérac (1573)",
-      "labelEn": "Gravure des jardins d'Étienne Dupérac (1573)"
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-15-carte-topographique-geographique-ancienn.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-15-carte-topographique-geographique-ancienn.jpg",
-      "code": "15 · Carte topographique",
-      "fileName": "EP01-15-carte-topographique-geographique-ancienn.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Carte topographique et géographique ancienne de l'Italie datant du seizième siècle pour replacer le site.",
-      "labelEn": "Carte topographique et géographique ancienne de l'Italie datant du seizième siècle pour replacer le site."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-16-ce-portrait-epoque-represente-architecte.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-16-ce-portrait-epoque-represente-architecte.jpg",
-      "code": "16 · Ce portrait d'époq.",
-      "fileName": "EP01-16-ce-portrait-epoque-represente-architecte.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Ce portrait d'époque représente l'architecte Pirro Ligorio, concepteur visionnaire des fontaines et jardins.",
-      "labelEn": "Ce portrait d'époque représente l'architecte Pirro Ligorio, concepteur visionnaire des fontaines et jardins."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
-      "code": "17 · Architecte Pirro L.",
-      "fileName": "EP01-17-architecte-pirro-ligorio-examine-topogra.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "L'architecte Pirro Ligorio examine la topographie de la vallée avant les grands travaux de la villa.",
-      "labelEn": "L'architecte Pirro Ligorio examine la topographie de la vallée avant les grands travaux de la villa."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
-      "code": "18 · Grands travaux",
-      "fileName": "EP01-18-grands-travaux-terrassement-maconnerie-f.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Grands travaux de terrassement et de maçonnerie pour façonner les superbes jardins en terrasses de la villa.",
-      "labelEn": "Grands travaux de terrassement et de maçonnerie pour façonner les superbes jardins en terrasses de la villa."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
-      "code": "19 · Percement et étaya.",
-      "fileName": "EP01-19-percement-etayage-tunnel-souterrain-dest.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Percement et étayage du tunnel souterrain destiné à alimenter les futures fontaines de la propriété.",
-      "labelEn": "Percement et étayage du tunnel souterrain destiné à alimenter les futures fontaines de la propriété."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-20-pose-scellement-mortier-canalisations-te.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-20-pose-scellement-mortier-canalisations-te.jpg",
-      "code": "20 · Pose et scellement",
-      "fileName": "EP01-20-pose-scellement-mortier-canalisations-te.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Pose et scellement au mortier des canalisations en terre cuite pour le réseau hydraulique des jardins.",
-      "labelEn": "Pose et scellement au mortier des canalisations en terre cuite pour le réseau hydraulique des jardins."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-21-dames-cour-tenue-renaissance-se-promenen.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-21-dames-cour-tenue-renaissance-se-promenen.jpg",
-      "code": "21 · Des dames",
-      "fileName": "EP01-21-dames-cour-tenue-renaissance-se-promenen.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Des dames de la cour en tenue de la Renaissance se promènent dans les magnifiques jardins de Tivoli.",
-      "labelEn": "Des dames de la cour en tenue de la Renaissance se promènent dans les magnifiques jardins de Tivoli."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-22-eau-limpide-jaillissant-vasque-sculptee.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-22-eau-limpide-jaillissant-vasque-sculptee.jpg",
-      "code": "22 · Eau limpide jailli.",
-      "fileName": "EP01-22-eau-limpide-jaillissant-vasque-sculptee.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Eau limpide jaillissant d'une vasque sculptée en pierre de taille selon les techniques hydrauliques d'époque.",
-      "labelEn": "Eau limpide jaillissant d'une vasque sculptée en pierre de taille selon les techniques hydrauliques d'époque."
+      "labelEn": "Engraving of the gardens by Étienne Dupérac (1573)"
     },
     {
       "driveId": "media/sujets/EP-01/EP01-23-vue-ensemble-panoramique-villa-ses-jardi.jpg",
       "r2Url": "media/sujets/EP-01/EP01-23-vue-ensemble-panoramique-villa-ses-jardi.jpg",
-      "code": "23 · Vue d'ensemble pan.",
+      "code": "16 · Vue d'ensemble pan.",
       "fileName": "EP01-23-vue-ensemble-panoramique-villa-ses-jardi.jpg",
       "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
+      "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
       "labelFr": "Vue d'ensemble panoramique de la villa et de ses jardins en terrasses aménagés à flanc de colline.",
-      "labelEn": "Vue d'ensemble panoramique de la villa et de ses jardins en terrasses aménagés à flanc de colline."
+      "labelEn": "Panoramic overview of the villa and its terraced gardens laid out on the hillside."
     },
     {
-      "driveId": "media/sujets/EP-01/EP01-24-artisans-epoque-utilisaient-cuves-bois-t.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-24-artisans-epoque-utilisaient-cuves-bois-t.jpg",
-      "code": "24 · Artisans de l'époq.",
-      "fileName": "EP01-24-artisans-epoque-utilisaient-cuves-bois-t.jpg",
+      "driveId": "media/sujets/EP-01/EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
+      "r2Url": "media/sujets/EP-01/EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
+      "code": "17 · Gravure ancienne d.",
+      "fileName": "EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
       "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
+      "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
-      "labelFr": "Les artisans de l'époque utilisaient des cuves en bois et des teintures naturelles pour les étoffes précieuses.",
-      "labelEn": "Les artisans de l'époque utilisaient des cuves en bois et des teintures naturelles pour les étoffes précieuses."
+      "labelFr": "Cette gravure ancienne détaille l'organisation géométrique remarquable des terrasses et bassins de la villa d'Este.",
+      "labelEn": "This ancient engraving details the remarkable geometric organization of the terraces and pools of the Villa d'Este."
     },
     {
       "driveId": "media/sujets/EP-01/EP01-25-activite-quotidienne-long-riviere-aniene.jpg",
       "r2Url": "media/sujets/EP-01/EP01-25-activite-quotidienne-long-riviere-aniene.jpg",
-      "code": "25 · Activité quotidien.",
+      "code": "18 · Activité quotidien.",
       "fileName": "EP01-25-activite-quotidienne-long-riviere-aniene.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Activité quotidienne le long de la rivière Aniene à Tivoli avec moulins et lavandières au travail.",
-      "labelEn": "Activité quotidienne le long de la rivière Aniene à Tivoli avec moulins et lavandières au travail."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
-      "code": "26 · Cette gravure anci.",
-      "fileName": "EP01-26-cette-gravure-ancienne-detaille-organisa.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Cette gravure ancienne détaille l'organisation géométrique remarquable des terrasses et bassins de la villa d'Este.",
-      "labelEn": "Cette gravure ancienne détaille l'organisation géométrique remarquable des terrasses et bassins de la villa d'Este."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-27-promenade-cour-long-bassins.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-27-promenade-cour-long-bassins.jpg",
-      "code": "27 · Promenade de cour",
-      "fileName": "EP01-27-promenade-cour-long-bassins.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Promenade de cour le long des bassins",
-      "labelEn": "Promenade de cour le long des bassins"
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-28-atelier-teinturiers-alimente-eau.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-28-atelier-teinturiers-alimente-eau.jpg",
-      "code": "28 · Atelier des teintu.",
-      "fileName": "EP01-28-atelier-teinturiers-alimente-eau.jpg",
-      "featured": false,
-      "stage": "5 - Vie quotidienne sur place",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Atelier des teinturiers alimenté par l'eau",
-      "labelEn": "Atelier des teinturiers alimenté par l'eau"
+      "labelEn": "Daily activity along the Aniene River in Tivoli with mills and washerwomen at work."
     },
     {
       "driveId": "media/sujets/EP-01/EP01-29-portrait-grave-michel-montaigne-visiteur.jpg",
       "r2Url": "media/sujets/EP-01/EP01-29-portrait-grave-michel-montaigne-visiteur.jpg",
-      "code": "29 · Portrait gravé",
+      "code": "19 · Portrait gravé",
       "fileName": "EP01-29-portrait-grave-michel-montaigne-visiteur.jpg",
       "featured": false,
       "stage": "6 - Archives & Heritage",
       "pixelType": "Reconstitution HD",
       "labelFr": "Portrait gravé de Michel de Montaigne, visiteur admiratif des jeux d'eau de la Villa d'Este en 1581.",
-      "labelEn": "Portrait gravé de Michel de Montaigne, visiteur admiratif des jeux d'eau de la Villa d'Este en 1581."
-    },
-    {
-      "driveId": "media/sujets/EP-01/EP01-30-michel-montaigne-tivoli-1581.jpg",
-      "r2Url": "media/sujets/EP-01/EP01-30-michel-montaigne-tivoli-1581.jpg",
-      "code": "30 · Michel de Montaigne",
-      "fileName": "EP01-30-michel-montaigne-tivoli-1581.jpg",
-      "featured": false,
-      "stage": "6 - Archives & Heritage",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Michel de Montaigne à Tivoli (1581)",
-      "labelEn": "Michel de Montaigne à Tivoli (1581)"
+      "labelEn": "Michel de Montaigne in Tivoli (1581)"
     }
   ],
   "ani": [
@@ -21424,7 +20643,7 @@ const EXTRA_SHOTS = {
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "L'extraction du tuf volcanique dans les carrières proches alimente les chantiers de construction monumentaux de la ville.",
-      "labelEn": "L'extraction du tuf volcanique dans les carrières proches alimente les chantiers de construction monumentaux de la ville."
+      "labelEn": "Volcanic tuff extraction from nearby quarries fueled the city's monumental construction projects."
     },
     {
       "driveId": "media/sujets/S-03/S03-02-batisseurs-ani-erigent-grands-edifices-r.jpg",
@@ -21435,7 +20654,7 @@ const EXTRA_SHOTS = {
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Les bâtisseurs d'Ani érigent les grands édifices religieux à l'aide d'échafaudages en bois et de roues d'écureuil.",
-      "labelEn": "Les bâtisseurs d'Ani érigent les grands édifices religieux à l'aide d'échafaudages en bois et de roues d'écureuil."
+      "labelEn": "The builders of Ani erected grand religious edifices using wooden scaffolding and treadwheels."
     },
     {
       "driveId": "media/sujets/S-03/S03-03-maitres-sculpteurs-faconnent-tuf-volcani.jpg",
@@ -21446,7 +20665,7 @@ const EXTRA_SHOTS = {
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Les maîtres sculpteurs façonnent le tuf volcanique tendre avec précision grâce à des ciseaux de fer forgé.",
-      "labelEn": "Les maîtres sculpteurs façonnent le tuf volcanique tendre avec précision grâce à des ciseaux de fer forgé."
+      "labelEn": "Master sculptors shaped soft volcanic tuff with precision using forged iron chisels."
     },
     {
       "driveId": "media/sujets/S-03/S03-04-construction-medievale-ani-utilisant-ech.jpg",
@@ -21457,51 +20676,51 @@ const EXTRA_SHOTS = {
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Construction médiévale à Ani, utilisant des échafaudages en bois et des outils en fer pour tailler le tuf volcanique.",
-      "labelEn": "Construction médiévale à Ani, utilisant des échafaudages en bois et des outils en fer pour tailler le tuf volcanique."
-    },
-    {
-      "driveId": "media/sujets/S-03/S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
-      "r2Url": "media/sujets/S-03/S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
-      "code": "05 · Savoir-faire artis.",
-      "fileName": "S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
-      "featured": false,
-      "stage": "3 - Construction & Ingenierie",
-      "pixelType": "Reconstitution HD",
-      "labelFr": "Les savoir-faire artisanaux familiaux s'exercent dans les cours intérieures, entre teinture naturelle et tissage de tapis.",
-      "labelEn": "Les savoir-faire artisanaux familiaux s'exercent dans les cours intérieures, entre teinture naturelle et tissage de tapis."
+      "labelEn": "Medieval construction at Ani, utilizing wooden scaffolding and iron tools to carve volcanic tuff."
     },
     {
       "driveId": "media/sujets/S-03/S03-06-cite-ani-s-etale-son-plateau.jpg",
       "r2Url": "media/sujets/S-03/S03-06-cite-ani-s-etale-son-plateau.jpg",
-      "code": "06 · ★ Cité d'Ani s'éta.",
+      "code": "05 · ★ Cité d'Ani s'éta.",
       "fileName": "S03-06-cite-ani-s-etale-son-plateau.jpg",
       "featured": true,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
       "labelFr": "La cité d'Ani s'étale sur son plateau fortifié, centre névralgique des routes commerciales médiévales.",
-      "labelEn": "La cité d'Ani s'étale sur son plateau fortifié, centre névralgique des routes commerciales médiévales."
+      "labelEn": "The city of Ani sprawled across its fortified plateau, serving as a central hub for medieval trade routes."
     },
     {
       "driveId": "media/sujets/S-03/S03-07-surveillance-doubles-remparts-garantit-s.jpg",
       "r2Url": "media/sujets/S-03/S03-07-surveillance-doubles-remparts-garantit-s.jpg",
-      "code": "07 · Surveillance des d.",
+      "code": "06 · Surveillance des d.",
       "fileName": "S03-07-surveillance-doubles-remparts-garantit-s.jpg",
       "featured": false,
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
       "labelFr": "La surveillance des doubles remparts garantit la sécurité de la population résidante au crépuscule.",
-      "labelEn": "La surveillance des doubles remparts garantit la sécurité de la population résidante au crépuscule."
+      "labelEn": "Guarding the double ramparts ensured the safety of the resident population at twilight."
+    },
+    {
+      "driveId": "media/sujets/S-03/S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
+      "r2Url": "media/sujets/S-03/S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
+      "code": "07 · Savoir-faire artis.",
+      "fileName": "S03-05-savoir-faire-artisanaux-familiaux-s-exer.jpg",
+      "featured": false,
+      "stage": "5 - Vie quotidienne sur place",
+      "pixelType": "Reconstitution HD",
+      "labelFr": "Les savoir-faire artisanaux familiaux s'exercent dans les cours intérieures, entre teinture naturelle et tissage de tapis.",
+      "labelEn": "Family craft skills were practiced in interior courtyards, between natural dyeing and carpet weaving."
     },
     {
       "driveId": "media/sujets/S-03/S03-08-artisans-travaillent-echafaudage-bois-or.jpg",
       "r2Url": "media/sujets/S-03/S03-08-artisans-travaillent-echafaudage-bois-or.jpg",
-      "code": "08 · Des artisans trava.",
+      "code": "08 · Artisans travaille.",
       "fileName": "S03-08-artisans-travaillent-echafaudage-bois-or.jpg",
       "featured": false,
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Des artisans travaillent sur un échafaudage en bois pour orner les murs d'une église locale.",
-      "labelEn": "Des artisans travaillent sur un échafaudage en bois pour orner les murs d'une église locale."
+      "labelEn": "Artisans worked on wooden scaffolding to adorn the walls of a local church."
     },
     {
       "driveId": "media/sujets/S-03/S03-09-marchands-leurs-betes-somme-franchissent.jpg",
@@ -21512,7 +20731,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Les marchands et leurs bêtes de somme franchissent les imposantes portes fortifiées pour commercer au cœur d'Ani.",
-      "labelEn": "Les marchands et leurs bêtes de somme franchissent les imposantes portes fortifiées pour commercer au cœur d'Ani."
+      "labelEn": "Merchants and their pack animals passed through imposing fortified gates to trade in the heart of Ani."
     },
     {
       "driveId": "media/sujets/S-03/S03-10-architecture-interieure-cathedrale-illus.jpg",
@@ -21523,7 +20742,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "L'architecture intérieure de la cathédrale illustre la maîtrise des constructeurs arméniens avec ses piliers massifs.",
-      "labelEn": "L'architecture intérieure de la cathédrale illustre la maîtrise des constructeurs arméniens avec ses piliers massifs."
+      "labelEn": "The cathedral's interior architecture illustrated the mastery of Armenian builders with its massive piers."
     },
     {
       "driveId": "media/sujets/S-03/S03-11-cite-fortifiee-ani-s-eleve-sommet.jpg",
@@ -21534,7 +20753,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "La cité fortifiée d'Ani s'élève au sommet des gorges rocheuses, carrefour majeur des routes commerciales médiévales.",
-      "labelEn": "La cité fortifiée d'Ani s'élève au sommet des gorges rocheuses, carrefour majeur des routes commerciales médiévales."
+      "labelEn": "The fortified city of Ani rose atop rocky gorges, a major crossroads of medieval trade routes."
     },
     {
       "driveId": "media/sujets/S-03/S03-12-preparation-quotidienne-pain-traditionne.jpg",
@@ -21545,7 +20764,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "La préparation quotidienne du pain traditionnel dans les habitations en pierre de la cité arménienne d'Ani.",
-      "labelEn": "La préparation quotidienne du pain traditionnel dans les habitations en pierre de la cité arménienne d'Ani."
+      "labelEn": "The daily preparation of traditional bread in the stone dwellings of the Armenian city of Ani."
     },
     {
       "driveId": "media/sujets/S-03/S03-13-activite-intense-marches-interieurs-cara.jpg",
@@ -21556,7 +20775,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "L'activité intense des marchés intérieurs et des caravansérails d'Ani où s'échangent épices, textiles et produits précieux.",
-      "labelEn": "L'activité intense des marchés intérieurs et des caravansérails d'Ani où s'échangent épices, textiles et produits précieux."
+      "labelEn": "The bustling activity of Ani's interior markets and caravanserais where spices, textiles, and precious goods were exchanged."
     },
     {
       "driveId": "media/sujets/S-03/S03-14-vie-quotidienne-ville-souterraine-ani-ou.jpg",
@@ -21567,7 +20786,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Vie quotidienne dans la ville souterraine d'Ani, où les habitants utilisent des pressoirs manuels pour transformer les récoltes.",
-      "labelEn": "Vie quotidienne dans la ville souterraine d'Ani, où les habitants utilisent des pressoirs manuels pour transformer les récoltes."
+      "labelEn": "Daily life in the underground city of Ani, where inhabitants used manual presses to process harvests."
     },
     {
       "driveId": "media/sujets/S-03/S03-15-animation-quotidienne-rues-pavees-ani-ca.jpg",
@@ -21578,7 +20797,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Animation quotidienne dans les rues pavées d'Ani, capitale médiévale arménienne célèbre pour son architecture en tuf volcanique polychrome.",
-      "labelEn": "Animation quotidienne dans les rues pavées d'Ani, capitale médiévale arménienne célèbre pour son architecture en tuf volcanique polychrome."
+      "labelEn": "Daily hustle and bustle in the paved streets of Ani, the medieval Armenian capital famous for its polychrome volcanic tuff architecture."
     }
   ],
   "cahokia": [
@@ -21591,7 +20810,7 @@ const EXTRA_SHOTS = {
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Extraction manuelle de terre pour l'édification des tertres, utilisant des outils en pierre et des paniers en vannerie.",
-      "labelEn": "Extraction manuelle de terre pour l'édification des tertres, utilisant des outils en pierre et des paniers en vannerie."
+      "labelEn": "Manual earth extraction for mound construction, using stone tools and basketry."
     },
     {
       "driveId": "media/sujets/S-05/S05-02-ouvriers-batissant-tertre-ceremoniel-cah.jpg",
@@ -21602,7 +20821,7 @@ const EXTRA_SHOTS = {
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Ouvriers bâtissant un tertre cérémoniel à Cahokia en utilisant des paniers tressés pour transporter la terre excavée.",
-      "labelEn": "Ouvriers bâtissant un tertre cérémoniel à Cahokia en utilisant des paniers tressés pour transporter la terre excavée."
+      "labelEn": "Workers building a ceremonial mound at Cahokia using woven baskets to transport excavated earth."
     },
     {
       "driveId": "media/sujets/S-05/S05-03-construction-palissade-defensive-cahokia.jpg",
@@ -21613,7 +20832,7 @@ const EXTRA_SHOTS = {
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Construction de la palissade défensive de Cahokia par l'installation de grands poteaux de bois dans une tranchée.",
-      "labelEn": "Construction de la palissade défensive de Cahokia par l'installation de grands poteaux de bois dans une tranchée."
+      "labelEn": "Construction of the Cahokia defensive palisade by installing large wooden posts in a trench."
     },
     {
       "driveId": "media/sujets/S-05/S05-04-transport-fluvial-ressources-pirogues-mo.jpg",
@@ -21624,7 +20843,7 @@ const EXTRA_SHOTS = {
       "stage": "3 - Construction & Ingenierie",
       "pixelType": "Reconstitution HD",
       "labelFr": "Transport fluvial de ressources par pirogues monoxyles pour approvisionner le grand centre urbain de Cahokia en matériaux.",
-      "labelEn": "Transport fluvial de ressources par pirogues monoxyles pour approvisionner le grand centre urbain de Cahokia en matériaux."
+      "labelEn": "Fluvial transport of resources via dugout canoes to supply the great urban center of Cahokia with materials."
     },
     {
       "driveId": "media/sujets/S-05/S05-05-cite-cahokia-son-grand-tertre-central.jpg",
@@ -21635,7 +20854,7 @@ const EXTRA_SHOTS = {
       "stage": "4 - Resultat final acheve",
       "pixelType": "Reconstitution HD",
       "labelFr": "La cité de Cahokia avec son grand tertre central et ses habitations organisées autour d'une vaste place cérémonielle.",
-      "labelEn": "La cité de Cahokia avec son grand tertre central et ses habitations organisées autour d'une vaste place cérémonielle."
+      "labelEn": "The city of Cahokia with its large central mound and dwellings organized around a vast ceremonial plaza."
     },
     {
       "driveId": "media/sujets/S-05/S05-06-observateur-rituel-devant-bois-sacre-cah.jpg",
@@ -21646,7 +20865,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Observateur rituel devant le bois sacré de Cahokia, aligné pour marquer les solstices et les équinoxes solaires.",
-      "labelEn": "Observateur rituel devant le bois sacré de Cahokia, aligné pour marquer les solstices et les équinoxes solaires."
+      "labelEn": "Ritual observer before the sacred wood of Cahokia, aligned to mark solar solstices and equinoxes."
     },
     {
       "driveId": "media/sujets/S-05/S05-07-partie-chunkey-cur-cite-cahokia-dominee.jpg",
@@ -21657,7 +20876,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Partie de chunkey au cœur de la cité de Cahokia, dominée par ses imposants tertres funéraires et cérémoniels.",
-      "labelEn": "Partie de chunkey au cœur de la cité de Cahokia, dominée par ses imposants tertres funéraires et cérémoniels."
+      "labelEn": "A game of chunkey at the heart of the city of Cahokia, dominated by its imposing burial and ceremonial mounds."
     },
     {
       "driveId": "media/sujets/S-05/S05-08-vue-panoramique-metropole-cahokia-illust.jpg",
@@ -21668,7 +20887,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Vue panoramique de la métropole de Cahokia, illustrant l'organisation urbaine complexe et les nombreux tertres de terre.",
-      "labelEn": "Vue panoramique de la métropole de Cahokia, illustrant l'organisation urbaine complexe et les nombreux tertres de terre."
+      "labelEn": "Panoramic view of the metropolis of Cahokia, illustrating complex urban organization and numerous earthen mounds."
     },
     {
       "driveId": "media/sujets/S-05/S05-09-atelier-poterie-domestique-ou-argile-est.jpg",
@@ -21679,7 +20898,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Atelier de poterie domestique où l'argile est préparée avec des dégraissants de coquillages broyés pour la cuisson.",
-      "labelEn": "Atelier de poterie domestique où l'argile est préparée avec des dégraissants de coquillages broyés pour la cuisson."
+      "labelEn": "Domestic pottery workshop where clay is prepared with crushed shell tempers for firing."
     },
     {
       "driveId": "media/sujets/S-05/S05-10-conseil-dignitaires-deliberant-structure.jpg",
@@ -21690,7 +20909,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Conseil de dignitaires délibérant dans une structure sommitale, entourés d'objets rituels en pierre et en cuir.",
-      "labelEn": "Conseil de dignitaires délibérant dans une structure sommitale, entourés d'objets rituels en pierre et en cuir."
+      "labelEn": "Council of dignitaries deliberating in a summit structure, surrounded by ritual stone and leather objects."
     },
     {
       "driveId": "media/sujets/S-05/S05-11-entree-fortifiee-cite-protegee-palissade.jpg",
@@ -21701,7 +20920,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Entrée fortifiée de la cité protégée par une palissade en bois, au milieu des champs de maïs cultivés.",
-      "labelEn": "Entrée fortifiée de la cité protégée par une palissade en bois, au milieu des champs de maïs cultivés."
+      "labelEn": "Fortified entrance of the city protected by a wooden palisade, amid cultivated maize fields."
     },
     {
       "driveId": "media/sujets/S-05/S05-12-travail-agricole-utilisant-houes-silex-m.jpg",
@@ -21712,7 +20931,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Travail agricole utilisant des houes en silex Mill Creek, essentielles à la subsistance de la civilisation de Cahokia.",
-      "labelEn": "Travail agricole utilisant des houes en silex Mill Creek, essentielles à la subsistance de la civilisation de Cahokia."
+      "labelEn": "Agricultural labor using Mill Creek flint hoes, essential to the subsistence of the Cahokia civilization."
     },
     {
       "driveId": "media/sujets/S-05/S05-13-artisans-cahokia-faconnant-ornements-cui.jpg",
@@ -21723,7 +20942,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Artisans de Cahokia façonnant des ornements en cuivre et perçant des coquillages avec une foreuse à archet traditionnelle.",
-      "labelEn": "Artisans de Cahokia façonnant des ornements en cuivre et perçant des coquillages avec une foreuse à archet traditionnelle."
+      "labelEn": "Cahokia artisans shaping copper ornaments and drilling shells with a traditional bow drill."
     },
     {
       "driveId": "media/sujets/S-05/S05-14-scene-vie-quotidienne-montrant-preparati.jpg",
@@ -21734,7 +20953,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Scène de vie quotidienne montrant la préparation du maïs et le séchage du poisson dans un village autochtone.",
-      "labelEn": "Scène de vie quotidienne montrant la préparation du maïs et le séchage du poisson dans un village autochtone."
+      "labelEn": "Scene of daily life showing maize preparation and fish drying in an indigenous village."
     },
     {
       "driveId": "media/sujets/S-05/S05-15-famille-autochtone-habitation-traditionn.jpg",
@@ -21745,7 +20964,7 @@ const EXTRA_SHOTS = {
       "stage": "5 - Vie quotidienne sur place",
       "pixelType": "Reconstitution HD",
       "labelFr": "Famille autochtone dans une habitation traditionnelle de Cahokia, utilisant des poteries et des outils en fibres végétales tressées.",
-      "labelEn": "Famille autochtone dans une habitation traditionnelle de Cahokia, utilisant des poteries et des outils en fibres végétales tressées."
+      "labelEn": "Indigenous family in a traditional Cahokia dwelling, utilizing pottery and woven plant-fiber tools."
     }
   ]
 };
