@@ -122,7 +122,7 @@ out.push({uid:p.id,placeId:p.id,code:p.subjectCode||p.code,year:y,title:d.title,
 B.forEach(function(s){var cu=String(s.code||"").toUpperCase();if((s.linkedPlaceId&&seen[s.linkedPlaceId])||seen[cu])return;seen[cu]=1;
 var y=epY[cu]!=null?epY[cu]:pYr(s.eraPlace,s.themeKey);
 out.push({uid:cu,placeId:s.linkedPlaceId||null,code:s.code,year:y,title:(e&&s.titleEn)||s.title,loc:(e&&s.siteEn)||s.site||s.eraPlace,era:(e&&s.eraPlaceEn)||s.eraPlace});});
-return out.sort(function(a,b){return a.year-b.year;});}
+return out.sort(function(a,b){return (a.year-b.year)||String(a.code||a.uid).localeCompare(String(b.code||b.uid),'fr',{numeric:true});});}
 
 function getCurrentPlaceYear(pid){
   var target=pid||((typeof selectedPlaceId!=="undefined")?selectedPlaceId:"villa-deste");

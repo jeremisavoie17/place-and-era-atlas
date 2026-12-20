@@ -1266,3 +1266,97 @@ box-shadow:0 8px 18px rgba(0,0,0,.8),inset 0 3px 6px rgba(255,190,165,.28),inset
   white-space: normal !important;
   line-height: 1.25 !important;
 }
+
+/* === PE_CRITICAL_NO_FOUC_V19 === */
+/* Verrouille la mise en page exacte du Hero et des éléments masqués dès la milliseconde 0 (avant Tailwind CDN) */
+.hidden { display: none !important; }
+header.hero-desk-stage {
+  min-height: 84vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  color: #f7efe0;
+}
+.hero-desk-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+}
+.hero-top-bar {
+  position: relative;
+  z-index: 20;
+  width: 100%;
+}
+.hero-top-bar > nav {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+@media (min-width: 640px) {
+  .hero-top-bar > nav { padding: 1rem 2.5rem; }
+}
+.hero-center-halo {
+  position: relative;
+  z-index: 20;
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 3.5rem 1.25rem;
+  text-align: center;
+}
+@media (min-width: 640px) {
+  .hero-center-halo { padding: 5rem 2rem; }
+}
+.hero-center-halo > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+#uiKicker {
+  margin: 0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.34em;
+  color: #dfc17b;
+  font-weight: 600;
+}
+@media (min-width: 640px) {
+  #uiKicker { font-size: 12px; }
+}
+h1.title-mature-gold {
+  margin: 0 0 1.5rem 0;
+  font-family: 'Cinzel', Georgia, serif;
+  font-weight: 700;
+  font-size: 3rem;
+  letter-spacing: 0.14em;
+  line-height: 1;
+  text-align: center;
+  /* Evite toute double peinture de Chromium lors du rendu initial de background-clip:text */
+  will-change: opacity;
+}
+@media (min-width: 640px) {
+  h1.title-mature-gold { font-size: 4.5rem; }
+}
+@media (min-width: 1024px) {
+  h1.title-mature-gold { font-size: 82px; }
+}
+#uiTagline {
+  margin: 0 auto;
+  max-width: 42rem;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: #f6efe2;
+  text-align: center;
+}
+@media (min-width: 640px) {
+  #uiTagline { font-size: 26px; }
+}

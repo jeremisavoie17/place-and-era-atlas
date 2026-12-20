@@ -1570,7 +1570,7 @@ function setLanguage(newLang) {
   const t = UI_STRINGS[lang];
   setTxt('uiHeaderSubtitle', t.headerSubtitle);
   setTxt('uiNavGlobeText', 'Globe & Collections');
-  setTxt('uiNavErasText', lang === 'fr' ? 'Les \u00c9poques' : 'The Eras');
+  setTxt('uiNavErasText', lang === 'fr' ? '\u00c9poques & Collections' : 'Eras & Collections');
   setTxt('uiNavGazetteText', t.navGazetteText);
   setTxt('uiKicker', t.kicker);
   setTxt('uiTagline', t.tagline);
@@ -1581,10 +1581,10 @@ function setLanguage(newLang) {
       : 'Search a place, civilization, or historical mystery\u2026';
   }
   setTxt('uiSearchBtn', t.searchBtn);
-  setTxt('uiErasKicker', lang === 'fr' ? 'Rep\u00e8res Chronologiques' : 'Chronological Landmarks');
+  setTxt('uiErasKicker', lang === 'fr' ? 'Rep\u00e8res Chronologiques \u00b7 Codex de Vie Mat\u00e9rielle' : 'Chronological Landmarks \u00b7 Material Life Codex');
   setTxt('uiErasLabel', lang === 'fr' ? 'Traverser les \u00c9poques' : 'Journey Through the Eras');
   setTxt('uiErasDesc', lang === 'fr'
-    ? 'Choisissez une \u00e8re historique pour filtrer les escales et orienter le globe.'
+    ? 'Choisissez une \u00e9poque pour explorer sa vie quotidienne et parcourir ses r\u00e9cits vid\u00e9o.'
     : 'Select a historical era to filter the stops and orient the globe.');
   setTxt('uiCollectionsKicker', lang === 'fr' ? 'Explorer par th\u00e8me :' : 'Explore by theme:');
   setTxt('uiCollectionsLabel', lang === 'fr' ? "Les Collections de l'Atlas" : 'Atlas Collections');

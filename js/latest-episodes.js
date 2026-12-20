@@ -26,7 +26,7 @@ var EPS=[
   {
     "id": "S-105",
     "slug": "grands-chantiers-navals",
-    "year": 1850,
+    "year": 1865,
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Nouveau-Brunswick · v. 1850–1880",
@@ -109,7 +109,7 @@ var EPS=[
   {
     "id": "S-106",
     "slug": "ecluses-taillees-main",
-    "year": 1832,
+    "year": 1828,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Haut-Canada · 1826–1832",
@@ -130,7 +130,7 @@ var EPS=[
   {
     "id": "S-107",
     "slug": "buxton-terminus-nord",
-    "year": 1855,
+    "year": 1854,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Canada-Ouest · 1849–1865",
@@ -151,7 +151,7 @@ var EPS=[
   {
     "id": "S-108",
     "slug": "ponts-chevalets-geants",
-    "year": 1885,
+    "year": 1884,
     "dur": "01:21",
     "hasEn": 0,
     "badgeFr": "Rocheuses & Selkirk · 1881–1885",
@@ -172,7 +172,7 @@ var EPS=[
   {
     "id": "S-109",
     "slug": "grosse-ile-quai",
-    "year": 1929,
+    "year": 1905,
     "dur": "01:23",
     "hasEn": 0,
     "badgeFr": "Portes Atlantiques · 1847–1935",
@@ -256,7 +256,7 @@ var EPS=[
   {
     "id": "S-112",
     "slug": "tenochtitlan-jardins-flottants",
-    "year": 1500,
+    "year": 1485,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Monde mexica · XVe s.–1519",
@@ -277,7 +277,7 @@ var EPS=[
   {
     "id": "S-113",
     "slug": "londres-1858-grande",
-    "year": 1865,
+    "year": 1858,
     "dur": "01:24",
     "hasEn": 0,
     "badgeFr": "Londres victorien · 1858–1865",
@@ -340,7 +340,7 @@ var EPS=[
   {
     "id": "S-111",
     "slug": "athenes-kleroterion-machine",
-    "year": -350,
+    "year": -390,
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Athènes classique · IVe s. av. J.-C.",
@@ -361,7 +361,7 @@ var EPS=[
   {
     "id": "S-82",
     "slug": "grand-pre",
-    "year": 1740,
+    "year": 1710,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Acadie · XVIIᵉ–XVIIIᵉ s.",
@@ -403,7 +403,7 @@ var EPS=[
   {
     "id": "PE-RB-001",
     "slug": "red-bay",
-    "year": 1550,
+    "year": 1565,
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Labrador basque · XVIᵉ s.",
@@ -445,7 +445,7 @@ var EPS=[
   {
     "id": "S-03",
     "slug": "ani",
-    "year": 1050,
+    "year": 1001,
     "dur": "01:26",
     "hasEn": 0,
     "badgeFr": "Arménie Bagratide · Xᵉ–XIᵉ s.",
@@ -487,7 +487,7 @@ var EPS=[
   {
     "id": "S-04",
     "slug": "nan-madol",
-    "year": 1250,
+    "year": 1280,
     "dur": "01:21",
     "hasEn": 0,
     "badgeFr": "Dynastie Saudeleur · XIIIᵉ s.",
@@ -508,7 +508,7 @@ var EPS=[
   {
     "id": "S-14",
     "slug": "skara-brae",
-    "year": -3180,
+    "year": -3100,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Néolithique · v. 3180 av. J.-C.",
@@ -529,7 +529,7 @@ var EPS=[
   {
     "id": "S-80",
     "slug": "shibam",
-    "year": 1550,
+    "year": 1532,
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Hadramaout · XVIᵉ s.",
@@ -550,7 +550,7 @@ var EPS=[
   {
     "id": "S-83",
     "slug": "grand-zimbabwe",
-    "year": 1450,
+    "year": 1380,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Royaume shona · XIIIᵉ–XVᵉ s.",
@@ -634,7 +634,7 @@ var EPS=[
   {
     "id": "S-51",
     "slug": "oracle-delphes",
-    "year": -550,
+    "year": -480,
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Grèce classique · VIᵉ–IVᵉ s. av. J.-C.",
@@ -781,7 +781,7 @@ var EPS=[
   {
     "id": "S-10",
     "slug": "kolmanskop",
-    "year": 1910,
+    "year": 1925,
     "dur": "01:24",
     "hasEn": 0,
     "badgeFr": "Namibie · v. 1910-1950",
@@ -802,7 +802,7 @@ var EPS=[
   {
     "id": "S-11",
     "slug": "pompei",
-    "year": 60,
+    "year": 79,
     "dur": "01:23",
     "hasEn": 0,
     "badgeFr": "Campagne romaine, Pompéi · Ier siècle de n. è.",
@@ -886,7 +886,7 @@ var EPS=[
   {
     "id": "S-16",
     "slug": "naufrage-endurance",
-    "year": 1914,
+    "year": 1915,
     "dur": "01:40",
     "hasEn": 0,
     "badgeFr": "Antarctique · 1914–1916",
@@ -928,7 +928,7 @@ var EPS=[
   {
     "id": "S-18",
     "slug": "mecanisme-anticythere",
-    "year": -150,
+    "year": -120,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Grèce · IIe–Ier siècle av. n. è.",
@@ -1012,7 +1012,7 @@ var EPS=[
   {
     "id": "S-22",
     "slug": "eglises-sous-regime",
-    "year": 1925,
+    "year": 1932,
     "dur": "01:26",
     "hasEn": 0,
     "badgeFr": "URSS, Moscou & villages russes · 1925-1988",
@@ -1033,7 +1033,7 @@ var EPS=[
   {
     "id": "S-23",
     "slug": "mao-petit-livre",
-    "year": 1964,
+    "year": 1966,
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Pékin & provinces, Chine · 1964-1972",
@@ -1054,7 +1054,7 @@ var EPS=[
   {
     "id": "S-24",
     "slug": "grand-bond-avant",
-    "year": 1958,
+    "year": 1959,
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Henan & Shanxi, Chine · 1958-1961",
@@ -1075,7 +1075,7 @@ var EPS=[
   {
     "id": "S-25",
     "slug": "revolution-culturelle-chinoise",
-    "year": 1966,
+    "year": 1968,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Pékin & Campagnes, Chine · 1966-1976",
@@ -1117,7 +1117,7 @@ var EPS=[
   {
     "id": "S-27",
     "slug": "revolution-industrielle",
-    "year": 1800,
+    "year": 1820,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Manchester, Grande-Bretagne · v. 1800-1840",
@@ -1159,7 +1159,7 @@ var EPS=[
   {
     "id": "S-29",
     "slug": "revolution-haitienne",
-    "year": 1791,
+    "year": 1804,
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Plaine du Nord, Haïti · 1791-1810",
@@ -1368,7 +1368,7 @@ var EPS=[
   {
     "id": "S-40",
     "slug": "commerce-epices",
-    "year": 1500,
+    "year": 1502,
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Calicut, Inde · v. 1500",
@@ -1389,7 +1389,7 @@ var EPS=[
   {
     "id": "S-41",
     "slug": "glace-naturelle",
-    "year": 1850,
+    "year": 1833,
     "dur": "01:23",
     "hasEn": 0,
     "badgeFr": "Boston, États-Unis · XIXe siècle",
@@ -1431,7 +1431,7 @@ var EPS=[
   {
     "id": "S-43",
     "slug": "ressources-sur-rapa",
-    "year": 1450,
+    "year": 1430,
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Rapa Nui · v. 1450",
@@ -1452,7 +1452,7 @@ var EPS=[
   {
     "id": "S-44",
     "slug": "odyssee-voyage-ulysse",
-    "year": -1200,
+    "year": -800,
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Mer Ionienne & Ithaque · v. 1200-750 av. J.-C.",
@@ -1473,7 +1473,7 @@ var EPS=[
   {
     "id": "S-45",
     "slug": "guerre-troie",
-    "year": -1250,
+    "year": -1220,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Citadelle de Troie (Hisarlik) · v. 1250-1180 av. J.-C.",
@@ -1494,7 +1494,7 @@ var EPS=[
   {
     "id": "S-46",
     "slug": "minotaure-palais-cnossos",
-    "year": -1600,
+    "year": -1550,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Cnossos, Crète minoenne · v. 1600-1450 av. J.-C.",
@@ -1536,7 +1536,7 @@ var EPS=[
   {
     "id": "S-48",
     "slug": "douze-travaux-heracles",
-    "year": -1250,
+    "year": -550,
     "dur": "01:21",
     "hasEn": 0,
     "badgeFr": "Argolide & Olympie · v. 1250-450 av. J.-C.",
@@ -1557,7 +1557,7 @@ var EPS=[
   {
     "id": "S-49",
     "slug": "mont-olympe-dieux",
-    "year": -700,
+    "year": -420,
     "dur": "01:24",
     "hasEn": 0,
     "badgeFr": "Massif de l'Olympe & Dion · v. 700-350 av. J.-C.",
@@ -1578,7 +1578,7 @@ var EPS=[
   {
     "id": "S-50",
     "slug": "hades-monde-souterrain",
-    "year": -500,
+    "year": -400,
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Achéron (Épire) & Athènes · v. 500-300 av. J.-C.",
@@ -1599,7 +1599,7 @@ var EPS=[
   {
     "id": "S-52",
     "slug": "promethee-feu",
-    "year": -600,
+    "year": -440,
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Athènes (Céramique) & Caucase · v. 600-400 av. J.-C.",
@@ -1620,7 +1620,7 @@ var EPS=[
   {
     "id": "S-53",
     "slug": "dedale-icare",
-    "year": -1500,
+    "year": -450,
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Cnossos & mer Icarienne · v. 1500-450 av. J.-C.",
@@ -1641,7 +1641,7 @@ var EPS=[
   {
     "id": "S-54",
     "slug": "persephone-saisons",
-    "year": -600,
+    "year": -460,
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Éleusis, Attique · v. 600-350 av. J.-C.",
@@ -1662,7 +1662,7 @@ var EPS=[
   {
     "id": "S-55",
     "slug": "jason-toison-or",
-    "year": -1300,
+    "year": -600,
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Thessalie & Colchide · v. 1300-500 av. J.-C.",
@@ -1683,7 +1683,7 @@ var EPS=[
   {
     "id": "S-57",
     "slug": "aqueducs-romains",
-    "year": 60,
+    "year": 50,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Nîmes, Gaule · Ier siècle apr. J.-C.",
@@ -1725,7 +1725,7 @@ var EPS=[
   {
     "id": "S-59",
     "slug": "cathedrales-medievales",
-    "year": 1200,
+    "year": 1220,
     "dur": "01:27",
     "hasEn": 0,
     "badgeFr": "Chartres · Moyen Âge central",
@@ -1809,7 +1809,7 @@ var EPS=[
   {
     "id": "S-63",
     "slug": "qanats-persans",
-    "year": -500,
+    "year": -525,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Plateau iranien · Longue durée historique",
@@ -1830,7 +1830,7 @@ var EPS=[
   {
     "id": "S-64",
     "slug": "alimentation",
-    "year": 1740,
+    "year": 75,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Rome impériale & Europe occidentale · Ier s. et XVIIIe s.",
@@ -1851,7 +1851,7 @@ var EPS=[
   {
     "id": "S-65",
     "slug": "chauffage",
-    "year": 1850,
+    "year": 1320,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Europe du Nord · Moyen Âge et XIXe siècle",
@@ -1935,7 +1935,7 @@ var EPS=[
   {
     "id": "S-69",
     "slug": "enfance-education",
-    "year": 1800,
+    "year": 1825,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "France rurale et urbaine · v. 1800-1850",
@@ -1976,7 +1976,7 @@ var EPS=[
   {
     "id": "S-71",
     "slug": "mesure-temps",
-    "year": 1630,
+    "year": 1410,
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Europe · XIVe-XVIIe siècle",
@@ -1997,7 +1997,7 @@ var EPS=[
   {
     "id": "S-72",
     "slug": "conservation-aliments",
-    "year": 1750,
+    "year": 1760,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Atlantique Nord · Époque moderne",
@@ -2018,7 +2018,7 @@ var EPS=[
   {
     "id": "S-73",
     "slug": "effondrement-age-bronze",
-    "year": -1200,
+    "year": -1180,
     "dur": "01:28",
     "hasEn": 0,
     "badgeFr": "Méditerranée orientale · v. 1200 av. J.-C.",
@@ -2039,7 +2039,7 @@ var EPS=[
   {
     "id": "S-74",
     "slug": "mayas",
-    "year": 850,
+    "year": 680,
     "dur": "01:24",
     "hasEn": 0,
     "badgeFr": "Basses terres mayas · v. IIIe–IXe siècle",
@@ -2060,7 +2060,7 @@ var EPS=[
   {
     "id": "S-75",
     "slug": "angkor",
-    "year": 1250,
+    "year": 1130,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Angkor · v. IXe–XIIIe siècle",
@@ -2081,7 +2081,7 @@ var EPS=[
   {
     "id": "S-76",
     "slug": "vikings-groenland",
-    "year": 1350,
+    "year": 1160,
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Groenland médiéval · v. Xe–XIVe siècle",
@@ -2207,7 +2207,7 @@ var EPS=[
   {
     "id": "S-88",
     "slug": "portages-ecorce-wolastoq",
-    "year": 1600,
+    "year": 1602,
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Wolastoq, Canada · v. 1600",
@@ -2248,7 +2248,7 @@ var EPS=[
   {
     "id": "S-90",
     "slug": "maisons-longues-wendat",
-    "year": 1450,
+    "year": 1515,
     "dur": "01:24",
     "hasEn": 0,
     "badgeFr": "Wendake (Ontario/Québec) · v. 1450–1600",
@@ -2311,7 +2311,7 @@ var EPS=[
   {
     "id": "S-93",
     "slug": "grand-portage-canots",
-    "year": 1785,
+    "year": 1795,
     "dur": "01:35",
     "hasEn": 0,
     "badgeFr": "Lac Supérieur · v. 1785–1820",
@@ -2332,7 +2332,7 @@ var EPS=[
   {
     "id": "S-94",
     "slug": "head-smashed-in",
-    "year": 1200,
+    "year": 1400,
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Piémont des Rocheuses, Alberta · v. 1200–1700",
@@ -2353,7 +2353,7 @@ var EPS=[
   {
     "id": "S-95",
     "slug": "aisinai-pi-falaises",
-    "year": 1000,
+    "year": 1250,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Rivière Milk, Alberta · v. 1000–1750",
@@ -2374,7 +2374,7 @@ var EPS=[
   {
     "id": "S-96",
     "slug": "batoche-charrettes-riviere",
-    "year": 1875,
+    "year": 1885,
     "dur": "01:21",
     "hasEn": 0,
     "badgeFr": "Rivière Saskatchewan Sud, Saskatchewan · v. 1875–1885",
@@ -2394,7 +2394,7 @@ var EPS=[
   {
     "id": "S-97",
     "slug": "sgang-gwaay-grandes",
-    "year": 1750,
+    "year": 1790,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Haida Gwaii, Colombie-Britannique · v. 1750–1850",
@@ -2415,7 +2415,7 @@ var EPS=[
   {
     "id": "S-98",
     "slug": "igloolik-qarmaq-iglou",
-    "year": 1300,
+    "year": 1580,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Bassin de Foxe, Nunavut · v. 1300–1800",

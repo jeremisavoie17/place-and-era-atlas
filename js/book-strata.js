@@ -1171,7 +1171,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strataText": "Bâtisseurs et artisans (Ouvriers du bâtiment et techniciens creusant des tranchées pour endiguer le feu.) ; Dirigeants (Ingénieurs du Bureau of Mines et édiles municipaux gérant la crise environnementale.) ; Familles (Résidents des corons boisés colmatant les fissures fumantes dans leurs caves.) ; Apprentis (Jeunes gens observant l'affaissement des rues et l'abandon progressif de la ville.)",
     "tools": "Sondes thermiques en acier, cheminées d'évent, pelles, pioches et matériel de forage minier.",
     "forbidden": "Sans smartphone moderne dans les scènes 1962, sans lave volcanique en surface, sans artéfact post-1980.",
-    "sources": "Corpus documentaire (Centralia),_Pennsylvania"
+    "sources": "Corpus documentaire (Centralia, Pennsylvanie)"
   },
   "S-08": {
     "code": "S-08",
@@ -5573,55 +5573,41 @@ window.PLACE_ERA_BANK_CODEX = {
 };
 
 (function () {
-  let bookOrderMode = 'chrono'; // 'code' (N 1..N 16) | 'chrono' | 'collection'
+  let bookOrderMode = 'chrono';
 
-  const PLACE_MID_YEARS = {
-    'skara-brae': -2900,
-    'oracle-delphes': -450,
-    'ani': 1001,
-    'rani-ki-vav': 1063,
-    'cahokia': 1150,
-    'al-jazari': 1206,
-    'nan-madol': 1280,
-    'grand-zimbabwe': 1350,
-    'constantinople-1453': 1453,
-    'shibam': 1532,
-    'villa-deste': 1560,
-    'red-bay': 1565,
-    'grand-pre': 1710,
-    'louisbourg': 1740,
-    'zigong': 1835,
-    'phare-tevennec': 1895
-  };
+  const VERIFIED_YEARS = {"S-79": -9500, "S-14": -3100, "S-56": -2560, "S-77": -2500, "S-42": -2100, "S-110": -1750, "S-46": -1550, "S-68": -1400, "S-35": -1320, "S-45": -1220, "S-73": -1180, "S-36": -1000, "S-44": -800, "S-17": -650, "S-55": -600, "S-48": -550, "S-63": -525, "S-51": -480, "S-54": -460, "S-53": -450, "S-52": -440, "S-49": -420, "S-50": -400, "S-111": -390, "S-47": -360, "S-61": -312, "S-18": -120, "S-78": -50, "S-57": 50, "S-64": 75, "S-11": 79, "S-31": 80, "S-67": 120, "S-70": 150, "S-12": 200, "S-74": 680, "S-13": 780, "S-03": 1001, "S-89": 1021, "S-81": 1050, "EP-02": 1063, "S-75": 1130, "S-05": 1150, "S-76": 1160, "S-19": 1170, "S-85": 1206, "S-59": 1220, "S-95": 1250, "S-04": 1280, "S-65": 1320, "S-60": 1350, "S-83": 1380, "S-94": 1400, "S-71": 1410, "S-43": 1430, "S-58": 1450, "S-30": 1453, "S-102": 1455, "S-104": 1480, "S-112": 1485, "S-87": 1500, "S-40": 1502, "S-90": 1515, "S-103": 1520, "S-80": 1532, "S-114": 1534, "EP-01": 1550, "PE-RB-001": 1565, "S-98": 1580, "S-32": 1600, "S-88": 1602, "S-99": 1604, "S-91": 1608, "S-62": 1612, "S-101": 1701, "S-82": 1710, "S-92": 1738, "S-86": 1740, "S-33": 1750, "S-115": 1752, "S-100": 1755, "S-72": 1760, "S-34": 1765, "S-66": 1765, "S-37": 1785, "S-26": 1789, "S-97": 1790, "S-93": 1795, "S-29": 1804, "S-27": 1820, "S-69": 1825, "S-106": 1828, "S-41": 1833, "S-84": 1835, "S-107": 1854, "S-113": 1858, "S-39": 1860, "S-116": 1864, "S-38": 1865, "S-105": 1865, "S-28": 1872, "S-06": 1875, "S-117": 1881, "S-108": 1884, "S-96": 1885, "S-109": 1905, "S-16": 1915, "S-21": 1917, "S-10": 1925, "S-22": 1932, "S-09": 1935, "S-08": 1938, "S-20": 1943, "S-24": 1959, "S-01": 1960, "S-02": 1962, "S-07": 1962, "S-23": 1966, "S-25": 1968, "S-15": 1986};
+  const PID_TO_CODE = {"villa-deste": "EP-01", "skara-brae": "S-14", "rani-ki-vav": "EP-02", "nan-madol": "S-04", "ani": "S-03", "cahokia": "S-05", "shibam": "S-80", "red-bay": "PE-RB-001", "grand-pre": "S-82", "grand-zimbabwe": "S-83", "zigong": "S-84", "al-jazari": "S-85", "louisbourg": "S-86", "phare-tevennec": "S-06", "oracle-delphes": "S-51", "constantinople-1453": "S-30"};
 
   function inferPlaceYear(p) {
-    if (p && PLACE_MID_YEARS[p.id] !== undefined) return PLACE_MID_YEARS[p.id];
+    if (!p) return 1550;
+    if (typeof p.year === 'number' && !Number.isNaN(p.year)) return p.year;
+    const cu = String(p.subjectCode || p.code || PID_TO_CODE[p.id] || '').toUpperCase();
+    if (cu && VERIFIED_YEARS[cu] !== undefined) return VERIFIED_YEARS[cu];
     const txt = `${((p && p.fr) || {}).era || ''} ${((p && p.fr) || {}).eraBadge || ''}`;
-    const isBC = /av\.\s*J|av\.\s*n|BC/i.test(txt);
-    const m = txt.match(/(\d{3,4})/);
-    if (m) return isBC ? -parseInt(m[1], 10) : parseInt(m[1], 10);
-    return 1200;
+    const isBC = /av\.\s*J|av\.\s*n|BCE|\bBC\b/i.test(txt);
+    const m = txt.match(/(?:^|\D)(\d{2,4})(?:\s*(?:av|de\s*n|BC)|\b)/i);
+    if (m) return (isBC ? -1 : 1) * parseInt(m[1], 10);
+    return 1550;
   }
+  window.peInferPlaceYear = inferPlaceYear;
 
-  function getPlaceNum(p) {
-    const m = String((p && p.code) || '').match(/(\d+)/);
-    return m ? parseInt(m[1], 10) : 999;
+  function fmtYearLabel(y, isEn) {
+    return y < 0 ? `${Math.abs(y)} ${isEn ? 'BCE' : 'av. J.-C.'}` : `${y}`;
   }
 
   function getSortedPlaces() {
-    if (typeof PLACES === 'undefined') return [];
-    let list = [...PLACES];
-    if (bookOrderMode === 'collection' && typeof getFilteredPlaces === 'function') {
-      const f = getFilteredPlaces();
-      if (f.length) list = [...f];
-    }
-    if (bookOrderMode === 'chrono') {
-      list.sort((a, b) => inferPlaceYear(a) - inferPlaceYear(b));
-    } else {
-      list.sort((a, b) => getPlaceNum(a) - getPlaceNum(b));
-    }
+    if (typeof PLACES === 'undefined' || !Array.isArray(PLACES)) return [];
+    const list = [...PLACES];
+    list.sort((a, b) => {
+      const dy = inferPlaceYear(a) - inferPlaceYear(b);
+      if (dy !== 0) return dy;
+      const ca = String(a.subjectCode || a.code || a.id);
+      const cb = String(b.subjectCode || b.code || b.id);
+      return ca.localeCompare(cb, 'fr', { numeric: true });
+    });
     return list;
   }
+  window.peGetSortedChronicles = getSortedPlaces;
 
   function formatCleanForbiddenForReader(forbTxt) {
     return String(forbTxt || '')
@@ -5629,47 +5615,81 @@ window.PLACE_ERA_BANK_CODEX = {
       .replace(/Aucun\(e\)/g, 'Sans');
   }
 
-  function updateBookNavRibbon() {
+  function updateBookArrowsAndRibbon() {
     const list = getSortedPlaces();
     if (!list.length) return;
+    const isEn = (typeof lang !== 'undefined' && lang === 'en');
     const idx = Math.max(0, list.findIndex(p => p.id === selectedPlaceId));
-    const cur = list[idx] || (typeof getCurrentPlace === 'function' ? getCurrentPlace() : list[0]);
-    if (!cur) return;
+    const cur = list[idx] || list[0];
     const y = inferPlaceYear(cur);
-    const yTxt = y < 0 ? `${Math.abs(y)} av. J.-C.` : `${y}`;
     const seqEl = document.getElementById('bookSeqLabel');
     if (seqEl) {
-      seqEl.textContent = `Manuscrit ${idx + 1} / ${list.length} \u00b7 ${(cur[lang] || cur.fr).title} (${yTxt})`;
+      seqEl.textContent = `Manuscrit ${idx + 1} / ${list.length} \u00b7 ${(cur[lang] || cur.fr).title} (${fmtYearLabel(y, isEn)})`;
     }
-    const modeBtn = document.getElementById('bookOrderModeBtn');
-    if (modeBtn) {
-      modeBtn.textContent = bookOrderMode === 'code'
-        ? 'Ordre : N\u00b0 1 \u2192 16'
-        : (bookOrderMode === 'chrono' ? 'Ordre : Chronologique' : 'Ordre : Filtre Actif');
+
+    const prevBtn = document.getElementById('bookPrevBtn');
+    const nextBtn = document.getElementById('bookNextBtn');
+    if (prevBtn) {
+      if (idx > 0) {
+        const prevP = list[idx - 1];
+        const prevD = (isEn && prevP.en) ? prevP.en : prevP.fr;
+        prevBtn.disabled = false;
+        prevBtn.style.opacity = '';
+        prevBtn.style.cursor = 'pointer';
+        prevBtn.title = isEn
+          ? `\u2190 Earlier (${fmtYearLabel(inferPlaceYear(prevP), true)}) \u00b7 ${prevD.title}`
+          : `\u2190 Reculer dans le temps (${fmtYearLabel(inferPlaceYear(prevP), false)}) \u00b7 ${prevD.title}`;
+      } else {
+        prevBtn.disabled = true;
+        prevBtn.style.opacity = '0.28';
+        prevBtn.style.cursor = 'default';
+        prevBtn.title = isEn ? 'Earliest chronicle reached (9500 BCE)' : 'D\u00e9but de la chronologie atteint (9500 av. J.-C.)';
+      }
+    }
+    if (nextBtn) {
+      if (idx < list.length - 1) {
+        const nextP = list[idx + 1];
+        const nextD = (isEn && nextP.en) ? nextP.en : nextP.fr;
+        nextBtn.disabled = false;
+        nextBtn.style.opacity = '';
+        nextBtn.style.cursor = 'pointer';
+        nextBtn.title = isEn
+          ? `Advance (${fmtYearLabel(inferPlaceYear(nextP), true)}) \u00b7 ${nextD.title} \u2192`
+          : `Avancer dans le temps (${fmtYearLabel(inferPlaceYear(nextP), false)}) \u00b7 ${nextD.title} \u2192`;
+      } else {
+        nextBtn.disabled = true;
+        nextBtn.style.opacity = '0.28';
+        nextBtn.style.cursor = 'default';
+        nextBtn.title = isEn ? 'Latest chronicle reached (1986)' : 'Fin de la chronologie atteinte (1986)';
+      }
     }
   }
 
   window.toggleBookOrderMode = function () {
-    bookOrderMode = bookOrderMode === 'code' ? 'chrono' : (bookOrderMode === 'chrono' ? 'chrono_col' : 'code');
-    if (bookOrderMode === 'chrono_col') bookOrderMode = 'collection';
-    updateBookNavRibbon();
-    renderIndexSpread();
+    bookOrderMode = 'chrono';
+    updateBookArrowsAndRibbon();
   };
 
+  /* Fleche gauche (-1) = reculer au sujet precedent en annee ; Fleche droite (+1) = avancer au sujet suivant en annee */
   window.stepBookChronicle = function (delta) {
     const list = getSortedPlaces();
     if (!list.length) return;
     const curIdx = Math.max(0, list.findIndex(p => p.id === selectedPlaceId));
-    const next = list[(curIdx + delta + list.length) % list.length];
+    const targetIdx = curIdx + (delta < 0 ? -1 : 1);
+    if (targetIdx < 0 || targetIdx >= list.length) return;
+    const next = list[targetIdx];
     selectPlace(next.id, true);
-    if (activeDossierTab === 'index') switchDossierTab('story');
+    if (typeof activeDossierTab !== 'undefined' && activeDossierTab === 'index') {
+      switchDossierTab('story');
+    }
+    document.querySelectorAll('#manuscriptSection .book-page-column').forEach(col => { col.scrollTop = 0; });
     renderStrataSpread();
-    updateBookNavRibbon();
+    updateBookArrowsAndRibbon();
   };
 
   window.openStrataEraImage = function (imgUrl, capTxt) {
-    if (typeof openLightboxWithUrl === 'function') {
-      openLightboxWithUrl(imgUrl, capTxt || '');
+    if (typeof openPhotoLightbox === 'function') {
+      openPhotoLightbox(imgUrl, capTxt || '');
       return;
     }
     window.open(imgUrl, '_blank', 'noopener');
@@ -5685,12 +5705,12 @@ window.PLACE_ERA_BANK_CODEX = {
     if (badgeEl) {
       badgeEl.textContent = isEn
         ? `${eraTxt} \u00b7 Explore Daily Life & Era \u203a`
-        : `${eraTxt} \u00b7 Explorer l'\u00c9poque & le Mode de Vie \u203a`;
+        : `${eraTxt} \u00b7 Explorer l\u2019\u00c9poque & le Mode de Vie \u203a`;
     }
     if (subEl) {
       subEl.textContent = isEn
         ? 'Food, hearth & heating, hunting, tools, social strata & verified details'
-        : 'Table & alimentation, foyer & chauffage, chasse, outils & vie quotidienne';
+        : 'Table & alimentation, foyer, chauffage, chasse, outils & habitants';
     }
   }
 
@@ -5702,14 +5722,14 @@ window.PLACE_ERA_BANK_CODEX = {
     const place = getCurrentPlace();
     if (!place) return;
     const pData = place[lang] || place.fr;
-    const prof = (window.PLACE_ERA_VERIFIED_CODEX || {})[place.id] || (window.PLACE_ERA_BANK_CODEX || {})[String(place.subjectCode || place.code || '').toUpperCase()];
+    const prof = (window.PLACE_ERA_VERIFIED_CODEX || {})[place.id]
+      || (window.PLACE_ERA_BANK_CODEX || {})[String(place.subjectCode || place.code || PID_TO_CODE[place.id] || '').toUpperCase()];
     syncStoryEraMedallion(place, prof);
     if (!prof) return;
 
     const isEn = (typeof lang !== 'undefined' && lang === 'en');
     const eraSubTitle = (isEn && prof.eraTitleEn) ? prof.eraTitleEn : prof.eraTitleFr;
 
-    // Selection d'une planche visuelle dediee a la vie quotidienne / epoque
     const shots = place.shots || [];
     let eraShot = shots.length > 1 ? shots[Math.min(2, shots.length - 1)] : (shots[0] || null);
     for (const sh of shots) {
@@ -5732,7 +5752,7 @@ window.PLACE_ERA_BANK_CODEX = {
     const plateHtml = eraImgUrl ? `
       <figure class="space-y-1.5">
         <div class="mounted-archival-plate">
-          <div onclick="window.scrollTo({top: document.getElementById('manuscriptSection').offsetTop, behavior:'smooth'}); openStrataEraImage('${eraImgUrl.replace(/'/g, "\\'")}', '${String(eraImgCap || '').replace(/'/g, "\\'")}')"
+          <div onclick="openStrataEraImage('${eraImgUrl.replace(/'/g, "\\'")}', '${String(eraImgCap || '').replace(/'/g, "\\'")}')"
                class="relative aspect-[16/9] w-full overflow-hidden bg-[#1a120b] cursor-pointer group">
             <img src="${eraImgUrl}" alt="${pData.title}" class="w-full h-full object-cover block group-hover:scale-[1.02] transition-transform duration-300" />
             <span class="absolute bottom-2 right-2 px-2 py-0.5 bg-[#140d08]/85 text-[#dfc17b] border border-[#dfc17b]/50 text-[9px] font-engraved uppercase tracking-wider">
@@ -5750,12 +5770,12 @@ window.PLACE_ERA_BANK_CODEX = {
           <p class="text-[10px] uppercase tracking-[0.18em] text-[#8b261d] font-engraved font-bold">Codex Historique Certifi\u00e9 (${prof.code})</p>
           <span class="px-2 py-0.5 rounded-xs bg-[#231912] text-[#dfc17b] font-engraved text-[9px] uppercase tracking-wider">Archives V\u00e9rifi\u00e9es \u2713</span>
         </div>
-        <h3 class="font-engraved text-xl sm:text-2xl font-bold text-[#1c1108] leading-tight mt-0.5">${pData.title} \u2014 ${pData.eraBadge}</h3>
-        <p class="font-editorial italic text-sm text-[#4a3725] mt-0.5">${eraSubTitle}</p>
+        <h3 class="font-engraved text-lg sm:text-xl font-bold text-[#1c1108] leading-snug mt-0.5 break-words">${pData.title} \u2014 ${pData.eraBadge}</h3>
+        <p class="font-editorial italic text-sm text-[#4a3725] mt-0.5 break-words">${eraSubTitle}</p>
       </div>
       ${plateHtml}
       <div class="space-y-1.5">
-        <p class="text-[10px] uppercase tracking-[0.16em] font-engraved font-bold text-[#523922]">5. V\u00eatements, R\u00f4les &amp; 6 Strates Humaines sur ce Lieu :</p>
+        <p class="text-[10px] uppercase tracking-[0.16em] font-engraved font-bold text-[#523922]">${isEn ? '5. Garments, Roles & Social Strata on Site:' : '5. V\u00eatements, R\u00f4les &amp; Strates Humaines sur ce Lieu :'}</p>
         <div class="grid grid-cols-1 gap-1.5">
           ${prof.strata.map(s => `
             <div class="p-2 rounded-xs bg-[#efe1c2]/65 border border-[#8b6b3e]/30">
@@ -5770,24 +5790,24 @@ window.PLACE_ERA_BANK_CODEX = {
     const pillars = [
       [isEn ? '1. Table & Real Diet' : '1. Table & Alimentation r\u00e9elle', prof.daily.food],
       [isEn ? '2. Hearth, Heating, Lighting & Housing' : '2. Foyer, Chauffage, \u00c9clairage & Habitat', prof.daily.housing],
-      [isEn ? '3. Subsistance, Economy & Community Life' : '3. Chasse, P\u00eache, R\u00e9colte & Subsistance', `${prof.daily.economy || ''} ${prof.daily.pleasures ? '\u2014 ' + prof.daily.pleasures : ''}`],
+      [isEn ? '3. Subsistence, Economy & Community Life' : '3. Chasse, P\u00eache, R\u00e9colte & Subsistance', `${prof.daily.economy || ''} ${prof.daily.pleasures ? '\u2014 ' + prof.daily.pleasures : ''}`],
       [isEn ? '4. Tools, Engineering & Transport' : '4. Outils, Ing\u00e9nierie & Moyens de transport', `${prof.daily.tools || ''} \u00b7 Transport : ${prof.daily.transport || ''}`],
       [isEn ? '\u2726 Technical Know-How & Attested Figures' : '\u2726 Savoirs techniques & Figures attest\u00e9es', `${prof.daily.discoveries || ''} (${prof.daily.notables || ''})`]
     ];
 
     right.innerHTML = `
       <div class="border-b border-[#6e4e22]/35 pb-2 flex items-center justify-between gap-2 flex-wrap">
-        <div>
-          <p class="text-[10px] uppercase tracking-[0.2em] text-[#523922] font-engraved font-bold">Codex de Vie Mat\u00e9rielle \u00b7 6 Piliers</p>
-          <h3 class="font-engraved text-lg sm:text-xl font-bold text-[#1c1108]">R\u00e9alit\u00e9s du Quotidien (${pData.location})</h3>
+        <div class="min-w-0">
+          <p class="text-[10px] uppercase tracking-[0.2em] text-[#523922] font-engraved font-bold">${isEn ? 'Material Life Codex \u00b7 6 Pillars' : 'Codex de Vie Mat\u00e9rielle \u00b7 6 Piliers'}</p>
+          <h3 class="font-engraved text-base sm:text-lg font-bold text-[#1c1108] break-words">${isEn ? 'Daily Realities' : 'R\u00e9alit\u00e9s du Quotidien'} (${pData.location})</h3>
         </div>
-        <div class="flex items-center gap-1.5">
+        <div class="flex items-center gap-1.5 shrink-0">
           <button type="button" onclick="switchDossierTab('quiz'); if(typeof setVisualFlashQuizMode==='function'){setVisualFlashQuizMode(true);}"
-            class="px-2.5 py-1 rounded-xs bg-[#8b261d] text-[#fbf4e4] border border-[#dfc17b]/60 font-engraved text-[9.5px] uppercase tracking-wider cursor-pointer hover:bg-[#6d1c15]">
-            &#128065; D\u00e9fi Coup d\u2019\u0152il (12 s) \u203a
+                  class="px-2.5 py-1 rounded-xs bg-[#8b261d] text-[#fbf4e4] border border-[#dfc17b]/60 font-engraved text-[9.5px] uppercase tracking-wider cursor-pointer hover:bg-[#6d1c15]">
+            &#128065; ${isEn ? 'Quick Quiz \u203a' : 'Quiz \u203a'}
           </button>
           <button type="button" onclick="switchDossierTab('story')" class="px-2.5 py-1 rounded-xs bg-[#231912] text-[#fbf4e4] font-engraved text-[9.5px] uppercase tracking-wider cursor-pointer">
-            \u2190 R\u00e9cit
+            \u2190 ${isEn ? 'Story' : 'R\u00e9cit'}
           </button>
         </div>
       </div>
@@ -5800,60 +5820,11 @@ window.PLACE_ERA_BANK_CODEX = {
         `).join('')}
       </div>
       <div class="p-2.5 rounded-xs bg-[#231912]/95 text-[#f7efe0] border border-[#cfa458]/50 mt-1">
-        <div class="font-engraved font-bold text-[9.5px] uppercase tracking-wider text-[#dfc17b]">6. Rep\u00e8res anti-anachronisme (Ce qui n\u2019existait pas encore)</div>
+        <div class="font-engraved font-bold text-[9.5px] uppercase tracking-wider text-[#dfc17b]">${isEn ? '6. Anti-Anachronism Guardrails (Not Yet Existing)' : '6. Rep\u00e8res anti-anachronisme (Ce qui n\u2019existait pas encore)'}</div>
         <p class="font-editorial text-xs leading-snug text-[#efe3ce] mt-0.5">${formatCleanForbiddenForReader(prof.forbidden)}</p>
       </div>
-      <div class="pt-0.5 text-[11px] font-editorial italic text-[#4a3725]">
-        <strong>Sources historiques v\u00e9rifi\u00e9es :</strong> ${prof.sources}
-      </div>
-    `;
-  }
-
-  function renderIndexSpread() {
-    const left = document.getElementById('indexLeftPage');
-    const right = document.getElementById('indexRightPage');
-    if (!left || !right) return;
-
-    const sorted = getSortedPlaces();
-    const half = Math.ceil(sorted.length / 2);
-    const colA = sorted.slice(0, half);
-    const colB = sorted.slice(half);
-
-    const renderList = (arr) => arr.map(p => {
-      const d = p[lang] || p.fr;
-      const isCur = p.id === selectedPlaceId;
-      return `<button type="button" onclick="selectPlace('${p.id}', true); switchDossierTab('story');" class="w-full text-left p-2.5 rounded-xs border transition-all flex items-center justify-between gap-2 cursor-pointer ${isCur ? 'bg-[#8b261d] text-[#fbf4e4] border-[#8b261d]' : 'bg-[#efe1c2]/60 hover:bg-[#e5d2aa] text-[#1c1108] border-[#8b6b3e]/35'}">
-        <div class="min-w-0">
-          <div class="font-engraved font-bold text-xs truncate">${p.code} \u00b7 ${d.title}</div>
-          <div class="font-editorial italic text-xs ${isCur ? 'text-[#f5ead2]' : 'text-[#4a3725]'} truncate">${d.location} \u2014 ${d.eraBadge}</div>
-        </div>
-        <span class="font-engraved text-[10px] shrink-0">Lire \u203a</span>
-      </button>`;
-    }).join('');
-
-    left.innerHTML = `
-      <div class="border-b border-[#6e4e22]/35 pb-2">
-        <p class="text-[10px] uppercase tracking-[0.2em] text-[#8b261d] font-engraved font-bold">Table des Mati\u00e8res du Manuscrit</p>
-        <h3 class="font-engraved text-2xl font-bold text-[#1c1108]">Sommaire des Chroniques (${sorted.length})</h3>
-        <p class="font-editorial italic text-sm text-[#4a3725] mt-0.5">Cliquez sur un chapitre pour ouvrir directement sa double-page.</p>
-      </div>
-      <div class="space-y-2">${renderList(colA)}</div>
-    `;
-
-    const bankCount = typeof BANQUE_SUJETS !== 'undefined' ? BANQUE_SUJETS.length : 116;
-    right.innerHTML = `
-      <div class="border-b border-[#6e4e22]/35 pb-2 flex items-center justify-between">
-        <div>
-          <p class="text-[10px] uppercase tracking-[0.2em] text-[#523922] font-engraved font-bold">Suite du Catalogue</p>
-          <h3 class="font-engraved text-xl font-bold text-[#1c1108]">Chapitres & R\u00e9pertoire (${bankCount} sujets)</h3>
-        </div>
-        <button type="button" onclick="toggleBookOrderMode()" class="px-2.5 py-1 rounded-xs bg-[#231912] text-[#fbf4e4] font-engraved text-[9.5px] uppercase tracking-wider cursor-pointer">Trier</button>
-      </div>
-      <div class="space-y-2">${renderList(colB)}</div>
-      <div class="p-3 rounded-xs bg-[#231912] text-[#f7efe0] space-y-1.5 mt-2">
-        <div class="font-engraved text-[10.5px] uppercase tracking-wider text-[#dfc17b] font-bold">Explorer les ${bankCount} sujets de l'Atelier</div>
-        <p class="font-editorial italic text-xs text-[#e8dcc8]">Chaque sujet dispose d'un garde-fou historique v\u00e9rifi\u00e9 dans le Codex du Studio.</p>
-        <a href="#gazetteSection" class="inline-block font-engraved text-[10px] uppercase tracking-wider text-[#dfc17b] underline">\u2193 Voir tout le r\u00e9pertoire (${bankCount})</a>
+      <div class="pt-0.5 text-[11px] font-editorial italic text-[#4a3725] break-words">
+        <strong>${isEn ? 'Verified historical sources:' : 'Sources historiques v\u00e9rifi\u00e9es :'}</strong> ${prof.sources}
       </div>
     `;
   }
@@ -5867,30 +5838,28 @@ window.PLACE_ERA_BANK_CODEX = {
       if (btn) btn.className = (t === tab ? 'brass-tab-active' : 'brass-tab') + ' transition-all shrink-0';
     });
     if (tab === 'strata') renderStrataSpread();
-    if (tab === 'index') { if (window.__peDrawMsIndex) window.__peDrawMsIndex(); else renderIndexSpread(); }
-    updateBookNavRibbon();
+    if (tab === 'index' && window.__peDrawMsIndex) window.__peDrawMsIndex();
+    updateBookArrowsAndRibbon();
   };
 
   const _origRenderDossier = window.renderActivePlaceDossier;
   window.renderActivePlaceDossier = function () {
     if (_origRenderDossier) _origRenderDossier();
-    updateBookNavRibbon();
+    updateBookArrowsAndRibbon();
     const _cp = (typeof getCurrentPlace === 'function') ? getCurrentPlace() : null;
-    if (_cp) syncStoryEraMedallion(_cp, (window.PLACE_ERA_VERIFIED_CODEX || {})[_cp.id] || (window.PLACE_ERA_BANK_CODEX || {})[String(_cp.subjectCode || _cp.code || '').toUpperCase()]);
-    if (activeDossierTab === 'strata') renderStrataSpread();
-    if (activeDossierTab === 'index') { if (window.__peDrawMsIndex) window.__peDrawMsIndex(); else renderIndexSpread(); }
+    if (_cp) {
+      const _prof = (window.PLACE_ERA_VERIFIED_CODEX || {})[_cp.id]
+        || (window.PLACE_ERA_BANK_CODEX || {})[String(_cp.subjectCode || _cp.code || PID_TO_CODE[_cp.id] || '').toUpperCase()];
+      syncStoryEraMedallion(_cp, _prof);
+    }
+    if (typeof activeDossierTab !== 'undefined' && activeDossierTab === 'strata') renderStrataSpread();
+    if (typeof activeDossierTab !== 'undefined' && activeDossierTab === 'index' && window.__peDrawMsIndex) window.__peDrawMsIndex();
   };
 
   window.addEventListener('DOMContentLoaded', () => {
     setTimeout(() => {
-      updateBookNavRibbon();
+      updateBookArrowsAndRibbon();
       renderStrataSpread();
-      renderIndexSpread();
-    }, 220);
+    }, 180);
   });
-  setTimeout(() => {
-    updateBookNavRibbon();
-    renderStrataSpread();
-    if (window.__peDrawMsIndex) window.__peDrawMsIndex();
-  }, 350);
 })();

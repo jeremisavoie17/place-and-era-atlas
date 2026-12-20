@@ -245,7 +245,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How to make hundreds of monumental fountains gush, sing, and thunder on a steep hill without any mechanical pumps?",
     "approachEn": "In 1550 in Tivoli, how could five hundred fountains be made to play without a single electric pump or motor? At dusk on the heights of Tivoli, the scorching air of the Roman countryside suddenly gives way to a striking coolness. Beneath the dense shade of tall cypress trees, the murmur of five hundred trickles of water blends with the deep rumble of a cascade that makes the stone vibrate beneath one's footsteps. In 1550, Cardinal Ippolito II d'Este dreamed of a palace where water would not be a mere backdrop, but a living, musical, and almost magical presence. Imagine sixteenth-century visitors climbing these damp travertine staircases: at each landing, a fine mist refreshes the face, golden light filters through liquid arches, and suddenly, a stone organ begins to play by itself in the middle of the garden, borne by the invisible breath of water.",
     "howToEn": "Underground diversion of the Aniene River, head-pressure reservoirs beneath the terraces, and a hydraulic engine compressing the air for the Organ Fountain.",
-    "mapPlanEn": "Central Italy → Latium and the Tiburtine Hills → diversion of the Aniene toward the terraces of the Villa d'Este."
+    "mapPlanEn": "Central Italy → Latium and the Tiburtine Hills → diversion of the Aniene toward the terraces of the Villa d'Este.",
+    "year": 1550
   },
   {
     "shots": [
@@ -438,7 +439,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why excavate and sculpt an inverted sanctuary across seven subterranean levels rather than erecting a tower toward the sky?",
     "approachEn": "Beneath the blazing sun of the Gujarat plains, the heat seems to make the horizon shimmer. But the moment one crosses the first steps of Rani-ki-Vav, the light becomes soft and bluish, and the air drops by several degrees. With each descending tier toward the depths, the silence deepens and hundreds of faces sculpted in ocher sandstone emerge from the gloom. In the 11th century, this stepwell was not merely a vital reserve of monsoon water: it was a cool, peaceful, and sacred meeting place where the echo of footsteps and the clinking of pitchers accompanied the descent toward the calm sheet of water deep at the bottom of the well.",
     "howToEn": "Seven descending terraces in interlocking sandstone secured with tenons, and four pillared pavilions acting as struts against earth collapse down to the thirty-meter cylindrical well.",
-    "mapPlanEn": "Northwestern India → semi-arid plain of Gujarat → ancient riverbed of the Saraswati in Patan."
+    "mapPlanEn": "Northwestern India → semi-arid plain of Gujarat → ancient riverbed of the Saraswati in Patan.",
+    "year": 1063
   },
   {
     "shots": [
@@ -631,7 +633,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did an icy harbor in Labrador become the premier 16th-century energy center lighting the cities of Europe?",
     "approachEn": "Every summer starting in 1550, some fifteen Basque galleons crossed the North Atlantic to drop anchor in the sheltered harbor of Red Bay. On Saddle Island, nearly a thousand sailors, carpenters, and coopers rendered whale blubber into a clear oil shipped in tens of thousands of barrels to Europe. Beneath roofs of red tiles imported from the Basque Country, copper cauldrons smoked day and night beside the freezing water while coopers fitted oak staves.",
     "howToEn": "On Saddle Island, beneath red-tiled roofs, workers rendered blubber in large copper cauldrons over stone furnaces, then skimmed the purified oil in troughs of cold water.",
-    "mapPlanEn": "Crossing map, with regional markers."
+    "mapPlanEn": "Crossing map, with regional markers.",
+    "year": 1565
   },
   {
     "shots": [
@@ -769,7 +772,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why was the medieval hilltop town of Craco, perched for a thousand years on a rocky outcrop in Southern Italy, forced to be abandoned street by street in the twentieth century?",
     "approachEn": "Built around an 11th-century Norman tower in Basilicata, Craco overlooks hills of wheat and olive groves, yet rests upon ravines of friable clay known as calanchi.",
     "howToEn": "In the 1960s, the weight of new plumbing systems and heavy rainfall destabilized the clay marl beneath the stone foundations, triggering irreversible landslides.",
-    "mapPlanEn": "Southern Italy → Cavone Valley → clay badlands and the spur of Craco"
+    "mapPlanEn": "Southern Italy → Cavone Valley → clay badlands and the spur of Craco",
+    "year": 1960
   },
   {
     "shots": [
@@ -907,7 +911,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How was daily life organized on such a compact industrial island?",
     "approachEn": "Follow a journey from housing to workplaces and communal living spaces on Hashima.",
     "howToEn": "Reinforced concrete Showa-era buildings behind high sea walls, undersea coal mine | Sans modern tourists, Sans smartphones",
-    "mapPlanEn": "Sea of Japan → Nagasaki Bay → battleship silhouette of the fortified islet of Hashima"
+    "mapPlanEn": "Sea of Japan → Nagasaki Bay → battleship silhouette of the fortified islet of Hashima",
+    "year": 1962
   },
   {
     "shots": [
@@ -1100,7 +1105,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a metropolis of over one hundred thousand inhabitants on the Silk Road become a silent city at the edge of a gorge?",
     "approachEn": "On this vast, wind-swept plateau of the high tablelands, only tall golden grasses now sway between pink and ocher stone domes. Yet around the year 1000, the streets of Ani echoed with the languages of merchants from Byzantium, Persia, and Central Asia, laden with silks, spices, and illuminated manuscripts. Upon entering the great cathedral completed in 1001, the gaze is immediately drawn upward by the dizzying height of its pointed arches: the architect Trdat had just invented, a century ahead of its time, the luminous grace of Gothic art.",
     "howToEn": "Master masons assembled ocher, red, and black volcanic tuff into double ramparts and ribbed vaults designed by the architect Trdat to withstand tremors.",
-    "mapPlanEn": "Eastern Anatolia → Kars → Ani plateau and Akhourian valley."
+    "mapPlanEn": "Eastern Anatolia → Kars → Ani plateau and Akhourian valley.",
+    "year": 1001
   },
   {
     "shots": [
@@ -1315,7 +1321,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did an isolated island society in the middle of the Pacific erect 92 artificial islets using basalt columns weighing tens of tons?",
     "approachEn": "At high tide, canoes glide silently between immense walls of dark stone that appear to rise directly from the turquoise waters of the lagoon. The steadylapping of waves against the coral reef and the rustling of the mangrove accompany the discovery of Nan Madol, a ceremonial city poised between land and ocean. No mortar binds these immense prismatic blocks of basalt stacked like giant tree trunks: only gravity, the perfect balance of the stones, and the patience of generations made it possible to raise this \"Venice of the Pacific\" at the edge of the world.",
     "howToEn": "Builders stacked long natural prisms of volcanic basalt without mortar, crossed like logs, and then filled the core of each islet with coral blocks.",
-    "mapPlanEn": "Pacific → Pohnpei → Temwen → islets and canals of the site."
+    "mapPlanEn": "Pacific → Pohnpei → Temwen → islets and canals of the site.",
+    "year": 1280
   },
   {
     "shots": [
@@ -1508,7 +1515,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a North American city without wheels or beasts of burden raise an earthen pyramid larger at its base than the Great Pyramid of Giza?",
     "approachEn": "At sunrise on the great Mississippi floodplain, the first rays strike the summit of a monumental four-terraced hill from which the smoke of ceremonial fires rises. In the 12th century, Cahokia brought together nearly twenty thousand inhabitants around vibrant plazas, river markets, and a large circle of cedar posts aligned with the seasons. Without any wheels or draft animals, thousands of women and men shaped this sacred mountain basket by basket, weaving into the very earth a collective memory turned toward the sun and the river.",
     "howToEn": "Basket by basket, the builders carried six hundred thousand cubic meters of earth on their backs, alternating impermeable clay and draining sand to prevent the great mound from slumping under the rains.",
-    "mapPlanEn": "Mississippi Basin → St. Louis region → Monks Mound and Grand Plaza."
+    "mapPlanEn": "Mississippi Basin → St. Louis region → Monks Mound and Grand Plaza.",
+    "year": 1150
   },
   {
     "shots": [
@@ -1646,7 +1654,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How to build and inhabit a lighthouse clinging to a bare islet swept by the most violent currents in Brittany?",
     "approachEn": "Lit in March 1875 north of the formidable Raz de Sein, the Tévennec lighthouse stands on a reef without a tree or patch of earth, where waves sometimes crash right over the roof. Twenty-three keepers succeeded one another here over thirty-five years before it became one of the first automated offshore lights in 1910. When the storm echoes through the underwater fissures of the rock, white foam envelops the iron-sealed granite walls while relief by boat becomes impossible for weeks at a time.",
     "howToEn": "Taking advantage of a few hours of slack water, masons iron-sealed granite blocks directly into the living rock, while a cistern collected every drop of rain for the keeper's survival.",
-    "mapPlanEn": "Iroise Sea → Pointe du Raz → Raz de Sein → Tévennec rocky islet"
+    "mapPlanEn": "Iroise Sea → Pointe du Raz → Raz de Sein → Tévennec rocky islet",
+    "year": 1875
   },
   {
     "shots": [
@@ -1784,7 +1793,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the accidental ignition of an underground coal seam force the complete evacuation of the mining town of Centralia, and why has it continued to burn underground for sixty years?",
     "approachEn": "Founded in the nineteenth century in Pennsylvania atop a massive anthracite deposit, Centralia once thrived with two thousand residents above a labyrinth of abandoned mining tunnels.",
     "howToEn": "In May 1962, a trash burning operation near an abandoned pit ignited an anthracite outcrop: supplied with oxygen by the shafts, the fire crept beneath homes at temperatures exceeding four hundred degrees.",
-    "mapPlanEn": "Appalachian Mountains → Pennsylvania anthracite coal basin → deserted borough of Centralia"
+    "mapPlanEn": "Appalachian Mountains → Pennsylvania anthracite coal basin → deserted borough of Centralia",
+    "year": 1962
   },
   {
     "shots": [
@@ -1922,7 +1932,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why preserve the ruins of a village as a place of memory?",
     "approachEn": "Follow the commemorative path of Oradour through archives and documented testimonies.",
     "howToEn": "Limousin granite village 1938, trolley car | Sans modern cars, Sans tourists",
-    "mapPlanEn": "Limousin → Glane Valley → preserved martyr village of Oradour"
+    "mapPlanEn": "Limousin → Glane Valley → preserved martyr village of Oradour",
+    "year": 1938
   },
   {
     "shots": [
@@ -2060,7 +2071,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did saltpeter production structure the daily life of a working-class family?",
     "approachEn": "Follow a journey through Humberstone between housing, workplace, and village services.",
     "howToEn": "Caliche saltpeter refinery, Oregon pine and corrugated iron houses, company store using tokens | Sans modern cars, Sans tourists",
-    "mapPlanEn": "Atacama Desert → Pampa del Tamarugal → Humberstone saltpeter works"
+    "mapPlanEn": "Atacama Desert → Pampa del Tamarugal → Humberstone saltpeter works",
+    "year": 1935
   },
   {
     "shots": [
@@ -2198,7 +2210,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did an ultra-modern town equipped with an ice factory, a tramway, and an X-ray machine rise up in the middle of the Namib Desert before being swallowed by the dunes?",
     "approachEn": "In nineteen hundred and eight, when a railway worker picks up a rough diamond in the sand near Lüderitz, hundreds of prospectors build Kolmanskop in the heart of the wind-swept Namib.",
     "howToEn": "Lacking any local source of fresh water, the city survives thanks to barrels of water brought in by train and ship over a hundred kilometers, while producing blocks of ice daily for every household.",
-    "mapPlanEn": "Namib Desert → Atlantic coast of Lüderitz → Diamond-rich Sperrgebiet"
+    "mapPlanEn": "Namib Desert → Atlantic coast of Lüderitz → Diamond-rich Sperrgebiet",
+    "year": 1925
   },
   {
     "shots": [
@@ -2336,7 +2349,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the daily life of an ordinary Roman city actually function on the eve of the Vesuvius eruption in seventy-nine?",
     "approachEn": "In the first century in Campania, Pompeii bustled with workshops, bakeries, and street-side counters along basalt-paved streets crossed by high pedestrian stepping stones.",
     "howToEn": "From the water tower located at the highest point of the city, lead pipes distributed water from the aqueduct to the public fountains at every intersection, the thermal baths, and the atrium houses.",
-    "mapPlanEn": "Gulf of Naples → foot of Vesuvius → layout of the walls and decumani of Pompeii"
+    "mapPlanEn": "Gulf of Naples → foot of Vesuvius → layout of the walls and decumani of Pompeii",
+    "year": 79
   },
   {
     "shots": [
@@ -2474,7 +2488,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How can one draw a massive design when working at ground level?",
     "approachEn": "Moving from a ground-level detail to an aerial view, then demonstrating scale-based mapping.",
     "howToEn": "Red oxidized pebbles cleared by hand over light clay, huarango wooden stakes, puquios | Sans metal tools, Sans horses, Sans towers",
-    "mapPlanEn": "Arid Peruvian Pacific coast → desert plateau of Nazca between Ingenio and Nazca"
+    "mapPlanEn": "Arid Peruvian Pacific coast → desert plateau of Nazca between Ingenio and Nazca",
+    "year": 200
   },
   {
     "shots": [
@@ -2656,7 +2671,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How could thousands of inhabitants live, breathe, and shelter their livestock sixty meters underground in the subterranean city of Derinkuyu?",
     "approachEn": "In Cappadocia, beneath a plateau of soft volcanic tuff, Byzantine-era communities expanded an eighteen-level labyrinth connected to village houses to take shelter during raids.",
     "howToEn": "More than fifty deep vertical chimneys descend to the water table, providing both safe drinking water out of reach from the outside and a draft of fresh air down to the lowest galleries.",
-    "mapPlanEn": "Anatolian plateau → Cappadocia → volcanic tuff cones and Derinkuyu"
+    "mapPlanEn": "Anatolian plateau → Cappadocia → volcanic tuff cones and Derinkuyu",
+    "year": 780
   },
   {
     "shots": [
@@ -2860,7 +2876,8 @@ const BANQUE_SUJETS = [
     "questionEn": "What did the intimacy of a human home look like five thousand years ago, when Atlantic storms swept across a treeless island?",
     "approachEn": "Outside, the icy waves of the North Atlantic crash against the Bay of Skaill, and the wind whistles relentlessly across the low moorland. But the moment you step through the low, covered passageway leading to the heart of the house, the tumult fades: an orange glow dances in the center of the room, the warm scent of burning peat fills the air, and the stone walls carefully preserve the heat of the hearth. For nearly five millennia, a thick sand dune protected this village like a time capsule. Upon pushing open the door, one discovers a surprisingly organized life: a stone dresser facing the entrance to display precious objects, two cozy beds bordered by stone slabs, and watertight basins carved directly into the floor.",
     "howToEn": "Lacking trees, the entire room is shaped from flat sandstone: two box beds furnished with heather and sheepskins, a shelved dresser, and a central hearth where peat burns.",
-    "mapPlanEn": "Scotland → Orkney → Bay of Skaill → village layout."
+    "mapPlanEn": "Scotland → Orkney → Bay of Skaill → village layout.",
+    "year": -3100
   },
   {
     "shots": [
@@ -2998,7 +3015,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How was a model city of fifty thousand young residents evacuated in just three hours in the spring of nineteen eighty-six, remaining frozen in the middle of a forest?",
     "approachEn": "Founded in nineteen seventy in Ukraine along the banks of the Prypyat River, the young atomic city offered tree-lined avenues, a palace of culture, a swimming pool, and an amusement park for the families of engineers.",
     "howToEn": "Thirty-six hours after the accident at reactor number four, located three kilometers away, a convoy of twelve hundred buses evacuated all neighborhoods in a single afternoon with instructions to bring only the essentials for three days.",
-    "mapPlanEn": "Dnieper Basin → Polesia marshes → Chernobyl nuclear power plant and the new town of Pripyat"
+    "mapPlanEn": "Dnieper Basin → Polesia marshes → Chernobyl nuclear power plant and the new town of Pripyat",
+    "year": 1986
   },
   {
     "shots": [
@@ -3136,7 +3154,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did Ernest Shackleton's twenty-eight men survive seventeen months on the Antarctic pack ice after the crushing of their ship, without losing a single crew member?",
     "approachEn": "In January nineteen hundred and fifteen, the oak and pine three-masted ship Endurance became trapped in the drifting ice of the Weddell Sea, before being crushed by the pressure of the pack ice ten months later.",
     "howToEn": "Camping on the shifting ice with three lifeboats hoisted onto sledges, the crew survived the polar cold by burning seal blubber and navigating by sextant to the desolate Elephant Island.",
-    "mapPlanEn": "South Georgia → Weddell Sea → pack ice drift → crossing to Elephant Island"
+    "mapPlanEn": "South Georgia → Weddell Sea → pack ice drift → crossing to Elephant Island",
+    "year": 1915
   },
   {
     "shots": [
@@ -3274,7 +3293,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How have texts engraved in clay survived through the centuries?",
     "approachEn": "Follow a tablet from its creation to its modern reading, revealing what its traces tell us.",
     "howToEn": "Kiln-baked cuneiform clay tablets | Sans paper books, Sans Latin letters, Sans tourists",
-    "mapPlanEn": "Tigris Valley → Neo-Assyrian Empire → acropolis of Kuyunjik at Nineveh"
+    "mapPlanEn": "Tigris Valley → Neo-Assyrian Empire → acropolis of Kuyunjik at Nineveh",
+    "year": -650
   },
   {
     "shots": [
@@ -3412,7 +3432,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a shoebox-sized device crafted in Greece twenty-one hundred years ago calculate eclipses and the movement of the planets?",
     "approachEn": "Around one hundred BCE, in the astronomical workshops of Rhodes or Syracuse carrying on the legacy of Archimedes, Greek horologists assembled an analog computer before its ship sank near Antikythera.",
     "howToEn": "By turning a simple lateral hand crank, more than thirty hand-filed triangular bronze gears drive an epicyclic train that even reproduces the elliptical orbit of the Moon.",
-    "mapPlanEn": "Southern Aegean Sea → strait between Kythera and Crete → islet of Antikythera"
+    "mapPlanEn": "Southern Aegean Sea → strait between Kythera and Crete → islet of Antikythera",
+    "year": -120
   },
   {
     "shots": [
@@ -3550,7 +3571,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How can we understand the landscape of Bagan through the functional use of selected temples?",
     "approachEn": "Moving from a panoramic overview to two specific buildings, then connecting their floor plans to documented practices.",
     "howToEn": "Red fired-brick vaults, lime stucco, monsoon catchment basins | Sans hot-air balloons, Sans tourists, Sans wires",
-    "mapPlanEn": "Irrawaddy Basin → arid plain of Bagan and its 3,000 Buddhist monuments"
+    "mapPlanEn": "Irrawaddy Basin → arid plain of Bagan and its 3,000 Buddhist monuments",
+    "year": 1170
   },
   {
     "shots": [
@@ -3688,7 +3710,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why did all the residents of the English coastal village of Tyneham leave a note on their church door before departing in December 1943, never to return?",
     "approachEn": "Nestled in a verdant Dorset valley facing the English Channel, Tyneham lived peacefully for centuries on fishing, sheep farming, and Purbeck stone cottages.",
     "howToEn": "In November 1943, to prepare for the Allied landings in Normandy, the British military requisitioned the entire valley to conduct live-fire tank training with thirty days' notice.",
-    "mapPlanEn": "English Channel → Jurassic Coast → isolated Tyneham valley and Lulworth firing range"
+    "mapPlanEn": "English Channel → Jurassic Coast → isolated Tyneham valley and Lulworth firing range",
+    "year": 1943
   },
   {
     "shots": [
@@ -3826,7 +3849,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did local councils contribute to a regime change?",
     "approachEn": "Follow a worker between the factory, the soviet, and the street on a map of Petrograd, then compare February and October.",
     "howToEn": "Putilov Plant, 1917 streetcars, Cyrillic press, Smolny | Sans graphic violence, Sans modern cars",
-    "mapPlanEn": "Gulf of Finland → Neva Delta → Peter and Paul Fortress, Smolny Institute, and Winter Palace"
+    "mapPlanEn": "Gulf of Finland → Neva Delta → Peter and Paul Fortress, Smolny Institute, and Winter Palace",
+    "year": 1917
   },
   {
     "shots": [
@@ -3964,7 +3988,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why were certain churches closed, demolished, or repurposed?",
     "approachEn": "Trace the history of a building across three dated floor plans and compare its various uses.",
     "howToEn": "Brick Orthodox churches, conversion into grain stores or museums, icons inside a peasant hut | Sans modern cars, Sans tourists",
-    "mapPlanEn": "Soviet territory → Moscow (Cathedral of Christ the Saviour) and industrial cities"
+    "mapPlanEn": "Soviet territory → Moscow (Cathedral of Christ the Saviour) and industrial cities",
+    "year": 1932
   },
   {
     "shots": [
@@ -4102,7 +4127,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a collection of quotations become an everyday object?",
     "approachEn": "Trace a single copy from printing to collective reading, alongside an edition comparison.",
     "howToEn": "Notebooks in red vinyl covers, blue cotton jackets, Flying Pigeon bicycles | Sans modern skyscrapers, Sans tourists",
-    "mapPlanEn": "Chinese territory → Beijing → mass distribution in factories, schools, and barracks"
+    "mapPlanEn": "Chinese territory → Beijing → mass distribution in factories, schools, and barracks",
+    "year": 1966
   },
   {
     "shots": [
@@ -4240,7 +4266,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did production targets transform village life?",
     "approachEn": "Track grain from the fields to the ledgers and reveal the disparities between official reports and actual harvests.",
     "howToEn": "Rural clay furnaces, earthwork with bamboo baskets, communal canteens | Sans modern machinery, Sans skyscrapers",
-    "mapPlanEn": "Central Plain of China → network of people's communes and agricultural basins"
+    "mapPlanEn": "Central Plain of China → network of people's communes and agricultural basins",
+    "year": 1959
   },
   {
     "shots": [
@@ -4378,7 +4405,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a political campaign transform education and the transmission of heritage?",
     "approachEn": "Tracing a school and a cultural artifact through personal testimonies and dated archives.",
     "howToEn": "Calligraphed dazibao posters, steam trains to the countryside, modern opera | Sans violence, Sans glass skyscrapers",
-    "mapPlanEn": "Urban China → Peking University → peasant re-education countryside"
+    "mapPlanEn": "Urban China → Peking University → peasant re-education countryside",
+    "year": 1968
   },
   {
     "shots": [
@@ -4516,7 +4544,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the price of bread and the fiscal crisis influence public mobilization?",
     "approachEn": "Start from a market basket and a list of grievances, then compare prices and daily wages.",
     "howToEn": "Tennis Court 1789, wooden printing press, wool cockades, assignats, bakeries | Sans graphic violence, Sans electric lights",
-    "mapPlanEn": "Paris Basin → Versailles → Faubourg Saint-Antoine, Bastille and Les Halles market"
+    "mapPlanEn": "Paris Basin → Versailles → Faubourg Saint-Antoine, Bastille and Les Halles market",
+    "year": 1789
   },
   {
     "shots": [
@@ -4654,7 +4683,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the factory change the rhythm of a working day?",
     "approachEn": "Contrast the domestic workshop with the spinning mill, featuring a clock and a supply route map.",
     "howToEn": "Brick spinning mills, Watt steam engine, belt-driven machinery, canal | Sans modern trucks, Sans LED lights",
-    "mapPlanEn": "English coalfield → Derwent Valley → Manchester water-powered mills"
+    "mapPlanEn": "English coalfield → Derwent Valley → Manchester water-powered mills",
+    "year": 1820
   },
   {
     "shots": [
@@ -4792,7 +4822,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did Japan transform its institutions in a single generation?",
     "approachEn": "School in the temple. Starting from a slate and a child's commute to show how existing local facilities were used for schools at the dawn of the Meiji reforms.",
     "howToEn": "Stone railway station of Shimbashi 1872, wood-and-brick Tomioka silk mill, kimonos and frock coats | Sans skyscrapers, Sans cars",
-    "mapPlanEn": "Locate Japan and the site if a local example is documented."
+    "mapPlanEn": "Locate Japan and the site if a local example is documented.",
+    "year": 1872
   },
   {
     "shots": [
@@ -4930,7 +4961,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did enslaved people overturn the colonial order?",
     "approachEn": "Follow multiple actors across a map of plantations, ports, and shifting alliances.",
     "howToEn": "Stone sugarcane mills, construction site of the Citadelle Laferrière at 900 m, bronze cannons | Sans graphic violence, Sans modern vehicles",
-    "mapPlanEn": "Island of Hispaniola → Northern sugar plain of Saint-Domingue → fortress of Crête-à-Pierrot"
+    "mapPlanEn": "Island of Hispaniola → Northern sugar plain of Saint-Domingue → fortress of Crête-à-Pierrot",
+    "year": 1804
   },
   {
     "shots": [
@@ -5112,7 +5144,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the triple fortification, reputed to be impregnable for a thousand years, withstand the birth of giant artillery and the overland transport of a fleet across a hill in 1453?",
     "approachEn": "Erected in the 5th century, the Theodosian land walls alternate limestone and red brick banding across three successive lines. For ten centuries, twenty sieges shattered against them—until the spring of 1453, when bronze foundry work and an unprecedented naval maneuver changed the art of fortification across the entire Old World. A heavy iron chain stretched on wooden floats closed the entrance to the Golden Horn, while at dawn on April 22nd, seventy ships slid along a track of greased timber over the hills of Galata.",
     "howToEn": "In the spring of fourteen fifty-three, Sultan Mehmed II combined immense bronze bombard cannons cast on-site with a greased timber track to drag seventy ships across Galata.",
-    "mapPlanEn": "Sea of Marmara → Bosphorus Strait → Golden Horn barred by the chain and land walls"
+    "mapPlanEn": "Sea of Marmara → Bosphorus Strait → Golden Horn barred by the chain and land walls",
+    "year": 1453
   },
   {
     "shots": [
@@ -5250,7 +5283,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How were canals used to transform a mountain into a mine?",
     "approachEn": "Trace the water on a map, then use a relief cross-section to explain its role.",
     "howToEn": "Roman hydraulic mining ruina montium, corrugi canals, heather washing | Sans explosives, Sans modern machinery",
-    "mapPlanEn": "Cantabrian Mountains → network of water supply canals from the peaks → Las Médulas mountains"
+    "mapPlanEn": "Cantabrian Mountains → network of water supply canals from the peaks → Las Médulas mountains",
+    "year": 80
   },
   {
     "shots": [
@@ -5388,7 +5422,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the silver from an Andean mountain circulate all the way to Asia?",
     "approachEn": "Follow the ore, the workers, and the currency across a cross-section followed by a trade map.",
     "howToEn": "Tunnels of Cerro Rico, hydraulic mills of the Ribera, minting of pieces of eight | Sans modern trucks, Sans plastic helmets",
-    "mapPlanEn": "Andean high plateau (4,000 m) → Cerro Rico → silver routes to the port of Lima/Arica"
+    "mapPlanEn": "Andean high plateau (4,000 m) → Cerro Rico → silver routes to the port of Lima/Arica",
+    "year": 1600
   },
   {
     "shots": [
@@ -5526,7 +5561,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How could an ordinary product fund a state and fuel smuggling?",
     "approachEn": "Scale a bag of salt down to a household level, then reveal the fiscal borders.",
     "howToEn": "Clay evaporation pans, wooden rakes, gabelle salt tax | Sans tractors, Sans plastic",
-    "mapPlanEn": "Fiscal borders of Ancien Régime France (pays de grande gabelle vs pays rédimés)"
+    "mapPlanEn": "Fiscal borders of Ancien Régime France (pays de grande gabelle vs pays rédimés)",
+    "year": 1750
   },
   {
     "shots": [
@@ -5664,7 +5700,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How much forest was required to float a ship?",
     "approachEn": "Follow an oak from the forest to the shipyard and compare the volumes of usable timber.",
     "howToEn": "Royal oaks, pit-sawing, dry dock | Sans chainsaws, Sans steel",
-    "mapPlanEn": "Massif Central (Tronçais oaks) → floatable rivers → Atlantic arsenals of Brest and Rochefort"
+    "mapPlanEn": "Massif Central (Tronçais oaks) → floatable rivers → Atlantic arsenals of Brest and Rochefort",
+    "year": 1765
   },
   {
     "shots": [
@@ -5802,7 +5839,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why did bronze production depend on long-distance trade routes?",
     "approachEn": "Deconstruct an artifact into its raw materials and map their potential origins.",
     "howToEn": "Oxhide ingots, clay bellows, steatite | Sans iron, Sans steel",
-    "mapPlanEn": "Eastern Mediterranean → Cyprus (copper ingots) and Taurus / Afghanistan (tin) → foundries"
+    "mapPlanEn": "Eastern Mediterranean → Cyprus (copper ingots) and Taurus / Afghanistan (tin) → foundries",
+    "year": -1320
   },
   {
     "shots": [
@@ -5940,7 +5978,8 @@ const BANQUE_SUJETS = [
     "questionEn": "What drove the adoption of iron despite its demanding manufacturing process?",
     "approachEn": "Compare two tools, their raw materials, and their production processes.",
     "howToEn": "Clay bloomeries, iron bloom, leather bellows | Sans modern factory, Sans coal",
-    "mapPlanEn": "Southern Caucasus and Anatolia → diffusion toward the Aegean and Central Europe"
+    "mapPlanEn": "Southern Caucasus and Anatolia → diffusion toward the Aegean and Central Europe",
+    "year": -1000
   },
   {
     "shots": [
@@ -6078,7 +6117,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why did proximity to deposits matter in the rise of factories?",
     "approachEn": "Connect mine, canal, and factory on a map, then compare the energy of coal versus wood.",
     "howToEn": "Darby coke blast furnace, steam pump, cast-iron rails | Sans modern trucks, Sans plastic",
-    "mapPlanEn": "British Midlands → Shropshire coalfields → export canals to Liverpool"
+    "mapPlanEn": "British Midlands → Shropshire coalfields → export canals to Liverpool",
+    "year": 1785
   },
   {
     "shots": [
@@ -6216,7 +6256,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the contents of a barrel transform daily travel and everyday objects?",
     "approachEn": "Trace the fractions of a barrel through a diagram and situate their uses over time.",
     "howToEn": "Drake wooden derrick, steam drill, oak barrels | Sans modern steel rigs, Sans trucks",
-    "mapPlanEn": "Oil Creek Valley → Titusville → refineries and pipelines to Philadelphia and New York"
+    "mapPlanEn": "Oil Creek Valley → Titusville → refineries and pipelines to Philadelphia and New York",
+    "year": 1865
   },
   {
     "shots": [
@@ -6354,7 +6395,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did bird droppings become a global commodity?",
     "approachEn": "Trace a cargo from the coastline to the fields and compare its fertilizing impact.",
     "howToEn": "White guano cliffs, canvas chutes (mangueras), clipper sailing ships | Sans modern cranes, Sans diesel ships",
-    "mapPlanEn": "South Pacific Ocean → Humboldt Current → desert archipelago of the Chincha Islands"
+    "mapPlanEn": "South Pacific Ocean → Humboldt Current → desert archipelago of the Chincha Islands",
+    "year": 1860
   },
   {
     "shots": [
@@ -6492,7 +6534,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why did spices gain such immense value between producer and buyer?",
     "approachEn": "Follow black pepper across ports, intermediaries, and seasonal navigation routes.",
     "howToEn": "Pepper, cloves, and nutmeg drying on woven mats, stitched dhows | Sans modern ships, Sans plastic",
-    "mapPlanEn": "Indian Ocean → Strait of Malacca → Nutmeg islands of the Moluccas → Malabar Coast"
+    "mapPlanEn": "Indian Ocean → Strait of Malacca → Nutmeg islands of the Moluccas → Malabar Coast",
+    "year": 1502
   },
   {
     "shots": [
@@ -6630,7 +6673,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How could ice cross the tropics before mechanical refrigeration?",
     "approachEn": "Cross-section of an icehouse followed by tracking a shipment from the lake to the customer.",
     "howToEn": "Pre-industrial cold chain: horse-drawn sawing of uniform lake blocks, storage within double-walled insulation of sawdust, and maritime transport with less than 8% loss.",
-    "mapPlanEn": "New England → transatlantic and Caribbean routes → Havana, Calcutta, and Rio"
+    "mapPlanEn": "New England → transatlantic and Caribbean routes → Havana, Calcutta, and Rio",
+    "year": 1833
   },
   {
     "shots": [
@@ -6768,7 +6812,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How was water shared between villages and fields across the seasons?",
     "approachEn": "Model of canals and an agricultural calendar map, with a comparison of irrigated areas.",
     "howToEn": "Euphrates canals, brick and reed sluice gates, shadoof, seeder-plow | Sans iron, Sans motors, Sans concrete",
-    "mapPlanEn": "Alluvial plain between the Tigris and Euphrates → network of canals in Lagash and Girsu"
+    "mapPlanEn": "Alluvial plain between the Tigris and Euphrates → network of canals in Lagash and Girsu",
+    "year": -2100
   },
   {
     "shots": [
@@ -6906,7 +6951,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How to cultivate on an island exposed to wind and uneven soils?",
     "approachEn": "Showcase a stone garden, map the soils, and bring together multiple environmental clues.",
     "howToEn": "Manavai lithic gardens, toki basalt picks, hare paenga houses, hau bark ropes | Sans metal tools, Sans horses, Sans cranes",
-    "mapPlanEn": "Isolation of the Southeastern Pacific → central plateau and Rapa Nui lithic gardens"
+    "mapPlanEn": "Isolation of the Southeastern Pacific → central plateau and Rapa Nui lithic gardens",
+    "year": 1430
   },
   {
     "shots": [
@@ -7044,7 +7090,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why does the return of Ulysses take the form of a succession of trials?",
     "approachEn": "Alternating narrated episodes, map with verified landmarks, and wind-based navigation exercises.",
     "howToEn": "Cedar pentekonter, perforated stone anchors, megaron, phorminx | Sans fantasy monsters, Sans medieval ships, Sans modern boats",
-    "mapPlanEn": "Central Mediterranean Basin → coasts of Sicily and Tyrrhenian Sea → island of Ithaca"
+    "mapPlanEn": "Central Mediterranean Basin → coasts of Sicily and Tyrrhenian Sea → island of Ithaca",
+    "year": -800
   },
   {
     "shots": [
@@ -7182,7 +7229,8 @@ const BANQUE_SUJETS = [
     "questionEn": "What can an excavated city illuminate regarding the narrative of a sung war?",
     "approachEn": "Superimpose the strata of the site and present a reading of an epic passage.",
     "howToEn": "Sloped limestone bastion of Troy VI, boar's-tusk helmet, pithoi | Sans classical Corinthian helmets, Sans modern items",
-    "mapPlanEn": "Strait of the Dardanelles → Mount Ida → Hill of Hisarlık controlling maritime trade routes"
+    "mapPlanEn": "Strait of the Dardanelles → Mount Ida → Hill of Hisarlık controlling maritime trade routes",
+    "year": -1220
   },
   {
     "shots": [
@@ -7320,7 +7368,8 @@ const BANQUE_SUJETS = [
     "questionEn": "What may have fueled the association between the palace, the bull, and the labyrinth?",
     "approachEn": "Compare the plan of Knossos, an artifact depicting a bull, and an annotated imaginary floor plan.",
     "howToEn": "Inverted red columns, horns of consecration, labrys on gypsum, pithoi | Sans fantasy monster costume, Sans modern tourists or rails",
-    "mapPlanEn": "Southern Aegean Sea → Gulf of Heraklion → Kephala Hill and the Palace of Knossos"
+    "mapPlanEn": "Southern Aegean Sea → Gulf of Heraklion → Kephala Hill and the Palace of Knossos",
+    "year": -1550
   },
   {
     "shots": [
@@ -7458,7 +7507,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why does Plato recount the sinking of an island empire?",
     "approachEn": "Distinguish the world of the dialogue from a Greek context map, then read a short passage.",
     "howToEn": "Timaeus scrolls, Piraeus trireme dockyards, Akrotiri houses beneath pumice | Sans sci-fi crystals, Sans underwater domes, Sans modern boats",
-    "mapPlanEn": "Mediterranean basin → Pillars of Hercules → Mythical Atlantic Ocean"
+    "mapPlanEn": "Mediterranean basin → Pillars of Hercules → Mythical Atlantic Ocean",
+    "year": -360
   },
   {
     "shots": [
@@ -7596,7 +7646,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why are the labors of Heracles recounted as trials of atonement?",
     "approachEn": "Pairing a selection of labors with figurative objects, then comparing the variations.",
     "howToEn": "Cyclopean galleries of Tiryns, marble metopes of Olympia, Attic amphorae | Sans fantasy CGI monsters, Sans modern tourists or railings",
-    "mapPlanEn": "Archaic Peloponnese → Argolid plain → sites of the six Peloponnesian labors"
+    "mapPlanEn": "Archaic Peloponnese → Argolid plain → sites of the six Peloponnesian labors",
+    "year": -550
   },
   {
     "shots": [
@@ -7734,7 +7785,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why was the dwelling place of the gods imagined upon the summit of a real mountain?",
     "approachEn": "Transitioning from a real geographical landscape to a mythical scene, and subsequently locating a documented sanctuary.",
     "howToEn": "Limestone peaks of Mytikas shrouded in clouds, Enipeas gorges, altars of Dion | Sans glowing superhero gods, Sans modern hikers or cables",
-    "mapPlanEn": "Thermaic Gulf → foothills of Litochoro → Sanctuary of Dion at the foot of Mount Olympus"
+    "mapPlanEn": "Thermaic Gulf → foothills of Litochoro → Sanctuary of Dion at the foot of Mount Olympus",
+    "year": -420
   },
   {
     "shots": [
@@ -7982,7 +8034,8 @@ const BANQUE_SUJETS = [
     "questionEn": "What does the passage to Hades reveal about how the Greeks imagined death?",
     "approachEn": "Compare a textual scene, a vase painting, and a documented ritual.",
     "howToEn": "Acheron Gorge, vaulted crypt of the Nekromanteion, white-ground lekythoi, obols | Sans horror skeletons, Sans fantasy demons, Sans modern tourists",
-    "mapPlanEn": "Geography of the Greek Underworld: rivers Acheron, Cocytus, Styx → Necromanteion of Ephyra"
+    "mapPlanEn": "Geography of the Greek Underworld: rivers Acheron, Cocytus, Styx → Necromanteion of Ephyra",
+    "year": -400
   },
   {
     "shots": [
@@ -8120,7 +8173,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a sanctuary clinging to the steep cliffs of Mount Parnassus become the spiritual and diplomatic arbiter of the Greek world?",
     "approachEn": "Suspended six hundred meters above a valley of olive trees descending toward the Gulf of Corinth, Delphi was for the Greeks the Omphalos—the navel of the world. Rival city-states, departing colonists, and foreign rulers climbed the winding Sacred Way before consulting the Pythia. Beneath the towering golden cliffs of the Phaedriades, where the icy water of the Castalian Spring echoes, each city displayed its bronze offerings and small treasury-temples along the ascent.",
     "howToEn": "To stabilize the rocky slope against frequent earthquakes, stonecutters assembled immense retaining walls using curved, interlocking polygonal blocks fitted together to the millimeter without mortar.",
-    "mapPlanEn": "Gulf of Corinth → port of Kirrha → Pleistos gorge and the sacred terrace of Delphi"
+    "mapPlanEn": "Gulf of Corinth → port of Kirrha → Pleistos gorge and the sacred terrace of Delphi",
+    "year": -480
   },
   {
     "shots": [
@@ -8258,7 +8312,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why does fire appear simultaneously as a gift and a transgression?",
     "approachEn": "Compare accounts and demonstrate the material uses of fire through three objects.",
     "howToEn": "Hollow giant fennel stalk (narthex), bronze-founder's furnace, leather bellows, ceramic kiln | Sans sci-fi magic fire, Sans modern welding or tools",
-    "mapPlanEn": "Ancient Greek world → wild frontiers of the Caucasus where the Titan is chained"
+    "mapPlanEn": "Ancient Greek world → wild frontiers of the Caucasus where the Titan is chained",
+    "year": -440
   },
   {
     "shots": [
@@ -8396,7 +8451,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why does the tale frame Daedalus's invention as a trial for Icarus?",
     "approachEn": "Illustrate flight as a mythical scene, then connect the itinerary to real terrain and winds.",
     "howToEn": "Ancient bronze workbench, blocks of beeswax, feathers bound with flax on reed laths | Sans Leonardo da Vinci gears, Sans steampunk goggles, Sans modern boats",
-    "mapPlanEn": "Central Crete (Knossos) → Cyclades archipelago → Island of Ikaria and Samos"
+    "mapPlanEn": "Central Crete (Knossos) → Cyclades archipelago → Island of Ikaria and Samos",
+    "year": -450
   },
   {
     "shots": [
@@ -8534,7 +8590,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How does Persephone's absence give meaning to the agricultural cycle?",
     "approachEn": "Persephone's third. Starting from a pomegranate, compare the third of the year in the Homeric Hymn to Demeter with the half in Ovid, then return to the ruins of Eleusis.",
     "howToEn": "Telesterion of Eleusis, Plutonion cave, underground grain silos, barley and pomegranates | Sans fantasy fairy wings, Sans modern farm machinery or tourists",
-    "mapPlanEn": "Locate Eleusis near Athens."
+    "mapPlanEn": "Locate Eleusis near Athens.",
+    "year": -460
   },
   {
     "shots": [
@@ -8672,7 +8729,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why does the Fleece lead the Argonauts to the edges of their world?",
     "approachEn": "Compare the map of maritime routes with the narrated journey, featuring distinct legends.",
     "howToEn": "50-oared penteconter Argo, sheepskins trapping alluvial gold of the Caucasus, Vani goldsmithing | Sans CGI dragon, Sans medieval galleons, Sans modern gear",
-    "mapPlanEn": "Aegean Sea → Bosporus Strait → Southern Black Sea → Caucasian coast of Colchis"
+    "mapPlanEn": "Aegean Sea → Bosporus Strait → Southern Black Sea → Caucasian coast of Colchis",
+    "year": -600
   },
   {
     "shots": [
@@ -8810,7 +8868,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the builders of the Old Kingdom transport and assemble 2.3 million blocks of stone at Giza 4,500 years ago, without the wheel or iron?",
     "approachEn": "Around 2560 BCE, as revealed in the papyrus logbook of Inspector Merer, the annual flooding of the Nile turned the plain into a river highway leading right up to the basins excavated at the foot of the Giza plateau.",
     "howToEn": "Fine limestone blocks from Tura and granite from Aswan traveled on cedar-wood barges sewn together with ropes, then glided on wooden sleds pulled over silt and moistened sand to reduce friction.",
-    "mapPlanEn": "Nile Valley → Tura and Aswan (quarries) → River port and Giza plateau"
+    "mapPlanEn": "Nile Valley → Tura and Aswan (quarries) → River port and Giza plateau",
+    "year": -2560
   },
   {
     "shots": [
@@ -8948,7 +9007,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did Roman engineers maintain a slope of just a few centimeters per kilometer across fifty kilometers of hills to supply Nîmes by gravity alone?",
     "approachEn": "In the first century AD, the Nîmes aqueduct transported thirty-five thousand cubic meters of spring water daily with a total elevation drop of only twelve meters from one end of the route to the other.",
     "howToEn": "Guided by a long water-level surveying instrument called a chorobates, surveyors excavated underground tunnels coated with waterproof crushed-tile mortar and crossed the Gardon river using three tiers of dry-stone arches.",
-    "mapPlanEn": "Uzès Spring → Gardon Gorges → Pont du Gard → Castellum Divisorium of Nîmes"
+    "mapPlanEn": "Uzès Spring → Gardon Gorges → Pont du Gard → Castellum Divisorium of Nîmes",
+    "year": 50
   },
   {
     "shots": [
@@ -9086,7 +9146,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did Incan agronomists transform freezing Andean mountainsides at night into fertile microclimates protected from frost and landslides?",
     "approachEn": "In the 15th century in the Sacred Valley of the Andes, at over three thousand meters of altitude, steep slopes and nocturnal frosts threatened every harvest.",
     "howToEn": "Behind dry-stone walls that store daytime solar heat, builders layered large draining pebbles, sandy gravel, and dark soil brought up from the valley floors.",
-    "mapPlanEn": "Andes Cordillera → Urubamba River → tiered terraces of Pisac and amphitheater of Moray"
+    "mapPlanEn": "Andes Cordillera → Urubamba River → tiered terraces of Pisac and amphitheater of Moray",
+    "year": 1450
   },
   {
     "shots": [
@@ -9224,7 +9285,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did thirteenth-century builders replace thick load-bearing walls with immense colored glass windows beneath stone vaults thirty-seven meters high at Chartres?",
     "approachEn": "Following the fire of eleven hundred and ninety-four, master builders, carpenters, and burghers of Chartres rebuilt a monumental nave in thirty years, funded by the grain fairs of Beauce and the trade guilds.",
     "howToEn": "Ribbed vaulting concentrates the weight of the vault onto four slender piers, while on the exterior, flying buttresses span the open space to transfer lateral thrust toward powerful buttresses.",
-    "mapPlanEn": "Paris Basin → Beauce Plateau → Chartres Hill"
+    "mapPlanEn": "Paris Basin → Beauce Plateau → Chartres Hill",
+    "year": 1220
   },
   {
     "shots": [
@@ -9362,7 +9424,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the Polynesian sculptors of Rapa Nui move nearly nine hundred forty-ton monolithic statues without wheels, cranes, or metal?",
     "approachEn": "Between the thirteenth and sixteenth centuries on the most isolated volcanic island in the Pacific, clans carved the protective faces of their ancestors, the moai, from the tuff of the Rano Raraku crater.",
     "howToEn": "Armed with hard basalt picks known as toki, they carved the base with a slight forward curve to \"walk\" the upright statue by rocking it from left to right using three teams of ropes.",
-    "mapPlanEn": "Southeastern Pacific → Rano Raraku volcano crater → coastal ceremonial platforms (ahu)"
+    "mapPlanEn": "Southeastern Pacific → Rano Raraku volcano crater → coastal ceremonial platforms (ahu)",
+    "year": 1350
   },
   {
     "shots": [
@@ -9500,7 +9563,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did Roman engineers build paved roads capable of withstanding the seasons, frost, and heavy cart traffic for over two thousand years?",
     "approachEn": "Beginning in the fourth century BCE with the Via Appia, Rome wove a network of eighty thousand kilometers of grand paved highways connecting provinces, ports, and garrisons.",
     "howToEn": "Aiming straight toward the groma, the legions dug a draining trench filled with four compacted layers of flat stones, lime-bound gravel, and crowned paving slabs that shed rain toward the side ditches.",
-    "mapPlanEn": "Italian Peninsula -> Plain of Latium -> Pontine Marshes -> Appian Way toward Brindisi"
+    "mapPlanEn": "Italian Peninsula -> Plain of Latium -> Pontine Marshes -> Appian Way toward Brindisi",
+    "year": -312
   },
   {
     "shots": [
@@ -9693,7 +9757,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did seventeenth-century the Dutch drain entire lakes located four meters below sea level using only wind power?",
     "approachEn": "During the Golden Age, in the Beemster and Schermer regions of North Holland, engineers such as Jan Adriaanszoon Leeghwater transformed menacing inland seas into fertile agricultural checkerboards.",
     "howToEn": "Since a single mill could only lift water by one and a half meters, they aligned cascades of three to four successive mills equipped with paddle wheels or wooden Archimimedean screws all the way up to the elevated ring canal.",
-    "mapPlanEn": "North Sea → Zuiderzee → Beemster polder gridded with canals"
+    "mapPlanEn": "North Sea → Zuiderzee → Beemster polder gridded with canals",
+    "year": 1612
   },
   {
     "shots": [
@@ -9831,7 +9896,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did Persian well-diggers irrigate entire cities in the middle of the desert without any pumps, using underground rivers up to forty kilometers long?",
     "approachEn": "For three thousand years on the arid plateau of Iran, surface heat instantly evaporates water while groundwater tables lie dormant at the foot of distant mountains.",
     "howToEn": "Master well-diggers, or muqannis, dig a mother well at a higher elevation, then excavate a very gently sloping gallery by pickaxe, aerated by hundreds of vertical wells aligned across the desert.",
-    "mapPlanEn": "Zagros Mountains and central Iranian plateau → Gonabad Valley → underground pipelines"
+    "mapPlanEn": "Zagros Mountains and central Iranian plateau → Gonabad Valley → underground pipelines",
+    "year": -525
   },
   {
     "shots": [
@@ -9969,7 +10035,8 @@ const BANQUE_SUJETS = [
     "questionEn": "What could an ordinary household buy and eat in a single day?",
     "approachEn": "Comparing the daily food basket of an ancient Roman working-class family and an 18th-century European artisan as a real share of daily income.",
     "howToEn": "Basalt millstones, panis quadratus, cauldron on a trammel hook, pottery | Sans tomatoes, potatoes, corn, Sans steel",
-    "mapPlanEn": "Ancient Mediterranean basin vs. the market gardening belt of Ancien Régime Paris"
+    "mapPlanEn": "Ancient Mediterranean basin vs. the market gardening belt of Ancien Régime Paris",
+    "year": 75
   },
   {
     "shots": [
@@ -10107,7 +10174,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How much labor was required to keep a room warm?",
     "approachEn": "Trace wood, hearth, and smoke in cross-section, then compare useful heat and ventilation.",
     "howToEn": "Thermal balance of a hearth: 10% efficiency of a medieval open fireplace requiring 15 to 20 stere-meters of wood per year vs introduction of closed tiled stoves",
-    "mapPlanEn": "Forest basins of Northern Europe → medieval towns and suburbs"
+    "mapPlanEn": "Forest basins of Northern Europe → medieval towns and suburbs",
+    "year": 1320
   },
   {
     "shots": [
@@ -10234,7 +10302,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How much did an hour of light cost?",
     "approachEn": "Compare the area illuminated by an oil lamp versus gas lighting for the same usage.",
     "howToEn": "Clay and bronze oil lamps, tallow candles, oil-fueled street lanterns | Sans electric bulbs, Sans neon",
-    "mapPlanEn": "European urban centers → network of the earliest gas lighting pipelines"
+    "mapPlanEn": "European urban centers → network of the earliest gas lighting pipelines",
+    "year": 1765
   },
   {
     "shots": [
@@ -10372,7 +10441,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did inhabitants obtain the water necessary for washing themselves?",
     "approachEn": "Observe the same action in two different locations, and compare water access and carrying distance.",
     "howToEn": "Brick hypocaust, bronze strigils, ash-laundry tub | Sans chrome faucets, Sans plastic",
-    "mapPlanEn": "Ancient Rome aqueduct network vs public fountain network of 1850 Paris"
+    "mapPlanEn": "Ancient Rome aqueduct network vs public fountain network of 1850 Paris",
+    "year": 120
   },
   {
     "shots": [
@@ -10510,7 +10580,8 @@ const BANQUE_SUJETS = [
     "questionEn": "What land area and how much labor were required to feed a family?",
     "approachEn": "Scale two plots and compare the labor calendar.",
     "howToEn": "Wooden scratch plow, iron moldboard plow and oxen, sickle, flail | Sans tractors, Sans barbed wire",
-    "mapPlanEn": "European cereal plain (three-field crop rotation) vs. the Nile flood plain"
+    "mapPlanEn": "European cereal plain (three-field crop rotation) vs. the Nile flood plain",
+    "year": -1400
   },
   {
     "shots": [
@@ -10648,7 +10719,8 @@ const BANQUE_SUJETS = [
     "questionEn": "What determined whether a child spent the day at school, at work, or at home?",
     "approachEn": "Compare two daily schedules based on registers and notebooks.",
     "howToEn": "Wooden-framed slates, goose feathers, primers, apprentice's workbench | Sans ballpoint pens, Sans electric lights",
-    "mapPlanEn": "Rural France vs. the textile basins of the North and Normandy"
+    "mapPlanEn": "Rural France vs. the textile basins of the North and Normandy",
+    "year": 1825
   },
   {
     "shots": [
@@ -10786,7 +10858,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How long did it take to cover the same distance?",
     "approachEn": "Compare two journeys, including stops, using a map paired with a timeline.",
     "howToEn": "Milestones, raeda wagon, stagecoach on leather suspension straps, horse-drawn passenger boat | Sans cars, Sans asphalt, Sans trains",
-    "mapPlanEn": "Itinerary of Antoninus (Roman world) vs. map of French post-chaise relays in 1830"
+    "mapPlanEn": "Itinerary of Antoninus (Roman world) vs. map of French post-chaise relays in 1830",
+    "year": 150
   },
   {
     "shots": [
@@ -10924,7 +10997,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why was it necessary to synchronize time to operate railway networks?",
     "approachEn": "Compare the sundial, local time, and railway timetables.",
     "howToEn": "Sundial, hourglass, forged iron verge and foliot, 1657 brass pendulum | Sans quartz watches, Sans digital screens",
-    "mapPlanEn": "British railway lines (Great Western Railway) and the Greenwich Meridian"
+    "mapPlanEn": "British railway lines (Great Western Railway) and the Greenwich Meridian",
+    "year": 1410
   },
   {
     "shots": [
@@ -11062,7 +11136,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How to preserve food for several months using the means of a bygone era?",
     "approachEn": "Following the fish from landing to table through two methods: salting and refrigeration.",
     "howToEn": "Salting chain: gutting and cleaning the cod on deck, draining, and packing in layers of salt in the hold to prevent bacterial spoilage for months",
-    "mapPlanEn": "Grand Banks of the North Atlantic → cod-fishing ports of Saint-Malo and Granville"
+    "mapPlanEn": "Grand Banks of the North Atlantic → cod-fishing ports of Saint-Malo and Granville",
+    "year": 1760
   },
   {
     "shots": [
@@ -11200,7 +11275,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the great interconnected kingdoms of the Eastern Mediterranean collapse within a single generation around 1200 BCE?",
     "approachEn": "Before the crisis, Mycenaean palaces, Levantine cities such as Ugarit, the Hittite Empire, and Egypt depended on a fragile maritime network combining Cypriot copper with tin from Central Asia.",
     "howToEn": "Prolonged droughts attested by pollen records, a series of earthquakes, internal revolts, and maritime raids by the Sea Peoples severed tin trade routes and paralyzed the palatial economy.",
-    "mapPlanEn": "Aegean Basin and Levant → maritime copper and tin trade routes → palatial sites destroyed around 1200 BCE."
+    "mapPlanEn": "Aegean Basin and Levant → maritime copper and tin trade routes → palatial sites destroyed around 1200 BCE.",
+    "year": -1180
   },
   {
     "shots": [
@@ -11393,7 +11469,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did great Maya cities like Tikal thrive in the heart of a tropical jungle completely devoid of permanent rivers during the dry season?",
     "approachEn": "During the Classic period, between the third and ninth centuries in Petén, the porous limestone soil immediately absorbed rainfall, leaving tens of thousands of inhabitants without running water for five months.",
     "howToEn": "Architects transformed vast plazas paved with lime stucco into giant funnels: every downpour rushed through channels filtered with quartz sand and zeolite into immense watertight reservoirs known as aguadas.",
-    "mapPlanEn": "Mesoamerica → Yucatán Peninsula → Petén forests → cities of Tikal and Calakmul"
+    "mapPlanEn": "Mesoamerica → Yucatán Peninsula → Petén forests → cities of Tikal and Calakmul",
+    "year": 680
   },
   {
     "shots": [
@@ -11586,7 +11663,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the Khmer city of Angkor tame six months of torrential monsoon rains and six months of drought to feed nearly a million inhabitants?",
     "approachEn": "Between the ninth and thirteenth centuries, north of the Tonle Sap Lake, Khmer engineers transformed the entire forested plain into a vast hydraulic machine of canals and dikes.",
     "howToEn": "Immense rectangular reservoirs of embanked earth, the barays—eight kilometers long—captured rivers descending from the Kulen Mountains and redistributed water by gravity to the rice paddies during the dry season.",
-    "mapPlanEn": "Southeast Asia → Cambodia → Tonle Sap Lake → Angkor baray network"
+    "mapPlanEn": "Southeast Asia → Cambodia → Tonle Sap Lake → Angkor baray network",
+    "year": 1130
   },
   {
     "shots": [
@@ -11724,7 +11802,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did Scandinavian families raise livestock and build farms in southern Greenland for nearly five centuries before vanishing?",
     "approachEn": "Founded around 985 at the head of the sheltered fjords of southern Greenland, the Norse settlements flourished thanks to summer pastures and the highly lucrative trade of walrus ivory with Europe.",
     "howToEn": "To endure the long, treeless subarctic winters, they surrounded their timber- and driftwood-framed houses with thick insulating walls of turf sods, and housed cows and sheep under the same roof.",
-    "mapPlanEn": "North Atlantic → Labrador Sea → fjords of Narsaq and Qaqortoq (Eystribyggð)"
+    "mapPlanEn": "North Atlantic → Labrador Sea → fjords of Narsaq and Qaqortoq (Eystribyggð)",
+    "year": 1160
   },
   {
     "shots": [
@@ -11917,7 +11996,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the residents of Mohenjo-daro have running water, paved bathrooms, and covered street drains in every street over four thousand years ago?",
     "approachEn": "Around 2500 BCE, in the Indus Valley, Harappan cities were organized on a grid plan built with fired bricks of strictly standardized proportions.",
     "howToEn": "Nearly seven hundred cylindrical wells made of trapezoidal bricks supplied the houses: wastewater flowed from bitumen-sealed platforms into terracotta channels connected to the covered street collectors.",
-    "mapPlanEn": "South Asia → Indus and Ghaggar-Hakra Basin → Citadel and Lower Town of Mohenjo-daro"
+    "mapPlanEn": "South Asia → Indus and Ghaggar-Hakra Basin → Citadel and Lower Town of Mohenjo-daro",
+    "year": -2500
   },
   {
     "shots": [
@@ -12121,7 +12201,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the caravan people of the Nabataeans cause fountains, gardens, and pools to gush forth in the heart of a desert canyon in Petra?",
     "approachEn": "Between the first century BCE and the first century CE, Petra controlled the incense and myrrh caravans from Arabia amidst arid gorges threatened by sudden flash floods.",
     "howToEn": "Nabataean hydraulic engineers diverted torrents using masonry dams, dug covered channels along the Siq gorge, and laid pressurized terracotta pipelines leading to cisterns.",
-    "mapPlanEn": "Near East → Dead Sea Valley → Siq Gorge and Petra Basin"
+    "mapPlanEn": "Near East → Dead Sea Valley → Siq Gorge and Petra Basin",
+    "year": -50
   },
   {
     "shots": [
@@ -12259,7 +12340,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did hunter-gatherers carve and erect sixteen-ton limestone pillars eleven thousand five hundred years ago, even before the invention of pottery and metal?",
     "approachEn": "In the tenth millennium BCE, on a limestone ridge in Upper Mesopotamia overlooking the Harran plain, nomadic groups gathered to build the circular enclosures of Göbekli Tepe.",
     "howToEn": "Armed only with flint picks, wet wooden wedges, and levers, they freed T-shaped monoliths from the bedrock and hoisted them on logs to sockets carved into the rock.",
-    "mapPlanEn": "Upper Mesopotamia → Şanlıurfa plateau → Göbekli Tepe hill"
+    "mapPlanEn": "Upper Mesopotamia → Şanlıurfa plateau → Göbekli Tepe hill",
+    "year": -9500
   },
   {
     "shots": [
@@ -12397,7 +12479,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How to raise nearly five hundred seven-story mudbrick towers without steel in the middle of the desert?",
     "approachEn": "Following the great flood of 1532, the inhabitants of Shibam rebuilt their city on an elevated spur in the heart of the Wadi Hadramaut. Lacking cut stone or giant timber frames, they stacked sun-dried bricks made of silt mixed with straw, raising a dense forest of thirty-meter-high tower houses. At daybreak, the narrow alleys remain plunged in cool shade while the upper domes shine with a quicklime white plaster that repels the rare desert showers.",
     "howToEn": "Master masons mold sun-dried silt and straw bricks, taper wall thicknesses floor by floor, and seal the roofs with a waterproof white lime plaster known as noora.",
-    "mapPlanEn": "Locate the wadi and the flood plain."
+    "mapPlanEn": "Locate the wadi and the flood plain.",
+    "year": 1532
   },
   {
     "shots": [
@@ -12535,7 +12618,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the builders of Chaco Canyon raise a six-hundred-and-fifty-room, four-story stone complex in the middle of the desert, with two hundred thousand timbers carried on human backs?",
     "approachEn": "Between eight hundred and fifty and eleven fifty, in an arid canyon in New Mexico, the Ancestral Puebloans built Pueblo Bonito in a semicircle precisely oriented to the path of the sun.",
     "howToEn": "Without the wheel, metal, or draft animals, teams carried entire ponderosa pine logs on foot from mountains fifty miles away, laid upon walls faced with thin sandstone veneer.",
-    "mapPlanEn": "Locate Chaco Canyon and the documented provenances of the timber."
+    "mapPlanEn": "Locate Chaco Canyon and the documented provenances of the timber.",
+    "year": 1050
   },
   {
     "shots": [
@@ -12673,7 +12757,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the Acadians transform the salt marshes swept by the giant tides of the Bay of Fundy into some of the most fertile farmland in America?",
     "approachEn": "Around 1680 along the shores of the Minas Basin, Acadian families chose not to clear the rocky forest, but rather to tame the salt marshes. Armed with narrow-bladed iron spades, they cut sods of clay intertwined with cordgrass roots to build miles of flexible dikes. At low tide, fresh rainwater pushed the wooden valve open toward the sea, slowly desalinating the soil; as soon as the giant tide rolled back in, the pressure of the ocean automatically sealed the gate shut without any human intervention.",
     "howToEn": "Its secret lies in a swinging spruce-wood valve. At high tide, the ocean's pressure presses the gate shut and blocks out the saltwater; at low tide, the land's freshwater pushes the valve open and flows out toward the sea.",
-    "mapPlanEn": "Bay of Fundy → Minas Basin → Cape Blomidon and the diked meadows of Grand-Pré."
+    "mapPlanEn": "Bay of Fundy → Minas Basin → Cape Blomidon and the diked meadows of Grand-Pré.",
+    "year": 1710
   },
   {
     "shots": [
@@ -12811,7 +12896,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the builders of Great Zimbabwe raise immense curved walls eleven meters high without a single drop of mortar?",
     "approachEn": "Between the 12th and 15th centuries on the high plateaus of southern Africa, a prosperous capital connected the interior gold mines to the Swahili ports of the Indian Ocean. Its master masons split natural granite domes using fire and cold water to stack nearly one million calibrated blocks. Walking through the narrow, shadowy corridor between two eleven-meter curved walls, the view suddenly opens onto the tall Conical Tower crowned by a double geometric chevron pattern.",
     "howToEn": "Quarrymen heated natural granite domes with wood and then cooled them with water to detach regular slabs, shaped with dolerite hammers and stacked by simple gravity.",
-    "mapPlanEn": "Southern Africa → plateau between the Zambezi and Limpopo rivers → Great Enclosure and Royal Hill."
+    "mapPlanEn": "Southern Africa → plateau between the Zambezi and Limpopo rivers → Great Enclosure and Royal Hill.",
+    "year": 1380
   },
   {
     "shots": [
@@ -12938,7 +13024,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did Sichuan drillers pierce rock at a depth of one thousand meters in 1835 using bamboo cables and pipelines?",
     "approachEn": "Far from any ocean in the misty Sichuan Basin, vital salt lies beneath nearly a kilometer of hard rock. In 1835, the Shenhai Well reached a depth of 1,001 meters for the first time in the world, thanks to a percussion drill bit suspended from flexible bamboo strips. Thousands of hollowed-out bamboo stalks tied together with tung oil ran along trestles across the hills, conveying brine to stoves heated by natural gas captured from the same underground source.",
     "howToEn": "By rhythmically treading on a wooden balancing lever, drillers made an iron drill bit bounce—suspended from a flexible cable made of bamboo strips—and then hoisted the brine using winches pulled by water buffalo.",
-    "mapPlanEn": "China → Sichuan Basin → Fuxi River and Zigong well field."
+    "mapPlanEn": "China → Sichuan Basin → Fuxi River and Zigong well field.",
+    "year": 1835
   },
   {
     "shots": [
@@ -13076,7 +13163,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a pierced bowl hidden within the belly of a brass elephant measure every half-hour with theatrical precision in 1206?",
     "approachEn": "In 1206, at the Artuqid palace in Amid, the engineer Ismail al-Jazari completed his grand illustrated treatise featuring fifty machines. His masterpiece brought together an Indian elephant, Chinese dragons, an Egyptian phoenix, and a Persian carpet around a hidden secret: a pierced copper bowl that takes exactly thirty minutes to sink. As the bowl slowly submerges in the concealed reservoir, the scribe turns to point out the minutes; at the thirtieth minute, a bronze ball drops into the dragon's mouth, which tilts and resets the floating bowl amidst the crash of a cymbal.",
     "howToEn": "Inside a concealed water tank, a pierced floating vessel known as a tarjahar takes exactly thirty minutes to submerge. As it sinks, it pulls a cord that releases a bronze ball into a tilting serpent.",
-    "mapPlanEn": "Eastern Mediterranean → Upper Mesopotamia → Diyarbakir on the Tigris River."
+    "mapPlanEn": "Eastern Mediterranean → Upper Mesopotamia → Diyarbakir on the Tigris River.",
+    "year": 1206
   },
   {
     "shots": [
@@ -13214,7 +13302,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did two thousand residents, fishermen, and soldiers survive six months of North Atlantic winter behind the iced-over ramparts of Louisbourg?",
     "approachEn": "When the last merchant ships set sail for La Rochelle or the West Indies in the autumn of 1740, Louisbourg closed its doors against North Atlantic storms. As America's fourth busiest port in the summer, the fortified town now depended on its flour granaries, salted provisions, and a massive daily chore of gathering firewood. In the sleet-swept streets, the warm scent of six-pound loaves emerging from the King's bakery mingled with the resinous smoke of chimneys as sleds glided toward the Frédéric Wharf.",
     "howToEn": "Survival relied on meticulous logistics: autumn ships filled the King's Storehouse with barrels of flour, peas, and salt pork, supplemented by stacks of dried cod.",
-    "mapPlanEn": "North Atlantic → Gulf of Saint Lawrence → Île Royale → Port and ramparts of Louisbourg."
+    "mapPlanEn": "North Atlantic → Gulf of Saint Lawrence → Île Royale → Port and ramparts of Louisbourg.",
+    "year": 1740
   },
   {
     "shots": [
@@ -13352,7 +13441,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a woven wooden fence set in the current feed an entire village season after season for three thousand years?",
     "approachEn": "Open at the water's edge at the junction of the two branches of the Miramichi, follow the funnel of the stake weir to the smoking racks and inside the bark wigwam.",
     "howToEn": "Hydraulic section of a V-shaped fish weir guiding the salmon run toward the capture chamber at low tide.",
-    "mapPlanEn": "Gulf of Saint Lawrence → Miramichi Bay → confluence of the Southwest and Northwest Miramichi rivers (46.9422, -65.8086)."
+    "mapPlanEn": "Gulf of Saint Lawrence → Miramichi Bay → confluence of the Southwest and Northwest Miramichi rivers (46.9422, -65.8086).",
+    "year": 1500
   },
   {
     "shots": [
@@ -13490,7 +13580,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a network of rivers and forest trails connect the Bay of Fundy to the St. Lawrence River using watercraft light enough for a single porter to carry on their shoulders?",
     "approachEn": "Begin with the spring harvesting of white birch bark, follow the spruce root stitching, and then accompany a family crossing the grand portage at Grand Falls.",
     "howToEn": "Exploded anatomy of a birch bark canoe: single sheet of bark, hot-water bent white cedar ribs, watap litching, and resin sealing.",
-    "mapPlanEn": "Bay of Fundy → Wolastoq River → Grand Falls portage → Madawaska River and Lake Temiscouata toward the St. Lawrence River (47.0508, -67.7419)."
+    "mapPlanEn": "Bay of Fundy → Wolastoq River → Grand Falls portage → Madawaska River and Lake Temiscouata toward the St. Lawrence River (47.0508, -67.7419).",
+    "year": 1602
   },
   {
     "shots": [
@@ -13628,7 +13719,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did an expedition from Greenland smelt the first iron in the Americas within a clay furnace in the year 1021 at the tip of Newfoundland?",
     "approachEn": "Starting from a rusted iron rivet and a butternut found in the peat, reconstruct the sod houses, and then demonstrate the smelting of bog iron.",
     "howToEn": "The pyrotechnological chain of bog iron: harvesting ore from the peat bog, a charcoal-fueled clay bloomery, and hammering naval rivets.",
-    "mapPlanEn": "North Atlantic → Greenland → Strait of Belle Isle → Epaves Bay and the terraces of L'Anse aux Meadows (51.5956, -55.5333)."
+    "mapPlanEn": "North Atlantic → Greenland → Strait of Belle Isle → Epaves Bay and the terraces of L'Anse aux Meadows (51.5956, -55.5333).",
+    "year": 1021
   },
   {
     "shots": [
@@ -13766,7 +13858,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How to feed and house fifteen hundred inhabitants in a palisaded village without plows, livestock, or animal fertilizer?",
     "approachEn": "Pass through the triple wooden stake palisade, walk down the smoky central aisle of a thirty-five-meter longhouse, and emerge into the mound fields of the Three Sisters.",
     "howToEn": "Symbiotic cross-section of a Three Sisters agricultural mound (maize stalk, nitrogen-fixing bean, living squash mulch) paired with a thermal cross-section of a longhouse.",
-    "mapPlanEn": "Great Lakes → Georgian Bay → Wendake agricultural plateau and inter-village trail network (44.7336, -79.8453)."
+    "mapPlanEn": "Great Lakes → Georgian Bay → Wendake agricultural plateau and inter-village trail network (44.7336, -79.8453).",
+    "year": 1515
   },
   {
     "shots": [
@@ -13904,7 +13997,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a tight wooden trading post at the foot of Cape Diamond survive the freezing river and scurvy thanks to the white tree remedy passed down by Indigenous peoples?",
     "approachEn": "Open on the engraved plate by Champlain in 1613, enter the enclosed courtyard under the January storm, then follow the preparation of the life-saving decoction of annedda.",
     "howToEn": "Section of the 1608 Habitation (three timber residential wings, gallery, storehouse, drawbridge) and preparation of the decoction of annedda needles and bark rich in vitamin C.",
-    "mapPlanEn": "Gulf of St. Lawrence → narrowing of Kébec at Cape Diamond → point of the Lower Town (46.8128, -71.2025)."
+    "mapPlanEn": "Gulf of St. Lawrence → narrowing of Kébec at Cape Diamond → point of the Lower Town (46.8128, -71.2025).",
+    "year": 1608
   },
   {
     "shots": [
@@ -14042,7 +14136,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a stream kept free of ice, maple charcoal, and bog iron produce the first cast-iron stoves that transformed the Canadian winter?",
     "approachEn": "Follow the ore gathered from the swamps and the wood cut in the forest to the sheltered waterwheel, then witness the nighttime casting of a cast-iron stove in the sand.",
     "howToEn": "Functional cross-section of the 1738 blast furnace: loading via the upper footbridge, leather bellows operated by a covered waterwheel, and casting in sand molds.",
-    "mapPlanEn": "Saint Lawrence River → Saint-Maurice River → Forges Stream, bog iron deposits, and maple forests (46.4008, -72.6589)."
+    "mapPlanEn": "Saint Lawrence River → Saint-Maurice River → Forges Stream, bog iron deposits, and maple forests (46.4008, -72.6589).",
+    "year": 1738
   },
   {
     "shots": [
@@ -14180,7 +14275,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did an eleven-meter birchbark canoe assembled without a single nail transport four tons of cargo across three thousand kilometers of rapids to the West?",
     "approachEn": "Weigh a standard ninety-pound bale, load it into a thirty-six-foot Montreal canoe, and then hike the fourteen steep kilometers of the Grand Portage.",
     "howToEn": "Logistics diagram of the Montreal canoe (11 m): distribution of the 60 bales of 90 lbs each, paddling cadence of 45 strokes per minute, and head-strap portaging mechanics.",
-    "mapPlanEn": "Montreal → Ottawa River → Georgian Bay → Lake Superior → Grand Portage trail toward Lake of the Woods and Athabasca (48.0050, -89.5850)."
+    "mapPlanEn": "Montreal → Ottawa River → Georgian Bay → Lake Superior → Grand Portage trail toward Lake of the Woods and Athabasca (48.0050, -89.5850).",
+    "year": 1795
   },
   {
     "shots": [
@@ -14318,7 +14414,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the Niitsitapi nations guide hundreds of bison across miles using the wind, hidden terrain, and stone drive lanes long before the arrival of the horse?",
     "approachEn": "Departing from the grazing basin at dawn, following runners on foot along the cairn corridors to the invisible break of the cliff, and then descending to the pemmican-making camp.",
     "howToEn": "Topographic and wind-pattern cross-section of the hunt: leeward gathering basin, 10 km cairn funnel, false horizon masking the 11 m drop, and the pemmican processing chain.",
-    "mapPlanEn": "Western Plains → Rocky Mountain foothills → Porcupine Hills plateau and sandstone escarpment (49.7061, -113.6244)."
+    "mapPlanEn": "Western Plains → Rocky Mountain foothills → Porcupine Hills plateau and sandstone escarpment (49.7061, -113.6244).",
+    "year": 1400
   },
   {
     "shots": [
@@ -14456,7 +14553,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why did generations of Niitsitapi elders and travelers come to carve their visions and stories into the sandstone hoodoos of the Milk River?",
     "approachEn": "Follow the deeply entrenched meander bordered by hoodoos facing the Sweetgrass Hills, then approach within centimeters of the soft sandstone where a bone point traces a large sacred shield.",
     "howToEn": "Comparative iconographic reading of a sandstone wall: incision and ochre painting technique, symbolism of protective shields, and geological preservation under overhangs.",
-    "mapPlanEn": "Southern Alberta prairies → Milk River coulee → labyrinth of hoodoos facing the Sweetgrass Hills / Katoyissiks (49.0803, -111.6172)."
+    "mapPlanEn": "Southern Alberta prairies → Milk River coulee → labyrinth of hoodoos facing the Sweetgrass Hills / Katoyissiks (49.0803, -111.6172).",
+    "year": 1250
   },
   {
     "shots": [
@@ -14594,7 +14692,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did Métis families lay out their lands in long river lots and design a cart without a single piece of repairable iron in the middle of the prairie?",
     "approachEn": "Set out from the banks of the South Saskatchewan to read the alignment of the river lots, enter a whitewashed log home, then dismantle a wood and rawhide wheel.",
     "howToEn": "Dual diagram: 1) Métis long river lot land survey (water + wood + hay + community) vs. square grid; 2) 100% all-wood flared wheel and rawhide tightened by drying without iron.",
-    "mapPlanEn": "Central Plains → Red River → Carlton Trail → narrow river lots of Batoche on the South Saskatchewan (52.7539, -106.1167)."
+    "mapPlanEn": "Central Plains → Red River → Carlton Trail → narrow river lots of Batoche on the South Saskatchewan (52.7539, -106.1167).",
+    "year": 1885
   },
   {
     "shots": [
@@ -14732,7 +14831,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did Haida master carpenters split giant cedar trees to build immense carved family dwellings facing Pacific storms without steel saws?",
     "approachEn": "Arriving by dugout cedar canoe in the sheltered cove, walking past the monumental row of poles and gable fronts facing the sea, and gathering around the sunken hearth on a winter evening.",
     "howToEn": "Western red cedar engineering: splitting planks using yew-wood wedges and stone mallets, heavy-timber post-and-beam framing joined without nails, and steam-bending a watertight box.",
-    "mapPlanEn": "North Pacific Ocean → Hecate Strait → southern tip of Haida Gwaii → sheltered cove of SGang Gwaay (52.0986, -131.2219)."
+    "mapPlanEn": "North Pacific Ocean → Hecate Strait → southern tip of Haida Gwaii → sheltered cove of SGang Gwaay (52.0986, -131.2219).",
+    "year": 1790
   },
   {
     "shots": [
@@ -14870,7 +14970,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How to keep a dwelling bright and temperate at minus forty degrees beyond the tree line, using wind-hardened snow, whale bone, and a stone lamp?",
     "approachEn": "Moving from the blizzard-swept polar night to the golden glow of the qulliq inside a whalebone-framed qarmaq and a hunting igloo, following the flow of heat.",
     "howToEn": "Thermodynamic section of an igloo and a qarmaq: spiral catenary dome, siphon entrance tunnel trapping cold air at the bottom, internal insulating glaze, and thermal balance of the qulliq.",
-    "mapPlanEn": "Canadian Arctic → Hudson Strait → Foxe Basin and ice-free polynyas of Igloolik (69.3761, -81.7997)."
+    "mapPlanEn": "Canadian Arctic → Hudson Strait → Foxe Basin and ice-free polynyas of Igloolik (69.3761, -81.7997).",
+    "year": 1580
   },
   {
     "shots": [
@@ -15008,7 +15109,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the first wintering parties in Acadia overcome the freezing isolation of 1604 before building Port-Royal in alliance with Grand Chief Membertou?",
     "approachEn": "Following the winter of 1604 on Saint Croix Island, carpenters reassembled the Port-Royal Habitation around a sheltered courtyard, featuring Poutrincourt's watermill, the Order of Good Cheer, and a vital alliance with Membertou.",
     "howToEn": "Timber-frame construction arranged around a wind-shielded courtyard, blacksmith forge, bread oven, and the first wheat watermill (1607).",
-    "mapPlanEn": "Bay of Fundy → Saint Croix River → Annapolis Basin and Port-Royal."
+    "mapPlanEn": "Bay of Fundy → Saint Croix River → Annapolis Basin and Port-Royal.",
+    "year": 1604
   },
   {
     "shots": [
@@ -15146,7 +15248,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why did the narrow Aulac Ridge between New Brunswick and Nova Scotia become the epicenter in 1755 for the downfall of Acadia and the resistance of Acadian families?",
     "approachEn": "At the crossroads of the Tantramar tidal marshlands and maritime routes, the capture of the earthen star fort of Beauséjour in June 1755 triggered the Great Upheaval, the exile along the shores of the Bay of Fundy, and the refuge of numerous families in the river systems of New Brunswick.",
     "howToEn": "Earthen ramparts and fascines designed to absorb cannonballs, towering above the diked marshes of the isthmus.",
-    "mapPlanEn": "Bay of Fundy (Cumberland Basin) → Chignecto Isthmus and Aulac Ridge → New Brunswick refuge rivers."
+    "mapPlanEn": "Bay of Fundy (Cumberland Basin) → Chignecto Isthmus and Aulac Ridge → New Brunswick refuge rivers.",
+    "year": 1755
   },
   {
     "shots": [
@@ -15284,7 +15387,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did thirteen hundred ambassadors from thirty-nine Indigenous nations and the French seal a continental peace in August 1701 through wampum belts and pictograms?",
     "approachEn": "At the confluence of the St. Lawrence, fleets of bark canoes arriving from the Great Lakes, Acadia, and the Mississippi Valley converged on a large diplomatic enclosure where the eloquence of the Wendat chief Kondiaronk enabled the signing of the treaty adorned with thirty-eight totemic emblems.",
     "howToEn": "Indigenous diplomatic protocol: words reinforced by each wampum belt, sharing of prisoners, and totemic signatures in ink on parchment.",
-    "mapPlanEn": "Great Lakes, Ottawa River, and St. Lawrence → Island of Montreal and the Pointe-à-Callière plain."
+    "mapPlanEn": "Great Lakes, Ottawa River, and St. Lawrence → Island of Montreal and the Pointe-à-Callière plain.",
+    "year": 1701
   },
   {
     "shots": [
@@ -15422,7 +15526,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why was the true breakthrough of printing not the wooden press, but rather a tiny adjustable hand mould and a lead alloy that hardens in a second?",
     "approachEn": "Around 1450 in Mainz, following the early Korean bronze type of the Jikji (1377), the goldsmith Johannes Gutenberg combined an adjustable hand mould, a lead-tin-antimony alloy, oil-based linseed ink, and an oak screw press to print the 42-Line Bible.",
     "howToEn": "Casting a mirror-image letter in the hand mould, typesetting in the composing stick, inking with leather ink balls, and pulling the bar on the oak press.",
-    "mapPlanEn": "Rhine Valley (Mainz) and rapid diffusion toward Strasbourg, Venice, and across Europe."
+    "mapPlanEn": "Rhine Valley (Mainz) and rapid diffusion toward Strasbourg, Venice, and across Europe.",
+    "year": 1455
   },
   {
     "shots": [
@@ -15560,7 +15665,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did an earthen city on the edge of the Sahara become a global crossroads in the 16th century, where slabs of rock salt and gold were exchanged for thousands of manuscripts on astronomy and law?",
     "approachEn": "Where the canoes of the Niger meet the caravans laden with slabs of Saharan salt, copyists, leather bookbinders, and scholars such as Ahmed Baba draw twenty-five thousand students to the mud-brick mosque-universities of Sankoré.",
     "howToEn": "Banco architecture reinforced with permanent Palmyra palm wood beams (torons) plus the preservation of paper manuscripts in leather chests.",
-    "mapPlanEn": "Sahara (Taghaza/Taoudenni salt mines) → Timbuktu and the Niger River → southern gold mines."
+    "mapPlanEn": "Sahara (Taghaza/Taoudenni salt mines) → Timbuktu and the Niger River → southern gold mines.",
+    "year": 1520
   },
   {
     "shots": [
@@ -15698,7 +15804,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How do four Andean communities rebuild a thirty-meter suspension bridge over an abyss in just three days, using only wild grass, without a single nail or metal cable?",
     "approachEn": "Along the Qhapaq Ñan road network, Quechua families harvest tall q’oya grass, pound it with stones, roll thousands of meters of thin cords, and then braid six thick load-bearing cables stretched between stone abutments by the master chakaruwak.",
     "howToEn": "Progressive twisting: q’oya grass strands → q’eswa ropes → thick duro cables and braided handrails woven from the center toward the banks.",
-    "mapPlanEn": "Andes Cordillera → Qhapaq Ñan network south of Cusco → steep gorge of the Apurímac River."
+    "mapPlanEn": "Andes Cordillera → Qhapaq Ñan network south of Cusco → steep gorge of the Apurímac River.",
+    "year": 1480
   },
   {
     "shots": [
@@ -15836,7 +15943,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did shipwrights along the Miramichi, Chaleur Bay, and Saint John bend spruce and larch to launch some of the fastest tall ships in the world?",
     "approachEn": "In the 19th century, from the shores of Chaleur Bay and the Miramichi down to Saint John, carpenters, pit sawyers, and caulkers transformed white pine, spruce, and natural larch knees into magnificent three-masted tall ships like the Marco Polo.",
     "howToEn": "Larch (hackmatack) framing, steam boxes for bending hull planks, and launching on greased ways at high tide.",
-    "mapPlanEn": "New Brunswick forested estuaries (Miramichi, Bathurst/Caraquet, Saint John)."
+    "mapPlanEn": "New Brunswick forested estuaries (Miramichi, Bathurst/Caraquet, Saint John).",
+    "year": 1865
   },
   {
     "shots": [
@@ -15974,7 +16082,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did thousands of masons and laborers tame forty-seven waterfalls and swamps over two hundred kilometers without excavators, using only hand-powered winches?",
     "approachEn": "Between 1826 and 1832, French-Canadian artisans, Scottish masons, and Irish laborers erected the grand stone-arch dam at Jones Falls and forty-seven hand-cranked locks deep in the forest.",
     "howToEn": "Hand-cut limestone locks, white oak gates, and hand-operated cast-iron crank jacks.",
-    "mapPlanEn": "Kingston (Lake Ontario) → Jones Falls → Ottawa River (Ottawa)."
+    "mapPlanEn": "Kingston (Lake Ontario) → Jones Falls → Ottawa River (Ottawa).",
+    "year": 1828
   },
   {
     "shots": [
@@ -16112,7 +16221,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did thousands of families fleeing slavery cross the Great Lakes border by night to establish free agricultural villages and their own schools in Canada?",
     "approachEn": "Guided by clandestine conductors like Harriet Tubman, men, women, and children crossed the Detroit River or the Niagara River to build model farms in Buxton centered around a freedom bell and a renowned school.",
     "howToEn": "Coded nocturnal relays (lanterns, wooden skiffs) and square timber-frame houses of the Elgin Settlement.",
-    "mapPlanEn": "Ohio Valley → nocturnal crossing of the Detroit River / Niagara River → Buxton and St. Catharines."
+    "mapPlanEn": "Ohio Valley → nocturnal crossing of the Detroit River / Niagara River → Buxton and St. Catharines.",
+    "year": 1854
   },
   {
     "shots": [
@@ -16250,7 +16360,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did thousands of laborers, the majority coming from Guangdong, hoist a railway through the granite gorges and avalanches of the Rockies?",
     "approachEn": "To connect the two oceans, carpenters and miners erected immense Douglas fir timber trestles twenty-five stories high and heavy timber snowsheds.",
     "howToEn": "Modular assembly using bolted Douglas fir trestles and timber snowsheds.",
-    "mapPlanEn": "Plains → Kicking Horse Pass → Rogers Pass (Selkirk) → Fraser Canyon."
+    "mapPlanEn": "Plains → Kicking Horse Pass → Rogers Pass (Selkirk) → Fraser Canyon.",
+    "year": 1884
   },
   {
     "shots": [
@@ -16388,7 +16499,8 @@ const BANQUE_SUJETS = [
     "questionEn": "What was the everyday reality for families coming from Europe between the quarantine steam-disinfection stations of Grosse-Île and the grand ocean-liner-to-train platform of Pier 21 in Halifax?",
     "approachEn": "From the maritime quarantine station at Grosse-Île to the railway shed at Pier 21 in Halifax, hundreds of thousands of family journeys unfolded around a wooden trunk, a health inspection, and a colonization train car.",
     "howToEn": "High-pressure steam disinfection, medical screening, and direct ship-to-train connection.",
-    "mapPlanEn": "North Atlantic → ice-free port of Halifax (Pier 21) and the St. Lawrence (Grosse-Île)."
+    "mapPlanEn": "North Atlantic → ice-free port of Halifax (Pier 21) and the St. Lawrence (Grosse-Île).",
+    "year": 1905
   },
   {
     "shots": [
@@ -16526,7 +16638,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did a simple carved reed pressed into the damp clay of the Mesopotamian rivers give rise to bookkeeping, the scribal school, and the first great code of laws engraved in the public square?",
     "approachEn": "In the alluvial plain of Ur and Babylon, inhabitants wrote by impressing a bevelled reed into raw clay, sealed their contracts with cylinder seals, and engraved the 282 laws of Hammurabi on a tall stela of black basalt.",
     "howToEn": "Cuneiform impression with a reed stylus, rolled cylinder seal, and sealed clay envelope.",
-    "mapPlanEn": "Fertile Crescent → Tigris and Euphrates → Babylon and Ur."
+    "mapPlanEn": "Fertile Crescent → Tigris and Euphrates → Babylon and Ur.",
+    "year": -1750
   },
   {
     "shots": [
@@ -16664,7 +16777,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the Athenians select hundreds of citizen-jurors every single morning without any possibility of corruption, using a slotted marble block and bronze balls?",
     "approachEn": "In the Athenian Agora, each citizen would slip his nameplate (pinakion) into the marble grooves of the kleroterion. A vertical tube would then randomly release white or black balls, while a water clock (clepsydra) timed the speeches.",
     "howToEn": "Mechanical allotment using columns of slots and the drop of white and black balls through a bronze tube.",
-    "mapPlanEn": "Aegean Sea → Port of Piraeus → Agora at the foot of the polychrome Acropolis."
+    "mapPlanEn": "Aegean Sea → Port of Piraeus → Agora at the foot of the polychrome Acropolis.",
+    "year": -390
   },
   {
     "shots": [
@@ -16802,7 +16916,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did the island capital of Tenochtitlan feed two hundred thousand inhabitants in the middle of a brackish lake using woven islets yielding up to seven harvests a year?",
     "approachEn": "In the middle of Lake Texcoco, Tenochtitlan separated saline and fresh waters through Nezahualcóyotl's sixteen-kilometer dike and cultivated corn, amaranth, and flowers on thousands of chinampas anchored by willows.",
     "howToEn": "Woven reed caissons anchored by willows and enriched with fertile lake mud.",
-    "mapPlanEn": "Valley of Mexico → five-lake system → Tenochtitlan and gardens of Xochimilco."
+    "mapPlanEn": "Valley of Mexico → five-lake system → Tenochtitlan and gardens of Xochimilco.",
+    "year": 1485
   },
   {
     "shots": [
@@ -16940,7 +17055,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did three hundred and eighteen million bricks laid beneath London save a metropolis suffocating from cholera and invent modern urban sanitation?",
     "approachEn": "Following the summer of 1858 and Dr. John Snow's maps on cholera, Joseph Bazalgette built eighty miles of egg-shaped brick intercepting sewers sealed with Portland cement beneath the new Thames embankments down to the Crossness steam pumps.",
     "howToEn": "Self-cleansing egg-shaped profile in brick and hydraulic Portland cement + beam steam engines.",
-    "mapPlanEn": "Thames at Westminster → Victoria Embankment → Crossness Pumping Station."
+    "mapPlanEn": "Thames at Westminster → Victoria Embankment → Crossness Pumping Station.",
+    "year": 1858
   },
   {
     "shots": [],
@@ -16967,7 +17083,8 @@ const BANQUE_SUJETS = [
     "questionEn": "What truly transpired in the summer of 1534 between Donnacona's St. Lawrence Iroquoian fishers, the Mi'kmaq of Chaleur Bay, and Jacques Cartier's crew from Saint-Malo?",
     "approachEn": "In the summer of 1534, two small ships from Saint-Malo commanded by Jacques Cartier entered Chaleur Bay, where they traded furs with the Mi'kmaq in birchbark canoes, before meeting more than two hundred St. Lawrence Iroquoians from Stadacona at Honguedo (Gaspé) who had come to fish for mackerel under the leadership of Chief Donnacona.",
     "howToEn": "Deep-sea navigation using compass and astrolabe, combined with seasonal Iroquoian fisheries using wild hemp nets and birchbark canoes sewn with spruce roots.",
-    "mapPlanEn": "Saint-Malo → Strait of Belle Isle → Chaleur Bay → Gaspé Bay (Honguedo)."
+    "mapPlanEn": "Saint-Malo → Strait of Belle Isle → Chaleur Bay → Gaspé Bay (Honguedo).",
+    "year": 1534
   },
   {
     "shots": [],
@@ -16994,7 +17111,8 @@ const BANQUE_SUJETS = [
     "questionEn": "Why did the Peace and Friendship Treaties concluded from 1725 onward in the Maritimes never cede a single acre of ancestral Mi’kmaq, Wolastoqiyik, and Peskotomuhkati lands?",
     "approachEn": "Between 1725 and 1779, along the Wolastoq River and the coasts of Mi’kma’ki, Mi’kmaq, Wolastoqiyik, and Peskotomuhkati Sakomak (chiefs) negotiated a chain of alliances with the British Crown, sealed by wampum belts and parchment documents guaranteeing peace, trade, and the freedom to hunt and fish without any territorial surrender.",
     "howToEn": "Dual legal and diplomatic record: translated oral reading, exchange of woven wampum collars commemorating the alliance, and totem signatures on wax-sealed parchment.",
-    "mapPlanEn": "Wolastoq River Basin → Bay of Fundy → Annapolis Royal and Halifax (Mi’kma’ki)."
+    "mapPlanEn": "Wolastoq River Basin → Bay of Fundy → Annapolis Royal and Halifax (Mi’kma’ki).",
+    "year": 1752
   },
   {
     "shots": [],
@@ -17021,7 +17139,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did rival British colonies unite between the Charlottetown and Québec conferences in 1864 and July 1, 1867?",
     "approachEn": "In September 1864, the arrival of the steamship Queen Victoria in Charlottetown opened talks with the Maritimes that led to the 72 Resolutions of Québec and, on July 1, 1867, to the federal union of New Brunswick, Nova Scotia, Québec, and Ontario.",
     "howToEn": "A federal constitutional compromise dividing provincial and federal powers, supported by the promise of the Intercolonial Railway linking the Maritimes to the St. Lawrence.",
-    "mapPlanEn": "Charlottetown (Prince Edward Island) → Québec → London → Ottawa (4 founding provinces of 1867)."
+    "mapPlanEn": "Charlottetown (Prince Edward Island) → Québec → London → Ottawa (4 founding provinces of 1867).",
+    "year": 1864
   },
   {
     "shots": [],
@@ -17048,7 +17167,8 @@ const BANQUE_SUJETS = [
     "questionEn": "How did five thousand Acadians gathered in Memramcook in July 1881 lay the modern foundations for the Acadian renaissance in the Maritimes?",
     "approachEn": "On July 20 and 21, 1881, five thousand delegates from across the Maritimes converged by train and wagon on Saint-Joseph's College in Memramcook to hold the first National Acadian Convention, debate education, the press, and agriculture, and choose August 15 as their national holiday.",
     "howToEn": "Organization of public deliberative assemblies linked by the new Intercolonial Railway and publicized by Le Moniteur Acadien (founded in 1867 in Shediac).",
-    "mapPlanEn": "Bay of Fundy and Petitcodiac River → Memramcook tidal marshland (aboiteau) valley → Saint-Joseph's College campus."
+    "mapPlanEn": "Bay of Fundy and Petitcodiac River → Memramcook tidal marshland (aboiteau) valley → Saint-Joseph's College campus.",
+    "year": 1881
   }
 ];
 const EXTRA_PLACES = [
@@ -17324,7 +17444,8 @@ const EXTRA_PLACES = [
           "note": "Thermal design and desert masonry."
         }
       ]
-    }
+    },
+    "year": 1532
   },
   {
     "id": "red-bay",
@@ -17653,7 +17774,8 @@ const EXTRA_PLACES = [
           "note": "Basque whaling heritage in Labrador."
         }
       ]
-    }
+    },
+    "year": 1565
   },
   {
     "id": "grand-pre",
@@ -17927,7 +18049,8 @@ const EXTRA_PLACES = [
           "note": "Tidal reclamation and Minas Basin history."
         }
       ]
-    }
+    },
+    "year": 1710
   },
   {
     "id": "grand-zimbabwe",
@@ -18203,7 +18326,8 @@ const EXTRA_PLACES = [
           "url": "https://whc.unesco.org/en/list/364/"
         }
       ]
-    }
+    },
+    "year": 1380
   },
   {
     "id": "zigong",
@@ -18466,7 +18590,8 @@ const EXTRA_PLACES = [
           "note": "1,000-meter salt wells and bamboo networks."
         }
       ]
-    }
+    },
+    "year": 1835
   },
   {
     "id": "al-jazari",
@@ -18740,7 +18865,8 @@ const EXTRA_PLACES = [
           "note": "Water clocks, camshafts, and feedback mechanics."
         }
       ]
-    }
+    },
+    "year": 1206
   },
   {
     "id": "louisbourg",
@@ -19016,7 +19142,8 @@ const EXTRA_PLACES = [
           "url": "https://parks.canada.ca/lhn-nhs/ns/louisbourg"
         }
       ]
-    }
+    },
+    "year": 1740
   },
   {
     "id": "phare-tevennec",
@@ -19290,7 +19417,8 @@ const EXTRA_PLACES = [
           "note": "Wave-swept granite towers of Brittany."
         }
       ]
-    }
+    },
+    "year": 1875
   },
   {
     "id": "oracle-delphes",
@@ -19300,7 +19428,7 @@ const EXTRA_PLACES = [
     "lon": 22.501,
     "unesco": "UNESCO 393",
     "themeKey": "myths",
-    "eraKey": "neolithic",
+    "eraKey": "medieval",
     "baseHearts": 55,
     "keywords": "delphes oracle apollon pythie grece antique mont parnasse voie sacree omphalos sanctuaire",
     "shots": [
@@ -19564,7 +19692,8 @@ const EXTRA_PLACES = [
           "note": "Terraced mountain sanctuary and Greek civic culture."
         }
       ]
-    }
+    },
+    "year": -480
   },
   {
     "id": "constantinople-1453",
@@ -19574,7 +19703,7 @@ const EXTRA_PLACES = [
     "lon": 28.9784,
     "unesco": "Murailles Théodosiennes",
     "themeKey": "turning",
-    "eraKey": "medieval",
+    "eraKey": "renaissance",
     "baseHearts": 59,
     "keywords": "constantinople 1453 murailles theodosiennes corne or chaine canon bosphore tournant histoire",
     "shots": [
@@ -19884,7 +20013,8 @@ const EXTRA_PLACES = [
           "url": "https://whc.unesco.org/en/list/356/"
         }
       ]
-    }
+    },
+    "year": 1453
   },
   {
     "id": "banque-s-01",
@@ -20454,14 +20584,14 @@ const EXTRA_PLACES = [
       "sampleQuestion": "Comment l'incendie accidentel d'une veine de charbon souterraine a-t-il forcé l'évacuation complète de la ville minière de Centralia et brûle-t-il encore sous terre depuis soixante ans ?",
       "centralQuestion": "Comment l'incendie accidentel d'une veine de charbon souterraine a-t-il forcé l'évacuation complète de la ville minière de Centralia et brûle-t-il encore sous terre depuis soixante ans ?",
       "plateTitle": "Centralia",
-      "plateSource": "Corpus documentaire (Centralia),_Pennsylvania",
+      "plateSource": "Corpus documentaire (Centralia, Pennsylvanie)",
       "narrative": "Fondée au dix-neuvième siècle en Pennsylvanie sur un immense gisement d'anthracite, Centralia prospère avec deux mille habitants au-dessus d'un labyrinthe de galeries minières abandonnées.",
       "context": "En mai dix-neuf cent soixante-deux, un brûlage de déchets en bordure d'une ancienne fosse enflamme un affleurement d'anthracite : alimenté en oxygène par les puits, le feu rampe sous les maisons à plus de quatre cents degrés.",
       "atmosphere": "Fondée au dix-neuvième siècle en Pennsylvanie sur un immense gisement d'anthracite, Centralia prospère avec deux mille habitants au-dessus d'un labyrinthe de galeries minières abandonnées.",
       "quote": {
         "text": "La tragédie minière de Centralia consumée par le feu souterrain d'une veine d'anthracite.",
         "author": "Mineurs d'anthracite de Pennsylvanie, inspecteurs fédéraux et…",
-        "source": "Corpus documentaire (Centralia),_Pennsylvania",
+        "source": "Corpus documentaire (Centralia, Pennsylvanie)",
         "year": "Pennsylvanie · 1962"
       },
       "puzzle2dCaption": "Carte & repères — Centralia",
@@ -20500,14 +20630,14 @@ const EXTRA_PLACES = [
       "sampleQuestion": "How did the accidental ignition of an underground coal seam force the complete evacuation of the mining town of Centralia, and why has it continued to burn underground for sixty years?",
       "centralQuestion": "How did the accidental ignition of an underground coal seam force the complete evacuation of the mining town of Centralia, and why has it continued to burn underground for sixty years?",
       "plateTitle": "Centralia",
-      "plateSource": "Corpus documentaire (Centralia),_Pennsylvania",
+      "plateSource": "Corpus documentaire (Centralia, Pennsylvanie)",
       "narrative": "Founded in the nineteenth century in Pennsylvania atop a massive anthracite deposit, Centralia once thrived with two thousand residents above a labyrinth of abandoned mining tunnels.",
       "context": "In May 1962, a trash burning operation near an abandoned pit ignited an anthracite outcrop: supplied with oxygen by the shafts, the fire crept beneath homes at temperatures exceeding four hundred degrees.",
       "atmosphere": "American wood-sided homes heated by coal, situated directly above the mining labyrinth.",
       "quote": {
         "text": "The Centralia mining tragedy, consumed by the subterranean fire of an anthracite vein.",
         "author": "Mineurs d'anthracite de Pennsylvanie, inspecteurs fédéraux et…",
-        "source": "Corpus documentaire (Centralia),_Pennsylvania",
+        "source": "Corpus documentaire (Centralia, Pennsylvanie)",
         "year": "Pennsylvania"
       },
       "puzzle2dCaption": "Historical Map & Site — Centralia",
@@ -20977,7 +21107,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-10",
     "eraKey": "renaissance",
     "themeKey": "forgotten",
-    "year": 1910,
+    "year": 1925,
     "lat": -26.703,
     "lon": 15.233,
     "unesco": "Archive Vérifiée",
@@ -21194,7 +21324,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-11",
     "eraKey": "medieval",
     "themeKey": "civilizations",
-    "year": 60,
+    "year": 79,
     "lat": 40.75,
     "lon": 14.487,
     "unesco": "UNESCO 829",
@@ -22106,7 +22236,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-16",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1914,
+    "year": 1915,
     "lat": -68.5,
     "lon": -52.0,
     "unesco": "Archive Vérifiée",
@@ -22540,7 +22670,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-18",
     "eraKey": "medieval",
     "themeKey": "prowess",
-    "year": -150,
+    "year": -120,
     "lat": 35.883,
     "lon": 23.308,
     "unesco": "Archive Vérifiée",
@@ -23408,7 +23538,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-22",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1925,
+    "year": 1932,
     "lat": 55.755,
     "lon": 37.617,
     "unesco": "Archive Vérifiée",
@@ -23625,7 +23755,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-23",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1964,
+    "year": 1966,
     "lat": 39.904,
     "lon": 116.407,
     "unesco": "Archive Vérifiée",
@@ -23842,7 +23972,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-24",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1958,
+    "year": 1959,
     "lat": 34.765,
     "lon": 113.753,
     "unesco": "Archive Vérifiée",
@@ -24059,7 +24189,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-25",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1966,
+    "year": 1968,
     "lat": 31.23,
     "lon": 121.473,
     "unesco": "Archive Vérifiée",
@@ -24493,7 +24623,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-27",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1800,
+    "year": 1820,
     "lat": 53.111,
     "lon": -1.556,
     "unesco": "Archive Vérifiée",
@@ -24927,7 +25057,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-29",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1791,
+    "year": 1804,
     "lat": 19.759,
     "lon": -72.204,
     "unesco": "Archive Vérifiée",
@@ -27097,7 +27227,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-40",
     "eraKey": "renaissance",
     "themeKey": "resources",
-    "year": 1500,
+    "year": 1502,
     "lat": -4.525,
     "lon": 129.898,
     "unesco": "Archive Vérifiée",
@@ -27314,7 +27444,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-41",
     "eraKey": "renaissance",
     "themeKey": "resources",
-    "year": 1850,
+    "year": 1833,
     "lat": 42.439,
     "lon": -71.34,
     "unesco": "Archive Vérifiée",
@@ -27746,9 +27876,9 @@ const EXTRA_PLACES = [
     "id": "banque-s-43",
     "code": "S-43",
     "subjectCode": "S-43",
-    "eraKey": "renaissance",
+    "eraKey": "medieval",
     "themeKey": "resources",
-    "year": 1450,
+    "year": 1430,
     "lat": -27.112,
     "lon": -109.349,
     "unesco": "Archive Vérifiée",
@@ -27963,9 +28093,9 @@ const EXTRA_PLACES = [
     "id": "banque-s-44",
     "code": "S-44",
     "subjectCode": "S-44",
-    "eraKey": "neolithic",
+    "eraKey": "medieval",
     "themeKey": "myths",
-    "year": -1200,
+    "year": -800,
     "lat": 38.366,
     "lon": 20.718,
     "unesco": "Archive Vérifiée",
@@ -28182,7 +28312,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-45",
     "eraKey": "neolithic",
     "themeKey": "myths",
-    "year": -1250,
+    "year": -1220,
     "lat": 39.957,
     "lon": 26.239,
     "unesco": "Archive Vérifiée",
@@ -28399,7 +28529,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-46",
     "eraKey": "neolithic",
     "themeKey": "myths",
-    "year": -1600,
+    "year": -1550,
     "lat": 35.298,
     "lon": 25.163,
     "unesco": "Archive Vérifiée",
@@ -28831,9 +28961,9 @@ const EXTRA_PLACES = [
     "id": "banque-s-48",
     "code": "S-48",
     "subjectCode": "S-48",
-    "eraKey": "neolithic",
+    "eraKey": "medieval",
     "themeKey": "myths",
-    "year": -1250,
+    "year": -550,
     "lat": 37.809,
     "lon": 22.71,
     "unesco": "Archive Vérifiée",
@@ -29050,7 +29180,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-49",
     "eraKey": "medieval",
     "themeKey": "myths",
-    "year": -700,
+    "year": -420,
     "lat": 40.086,
     "lon": 22.358,
     "unesco": "Archive Vérifiée",
@@ -29267,7 +29397,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-50",
     "eraKey": "medieval",
     "themeKey": "myths",
-    "year": -500,
+    "year": -400,
     "lat": 39.298,
     "lon": 20.573,
     "unesco": "Archive Vérifiée",
@@ -29594,7 +29724,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-52",
     "eraKey": "medieval",
     "themeKey": "myths",
-    "year": -600,
+    "year": -440,
     "lat": 43.35,
     "lon": 42.439,
     "unesco": "Archive Vérifiée",
@@ -29809,9 +29939,9 @@ const EXTRA_PLACES = [
     "id": "banque-s-53",
     "code": "S-53",
     "subjectCode": "S-53",
-    "eraKey": "neolithic",
+    "eraKey": "medieval",
     "themeKey": "myths",
-    "year": -1500,
+    "year": -450,
     "lat": 37.6,
     "lon": 26.15,
     "unesco": "Archive Vérifiée",
@@ -30028,7 +30158,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-54",
     "eraKey": "medieval",
     "themeKey": "myths",
-    "year": -600,
+    "year": -460,
     "lat": 38.041,
     "lon": 23.538,
     "unesco": "Archive Vérifiée",
@@ -30243,9 +30373,9 @@ const EXTRA_PLACES = [
     "id": "banque-s-55",
     "code": "S-55",
     "subjectCode": "S-55",
-    "eraKey": "neolithic",
+    "eraKey": "medieval",
     "themeKey": "myths",
-    "year": -1300,
+    "year": -600,
     "lat": 42.15,
     "lon": 41.67,
     "unesco": "Archive Vérifiée",
@@ -30679,7 +30809,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-57",
     "eraKey": "medieval",
     "themeKey": "prowess",
-    "year": 60,
+    "year": 50,
     "lat": 43.947,
     "lon": 4.535,
     "unesco": "UNESCO 344",
@@ -31113,7 +31243,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-59",
     "eraKey": "medieval",
     "themeKey": "prowess",
-    "year": 1200,
+    "year": 1220,
     "lat": 48.447,
     "lon": 1.487,
     "unesco": "UNESCO 81",
@@ -32036,7 +32166,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-63",
     "eraKey": "medieval",
     "themeKey": "prowess",
-    "year": -500,
+    "year": -525,
     "lat": 34.352,
     "lon": 58.683,
     "unesco": "UNESCO 1506",
@@ -32251,9 +32381,9 @@ const EXTRA_PLACES = [
     "id": "banque-s-64",
     "code": "S-64",
     "subjectCode": "S-64",
-    "eraKey": "renaissance",
+    "eraKey": "medieval",
     "themeKey": "daily",
-    "year": 1740,
+    "year": 75,
     "lat": 41.89,
     "lon": 12.485,
     "unesco": "Archive Vérifiée",
@@ -32468,9 +32598,9 @@ const EXTRA_PLACES = [
     "id": "banque-s-65",
     "code": "S-65",
     "subjectCode": "S-65",
-    "eraKey": "renaissance",
+    "eraKey": "medieval",
     "themeKey": "daily",
-    "year": 1850,
+    "year": 1320,
     "lat": 51.507,
     "lon": -0.127,
     "unesco": "Archive Vérifiée",
@@ -33327,7 +33457,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-69",
     "eraKey": "renaissance",
     "themeKey": "daily",
-    "year": 1800,
+    "year": 1825,
     "lat": 45.764,
     "lon": 4.835,
     "unesco": "Archive Vérifiée",
@@ -33759,9 +33889,9 @@ const EXTRA_PLACES = [
     "id": "banque-s-71",
     "code": "S-71",
     "subjectCode": "S-71",
-    "eraKey": "renaissance",
+    "eraKey": "medieval",
     "themeKey": "daily",
-    "year": 1630,
+    "year": 1410,
     "lat": 51.477,
     "lon": -0.001,
     "unesco": "Archive Vérifiée",
@@ -33978,7 +34108,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-72",
     "eraKey": "renaissance",
     "themeKey": "daily",
-    "year": 1750,
+    "year": 1760,
     "lat": 47.561,
     "lon": -52.712,
     "unesco": "Archive Canadienne",
@@ -34195,7 +34325,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-73",
     "eraKey": "neolithic",
     "themeKey": "civilizations",
-    "year": -1200,
+    "year": -1180,
     "lat": 35.602,
     "lon": 35.785,
     "unesco": "Archive Vérifiée",
@@ -34412,7 +34542,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-74",
     "eraKey": "medieval",
     "themeKey": "civilizations",
-    "year": 850,
+    "year": 680,
     "lat": 17.222,
     "lon": -89.623,
     "unesco": "UNESCO 64",
@@ -34684,7 +34814,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-75",
     "eraKey": "medieval",
     "themeKey": "civilizations",
-    "year": 1250,
+    "year": 1130,
     "lat": 13.412,
     "lon": 103.867,
     "unesco": "UNESCO 668",
@@ -34956,7 +35086,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-76",
     "eraKey": "medieval",
     "themeKey": "civilizations",
-    "year": 1350,
+    "year": 1160,
     "lat": 61.158,
     "lon": -45.517,
     "unesco": "UNESCO 1536",
@@ -36379,7 +36509,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-88",
     "eraKey": "renaissance",
     "themeKey": "resources",
-    "year": 1600,
+    "year": 1602,
     "lat": 47.0508,
     "lon": -67.7419,
     "unesco": "Archive Canadienne",
@@ -36813,7 +36943,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-90",
     "eraKey": "renaissance",
     "themeKey": "civilizations",
-    "year": 1450,
+    "year": 1515,
     "lat": 44.7336,
     "lon": -79.8453,
     "unesco": "Archive Canadienne",
@@ -37464,7 +37594,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-93",
     "eraKey": "renaissance",
     "themeKey": "resources",
-    "year": 1785,
+    "year": 1795,
     "lat": 48.005,
     "lon": -89.585,
     "unesco": "Archive Vérifiée",
@@ -37681,7 +37811,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-94",
     "eraKey": "medieval",
     "themeKey": "prowess",
-    "year": 1200,
+    "year": 1400,
     "lat": 49.7061,
     "lon": -113.6244,
     "unesco": "Archive Canadienne",
@@ -37898,7 +38028,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-95",
     "eraKey": "medieval",
     "themeKey": "myths",
-    "year": 1000,
+    "year": 1250,
     "lat": 49.0803,
     "lon": -111.6172,
     "unesco": "Archive Canadienne",
@@ -38115,7 +38245,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-96",
     "eraKey": "renaissance",
     "themeKey": "daily",
-    "year": 1875,
+    "year": 1885,
     "lat": 52.7539,
     "lon": -106.1167,
     "unesco": "Archive Canadienne",
@@ -38332,7 +38462,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-97",
     "eraKey": "renaissance",
     "themeKey": "civilizations",
-    "year": 1750,
+    "year": 1790,
     "lat": 52.0986,
     "lon": -131.2219,
     "unesco": "Archive Canadienne",
@@ -38547,9 +38677,9 @@ const EXTRA_PLACES = [
     "id": "banque-s-98",
     "code": "S-98",
     "subjectCode": "S-98",
-    "eraKey": "medieval",
+    "eraKey": "renaissance",
     "themeKey": "prowess",
-    "year": 1300,
+    "year": 1580,
     "lat": 69.3761,
     "lon": -81.7997,
     "unesco": "Archive Canadienne",
@@ -40068,7 +40198,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-105",
     "eraKey": "renaissance",
     "themeKey": "prowess",
-    "year": 1850,
+    "year": 1865,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "Archive Canadienne",
@@ -40285,7 +40415,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-106",
     "eraKey": "renaissance",
     "themeKey": "prowess",
-    "year": 1832,
+    "year": 1828,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "UNESCO 1221",
@@ -40502,7 +40632,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-107",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1855,
+    "year": 1854,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "Archive Vérifiée",
@@ -40719,7 +40849,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-108",
     "eraKey": "renaissance",
     "themeKey": "prowess",
-    "year": 1885,
+    "year": 1884,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "Archive Vérifiée",
@@ -40936,7 +41066,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-109",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1929,
+    "year": 1905,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "Archive Canadienne",
@@ -41370,7 +41500,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-111",
     "eraKey": "medieval",
     "themeKey": "turning",
-    "year": -350,
+    "year": -390,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "Archive Vérifiée",
@@ -41587,7 +41717,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-112",
     "eraKey": "renaissance",
     "themeKey": "prowess",
-    "year": 1500,
+    "year": 1485,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "UNESCO 412",
@@ -41804,7 +41934,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-113",
     "eraKey": "renaissance",
     "themeKey": "prowess",
-    "year": 1865,
+    "year": 1858,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "Archive Vérifiée",
@@ -42021,7 +42151,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-114",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1500,
+    "year": 1534,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "Archive Vérifiée",
@@ -42127,7 +42257,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-115",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1500,
+    "year": 1752,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "Archive Vérifiée",
@@ -42233,7 +42363,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-116",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1500,
+    "year": 1864,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "Archive Canadienne",
@@ -42339,7 +42469,7 @@ const EXTRA_PLACES = [
     "subjectCode": "S-117",
     "eraKey": "renaissance",
     "themeKey": "turning",
-    "year": 1500,
+    "year": 1881,
     "lat": 25.0,
     "lon": 15.0,
     "unesco": "Archive Canadienne",
