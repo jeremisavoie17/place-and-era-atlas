@@ -76,14 +76,7 @@
     </div>
     <h1 class="font-engraved title-mature-gold text-5xl sm:text-7xl lg:text-[82px] font-bold tracking-[0.14em] leading-none">PLACE & ERA</h1>
     <p id="uiTagline" class="font-editorial italic text-xl sm:text-[26px] text-[#f6efe2] leading-[1.5] max-w-2xl mx-auto">Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.</p>
-    <div class="pt-3 max-w-2xl mx-auto space-y-3">
-      <div class="archival-search-bar rounded-md p-1.5 flex items-center gap-2">
-        <span class="pl-3 text-[#dfc17b] opacity-85"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
-        <input id="questionSearchInput" type="text" oninput="handleQuestionSearch(this.value)" onkeydown="if(event.key==='Enter') executeBestMatchSearch()" placeholder="Chercher un lieu, une civilisation ou une énigme…" class="w-full bg-transparent px-2 py-2 font-editorial text-lg sm:text-xl text-[#fbf4e4] placeholder:text-[#bfa988] placeholder:italic focus:outline-none" />
-        <button onclick="executeBestMatchSearch()" id="uiSearchBtn" class="archival-search-btn shrink-0 px-5 py-2.5 rounded-xs font-engraved text-[11px] font-bold uppercase tracking-[0.2em]">Explorer</button>
-      </div>
-      <div id="heroQuickPrompts" class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm"></div>
-    </div>
+    <input id="questionSearchInput" type="hidden" />
   </div>
   <div class="relative z-20 pb-5 text-center">
     <a href="#manuscriptSection" class="inline-flex flex-col items-center gap-1 text-[#dfc17b]/80 hover:text-[#fbf4e4]"><span class="font-engraved text-[10px] uppercase tracking-[0.28em]">Explorer l'Atlas</span><span class="text-xs">↓</span></a>
@@ -188,26 +181,6 @@
 <!-- ======================================================================
          SÉPARATEUR VIVANT : LA VIDÉO DU LIVRE ANCIEN QUI S'OUVRE (PLEINE LARGEUR)
          ====================================================================== -->
-    <section class="book-divider-stage relative w-full h-64 sm:h-80 lg:h-96 overflow-hidden">
-      <video
-        id="heroBookVideo"
-        class="absolute inset-0 w-full h-full object-cover z-0"
-        autoplay
-        muted
-        loop
-        playsinline>
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/hero-book.webm" type="video/webm" />
-      </video>
-
-      <div class="book-divider-vignette absolute inset-0 z-10 pointer-events-none"></div>
-
-      <div class="relative z-20 max-w-6xl mx-auto h-full px-4 sm:px-8 pb-6 flex flex-col items-center justify-end text-center space-y-3">
-        <div class="interlude-ornament-wrap flex items-center justify-center gap-4 py-2"><span class="ornament-line"></span><h2 id="uiInterludeKicker" class="font-engraved text-sm sm:text-lg md:text-xl uppercase tracking-[0.28em] text-[#f3dfb6] font-bold drop-shadow-lg">Cahier d'Exploration · Ouverture du Manuscrit</h2><span class="ornament-line"></span></div>
-        
-        
-      </div>
-    </section>
-
     <!-- ======================================================================
          ACTE II : LE GRAND MANUSCRIT OUVERT EN DOUBLE PAGE (RELIURE CUIR)
          ====================================================================== -->
@@ -230,7 +203,93 @@
         </div>
       </div>
 
-            <div id="bookNavRibbon" class="max-w-5xl mx-auto px-4 mb-2.5 flex flex-wrap items-center justify-between gap-2 text-[10.5px] font-engraved uppercase tracking-[0.18em] text-[#dfc17b]">
+            <div id="peManuscriptChronoBar" class="max-w-3xl mx-auto px-3 mb-3"><div id="peChronoDock" class="max-w-xl mx-auto"><aside id="chronoSection" class="lg:col-span-4 cabinet-panel rounded-md p-5 flex flex-col justify-between gap-4 border border-[#dfc17b]/35">
+            <div class="space-y-3">
+              <div class="flex items-center justify-between border-b border-[#dfc17b]/25 pb-2">
+                <span class="font-engraved text-[10.5px] uppercase tracking-[0.24em] text-[#dfc17b] font-bold">Serrure des Siècles</span>
+                <button type="button" onclick="clearYearFilter()" id="resetYearBtn" class="text-[9.5px] font-engraved uppercase tracking-[0.18em] text-[#cbbca4] hover:text-[#dfc17b] cursor-pointer">❖ Tout déverrouiller</button>
+              </div>
+
+              <div class="cryptex-vault-frame rounded-md p-4 space-y-3">
+                <span class="cryptex-corner-rivet" style="top:7px;left:7px"></span>
+                <span class="cryptex-corner-rivet" style="top:7px;right:7px"></span>
+                <span class="cryptex-corner-rivet" style="bottom:7px;left:7px"></span>
+                <span class="cryptex-corner-rivet" style="bottom:7px;right:7px"></span>
+
+                <div class="text-center space-y-0.5">
+                  <p id="chronoEraSubLabel" class="font-engraved text-[9.5px] uppercase tracking-[0.26em] text-[#dfc17b]">Toutes les Archives du Monde</p>
+                  <p id="chronoWindowHint" class="font-editorial italic text-xs text-[#cbbca4]">Tournez les tambours de laiton pour verrouiller une année</p>
+                </div>
+
+                <div class="cryptex-brass-housing">
+                  <div class="cryptex-window-slot">
+                    <div class="cryptex-sightline"></div>
+                    <div class="grid grid-cols-5 gap-1.5 relative z-10">
+                      <div class="flex flex-col items-center gap-1 select-none">
+                        <button type="button" onclick="spinCryptexEra()" class="cryptex-step-btn" title="Changer Avant / Après J.-C.">▲</button>
+                        <div onwheel="wheelCryptexEra(event)" onclick="spinCryptexEra()" class="cryptex-drum-wheel cryptex-drum-era" title="Ère : Avant J.-C. ou An de grâce">
+                          <span id="drumEraPrev" class="cryptex-drum-prev">AV.</span>
+                          <span id="drumEraVal" class="cryptex-drum-active">ÈRE</span>
+                          <span id="drumEraNext" class="cryptex-drum-next">AN</span>
+                        </div>
+                        <button type="button" onclick="spinCryptexEra()" class="cryptex-step-btn">▼</button>
+                      </div>
+                      <div class="flex flex-col items-center gap-1 select-none">
+                        <button type="button" onclick="spinCryptexDigit(0, 1)" class="cryptex-step-btn">▲</button>
+                        <div onwheel="wheelCryptexDigit(event, 0)" class="cryptex-drum-wheel" id="drumWheel0">
+                          <span id="drumD0Prev" class="cryptex-drum-prev">0</span>
+                          <span id="drumD0Val" class="cryptex-drum-active">✦</span>
+                          <span id="drumD0Next" class="cryptex-drum-next">2</span>
+                        </div>
+                        <button type="button" onclick="spinCryptexDigit(0, -1)" class="cryptex-step-btn">▼</button>
+                      </div>
+                      <div class="flex flex-col items-center gap-1 select-none">
+                        <button type="button" onclick="spinCryptexDigit(1, 1)" class="cryptex-step-btn">▲</button>
+                        <div onwheel="wheelCryptexDigit(event, 1)" class="cryptex-drum-wheel" id="drumWheel1">
+                          <span id="drumD1Prev" class="cryptex-drum-prev">4</span>
+                          <span id="drumD1Val" class="cryptex-drum-active">✦</span>
+                          <span id="drumD1Next" class="cryptex-drum-next">6</span>
+                        </div>
+                        <button type="button" onclick="spinCryptexDigit(1, -1)" class="cryptex-step-btn">▼</button>
+                      </div>
+                      <div class="flex flex-col items-center gap-1 select-none">
+                        <button type="button" onclick="spinCryptexDigit(2, 1)" class="cryptex-step-btn">▲</button>
+                        <div onwheel="wheelCryptexDigit(event, 2)" class="cryptex-drum-wheel" id="drumWheel2">
+                          <span id="drumD2Prev" class="cryptex-drum-prev">7</span>
+                          <span id="drumD2Val" class="cryptex-drum-active">✦</span>
+                          <span id="drumD2Next" class="cryptex-drum-next">9</span>
+                        </div>
+                        <button type="button" onclick="spinCryptexDigit(2, -1)" class="cryptex-step-btn">▼</button>
+                      </div>
+                      <div class="flex flex-col items-center gap-1 select-none">
+                        <button type="button" onclick="spinCryptexDigit(3, 1)" class="cryptex-step-btn">▲</button>
+                        <div onwheel="wheelCryptexDigit(event, 3)" class="cryptex-drum-wheel" id="drumWheel3">
+                          <span id="drumD3Prev" class="cryptex-drum-prev">0</span>
+                          <span id="drumD3Val" class="cryptex-drum-active">✦</span>
+                          <span id="drumD3Next" class="cryptex-drum-next">2</span>
+                        </div>
+                        <button type="button" onclick="spinCryptexDigit(3, -1)" class="cryptex-step-btn">▼</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-12 gap-2 pt-0.5">
+                  <button type="button" onclick="spinRandomYearAndPlace()" class="col-span-7 bg-gradient-to-b from-[#7c2219] to-[#4d120c] hover:from-[#962a20] hover:to-[#611710] border border-[#dfc17b]/65 text-[#fbf4e4] h-8 rounded-xs font-engraved text-[9.5px] uppercase tracking-[0.16em] font-bold cursor-pointer shadow-md transition-all">✦ Combinaison Secrète</button>
+                  <input id="chronoYearInput" type="number" min="-9999" max="2025" placeholder="An (1740)" onkeydown="if(event.key==='Enter') applyTypedYear(this.value)" onchange="applyTypedYear(this.value)" class="col-span-5 bg-[#120b06] border border-[#a67c37]/55 rounded-xs px-2 h-8 text-center font-engraved text-[11px] text-[#dfc17b] placeholder-[#cbbca4]/45 focus:outline-none focus:border-[#dfc17b]" />
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-2 flex-1 flex flex-col min-h-0">
+              <div class="flex items-center justify-between text-[10px] font-engraved uppercase tracking-[0.2em] text-[#cbbca4]">
+                <span>Archives Révélées</span>
+                <span id="globeStopsCount" class="text-[#dfc17b]">16 lieux</span>
+              </div>
+              <div id="globeCollectionStops" class="atlas-scroll space-y-2 overflow-y-auto max-h-[195px] pr-1"></div>
+            </div>
+          </aside></div></div>
+      <div id="bookNavRibbon" class="max-w-5xl mx-auto px-4 mb-2.5 flex flex-wrap items-center justify-between gap-2 text-[10.5px] font-engraved uppercase tracking-[0.18em] text-[#dfc17b]">
         <div class="flex items-center gap-2">
           <span id="bookSeqLabel">Fil Chronologique · Récit 1 / 6</span>
           <button type="button" onclick="toggleBookOrderMode()" id="bookOrderModeBtn" class="px-2 py-0.5 rounded-xs bg-[#1b120b] border border-[#dfc17b]/40 text-[#fbf4e4] hover:border-[#dfc17b] cursor-pointer text-[9.5px]">Ordre : Chronologique</button>
@@ -468,102 +527,8 @@
       </div>
 
     </main>
-<section id="latestEpisodesSection" class="pe-episodes-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
-      <div class="max-w-7xl mx-auto space-y-8">
-        <div class="max-w-3xl mx-auto text-center space-y-2.5">
-          <p id="uiEpKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">Nouveautés Vidéo · Cinémathèque Verticale 9:16</p>
-          <h2 id="uiEpTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4]">Nos Derniers Épisodes</h2>
-          <p id="uiEpDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">Découvrez nos dernières capsules en format vertical 9:16 natif (plein écran sur mobile, galerie côte à côte sur ordinateur) et plongez directement à leur année sur le Globe.</p>
-        </div>
-        <div id="peChronoDock" class="max-w-xl mx-auto"><aside id="chronoSection" class="lg:col-span-4 cabinet-panel rounded-md p-5 flex flex-col justify-between gap-4 border border-[#dfc17b]/35">
-            <div class="space-y-3">
-              <div class="flex items-center justify-between border-b border-[#dfc17b]/25 pb-2">
-                <span class="font-engraved text-[10.5px] uppercase tracking-[0.24em] text-[#dfc17b] font-bold">Serrure des Siècles</span>
-                <button type="button" onclick="clearYearFilter()" id="resetYearBtn" class="text-[9.5px] font-engraved uppercase tracking-[0.18em] text-[#cbbca4] hover:text-[#dfc17b] cursor-pointer">❖ Tout déverrouiller</button>
-              </div>
 
-              <div class="cryptex-vault-frame rounded-md p-4 space-y-3">
-                <span class="cryptex-corner-rivet" style="top:7px;left:7px"></span>
-                <span class="cryptex-corner-rivet" style="top:7px;right:7px"></span>
-                <span class="cryptex-corner-rivet" style="bottom:7px;left:7px"></span>
-                <span class="cryptex-corner-rivet" style="bottom:7px;right:7px"></span>
-
-                <div class="text-center space-y-0.5">
-                  <p id="chronoEraSubLabel" class="font-engraved text-[9.5px] uppercase tracking-[0.26em] text-[#dfc17b]">Toutes les Archives du Monde</p>
-                  <p id="chronoWindowHint" class="font-editorial italic text-xs text-[#cbbca4]">Tournez les tambours de laiton pour verrouiller une année</p>
-                </div>
-
-                <div class="cryptex-brass-housing">
-                  <div class="cryptex-window-slot">
-                    <div class="cryptex-sightline"></div>
-                    <div class="grid grid-cols-5 gap-1.5 relative z-10">
-                      <div class="flex flex-col items-center gap-1 select-none">
-                        <button type="button" onclick="spinCryptexEra()" class="cryptex-step-btn" title="Changer Avant / Après J.-C.">▲</button>
-                        <div onwheel="wheelCryptexEra(event)" onclick="spinCryptexEra()" class="cryptex-drum-wheel cryptex-drum-era" title="Ère : Avant J.-C. ou An de grâce">
-                          <span id="drumEraPrev" class="cryptex-drum-prev">AV.</span>
-                          <span id="drumEraVal" class="cryptex-drum-active">ÈRE</span>
-                          <span id="drumEraNext" class="cryptex-drum-next">AN</span>
-                        </div>
-                        <button type="button" onclick="spinCryptexEra()" class="cryptex-step-btn">▼</button>
-                      </div>
-                      <div class="flex flex-col items-center gap-1 select-none">
-                        <button type="button" onclick="spinCryptexDigit(0, 1)" class="cryptex-step-btn">▲</button>
-                        <div onwheel="wheelCryptexDigit(event, 0)" class="cryptex-drum-wheel" id="drumWheel0">
-                          <span id="drumD0Prev" class="cryptex-drum-prev">0</span>
-                          <span id="drumD0Val" class="cryptex-drum-active">✦</span>
-                          <span id="drumD0Next" class="cryptex-drum-next">2</span>
-                        </div>
-                        <button type="button" onclick="spinCryptexDigit(0, -1)" class="cryptex-step-btn">▼</button>
-                      </div>
-                      <div class="flex flex-col items-center gap-1 select-none">
-                        <button type="button" onclick="spinCryptexDigit(1, 1)" class="cryptex-step-btn">▲</button>
-                        <div onwheel="wheelCryptexDigit(event, 1)" class="cryptex-drum-wheel" id="drumWheel1">
-                          <span id="drumD1Prev" class="cryptex-drum-prev">4</span>
-                          <span id="drumD1Val" class="cryptex-drum-active">✦</span>
-                          <span id="drumD1Next" class="cryptex-drum-next">6</span>
-                        </div>
-                        <button type="button" onclick="spinCryptexDigit(1, -1)" class="cryptex-step-btn">▼</button>
-                      </div>
-                      <div class="flex flex-col items-center gap-1 select-none">
-                        <button type="button" onclick="spinCryptexDigit(2, 1)" class="cryptex-step-btn">▲</button>
-                        <div onwheel="wheelCryptexDigit(event, 2)" class="cryptex-drum-wheel" id="drumWheel2">
-                          <span id="drumD2Prev" class="cryptex-drum-prev">7</span>
-                          <span id="drumD2Val" class="cryptex-drum-active">✦</span>
-                          <span id="drumD2Next" class="cryptex-drum-next">9</span>
-                        </div>
-                        <button type="button" onclick="spinCryptexDigit(2, -1)" class="cryptex-step-btn">▼</button>
-                      </div>
-                      <div class="flex flex-col items-center gap-1 select-none">
-                        <button type="button" onclick="spinCryptexDigit(3, 1)" class="cryptex-step-btn">▲</button>
-                        <div onwheel="wheelCryptexDigit(event, 3)" class="cryptex-drum-wheel" id="drumWheel3">
-                          <span id="drumD3Prev" class="cryptex-drum-prev">0</span>
-                          <span id="drumD3Val" class="cryptex-drum-active">✦</span>
-                          <span id="drumD3Next" class="cryptex-drum-next">2</span>
-                        </div>
-                        <button type="button" onclick="spinCryptexDigit(3, -1)" class="cryptex-step-btn">▼</button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="grid grid-cols-12 gap-2 pt-0.5">
-                  <button type="button" onclick="spinRandomYearAndPlace()" class="col-span-7 bg-gradient-to-b from-[#7c2219] to-[#4d120c] hover:from-[#962a20] hover:to-[#611710] border border-[#dfc17b]/65 text-[#fbf4e4] h-8 rounded-xs font-engraved text-[9.5px] uppercase tracking-[0.16em] font-bold cursor-pointer shadow-md transition-all">✦ Combinaison Secrète</button>
-                  <input id="chronoYearInput" type="number" min="-9999" max="2025" placeholder="An (1740)" onkeydown="if(event.key==='Enter') applyTypedYear(this.value)" onchange="applyTypedYear(this.value)" class="col-span-5 bg-[#120b06] border border-[#a67c37]/55 rounded-xs px-2 h-8 text-center font-engraved text-[11px] text-[#dfc17b] placeholder-[#cbbca4]/45 focus:outline-none focus:border-[#dfc17b]" />
-                </div>
-              </div>
-            </div>
-
-            <div class="space-y-2 flex-1 flex flex-col min-h-0">
-              <div class="flex items-center justify-between text-[10px] font-engraved uppercase tracking-[0.2em] text-[#cbbca4]">
-                <span>Archives Révélées</span>
-                <span id="globeStopsCount" class="text-[#dfc17b]">16 lieux</span>
-              </div>
-              <div id="globeCollectionStops" class="atlas-scroll space-y-2 overflow-y-auto max-h-[195px] pr-1"></div>
-            </div>
-          </aside></div><div id="peEpisodesMount"></div>
-      </div>
-    </section>
-<section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
+  <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
       <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
         <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261213c" type="video/mp4" />
         <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
@@ -583,6 +548,17 @@
         </div>
       </div>
     </section>
+<section id="latestEpisodesSection" class="pe-episodes-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
+      <div class="max-w-7xl mx-auto space-y-8">
+        <div class="max-w-3xl mx-auto text-center space-y-2.5">
+          <p id="uiEpKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">Nouveautés Vidéo · Cinémathèque Verticale 9:16</p>
+          <h2 id="uiEpTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4]">Nos Derniers Épisodes</h2>
+          <p id="uiEpDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">Découvrez nos dernières capsules en format vertical 9:16 natif (plein écran sur mobile, galerie côte à côte sur ordinateur) et plongez directement à leur année sur le Globe.</p>
+        </div>
+        <div id="peEpisodesMount"></div>
+      </div>
+    </section>
+
 <section id="canadaEpisodesSection" class="pe-episodes-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
   <div class="max-w-7xl mx-auto space-y-8"><div class="max-w-3xl mx-auto text-center space-y-2.5">
     <p id="uiCanKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">
@@ -655,7 +631,7 @@
                 <button type="button" id="scopeBtnGlobe" onclick="setDirectoryScope('globe')" class="px-4 py-2 rounded-full text-xs font-engraved font-bold text-[#f7efe0] hover:text-[#dfc17b]">Escales du Globe (16)</button>
               </div>
               <div class="flex items-center gap-3 flex-1 sm:max-w-xs">
-                <input type="text" oninput="handleDirectoryFilterSearch(this.value)" placeholder="Filtrer les 116 sujets (ex: Pompéi, sel, Maya…)" class="w-full px-3.5 py-2 rounded-full bg-[#0c0806] border border-[#dfc17b]/35 text-xs text-[#fbf4e4] placeholder:text-[#bfa988] focus:outline-none focus:border-[#dfc17b]" />
+                <input type="text" oninput="handleDirectoryFilterSearch(this.value)" placeholder="Filtrer les 120 escales (ex: Pompéi, sel, Maya…)" class="w-full px-3.5 py-2 rounded-full bg-[#0c0806] border border-[#dfc17b]/35 text-xs text-[#fbf4e4] placeholder:text-[#bfa988] focus:outline-none focus:border-[#dfc17b]" />
                 <span id="banqueVisibleCount" class="text-[11px] font-engraved text-[#dfc17b] shrink-0"></span>
               </div>
             </div>
@@ -734,22 +710,22 @@
   </div>
 
   <script src="js/data.js?v=20261220101046"></script>
-  <script src="js/app.js?v=20261220en"></script>
-  <script src="js/banque-bridge.js?v=20261220en"></script>
+  <script src="js/app.js?v=20261220ux"></script>
+  <script src="js/banque-bridge.js?v=20261220ux"></script>
   <script src="js/affiliate-cabinet.js?v=20261219201125"></script>
-  <script src="js/chrono-globe.js?v=20261220en"></script>
-  <script src="js/antique-globe-canvas.js?v=20261220en"></script>
+  <script src="js/chrono-globe.js?v=20261220ux"></script>
+  <script src="js/antique-globe-canvas.js?v=20261220ux"></script>
   <script src="js/book-strata.js?v=20261220101046"></script>
   <script src="js/codex-traverser-quiz.js?v=20261219201125"></script>
-<script src="js/pascaline-chrono.js?v=20261220101046"></script>
+<script src="js/pascaline-chrono.js?v=20261220ux"></script>
   <!--PE_JS_START-->
   <script src="js/eras-ambiance.js?v=20261219201125"></script>
   <script src="js/quiz-bank.js?v=20261219201125"></script>
   <script src="js/quiz-engine.js?v=20261219201125"></script>
-  <script src="js/latest-episodes.js?v=20261220en"></script>
+  <script src="js/latest-episodes.js?v=20261220ux"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261220en"></script>
+  <script src="js/escale-slugs.js?v=20261220ux"></script>
   <script src="js/escale-links.js?v=20261219201125"></script>
-<script src="js/pe-ux-controls.js?v=20261219201125"></script>
+<script src="js/pe-ux-controls.js?v=20261220ux"></script>
 </body>
 </html>

@@ -53,7 +53,7 @@ window.addEventListener("pointermove",(t=>{if(!s)return;const n=t.clientX-o;l=Ma
 window.addEventListener("pointerup",(e=>{if(s&&(s=!1,l<6)){const n=e.target.closest(".seal-item");n&&n.dataset.theme&&(t(1),
 window.clearBookSearchSequence(!0),window.filterByTheme(n.dataset.theme),i())}})),window.scrollSealBar=function(t){e.scrollBy({left:240*t,behavior:
 "smooth"})};const r=window.filterByTheme;window.filterByTheme=function(e){r&&r(e),i()};const d=window.setLanguage;window.setLanguage=function(e){d&&d(e),
-i()}}(),function(){window.handleQuestionSearch=function(){},window.executeBestMatchSearch=function(){
+i()}}(),function(){window.handleQuestionSearch=function(){},window.executeBestMatchSearch=function(){return;
 const e=document.getElementById("questionSearchInput"),t=(e?e.value:"").trim();if(!t)return void window.clearBookSearchSequence(!1);const n=c(t),d=(a[n]?
 a[n]+" "+n:n).split(/\s+/).filter((e=>e.length>=3)),u=new Set,p=[];"undefined"!=typeof PLACES&&PLACES.forEach((e=>{const t=c([e.keywords,e.fr&&e.fr.title,
 e.fr&&e.fr.location,e.fr&&e.fr.narrative,e.en&&e.en.title,e.en&&e.en.location].join(" "));
@@ -84,37 +84,94 @@ document.querySelectorAll('#bookNavRibbon [onclick*="switchDossierTab"]').forEac
 }
 var p=window.setLanguage;window.setLanguage=function(l){if(p)p(l);ui();};
 var c=window.clearYearFilter;window.clearYearFilter=function(){if(c)c();setTimeout(ui,20);};setTimeout(ui,160);})();
-/*DOM_V6*/ ;(function(){var g=function(i){return document.getElementById(i);},q=function(s){return document.querySelector(s);};
-var cs=g("chronoSection"),b="px-3.5 py-1.5 rounded-xs border font-engraved text-[11px] uppercase tracking-wider cursor-pointer ";
-if(cs){cs.className="flex flex-col items-center justify-center py-2 px-3";cs.innerHTML=
-'<p id="chronoEraLabel" class="font-engraved text-[11px] uppercase tracking-[0.24em] text-[#dfc17b] mb-3">Chronologie</p>'
-+'<p id="chronoEraSubLabel" class="hidden"></p><div class="flex items-center justify-center gap-3 w-full">'
-+'<button type="button" onclick="window.peStepChronoYear&&peStepChronoYear(-1)" class="pe-ep-arrow shrink-0">\u2039</button>'
-+'<div id="pascalinePlateWrap" class="pascaline-wrap relative w-full max-w-[360px] select-none">'
-+'<img src="assets/pascaline-plate.webp" alt="" class="w-full h-auto block pointer-events-none"></div>'
-+'<button type="button" onclick="window.peStepChronoYear&&peStepChronoYear(1)" class="pe-ep-arrow shrink-0">\u203a</button></div>'
-+'<input id="chronoYearInput" type="hidden"><div class="flex items-center gap-4 mt-3.5">'
-+'<button id="chronoRandomBtn" type="button" onclick="window.peSpinRandomEpisodeYear?peSpinRandomEpisodeYear():spinRandomYearAndPlace()" '
-+'class="'+b+'border-[#c8a45d]/45 bg-[#17100a] hover:bg-[#8b261d] text-[#f0d8a4]">\u2726 Au hasard</button>'
-+'<button id="chronoResetBtn" type="button" onclick="clearYearFilter()" class="'+b+'border-[#c8a45d]/25 text-[#c8a45d] hover:text-[#fbf4e4]">'
-+'\u2756 Tout voir</button></div>';}
-var cl=g("collectionsSection");if(cl){cl.className="py-1";cl.innerHTML='<div class="seal-manual-wrap flex items-center '
-+'justify-center gap-2 mx-auto px-2"><button type="button" onclick="scrollSealBar(-1)" class="seal-nav-btn px-2 text-2xl text-[#c8a45d]">'
-+'\u2039</button><div id="sealManualScroller" class="seal-manual-scroller overflow-x-auto"><div id="sealCarouselTrack" class="seal-carousel-track">'
-+'</div></div><button type="button" onclick="scrollSealBar(1)" class="seal-nav-btn px-2 text-2xl text-[#c8a45d]">\u203a</button></div>';}
-document.head.insertAdjacentHTML("beforeend","<style>header{border:0!important}</style>");var e=g("heroQuickPrompts");if(e)e.remove();
-e=q(".interlude-ornament-wrap");if(e)e.remove();e=q(".book-divider-stage");if(e)e.style.height="320px";var i=g("questionSearchInput"),
-s=i&&i.closest(".pt-3"),t=g("bookTabBar");if(s&&t){t.parentNode.insertAdjacentElement("beforebegin",s);s.className="max-w-xl mx-auto px-3 pt-4 mb-4";
-if(!g("clearBookSearchBtn"))i.insertAdjacentHTML("afterend",'<button id="clearBookSearchBtn" onclick="clearBookSearchSequence(false)" class="hidden '
-+'text-xs text-[#c8a45d] px-2">\u2715</button>');}var w=g("panelStory");if(w&&!g("panelArchivePage"))w.insertAdjacentHTML(
-"beforebegin",'<div id="panelArchivePage" class="hidden grid grid-cols-1 lg:grid-cols-2 gap-8 relative z-10"><div id="archiveLeftPage"></div>'
-+'<div id="archiveRightPage"></div></div>');})();
-/*V8_LB*/ ;(function(){function f(){var e=(typeof lang!=="undefined"&&lang==="en"),g=function(k){return document.getElementById(k);};
+/*PE_MS_SIGNET_V12*/ ;(function(){
+var g=function(i){return document.getElementById(i);},isE=function(){return typeof lang!=="undefined"&&lang==="en";};
+var st=document.createElement("style");st.id="pe-signet-css";
+st.textContent="#peManuscriptChronoBar{max-width:760px;margin:0 auto 10px}#peChronoDock{max-width:none}"
++"#chronoSection{background:linear-gradient(180deg,rgba(26,18,12,.92),rgba(15,10,6,.95));border:1px solid rgba(200,164,93,.38);"
++"border-radius:4px;padding:6px 12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 8px 22px rgba(0,0,0,.45)}"
++"#chronoSection #pascalinePlateWrap{width:248px;max-width:248px;margin:0}#chronoSection .pasc-cell{font-size:12.5px!important}"
++"#chronoSection .pasc-cell-era{font-size:9px!important}#chronoSection .pe-ep-arrow{width:28px;height:28px;font-size:16px}"
++"#panelArchivePage,#clearBookSearchBtn{display:none!important}.ix-yr{font-family:Cinzel,serif;font-size:10px;color:#8b261d;font-weight:700;letter-spacing:.06em}";
+document.head.appendChild(st);
+var cs=g("chronoSection"),b="px-2.5 py-1 rounded-xs border font-engraved text-[10px] uppercase tracking-wider cursor-pointer transition-colors ";
+if(cs){cs.className="";cs.innerHTML='<div class="flex items-center gap-2 min-w-0">'
++'<span class="text-[#dfc17b] text-xs">\u231b</span><span id="chronoEraLabel" class="font-engraved text-[10.5px] uppercase tracking-[0.18em] text-[#e8d3a2] truncate">Chronologie</span>'
++'<span id="chronoEraSubLabel" class="hidden"></span></div><div class="flex items-center gap-1.5">'
++'<button type="button" onclick="window.peStepMsYear&&peStepMsYear(-1)" class="pe-ep-arrow shrink-0">\u2039</button>'
++'<div id="pascalinePlateWrap" class="pascaline-wrap relative select-none"><img src="assets/pascaline-plate.webp" alt="" class="w-full h-auto block pointer-events-none"></div>'
++'<button type="button" onclick="window.peStepMsYear&&peStepMsYear(1)" class="pe-ep-arrow shrink-0">\u203a</button></div>'
++'<input id="chronoYearInput" type="hidden"><div class="flex items-center gap-1.5">'
++'<button id="chronoRandomBtn" type="button" onclick="window.peRandomMsYear&&peRandomMsYear()" class="'+b+'border-[#c8a45d]/45 bg-[#1b120b] hover:bg-[#8b261d] text-[#f0d8a4]">\u2726 Hasard</button>'
++'<button id="chronoResetBtn" type="button" onclick="window.peResetMsYear&&peResetMsYear()" class="'+b+'border-[#c8a45d]/25 text-[#cbbca4] hover:text-[#fbf4e4]">\u2756 Tout (120)</button></div>';}
+var cl=g("collectionsSection");if(cl){cl.className="py-1";cl.innerHTML='<div class="seal-manual-wrap flex items-center justify-center gap-2 mx-auto px-2">'
++'<button type="button" onclick="scrollSealBar(-1)" class="seal-nav-btn px-2 text-2xl text-[#c8a45d]">\u2039</button>'
++'<div id="sealManualScroller" class="seal-manual-scroller overflow-x-auto"><div id="sealCarouselTrack" class="seal-carousel-track"></div></div>'
++'<button type="button" onclick="scrollSealBar(1)" class="seal-nav-btn px-2 text-2xl text-[#c8a45d]">\u203a</button></div>';}
+var ER=[["all","Toutes les \u00e9poques","All Eras","De la pr\u00e9histoire au XXe s.","Prehistory to 20th c.",-99999,9999,null],
+["pre","Pr\u00e9histoire & Bronze","Prehistory & Bronze","Avant 1000 av. J.-C.","Before 1000 BCE",-99999,-1000,-2500],
+["ant","Antiquit\u00e9","Antiquity","1000 av. J.-C. \u2013 499","1000 BCE \u2013 499 CE",-999,499,79],
+["med","Mondes M\u00e9di\u00e9vaux","Medieval Worlds","500 \u2013 1449","500 \u2013 1449 CE",500,1449,1150],
+["mod","Temps Modernes","Early Modern","1450 \u2013 1799","1450 \u2013 1799 CE",1450,1799,1605],
+["ind","\u00c8re Industrielle & XXe","Industrial & 20th c.","1800 \u2013 pr\u00e9sent","1800 \u2013 present",1800,9999,1885]];
+var activeEra="all",activeYr=null,lockEra=false;
+function pYr(s,ek){var t=String(s||""),bc=/av\.\s*J|av\.\s*n|BCE|\bBC\b/i.test(t);
+var m=t.match(/(?:^|\D)(\d{3,4})(?:\s*(?:av|BC)|\b)/i);if(m)return(bc?-1:1)*parseInt(m[1],10);
+var R={XXI:21,XX:20,XIX:19,XVIII:18,XVII:17,XVI:16,XV:15,XIV:14,XIII:13,XII:12,XI:11,X:10,IX:9,VIII:8,VII:7,VI:6,V:5,IV:4,III:3,II:2,I:1};
+var c=t.match(/\b(XXI|XX|XIX|XVIII|XVII|XVI|XV|XIV|XIII|XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)(?:e|er|th|st|nd|rd)\b/);
+if(c&&R[c[1]])return(bc?-1:1)*((R[c[1]]-1)*100+50);return ek==="neolithic"?-2200:(ek==="medieval"?1150:1650);}
+function fY(y,e){return y<0?(Math.abs(y)+(e?" BCE":" av. J.-C.")):String(y);}
+function allItems(){var e=isE(),epY={},out=[],seen={},P=(typeof PLACES!=="undefined"?PLACES:[]),B=(typeof BANQUE_SUJETS!=="undefined"?BANQUE_SUJETS:[]);
+(window.PE_LATEST_EPISODES||[]).forEach(function(x){if(x.code&&x.year!=null)epY[x.code.toUpperCase()]=x.year;if(x.placeId&&x.year!=null)epY[x.placeId]=x.year;});
+P.forEach(function(p){seen[p.id]=1;if(p.subjectCode)seen[p.subjectCode.toUpperCase()]=1;var d=(e&&p.en)?p.en:p.fr;
+var y=epY[p.id]!=null?epY[p.id]:(epY[(p.subjectCode||"").toUpperCase()]!=null?epY[(p.subjectCode||"").toUpperCase()]:pYr((p.fr||d).era,p.eraKey));
+out.push({uid:p.id,placeId:p.id,code:p.subjectCode||p.code,year:y,title:d.title,loc:d.location,era:d.era});});
+B.forEach(function(s){var cu=(s.code||"").toUpperCase();if((s.linkedPlaceId&&seen[s.linkedPlaceId])||seen[cu])return;seen[cu]=1;
+var y=epY[cu]!=null?epY[cu]:pYr(s.eraPlace,s.themeKey);
+out.push({uid:cu,placeId:null,code:s.code,year:y,title:(e&&s.titleEn)||s.title,loc:(e&&s.siteEn)||s.site||s.eraPlace,era:(e&&s.eraPlaceEn)||s.eraPlace});});
+return out.sort(function(a,b){return a.year-b.year;});}
+function syncTop(){var e=isE(),el=g("chronoEraLabel"),rb=g("chronoRandomBtn"),rs=g("chronoResetBtn"),all=allItems();
+if(rb)rb.textContent=e?"\u2726 Random":"\u2726 Hasard";if(rs)rs.textContent=e?("\u2756 All ("+all.length+")"):("\u2756 Tout ("+all.length+")");
 var T=function(k,a,b){if(g(k))g(k).textContent=e?a:b;};T("uiTabStory","Story","R\u00e9cit");T("uiTabIndex","Contents","Sommaire");
-T("uiKicker","Historical Films \u00b7 Timeline \u00b7 Manuscripts","R\u00e9cits Vid\u00e9o \u00b7 Chronologie \u00b7 Manuscrits");
-T("uiTagline","Explore the world through fact-based historical reconstructions.","Explorez le monde \u00e0 travers des reconstitutions "
-+"historiques fond\u00e9es sur les faits.");T("chronoRandomBtn","\u2726 Random Year","\u2726 Au hasard");
-T("chronoResetBtn","\u2756 Show All","\u2756 Tout voir");if(window.peSyncChrono)window.peSyncChrono();}
-f();setTimeout(f,190);var s=window.setLanguage;window.setLanguage=function(l){if(s)s(l);setTimeout(f,25);};})();
-/*V10A*/ ;(function(){window.PE_RG=[["all","Tout l\x27Atlas","Complete Atlas","Tous les continents","All continents"],["eu","Europe","Europe","Atlantique, M\u00e9diterran\u00e9e & Bosphore","Atlantic, Mediterranean & Bosphorus"],["as","Asie & Proche-Orient","Asia & Near East","Anatolie, Arabie, Inde & Chine","Anatolia, Arabia, India & China"],["na","Am\u00e9rique du Nord","North America","Acadie, Labrador & Mississippi","Acadia, Labrador & Mississippi"],["af","Afrique","Africa","Afrique australe & Vall\u00e9es","Southern Africa & Valleys"],["oc","Oc\u00e9anie","Oceania","Archipels du Pacifique","Pacific Archipelagos"]];window.peReg=function(p){var a=p.lat||0,o=p.lon||0;return o<-25?"na":(o>130||(a<10&&o>110))?"oc":(a<35&&o<36)?"af":(a>=35&&o<32)?"eu":"as";};window.peYr=function(s){var t=String(s||""),b=/av\.\s*J|BC/i.test(t);var m=t.split(/[\u2014\u00b7]/).pop().match(/\b(\d{3,4})\b/)||t.match(/v\.\s*(\d{3,4})/);if(m)return(b?-1:1)*+m[1];var R={IV:4,V:5,VI:6,X:10,XI:11,XII:12,XIII:13,XV:15,XVI:16,XVII:17,XVIII:18},c=t.match(/\b(XVIII|XVII|XVI|XIII|XII|XI|XV|VI|IV|X|V)(?:e|th)\b/);return c?(b?-1:1)*((R[c[1]]-1)*100+50):1500;};})();
-/*V10B*/ ;(function(){var rg="all";function H(k,t){return"<div class=\"arch-p-hdr\"><span class=\"arch-p-kicker\">"+k+"</span></div><h3 class=\"arch-p-title\">"+t+"</h3>";}function dw(){var L=document.getElementById("indexLeftPage"),R=document.getElementById("indexRightPage");if(!L||!R||typeof PLACES==="undefined"||!window.PE_RG)return;var e=(typeof lang!=="undefined"&&lang==="en");var al=PLACES.slice().sort(function(a,b){return peYr((a.fr||a).era)-peYr((b.fr||b).era);}),ct={all:al.length};al.forEach(function(p){var k=peReg(p);ct[k]=(ct[k]||0)+1;});var hL=H(e?"Geographic Index":"Index G\u00e9ographique",e?"World Regions":"R\u00e9gions du Monde");PE_RG.forEach(function(g){var o=(rg===g[0]);hL+="<button type=\"button\" onclick=\"setIdxReg(\x27"+g[0]+"\x27)\" class=\"ix-r"+(o?" ix-on":"")+"\">"+"<div><div class=\"ix-b uppercase\">"+(e?g[2]:g[1])+"</div><div class=\"ix-s\">"+(e?g[4]:g[3])+"</div></div>"+"<span class=\"ix-n\">"+(ct[g[0]]||0)+"</span></button>";});L.innerHTML=hL;var cu=PE_RG.filter(function(x){return x[0]===rg;})[0]||PE_RG[0],ci=(typeof selectedPlaceId!=="undefined")?selectedPlaceId:"";var ls=(rg==="all")?al:al.filter(function(p){return peReg(p)===rg;});var hR=H(e?cu[2]:cu[1],(e?"Chronicles":"Chroniques")+" ("+ls.length+")")+"<div class=\"max-h-[420px] overflow-y-auto atlas-scroll pr-1\">";ls.forEach(function(p){var d=(e&&p.en)?p.en:p.fr,o=(p.id===ci);hR+="<button type=\"button\" onclick=\"selectPlace(\x27"+p.id+"\x27,true);switchDossierTab(\x27story\x27)\" class=\"ix-r"+(o?" ix-on":"")+"\">"+"<div class=\"min-w-0\"><div class=\"ix-b truncate\">"+d.title+"</div><div class=\"ix-s truncate\">"+d.location+" \u2014 "+d.era+"</div></div>"+"<span class=\"ix-b shrink-0\">"+(e?"Read \u203a":"Lire \u203a")+"</span></button>";});R.innerHTML=hR+"</div>";}window.setIdxReg=function(k){rg=k;dw();};var st=window.switchDossierTab;window.switchDossierTab=function(t){if(st)st(t);if(t==="index")dw();};var rd=window.renderActivePlaceDossier;window.renderActivePlaceDossier=function(){if(rd)rd();var p=document.getElementById("panelIndex");if(p&&!p.classList.contains("hidden"))dw();};var sl=window.setLanguage;window.setLanguage=function(l){if(sl)sl(l);setTimeout(dw,30);};setTimeout(dw,420);})();
+if(!el)return;if(activeYr!==null){el.textContent=(e?"Bookmark \u00b7 Around ":"Signet \u00b7 Autour de ")+fY(activeYr,e);}
+else if(activeEra!=="all"){var er=ER.filter(function(x){return x[0]===activeEra;})[0];el.textContent=(e?"Bookmark \u00b7 ":"Signet \u00b7 ")+(er?(e?er[2]:er[1]):"");}
+else{el.textContent=(e?"Timeline \u00b7 ":"Chronologie \u00b7 ")+all.length+(e?" Stops":" Escales");}}
+window.openMsIndexItem=function(pid,code){if(pid){if(typeof selectPlace==="function")selectPlace(pid,true);if(typeof switchDossierTab==="function")switchDossierTab("story");return;}
+var u=window.peGetEscaleUrl&&window.peGetEscaleUrl(code);if(u){location.href=u+(isE()?"?lang=en":"");return;}
+if(typeof openBanqueSubjectModal==="function")openBanqueSubjectModal(code);};
+function drawIndex(){var L=g("indexLeftPage"),R=g("indexRightPage");if(!L||!R)return;var e=isE(),all=allItems();
+var H=function(k,t){return'<div class="arch-p-hdr"><span class="arch-p-kicker">'+k+'</span></div><h3 class="arch-p-title">'+t+'</h3>';};
+var hL=H(e?"Chronological Bookmark":"Signet Chronologique",e?"Historical Eras":"Traverser les \u00c9poques");
+if(activeYr!==null){hL+='<div class="mb-2 px-3 py-2 rounded border border-[#8b261d]/45 bg-[#8b261d]/10 flex items-center justify-between text-xs">'
++'<span class="font-bold text-[#8b261d]">'+(e?"Focused around ":"Centr\u00e9 autour de ")+fY(activeYr,e)+'</span>'
++'<button type="button" onclick="peResetMsYear()" class="underline font-bold text-[#1c1108] cursor-pointer">'+(e?"Reset":"Effacer")+'</button></div>';}
+ER.forEach(function(er){var cnt=er[0]==="all"?all.length:all.filter(function(x){return x.year>=er[5]&&x.year<=er[6];}).length;
+var on=(activeYr===null&&activeEra===er[0]);hL+='<button type="button" onclick="peSetMsEra(\''+er[0]+'\')" class="ix-r'+(on?" ix-on":"")+'">'
++'<div class="min-w-0"><div class="ix-b uppercase truncate">'+(e?er[2]:er[1])+'</div><div class="ix-s truncate">'+(e?er[4]:er[3])+'</div></div>'
++'<span class="ix-n">'+cnt+'</span></button>';});L.innerHTML=hL;
+var ls=all.slice(),rSub=e?"Complete Atlas":"Tout l\x27Atlas";
+if(activeYr!==null){ls.sort(function(a,b){return Math.abs(a.year-activeYr)-Math.abs(b.year-activeYr)||(a.year-b.year);});ls=ls.slice(0,24);
+rSub=(e?"Closest to ":"Autour de ")+fY(activeYr,e);}else if(activeEra!=="all"){var er0=ER.filter(function(x){return x[0]===activeEra;})[0];
+if(er0){ls=ls.filter(function(x){return x.year>=er0[5]&&x.year<=er0[6];});rSub=e?er0[2]:er0[1];}}
+var curId=(typeof selectedPlaceId!=="undefined")?selectedPlaceId:"";
+var hR=H(rSub,(e?"Escales":"Escales")+" ("+ls.length+")")+'<div class="max-h-[415px] overflow-y-auto atlas-scroll pr-1 space-y-1.5">';
+ls.forEach(function(it){var on=(it.placeId&&it.placeId===curId),act=it.placeId?(e?"Read \u203a":"Lire \u203a"):(e?"Escale \u2197":"Escale \u2197");
+var pArg=it.placeId?("'"+it.placeId+"'"):("null");
+hR+='<button type="button" onclick="openMsIndexItem('+pArg+',\''+it.code+'\')" class="ix-r'+(on?" ix-on":"")+'">'
++'<div class="min-w-0 pr-2"><div class="flex items-center gap-2"><span class="ix-yr shrink-0">'+fY(it.year,e)+'</span>'
++'<span class="ix-b truncate">'+it.title+'</span></div><div class="ix-s truncate">'+it.loc+'</div></div>'
++'<span class="ix-b shrink-0 text-[11px]">'+act+'</span></button>';});R.innerHTML=hR+'</div>';syncTop();}
+var oAp=window.applyTypedYear;window.applyTypedYear=function(y,t){var n=parseInt(y,10);if(!isNaN(n)&&!lockEra){activeYr=n;activeEra="all";
+var p=g("panelIndex");if(p&&p.classList.contains("hidden")&&typeof switchDossierTab==="function")switchDossierTab("index");}
+var r=oAp?oAp.apply(this,arguments):null;drawIndex();return r;};
+window.peSetMsEra=function(k){activeEra=k;activeYr=null;var er=ER.filter(function(x){return x[0]===k;})[0];
+if(er&&er[7]!==null){lockEra=true;if(oAp)oAp(er[7]);lockEra=false;}else if(window.clearYearFilter){lockEra=true;window.clearYearFilter();lockEra=false;}
+drawIndex();};
+window.peResetMsYear=function(){activeYr=null;activeEra="all";lockEra=true;if(window.clearYearFilter)window.clearYearFilter();lockEra=false;drawIndex();};
+window.peStepMsYear=function(d){var ys=[],s={};allItems().forEach(function(x){if(!s[x.year]){s[x.year]=1;ys.push(x.year);}});
+if(!ys.length)return;var cur=activeYr!==null?activeYr:1534,nx=d>0?ys[0]:ys[ys.length-1];
+var f=ys.filter(function(y){return d>0?y>cur:y<cur;});if(f.length)nx=d>0?f[0]:f[f.length-1];window.applyTypedYear(nx);};
+window.peRandomMsYear=function(){var all=allItems();if(!all.length)return;var pick=all[Math.floor(Math.random()*all.length)];window.applyTypedYear(pick.year);};
+var oSw=window.switchDossierTab;window.switchDossierTab=function(t){if(oSw)oSw(t);if(t==="index")drawIndex();};
+var oSl=window.setLanguage;window.setLanguage=function(l){if(oSl)oSl(l);setTimeout(drawIndex,35);};
+setTimeout(function(){syncTop();drawIndex();},380);})();

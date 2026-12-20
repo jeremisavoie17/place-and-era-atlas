@@ -37,7 +37,7 @@ function setupEpisodesCarousel(){var E=getEps(),g=findEpisodesGrid(),m=byId('peE
   b.className='pe-ep-nav-bar';b.innerHTML='<button type="button" id="peLatestCarouselPrev" class="pe-ep-arrow">\u2039</button><span id="peLatestPageInd"'
   +' class="pe-ep-page-ind"></span><button type="button" id="peLatestCarouselNext" class="pe-ep-arrow">\u203a</button>';g.parentNode.insertBefore(b,g);
   byId('peLatestCarouselPrev').onclick=function(){epPage--;applyPage();};byId('peLatestCarouselNext').onclick=function(){epPage++;applyPage();};}
-  applyPage();setTimeout(wireChrono,220);} function hookEpisodeRenderer(){var oR=window.peRenderEpisodes;if(typeof oR==='function'&&!oR.__peH){
+  applyPage();} function hookEpisodeRenderer(){var oR=window.peRenderEpisodes;if(typeof oR==='function'&&!oR.__peH){
   var wR=function(){var r=oR.apply(this,arguments);if(!window.__peExp)setupEpisodesCarousel();return r;};wR.__peH=true;window.peRenderEpisodes=wR;}}
 function getPlaceCoords(pid) {
     var list = (typeof PLACES !== 'undefined' && Array.isArray(PLACES)) ? PLACES : (window.PLACES || []);

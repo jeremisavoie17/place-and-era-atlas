@@ -2502,10 +2502,49 @@ window.peStartFallbackReel=function(i){
 };
 window.peOpenEpisode=function(i){
   peCloseEpisode();var ep=EPS[i];if(!ep)return;
-  var en=isEn(),src=(location.protocol==='file:'?'../r2-upload/episodes/':R2)+epFile(ep,en),wrap=document.createElement('div');
+  var en=isEn(),src=(location.protocol==='file:'?'../r2-upload/episodes/':R2)+epFile(ep,en);
+  var cu=String(ep.code||ep.id||'').toUpperCase(),slugMap=window.PE_ESCALE_SLUGS||{};
+  var slug=slugMap[ep.placeId]||slugMap[cu]||slugMap[ep.slug]||ep.slug||'';
+  var escHref=slug?('escales/'+slug+'/'+(en?'?lang=en':'')):'#manuscriptSection';
+  var bq=(typeof BANQUE_SUJETS!=='undefined'&&Array.isArray(BANQUE_SUJETS))?BANQUE_SUJETS.find(function(s){return String(s.code||'').toUpperCase()===cu||(ep.placeId&&s.linkedPlaceId===ep.placeId);}):null;
+  var pl=(typeof PLACES!=='undefined'&&Array.isArray(PLACES))?PLACES.find(function(p){return p.id===ep.placeId||(bq&&p.id===bq.linkedPlaceId);}):null;
+  var lat=(bq&&typeof bq.lat==='number')?bq.lat:(pl&&typeof pl.lat==='number'?pl.lat:41.9639);
+  var lon=(bq&&typeof bq.lon==='number')?bq.lon:(pl&&typeof pl.lon==='number'?pl.lon:12.7962);
+  var earthUrl='https://earth.google.com/web/@'+lat+','+lon+',140a,1100d,35y,0h,45t,0r';
+  var qTxt=(en?(bq&&(bq.questionEn||bq.question)):(bq&&bq.question))||(pl&&((en&&pl.en&&pl.en.centralQuestion)||(pl.fr&&pl.fr.centralQuestion)))||'';
+  var bodyTxt=(en?(bq&&(bq.approachEn||bq.approach)):(bq&&bq.approach))||(pl&&((en&&pl.en&&pl.en.narrative)||(pl.fr&&pl.fr.narrative)))||(en?ep.descEn:ep.descFr)||'';
+  var locTxt=(en?(bq&&(bq.siteEn||bq.site)):(bq&&bq.site))||(en?ep.placeEn:ep.placeFr)||'';
+  var wrap=document.createElement('div');
   wrap.id='peEpModal';wrap.className='pe-vmod';wrap.onclick=function(ev){if(ev.target===wrap)peCloseEpisode();};
-  wrap.innerHTML='<div class="pe-vstage grid grid-cols-1 md:grid-cols-12"><div id="peVpLeftCol" class="md:col-span-6 bg-[#070403] flex items-center justify-center p-3 sm:p-5 border-b md:border-b-0 md:border-r border-[#dfc17b]/25"><div id="peVpStageBox" class="pe-vp916 rounded-xl border border-[#dfc17b]/40 w-full max-w-[340px]"><video src="'+src+'" poster="'+MS+ep.poster+'" controls autoplay playsinline onloadedmetadata="peFitEpVideo(this)" onerror="peHandleVideoErr(this,'+i+')" class="w-full h-full object-cover"></video></div></div><div id="peVpRightCol" class="md:col-span-6 p-6 sm:p-9 flex flex-col justify-between gap-6 text-[#f7efe0]"><div class="space-y-4"><div class="flex items-center justify-between gap-2"><span class="px-2.5 py-1 rounded bg-[#26190f] border border-[#dfc17b]/45 font-engraved text-[10.5px] uppercase tracking-widest text-[#dfc17b]">'+(en?ep.badgeEn:ep.badgeFr)+'</span><button type="button" onclick="peCloseEpisode()" aria-label="Fermer" class="w-8 h-8 rounded-full bg-[#22160d] border border-[#dfc17b]/40 text-[#f5ecdc] hover:border-[#dfc17b] cursor-pointer">\u2715</button></div><p class="font-engraved text-xs uppercase tracking-[0.22em] text-[#cbbca4]">'+(en?ep.placeEn:ep.placeFr)+' \u00b7 '+fmtYr(ep.year,en)+'</p><h3 class="font-engraved text-2xl sm:text-3xl font-bold text-[#fbf4e4] leading-snug">'+(en?ep.titleEn:ep.titleFr)+'</h3><p class="font-editorial text-lg sm:text-xl text-[#e4d5bc] leading-relaxed">'+(en?ep.descEn:ep.descFr)+'</p></div><div class="pt-3 border-t border-[#dfc17b]/20 flex items-center justify-between text-[11px] font-engraved uppercase tracking-widest text-[#a89576]"><span>PLACE &amp; ERA \u00b7 '+ep.dur+'</span><button type="button" onclick="peCloseEpisode()" class="px-4 py-2 rounded bg-[#22160d] border border-[#dfc17b]/40 text-[#f6e0b3] hover:border-[#dfc17b] cursor-pointer">'+(en?'Close':'Fermer')+'</button></div></div></div>';
+  wrap.innerHTML='<div class="pe-vstage grid grid-cols-1 md:grid-cols-12">'
+    +'<div id="peVpLeftCol" class="md:col-span-6 bg-[#070403] flex flex-col justify-center p-4 sm:p-6 border-b md:border-b-0 md:border-r border-[#dfc17b]/25 gap-3">'
+    +'<div id="peVpStageBox" class="relative rounded-xl overflow-hidden border border-[#dfc17b]/45 aspect-[16/10] w-full bg-[#120c08]">'
+    +'<img src="'+MS+ep.poster+'" alt="'+((en?ep.titleEn:ep.titleFr)||'').replace(/"/g,'"')+'" class="w-full h-full object-cover" />'
+    +'</div>'
+    +'<div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-engraved uppercase tracking-wider text-[#dfc17b]">'
+    +'<span>'+lat.toFixed(4)+'\u00b0, '+lon.toFixed(4)+'\u00b0</span>'
+    +'<a href="'+earthUrl+'" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-[#1d140d] border border-[#dfc17b]/55 text-[#f6e0b3] hover:bg-[#8b261d] hover:text-white transition-colors no-underline">'+(en?'Google Earth 3D Flyover \u2197':'Survol Google Earth 3D \u2197')+'</a>'
+    +'</div></div>'
+    +'<div id="peVpRightCol" class="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between gap-5 text-[#f7efe0]">'
+    +'<div class="space-y-3.5">'
+    +'<div class="flex items-center justify-between gap-2"><span class="px-2.5 py-1 rounded bg-[#26190f] border border-[#dfc17b]/45 font-engraved text-[10.5px] uppercase tracking-widest text-[#dfc17b]">'+(en?ep.badgeEn:ep.badgeFr)+'</span>'
+    +'<button type="button" onclick="peCloseEpisode()" aria-label="Fermer" class="w-8 h-8 rounded-full bg-[#22160d] border border-[#dfc17b]/40 text-[#f5ecdc] hover:border-[#dfc17b] cursor-pointer">\u2715</button></div>'
+    +'<p class="font-engraved text-xs uppercase tracking-[0.22em] text-[#cbbca4]">'+locTxt+' \u00b7 '+fmtYr(ep.year,en)+'</p>'
+    +'<h3 class="font-engraved text-2xl sm:text-3xl font-bold text-[#fbf4e4] leading-snug">'+(en?ep.titleEn:ep.titleFr)+'</h3>'
+    +(qTxt?'<blockquote class="border-l-2 border-[#dfc17b] pl-3.5 italic font-editorial text-base text-[#f0dfb8]">'+qTxt+'</blockquote>':'')
+    +'<p class="font-editorial text-base sm:text-lg text-[#e4d5bc] leading-relaxed max-h-44 overflow-y-auto atlas-scroll pr-1">'+bodyTxt+'</p>'
+    +'</div>'
+    +'<div class="pt-3 border-t border-[#dfc17b]/20 flex flex-wrap items-center justify-between gap-2.5">'
+    +'<a href="'+escHref+'" class="px-4 py-2 rounded bg-[#8b261d] border border-[#dfc17b]/60 font-engraved text-xs uppercase tracking-wider text-[#fbf4e4] hover:bg-[#a63025] transition-colors no-underline">'+(en?'Open Full Escale \u2192':'Explorer l\u2019escale compl\u00e8te \u2192')+'</a>'
+    +'<button type="button" onclick="pePlayEpisodeFilm('+i+')" class="px-3.5 py-2 rounded bg-[#22160d] border border-[#dfc17b]/45 font-engraved text-[11px] uppercase tracking-wider text-[#f6e0b3] hover:border-[#dfc17b] cursor-pointer">'+(en?'\u25b6 Watch Film ('+ep.dur+')':'\u25b6 Voir le film ('+ep.dur+')')+'</button>'
+    +'</div></div></div>';
   document.body.appendChild(wrap);
+};
+window.pePlayEpisodeFilm=function(i){
+  var ep=EPS[i];if(!ep)return;var box=byId('peVpStageBox');if(!box)return;
+  var src=(location.protocol==='file:'?'../r2-upload/episodes/':R2)+epFile(ep,isEn());
+  box.className='relative rounded-xl overflow-hidden border border-[#dfc17b]/45 bg-[#070403] flex items-center justify-center aspect-[16/10] w-full';
+  box.innerHTML='<video src="'+src+'" poster="'+MS+ep.poster+'" controls autoplay playsinline onloadedmetadata="peFitEpVideo(this)" onerror="peHandleVideoErr(this,'+i+')" class="w-full h-full object-contain bg-black"></video>';
 };
 var origQG=window.peQuizGlobe;
 if(typeof origQG==='function'){window.peQuizGlobe=function(id){origQG(id);var g=byId('globeSection');[220,420,680].forEach(function(ms){setTimeout(function(){if(g)g.scrollIntoView({behavior:'smooth',block:'start'});},ms);});};}
