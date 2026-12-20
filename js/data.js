@@ -12,15 +12,15 @@ const PLACES = [
     eraKey: 'renaissance',
     baseHearts: 64,
     keywords: 'eau fontaine pompe gravite tivoli italie renaissance orgue hydraulique pression tunnel aniene water fountain pump gravity organ',
-    map2dDriveId: 'media/sujets/EP-01/EP01-01-carte-topographique-geographique-ancienn.jpg',
+    map2dDriveId: 'media/sujets/EP-01/EP01-15-carte-topographique-geographique-ancienn.jpg',
     relief3dDriveId: null,
     shots: [
-      { driveId: 'media/sujets/EP-01/EP01-03-cette-medaille-bronze-commemore-cardinal.jpg', code: 'Tivoli · Relief', labelFr: 'Le versant escarpé de Tivoli (1550)', labelEn: 'Steep Slope of Tivoli (1550)' },
-      { driveId: 'media/sujets/EP-01/EP01-01-carte-topographique-geographique-ancienn.jpg', code: 'Carte · 1579', labelFr: "Carte ancienne d'Italie (Ortelius, 1579)", labelEn: 'Antique Map of Italy (Ortelius, 1579)' },
-      { driveId: 'media/sujets/EP-01/EP01-02-cardinal-commanditaire-contemple-paysage.jpg', code: 'Le Cardinal', labelFr: 'Hippolyte II d’Este face au relief abrupt', labelEn: 'Cardinal Ippolito II Facing the Slope' },
+      { driveId: 'media/sujets/EP-01/EP01-01-cette-medaille-bronze-commemore-cardinal.jpg', code: 'Tivoli · Relief', labelFr: 'Le versant escarpé de Tivoli (1550)', labelEn: 'Steep Slope of Tivoli (1550)' },
+      { driveId: 'media/sujets/EP-01/EP01-15-carte-topographique-geographique-ancienn.jpg', code: 'Carte · 1579', labelFr: "Carte ancienne d'Italie (Ortelius, 1579)", labelEn: 'Antique Map of Italy (Ortelius, 1579)' },
+      { driveId: 'media/sujets/EP-01/EP01-04-cardinal-commanditaire-contemple-relief.jpg', code: 'Le Cardinal', labelFr: 'Hippolyte II d’Este face au relief abrupt', labelEn: 'Cardinal Ippolito II Facing the Slope' },
       { driveId: 'media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg', code: 'Cento Fontane', labelFr: "L'Allée des Cent Fontaines", labelEn: 'Alley of a Hundred Fountains' },
-      { driveId: 'media/sujets/EP-01/EP01-05-architecte-pirro-ligorio-examine-topogra.jpg', code: 'Gravité · Sans pompe', labelFr: 'Grands jets alimentés par la seule gravité', labelEn: 'Grand Jets Powered by Gravity Alone' },
-      { driveId: 'media/sujets/EP-01/EP01-18-portrait-grave-philosophe-voyageur-miche.jpg', code: 'Montaigne · 1581', labelFr: 'Michel de Montaigne à Tivoli (1581)', labelEn: 'Michel de Montaigne in Tivoli (1581)' }
+      { driveId: 'media/sujets/EP-01/EP01-17-architecte-pirro-ligorio-examine-topogra.jpg', code: 'Gravité · Sans pompe', labelFr: 'Grands jets alimentés par la seule gravité', labelEn: 'Grand Jets Powered by Gravity Alone' },
+      { driveId: 'media/sujets/EP-01/EP01-29-portrait-grave-michel-montaigne-visiteur.jpg', code: 'Montaigne · 1581', labelFr: 'Michel de Montaigne à Tivoli (1581)', labelEn: 'Michel de Montaigne in Tivoli (1581)' }
     ],
     fr: {
       collection: 'Grandes prouesses humaines',
@@ -437,7 +437,7 @@ const PLACES = [
     eraKey: 'medieval',
     baseHearts: 45,
     keywords: 'ani turquie armenie route de la soie cathedrale arcs brises gothique trdat tuf silk road pointed arches',
-    map2dDriveId: 'media/sujets/S-03/S03-01-artisans-travaillent-echafaudage-bois-or.jpg',
+    map2dDriveId: 'media/sujets/S-03/S03-08-artisans-travaillent-echafaudage-bois-or.jpg',
     relief3dDriveId: null,
     shots: [],
     fr: {

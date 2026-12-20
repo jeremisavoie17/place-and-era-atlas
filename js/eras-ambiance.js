@@ -14,11 +14,11 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Orkney \u00b7 Mesopotamia \u00b7 Indus",
       tagFr: "Premiers foyers de pierre, barrages de p\u00eache et cit\u00e9s de brique",
       tagEn: "Stone hearths, woven river weirs, and Bronze Age cities",
-      poster: "media/sujets/S-14/S14-07-interieur-habitation-neolithique-revele.jpg",
+      poster: "media/sujets/S-14/S14-09-interieur-habitation-neolithique-revele.jpg",
       imgs: [
-        "media/sujets/S-14/S14-07-interieur-habitation-neolithique-revele.jpg",
-        "media/sujets/S-77/S77-07-vue-aerienne-mohenjo-daro-illustrant-urb.jpg",
-        "media/sujets/S-73/S73-03-port-ougarit-dockers-scribes-gerent-comm.jpg"
+        "media/sujets/S-14/S14-09-interieur-habitation-neolithique-revele.jpg",
+        "media/sujets/S-77/S77-03-vue-aerienne-mohenjo-daro-illustrant-urb.jpg",
+        "media/sujets/S-73/S73-01-port-ougarit-dockers-scribes-gerent-comm.jpg"
       ],
       introFr: "Avant le fer forg\u00e9 et la monnaie frapp\u00e9e, les soci\u00e9t\u00e9s humaines ma\u00eetrisent d\u00e9j\u00e0 leur environnement : maisons semi-enterr\u00e9es des Orcades, premi\u00e8res cit\u00e9s d\u2019argile de M\u00e9sopotamie et cit\u00e9s drain\u00e9es de l\u2019Indus.",
       introEn: "Long before iron or coinage, communities engineered resilient worlds\u2014semi-subterranean Orkney homes, Mesopotamian cities, and brick-drained Indus cities.",
@@ -50,10 +50,10 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       regionBadgeEn: "Mediterranean \u00b7 Asia \u00b7 Near East",
       tagFr: "Aqueducs gravitaires, voies dall\u00e9es et ateliers civiques",
       tagEn: "Gravity aqueducts, paved highways, and civic workshops",
-      poster: "media/sujets/S-11/S11-04-rue-commercante-animee-pompei-ses-passag.jpg",
+      poster: "media/sujets/S-11/S11-02-rue-commercante-animee-pompei-ses-passag.jpg",
       imgs: [
-        "media/sujets/S-11/S11-04-rue-commercante-animee-pompei-ses-passag.jpg",
-        "media/sujets/S-61/S61-06-vue-voie-romaine-achevee-artere-vitale.jpg",
+        "media/sujets/S-11/S11-02-rue-commercante-animee-pompei-ses-passag.jpg",
+        "media/sujets/S-61/S61-04-vue-voie-romaine-achevee-artere-vitale.jpg",
         "media/sujets/S-51/S51-05-temple-apollon-son-parvis-sacrificiel-se.jpg"
       ],
       introFr: "La route dall\u00e9e, le port fluvial et l\u2019aqueduc \u00e0 pente millim\u00e9tr\u00e9e relient les cit\u00e9s. La vie quotidienne bat autour des comptoirs chauds de rue, des fours \u00e0 pain et des sanctuaires.",
@@ -89,8 +89,8 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
       poster: "media/sujets/S-05/S05-05-cite-cahokia-son-grand-tertre-central.jpg",
       imgs: [
         "media/sujets/S-05/S05-05-cite-cahokia-son-grand-tertre-central.jpg",
-        "media/sujets/S-59/S59-09-fideles-traversent-labyrinthe-cathedrale.jpg",
-        "media/sujets/S-03/S03-07-cite-ani-s-etale-son-plateau.jpg"
+        "media/sujets/S-59/S59-07-fideles-traversent-labyrinthe-cathedrale.jpg",
+        "media/sujets/S-03/S03-06-cite-ani-s-etale-son-plateau.jpg"
       ],
       introFr: "Simultan\u00e9ment sur tous les continents : cit\u00e9s agricoles autochtones (Cahokia, Wendake), chasse au bison des Plaines, qarmaq et qulliq dans l\u2019Arctique, palais d\u2019eau en Inde et chantiers gothiques.",
       introEn: "Across continents simultaneously: Indigenous cities at Cahokia and Wendake, Plains buffalo jumps, Arctic qulliq stone lamps, Indian stepwells, and Gothic vaults.",
@@ -115,8 +115,8 @@ window.PE_CUSTOM_ERAS_AMBIANCE = true;
 nameEn:"Renaissance & Global Voyages",regionBadgeFr:"Europe \u00b7 Tombouctou \u00b7 Andes & Mexique",regionBadgeEn:"Europe \u00b7 Timbuktu \u00b7 Andes",
 tagFr:"Imprimerie, jardins hydrauliques, manuscrits du d\u00e9sert et cit\u00e9s lacustres",tagEn:"Printing presses, gravity gardens, desert libraries",
 poster:"media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
-imgs:["media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg","media/sujets/S-102/S102-08-maitre-imprimeur-son-apprenti-inspectent.jpg",
-"media/sujets/S-112/S112-07-damier-luxuriant-jardins-chinampas-borde.jpg"],introFr:"De l\u2019atelier de Gutenberg et des fontaines gravitaires de Tivoli "
+imgs:["media/sujets/EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg","media/sujets/S-102/S102-01-maitre-imprimeur-son-apprenti-inspectent.jpg",
+"media/sujets/S-112/S112-03-damier-luxuriant-jardins-chinampas-borde.jpg"],introFr:"De l\u2019atelier de Gutenberg et des fontaines gravitaires de Tivoli "
 +"aux manuscrits de Tombouctou et aux chinampas de Tenochtitlan, savoirs techniques et routes maritimes relient les continents.",
 introEn:"From Gutenberg\u2019s press and Tivoli\u2019s gravity fountains to Timbuktu\u2019s libraries and Tenochtitlan\u2019s chinampas, craftsmanship "
 +"and ocean routes linked every continent.",pillarsFr:[["1. Table & Alimentation","Pain de froment, \u00e9pices maritimes, ma\u00efs et cacao, salaisons."],
@@ -134,9 +134,9 @@ pillarsEn:[["1. Food & Table","Wheat loaves, maritime spices, Mesoamerican maize
 nameFr:"\u00c8re Industrielle & Mondes Modernes",nameEn:"Industrial Era & Modern Worlds",
 regionBadgeFr:"Europe \u00b7 Asie \u00b7 Am\u00e9riques & P\u00f4les",regionBadgeEn:"Europe \u00b7 Asia \u00b7 Americas & Poles",
 tagFr:"Vapeur, grands ouvrages civils, forages profonds, phares en mer et exp\u00e9ditions polaires",tagEn:"Steam works, deep wells, and polar voyages",
-poster:"media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg",
-imgs:["media/sujets/S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg","media/sujets/S-84/S84-09-famille-artisans-participe-taches-evapor.jpg",
-"media/sujets/S-06/S06-04-gardien-entretient-minutieusement-prisme.jpg"],introFr:"Des pompes \u00e0 vapeur de Londres aux forages de bambou de Zigong, "
+poster:"media/sujets/S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
+imgs:["media/sujets/S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg","media/sujets/S-84/S84-06-famille-artisans-participe-taches-evapor.jpg",
+"media/sujets/S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg"],introFr:"Des pompes \u00e0 vapeur de Londres aux forages de bambou de Zigong, "
 +"phares en mer et navires polaires, l\u2019ing\u00e9nierie relie les confins du globe.",introEn:"From London\u2019s steam pumping halls and Zigong\u2019s "
 +"deep bamboo wells to rock lighthouses and polar ships, engineering reshaped cities and frontiers.",pillarsFr:[["1. Table & Alimentation","Conserves "
 +"en fer-blanc, pain urbain, sel \u00e9vapor\u00e9 au gaz et rations polaires."],["2. Foyer, Chauffage & \u00c9clairage","Po\u00eales en fonte, charbon, "
