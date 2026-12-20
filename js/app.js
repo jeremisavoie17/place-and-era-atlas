@@ -1535,7 +1535,8 @@ function executeBestMatchSearch() {
 }
 
 function setLanguage(newLang) {
-  lang = newLang;
+  lang = (newLang === 'en') ? 'en' : 'fr';
+  try { localStorage.setItem('place_era_lang', lang); } catch (e) {}
   document.documentElement.lang = lang;
   const btnFr = document.getElementById('langBtnFr');
   const btnEn = document.getElementById('langBtnEn');
@@ -1641,7 +1642,12 @@ window.addEventListener('DOMContentLoaded', () => {
   initHeartVotes();
   checkSecretAtelierTriggers();
   setupAtlasGestures();
-  setLanguage('fr');
+  let initL = 'fr';
+  try { const qL = new URLSearchParams(location.search).get('lang');
+    initL = (qL === 'en' || qL === 'fr') ? qL : (localStorage.getItem('place_era_lang') === 'en' ? 'en' : 'fr'); } catch (e) {}
+  setLanguage(initL);
+  window.addEventListener('pageshow', () => { try { const sL = localStorage.getItem('place_era_lang');
+    if ((sL === 'en' || sL === 'fr') && sL !== lang) setLanguage(sL); } catch (e) {} });
   selectPlace('villa-deste', false);
   loadWorldAtlasData();
 });

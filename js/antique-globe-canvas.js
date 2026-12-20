@@ -28,8 +28,8 @@
       if (b.shots && b.shots.length) thumb = b.shots[0].r2Url || b.shots[0].driveId || '';
       if (!thumb && pl.heroImage) thumb = pl.heroImage;
       if (!thumb && pl.gallery && pl.gallery.length) thumb = pl.gallery[0].src || pl.gallery[0] || '';
-      const summary = b.question || plLoc.subtitle || plLoc.question || '';
-      const placeName = b.place || plLoc.location || '';
+      const summary = (langKey === 'en' && b.questionEn) || b.question || plLoc.subtitle || plLoc.question || '';
+      const placeName = (langKey === 'en' && b.siteEn) || b.place || b.site || plLoc.location || '';
       return Object.assign({}, it, { thumb, summary, placeName });
     });
   }

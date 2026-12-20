@@ -149,7 +149,7 @@
         out.push({
           uid: s.code, isMain: false, code: s.code,
           slug, url: `escales/${slug}/`,
-          title: s.title, eraLabel: s.eraPlace || fmtY(yMid),
+          title: (isEnLang() && s.titleEn) || s.title, eraLabel: (isEnLang() && s.eraPlaceEn) || s.eraPlace || fmtY(yMid),
           lat: s.lat, lon: s.lon, themeKey: s.themeKey || 'prowess', eraKey: 'all',
           cont: getCont(s.lat, s.lon), yStart, yEnd, yMid
         });
