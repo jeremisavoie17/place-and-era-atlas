@@ -11,7 +11,7 @@ function injectUxStyles(){if(byId('pe-ux-v2-styles'))return;var st=document.crea
   +'text-transform:uppercase;min-width:116px;text-align:center}.pe-yr-hit{box-shadow:0 0 0 2px #f0d28a,0 14px 28px rgba(0,0,0,.75)!important}'
   +'#quizSection img,#interactiveQuizSection img{object-fit:cover;object-position:center 28%}';document.head.appendChild(st);}
 function findEpisodesGrid(){var m=byId('peEpisodesMount');return(m&&m.querySelector('div.grid'))||byId('peLatestGrid');}
-window.peSyncChrono=function(){var el=byId('chronoEraLabel');if(!el)return;var e=isEn(),E=getEps();
+window.peSyncChrono=function(){if(document.getElementById('pascalinePlateWrap'))return;var el=byId('chronoEraLabel');if(!el)return;var e=isEn(),E=getEps();
   if(chronoYr===null){el.textContent=e?'Timeline \u00b7 All Chronicles ('+E.length+')':'Chronologie \u00b7 Tous les r\u00e9cits ('+E.length+')';return;}
   var yT=chronoYr<0?fmtYr(chronoYr,e):(e?'Year ':'An ')+chronoYr,ex=E.some(function(x){return x.year===chronoYr;});
   el.textContent=ex?(yT+' \u00b7 '+(e?'Contemporary Chronicles':'R\u00e9cits de l\u2019\u00e9poque')):((e?'Around ':'Autour de ')+yT);};

@@ -924,133 +924,97 @@ box-shadow:0 8px 18px rgba(0,0,0,.8),inset 0 3px 6px rgba(255,190,165,.28),inset
 .pe-wax-seal-btn:active{transform:scale(.95)}
 
 /* === PE_BOOK_PHYSICAL_HARDWARE_V14 === */
-#manuscriptSection > .pe-book-clasp-mount {
+/* 1. Transition continue du noir du Header (#030201) vers le bois chaud de la table (zéro ligne sèche) */
+#manuscriptSection.desk-wood-section {
   position: relative;
-  z-index: 32;
-  max-width: 430px !important;
-  width: calc(100% - 20px) !important;
-  margin: 0 auto -12px auto !important;
+  padding-top: 0.75rem !important;
+  padding-bottom: 2.5rem !important;
+  background:
+    radial-gradient(ellipse 70% 48% at 50% 52%, rgba(36, 21, 11, 0.85) 0%, rgba(12, 7, 4, 0.95) 64%, #030201 100%),
+    #030201 !important;
+}
+
+.pe-desk-blend-vignette {
+  display: none;
+}
+
+/* 2. Mécanisme Pascaline 100% NU posé directement sur la reliure du livre (zéro boîtier, zéro encadré) */
+.pe-bare-mech-anchor {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
   padding: 0 !important;
 }
-.pe-spine-clasp-plate {
-  position: relative;
-  background: radial-gradient(ellipse at 50% 15%, rgba(74, 49, 27, 0.96) 0%, rgba(28, 18, 10, 0.98) 68%, #120b06 100%);
-  border: 1.5px solid #b98c43;
-  border-bottom: 2.5px solid #6e4e1e;
-  border-radius: 7px 7px 4px 4px;
-  padding: 7px 14px 9px 14px;
-  box-shadow: 0 14px 26px rgba(0,0,0,0.85), 0 4px 8px rgba(0,0,0,0.65), inset 0 1px 0 rgba(255,238,194,0.35), inset 0 0 0 3px rgba(14,9,5,0.72);
+#pascalinePlateWrap.pe-bare-pascaline {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 3px !important;
+  box-shadow: none !important;
+  filter:
+    drop-shadow(0 9px 12px rgba(6, 3, 1, 0.88))
+    drop-shadow(0 2px 3px rgba(4, 2, 0, 0.96));
 }
-.pe-spine-clasp-plate::before,
-.pe-spine-clasp-plate::after {
-  content: "";
-  position: absolute;
-  bottom: -9px;
-  width: 22px;
-  height: 10px;
-  background: linear-gradient(180deg, #c79a46 0%, #6e4e1e 65%, #2b1c0b 100%);
-  border: 1px solid #3a2610;
-  border-radius: 0 0 3px 3px;
-  box-shadow: 0 5px 8px rgba(0,0,0,0.72);
-  pointer-events: none;
-}
-.pe-spine-clasp-plate::before { left: 26%; }
-.pe-spine-clasp-plate::after  { right: 26%; }
 
-.pe-clasp-rivet {
-  position: absolute;
-  width: 6.5px;
-  height: 6.5px;
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 35%, #fff3c9 0%, #c8963e 55%, #472d0b 100%);
-  box-shadow: 0 1px 2px rgba(0,0,0,0.9);
-  pointer-events: none;
-}
-.pe-clasp-toprow {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 5px;
-  padding: 0 4px;
-}
-.pe-clasp-title {
-  font-family: 'Cinzel', Georgia, serif;
-  font-size: 9.5px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: #ebd6a7;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.pe-clasp-actions { display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0; }
-.pe-clasp-pin {
-  padding: 2px 7px;
-  border-radius: 2px;
-  border: 1px solid rgba(205, 165, 92, 0.45);
-  background: rgba(18, 11, 6, 0.9);
-  color: #dfd0b2;
-  font-family: 'Cinzel', Georgia, serif;
-  font-size: 8.8px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: all 0.16s ease;
-}
-.pe-clasp-pin:hover { border-color: #f0d28a; color: #fff8e7; background: #3d2814; }
-.pe-clasp-pin-crimson {
-  background: linear-gradient(180deg, #7e2219 0%, #4d120c 100%);
-  border-color: rgba(223, 193, 123, 0.65);
-  color: #fbf2de;
-}
-.pe-clasp-pin-crimson:hover { background: linear-gradient(180deg, #9c2b20 0%, #631710 100%); }
-.pe-clasp-mechrow { display: flex; align-items: center; justify-content: center; gap: 8px; }
-.pe-clasp-mechrow #pascalinePlateWrap {
-  width: 256px;
-  max-width: calc(100% - 68px);
-  margin: 0;
-  box-shadow: 0 6px 14px rgba(0,0,0,0.85), 0 0 0 1px rgba(223,193,123,0.32);
-}
-.pe-clasp-mechrow .pasc-cell { font-size: 13px !important; }
-.pe-clasp-mechrow .pasc-cell-era { font-size: 9.2px !important; }
-.pe-clasp-step {
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  border: 1.2px solid #c59b4d;
-  background: radial-gradient(circle at 35% 30%, #3d2916 0%, #191008 80%);
-  color: #f3dfb1;
-  font-family: 'Cinzel', serif;
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  box-shadow: 0 3px 8px rgba(0,0,0,0.75);
-  transition: all 0.16s ease;
-}
-.pe-clasp-step:hover { background: #8b261d; border-color: #f5dfa8; color: #ffffff; transform: scale(1.07); }
-
+/* 3. Cavaliers de tranche en feutre de laine foulée teinté aux pigments naturels d'archive */
 #bookTabBar #tabBtnStrata { display: inline-flex !important; }
-#bookTabBar.pe-fore-edge-tabs { background: transparent !important; border: 0 !important; box-shadow: none !important; }
+#bookTabBar.pe-fore-edge-tabs {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
 #bookTabBar.pe-fore-edge-tabs > button {
   order: 0 !important;
   display: inline-flex !important;
   align-items: center !important;
-  gap: 5px !important;
+  gap: 5.5px !important;
   cursor: pointer;
+  position: relative !important;
+  overflow: hidden;
   transition: transform 0.18s ease, filter 0.18s ease, box-shadow 0.18s ease;
 }
-.pe-tab-notch { font-size: 10px; opacity: 0.88; line-height: 1; }
+.pe-tab-notch { font-size: 9.8px; opacity: 0.92; line-height: 1; }
+
+/* 5 teintes historiques de feutre naturel (mi-tons sourds : distincts à l'œil mais jamais criards) */
+#bookTabBar.pe-fore-edge-tabs > #tabBtnIndex  { --felt-a: #6e5333; --felt-b: #8f6e47; --felt-c: #7b5d3b; --felt-edge: #b38e61; } /* 1. Ocre chamois */
+#bookTabBar.pe-fore-edge-tabs > #tabBtnStory  { --felt-a: #6b2d25; --felt-b: #8d3e34; --felt-c: #78332a; --felt-edge: #b55a4e; } /* 2. Garance patinée */
+#bookTabBar.pe-fore-edge-tabs > #tabBtnStrata { --felt-a: #46533b; --felt-b: #5e6f50; --felt-c: #4f5e43; --felt-edge: #839772; } /* 3. Sauge d'herbier */
+#bookTabBar.pe-fore-edge-tabs > #tabBtnGames  { --felt-a: #3a4b57; --felt-b: #4f6575; --felt-c: #425563; --felt-edge: #7691a4; } /* 4. Ardoise délavée */
+#bookTabBar.pe-fore-edge-tabs > #tabBtnQuiz   { --felt-a: #583d48; --felt-b: #745260; --felt-c: #634551; --felt-edge: #9b7384; } /* 5. Prune sépia */
+
+/* Grain fibreux mat de laine foulée (double texture feutrée sans reflet métallique) */
+#bookTabBar.pe-fore-edge-tabs > button.brass-tab,
+#bookTabBar.pe-fore-edge-tabs > button.brass-tab-active {
+  background-color: var(--felt-b, #7b5d3b) !important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.45' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='72' height='72' filter='url(%23w)' opacity='0.38'/%3E%3C/svg%3E"),
+    repeating-linear-gradient(125deg, rgba(255,245,225,0.035) 0px, rgba(255,245,225,0.035) 1px, rgba(15,8,3,0.045) 1px, rgba(15,8,3,0.045) 3px),
+    linear-gradient(90deg, var(--felt-a) 0%, var(--felt-b) 35%, var(--felt-c) 100%) !important;
+  background-blend-mode: soft-light, normal, normal !important;
+}
+
+/* Surpiqûre au fil de lin écru sur le bord du feutre */
+#bookTabBar.pe-fore-edge-tabs > button::after {
+  content: "";
+  position: absolute;
+  inset: 2.5px 3.5px 2.5px 7px;
+  border: 1px dashed rgba(248, 236, 208, 0.34);
+  border-left: 0;
+  border-radius: 0 4px 4px 0;
+  pointer-events: none;
+}
 
 @media (max-width: 1023px) {
-  #manuscriptSection > .pe-book-clasp-mount { margin-bottom: 10px !important; }
-  .pe-spine-clasp-plate::before, .pe-spine-clasp-plate::after { display: none; }
+  .pe-bare-mech-anchor {
+    display: flex;
+    justify-content: center;
+    margin: -4px auto 10px auto !important;
+    position: relative;
+    z-index: 30;
+  }
+  #pascalinePlateWrap.pe-bare-pascaline { width: 214px !important; }
+  #pascalinePlateWrap.pe-bare-pascaline .pasc-cell { font-size: 12.2px !important; }
+  #pascalinePlateWrap.pe-bare-pascaline .pasc-cell-era { font-size: 8.6px !important; }
+
   #bookTabBar.pe-fore-edge-tabs {
     display: flex !important;
     flex-wrap: wrap !important;
@@ -1058,38 +1022,78 @@ box-shadow:0 8px 18px rgba(0,0,0,.8),inset 0 3px 6px rgba(255,190,165,.28),inset
     gap: 5px !important;
     width: 100% !important;
     padding: 0 4px 10px 4px !important;
-    margin: -14px auto 8px auto !important;
+    margin: 0 auto 8px auto !important;
   }
   #bookTabBar.pe-fore-edge-tabs > button {
     width: auto !important;
     padding: 6px 10px !important;
-    font-size: 10.5px !important;
-    border-radius: 4px 4px 2px 2px !important;
+    font-size: 10.2px !important;
+    border-radius: 4px !important;
+    color: #f3e7cf !important;
+    border: 1px solid var(--felt-edge) !important;
+  }
+  #bookTabBar.pe-fore-edge-tabs > button.brass-tab-active {
+    border: 1.5px solid #efd28d !important;
+    color: #fffaf0 !important;
+    filter: brightness(1.14);
   }
 }
 
 @media (min-width: 1024px) {
-  #manuscriptSection > .pe-book-clasp-mount { margin-bottom: -24px !important; }
   .real-book-stage {
     position: relative !important;
     width: 98vw !important;
     max-width: 1440px !important;
-    height: clamp(770px, 63vw, 920px) !important;
+    height: clamp(775px, 63.2vw, 920px) !important;
     padding: 0 !important;
     background: transparent !important;
     box-shadow: none !important;
   }
+
   .real-book-stage::before {
-    -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.45) 4.5%, #000 11%, #000 89%, rgba(0,0,0,0.45) 95.5%, transparent 100%) !important;
-    mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,0.45) 4.5%, #000 11%, #000 89%, rgba(0,0,0,0.45) 95.5%, transparent 100%) !important;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
   }
+
+  /* Fondu continu vers #030201 sur les 4 bords de la table en bois (efface toute ligne de coupure) */
+  .pe-desk-blend-vignette {
+    display: block;
+    position: absolute;
+    inset: -2px;
+    z-index: 1;
+    pointer-events: none;
+    background:
+      linear-gradient(180deg, #030201 0%, rgba(3, 2, 1, 0.92) 1.8%, rgba(5, 3, 2, 0.56) 4.4%, rgba(8, 5, 3, 0.18) 6.6%, transparent 8.5%, transparent 92.8%, rgba(5, 3, 2, 0.58) 96.6%, #030201 100%),
+      linear-gradient(90deg, #030201 0%, rgba(3, 2, 1, 0.84) 3.8%, rgba(8, 5, 3, 0.30) 8.4%, transparent 12.5%, transparent 87.5%, rgba(8, 5, 3, 0.30) 91.6%, rgba(3, 2, 1, 0.84) 96.2%, #030201 100%);
+  }
+
+  /* Pascaline nue attachée directement sur le haut de la reliure du livre (dans la gouttière centrale 43.3%..56.7%) */
+  .pe-bare-mech-anchor {
+    position: absolute !important;
+    left: 50% !important;
+    top: 3.6% !important;
+    transform: translateX(-50%) !important;
+    z-index: 32 !important;
+  }
+  #pascalinePlateWrap.pe-bare-pascaline {
+    width: clamp(174px, 13.4vw, 196px) !important;
+    margin: 0 !important;
+  }
+  #pascalinePlateWrap.pe-bare-pascaline .pasc-cell {
+    font-size: clamp(10.2px, 0.86vw, 12.2px) !important;
+  }
+  #pascalinePlateWrap.pe-bare-pascaline .pasc-cell-era {
+    font-size: clamp(7.4px, 0.64vw, 8.8px) !important;
+  }
+
+  /* Zone sûre des 2 pages de vélin */
   #panelStory:not(.hidden),
   #panelGames:not(.hidden),
   #panelQuiz:not(.hidden),
   #panelStrata:not(.hidden),
   #panelIndex:not(.hidden) {
     position: absolute !important;
-    top: 7.9% !important;
+    top: 8.3% !important;
     bottom: 8.9% !important;
     left: 0 !important;
     right: 0 !important;
@@ -1117,7 +1121,7 @@ box-shadow:0 8px 18px rgba(0,0,0,.8),inset 0 3px 6px rgba(255,190,165,.28),inset
 
   #panelStory .mounted-archival-plate > div {
     aspect-ratio: 16 / 9.4 !important;
-    max-height: 232px !important;
+    max-height: 230px !important;
   }
   #manuscriptSection #storyThumbnailsStrip {
     max-height: 112px !important;
@@ -1135,41 +1139,43 @@ box-shadow:0 8px 18px rgba(0,0,0,.8),inset 0 3px 6px rgba(255,190,165,.28),inset
   #manuscriptSection #storyAtmosphere { font-size: 14.5px !important; line-height: 1.43 !important; }
   #manuscriptSection .montaigne-leather-plaque { padding: 9px 14px !important; }
   #manuscriptSection #storyQuoteText { font-size: 14.1px !important; line-height: 1.39 !important; }
-  .pe-index-list-scroll { max-height: calc(100% - 58px) !important; overflow-y: auto !important; }
+  .pe-index-list-scroll { max-height: calc(100% - 86px) !important; overflow-y: auto !important; }
 
-  /* Cavaliers d'index logés sur l'épaisseur droite des pages (82.2% -> 89.4%) */
+  /* 5 Cavaliers en feutre teinté étagés sur l'épaisseur droite des pages */
   #bookTabBar.pe-fore-edge-tabs {
     position: absolute !important;
-    left: 82.2% !important;
+    left: 82.15% !important;
     top: 13% !important;
     width: auto !important;
     display: flex !important;
     flex-direction: column !important;
     align-items: flex-start !important;
-    gap: 7px !important;
+    gap: 7.5px !important;
     padding: 0 !important;
     z-index: 26 !important;
   }
   #bookTabBar.pe-fore-edge-tabs > button {
-    position: relative !important;
-    width: clamp(88px, 6.9vw, 106px) !important;
+    width: clamp(92px, 7.1vw, 110px) !important;
     justify-content: flex-start !important;
-    padding: 7px 8px 7px 10px !important;
-    border-radius: 0 6px 6px 0 !important;
+    padding: 7.5px 8px 7.5px 11px !important;
+    border-radius: 0 5px 5px 0 !important;
     border-left: none !important;
     font-family: 'Cinzel', Georgia, serif !important;
-    font-size: clamp(9.2px, 0.72vw, 10.6px) !important;
+    font-size: clamp(9.2px, 0.72vw, 10.5px) !important;
     font-weight: 700 !important;
-    letter-spacing: 0.04em !important;
+    letter-spacing: 0.045em !important;
     white-space: nowrap !important;
+    text-shadow: 0 1px 2px rgba(12, 6, 2, 0.78) !important;
   }
+  /* Ombre de pincement là où le signet en feutre sort d'entre deux pages */
   #bookTabBar.pe-fore-edge-tabs > button::before {
     content: "";
     position: absolute;
     inset: 0 auto 0 0;
-    width: 10px;
-    background: linear-gradient(90deg, rgba(16, 9, 3, 0.65) 0%, rgba(16, 9, 3, 0.18) 55%, transparent 100%);
+    width: 11px;
+    background: linear-gradient(90deg, rgba(14, 8, 3, 0.76) 0%, rgba(14, 8, 3, 0.22) 58%, transparent 100%);
     pointer-events: none;
+    z-index: 2;
   }
   #bookTabBar.pe-fore-edge-tabs > button:nth-child(1) { --tab-step: 0px; }
   #bookTabBar.pe-fore-edge-tabs > button:nth-child(2) { --tab-step: 2.5px; }
@@ -1179,23 +1185,35 @@ box-shadow:0 8px 18px rgba(0,0,0,.8),inset 0 3px 6px rgba(255,190,165,.28),inset
 
   #bookTabBar.pe-fore-edge-tabs > button.brass-tab {
     transform: translateX(var(--tab-step, 0px));
-    background: linear-gradient(90deg, #cbb07c 0%, #e8d5b0 26%, #d4b886 100%) !important;
-    border: 1.4px solid #6b4b20 !important;
+    border: 1px solid rgba(34, 20, 9, 0.65) !important;
+    border-top-color: var(--felt-edge, #9b7a52) !important;
     border-left: 0 !important;
-    color: #21140a !important;
-    box-shadow: 4px 5px 10px rgba(0,0,0,0.55), inset 0 1px 0 rgba(255,248,230,0.65) !important;
+    color: #efe2c8 !important;
+    filter: brightness(0.94) saturate(0.94);
+    box-shadow:
+      3px 4px 9px rgba(0, 0, 0, 0.58),
+      inset 0 1px 1px rgba(255, 246, 224, 0.22),
+      inset 0 -2px 3px rgba(15, 8, 3, 0.42) !important;
   }
   #bookTabBar.pe-fore-edge-tabs > button.brass-tab:hover {
     transform: translateX(calc(var(--tab-step, 0px) + 5px));
-    filter: brightness(1.06);
+    filter: brightness(1.06) saturate(1.02);
+    color: #fff8eb !important;
   }
+  /* L'onglet actif garde sa propre teinte de feutre, sort davantage (+7px) et s'illumine d'un filet doré */
   #bookTabBar.pe-fore-edge-tabs > button.brass-tab-active {
-    transform: translateX(calc(var(--tab-step, 0px) - 2px));
-    background: linear-gradient(90deg, #4b120c 0%, #862219 24%, #61160f 100%) !important;
-    border: 1.5px solid #e6c57a !important;
+    transform: translateX(calc(var(--tab-step, 0px) + 7px));
+    border: 1.5px solid #ead08e !important;
     border-left: 0 !important;
-    color: #fbf2de !important;
+    color: #fffaf0 !important;
+    filter: brightness(1.13) saturate(1.06);
     z-index: 5;
-    box-shadow: 5px 6px 14px rgba(0,0,0,0.75), 0 0 12px rgba(223,193,123,0.25), inset 0 1px 0 rgba(255,232,182,0.4) !important;
+    box-shadow:
+      6px 7px 14px rgba(0, 0, 0, 0.76),
+      inset 0 1px 1px rgba(255, 246, 220, 0.34),
+      inset 0 -2px 3px rgba(15, 8, 3, 0.35) !important;
+  }
+  #bookTabBar.pe-fore-edge-tabs > button.brass-tab-active::after {
+    border-color: rgba(255, 241, 204, 0.52);
   }
 }

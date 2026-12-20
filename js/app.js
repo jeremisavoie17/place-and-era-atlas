@@ -450,7 +450,7 @@ function handleGazetteSubscribe(event) {
 /* ==========================================================================
    5. GRAND GLOBE TERRESTRE ANCIEN 3D -> FEUILLET RÉGIONAL 2D
    ========================================================================== */
-async function loadWorldAtlasData() {
+async function loadWorldAtlasData() { return;
   try {
     const res = await fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json');
     const topo = await res.json();
@@ -461,7 +461,7 @@ async function loadWorldAtlasData() {
   renderAtlasMap();
 }
 
-function renderAtlasMap() { if (window.__peCustomAtlas && window.renderAtlasMap !== renderAtlasMap) { return window.renderAtlasMap(); }
+function renderAtlasMap() { return; if (window.__peCustomAtlas && window.renderAtlasMap !== renderAtlasMap) { return window.renderAtlasMap(); }
   const svg = d3.select('#atlasSvg');
   if (svg.empty()) return;
   svg.selectAll('*').remove();
@@ -659,7 +659,7 @@ function updateMapModeChrome() {
   }
 }
 
-function flyGlobeToPlace(place, switchTo2DAfter = false) {
+function flyGlobeToPlace() { return;
   globeAutoSpin = false;
   const startRot = [...globeRotation];
   const targetRot = [-place.lon, -place.lat, 0];
@@ -889,9 +889,10 @@ function selectPlace(placeId, triggerFlyTo = true) {
     const sb = document.getElementById('slideshowBtn'); if (sb) sb.textContent = lang === 'fr' ? '\u25b6 S\u00e9quence' : '\u25b6 Sequence';
   }
   selectedPlaceId = placeId;
-  activeShotIndex = 0;
   customPuzzlePhotoUrl = null;
   const place = getCurrentPlace();
+  const _fIdx = (place.shots || []).findIndex(s => s.featured);
+  activeShotIndex = _fIdx >= 0 ? _fIdx : 0;
 
   if (triggerFlyTo) {
     flyGlobeToPlace(place, true);
@@ -949,7 +950,7 @@ window.addEventListener('keydown', (e) => {
 
 function switchDossierTab(tab) {
   activeDossierTab = tab;
-  ['story', 'games', 'quiz'].forEach(t => {
+  ['index', 'story', 'strata', 'games', 'quiz'].forEach(t => {
     const panel = document.getElementById('panel' + t.charAt(0).toUpperCase() + t.slice(1));
     const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));
     if (panel) panel.classList.toggle('hidden', t !== tab);
@@ -1500,7 +1501,7 @@ function renderHeroQuickPrompts() {
 function triggerSampleQuestion(placeId) {
   const place = PLACES.find(p => p.id === placeId);
   if (!place) return;
-  document.getElementById('questionSearchInput').value = place[lang].sampleQuestion;
+  const _qsi = document.getElementById('questionSearchInput'); if (_qsi) _qsi.value = place[lang].sampleQuestion;
   selectPlaceAndOpenManuscript(placeId);
 }
 
@@ -1527,7 +1528,7 @@ function handleQuestionSearch(val) {
 }
 
 function executeBestMatchSearch() {
-  const val = document.getElementById('questionSearchInput').value.trim();
+  const _qsi2 = document.getElementById('questionSearchInput'); const val = (_qsi2 ? _qsi2.value : '').trim();
   if (!val) return;
   handleQuestionSearch(val);
   const target = document.getElementById('manuscriptSection');
@@ -1795,7 +1796,7 @@ function closeEpisodeVideoPlayer() {
   isEpisodeVideoPlaying = false;
   const wrap = document.getElementById('storyVideoWrap');
   const vid = document.getElementById('storyEpisodeVideo');
-  if (vid) { vid.pause(); vid.removeAttribute('src'); vid.load(); }
+  if (vid && typeof vid.pause === 'function') { if (typeof vid.pause === 'function') vid.pause(); vid.removeAttribute('src'); vid.load(); }
   if (wrap) wrap.classList.add('hidden');
   syncEpisodeWatchButton();
 }

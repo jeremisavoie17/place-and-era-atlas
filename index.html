@@ -21,8 +21,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Feuille de style séparée -->
-  <link rel="stylesheet" href="css/styles.css?v=20261220144813" />
-<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220144813" /><!--PE_CSS_END-->
+  <link rel="stylesheet" href="css/styles.css?v=20261220151846" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220151846" /><!--PE_CSS_END-->
 
 <style id="pe-ux-carousel-earth">
 .pe-latest-wrap{position:relative;display:flex;align-items:center;gap:8px}
@@ -132,11 +132,6 @@
          ACTE II : LE GRAND MANUSCRIT OUVERT EN DOUBLE PAGE (RELIURE CUIR)
          ====================================================================== -->
                     <main id="manuscriptSection" class="desk-wood-section py-8 sm:py-12 px-1 sm:px-3 overflow-x-hidden">
-      <div id="peManuscriptChronoBar" class="pe-book-clasp-mount">
-        <div id="peChronoDock">
-          <aside id="chronoSection"></aside>
-        </div>
-      </div>
 
       <div id="bookNavRibbon" class="hidden">
         <span id="bookSeqLabel"></span>
@@ -144,6 +139,13 @@
       </div>
 
       <div class="real-book-stage relative mx-auto">
+        <div class="pe-desk-blend-vignette" aria-hidden="true"></div>
+        <div id="chronoSection" class="pe-bare-mech-anchor">
+          <div id="pascalinePlateWrap" class="pascaline-wrap pe-bare-pascaline select-none" title="Faites tourner les rouleaux pour explorer une année">
+            <img src="assets/pascaline-plate.webp" alt="Mécanisme chronologique" class="w-full h-auto block pointer-events-none" />
+          </div>
+          <input id="chronoYearInput" type="hidden" />
+        </div>
         <div id="bookTabBar" class="pe-fore-edge-tabs book-tab-bar" role="tablist" aria-label="Sections du manuscrit">
           <button id="tabBtnIndex" onclick="switchDossierTab('index')" role="tab" class="brass-tab" title="Table des matières (120 escales)">
             <span class="pe-tab-notch">☰</span><span id="uiTabIndex">Sommaire</span>
@@ -390,7 +392,7 @@
 
   <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
       <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220144813" type="video/mp4" />
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220151846" type="video/mp4" />
         <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
       </video>
       <div class="pe-hearth-backdrop absolute inset-0 z-10 pointer-events-none"></div>
@@ -569,21 +571,21 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261220144813"></script>
-  <script src="js/app.js?v=20261220144813"></script>
-  <script src="js/banque-bridge.js?v=20261220144813"></script>
-  <script src="js/affiliate-cabinet.js?v=20261220144813"></script>
-  <script src="js/book-strata.js?v=20261220144813"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261220144813"></script>
-<script src="js/pascaline-chrono.js?v=20261220144813"></script>
+  <script src="js/data.js?v=20261220151846"></script>
+  <script src="js/app.js?v=20261220151846"></script>
+  <script src="js/banque-bridge.js?v=20261220151846"></script>
+  <script src="js/affiliate-cabinet.js?v=20261220151846"></script>
+  <script src="js/book-strata.js?v=20261220151846"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261220151846"></script>
+<script src="js/pascaline-chrono.js?v=20261220151846"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=20261220144813"></script>
-  <script src="js/quiz-bank.js?v=20261220144813"></script>
-  <script src="js/quiz-engine.js?v=20261220144813"></script>
-  <script src="js/latest-episodes.js?v=20261220144813"></script>
+  <script src="js/eras-ambiance.js?v=20261220151846"></script>
+  <script src="js/quiz-bank.js?v=20261220151846"></script>
+  <script src="js/quiz-engine.js?v=20261220151846"></script>
+  <script src="js/latest-episodes.js?v=20261220151846"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261220144813"></script>
-  <script src="js/escale-links.js?v=20261220144813"></script>
-<script src="js/pe-ux-controls.js?v=20261220144813"></script>
+  <script src="js/escale-slugs.js?v=20261220151846"></script>
+  <script src="js/escale-links.js?v=20261220151846"></script>
+<script src="js/pe-ux-controls.js?v=20261220151846"></script>
 </body>
 </html>

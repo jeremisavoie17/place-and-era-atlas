@@ -796,7 +796,7 @@ const UI_STRINGS = {
     gazetteTitle: 'Receive Upcoming Expeditions & Illustrated Chronicles',
     gazetteDesc: 'Get a weekly illustrated historical chronicle, period landmarks, and documentary discoveries straight to your inbox.',
     gazettePlaceholder: 'Your email address…',
-    gazetteBtn: 'Subscribe to the Gazette',
+    gazetteBtn: 'Seal',
     dirKicker: 'Chronicle Directory & Audience Votes',
     dirTitle: 'All Atlas Expeditions',
     dirDesc: 'Support your favorite places with a heart (\u2665): your votes help shape our upcoming documentary episodes.'
