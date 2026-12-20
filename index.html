@@ -35,8 +35,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=block" rel="stylesheet" />
 
   <!-- Feuille de style séparée -->
-  <link rel="stylesheet" href="css/styles.css?v=20261220164644" />
-<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220164644" /><!--PE_CSS_END-->
+  <link rel="stylesheet" href="css/styles.css?v=20261220165829" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220165829" /><!--PE_CSS_END-->
 
 <style id="pe-ux-carousel-earth">
 .pe-latest-wrap{position:relative;display:flex;align-items:center;gap:8px}
@@ -85,42 +85,32 @@
     <h1 class="font-engraved title-mature-gold text-5xl sm:text-7xl lg:text-[82px] font-bold tracking-[0.14em] leading-none">PLACE & ERA</h1>
     <p id="uiTagline" class="font-editorial italic text-xl sm:text-[26px] text-[#f6efe2] leading-[1.5] max-w-2xl mx-auto">Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.</p>
   </div>
-  <div class="relative z-20 pb-5 text-center">
-    <a href="#manuscriptSection" class="hover:text-[#dfc17b] transition-colors"><span id="uiNavManuscriptText">Le Manuscrit</span></a>
-            <a href="#erasSection" class="hover:text-[#dfc17b] transition-colors"><span id="uiNavErasText">Époques</span></a>
-            <a href="#peCanadaEpisodesSection" class="hover:text-[#dfc17b] transition-colors"><span id="uiNavCanadaText">Acadie &amp; Canada</span></a>
-            <a href="#interactiveQuizSection" class="hover:text-[#dfc17b] transition-colors"><span id="uiNavQuizText">Quiz</span></a>
-            <a href="#atlasCatalogSection" class="hover:text-[#dfc17b] transition-colors"><span id="uiNavAtlasText">L’Atlas</span></a>
-          </div>
+        <div class="relative z-20 pb-7 text-center">
+        <a href="#manuscriptSection" class="inline-flex flex-col items-center gap-1 font-engraved text-[10.5px] uppercase tracking-[0.28em] text-[#dfc17b] hover:text-[#fbf4e4] transition-colors no-underline">
+          <span id="uiScrollExplore">Explorer l’Atlas</span>
+          <span class="text-sm leading-none">↓</span>
+        </a>
+      </div>
+    </header>
+
+    <div id="creatorStudioBar" class="hidden bg-[#18110c] border-b border-[#dfc17b]/30 px-4 sm:px-8 py-4 text-[#f7efe0]">
+      <div class="max-w-7xl mx-auto space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <span class="font-engraved text-xs uppercase tracking-widest text-[#dfc17b] font-bold">Atelier Créateur Déverrouillé</span>
           <div class="flex items-center gap-2">
-            <button onclick="exportStudioOrderJSON()"
-              class="px-3.5 py-1.5 bg-[#dfc17b] text-[#18110c] text-xs font-bold uppercase tracking-wider rounded-full hover:bg-[#f3d899] transition-colors">
-              Exporter JSON Studio
-            </button>
-            <button onclick="lockCreatorMode()"
-              class="px-3.5 py-1.5 border border-[#f7efe0]/30 text-xs font-medium rounded-full hover:bg-[#8b261d] transition-colors">
-              Verrouiller
-            </button>
+            <button onclick="exportStudioOrderJSON()" class="px-3.5 py-1.5 bg-[#dfc17b] text-[#18110c] text-xs font-bold uppercase tracking-wider rounded-full hover:bg-[#f3d899] transition-colors">Exporter JSON Studio</button>
+            <button onclick="lockCreatorMode()" class="px-3.5 py-1.5 border border-[#f7efe0]/30 text-xs font-medium rounded-full hover:bg-[#8b261d] transition-colors">Verrouiller</button>
           </div>
         </div>
-
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
           <div class="bg-[#241912] p-3.5 rounded-xl border border-[#dfc17b]/20">
-            <p class="text-[11px] uppercase tracking-wider text-[#dfc17b] font-semibold mb-2">
-              Intérêt du public (Votes ♥ en direct) :
-            </p>
+            <p class="text-[11px] uppercase tracking-wider text-[#dfc17b] font-semibold mb-2">Intérêt du public (Votes ♥ en direct) :</p>
             <div id="studioHeartsRanking" class="space-y-1.5 text-xs"></div>
           </div>
-
           <div class="bg-[#241912] p-3.5 rounded-xl border border-[#dfc17b]/20 space-y-2">
-            <p class="text-[11px] uppercase tracking-wider text-[#dfc17b] font-semibold">
-              Importer un visuel HD local pour l'escale active :
-            </p>
-            <input type="file" accept="image/*" onchange="handleLocalStudioImageUpload(event)"
-              class="w-full text-xs text-[#f7efe0] file:mr-3 file:py-1.5 file:px-3.5 file:rounded-full file:border-0 file:bg-[#dfc17b] file:text-[#18110c] file:font-semibold" />
-            <p class="text-[11px] text-[#cbbca4]">
-              Met à jour la scène principale.
-            </p>
+            <p class="text-[11px] uppercase tracking-wider text-[#dfc17b] font-semibold">Importer un visuel HD local pour l'escale active :</p>
+            <input type="file" accept="image/*" onchange="handleLocalStudioImageUpload(event)" class="w-full text-xs text-[#f7efe0] file:mr-3 file:py-1.5 file:px-3.5 file:rounded-full file:border-0 file:bg-[#dfc17b] file:text-[#18110c] file:font-semibold" />
+            <p class="text-[11px] text-[#cbbca4]">Met à jour la scène principale.</p>
           </div>
         </div>
       </div>
@@ -410,15 +400,15 @@
 
   <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
       <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220164644" type="video/mp4" />
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220165829" type="video/mp4" />
         <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
       </video>
       <div class="pe-hearth-backdrop absolute inset-0 z-10 pointer-events-none"></div>
 
       <div class="relative z-20 max-w-5xl mx-auto px-5 pt-14 pb-8 text-center space-y-3">
-        <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.32em] text-[#dfc17b] font-semibold">Portails Chronologiques · 5 Mondes Historiques</p>
+        <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.32em] text-[#dfc17b] font-semibold">Cinémathèque Chronologique · 5 Grandes Époques</p>
         <h2 id="uiErasLabel" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4] drop-shadow-lg">Traverser les Époques</h2>
-        <p id="uiErasDesc" class="font-editorial italic text-lg sm:text-xl text-[#e8dcc8] max-w-2xl mx-auto">Ouvrez une époque dans un nouvel onglet pour explorer ses scènes reconstituées, ses 6 piliers du quotidien et ses films.</p>
+        <p id="uiErasDesc" class="font-editorial italic text-lg sm:text-xl text-[#e8dcc8] max-w-2xl mx-auto">Choisissez une époque pour ouvrir sa page dédiée : photos thématiques HD, vie quotidienne et carrousel de films.</p>
       </div>
 
       <div class="relative z-20 max-w-7xl mx-auto w-full px-4 sm:px-8 pb-10 space-y-3">
@@ -428,7 +418,6 @@
         </div>
       </div>
     </section>
-<section id="peCanadaEpisodesSection" class="py-12 sm:py-16 px-4 sm:px-8 border-t border-[#c8a45d]/20 bg-[#080604]"></section>
 
 <section id="canadaEpisodesSection" class="pe-episodes-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
   <div class="max-w-7xl mx-auto space-y-8"><div class="max-w-3xl mx-auto text-center space-y-2.5">
@@ -549,21 +538,21 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261220164644"></script>
-  <script src="js/app.js?v=20261220164644"></script>
-  <script src="js/banque-bridge.js?v=20261220164644"></script>
-  <script src="js/affiliate-cabinet.js?v=20261220164644"></script>
-  <script src="js/book-strata.js?v=20261220164644"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261220164644"></script>
-<script src="js/pascaline-chrono.js?v=20261220164644"></script>
+  <script src="js/data.js?v=20261220165829"></script>
+  <script src="js/app.js?v=20261220165829"></script>
+  <script src="js/banque-bridge.js?v=20261220165829"></script>
+  <script src="js/affiliate-cabinet.js?v=20261220165829"></script>
+  <script src="js/book-strata.js?v=20261220165829"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261220165829"></script>
+<script src="js/pascaline-chrono.js?v=20261220165829"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=20261220164644"></script>
-  <script src="js/quiz-bank.js?v=20261220164644"></script>
-  <script src="js/quiz-engine.js?v=20261220164644"></script>
-  <script src="js/latest-episodes.js?v=20261220164644"></script>
+  <script src="js/eras-ambiance.js?v=20261220165829"></script>
+  <script src="js/quiz-bank.js?v=20261220165829"></script>
+  <script src="js/quiz-engine.js?v=20261220165829"></script>
+  <script src="js/latest-episodes.js?v=20261220165829"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261220164644"></script>
-  <script src="js/escale-links.js?v=20261220164644"></script>
-<script src="js/pe-ux-controls.js?v=20261220164644"></script>
+  <script src="js/escale-slugs.js?v=20261220165829"></script>
+  <script src="js/escale-links.js?v=20261220165829"></script>
+<script src="js/pe-ux-controls.js?v=20261220165829"></script>
 </body>
 </html>
