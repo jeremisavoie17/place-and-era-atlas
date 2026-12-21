@@ -35,8 +35,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=block" rel="stylesheet" />
 
   <!-- Feuille de style séparée -->
-  <link rel="stylesheet" href="css/styles.css?v=20261220213432" />
-<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220213432" /><!--PE_CSS_END-->
+  <link rel="stylesheet" href="css/styles.css?v=20261220223339" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220223339" /><!--PE_CSS_END-->
 
 <style id="pe-ux-carousel-earth">
 .pe-latest-wrap{position:relative;display:flex;align-items:center;gap:8px}
@@ -54,6 +54,30 @@
     <!-- ======================================================================
          ACTE 0 : BUREAU D'EXPLORATEUR À LA BOUGIE (PLEIN ÉCRAN IMMERSIF)
          ====================================================================== -->
+    <div id="creatorStudioBar" class="hidden bg-[#18110c] border-b border-[#dfc17b]/30 px-4 sm:px-8 py-4 text-[#f7efe0]">
+      <div class="max-w-7xl mx-auto space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <span class="font-engraved text-xs uppercase tracking-widest text-[#dfc17b] font-bold">Atelier Créateur Déverrouillé</span>
+          <div class="flex items-center gap-2">
+            <button onclick="exportStudioOrderJSON()" class="px-3.5 py-1.5 bg-[#dfc17b] text-[#18110c] text-xs font-bold uppercase tracking-wider rounded-full hover:bg-[#f3d899] transition-colors">Exporter JSON Studio</button>
+            <button onclick="lockCreatorMode()" class="px-3.5 py-1.5 border border-[#f7efe0]/30 text-xs font-medium rounded-full hover:bg-[#8b261d] transition-colors">Verrouiller</button>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <div class="bg-[#241912] p-3.5 rounded-xl border border-[#dfc17b]/20">
+            <p class="text-[11px] uppercase tracking-wider text-[#dfc17b] font-semibold mb-2">Intérêt du public (Votes ♥ en direct) :</p>
+            <div id="studioHeartsRanking" class="space-y-1.5 text-xs"></div>
+          </div>
+          <div class="bg-[#241912] p-3.5 rounded-xl border border-[#dfc17b]/20 space-y-2">
+            <p class="text-[11px] uppercase tracking-wider text-[#dfc17b] font-semibold">Importer un visuel HD local pour l'escale active :</p>
+            <input type="file" accept="image/*" onchange="handleLocalStudioImageUpload(event)" class="w-full text-xs text-[#f7efe0] file:mr-3 file:py-1.5 file:px-3.5 file:rounded-full file:border-0 file:bg-[#dfc17b] file:text-[#18110c] file:font-semibold" />
+            <p class="text-[11px] text-[#cbbca4]">Met à jour la scène principale.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="unifiedExplorerDesk" class="pe-unified-desk-stage">
     <header class="hero-desk-stage relative min-h-[84vh] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
   <div class="hero-desk-vignette absolute inset-0 z-10 pointer-events-none"></div>
   <div class="hero-top-bar relative z-20 w-full border-b border-[#dfc17b]/20">
@@ -85,36 +109,9 @@
     <h1 class="font-engraved title-mature-gold text-5xl sm:text-7xl lg:text-[82px] font-bold tracking-[0.14em] leading-none">PLACE & ERA</h1>
     <p id="uiTagline" class="font-editorial italic text-xl sm:text-[26px] text-[#f6efe2] leading-[1.5] max-w-2xl mx-auto">Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.</p>
   </div>
-        <div class="relative z-20 pb-7 text-center">
-        <a href="#manuscriptSection" class="inline-flex flex-col items-center gap-1 font-engraved text-[10.5px] uppercase tracking-[0.28em] text-[#dfc17b] hover:text-[#fbf4e4] transition-colors no-underline">
-          <span id="uiScrollExplore">Explorer l’Atlas</span>
-          <span class="text-sm leading-none">↓</span>
-        </a>
-      </div>
     </header>
 
-    <div id="creatorStudioBar" class="hidden bg-[#18110c] border-b border-[#dfc17b]/30 px-4 sm:px-8 py-4 text-[#f7efe0]">
-      <div class="max-w-7xl mx-auto space-y-3">
-        <div class="flex flex-wrap items-center justify-between gap-3">
-          <span class="font-engraved text-xs uppercase tracking-widest text-[#dfc17b] font-bold">Atelier Créateur Déverrouillé</span>
-          <div class="flex items-center gap-2">
-            <button onclick="exportStudioOrderJSON()" class="px-3.5 py-1.5 bg-[#dfc17b] text-[#18110c] text-xs font-bold uppercase tracking-wider rounded-full hover:bg-[#f3d899] transition-colors">Exporter JSON Studio</button>
-            <button onclick="lockCreatorMode()" class="px-3.5 py-1.5 border border-[#f7efe0]/30 text-xs font-medium rounded-full hover:bg-[#8b261d] transition-colors">Verrouiller</button>
-          </div>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-          <div class="bg-[#241912] p-3.5 rounded-xl border border-[#dfc17b]/20">
-            <p class="text-[11px] uppercase tracking-wider text-[#dfc17b] font-semibold mb-2">Intérêt du public (Votes ♥ en direct) :</p>
-            <div id="studioHeartsRanking" class="space-y-1.5 text-xs"></div>
-          </div>
-          <div class="bg-[#241912] p-3.5 rounded-xl border border-[#dfc17b]/20 space-y-2">
-            <p class="text-[11px] uppercase tracking-wider text-[#dfc17b] font-semibold">Importer un visuel HD local pour l'escale active :</p>
-            <input type="file" accept="image/*" onchange="handleLocalStudioImageUpload(event)" class="w-full text-xs text-[#f7efe0] file:mr-3 file:py-1.5 file:px-3.5 file:rounded-full file:border-0 file:bg-[#dfc17b] file:text-[#18110c] file:font-semibold" />
-            <p class="text-[11px] text-[#cbbca4]">Met à jour la scène principale.</p>
-          </div>
-        </div>
-      </div>
-    </div>
+    
 
     <!-- Notification flottante -->
     <div id="globalToast" class="hidden fixed bottom-5 right-5 z-50 max-w-sm">
@@ -129,14 +126,48 @@
     <!-- ======================================================================
          ACTE II : LE GRAND MANUSCRIT OUVERT EN DOUBLE PAGE (RELIURE CUIR)
          ====================================================================== -->
-                    <main id="manuscriptSection" class="desk-wood-section py-8 sm:py-12 px-1 sm:px-3 overflow-x-hidden">
+                    <main id="manuscriptSection" class="desk-wood-section py-8 sm:py-12 px-1 sm:px-3 overflow-x-hidden pe-ms-closed">
 
+      <!-- PE_CLOSED_BOOK_STAGE_START -->
+      <div id="peClosedBookStage" class="pe-closed-book-stage" aria-label="Manuscrit fermé">
+        <div class="pe-closed-book-3d" onclick="peUnlockManuscript('index')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();peUnlockManuscript('index');}">
+          <div class="pe-closed-page-block" aria-hidden="true"></div>
+          <div class="pe-closed-front-cover">
+            <div class="pe-closed-cover-typography">
+              <span id="peCoverKicker" class="pe-cover-kicker">ATLAS HISTORIQUE · ARCHIVES VÉRIFIÉES</span>
+              <span class="pe-cover-title">PLACE &amp; ERA</span>
+              <span class="pe-cover-rule"></span>
+              <span id="peCoverSub" class="pe-cover-sub">120 Chroniques · 5 Grandes Époques</span>
+            </div>
+            <div class="pe-closed-cover-foot">CAHIER I · CODEX</div>
+          </div>
+          <button type="button" id="peBrassClaspBtn" class="pe-brass-clasp-btn" onclick="event.stopPropagation(); peUnlockManuscript('index');" aria-label="Déverrouiller la barrure du Manuscrit">
+            <span class="pe-clasp-hinge" aria-hidden="true"></span>
+            <span class="pe-clasp-plate">
+              <span class="pe-clasp-rivet"></span>
+              <span class="pe-clasp-keyhole"></span>
+              <span class="pe-clasp-rivet"></span>
+            </span>
+          </button>
+        </div>
+        <p class="pe-clasp-caption" onclick="peUnlockManuscript('index')">
+          <span class="pe-clasp-spark">✦</span>
+          <span id="peClaspHintText">Cliquez sur la barrure pour ouvrir le Sommaire</span>
+        </p>
+      </div>
+      <!-- PE_CLOSED_BOOK_STAGE_END -->
       <div id="bookNavRibbon" class="hidden">
         <span id="bookSeqLabel"></span>
         <button type="button" id="bookOrderModeBtn" onclick="toggleBookOrderMode()"></button>
       </div>
 
-      <div class="real-book-stage relative mx-auto">
+      <div class="pe-open-book-wrap">
+          <!-- PE_CLOSE_BOOK_BTN_START -->
+          <button type="button" id="peCloseBookBtn" onclick="peCloseManuscript()" class="pe-close-book-pill" title="Refermer le Manuscrit">
+            <span>✕</span><span id="peCloseBookBtnText">Refermer</span>
+          </button>
+          <!-- PE_CLOSE_BOOK_BTN_END -->
+          <div class="real-book-stage relative mx-auto">
         <div class="pe-desk-blend-vignette" aria-hidden="true"></div>
         <div id="chronoSection" class="pe-bare-mech-anchor">
           <div id="pascalinePlateWrap" class="pascaline-wrap pe-bare-pascaline select-none" title="Faites tourner les rouleaux pour explorer une année">
@@ -396,11 +427,13 @@
         <p id="bookLightboxCaption" onclick="event.stopPropagation()" class="mt-3 font-editorial italic text-lg text-[#f5ecdc] text-center"></p>
       </div>
 
+            </div><!-- /.pe-open-book-wrap -->
     </main>
+    </div><!-- /#unifiedExplorerDesk -->
 
   <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
       <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220213432" type="video/mp4" />
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220223339" type="video/mp4" />
         <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
       </video>
       <div class="pe-hearth-backdrop absolute inset-0 z-10 pointer-events-none"></div>
@@ -538,21 +571,22 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261220213432"></script>
-  <script src="js/app.js?v=20261220213432"></script>
-  <script src="js/banque-bridge.js?v=20261220213432"></script>
-  <script src="js/affiliate-cabinet.js?v=20261220213432"></script>
-  <script src="js/book-strata.js?v=20261220213432"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261220213432"></script>
-<script src="js/pascaline-chrono.js?v=20261220213432"></script>
+  <script src="js/data.js?v=20261220223339"></script>
+  <script src="js/app.js?v=20261220223339"></script>
+  <script src="js/banque-bridge.js?v=20261220223339"></script>
+  <script src="js/affiliate-cabinet.js?v=20261220223339"></script>
+  <script src="js/book-strata.js?v=20261220223339"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261220223339"></script>
+<script src="js/pascaline-chrono.js?v=20261220223339"></script>
+    <script src="js/book-clasp-intro.js?v=20261220223339"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=20261220213432"></script>
-  <script src="js/quiz-bank.js?v=20261220213432"></script>
-  <script src="js/quiz-engine.js?v=20261220213432"></script>
-  <script src="js/latest-episodes.js?v=20261220213432"></script>
+  <script src="js/eras-ambiance.js?v=20261220223339"></script>
+  <script src="js/quiz-bank.js?v=20261220223339"></script>
+  <script src="js/quiz-engine.js?v=20261220223339"></script>
+  <script src="js/latest-episodes.js?v=20261220223339"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261220213432"></script>
-  <script src="js/escale-links.js?v=20261220213432"></script>
-<script src="js/pe-ux-controls.js?v=20261220213432"></script>
+  <script src="js/escale-slugs.js?v=20261220223339"></script>
+  <script src="js/escale-links.js?v=20261220223339"></script>
+<script src="js/pe-ux-controls.js?v=20261220223339"></script>
 </body>
 </html>

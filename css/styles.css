@@ -1407,3 +1407,448 @@ header nav a[href="#directoryCatalogSection"] { display: inline-flex !important;
 #editorialDirectoryGrid .pe-doc-card h3 { color: #fbf3e4 !important; }
 #editorialDirectoryGrid .pe-doc-card:hover h3 { color: #f5da93 !important; }
 #editorialDirectoryGrid .pe-doc-card p { color: #ebe0cc; }
+
+/* === PE_QUIZ_EMPIRE_FELT_V21 === */
+/* Fond Feutre Vert Empire / Cabinet d'Archiviste pour trancher noblement avec le bois chaud */
+#interactiveQuizSection.pe-quiz-section {
+  position: relative;
+  border-top: 1.5px solid rgba(223, 193, 123, 0.40) !important;
+  border-bottom: 1.5px solid rgba(223, 193, 123, 0.40) !important;
+  background-color: #071611 !important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cfilter id='qf'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.32' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='96' height='96' filter='url(%23qf)' opacity='0.22'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse 76% 60% at 50% 38%, rgba(22, 58, 44, 0.95) 0%, rgba(11, 31, 24, 0.97) 58%, #05100c 100%) !important;
+  background-blend-mode: soft-light, normal !important;
+  box-shadow:
+    inset 0 1px 0 rgba(223, 193, 123, 0.14),
+    inset 0 -1px 0 rgba(223, 193, 123, 0.14),
+    inset 0 34px 64px rgba(2, 7, 5, 0.65),
+    inset 0 -34px 64px rgba(2, 7, 5, 0.65) !important;
+}
+#interactiveQuizSection #uiQuizDesc {
+  color: #dfe8e1 !important;
+}
+#interactiveQuizSection #peQuizAppMount > div {
+  background: linear-gradient(180deg, rgba(10, 25, 19, 0.95) 0%, rgba(6, 15, 12, 0.98) 100%) !important;
+  border-color: rgba(223, 193, 123, 0.44) !important;
+  box-shadow:
+    0 28px 64px rgba(0, 0, 0, 0.80),
+    0 0 0 1px rgba(223, 193, 123, 0.10),
+    inset 0 1px 0 rgba(243, 218, 160, 0.15) !important;
+}
+#interactiveQuizSection select {
+  background-color: #0b1c15 !important;
+  border-color: rgba(223, 193, 123, 0.42) !important;
+  color: #f5ecdc !important;
+}
+
+/* === PE_UNIFIED_DESK_AND_ISOLATED_BOOK_V22 === */
+/* Table d'explorateur unique partagée entre le Header (bougie, parchemins, loupe) et le Grand Manuscrit isolé */
+.pe-unified-desk-stage {
+  position: relative;
+  background-color: #0d0805;
+  background-image:
+    linear-gradient(180deg, rgba(6, 4, 3, 0.25) 0%, rgba(10, 6, 4, 0.05) 35%, rgba(10, 6, 4, 0.18) 88%, #070503 100%),
+    url("../assets/desk-walnut-tile.webp?v=20261220222435");
+  background-repeat: no-repeat, repeat-y;
+  background-size: 100% 100%, 100% auto;
+  background-position: top center, top center;
+}
+
+/* L'image haute du bureau (bougie, boussole, loupe) se fond en douceur dans le bois continu (zéro bande noire !) */
+.pe-unified-desk-stage::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: clamp(540px, 64vw, 940px);
+  z-index: 0;
+  pointer-events: none;
+  background-image: url("https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/header-desk.jpg");
+  background-size: cover;
+  background-position: center top;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 64%, rgba(0,0,0,0.55) 84%, transparent 100%);
+  mask-image: linear-gradient(180deg, #000 0%, #000 64%, rgba(0,0,0,0.55) 84%, transparent 100%);
+}
+
+header.hero-desk-stage {
+  min-height: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-bottom: 0 !important;
+  z-index: 2;
+}
+
+header.hero-desk-stage .hero-desk-vignette {
+  background:
+    radial-gradient(ellipse 68% 70% at 50% 48%, rgba(12, 8, 5, 0.18) 0%, rgba(5, 3, 2, 0.62) 100%),
+    linear-gradient(180deg, rgba(6, 4, 3, 0.68) 0%, rgba(12, 8, 5, 0.12) 55%, transparent 100%) !important;
+}
+
+header.hero-desk-stage .hero-center-halo {
+  padding-top: 2.5rem !important;
+  padding-bottom: 1.5rem !important;
+}
+
+@media (min-width: 640px) {
+  header.hero-desk-stage .hero-center-halo {
+    padding-top: 3.4rem !important;
+    padding-bottom: 1.75rem !important;
+  }
+}
+
+#manuscriptSection.desk-wood-section {
+  position: relative;
+  z-index: 3;
+  background: transparent !important;
+  background-image: none !important;
+  padding-top: 0.25rem !important;
+  padding-bottom: 3.25rem !important;
+}
+
+/* Masquer l'ancien fondu noir qui entourait l'ancienne planche rectangulaire */
+#manuscriptSection .pe-desk-blend-vignette {
+  display: none !important;
+}
+
+@media (min-width: 1024px) {
+  /* Le grimoire détouré repose directement sur le bois sombre du Header avec une ombre portée réaliste */
+  .real-book-stage::before {
+    background-image: url("../assets/book-open-isolated.webp?v=20261220222435") !important;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+    filter:
+      drop-shadow(0 32px 42px rgba(2, 1, 0, 0.92))
+      drop-shadow(0 10px 16px rgba(3, 1, 0, 0.95))
+      drop-shadow(0 2px 4px rgba(0, 0, 0, 0.98));
+  }
+}
+
+/* === PE_CLOSED_BOOK_3D_CLASP_V23 === */
+.pe-closed-book-stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem 1rem 1.75rem 1rem;
+  perspective: 2200px;
+  position: relative;
+  z-index: 25;
+}
+
+.pe-closed-book-3d {
+  position: relative;
+  width: min(82vw, 430px);
+  aspect-ratio: 760 / 980;
+  transform-style: preserve-3d;
+  cursor: pointer;
+  border-radius: 6px 12px 12px 6px;
+  transform: rotateX(5deg) translateY(0);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), filter 0.45s ease;
+  filter:
+    drop-shadow(0 34px 44px rgba(2, 1, 0, 0.94))
+    drop-shadow(0 12px 18px rgba(0, 0, 0, 0.96));
+}
+
+@media (min-width: 640px) {
+  .pe-closed-book-3d {
+    width: min(68vw, 468px);
+  }
+}
+
+.pe-closed-book-3d:hover {
+  transform: rotateX(3deg) translateY(-4px);
+}
+
+.pe-closed-page-block {
+  position: absolute;
+  top: 2.2%;
+  bottom: 2.2%;
+  right: -13px;
+  width: 24px;
+  border-radius: 0 5px 5px 0;
+  background-image: url("../assets/book-page-edge.webp?v=20261220223339");
+  background-size: cover;
+  background-position: center;
+  box-shadow:
+    inset 4px 0 8px rgba(12, 7, 3, 0.72),
+    inset 0 2px 4px rgba(0, 0, 0, 0.55),
+    4px 8px 16px rgba(0, 0, 0, 0.85);
+  z-index: 1;
+}
+
+.pe-closed-front-cover {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  border-radius: 5px 10px 10px 5px;
+  background-image: url("../assets/book-closed-cover.webp?v=20261220223339");
+  background-size: cover;
+  background-position: center;
+  border: 1px solid rgba(212, 170, 96, 0.22);
+  box-shadow:
+    inset 2px 0 5px rgba(255, 224, 166, 0.08),
+    inset -3px -3px 9px rgba(0, 0, 0, 0.72),
+    4px 0 10px rgba(0, 0, 0, 0.75);
+  transform-origin: 4% 50%;
+  backface-visibility: hidden;
+  transition: transform 0.78s cubic-bezier(0.32, 0.04, 0.18, 1), box-shadow 0.6s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 13% 11% 9% 18%;
+  user-select: none;
+}
+
+.pe-closed-cover-typography {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.pe-cover-kicker {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: clamp(8px, 1.5vw, 9.8px);
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  color: rgba(219, 182, 112, 0.78);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.92);
+}
+
+.pe-cover-title {
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: clamp(23px, 4.2vw, 33px);
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  background: linear-gradient(180deg, #f7e3b0 0%, #cfa154 55%, #9d712d 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 2px rgba(5, 2, 0, 0.95));
+}
+
+.pe-cover-rule {
+  display: block;
+  width: 58%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(219, 180, 106, 0.68), transparent);
+}
+
+.pe-cover-sub {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: clamp(13px, 2.2vw, 16px);
+  color: rgba(232, 211, 173, 0.82);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.95);
+}
+
+.pe-closed-cover-foot {
+  text-align: center;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  color: rgba(196, 158, 92, 0.62);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.95);
+}
+
+.pe-brass-clasp-btn {
+  position: absolute;
+  right: -20px;
+  top: 50%;
+  width: 68px;
+  height: 54px;
+  margin-top: -27px;
+  z-index: 6;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  transform-origin: 86% 50%;
+  transition: transform 0.28s cubic-bezier(0.34, 1.36, 0.64, 1), filter 0.25s ease;
+  filter: drop-shadow(-3px 6px 10px rgba(0, 0, 0, 0.88));
+}
+
+.pe-closed-book-3d:hover .pe-brass-clasp-btn,
+.pe-brass-clasp-btn:hover {
+  transform: translateX(2px) scale(1.05);
+  filter:
+    drop-shadow(0 0 12px rgba(236, 196, 114, 0.48))
+    drop-shadow(-3px 6px 10px rgba(0, 0, 0, 0.9));
+}
+
+.pe-clasp-plate {
+  position: absolute;
+  left: 0;
+  top: 4px;
+  bottom: 4px;
+  right: 10px;
+  border-radius: 10px 4px 4px 10px;
+  background:
+    radial-gradient(circle at 28% 32%, rgba(255, 234, 178, 0.65) 0%, transparent 52%),
+    linear-gradient(135deg, #e7c579 0%, #b5883b 42%, #6f4e1c 78%, #b98d42 100%);
+  border: 1.5px solid #3c260b;
+  box-shadow:
+    inset 0 1px 1px rgba(255, 242, 204, 0.72),
+    inset 0 -2px 4px rgba(38, 22, 6, 0.82);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px 6px 8px;
+}
+
+.pe-clasp-hinge {
+  position: absolute;
+  right: 2px;
+  top: 1px;
+  bottom: 1px;
+  width: 13px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #5e4016 0%, #dfb96a 46%, #4a300e 100%);
+  border: 1px solid #2c1b07;
+  box-shadow: inset 0 2px 2px rgba(255, 236, 190, 0.45);
+}
+
+.pe-clasp-rivet {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fff0c7 0%, #9b6f27 70%, #3a2408 100%);
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.75);
+}
+
+.pe-clasp-keyhole {
+  width: 9px;
+  height: 13px;
+  border-radius: 5px 5px 2px 2px;
+  background: #1d1106;
+  box-shadow: inset 0 1px 2px #000, 0 1px 0 rgba(255, 230, 175, 0.55);
+}
+
+.pe-clasp-caption {
+  margin: 1.15rem 0 0 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 1.05rem;
+  border-radius: 9999px;
+  background: rgba(14, 9, 6, 0.78);
+  border: 1px solid rgba(223, 193, 123, 0.36);
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #dfc17b;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.65);
+}
+
+.pe-clasp-caption:hover {
+  color: #fbf3e4;
+  border-color: rgba(223, 193, 123, 0.8);
+  background: rgba(26, 17, 10, 0.9);
+}
+
+.pe-open-book-wrap {
+  position: relative;
+  transform-origin: center 35%;
+}
+
+.pe-close-book-pill {
+  position: absolute;
+  top: 2px;
+  right: max(1rem, 8.5%);
+  z-index: 45;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.75rem;
+  border-radius: 9999px;
+  background: rgba(15, 10, 6, 0.84);
+  border: 1px solid rgba(223, 193, 123, 0.38);
+  color: #d7c3a0;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pe-close-book-pill:hover {
+  background: #24180e;
+  color: #fbf3e4;
+  border-color: #dfc17b;
+}
+
+#manuscriptSection.pe-ms-closed .pe-open-book-wrap,
+#manuscriptSection.pe-ms-unclasping .pe-open-book-wrap {
+  max-height: 0 !important;
+  opacity: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+  transform: scale(0.94);
+}
+
+#manuscriptSection.pe-ms-unclasping .pe-brass-clasp-btn,
+#manuscriptSection.pe-ms-opening .pe-brass-clasp-btn {
+  transform: rotateY(125deg) translateX(8px);
+  opacity: 0.35;
+}
+
+#manuscriptSection.pe-ms-opening .pe-closed-book-stage {
+  pointer-events: none;
+}
+
+#manuscriptSection.pe-ms-opening .pe-closed-front-cover {
+  transform: rotateY(-158deg);
+  box-shadow: -20px 14px 32px rgba(0, 0, 0, 0.45);
+}
+
+#manuscriptSection.pe-ms-opening .pe-closed-book-3d,
+#manuscriptSection.pe-ms-opening .pe-clasp-caption {
+  opacity: 0;
+  transition: opacity 0.45s ease 0.32s, transform 0.72s ease;
+}
+
+#manuscriptSection.pe-ms-opening .pe-open-book-wrap {
+  position: relative;
+  margin-top: -420px;
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 0.55s ease 0.22s, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.18s;
+}
+
+#manuscriptSection.pe-ms-open .pe-closed-book-stage {
+  display: none !important;
+}
+
+#manuscriptSection.pe-ms-open .pe-open-book-wrap {
+  opacity: 1;
+  transform: scale(1);
+}
+
+#manuscriptSection.pe-ms-closing .pe-closed-book-stage {
+  display: flex;
+  animation: peFadeInClosed 0.55s ease forwards;
+}
+
+#manuscriptSection.pe-ms-closing .pe-open-book-wrap {
+  max-height: 0 !important;
+  opacity: 0 !important;
+  overflow: hidden !important;
+  pointer-events: none !important;
+  transition: opacity 0.32s ease, max-height 0.48s ease;
+}
+
+@keyframes peFadeInClosed {
+  from { opacity: 0; transform: scale(0.95); }
+  to   { opacity: 1; transform: scale(1); }
+}

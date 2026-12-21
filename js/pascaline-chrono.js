@@ -71,8 +71,8 @@ const n=document.getElementById("clearBookSearchBtn");n&&n.classList.add("hidden
 a&&!e&&(a.value=""),e||"function"!=typeof switchDossierTab||switchDossierTab("story")},"loading"===document.readyState?
 document.addEventListener("DOMContentLoaded",(()=>setTimeout(d,100))):setTimeout(d,100)}();
 /*MIN_SEO*/ ;(function(){
-var F='Explorez le monde \u00e0 travers ses traces historiques d\x27\u00e9poque \u2014 manuscrits, fouilles et r\u00e9cits de voyage.';
-var E='Explore the world through authentic historical traces \u2014 manuscripts, excavations, and travel accounts.';
+var F="Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.";
+var E="Turn the pages of time and explore the places where human ingenuity shaped the world.";
 function ui(){
 var e=(typeof lang!=='undefined'&&lang==='en'),g=function(i){return document.getElementById(i);};
 if(g('uiTagline'))g('uiTagline').textContent=e?E:F;
