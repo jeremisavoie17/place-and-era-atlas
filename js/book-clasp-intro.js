@@ -40,7 +40,7 @@
     var c = document.getElementById("peCloseBookBtnText");
     if (k) k.textContent = en ? "HISTORICAL ATLAS · VERIFIED ARCHIVES" : "ATLAS HISTORIQUE · ARCHIVES VÉRIFIÉES";
     if (s) s.textContent = en ? "120 Chronicles · 5 Historical Eras" : "120 Chroniques · 5 Grandes Époques";
-    if (h) h.textContent = en ? "Click the brass clasp to open onto Contents" : "Cliquez sur la barrure pour ouvrir le Sommaire";
+    if (h) h.textContent = en ? "Unlock the brass clasp · Open Contents" : "Déverrouiller la barrure · Ouvrir le Sommaire";
     if (c) c.textContent = en ? "Close Book" : "Refermer";
   }
 
