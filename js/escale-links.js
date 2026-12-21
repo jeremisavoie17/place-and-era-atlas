@@ -80,12 +80,12 @@ function renderOptionADirectory(){
     var rawImg = feat ? (feat.r2Url || feat.driveId || "") : "";
     var imgUrl = (rawImg && typeof getDriveDirectUrl === "function") ? getDriveDirectUrl(rawImg, 920) : rawImg;
     return {
-      placeId: p.id, code: code, year: yr, yearText: yrTxt, themeKey: p.themeKey, themeLabel: thLbl,
+      placeId: p.id, code: code, year: yr, yearText: yrTxt, themeKey: p.themeKey, secondaryThemes: p.secondaryThemes || [], themeLabel: thLbl,
       title: d.title, location: d.location, summary: d.centralQuestion || d.sampleQuestion || d.narrative || "",
       imgUrl: imgUrl, dur: ep ? (ep.dur || "01:20") : ""
     };
   }).filter(function(c){
-    if (curTheme !== "all" && c.themeKey !== curTheme) return false;
+    if (curTheme !== "all" && c.themeKey !== curTheme && (c.secondaryThemes || []).indexOf(curTheme) === -1) return false;
     if (!q) return true;
     return (c.title + " " + c.location + " " + c.yearText + " " + c.themeLabel + " " + c.summary + " " + c.code).toLowerCase().indexOf(q) !== -1;
   });
