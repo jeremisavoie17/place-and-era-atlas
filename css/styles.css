@@ -1491,206 +1491,6 @@ header.hero-desk-stage .hero-center-halo {
   }
 }
 
-/* === PE_CLOSED_BOOK_3D_CLASP_V23 === */
-.pe-closed-book-stage {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 0.25rem 1rem 1.85rem 1rem;
-  perspective: 2200px;
-  position: relative;
-  z-index: 25;
-}
-
-.pe-closed-book-3d {
-  position: relative;
-  width: min(84vw, 455px);
-  aspect-ratio: 860 / 1080;
-  transform-style: preserve-3d;
-  cursor: pointer;
-  background: transparent !important;
-  border: 0 !important;
-  transform: rotateX(4deg) translateY(0);
-  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), filter 0.45s ease;
-  filter:
-    drop-shadow(0 36px 46px rgba(2, 1, 0, 0.95))
-    drop-shadow(0 14px 20px rgba(0, 0, 0, 0.96))
-    drop-shadow(0 3px 6px rgba(0, 0, 0, 0.98));
-}
-
-@media (min-width: 640px) {
-  .pe-closed-book-3d {
-    width: min(70vw, 495px);
-  }
-}
-
-.pe-closed-book-3d:hover {
-  transform: rotateX(2deg) translateY(-4px);
-}
-
-.pe-closed-front-cover {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  background: transparent !important;
-  border: 0 !important;
-  box-shadow: none !important;
-  transform-origin: 6% 50%;
-  backface-visibility: hidden;
-  transition: transform 0.80s cubic-bezier(0.32, 0.04, 0.18, 1), opacity 0.5s ease;
-  user-select: none;
-}
-
-.pe-closed-photo-img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
-  pointer-events: none;
-}
-
-/* Hotspot invisible cale sur la vraie barrure en laiton photographique (halo bougie subtil au survol, zero dessin CSS) */
-.pe-brass-clasp-hotspot {
-  position: absolute;
-  right: 0%;
-  top: 39%;
-  width: 22%;
-  height: 22%;
-  z-index: 6;
-  background: radial-gradient(circle, rgba(236, 192, 108, 0.0) 0%, transparent 72%);
-  border: 0;
-  border-radius: 50%;
-  cursor: pointer;
-  transition: background 0.3s ease, box-shadow 0.3s ease, transform 0.25s ease;
-}
-
-.pe-closed-book-3d:hover .pe-brass-clasp-hotspot,
-.pe-brass-clasp-hotspot:hover {
-  background: radial-gradient(circle, rgba(242, 196, 108, 0.24) 0%, rgba(242, 196, 108, 0.06) 48%, transparent 74%);
-}
-
-.pe-clasp-caption {
-  margin: 0.95rem 0 0 0;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.42rem 1.05rem;
-  border-radius: 9999px;
-  background: rgba(12, 8, 5, 0.72);
-  border: 1px solid rgba(198, 160, 92, 0.30);
-  font-family: 'Cinzel', Georgia, serif;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: #cfb280;
-  cursor: pointer;
-  transition: all 0.25s ease;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.65);
-}
-
-.pe-clasp-caption:hover {
-  color: #fbf3e4;
-  border-color: rgba(223, 193, 123, 0.72);
-  background: rgba(24, 15, 9, 0.88);
-}
-
-.pe-open-book-wrap {
-  position: relative;
-  transform-origin: center 35%;
-}
-
-.pe-close-book-pill {
-  position: absolute;
-  top: 2px;
-  right: max(1rem, 8.5%);
-  z-index: 45;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.32rem 0.75rem;
-  border-radius: 9999px;
-  background: rgba(15, 10, 6, 0.84);
-  border: 1px solid rgba(223, 193, 123, 0.38);
-  color: #d7c3a0;
-  font-family: 'Cinzel', Georgia, serif;
-  font-size: 9.5px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: all 0.2s ease;
-}
-
-.pe-close-book-pill:hover {
-  background: #24180e;
-  color: #fbf3e4;
-  border-color: #dfc17b;
-}
-
-#manuscriptSection.pe-ms-closed .pe-open-book-wrap,
-#manuscriptSection.pe-ms-unclasping .pe-open-book-wrap {
-  max-height: 0 !important;
-  opacity: 0 !important;
-  overflow: hidden !important;
-  pointer-events: none !important;
-  transform: scale(0.94);
-}
-
-#manuscriptSection.pe-ms-unclasping .pe-closed-book-3d {
-  transform: rotateX(3deg) scale(1.012);
-}
-
-#manuscriptSection.pe-ms-opening .pe-closed-book-stage {
-  pointer-events: none;
-}
-
-#manuscriptSection.pe-ms-opening .pe-closed-front-cover {
-  transform: rotateY(-155deg);
-}
-
-#manuscriptSection.pe-ms-opening .pe-closed-book-3d,
-#manuscriptSection.pe-ms-opening .pe-clasp-caption {
-  opacity: 0;
-  transition: opacity 0.44s ease 0.30s, transform 0.72s ease;
-}
-
-#manuscriptSection.pe-ms-opening .pe-open-book-wrap {
-  position: relative;
-  margin-top: -430px;
-  opacity: 1;
-  transform: scale(1);
-  transition: opacity 0.55s ease 0.20s, transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.16s;
-}
-
-#manuscriptSection.pe-ms-open .pe-closed-book-stage {
-  display: none !important;
-}
-
-#manuscriptSection.pe-ms-open .pe-open-book-wrap {
-  opacity: 1;
-  transform: scale(1);
-}
-
-#manuscriptSection.pe-ms-closing .pe-closed-book-stage {
-  display: flex;
-  animation: peFadeInClosed 0.55s ease forwards;
-}
-
-#manuscriptSection.pe-ms-closing .pe-open-book-wrap {
-  max-height: 0 !important;
-  opacity: 0 !important;
-  overflow: hidden !important;
-  pointer-events: none !important;
-  transition: opacity 0.32s ease, max-height 0.48s ease;
-}
-
-@keyframes peFadeInClosed {
-  from { opacity: 0; transform: scale(0.95); }
-  to   { opacity: 1; transform: scale(1); }
-}
-
 /* === PE_QUIZ_ANTIQUE_FOLDER_V24 === */
 /* Fond table de cabinet en bois sombre (zéro bleu) + Vraie vieille chemise d'archives cartonnée teintée vert-olive/sauge + fiche manille */
 #interactiveQuizSection.pe-quiz-section {
@@ -1997,4 +1797,415 @@ header.hero-desk-stage .hero-desk-vignette {
 /* Halo doux strictement nul avant d'atteindre ses bords (closest-side -> zéro marche horizontale) */
 header.hero-desk-stage .hero-center-halo {
   background: radial-gradient(ellipse closest-side at 50% 50%, rgba(8, 5, 3, 0.48) 0%, rgba(8, 5, 3, 0.16) 58%, rgba(8, 5, 3, 0.0) 100%) !important;
+}
+
+/* === PE_REAL_SCALE_3D_BOOK_CHOREOGRAPHY_V26 === */
+/* Échelle physique 1:1 calée au pixel près sur book-open-isolated.webp + Ouverture 3D fluide (Barrure -> Couvercle -> 2 Pages -> Sommaire) */
+:root {
+  --pe-wing-top: 5.273%;
+  --pe-wing-h: 86.849%;
+  --pe-wing-w: 35.138%;
+}
+
+.pe-open-book-wrap {
+  position: relative;
+  max-height: none !important;
+  opacity: 1 !important;
+  overflow: visible !important;
+  transform: none !important;
+  margin-top: 0 !important;
+}
+
+.pe-close-book-pill {
+  position: absolute;
+  top: 4px;
+  right: max(1rem, 8.5%);
+  z-index: 55;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.34rem 0.80rem;
+  border-radius: 9999px;
+  background: rgba(15, 10, 6, 0.86);
+  border: 1px solid rgba(223, 193, 123, 0.40);
+  color: #dbc6a2;
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: opacity 0.28s ease, background 0.2s ease, color 0.2s ease;
+}
+.pe-close-book-pill:hover {
+  background: #26190e;
+  color: #fbf3e4;
+  border-color: #dfc17b;
+}
+
+/* Scène 3D superposée dans le MÊME repère 1:1 que .real-book-stage (zéro filtre sur les parents 3D pour préserver preserve-3d sous Chrome/Edge !) */
+.pe-3d-rig-viewport {
+  position: absolute;
+  inset: 0;
+  z-index: 48;
+  perspective: 2500px;
+  perspective-origin: 50% 48%;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.pe-3d-wing-stage {
+  position: absolute;
+  left: 50%;
+  top: var(--pe-wing-top);
+  width: var(--pe-wing-w);
+  height: var(--pe-wing-h);
+  transform-style: preserve-3d;
+  pointer-events: auto;
+  cursor: pointer;
+  /* Fermé : décalé de -47% de sa propre largeur pour trôner pile au centre sous PLACE & ERA à taille réelle (~555 x 777 px sur bureau) */
+  transform: translate3d(-47%, 0, 0) rotateX(2.2deg);
+  transition: transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (max-width: 1023px) {
+  #manuscriptSection.pe-ms-closed .real-book-stage,
+  #manuscriptSection.pe-ms-unclasping .real-book-stage,
+  #manuscriptSection.pe-ms-opening .real-book-stage,
+  #manuscriptSection.pe-ms-closing .real-book-stage {
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    height: min(122vw, 660px) !important;
+    padding: 0 !important;
+  }
+  .pe-3d-wing-stage {
+    top: 3% !important;
+    width: min(82vw, 450px) !important;
+    height: calc(100% - 58px) !important;
+    transform: translate3d(-50%, 0, 0) rotateX(2deg);
+  }
+}
+
+/* Petit soulèvement tactile au survol du livre fermé */
+#manuscriptSection.pe-ms-closed .pe-3d-wing-stage:hover {
+  transform: translate3d(-47%, -4px, 0) rotateX(1.2deg);
+}
+@media (max-width: 1023px) {
+  #manuscriptSection.pe-ms-closed .pe-3d-wing-stage:hover {
+    transform: translate3d(-50%, -4px, 0) rotateX(1.2deg);
+  }
+}
+
+/* Ombre portée profonde et réaliste posée sur le bois (sans utiliser filter sur le conteneur 3D) */
+.pe-3d-resting-shadow {
+  position: absolute;
+  inset: 2% -5% -5% -3%;
+  border-radius: 14px;
+  background: radial-gradient(ellipse at 52% 52%, rgba(0, 0, 0, 0.96) 35%, rgba(0, 0, 0, 0.72) 68%, rgba(0, 0, 0, 0) 100%);
+  transform: translateZ(-2px);
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+
+/* Ombre douce qui s'étend à gauche sur le bois lorsque le lourd couvercle atterrit à -180° */
+.pe-3d-left-landing-shadow {
+  position: absolute;
+  left: calc(50% - var(--pe-wing-w) - 1.5%);
+  top: calc(var(--pe-wing-top) + 2%);
+  width: calc(var(--pe-wing-w) + 2%);
+  height: var(--pe-wing-h);
+  border-radius: 14px;
+  background: radial-gradient(ellipse at 50% 52%, rgba(0, 0, 0, 0.92) 32%, rgba(0, 0, 0, 0.62) 68%, rgba(0, 0, 0, 0) 100%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.55s ease 0.38s;
+}
+
+/* Base droite du grimoire (visible sous le couvercle dès 15° d'ouverture, puis remplacée à 640ms par la vraie page droite du Sommaire !) */
+.pe-3d-right-base {
+  position: absolute;
+  inset: 0;
+  transform: translateZ(0px);
+  pointer-events: none;
+  transition: opacity 0.15s ease;
+}
+.pe-3d-right-base img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+}
+
+/* Les 3 volets articulés sur la reliure gauche (x = 0) : Couvercle en cuir (Z=6px), Page 1 (Z=4px), Page 2 (Z=2px) */
+.pe-3d-leaf {
+  position: absolute;
+  inset: 0;
+  transform-origin: 0% 50%;
+  transform-style: preserve-3d;
+  will-change: transform;
+  pointer-events: none;
+}
+
+.pe-3d-cover {
+  transform: rotateY(0deg) translateZ(6px);
+  transition: transform 0.90s cubic-bezier(0.30, 0.06, 0.16, 1) 0.02s;
+}
+.pe-3d-page1 {
+  transform: rotateY(0deg) translateZ(4px);
+  transition: transform 0.84s cubic-bezier(0.34, 0.03, 0.15, 1) 0.25s;
+}
+.pe-3d-page2 {
+  transform: rotateY(0deg) translateZ(2px);
+  transition: transform 0.84s cubic-bezier(0.34, 0.03, 0.15, 1) 0.50s;
+}
+
+.pe-3d-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  overflow: hidden;
+}
+.pe-3d-face img {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+}
+.pe-3d-back {
+  transform: rotateY(180deg);
+}
+
+/* Ombre projetée par le volet supérieur sur la page juste en dessous (s'éclaircit à la bougie quand le volet au-dessus se soulève !) */
+.pe-3d-under-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(8, 4, 1, 0.58) 0%, rgba(10, 5, 2, 0.44) 45%, rgba(10, 5, 2, 0.28) 100%);
+  opacity: 0.85;
+  pointer-events: none;
+}
+.pe-shade-p1   { transition: opacity 0.55s ease 0.18s; }
+.pe-shade-p2   { transition: opacity 0.55s ease 0.42s; }
+.pe-shade-base { transition: opacity 0.55s ease 0.62s; }
+
+/* Onde lumineuse ambrée qui glisse sur le vélin pendant que la page se courbe et tourne */
+.pe-3d-page-sheen {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,0.22) 0%, rgba(255, 232, 182, 0.18) 38%, rgba(0,0,0,0.0) 75%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.45s ease;
+}
+
+/* Barrure physique en laiton articulée en 3D sur le bord droit */
+.pe-3d-brass-clasp {
+  position: absolute;
+  right: -3.2%;
+  top: 50%;
+  width: 17.5%;
+  aspect-ratio: 156 / 122;
+  transform: translateY(-50%) translateZ(9px) rotateY(0deg);
+  transform-origin: 84% 50%;
+  z-index: 12;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: transform 0.24s cubic-bezier(0.34, 1.35, 0.64, 1), opacity 0.22s ease, filter 0.25s ease;
+  filter: drop-shadow(-4px 6px 8px rgba(0, 0, 0, 0.85));
+}
+.pe-3d-brass-clasp img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+#manuscriptSection.pe-ms-closed .pe-3d-wing-stage:hover .pe-3d-brass-clasp,
+#manuscriptSection.pe-ms-closed .pe-3d-brass-clasp:hover {
+  transform: translateY(-50%) translateZ(10px) rotateY(16deg);
+  filter: drop-shadow(0 0 12px rgba(238, 194, 108, 0.45)) drop-shadow(-4px 6px 8px rgba(0, 0, 0, 0.88));
+}
+
+/* Invite discrète centrée sous le livre fermé */
+.pe-clasp-caption {
+  position: absolute;
+  left: 50%;
+  bottom: -48px;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.44rem 1.1rem;
+  border-radius: 9999px;
+  background: rgba(12, 8, 5, 0.80);
+  border: 1px solid rgba(206, 168, 96, 0.36);
+  font-family: 'Cinzel', Georgia, serif;
+  font-size: 10.2px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #d8bc8a;
+  cursor: pointer;
+  transition: opacity 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.72);
+}
+.pe-clasp-caption:hover {
+  color: #fbf3e4;
+  border-color: rgba(223, 193, 123, 0.78);
+}
+
+/* =========================================================================
+   ÉTATS DE LA CHORÉGRAPHIE : FERMÉ -> DÉVERROUILLAGE -> OUVERTURE 3D -> SOMMAIRE
+   ========================================================================= */
+
+/* 1. FERMÉ & DÉVERROUILLAGE INITIAL : masquer le fond double-page ouvert et les panneaux internes (zéro saut de hauteur !) */
+#manuscriptSection.pe-ms-closed .real-book-stage::before,
+#manuscriptSection.pe-ms-unclasping .real-book-stage::before,
+#manuscriptSection.pe-ms-opening:not(.pe-ms-reveal-right) .real-book-stage::before,
+#manuscriptSection.pe-ms-closing .real-book-stage::before {
+  opacity: 0 !important;
+}
+
+#manuscriptSection.pe-ms-closed .pe-close-book-pill,
+#manuscriptSection.pe-ms-unclasping .pe-close-book-pill,
+#manuscriptSection.pe-ms-opening:not(.pe-ms-reveal-all) .pe-close-book-pill,
+#manuscriptSection.pe-ms-closing .pe-close-book-pill {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+#manuscriptSection.pe-ms-closed .real-book-stage > :not(#peBook3dRig),
+#manuscriptSection.pe-ms-unclasping .real-book-stage > :not(#peBook3dRig),
+#manuscriptSection.pe-ms-opening:not(.pe-ms-reveal-right) .real-book-stage > :not(#peBook3dRig),
+#manuscriptSection.pe-ms-closing .real-book-stage > :not(#peBook3dRig) {
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+@media (max-width: 1023px) {
+  #manuscriptSection.pe-ms-closed .real-book-stage > :not(#peBook3dRig),
+  #manuscriptSection.pe-ms-unclasping .real-book-stage > :not(#peBook3dRig),
+  #manuscriptSection.pe-ms-opening:not(.pe-ms-reveal-all) .real-book-stage > :not(#peBook3dRig),
+  #manuscriptSection.pe-ms-closing .real-book-stage > :not(#peBook3dRig) {
+    display: none !important;
+  }
+}
+
+/* Déclic de la barrure (0 -> 160 ms) */
+#manuscriptSection.pe-ms-unclasping .pe-3d-brass-clasp,
+#manuscriptSection.pe-ms-opening .pe-3d-brass-clasp {
+  transform: translateY(-50%) translateZ(9px) rotateY(145deg);
+}
+#manuscriptSection.pe-ms-opening .pe-3d-brass-clasp {
+  opacity: 0;
+  transition: transform 0.24s ease, opacity 0.20s ease 0.12s;
+}
+#manuscriptSection.pe-ms-unclasping .pe-clasp-caption,
+#manuscriptSection.pe-ms-opening .pe-clasp-caption {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* 2. OUVERTURE 3D (160 -> 1480 ms) : la reliure glisse à 50.00%, le couvercle et les 2 pages pivotent à -180° ! */
+#manuscriptSection.pe-ms-opening .pe-3d-wing-stage,
+#manuscriptSection.pe-ms-closing-prep .pe-3d-wing-stage {
+  transform: translate3d(0%, 0, 0) rotateX(0deg);
+  pointer-events: none;
+}
+@media (max-width: 1023px) {
+  #manuscriptSection.pe-ms-opening .pe-3d-wing-stage {
+    transform: translate3d(-12%, 0, 0) rotateX(0deg);
+  }
+}
+
+#manuscriptSection.pe-ms-opening .pe-3d-cover,
+#manuscriptSection.pe-ms-closing-prep .pe-3d-cover {
+  transform: rotateY(-180deg) translateZ(6px);
+}
+#manuscriptSection.pe-ms-opening .pe-3d-page1,
+#manuscriptSection.pe-ms-closing-prep .pe-3d-page1 {
+  transform: rotateY(-180deg) translateZ(4px);
+}
+#manuscriptSection.pe-ms-opening .pe-3d-page2,
+#manuscriptSection.pe-ms-closing-prep .pe-3d-page2 {
+  transform: rotateY(-180deg) translateZ(2px);
+}
+
+#manuscriptSection.pe-ms-opening .pe-shade-p1,
+#manuscriptSection.pe-ms-opening .pe-shade-p2,
+#manuscriptSection.pe-ms-opening .pe-shade-base {
+  opacity: 0;
+}
+#manuscriptSection.pe-ms-opening .pe-3d-page-sheen {
+  opacity: 1;
+}
+#manuscriptSection.pe-ms-opening .pe-3d-left-landing-shadow {
+  opacity: 1;
+}
+
+/* 3. À 640 ms (pendant que la Page 2 se soulève !) : la vraie page DROITE du Sommaire & les 5 signets en feutre sont déjà là en direct sous la Page 2 ! */
+@media (min-width: 1024px) {
+  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) .pe-3d-right-base {
+    opacity: 0;
+  }
+  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) .pe-3d-resting-shadow {
+    opacity: 0;
+  }
+  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) .real-book-stage::before {
+    opacity: 1 !important;
+    clip-path: inset(-60px -80px -80px 50%);
+  }
+  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) #panelIndex,
+  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) #panelStory,
+  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) #bookTabBar {
+    opacity: 1 !important;
+    clip-path: inset(-30px -140px -30px 50%);
+  }
+}
+
+/* 4. À 1220 ms (quand la Page 2 se pose à gauche) : la page GAUCHE du Sommaire et la Pascaline apparaissent en fondu d'encre doux */
+#manuscriptSection.pe-ms-reveal-all .pe-3d-right-base,
+#manuscriptSection.pe-ms-reveal-all .pe-3d-resting-shadow,
+#manuscriptSection.pe-ms-reveal-all .pe-3d-left-landing-shadow {
+  opacity: 0;
+}
+#manuscriptSection.pe-ms-reveal-all .real-book-stage::before {
+  opacity: 1 !important;
+  clip-path: none !important;
+}
+#manuscriptSection.pe-ms-reveal-all .real-book-stage > :not(#peBook3dRig),
+#manuscriptSection.pe-ms-reveal-all .pe-close-book-pill {
+  opacity: 1 !important;
+  clip-path: none !important;
+  transition: opacity 0.30s ease;
+}
+
+/* 5. ÉTAT OUVERT INTERACTIF : le rig 3D s'efface sans aucun saut de pixel */
+#manuscriptSection.pe-ms-open #peBook3dRig {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.18s ease, visibility 0s linear 0.18s;
+}
+
+/* 6. REFERMETURE EN 3D INVERSE (quand on clique sur "Refermer") */
+#manuscriptSection.pe-ms-closing-prep * {
+  transition: none !important;
+}
+#manuscriptSection.pe-ms-closing .pe-3d-page2 {
+  transition: transform 0.62s cubic-bezier(0.32, 0.04, 0.18, 1) 0.00s;
+}
+#manuscriptSection.pe-ms-closing .pe-3d-page1 {
+  transition: transform 0.64s cubic-bezier(0.32, 0.04, 0.18, 1) 0.10s;
+}
+#manuscriptSection.pe-ms-closing .pe-3d-cover {
+  transition: transform 0.72s cubic-bezier(0.32, 0.04, 0.18, 1) 0.18s;
+}
+#manuscriptSection.pe-ms-closing .pe-3d-wing-stage {
+  transition: transform 0.68s cubic-bezier(0.22, 1, 0.36, 1) 0.22s;
 }

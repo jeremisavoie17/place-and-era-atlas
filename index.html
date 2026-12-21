@@ -35,8 +35,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=block" rel="stylesheet" />
 
   <!-- Feuille de style séparée -->
-  <link rel="stylesheet" href="css/styles.css?v=20261220225411" />
-<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220225411" /><!--PE_CSS_END-->
+  <link rel="stylesheet" href="css/styles.css?v=20261220230052" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220230052" /><!--PE_CSS_END-->
 
 <style id="pe-ux-carousel-earth">
 .pe-latest-wrap{position:relative;display:flex;align-items:center;gap:8px}
@@ -128,21 +128,6 @@
          ====================================================================== -->
                     <main id="manuscriptSection" class="desk-wood-section py-8 sm:py-12 px-1 sm:px-3 overflow-x-hidden pe-ms-closed">
 
-      <!-- PE_CLOSED_BOOK_STAGE_START -->
-      <div id="peClosedBookStage" class="pe-closed-book-stage" aria-label="Manuscrit ancien fermé">
-        <div class="pe-closed-book-3d" onclick="peUnlockManuscript('index')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();peUnlockManuscript('index');}">
-          <div class="pe-closed-front-cover">
-            <img src="assets/book-closed-cover.webp?v=20261220225411" alt="Manuscrit ancien PLACE &amp; ERA fermé par sa barrure en laiton" class="pe-closed-photo-img" draggable="false" />
-            <!-- Zone interactive transparente calée exactement sur la vraie barrure ancienne en laiton à droite -->
-            <button type="button" id="peBrassClaspBtn" class="pe-brass-clasp-hotspot" onclick="event.stopPropagation(); peUnlockManuscript('index');" aria-label="Déverrouiller la barrure du Manuscrit" title="Déverrouiller la barrure"></button>
-          </div>
-        </div>
-        <p class="pe-clasp-caption" onclick="peUnlockManuscript('index')">
-          <span class="pe-clasp-spark">✦</span>
-          <span id="peClaspHintText">Déverrouiller la barrure · Ouvrir le Sommaire</span>
-        </p>
-      </div>
-      <!-- PE_CLOSED_BOOK_STAGE_END -->
       <div id="bookNavRibbon" class="hidden">
         <span id="bookSeqLabel"></span>
         <button type="button" id="bookOrderModeBtn" onclick="toggleBookOrderMode()"></button>
@@ -155,7 +140,69 @@
           </button>
           <!-- PE_CLOSE_BOOK_BTN_END -->
           <div class="real-book-stage relative mx-auto">
-        <div class="pe-desk-blend-vignette" aria-hidden="true"></div>
+        <!-- PE_3D_BOOK_RIG_START -->
+            <div id="peBook3dRig" class="pe-3d-rig-viewport" aria-label="Manuscrit ancien interactif">
+              <div class="pe-3d-left-landing-shadow" aria-hidden="true"></div>
+              <div id="peBook3dWing" class="pe-3d-wing-stage" onclick="peUnlockManuscript('index')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();peUnlockManuscript('index');}">
+                <!-- Ombre portée réelle du livre fermé sur la table en noyer -->
+                <div class="pe-3d-resting-shadow" aria-hidden="true"></div>
+
+                <!-- Base droite (plat inférieur + tranche épaisse de parchemin) visible dès que le couvercle se soulève -->
+                <div class="pe-3d-right-base" aria-hidden="true">
+                  <img src="assets/book-3d-right-base.webp?v=20261220230052" alt="" draggable="false" />
+                  <div class="pe-3d-under-shade pe-shade-base"></div>
+                </div>
+
+                <!-- Feuillet de parchemin N° 2 (croquis d'architecture -> dévoile en direct la page droite du Sommaire dessous !) -->
+                <div class="pe-3d-leaf pe-3d-page2" aria-hidden="true">
+                  <div class="pe-3d-face pe-3d-front">
+                    <img src="assets/book-3d-flyleaf-2-front.webp?v=20261220230052" alt="" draggable="false" />
+                    <div class="pe-3d-page-sheen"></div>
+                    <div class="pe-3d-under-shade pe-shade-p2"></div>
+                  </div>
+                  <div class="pe-3d-face pe-3d-back">
+                    <img src="assets/book-3d-flyleaf-2-back.webp?v=20261220230052" alt="" draggable="false" />
+                    <div class="pe-3d-page-sheen"></div>
+                  </div>
+                </div>
+
+                <!-- Feuillet de parchemin N° 1 (frontispice Ex-Libris gravé à l'encre sépia) -->
+                <div class="pe-3d-leaf pe-3d-page1" aria-hidden="true">
+                  <div class="pe-3d-face pe-3d-front">
+                    <img src="assets/book-3d-flyleaf-1-front.webp?v=20261220230052" alt="" draggable="false" />
+                    <div class="pe-3d-page-sheen"></div>
+                    <div class="pe-3d-under-shade pe-shade-p1"></div>
+                  </div>
+                  <div class="pe-3d-face pe-3d-back">
+                    <img src="assets/book-3d-flyleaf-1-back.webp?v=20261220230052" alt="" draggable="false" />
+                    <div class="pe-3d-page-sheen"></div>
+                  </div>
+                </div>
+
+                <!-- Lourd couvercle en cuir ancien patiné (recto fermé PLACE & ERA / verso plat gauche ouvert 1:1) -->
+                <div class="pe-3d-leaf pe-3d-cover">
+                  <div class="pe-3d-face pe-3d-front">
+                    <img src="assets/book-3d-cover-front.webp?v=20261220230052" alt="Manuscrit ancien PLACE &amp; ERA fermé" draggable="false" />
+                  </div>
+                  <div class="pe-3d-face pe-3d-back">
+                    <img src="assets/book-3d-cover-back.webp?v=20261220230052" alt="" draggable="false" />
+                  </div>
+                </div>
+
+                <!-- Barrure physique en laiton oxydé articulée en 3D sur la tranche droite -->
+                <button type="button" id="peBrassClaspBtn" class="pe-3d-brass-clasp" onclick="event.stopPropagation(); peUnlockManuscript('index');" aria-label="Déverrouiller la barrure du Manuscrit" title="Déverrouiller la barrure">
+                  <img src="assets/book-3d-clasp.webp?v=20261220230052" alt="" draggable="false" />
+                </button>
+
+                <!-- Invite discrète centrée sous le livre fermé -->
+                <p class="pe-clasp-caption" onclick="event.stopPropagation(); peUnlockManuscript('index');">
+                  <span class="pe-clasp-spark">✦</span>
+                  <span id="peClaspHintText">Déverrouiller la barrure · Ouvrir le Sommaire</span>
+                </p>
+              </div>
+            </div>
+            <!-- PE_3D_BOOK_RIG_END -->
+            <div class="pe-desk-blend-vignette" aria-hidden="true"></div>
         <div id="chronoSection" class="pe-bare-mech-anchor">
           <div id="pascalinePlateWrap" class="pascaline-wrap pe-bare-pascaline select-none" title="Faites tourner les rouleaux pour explorer une année">
             <img src="assets/pascaline-plate.webp" alt="Mécanisme chronologique" class="w-full h-auto block pointer-events-none" />
@@ -420,7 +467,7 @@
 
   <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
       <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220225411" type="video/mp4" />
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220230052" type="video/mp4" />
         <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
       </video>
       <div class="pe-hearth-backdrop absolute inset-0 z-10 pointer-events-none"></div>
@@ -572,22 +619,22 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261220225411"></script>
-  <script src="js/app.js?v=20261220225411"></script>
-  <script src="js/banque-bridge.js?v=20261220225411"></script>
-  <script src="js/affiliate-cabinet.js?v=20261220225411"></script>
-  <script src="js/book-strata.js?v=20261220225411"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261220225411"></script>
-<script src="js/pascaline-chrono.js?v=20261220225411"></script>
-    <script src="js/book-clasp-intro.js?v=20261220225411"></script>
+  <script src="js/data.js?v=20261220230052"></script>
+  <script src="js/app.js?v=20261220230052"></script>
+  <script src="js/banque-bridge.js?v=20261220230052"></script>
+  <script src="js/affiliate-cabinet.js?v=20261220230052"></script>
+  <script src="js/book-strata.js?v=20261220230052"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261220230052"></script>
+<script src="js/pascaline-chrono.js?v=20261220230052"></script>
+    <script src="js/book-clasp-intro.js?v=20261220230052"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=20261220225411"></script>
-  <script src="js/quiz-bank.js?v=20261220225411"></script>
-  <script src="js/quiz-engine.js?v=20261220225411"></script>
-  <script src="js/latest-episodes.js?v=20261220225411"></script>
+  <script src="js/eras-ambiance.js?v=20261220230052"></script>
+  <script src="js/quiz-bank.js?v=20261220230052"></script>
+  <script src="js/quiz-engine.js?v=20261220230052"></script>
+  <script src="js/latest-episodes.js?v=20261220230052"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261220225411"></script>
-  <script src="js/escale-links.js?v=20261220225411"></script>
-<script src="js/pe-ux-controls.js?v=20261220225411"></script>
+  <script src="js/escale-slugs.js?v=20261220230052"></script>
+  <script src="js/escale-links.js?v=20261220230052"></script>
+<script src="js/pe-ux-controls.js?v=20261220230052"></script>
 </body>
 </html>
