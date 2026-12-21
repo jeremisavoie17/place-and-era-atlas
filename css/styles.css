@@ -1408,137 +1408,121 @@ header nav a[href="#directoryCatalogSection"] { display: inline-flex !important;
 #editorialDirectoryGrid .pe-doc-card:hover h3 { color: #f5da93 !important; }
 #editorialDirectoryGrid .pe-doc-card p { color: #ebe0cc; }
 
-/* === PE_UNIFIED_DESK_AND_ISOLATED_BOOK_V22 === */
-/* Table d'explorateur unique partagée entre le Header (bougie, parchemins, loupe) et le Grand Manuscrit isolé */
-.pe-unified-desk-stage {
-  position: relative;
-  background-color: #0d0805;
-  background-image:
-    linear-gradient(180deg, rgba(6, 4, 3, 0.25) 0%, rgba(10, 6, 4, 0.05) 35%, rgba(10, 6, 4, 0.18) 88%, #070503 100%),
-    url("../assets/desk-walnut-tile.webp?v=20261220222435");
-  background-repeat: no-repeat, repeat-y;
-  background-size: 100% 100%, 100% auto;
-  background-position: top center, top center;
-}
+/* === PE_FUNNEL_OPEN_BOOK_AND_NATURAL_PAPER_QUIZ_V27 === */
 
-/* L'image haute du bureau (bougie, boussole, loupe) se fond en douceur dans le bois continu (zéro bande noire !) */
-.pe-unified-desk-stage::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: clamp(540px, 64vw, 940px);
-  z-index: 0;
-  pointer-events: none;
-  background-image: url("https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/header-desk.jpg");
-  background-size: cover;
-  background-position: center top;
-  -webkit-mask-image: linear-gradient(180deg, #000 0%, #000 64%, rgba(0,0,0,0.55) 84%, transparent 100%);
-  mask-image: linear-gradient(180deg, #000 0%, #000 64%, rgba(0,0,0,0.55) 84%, transparent 100%);
-}
-
+/* 1. Header compact et chaleureux sur la table d'explorateur (laisse entrevoir Traverser les Epoques sans vide inutile) */
 header.hero-desk-stage {
-  min-height: 0 !important;
-  background: transparent !important;
-  box-shadow: none !important;
-  border-bottom: 0 !important;
-  z-index: 2;
+  position: relative;
+  min-height: clamp(410px, 50vh, 540px) !important;
+  overflow: hidden !important;
+  background-color: #0e0906 !important;
+  background-image: url("https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/header-desk.jpg") !important;
+  background-size: cover !important;
+  background-position: center 38% !important;
+  border-bottom: 1.5px solid rgba(223, 193, 123, 0.32) !important;
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.82) !important;
 }
 
 header.hero-desk-stage .hero-desk-vignette {
+  display: block !important;
   background:
-    radial-gradient(ellipse 68% 70% at 50% 48%, rgba(12, 8, 5, 0.18) 0%, rgba(5, 3, 2, 0.62) 100%),
-    linear-gradient(180deg, rgba(6, 4, 3, 0.68) 0%, rgba(12, 8, 5, 0.12) 55%, transparent 100%) !important;
+    radial-gradient(ellipse 72% 72% at 50% 48%, rgba(12, 8, 5, 0.28) 0%, rgba(6, 4, 2, 0.80) 100%),
+    linear-gradient(180deg, rgba(6, 4, 3, 0.72) 0%, rgba(12, 8, 5, 0.16) 52%, rgba(8, 6, 4, 0.90) 100%) !important;
 }
 
 header.hero-desk-stage .hero-center-halo {
-  padding-top: 2.5rem !important;
-  padding-bottom: 1.5rem !important;
+  padding-top: 2.2rem !important;
+  padding-bottom: 3.1rem !important;
+  background: radial-gradient(ellipse closest-side at 50% 50%, rgba(8, 5, 3, 0.50) 0%, rgba(8, 5, 3, 0.16) 60%, rgba(8, 5, 3, 0.0) 100%) !important;
 }
 
 @media (min-width: 640px) {
   header.hero-desk-stage .hero-center-halo {
-    padding-top: 3.4rem !important;
-    padding-bottom: 1.75rem !important;
+    padding-top: 2.8rem !important;
+    padding-bottom: 3.8rem !important;
   }
 }
 
+/* 2. Cabinet de Lecture : le Grand Manuscrit DEJA OUVERT et detoure repose directement sur la table en noyer sombre */
 #manuscriptSection.desk-wood-section {
   position: relative;
-  z-index: 3;
-  background: transparent !important;
-  background-image: none !important;
-  padding-top: 0.25rem !important;
-  padding-bottom: 3.25rem !important;
+  border-top: 1.5px solid rgba(223, 193, 123, 0.30) !important;
+  border-bottom: 1.5px solid rgba(223, 193, 123, 0.24) !important;
+  padding-top: 2.25rem !important;
+  padding-bottom: 3.5rem !important;
+  background-color: #0b0704 !important;
+  background-image:
+    radial-gradient(ellipse 78% 66% at 50% 54%, rgba(34, 21, 12, 0.24) 0%, rgba(7, 4, 2, 0.86) 84%, #060402 100%),
+    url("../assets/desk-walnut-tile.webp?v=20261221165739") !important;
+  background-repeat: no-repeat, repeat-y !important;
+  background-size: 100% 100%, 100% auto !important;
+  background-position: center top, center top !important;
+  box-shadow: inset 0 28px 54px rgba(0, 0, 0, 0.82), inset 0 -28px 54px rgba(0, 0, 0, 0.82) !important;
 }
 
-/* Masquer l'ancien fondu noir qui entourait l'ancienne planche rectangulaire */
 #manuscriptSection .pe-desk-blend-vignette {
   display: none !important;
 }
 
 @media (min-width: 1024px) {
-  /* Le grimoire détouré repose directement sur le bois sombre du Header avec une ombre portée réaliste */
   .real-book-stage::before {
-    background-image: url("../assets/book-open-isolated.webp?v=20261220222435") !important;
+    background-image: url("../assets/book-open-isolated.webp?v=20261221165739") !important;
     -webkit-mask-image: none !important;
     mask-image: none !important;
     filter:
-      drop-shadow(0 32px 42px rgba(2, 1, 0, 0.92))
-      drop-shadow(0 10px 16px rgba(3, 1, 0, 0.95))
-      drop-shadow(0 2px 4px rgba(0, 0, 0, 0.98));
+      drop-shadow(0 34px 44px rgba(2, 1, 0, 0.94))
+      drop-shadow(0 12px 18px rgba(3, 1, 0, 0.96))
+      drop-shadow(0 2px 5px rgba(0, 0, 0, 0.98));
   }
 }
 
-/* === PE_QUIZ_ANTIQUE_FOLDER_V24 === */
-/* Fond table de cabinet en bois sombre (zéro bleu) + Vraie vieille chemise d'archives cartonnée teintée vert-olive/sauge + fiche manille */
+/* 3. Section Quiz juste sous le Manuscrit : Vraie chemise d'archives en VIEUX PAPIER / CARTON NATUREL TACHE (chamois/manille patine) */
 #interactiveQuizSection.pe-quiz-section {
   position: relative;
-  border-top: 1.5px solid rgba(206, 168, 96, 0.34) !important;
-  border-bottom: 1.5px solid rgba(206, 168, 96, 0.34) !important;
-  background-color: #0b0704 !important;
+  border-top: 0 !important;
+  border-bottom: 1.5px solid rgba(206, 168, 96, 0.30) !important;
+  background-color: #090604 !important;
   background-image:
-    radial-gradient(ellipse 75% 65% at 50% 48%, rgba(36, 23, 13, 0.42) 0%, rgba(8, 5, 3, 0.88) 78%, #060402 100%),
-    url("../assets/desk-walnut-tile.webp?v=20261220224715") !important;
+    radial-gradient(ellipse 80% 70% at 50% 46%, rgba(42, 27, 15, 0.36) 0%, rgba(8, 5, 3, 0.90) 80%, #060402 100%),
+    url("../assets/desk-walnut-tile.webp?v=20261221165739") !important;
   background-size: 100% 100%, 100% auto !important;
   background-repeat: no-repeat, repeat-y !important;
-  box-shadow: inset 0 28px 50px rgba(0, 0, 0, 0.78), inset 0 -28px 50px rgba(0, 0, 0, 0.78) !important;
+  box-shadow: inset 0 24px 48px rgba(0, 0, 0, 0.78), inset 0 -28px 50px rgba(0, 0, 0, 0.82) !important;
 }
 
 .pe-archive-folder-wrap {
   position: relative;
   margin: 0 auto;
-  padding-top: 36px;
+  padding-top: 38px;
 }
 
-/* Feuillets d'archives en vélin ancien qui dépassent légèrement sous la chemise cartonnée */
+/* Feuillets de vieux papier decales qui depassent sous les bords du dossier cartonne */
 .pe-archive-folder-wrap::before,
 .pe-archive-folder-wrap::after {
   content: "";
   position: absolute;
-  top: 44px;
+  top: 46px;
   bottom: -6px;
   left: 10px;
   right: 8px;
   border-radius: 6px 12px 10px 8px;
-  background-image: url("../assets/quiz-sheet-manila.webp?v=20261220224715");
+  background-image: url("../assets/quiz-sheet-manila.webp?v=20261221165739");
   background-size: cover;
-  border: 1px solid rgba(94, 72, 42, 0.55);
-  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.82);
+  border: 1px solid rgba(96, 68, 34, 0.58);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.84);
   z-index: 1;
   pointer-events: none;
 }
 .pe-archive-folder-wrap::before {
-  transform: rotate(-0.85deg) translate(-5px, 4px);
-  filter: brightness(0.86) sepia(0.18);
+  transform: rotate(-0.85deg) translate(-6px, 4px);
+  filter: brightness(0.84) sepia(0.22);
 }
 .pe-archive-folder-wrap::after {
   transform: rotate(0.75deg) translate(7px, 6px);
-  filter: brightness(0.92);
+  filter: brightness(0.91) sepia(0.10);
 }
 
-/* Onglet découpé supérieur gauche de la vieille chemise cartonnée */
+/* Onglet decoupe en haut a gauche du vieux dossier en carton papier chamois */
 .pe-archive-folder-tab {
   position: absolute;
   top: 0;
@@ -1550,23 +1534,23 @@ header.hero-desk-stage .hero-center-halo {
   gap: 10px;
   z-index: 4;
   border-radius: 11px 18px 0 0;
-  background-color: #4b5336;
+  background-color: #c5a676;
   background-image:
-    linear-gradient(180deg, rgba(255, 244, 214, 0.14) 0%, rgba(20, 18, 10, 0.12) 100%),
-    url("../assets/quiz-folder-olive.webp?v=20261220224715");
-  background-size: 900px auto;
+    linear-gradient(180deg, rgba(255, 248, 232, 0.24) 0%, rgba(74, 48, 20, 0.08) 100%),
+    url("../assets/quiz-folder-kraft.webp?v=20261221165739");
+  background-size: 960px auto;
   background-position: left top;
-  border: 1.5px solid rgba(188, 166, 114, 0.48);
+  border: 1.5px solid rgba(112, 78, 38, 0.62);
   border-bottom: 0;
   box-shadow:
-    0 -6px 16px rgba(0, 0, 0, 0.65),
-    inset 0 1px 0 rgba(248, 234, 195, 0.30);
+    0 -6px 16px rgba(0, 0, 0, 0.68),
+    inset 0 1px 0 rgba(255, 248, 230, 0.55);
   font-family: 'Cinzel', Georgia, serif;
   font-size: clamp(9px, 1.4vw, 10.8px);
   font-weight: 800;
   letter-spacing: 0.16em;
-  color: #f4ead2;
-  text-shadow: 0 1px 2px rgba(10, 9, 4, 0.85);
+  color: #24160a;
+  text-shadow: 0 1px 0 rgba(255, 246, 224, 0.55);
 }
 
 .pe-folder-eyelet {
@@ -1574,58 +1558,58 @@ header.hero-desk-stage .hero-center-halo {
   height: 12px;
   border-radius: 50%;
   background: radial-gradient(circle at 35% 35%, #22170b 0%, #120c05 52%, #b99149 56%, #755520 82%, #3a270c 100%);
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.75), inset 0 1px 1px rgba(255, 232, 178, 0.45);
+  box-shadow: 0 1px 2px rgba(36, 22, 8, 0.45), inset 0 1px 1px rgba(255, 232, 178, 0.45);
   flex-shrink: 0;
 }
 
-/* Corps principal de la vieille chemise d'archives teintée vert-olive / sauge patinée */
+/* Corps de la vieille chemise cartonnee couleur papier ancien naturel (chamois / kraft tache) */
 .pe-archive-folder-body {
   position: relative;
   z-index: 3;
   border-radius: 4px 14px 14px 12px;
-  padding: clamp(1.5rem, 3.6vw, 2.75rem) clamp(0.85rem, 3.2vw, 2.6rem) clamp(1.75rem, 3.8vw, 3rem);
-  background-color: #464e32;
+  padding: clamp(1.6rem, 3.6vw, 2.75rem) clamp(0.9rem, 3.2vw, 2.6rem) clamp(1.8rem, 3.8vw, 3rem);
+  background-color: #c2a373;
   background-image:
-    radial-gradient(ellipse 85% 75% at 50% 22%, rgba(255, 240, 200, 0.10) 0%, rgba(18, 16, 8, 0.34) 100%),
-    url("../assets/quiz-folder-olive.webp?v=20261220224715");
+    radial-gradient(ellipse 88% 78% at 50% 24%, rgba(255, 248, 230, 0.16) 0%, rgba(58, 36, 14, 0.28) 100%),
+    url("../assets/quiz-folder-kraft.webp?v=20261221165739");
   background-size: cover;
   background-position: center;
-  border: 1.5px solid rgba(188, 166, 114, 0.46);
+  border: 1.5px solid rgba(108, 74, 34, 0.65);
   box-shadow:
-    0 32px 68px rgba(0, 0, 0, 0.92),
-    0 8px 20px rgba(0, 0, 0, 0.85),
-    inset 0 1px 0 rgba(248, 235, 198, 0.25),
-    inset 0 0 0 7px rgba(28, 29, 17, 0.24),
-    inset 0 0 42px rgba(15, 14, 7, 0.48);
+    0 34px 72px rgba(0, 0, 0, 0.92),
+    0 10px 24px rgba(0, 0, 0, 0.85),
+    inset 0 1px 0 rgba(255, 247, 226, 0.48),
+    inset 0 0 0 7px rgba(92, 60, 24, 0.12),
+    inset 0 0 54px rgba(68, 42, 14, 0.36);
   overflow: hidden;
 }
 
-/* Couture / pli d'archive discret le long du bord intérieur du dossier */
+/* Pli / rainure estampee le long des bords de la vieille chemise en carton */
 .pe-archive-folder-body::before {
   content: "";
   position: absolute;
-  inset: 10px;
+  inset: 11px;
   border-radius: 3px 10px 10px 9px;
-  border: 1px dashed rgba(235, 216, 172, 0.24);
+  border: 1px dashed rgba(88, 56, 22, 0.34);
   pointer-events: none;
 }
 
-/* Cachet tamponné ancien dans le coin supérieur droit de la chemise */
+/* Tampon d'archive a l'encre rouge-brique / sepia delavee dans le coin droit du vieux papier */
 .pe-folder-stamp {
   position: absolute;
   top: 20px;
   right: 26px;
   padding: 5px 11px;
-  border: 2px double rgba(232, 210, 162, 0.32);
+  border: 2px double rgba(122, 36, 27, 0.42);
   border-radius: 4px;
-  transform: rotate(4.5deg);
+  transform: rotate(4.2deg);
   font-family: 'Cinzel', Georgia, serif;
   font-size: 8.5px;
   font-weight: 800;
   line-height: 1.35;
   letter-spacing: 0.18em;
   text-align: center;
-  color: rgba(236, 218, 176, 0.38);
+  color: rgba(122, 36, 27, 0.52);
   pointer-events: none;
   user-select: none;
 }
@@ -1633,7 +1617,7 @@ header.hero-desk-stage .hero-center-halo {
   .pe-folder-stamp { display: none; }
 }
 
-/* Attache parisienne / pince en laiton vieilli au sommet de la fiche manille */
+/* Pince / attache parisienne en laiton vieilli retenant la fiche interieure */
 .pe-folder-brass-clip {
   position: relative;
   z-index: 12;
@@ -1643,7 +1627,7 @@ header.hero-desk-stage .hero-center-halo {
   border-radius: 5px 5px 2px 2px;
   background: linear-gradient(180deg, #caa35a 0%, #8e6928 52%, #593e12 100%);
   border: 1px solid #2e1e07;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 238, 192, 0.65);
+  box-shadow: 0 4px 9px rgba(32, 18, 5, 0.48), inset 0 1px 0 rgba(255, 238, 192, 0.65);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1656,75 +1640,72 @@ header.hero-desk-stage .hero-center-halo {
   border: 1px solid #2b1a05;
 }
 
-/* La Fiche Cartonnée Manille / Vélin Ancien épinglée à l'intérieur de la chemise vert-olive */
+/* Fiche interieure en velin creme ancien epinglee sur le carton chamois */
 #interactiveQuizSection #peQuizAppMount > .pe-qcard {
-  background-color: #dfd0b0 !important;
-  background-image: url("../assets/quiz-sheet-manila.webp?v=20261220224715") !important;
+  background-color: #eadcc0 !important;
+  background-image: url("../assets/quiz-sheet-manila.webp?v=20261221165739") !important;
   background-size: cover !important;
   background-position: center !important;
-  border: 1.5px solid rgba(92, 68, 36, 0.62) !important;
+  border: 1.5px solid rgba(102, 72, 36, 0.58) !important;
   border-radius: 8px !important;
   box-shadow:
-    0 20px 44px rgba(10, 9, 4, 0.72),
-    0 3px 8px rgba(0, 0, 0, 0.55),
-    inset 0 0 0 4px rgba(248, 239, 218, 0.35),
-    inset 0 0 28px rgba(112, 82, 42, 0.22) !important;
+    0 18px 38px rgba(38, 22, 8, 0.42),
+    0 3px 8px rgba(28, 16, 5, 0.30),
+    inset 0 0 0 4px rgba(255, 248, 234, 0.45),
+    inset 0 0 26px rgba(118, 84, 40, 0.18) !important;
 }
 
-/* Bandeau supérieur en toile de reliure olive-brun chaud (zéro bleu) */
+/* Bandeau superieur de la fiche en cuir brun-sepia chaud (assorti a la plaque Montaigne du Manuscrit) */
 #interactiveQuizSection .pe-qhdr {
-  background: linear-gradient(180deg, #282c1c 0%, #1e2115 100%) !important;
-  border-bottom: 1px solid rgba(214, 184, 118, 0.34) !important;
+  background: linear-gradient(180deg, #2d1e12 0%, #1e130b 100%) !important;
+  border-bottom: 1px solid rgba(214, 180, 112, 0.38) !important;
   padding: 11px 16px !important;
 }
 
 #interactiveQuizSection .pe-qsub {
-  background: #171a10 !important;
-  border-bottom: 2px solid rgba(110, 84, 44, 0.55) !important;
+  background: #170f09 !important;
+  border-bottom: 2px solid rgba(112, 80, 40, 0.55) !important;
   padding: 8px 16px !important;
 }
 
 #interactiveQuizSection .pe-qsel {
-  background-color: #242819 !important;
-  border-color: rgba(214, 184, 118, 0.45) !important;
+  background-color: #26190f !important;
+  border-color: rgba(214, 180, 112, 0.48) !important;
   color: #f3dfb0 !important;
 }
 
-/* Tirage photo encadré comme une archive montée sur la fiche manille */
 #interactiveQuizSection .pe-qvis {
   width: calc(100% - 28px) !important;
   margin: 14px auto 0 auto !important;
   border-radius: 5px !important;
-  border: 3px solid #f4ead4 !important;
-  outline: 1px solid rgba(92, 68, 36, 0.52) !important;
-  box-shadow: 0 8px 20px rgba(32, 22, 10, 0.38) !important;
+  border: 3px solid #faf2e1 !important;
+  outline: 1px solid rgba(98, 70, 34, 0.50) !important;
+  box-shadow: 0 8px 20px rgba(36, 22, 8, 0.32) !important;
 }
 
-/* Texte de la question à l'encre sépia foncée sur la fiche manille */
 #interactiveQuizSection .pe-qquestion-title,
 #interactiveQuizSection .pe-qsum-score {
-  color: #1b1208 !important;
+  color: #1c1208 !important;
   text-shadow: none !important;
 }
 
-/* Boutons de choix A/B/C/D façon petites fiches de vélin tamponnées */
 #interactiveQuizSection .pe-qch {
-  background: linear-gradient(180deg, #f5ebd4 0%, #e7d7b6 100%) !important;
-  border: 1.5px solid rgba(104, 78, 42, 0.45) !important;
-  color: #1c1309 !important;
-  box-shadow: 0 2px 5px rgba(42, 28, 12, 0.14), inset 0 1px 0 rgba(255, 252, 244, 0.85) !important;
+  background: linear-gradient(180deg, #faf2e1 0%, #eadbc0 100%) !important;
+  border: 1.5px solid rgba(108, 78, 40, 0.44) !important;
+  color: #1c1208 !important;
+  box-shadow: 0 2px 5px rgba(42, 26, 10, 0.12), inset 0 1px 0 rgba(255, 253, 247, 0.90) !important;
   font-weight: 600 !important;
 }
 
 #interactiveQuizSection .pe-qch:hover:not(:disabled) {
-  background: linear-gradient(180deg, #fbf4e3 0%, #efe0c1 100%) !important;
-  border-color: #6b4e23 !important;
-  box-shadow: 0 5px 12px rgba(42, 28, 12, 0.22) !important;
+  background: linear-gradient(180deg, #fffaf0 0%, #f2e4c9 100%) !important;
+  border-color: #7a241b !important;
+  box-shadow: 0 5px 12px rgba(42, 26, 10, 0.20) !important;
 }
 
 #interactiveQuizSection .pe-qltr {
-  background: #2a2e1d !important;
-  border-color: rgba(214, 184, 118, 0.55) !important;
+  background: #2b1d12 !important;
+  border-color: rgba(214, 180, 112, 0.58) !important;
   color: #f3dfb1 !important;
 }
 
@@ -1748,464 +1729,8 @@ header.hero-desk-stage .hero-center-halo {
   color: #fecaca !important;
 }
 
-/* Encadré d'explication historique style note d'archiviste sur la fiche */
 #interactiveQuizSection .pe-qexp-box {
-  background: linear-gradient(180deg, #231a11 0%, #17110b 100%) !important;
+  background: linear-gradient(180deg, #24180f 0%, #18100a 100%) !important;
   border: 1.5px solid rgba(196, 158, 88, 0.55) !important;
   box-shadow: 0 10px 24px rgba(24, 16, 8, 0.35) !important;
-}
-
-/* === PE_SEAMLESS_UNIFIED_DESK_FIX_V25 === */
-/* Supprime les 2 lignes horizontales :
-   1) Plus aucun voile .hero-desk-vignette coupé net au bas de <header>
-   2) Plus aucun calque ::before masqué à mi-hauteur du livre : une seule table photo 1:1 continue */
-.pe-unified-desk-stage {
-  position: relative;
-  background-color: #070503 !important;
-  background-image:
-    linear-gradient(180deg, rgba(5, 3, 2, 0.52) 0%, rgba(5, 3, 2, 0.0) 13%, rgba(5, 3, 2, 0.0) 88%, #070503 100%),
-    url("../assets/explorer-desk-extended.webp?v=20261220225411") !important;
-  background-repeat: no-repeat, no-repeat !important;
-  background-size: 100% 100%, 100% auto !important;
-  background-position: center top, center top !important;
-}
-
-@media (max-width: 1023px) {
-  .pe-unified-desk-stage {
-    background-size: 100% 100%, max(100%, 1120px) auto !important;
-  }
-}
-
-/* Désactiver complètement l'ancien calque ::before qui coupait le parchemin et les planches */
-.pe-unified-desk-stage::before {
-  display: none !important;
-  content: none !important;
-}
-
-/* Supprimer le découpage rectangulaire et le voile interne de <header> qui créaient la ligne sous le sous-titre */
-header.hero-desk-stage {
-  overflow: visible !important;
-  background: transparent !important;
-  border: 0 !important;
-  box-shadow: none !important;
-}
-
-header.hero-desk-stage .hero-desk-vignette {
-  display: none !important;
-}
-
-/* Halo doux strictement nul avant d'atteindre ses bords (closest-side -> zéro marche horizontale) */
-header.hero-desk-stage .hero-center-halo {
-  background: radial-gradient(ellipse closest-side at 50% 50%, rgba(8, 5, 3, 0.48) 0%, rgba(8, 5, 3, 0.16) 58%, rgba(8, 5, 3, 0.0) 100%) !important;
-}
-
-/* === PE_REAL_SCALE_3D_BOOK_CHOREOGRAPHY_V26 === */
-/* Échelle physique 1:1 calée au pixel près sur book-open-isolated.webp + Ouverture 3D fluide (Barrure -> Couvercle -> 2 Pages -> Sommaire) */
-:root {
-  --pe-wing-top: 5.273%;
-  --pe-wing-h: 86.849%;
-  --pe-wing-w: 35.138%;
-}
-
-.pe-open-book-wrap {
-  position: relative;
-  max-height: none !important;
-  opacity: 1 !important;
-  overflow: visible !important;
-  transform: none !important;
-  margin-top: 0 !important;
-}
-
-.pe-close-book-pill {
-  position: absolute;
-  top: 4px;
-  right: max(1rem, 8.5%);
-  z-index: 55;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0.34rem 0.80rem;
-  border-radius: 9999px;
-  background: rgba(15, 10, 6, 0.86);
-  border: 1px solid rgba(223, 193, 123, 0.40);
-  color: #dbc6a2;
-  font-family: 'Cinzel', Georgia, serif;
-  font-size: 9.5px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: opacity 0.28s ease, background 0.2s ease, color 0.2s ease;
-}
-.pe-close-book-pill:hover {
-  background: #26190e;
-  color: #fbf3e4;
-  border-color: #dfc17b;
-}
-
-/* Scène 3D superposée dans le MÊME repère 1:1 que .real-book-stage (zéro filtre sur les parents 3D pour préserver preserve-3d sous Chrome/Edge !) */
-.pe-3d-rig-viewport {
-  position: absolute;
-  inset: 0;
-  z-index: 48;
-  perspective: 2500px;
-  perspective-origin: 50% 48%;
-  pointer-events: none;
-  overflow: visible;
-}
-
-.pe-3d-wing-stage {
-  position: absolute;
-  left: 50%;
-  top: var(--pe-wing-top);
-  width: var(--pe-wing-w);
-  height: var(--pe-wing-h);
-  transform-style: preserve-3d;
-  pointer-events: auto;
-  cursor: pointer;
-  /* Fermé : décalé de -47% de sa propre largeur pour trôner pile au centre sous PLACE & ERA à taille réelle (~555 x 777 px sur bureau) */
-  transform: translate3d(-47%, 0, 0) rotateX(2.2deg);
-  transition: transform 0.52s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-@media (max-width: 1023px) {
-  #manuscriptSection.pe-ms-closed .real-book-stage,
-  #manuscriptSection.pe-ms-unclasping .real-book-stage,
-  #manuscriptSection.pe-ms-opening .real-book-stage,
-  #manuscriptSection.pe-ms-closing .real-book-stage {
-    background: transparent !important;
-    border: 0 !important;
-    box-shadow: none !important;
-    height: min(122vw, 660px) !important;
-    padding: 0 !important;
-  }
-  .pe-3d-wing-stage {
-    top: 3% !important;
-    width: min(82vw, 450px) !important;
-    height: calc(100% - 58px) !important;
-    transform: translate3d(-50%, 0, 0) rotateX(2deg);
-  }
-}
-
-/* Petit soulèvement tactile au survol du livre fermé */
-#manuscriptSection.pe-ms-closed .pe-3d-wing-stage:hover {
-  transform: translate3d(-47%, -4px, 0) rotateX(1.2deg);
-}
-@media (max-width: 1023px) {
-  #manuscriptSection.pe-ms-closed .pe-3d-wing-stage:hover {
-    transform: translate3d(-50%, -4px, 0) rotateX(1.2deg);
-  }
-}
-
-/* Ombre portée profonde et réaliste posée sur le bois (sans utiliser filter sur le conteneur 3D) */
-.pe-3d-resting-shadow {
-  position: absolute;
-  inset: 2% -5% -5% -3%;
-  border-radius: 14px;
-  background: radial-gradient(ellipse at 52% 52%, rgba(0, 0, 0, 0.96) 35%, rgba(0, 0, 0, 0.72) 68%, rgba(0, 0, 0, 0) 100%);
-  transform: translateZ(-2px);
-  pointer-events: none;
-  transition: opacity 0.45s ease;
-}
-
-/* Ombre douce qui s'étend à gauche sur le bois lorsque le lourd couvercle atterrit à -180° */
-.pe-3d-left-landing-shadow {
-  position: absolute;
-  left: calc(50% - var(--pe-wing-w) - 1.5%);
-  top: calc(var(--pe-wing-top) + 2%);
-  width: calc(var(--pe-wing-w) + 2%);
-  height: var(--pe-wing-h);
-  border-radius: 14px;
-  background: radial-gradient(ellipse at 50% 52%, rgba(0, 0, 0, 0.92) 32%, rgba(0, 0, 0, 0.62) 68%, rgba(0, 0, 0, 0) 100%);
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.55s ease 0.38s;
-}
-
-/* Base droite du grimoire (visible sous le couvercle dès 15° d'ouverture, puis remplacée à 640ms par la vraie page droite du Sommaire !) */
-.pe-3d-right-base {
-  position: absolute;
-  inset: 0;
-  transform: translateZ(0px);
-  pointer-events: none;
-  transition: opacity 0.15s ease;
-}
-.pe-3d-right-base img {
-  width: 100%;
-  height: 100%;
-  object-fit: fill;
-  display: block;
-}
-
-/* Les 3 volets articulés sur la reliure gauche (x = 0) : Couvercle en cuir (Z=6px), Page 1 (Z=4px), Page 2 (Z=2px) */
-.pe-3d-leaf {
-  position: absolute;
-  inset: 0;
-  transform-origin: 0% 50%;
-  transform-style: preserve-3d;
-  will-change: transform;
-  pointer-events: none;
-}
-
-.pe-3d-cover {
-  transform: rotateY(0deg) translateZ(6px);
-  transition: transform 0.90s cubic-bezier(0.30, 0.06, 0.16, 1) 0.02s;
-}
-.pe-3d-page1 {
-  transform: rotateY(0deg) translateZ(4px);
-  transition: transform 0.84s cubic-bezier(0.34, 0.03, 0.15, 1) 0.25s;
-}
-.pe-3d-page2 {
-  transform: rotateY(0deg) translateZ(2px);
-  transition: transform 0.84s cubic-bezier(0.34, 0.03, 0.15, 1) 0.50s;
-}
-
-.pe-3d-face {
-  position: absolute;
-  inset: 0;
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-  overflow: hidden;
-}
-.pe-3d-face img {
-  width: 100%;
-  height: 100%;
-  object-fit: fill;
-  display: block;
-}
-.pe-3d-back {
-  transform: rotateY(180deg);
-}
-
-/* Ombre projetée par le volet supérieur sur la page juste en dessous (s'éclaircit à la bougie quand le volet au-dessus se soulève !) */
-.pe-3d-under-shade {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(8, 4, 1, 0.58) 0%, rgba(10, 5, 2, 0.44) 45%, rgba(10, 5, 2, 0.28) 100%);
-  opacity: 0.85;
-  pointer-events: none;
-}
-.pe-shade-p1   { transition: opacity 0.55s ease 0.18s; }
-.pe-shade-p2   { transition: opacity 0.55s ease 0.42s; }
-.pe-shade-base { transition: opacity 0.55s ease 0.62s; }
-
-/* Onde lumineuse ambrée qui glisse sur le vélin pendant que la page se courbe et tourne */
-.pe-3d-page-sheen {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(90deg, rgba(0,0,0,0.22) 0%, rgba(255, 232, 182, 0.18) 38%, rgba(0,0,0,0.0) 75%);
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.45s ease;
-}
-
-/* Barrure physique en laiton articulée en 3D sur le bord droit */
-.pe-3d-brass-clasp {
-  position: absolute;
-  right: -3.2%;
-  top: 50%;
-  width: 17.5%;
-  aspect-ratio: 156 / 122;
-  transform: translateY(-50%) translateZ(9px) rotateY(0deg);
-  transform-origin: 84% 50%;
-  z-index: 12;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: pointer;
-  pointer-events: auto;
-  transition: transform 0.24s cubic-bezier(0.34, 1.35, 0.64, 1), opacity 0.22s ease, filter 0.25s ease;
-  filter: drop-shadow(-4px 6px 8px rgba(0, 0, 0, 0.85));
-}
-.pe-3d-brass-clasp img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
-}
-#manuscriptSection.pe-ms-closed .pe-3d-wing-stage:hover .pe-3d-brass-clasp,
-#manuscriptSection.pe-ms-closed .pe-3d-brass-clasp:hover {
-  transform: translateY(-50%) translateZ(10px) rotateY(16deg);
-  filter: drop-shadow(0 0 12px rgba(238, 194, 108, 0.45)) drop-shadow(-4px 6px 8px rgba(0, 0, 0, 0.88));
-}
-
-/* Invite discrète centrée sous le livre fermé */
-.pe-clasp-caption {
-  position: absolute;
-  left: 50%;
-  bottom: -48px;
-  transform: translateX(-50%);
-  white-space: nowrap;
-  margin: 0;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.44rem 1.1rem;
-  border-radius: 9999px;
-  background: rgba(12, 8, 5, 0.80);
-  border: 1px solid rgba(206, 168, 96, 0.36);
-  font-family: 'Cinzel', Georgia, serif;
-  font-size: 10.2px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: #d8bc8a;
-  cursor: pointer;
-  transition: opacity 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.72);
-}
-.pe-clasp-caption:hover {
-  color: #fbf3e4;
-  border-color: rgba(223, 193, 123, 0.78);
-}
-
-/* =========================================================================
-   ÉTATS DE LA CHORÉGRAPHIE : FERMÉ -> DÉVERROUILLAGE -> OUVERTURE 3D -> SOMMAIRE
-   ========================================================================= */
-
-/* 1. FERMÉ & DÉVERROUILLAGE INITIAL : masquer le fond double-page ouvert et les panneaux internes (zéro saut de hauteur !) */
-#manuscriptSection.pe-ms-closed .real-book-stage::before,
-#manuscriptSection.pe-ms-unclasping .real-book-stage::before,
-#manuscriptSection.pe-ms-opening:not(.pe-ms-reveal-right) .real-book-stage::before,
-#manuscriptSection.pe-ms-closing .real-book-stage::before {
-  opacity: 0 !important;
-}
-
-#manuscriptSection.pe-ms-closed .pe-close-book-pill,
-#manuscriptSection.pe-ms-unclasping .pe-close-book-pill,
-#manuscriptSection.pe-ms-opening:not(.pe-ms-reveal-all) .pe-close-book-pill,
-#manuscriptSection.pe-ms-closing .pe-close-book-pill {
-  opacity: 0 !important;
-  pointer-events: none !important;
-}
-
-#manuscriptSection.pe-ms-closed .real-book-stage > :not(#peBook3dRig),
-#manuscriptSection.pe-ms-unclasping .real-book-stage > :not(#peBook3dRig),
-#manuscriptSection.pe-ms-opening:not(.pe-ms-reveal-right) .real-book-stage > :not(#peBook3dRig),
-#manuscriptSection.pe-ms-closing .real-book-stage > :not(#peBook3dRig) {
-  opacity: 0 !important;
-  pointer-events: none !important;
-}
-
-@media (max-width: 1023px) {
-  #manuscriptSection.pe-ms-closed .real-book-stage > :not(#peBook3dRig),
-  #manuscriptSection.pe-ms-unclasping .real-book-stage > :not(#peBook3dRig),
-  #manuscriptSection.pe-ms-opening:not(.pe-ms-reveal-all) .real-book-stage > :not(#peBook3dRig),
-  #manuscriptSection.pe-ms-closing .real-book-stage > :not(#peBook3dRig) {
-    display: none !important;
-  }
-}
-
-/* Déclic de la barrure (0 -> 160 ms) */
-#manuscriptSection.pe-ms-unclasping .pe-3d-brass-clasp,
-#manuscriptSection.pe-ms-opening .pe-3d-brass-clasp {
-  transform: translateY(-50%) translateZ(9px) rotateY(145deg);
-}
-#manuscriptSection.pe-ms-opening .pe-3d-brass-clasp {
-  opacity: 0;
-  transition: transform 0.24s ease, opacity 0.20s ease 0.12s;
-}
-#manuscriptSection.pe-ms-unclasping .pe-clasp-caption,
-#manuscriptSection.pe-ms-opening .pe-clasp-caption {
-  opacity: 0;
-  pointer-events: none;
-}
-
-/* 2. OUVERTURE 3D (160 -> 1480 ms) : la reliure glisse à 50.00%, le couvercle et les 2 pages pivotent à -180° ! */
-#manuscriptSection.pe-ms-opening .pe-3d-wing-stage,
-#manuscriptSection.pe-ms-closing-prep .pe-3d-wing-stage {
-  transform: translate3d(0%, 0, 0) rotateX(0deg);
-  pointer-events: none;
-}
-@media (max-width: 1023px) {
-  #manuscriptSection.pe-ms-opening .pe-3d-wing-stage {
-    transform: translate3d(-12%, 0, 0) rotateX(0deg);
-  }
-}
-
-#manuscriptSection.pe-ms-opening .pe-3d-cover,
-#manuscriptSection.pe-ms-closing-prep .pe-3d-cover {
-  transform: rotateY(-180deg) translateZ(6px);
-}
-#manuscriptSection.pe-ms-opening .pe-3d-page1,
-#manuscriptSection.pe-ms-closing-prep .pe-3d-page1 {
-  transform: rotateY(-180deg) translateZ(4px);
-}
-#manuscriptSection.pe-ms-opening .pe-3d-page2,
-#manuscriptSection.pe-ms-closing-prep .pe-3d-page2 {
-  transform: rotateY(-180deg) translateZ(2px);
-}
-
-#manuscriptSection.pe-ms-opening .pe-shade-p1,
-#manuscriptSection.pe-ms-opening .pe-shade-p2,
-#manuscriptSection.pe-ms-opening .pe-shade-base {
-  opacity: 0;
-}
-#manuscriptSection.pe-ms-opening .pe-3d-page-sheen {
-  opacity: 1;
-}
-#manuscriptSection.pe-ms-opening .pe-3d-left-landing-shadow {
-  opacity: 1;
-}
-
-/* 3. À 640 ms (pendant que la Page 2 se soulève !) : la vraie page DROITE du Sommaire & les 5 signets en feutre sont déjà là en direct sous la Page 2 ! */
-@media (min-width: 1024px) {
-  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) .pe-3d-right-base {
-    opacity: 0;
-  }
-  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) .pe-3d-resting-shadow {
-    opacity: 0;
-  }
-  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) .real-book-stage::before {
-    opacity: 1 !important;
-    clip-path: inset(-60px -80px -80px 50%);
-  }
-  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) #panelIndex,
-  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) #panelStory,
-  #manuscriptSection.pe-ms-reveal-right:not(.pe-ms-reveal-all) #bookTabBar {
-    opacity: 1 !important;
-    clip-path: inset(-30px -140px -30px 50%);
-  }
-}
-
-/* 4. À 1220 ms (quand la Page 2 se pose à gauche) : la page GAUCHE du Sommaire et la Pascaline apparaissent en fondu d'encre doux */
-#manuscriptSection.pe-ms-reveal-all .pe-3d-right-base,
-#manuscriptSection.pe-ms-reveal-all .pe-3d-resting-shadow,
-#manuscriptSection.pe-ms-reveal-all .pe-3d-left-landing-shadow {
-  opacity: 0;
-}
-#manuscriptSection.pe-ms-reveal-all .real-book-stage::before {
-  opacity: 1 !important;
-  clip-path: none !important;
-}
-#manuscriptSection.pe-ms-reveal-all .real-book-stage > :not(#peBook3dRig),
-#manuscriptSection.pe-ms-reveal-all .pe-close-book-pill {
-  opacity: 1 !important;
-  clip-path: none !important;
-  transition: opacity 0.30s ease;
-}
-
-/* 5. ÉTAT OUVERT INTERACTIF : le rig 3D s'efface sans aucun saut de pixel */
-#manuscriptSection.pe-ms-open #peBook3dRig {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transition: opacity 0.18s ease, visibility 0s linear 0.18s;
-}
-
-/* 6. REFERMETURE EN 3D INVERSE (quand on clique sur "Refermer") */
-#manuscriptSection.pe-ms-closing-prep * {
-  transition: none !important;
-}
-#manuscriptSection.pe-ms-closing .pe-3d-page2 {
-  transition: transform 0.62s cubic-bezier(0.32, 0.04, 0.18, 1) 0.00s;
-}
-#manuscriptSection.pe-ms-closing .pe-3d-page1 {
-  transition: transform 0.64s cubic-bezier(0.32, 0.04, 0.18, 1) 0.10s;
-}
-#manuscriptSection.pe-ms-closing .pe-3d-cover {
-  transition: transform 0.72s cubic-bezier(0.32, 0.04, 0.18, 1) 0.18s;
-}
-#manuscriptSection.pe-ms-closing .pe-3d-wing-stage {
-  transition: transform 0.68s cubic-bezier(0.22, 1, 0.36, 1) 0.22s;
 }

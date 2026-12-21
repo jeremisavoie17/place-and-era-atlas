@@ -35,8 +35,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=block" rel="stylesheet" />
 
   <!-- Feuille de style séparée -->
-  <link rel="stylesheet" href="css/styles.css?v=20261220230052" />
-<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261220230052" /><!--PE_CSS_END-->
+  <link rel="stylesheet" href="css/styles.css?v=20261221165739" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261221165739" /><!--PE_CSS_END-->
 
 <style id="pe-ux-carousel-earth">
 .pe-latest-wrap{position:relative;display:flex;align-items:center;gap:8px}
@@ -76,8 +76,6 @@
         </div>
       </div>
     </div>
-
-    <div id="unifiedExplorerDesk" class="pe-unified-desk-stage">
     <header class="hero-desk-stage relative min-h-[84vh] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
   <div class="hero-desk-vignette absolute inset-0 z-10 pointer-events-none"></div>
   <div class="hero-top-bar relative z-20 w-full border-b border-[#dfc17b]/20">
@@ -88,9 +86,9 @@
         <span id="uiHeaderSubtitle" class="hidden sm:block text-sm text-[#dfc17b] italic font-editorial tracking-wide">Un lieu · Une époque · Une trace</span>
       </div>
       <div class="flex items-center gap-5 sm:gap-7">
-            <a href="#manuscriptSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavManuscriptText">Le Manuscrit</span></a>
             <a href="#erasSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavErasText">Époques</span></a>
             <a href="#canadaEpisodesSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavCanadaText">Acadie &amp; Canada</span></a>
+            <a href="#manuscriptSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavManuscriptText">Le Manuscrit</span></a>
             <a href="#interactiveQuizSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#dfc17b] hover:text-[#fbf4e4] transition-colors"><span id="uiNavQuizText">Quiz</span></a>
             <a href="#directoryCatalogSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavAtlasText">L’Atlas</span></a>
             <div class="inline-flex rounded bg-[#0c0806]/90 p-0.5 border border-[#dfc17b]/50 shadow-md" role="group">
@@ -111,98 +109,59 @@
   </div>
     </header>
 
-    
-
-    <!-- Notification flottante -->
     <div id="globalToast" class="hidden fixed bottom-5 right-5 z-50 max-w-sm">
       <div id="globalToastText" class="bg-[#18110c] text-[#f7efe0] border border-[#dfc17b]/70 text-xs font-medium px-4 py-3 rounded-xl shadow-2xl"></div>
     </div>
 
-    <!-- Globe 3D / Cartes 2D retires pour alleger le chargement (~1.7 Mo economises) -->
+    <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
+      <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
+        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261221165739" type="video/mp4" />
+        <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
+      </video>
+      <div class="pe-hearth-backdrop absolute inset-0 z-10 pointer-events-none"></div>
 
-<!-- ======================================================================
-         SÉPARATEUR VIVANT : LA VIDÉO DU LIVRE ANCIEN QUI S'OUVRE (PLEINE LARGEUR)
-         ====================================================================== -->
-    <!-- ======================================================================
-         ACTE II : LE GRAND MANUSCRIT OUVERT EN DOUBLE PAGE (RELIURE CUIR)
-         ====================================================================== -->
-                    <main id="manuscriptSection" class="desk-wood-section py-8 sm:py-12 px-1 sm:px-3 overflow-x-hidden pe-ms-closed">
+      <div class="relative z-20 max-w-5xl mx-auto px-5 pt-14 pb-8 text-center space-y-3">
+        <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.32em] text-[#dfc17b] font-semibold">Mondes Historiques · 5 Grands Dossiers d’Époque</p>
+        <h2 id="uiErasLabel" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4] drop-shadow-lg">Traverser les Époques</h2>
+        <p id="uiErasDesc" class="font-editorial italic text-lg sm:text-xl text-[#e8dcc8] max-w-2xl mx-auto">Ouvrez une époque pour explorer ses capsules vidéo, ses galeries thématiques du quotidien, ses inventions et ses grands tournants.</p>
+      </div>
 
+      <div class="relative z-20 max-w-7xl mx-auto w-full px-4 sm:px-8 pb-10 space-y-3">
+        <div id="eraPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5"><a href="epoques/prehistoire-age-du-bronze/" target="_blank" rel="noopener">Préhistoire &amp; Âge du Bronze</a><a href="epoques/antiquite-classique/" target="_blank" rel="noopener">Antiquité Classique</a><a href="epoques/mondes-medievaux/" target="_blank" rel="noopener">Mondes Médiévaux</a><a href="epoques/temps-modernes/" target="_blank" rel="noopener">Temps Modernes</a><a href="epoques/ere-industrielle-xxe/" target="_blank" rel="noopener">Ère Industrielle &amp; XXe Siècle</a></div>
+        <div class="flex justify-end pt-1">
+          
+        </div>
+      </div>
+    </section>
+
+    <section id="canadaEpisodesSection" class="pe-episodes-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
+  <div class="max-w-7xl mx-auto space-y-8"><div class="max-w-3xl mx-auto text-center space-y-2.5">
+    <p id="uiCanKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">
+      Collection Régionale · Amérique du Nord</p>
+    <h2 id="uiCanTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4]">
+      Acadie, Nouveau-Brunswick & Canada</h2>
+    <p id="uiCanDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">
+      Des aboiteaux de Fundy et des rivières du Nouveau-Brunswick aux chantiers, forges et campements du Nord.</p>
+  </div><div id="peCanadaEpisodesMount"></div></div>
+</section>
+
+    <main id="manuscriptSection" class="desk-wood-section py-8 sm:py-12 px-1 sm:px-3 overflow-x-hidden">
+
+      <!-- PE_MS_SECTION_HEADER_START -->
+      <div class="max-w-3xl mx-auto text-center space-y-2 px-4 pt-4 pb-5 relative z-20">
+        <p id="uiMsSectionKicker" class="font-engraved text-[11px] uppercase tracking-[0.30em] text-[#dfc17b] font-bold">Cabinet de Lecture · Chroniques, Mode de Vie &amp; Puzzle</p>
+        <h2 id="uiMsSectionTitle" class="font-engraved text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-wide text-[#fbf4e4] leading-tight drop-shadow-lg">Feuilleter le Grand Manuscrit</h2>
+        <p id="uiMsSectionDesc" class="font-editorial italic text-lg sm:text-xl text-[#e6d8be]">Parcourez le Sommaire des 120 escales, lisez les récits d’époque ou tournez les rouleaux de l’année.</p>
+      </div>
+      <!-- PE_MS_SECTION_HEADER_END -->
       <div id="bookNavRibbon" class="hidden">
         <span id="bookSeqLabel"></span>
         <button type="button" id="bookOrderModeBtn" onclick="toggleBookOrderMode()"></button>
       </div>
 
-      <div class="pe-open-book-wrap">
-          <!-- PE_CLOSE_BOOK_BTN_START -->
-          <button type="button" id="peCloseBookBtn" onclick="peCloseManuscript()" class="pe-close-book-pill" title="Refermer le Manuscrit">
-            <span>✕</span><span id="peCloseBookBtnText">Refermer</span>
-          </button>
-          <!-- PE_CLOSE_BOOK_BTN_END -->
+      
           <div class="real-book-stage relative mx-auto">
-        <!-- PE_3D_BOOK_RIG_START -->
-            <div id="peBook3dRig" class="pe-3d-rig-viewport" aria-label="Manuscrit ancien interactif">
-              <div class="pe-3d-left-landing-shadow" aria-hidden="true"></div>
-              <div id="peBook3dWing" class="pe-3d-wing-stage" onclick="peUnlockManuscript('index')" role="button" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();peUnlockManuscript('index');}">
-                <!-- Ombre portée réelle du livre fermé sur la table en noyer -->
-                <div class="pe-3d-resting-shadow" aria-hidden="true"></div>
-
-                <!-- Base droite (plat inférieur + tranche épaisse de parchemin) visible dès que le couvercle se soulève -->
-                <div class="pe-3d-right-base" aria-hidden="true">
-                  <img src="assets/book-3d-right-base.webp?v=20261220230052" alt="" draggable="false" />
-                  <div class="pe-3d-under-shade pe-shade-base"></div>
-                </div>
-
-                <!-- Feuillet de parchemin N° 2 (croquis d'architecture -> dévoile en direct la page droite du Sommaire dessous !) -->
-                <div class="pe-3d-leaf pe-3d-page2" aria-hidden="true">
-                  <div class="pe-3d-face pe-3d-front">
-                    <img src="assets/book-3d-flyleaf-2-front.webp?v=20261220230052" alt="" draggable="false" />
-                    <div class="pe-3d-page-sheen"></div>
-                    <div class="pe-3d-under-shade pe-shade-p2"></div>
-                  </div>
-                  <div class="pe-3d-face pe-3d-back">
-                    <img src="assets/book-3d-flyleaf-2-back.webp?v=20261220230052" alt="" draggable="false" />
-                    <div class="pe-3d-page-sheen"></div>
-                  </div>
-                </div>
-
-                <!-- Feuillet de parchemin N° 1 (frontispice Ex-Libris gravé à l'encre sépia) -->
-                <div class="pe-3d-leaf pe-3d-page1" aria-hidden="true">
-                  <div class="pe-3d-face pe-3d-front">
-                    <img src="assets/book-3d-flyleaf-1-front.webp?v=20261220230052" alt="" draggable="false" />
-                    <div class="pe-3d-page-sheen"></div>
-                    <div class="pe-3d-under-shade pe-shade-p1"></div>
-                  </div>
-                  <div class="pe-3d-face pe-3d-back">
-                    <img src="assets/book-3d-flyleaf-1-back.webp?v=20261220230052" alt="" draggable="false" />
-                    <div class="pe-3d-page-sheen"></div>
-                  </div>
-                </div>
-
-                <!-- Lourd couvercle en cuir ancien patiné (recto fermé PLACE & ERA / verso plat gauche ouvert 1:1) -->
-                <div class="pe-3d-leaf pe-3d-cover">
-                  <div class="pe-3d-face pe-3d-front">
-                    <img src="assets/book-3d-cover-front.webp?v=20261220230052" alt="Manuscrit ancien PLACE &amp; ERA fermé" draggable="false" />
-                  </div>
-                  <div class="pe-3d-face pe-3d-back">
-                    <img src="assets/book-3d-cover-back.webp?v=20261220230052" alt="" draggable="false" />
-                  </div>
-                </div>
-
-                <!-- Barrure physique en laiton oxydé articulée en 3D sur la tranche droite -->
-                <button type="button" id="peBrassClaspBtn" class="pe-3d-brass-clasp" onclick="event.stopPropagation(); peUnlockManuscript('index');" aria-label="Déverrouiller la barrure du Manuscrit" title="Déverrouiller la barrure">
-                  <img src="assets/book-3d-clasp.webp?v=20261220230052" alt="" draggable="false" />
-                </button>
-
-                <!-- Invite discrète centrée sous le livre fermé -->
-                <p class="pe-clasp-caption" onclick="event.stopPropagation(); peUnlockManuscript('index');">
-                  <span class="pe-clasp-spark">✦</span>
-                  <span id="peClaspHintText">Déverrouiller la barrure · Ouvrir le Sommaire</span>
-                </p>
-              </div>
-            </div>
-            <!-- PE_3D_BOOK_RIG_END -->
-            <div class="pe-desk-blend-vignette" aria-hidden="true"></div>
+        <div class="pe-desk-blend-vignette" aria-hidden="true"></div>
         <div id="chronoSection" class="pe-bare-mech-anchor">
           <div id="pascalinePlateWrap" class="pascaline-wrap pe-bare-pascaline select-none" title="Faites tourner les rouleaux pour explorer une année">
             <img src="assets/pascaline-plate.webp" alt="Mécanisme chronologique" class="w-full h-auto block pointer-events-none" />
@@ -460,43 +419,34 @@
         <img id="bookLightboxImg" onclick="event.stopPropagation()" alt="Vue plein ecran" class="max-w-[92vw] max-h-[80vh] object-contain border-2 border-[#dfc17b]/60 shadow-2xl bg-[#0c0806]" />
         <p id="bookLightboxCaption" onclick="event.stopPropagation()" class="mt-3 font-editorial italic text-lg text-[#f5ecdc] text-center"></p>
       </div>
-
-            </div><!-- /.pe-open-book-wrap -->
     </main>
-    </div><!-- /#unifiedExplorerDesk -->
 
-  <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
-      <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261220230052" type="video/mp4" />
-        <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
-      </video>
-      <div class="pe-hearth-backdrop absolute inset-0 z-10 pointer-events-none"></div>
-
-      <div class="relative z-20 max-w-5xl mx-auto px-5 pt-14 pb-8 text-center space-y-3">
-        <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.32em] text-[#dfc17b] font-semibold">Mondes Historiques · 5 Grands Dossiers d’Époque</p>
-        <h2 id="uiErasLabel" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4] drop-shadow-lg">Traverser les Époques</h2>
-        <p id="uiErasDesc" class="font-editorial italic text-lg sm:text-xl text-[#e8dcc8] max-w-2xl mx-auto">Ouvrez une époque pour explorer ses capsules vidéo, ses galeries thématiques du quotidien, ses inventions et ses grands tournants.</p>
-      </div>
-
-      <div class="relative z-20 max-w-7xl mx-auto w-full px-4 sm:px-8 pb-10 space-y-3">
-        <div id="eraPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5"><a href="epoques/prehistoire-age-du-bronze/" target="_blank" rel="noopener">Préhistoire &amp; Âge du Bronze</a><a href="epoques/antiquite-classique/" target="_blank" rel="noopener">Antiquité Classique</a><a href="epoques/mondes-medievaux/" target="_blank" rel="noopener">Mondes Médiévaux</a><a href="epoques/temps-modernes/" target="_blank" rel="noopener">Temps Modernes</a><a href="epoques/ere-industrielle-xxe/" target="_blank" rel="noopener">Ère Industrielle &amp; XXe Siècle</a></div>
-        <div class="flex justify-end pt-1">
-          
+    <section id="interactiveQuizSection" class="pe-quiz-section py-16 sm:py-24 px-3 sm:px-8 text-[#f7efe0]">
+      <div class="max-w-5xl mx-auto pt-6">
+        <!-- Vraie chemise d'archives ancienne teintée avec onglet découpé, feuillets décalés et attache laiton -->
+        <div class="pe-archive-folder-wrap">
+          <div class="pe-archive-folder-tab">
+            <span class="pe-folder-eyelet" aria-hidden="true"></span>
+            <span id="uiQuizFolderTab">DOSSIER N° IV · CABINET D’ARCHIVES &amp; OBSERVATION</span>
+          </div>
+          <div class="pe-archive-folder-body">
+            <div class="pe-folder-stamp" aria-hidden="true">ARCHIVES VÉRIFIÉES<br/>PLACE &amp; ERA</div>
+            <div class="max-w-3xl mx-auto text-center space-y-2 pb-6 sm:pb-7 relative z-10">
+              <p id="uiQuizKicker" class="font-engraved text-[11px] uppercase tracking-[0.26em] text-[#7a241b] font-extrabold">Fiches d’Époque Interactives · Mémoire &amp; Observation</p>
+              <h2 id="uiQuizTitle" class="font-engraved text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-wide text-[#1f140a] leading-tight">Défiez Vos Repères Historiques</h2>
+              <p id="uiQuizDesc" class="font-editorial italic text-lg sm:text-xl text-[#3e2b18] font-medium">Choisissez un palier d’observation, une région ou une époque.</p>
+            </div>
+            <!-- Attache parisienne en laiton vieilli retenant la fiche cartonnée manille -->
+            <div class="pe-folder-brass-clip" aria-hidden="true">
+              <span class="pe-brass-prong"></span>
+            </div>
+            <div id="peQuizAppMount" class="relative z-10"></div>
+          </div>
         </div>
       </div>
     </section>
 
-<section id="canadaEpisodesSection" class="pe-episodes-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
-  <div class="max-w-7xl mx-auto space-y-8"><div class="max-w-3xl mx-auto text-center space-y-2.5">
-    <p id="uiCanKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">
-      Collection Régionale · Amérique du Nord</p>
-    <h2 id="uiCanTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4]">
-      Acadie, Nouveau-Brunswick & Canada</h2>
-    <p id="uiCanDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">
-      Des aboiteaux de Fundy et des rivières du Nouveau-Brunswick aux chantiers, forges et campements du Nord.</p>
-  </div><div id="peCanadaEpisodesMount"></div></div>
-</section>
-<section id="gazetteSection" class="bg-[#090604] py-14 sm:py-16 px-4 sm:px-8 text-[#f7efe0]"><div class="max-w-5xl mx-auto">
+    <section id="gazetteSection" class="bg-[#090604] py-14 sm:py-16 px-4 sm:px-8 text-[#f7efe0]"><div class="max-w-5xl mx-auto">
   <div class="pe-dispatch-sheet rounded-md px-6 py-8 sm:px-11 sm:py-10"><div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
     <div class="lg:col-span-7 space-y-2 text-center lg:text-left">
       <p id="uiGazetteKicker" class="font-engraved text-[10.5px] uppercase tracking-[0.28em] text-[#dfc17b] font-bold">
@@ -516,31 +466,8 @@
       <p class="pe-gazette-msg hidden font-editorial italic text-sm text-[#f0d28a] text-center lg:text-left pt-1"></p>
     </form>
   </div></div></div></section>
-<section id="interactiveQuizSection" class="pe-quiz-section py-16 sm:py-24 px-3 sm:px-8 text-[#f7efe0]">
-      <div class="max-w-5xl mx-auto pt-6">
-        <!-- Vraie chemise d'archives ancienne teintée avec onglet découpé, feuillets décalés et attache laiton -->
-        <div class="pe-archive-folder-wrap">
-          <div class="pe-archive-folder-tab">
-            <span class="pe-folder-eyelet" aria-hidden="true"></span>
-            <span id="uiQuizFolderTab">DOSSIER N° IV · CABINET D’ARCHIVES &amp; OBSERVATION</span>
-          </div>
-          <div class="pe-archive-folder-body">
-            <div class="pe-folder-stamp" aria-hidden="true">ARCHIVES VÉRIFIÉES<br/>PLACE &amp; ERA</div>
-            <div class="max-w-3xl mx-auto text-center space-y-2 pb-6 sm:pb-7 relative z-10">
-              <p id="uiQuizKicker" class="font-engraved text-[11px] uppercase tracking-[0.28em] text-[#f0d89e] font-bold drop-shadow">Fiches d’Époque Interactives · Mémoire &amp; Observation</p>
-              <h2 id="uiQuizTitle" class="font-engraved text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-wide text-[#fbf5e8] leading-tight drop-shadow-[0_2px_3px_rgba(12,10,5,0.75)]">Défiez Vos Repères Historiques</h2>
-              <p id="uiQuizDesc" class="font-editorial italic text-lg sm:text-xl text-[#efe5cf]">Choisissez un palier d’observation, une région ou une époque.</p>
-            </div>
-            <!-- Attache parisienne en laiton vieilli retenant la fiche cartonnée manille -->
-            <div class="pe-folder-brass-clip" aria-hidden="true">
-              <span class="pe-brass-prong"></span>
-            </div>
-            <div id="peQuizAppMount" class="relative z-10"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-<section id="directoryCatalogSection" class="bg-[#090604] border-t border-[#dfc17b]/22 py-16 sm:py-24 px-4 sm:px-8 text-[#f7efe0]">
+
+    <section id="directoryCatalogSection" class="bg-[#090604] border-t border-[#dfc17b]/22 py-16 sm:py-24 px-4 sm:px-8 text-[#f7efe0]">
       <div class="max-w-7xl mx-auto space-y-12">
         <div id="directorySection" class="space-y-9">
           <div class="max-w-3xl mx-auto text-center space-y-3 pt-2">
@@ -562,6 +489,23 @@
         </footer>
       </div>
     </section>
+  
+
+    
+
+    <!-- Notification flottante -->
+    
+
+    <!-- Globe 3D / Cartes 2D retires pour alleger le chargement (~1.7 Mo economises) -->
+
+<!-- ======================================================================
+         SÉPARATEUR VIVANT : LA VIDÉO DU LIVRE ANCIEN QUI S'OUVRE (PLEINE LARGEUR)
+         ====================================================================== -->
+    <!-- ======================================================================
+         ACTE II : LE GRAND MANUSCRIT OUVERT EN DOUBLE PAGE (RELIURE CUIR)
+         ====================================================================== -->
+                    
+    
 
   </div>
 
@@ -619,22 +563,21 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261220230052"></script>
-  <script src="js/app.js?v=20261220230052"></script>
-  <script src="js/banque-bridge.js?v=20261220230052"></script>
-  <script src="js/affiliate-cabinet.js?v=20261220230052"></script>
-  <script src="js/book-strata.js?v=20261220230052"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261220230052"></script>
-<script src="js/pascaline-chrono.js?v=20261220230052"></script>
-    <script src="js/book-clasp-intro.js?v=20261220230052"></script>
+  <script src="js/data.js?v=20261221165739"></script>
+  <script src="js/app.js?v=20261221165739"></script>
+  <script src="js/banque-bridge.js?v=20261221165739"></script>
+  <script src="js/affiliate-cabinet.js?v=20261221165739"></script>
+  <script src="js/book-strata.js?v=20261221165739"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261221165739"></script>
+<script src="js/pascaline-chrono.js?v=20261221165739"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=20261220230052"></script>
-  <script src="js/quiz-bank.js?v=20261220230052"></script>
-  <script src="js/quiz-engine.js?v=20261220230052"></script>
-  <script src="js/latest-episodes.js?v=20261220230052"></script>
+  <script src="js/eras-ambiance.js?v=20261221165739"></script>
+  <script src="js/quiz-bank.js?v=20261221165739"></script>
+  <script src="js/quiz-engine.js?v=20261221165739"></script>
+  <script src="js/latest-episodes.js?v=20261221165739"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261220230052"></script>
-  <script src="js/escale-links.js?v=20261220230052"></script>
-<script src="js/pe-ux-controls.js?v=20261220230052"></script>
+  <script src="js/escale-slugs.js?v=20261221165739"></script>
+  <script src="js/escale-links.js?v=20261221165739"></script>
+<script src="js/pe-ux-controls.js?v=20261221165739"></script>
 </body>
 </html>
