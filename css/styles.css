@@ -1954,3 +1954,47 @@ header.hero-desk-stage .hero-center-halo {
   border: 1.5px solid rgba(196, 158, 88, 0.55) !important;
   box-shadow: 0 10px 24px rgba(24, 16, 8, 0.35) !important;
 }
+
+/* === PE_SEAMLESS_UNIFIED_DESK_FIX_V25 === */
+/* Supprime les 2 lignes horizontales :
+   1) Plus aucun voile .hero-desk-vignette coupé net au bas de <header>
+   2) Plus aucun calque ::before masqué à mi-hauteur du livre : une seule table photo 1:1 continue */
+.pe-unified-desk-stage {
+  position: relative;
+  background-color: #070503 !important;
+  background-image:
+    linear-gradient(180deg, rgba(5, 3, 2, 0.52) 0%, rgba(5, 3, 2, 0.0) 13%, rgba(5, 3, 2, 0.0) 88%, #070503 100%),
+    url("../assets/explorer-desk-extended.webp?v=20261220225411") !important;
+  background-repeat: no-repeat, no-repeat !important;
+  background-size: 100% 100%, 100% auto !important;
+  background-position: center top, center top !important;
+}
+
+@media (max-width: 1023px) {
+  .pe-unified-desk-stage {
+    background-size: 100% 100%, max(100%, 1120px) auto !important;
+  }
+}
+
+/* Désactiver complètement l'ancien calque ::before qui coupait le parchemin et les planches */
+.pe-unified-desk-stage::before {
+  display: none !important;
+  content: none !important;
+}
+
+/* Supprimer le découpage rectangulaire et le voile interne de <header> qui créaient la ligne sous le sous-titre */
+header.hero-desk-stage {
+  overflow: visible !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+header.hero-desk-stage .hero-desk-vignette {
+  display: none !important;
+}
+
+/* Halo doux strictement nul avant d'atteindre ses bords (closest-side -> zéro marche horizontale) */
+header.hero-desk-stage .hero-center-halo {
+  background: radial-gradient(ellipse closest-side at 50% 50%, rgba(8, 5, 3, 0.48) 0%, rgba(8, 5, 3, 0.16) 58%, rgba(8, 5, 3, 0.0) 100%) !important;
+}
