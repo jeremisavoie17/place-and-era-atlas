@@ -32,7 +32,7 @@ function deal(retry){var B=bank(),L;if(retry&&st.err.length){var S=new Set(st.er
     var okE=st.era==="all"||(st.era==="anc"?y<500:st.era==="med"?y>=500&&y<1450:st.era==="mod"?y>=1450&&y<1800:y>=1800);
     return okL&&okR&&okE;});st.deck=shuf(L).slice(0,10);st.i=0;st.sc=0;st.sk=0;st.err=[];prep();}
 function draw(){var m=document.getElementById("peQuizAppMount");if(!m)return;var e=isEn(),R=e?RG_EN:RG_FR;
-var d=document.getElementById("uiQuizDesc");if(d)d.textContent=e?"Choose an observation tier, a region, or an era."
+var ft=document.getElementById("uiQuizFolderTab");if(ft)ft.textContent=e?"FILE NO. IV \u00b7 ARCHIVAL OBSERVATION DOSSIER":"DOSSIER N\u00b0 IV \u00b7 CABINET D\u2019ARCHIVES & OBSERVATION";var d=document.getElementById("uiQuizDesc");if(d)d.textContent=e?"Choose an observation tier, a region, or an era."
 :"Choisissez un palier d\u2019observation, une r\u00e9gion ou une \u00e9poque.";
 var T=[[0,e?"All Tiers":"Tous"],[1,"\u2605 I \u00b7 Observation"],[2,e?"\u2605\u2605 II \u00b7 Chronicle":"\u2605\u2605 II \u00b7 Chronique"],
 [3,"\u2605\u2605\u2605 III \u00b7 Archives"]].map(function(x){return'<button type="button" onclick="peQuizF(\'lv\','+x[0]+')" class="pe-qtab'
@@ -45,11 +45,11 @@ var E=[["all",e?"All Eras":"Toutes \u00e9poques"],["anc",e?"Antiquity":"Antiquit
 +'<span class="text-[#d6c29b]">'+(e?"Streak":"S\u00e9rie")+' <strong class="text-[#f0d28a]">'+st.sk+'</strong></span><button type="button" '
 +'onclick="peQuizSnd()" class="pe-qsnd">'+(snd?"\ud83d\udd0a":"\ud83d\udd07")+'</button></div></div><div class="pe-qsub"><div class="pe-qregs">'
 +G+'</div><select onchange="peQuizF(\'era\',this.value)" class="pe-qsel">'+E+'</select></div>',b="";
-if(!st.deck.length){b='<div class="p-10 text-center space-y-4"><p class="font-editorial text-xl text-[#e8dcc8]">'+(e?"No matching cards."
+if(!st.deck.length){b='<div class="p-10 text-center space-y-4"><p class="pe-qempty-txt font-editorial text-xl text-[#2a1d10]">'+(e?"No matching cards."
 :"Aucune carte pour ces filtres.")+'</p><button type="button" onclick="peQuizReset()" class="pe-qpill on">'+(e?"Reset":"R\u00e9initialiser")
 +'</button></div>';}else if(st.i>=st.deck.length){var p=Math.round(st.sc/st.deck.length*100);b='<div class="p-8 text-center space-y-5">'
-+'<p class="font-engraved text-xs uppercase tracking-[0.24em] text-[#dfc17b]">'+(e?"Exploration Summary":"Bilan d\u2019Exploration")+'</p>'
-+'<h3 class="font-engraved text-4xl font-bold text-[#fbf4e4]">'+st.sc+' / '+st.deck.length+' ('+p+' %)</h3><div class="flex flex-wrap '
++'<p class="pe-qsum-kicker font-engraved text-xs uppercase tracking-[0.24em] text-[#6e4f1f] font-bold">'+(e?"Exploration Summary":"Bilan d\u2019Exploration")+'</p>'
++'<h3 class="pe-qsum-score font-engraved text-4xl font-bold text-[#1b1208]">'+st.sc+' / '+st.deck.length+' ('+p+' %)</h3><div class="flex flex-wrap '
 +'justify-center gap-3 pt-2">'+(st.err.length?'<button type="button" onclick="peQuizGo(1)" class="px-5 py-2.5 rounded bg-[#8b261d] border '
 +'border-[#fca5a5] font-engraved text-xs font-bold uppercase text-[#fef2f2] cursor-pointer">\u2715 '+(e?"Retry ("+st.err.length+")"
 :"Rejouer mes erreurs ("+st.err.length+")")+'</button>':'')+'<button type="button" onclick="peQuizGo(0)" class="px-5 py-2.5 rounded '
@@ -66,7 +66,7 @@ if(st.ans){var ei=findEpIdx(g.code||g.placeId||g.id),ep=ei>=0?window.PE_LATEST_E
 )+' ('+(ep.dur||"01:20")+')</button>':'<button type="button" onclick="peVoteQuizSubject(\''+(g.code||g.id)+'\')" class="px-4 py-2.5 rounded '
 +'bg-[#24170d] border border-[#dfc17b]/60 font-engraved text-[11px] font-bold uppercase tracking-wider text-[#f6e0b3] hover:bg-[#352213] '
 +'cursor-pointer">\u2665 '+(e?"Vote to Produce Video":"Voter pour produire cet \u00e9pisode")+'</button>';
-x='<div class="mt-5 p-4 rounded-lg bg-[#140d08]/95 border border-[#dfc17b]/40 space-y-3"><div class="flex flex-wrap items-center justify-between'
+x='<div class="pe-qexp-box mt-5 p-4 sm:p-5 rounded-lg space-y-3"><div class="flex flex-wrap items-center justify-between'
 +' gap-2"><span class="font-engraved text-[11px] uppercase tracking-wider text-[#dfc17b]">'+((e?g.placeEn:g.placeFr)||"")+' \u00b7 '+yr+'</span>'
 +(g.srcUrl?'<a href="'+g.srcUrl+'" target="_blank" rel="noopener" class="text-[11px] text-[#cbbca4] underline">'+(g.srcLabel||"Source")+' \u2197'
 +'</a>':'')+'</div><p class="font-editorial text-base sm:text-lg text-[#f2e6d0] leading-relaxed">'+((e?g.expEn:g.expFr)||"")+'</p><div '
@@ -82,7 +82,7 @@ var al=((e?g.placeEn:g.placeFr)||"").replace(/"/g,qt);
 b='<div class="pe-qvis"><img src="'+(g.img||fb)+'" alt="'+al+'" data-fb="'+fb+'" '
   +'onerror="if(this.dataset.fb){this.src=this.dataset.fb;this.removeAttribute(\'data-fb\');}" />'
   +'<span class="pe-qcnt">'+(st.i+1)+' / '+st.deck.length+'</span>'+ov+'</div>'
-  +'<div class="p-5 sm:p-7 space-y-5"><h3 class="font-editorial text-xl sm:text-2xl font-semibold text-[#fbf4e4] leading-snug">'
+  +'<div class="p-5 sm:p-7 space-y-5"><h3 class="pe-qquestion-title font-editorial text-xl sm:text-2xl font-bold text-[#1b1208] leading-snug">'
   +((e?g.qEn:g.qFr)||"")+'</h3><div class="grid grid-cols-1 sm:grid-cols-2 gap-3">'+ch+'</div>'+x+'</div>';}
 var cls="pe-qcard max-w-3xl mx-auto overflow-hidden"+(st.ans&&st.i<st.deck.length?(st.ok?" ok":" bad"):"");
 m.innerHTML='<div class="'+cls+'">'+hdr+b+'</div>';}
