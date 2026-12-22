@@ -32,11 +32,11 @@
   <!-- Polices de manuscrit ancien & typographie gravée -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=block" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=block" rel="stylesheet" />
 
   <!-- Feuille de style séparée -->
-  <link rel="stylesheet" href="css/styles.css?v=20261221165739" />
-<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261221165739" /><!--PE_CSS_END-->
+  <link rel="stylesheet" href="css/styles.css?v=20261221224551" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261221194815" /><!--PE_CSS_END-->
 
 <style id="pe-ux-carousel-earth">
 .pe-latest-wrap{position:relative;display:flex;align-items:center;gap:8px}
@@ -76,82 +76,119 @@
         </div>
       </div>
     </div>
-    <header class="hero-desk-stage relative min-h-[84vh] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
-  <div class="hero-desk-vignette absolute inset-0 z-10 pointer-events-none"></div>
-  <div class="hero-top-bar relative z-20 w-full border-b border-[#dfc17b]/20">
-    <nav class="max-w-7xl mx-auto px-5 sm:px-10 py-4 flex items-center justify-between gap-4">
+    <header id="erasSection" class="pe-eras-hero-header relative overflow-hidden text-[#f7efe0]">
+      <!-- Toile panoramique Variante C qui s'arrete a mi-cartes en fondant dans #080604 (zero fuite en bas) -->
+      <div class="pe-eras-sky-canvas" aria-hidden="true">
+        <div class="pe-eras-hero-vignette absolute inset-0 pointer-events-none"></div>
+      </div>
+
+      <div class="hero-top-bar relative z-20 w-full border-b border-[#dfc17b]/15">
+        <nav class="max-w-7xl mx-auto px-5 sm:px-10 py-4 flex items-center justify-between gap-4">
       <div class="flex items-center gap-3.5">
         <span class="font-engraved font-bold tracking-[0.28em] text-xs sm:text-sm uppercase text-[#fbf4e4]">PLACE & ERA</span>
         <span class="hidden sm:inline-block w-px h-4 bg-[#dfc17b]/40"></span>
         <span id="uiHeaderSubtitle" class="hidden sm:block text-sm text-[#dfc17b] italic font-editorial tracking-wide">Un lieu · Une époque · Une trace</span>
       </div>
-      <div class="flex items-center gap-5 sm:gap-7">
-            <a href="#erasSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavErasText">Époques</span></a>
-            <a href="#canadaEpisodesSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavCanadaText">Acadie &amp; Canada</span></a>
-            <a href="#manuscriptSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavManuscriptText">Le Manuscrit</span></a>
-            <a href="#interactiveQuizSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#dfc17b] hover:text-[#fbf4e4] transition-colors"><span id="uiNavQuizText">Quiz</span></a>
-            <a href="#directoryCatalogSection" class="hidden md:inline-block font-engraved text-[11.5px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavAtlasText">L’Atlas</span></a>
+      <div class="flex items-center gap-4 sm:gap-6">
+            <a href="#erasSection" class="hidden md:inline-block font-engraved text-[11px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavErasText">Époques</span></a>
+            <a href="#canadaEpisodesSection" class="hidden md:inline-block font-engraved text-[11px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavCollectionsText">Collections</span></a>
+            <a href="#manuscriptSection" class="hidden md:inline-block font-engraved text-[11px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavManuscriptText">Le Manuscrit</span></a>
+            <a href="#interactiveQuizSection" class="hidden md:inline-block font-engraved text-[11px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavQuizText">Quiz</span></a>
+            <button type="button" onclick="peSurpriseChronicle()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#17110b]/85 hover:bg-[#8b261d] border border-[#dfc17b]/55 font-engraved text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#f6e0b3] hover:text-[#fffaf0] transition-all cursor-pointer shadow-md" title="Ouvrir une escale vérifiée au hasard dans le Grand Manuscrit">
+              <span>✦</span><span id="uiNavSurpriseText">Escale Surprise</span>
+            </button>
             <div class="inline-flex rounded bg-[#0c0806]/90 p-0.5 border border-[#dfc17b]/50 shadow-md" role="group">
           <button id="langBtnFr" onclick="setLanguage('fr')" class="px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold bg-[#dfc17b] text-[#140d08]">FR</button>
           <button id="langBtnEn" onclick="setLanguage('en')" class="px-2.5 py-1 rounded-xs font-engraved text-[11px] font-bold text-[#f5ecdc] hover:text-[#dfc17b]">EN</button>
         </div>
       </div>
     </nav>
-  </div>
-  <div class="hero-center-halo relative z-20 max-w-4xl mx-auto px-5 sm:px-8 py-14 sm:py-20 text-center space-y-6">
-    <div class="flex items-center justify-center gap-3.5">
-      <span class="ornament-line"></span>
-      <p id="uiKicker" class="font-engraved text-[11px] sm:text-xs uppercase tracking-[0.34em] text-[#dfc17b] font-semibold">Atlas Ancien · Manuscrits · Curiosité</p>
-      <span class="ornament-line"></span>
-    </div>
-    <h1 class="font-engraved title-mature-gold text-5xl sm:text-7xl lg:text-[82px] font-bold tracking-[0.14em] leading-none">PLACE & ERA</h1>
-    <p id="uiTagline" class="font-editorial italic text-xl sm:text-[26px] text-[#f6efe2] leading-[1.5] max-w-2xl mx-auto">Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.</p>
-  </div>
+      </div>
+
+      <div class="pe-eras-hero-brand-wrap relative z-20 max-w-4xl mx-auto px-5 sm:px-8 text-center space-y-4">
+        <div class="flex items-center justify-center gap-3.5">
+          <span class="ornament-line"></span>
+          <p id="uiKicker" class="font-engraved text-[11px] sm:text-xs uppercase tracking-[0.30em] text-[#dfc17b] font-semibold m-0">De 9500 av. J.-C. au XXe siècle · 120 Chroniques &amp; Films</p>
+          <span class="ornament-line"></span>
+        </div>
+        <h1 class="pe-hero-roman-title text-5xl sm:text-7xl lg:text-[80px] tracking-[0.24em] leading-none m-0">PLACE &amp; ERA</h1>
+        <p id="uiTagline" class="font-editorial italic text-xl sm:text-[24px] text-[#f6efe2] leading-[1.45] max-w-2xl mx-auto m-0">Explorez les lieux où le génie humain et la vie quotidienne ont façonné le monde.</p>
+      </div>
+
+      <div class="pe-eras-cards-stage relative z-20 max-w-7xl mx-auto w-full px-4 sm:px-8 space-y-3.5">
+        <div class="pe-eras-lower-bar flex items-center gap-3.5">
+          <span class="w-8 h-px bg-[#dfc17b]/85"></span>
+          <h2 id="uiErasLabel" class="font-engraved text-lg sm:text-xl lg:text-[22px] font-bold uppercase tracking-[0.20em] text-[#fbf4e4] m-0">Traverser les Époques</h2>
+          <span class="flex-1 h-px bg-gradient-to-r from-[#dfc17b]/35 via-[#dfc17b]/10 to-transparent"></span>
+          <span id="uiErasKicker" class="hidden"></span>
+          <span id="uiErasDesc" class="hidden"></span>
+        </div>
+        <div id="eraPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 sm:gap-6"><a href="epoques/prehistoire-age-du-bronze/" target="_blank" rel="noopener">Préhistoire &amp; Âge du Bronze</a><a href="epoques/antiquite-classique/" target="_blank" rel="noopener">Antiquité Classique</a><a href="epoques/mondes-medievaux/" target="_blank" rel="noopener">Mondes Médiévaux</a><a href="epoques/temps-modernes/" target="_blank" rel="noopener">Temps Modernes</a><a href="epoques/ere-industrielle-xxe/" target="_blank" rel="noopener">Ère Industrielle &amp; XXe Siècle</a></div>
+      </div>
     </header>
 
     <div id="globalToast" class="hidden fixed bottom-5 right-5 z-50 max-w-sm">
       <div id="globalToastText" class="bg-[#18110c] text-[#f7efe0] border border-[#dfc17b]/70 text-xs font-medium px-4 py-3 rounded-xl shadow-2xl"></div>
     </div>
 
-    <section id="erasSection" class="eras-video-stage min-h-[520px] flex flex-col justify-between overflow-hidden text-[#f7efe0]">
-      <video id="erasHearthVideo" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-45 pointer-events-none">
-        <source src="https://pub-42029c87415541e0b48a89ccfd2fa475.r2.dev/ambiance/hearth-candle-loop.mp4?v=20261221165739" type="video/mp4" />
-        <source src="media/ambiance/hearth-candle-loop.mp4" type="video/mp4" />
-      </video>
-      <div class="pe-hearth-backdrop absolute inset-0 z-10 pointer-events-none"></div>
-
-      <div class="relative z-20 max-w-5xl mx-auto px-5 pt-14 pb-8 text-center space-y-3">
-        <p id="uiErasKicker" class="font-engraved text-[11px] uppercase tracking-[0.32em] text-[#dfc17b] font-semibold">Mondes Historiques · 5 Grands Dossiers d’Époque</p>
-        <h2 id="uiErasLabel" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4] drop-shadow-lg">Traverser les Époques</h2>
-        <p id="uiErasDesc" class="font-editorial italic text-lg sm:text-xl text-[#e8dcc8] max-w-2xl mx-auto">Ouvrez une époque pour explorer ses capsules vidéo, ses galeries thématiques du quotidien, ses inventions et ses grands tournants.</p>
-      </div>
-
-      <div class="relative z-20 max-w-7xl mx-auto w-full px-4 sm:px-8 pb-10 space-y-3">
-        <div id="eraPillsBar" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 sm:gap-5"><a href="epoques/prehistoire-age-du-bronze/" target="_blank" rel="noopener">Préhistoire &amp; Âge du Bronze</a><a href="epoques/antiquite-classique/" target="_blank" rel="noopener">Antiquité Classique</a><a href="epoques/mondes-medievaux/" target="_blank" rel="noopener">Mondes Médiévaux</a><a href="epoques/temps-modernes/" target="_blank" rel="noopener">Temps Modernes</a><a href="epoques/ere-industrielle-xxe/" target="_blank" rel="noopener">Ère Industrielle &amp; XXe Siècle</a></div>
-        <div class="flex justify-end pt-1">
-          
+    <!-- 3 RAILS THEMATIQUES HARMONISES AVEC TRAVERSER LES EPOQUES -->
+    <section id="canadaEpisodesSection" class="pe-episodes-section pe-rail-acadie py-12 sm:py-16 px-4 sm:px-8 text-[#f7efe0]">
+      <div class="max-w-7xl mx-auto space-y-5">
+        <div class="pe-rail-header-bar flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-wrap items-baseline gap-x-3.5 gap-y-1 min-w-0">
+            <span class="w-8 h-px bg-[#dfc17b]/85 self-center shrink-0"></span>
+            <h2 id="uiCanTitle" class="font-engraved text-lg sm:text-xl lg:text-[22px] font-bold uppercase tracking-[0.18em] text-[#fbf4e4] m-0">Acadie, Nouveau-Brunswick &amp; Canada</h2>
+            <span class="hidden lg:inline text-[#dfc17b]/45">·</span>
+            <p id="uiCanDesc" class="hidden lg:inline font-editorial italic text-[17px] text-[#e6d8be] m-0">Des aboiteaux de Fundy et rivières du N.-B. aux chantiers, forges et campements du Nord.</p>
+            <span id="uiCanKicker" class="hidden"></span>
+          </div>
+          <div class="hidden xl:block flex-1 h-px bg-gradient-to-r from-[#dfc17b]/30 via-[#dfc17b]/10 to-transparent"></div>
+          <div id="peCanadaNavSlot" class="shrink-0"></div>
         </div>
+        <div id="peCanadaEpisodesMount"></div>
       </div>
     </section>
 
-    <section id="canadaEpisodesSection" class="pe-episodes-section py-16 sm:py-20 px-4 sm:px-8 text-[#f7efe0]">
-  <div class="max-w-7xl mx-auto space-y-8"><div class="max-w-3xl mx-auto text-center space-y-2.5">
-    <p id="uiCanKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-semibold">
-      Collection Régionale · Amérique du Nord</p>
-    <h2 id="uiCanTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4]">
-      Acadie, Nouveau-Brunswick & Canada</h2>
-    <p id="uiCanDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b2]">
-      Des aboiteaux de Fundy et des rivières du Nouveau-Brunswick aux chantiers, forges et campements du Nord.</p>
-  </div><div id="peCanadaEpisodesMount"></div></div>
-</section>
+    <section id="inventionsEpisodesSection" class="pe-episodes-section pe-rail-inventions py-12 sm:py-16 px-4 sm:px-8 text-[#f7efe0]">
+      <div class="max-w-7xl mx-auto space-y-5">
+        <div class="pe-rail-header-bar flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-wrap items-baseline gap-x-3.5 gap-y-1 min-w-0">
+            <span class="w-8 h-px bg-[#dfc17b]/85 self-center shrink-0"></span>
+            <h2 id="uiInvTitle" class="font-engraved text-lg sm:text-xl lg:text-[22px] font-bold uppercase tracking-[0.18em] text-[#fbf4e4] m-0">Inventions &amp; Génie Humain</h2>
+            <span class="hidden lg:inline text-[#dfc17b]/45">·</span>
+            <p id="uiInvDesc" class="hidden lg:inline font-editorial italic text-[17px] text-[#e6d8be] m-0">Mécanismes antiques, imprimerie, hydraulique, automates et grandes percées techniques.</p>
+          </div>
+          <div class="hidden xl:block flex-1 h-px bg-gradient-to-r from-[#dfc17b]/30 via-[#dfc17b]/10 to-transparent"></div>
+          <div id="peInventionsNavSlot" class="shrink-0"></div>
+        </div>
+        <div id="peInventionsEpisodesMount"></div>
+      </div>
+    </section>
+
+    <section id="forgottenEpisodesSection" class="pe-episodes-section pe-rail-forgotten py-12 sm:py-16 px-4 sm:px-8 text-[#f7efe0]">
+      <div class="max-w-7xl mx-auto space-y-5">
+        <div class="pe-rail-header-bar flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-wrap items-baseline gap-x-3.5 gap-y-1 min-w-0">
+            <span class="w-8 h-px bg-[#dfc17b]/85 self-center shrink-0"></span>
+            <h2 id="uiLostTitle" class="font-engraved text-lg sm:text-xl lg:text-[22px] font-bold uppercase tracking-[0.18em] text-[#fbf4e4] m-0">Lieux Oubliés &amp; Cités Abandonnées</h2>
+            <span class="hidden lg:inline text-[#dfc17b]/45">·</span>
+            <p id="uiLostDesc" class="hidden lg:inline font-editorial italic text-[17px] text-[#e6d8be] m-0">Villages fantômes, cités englouties, refuges souterrains et mondes effacés.</p>
+          </div>
+          <div class="hidden xl:block flex-1 h-px bg-gradient-to-r from-[#dfc17b]/30 via-[#dfc17b]/10 to-transparent"></div>
+          <div id="peForgottenNavSlot" class="shrink-0"></div>
+        </div>
+        <div id="peForgottenEpisodesMount"></div>
+      </div>
+    </section>
 
     <main id="manuscriptSection" class="desk-wood-section py-8 sm:py-12 px-1 sm:px-3 overflow-x-hidden">
 
       <!-- PE_MS_SECTION_HEADER_START -->
-      <div class="max-w-3xl mx-auto text-center space-y-2 px-4 pt-4 pb-5 relative z-20">
-        <p id="uiMsSectionKicker" class="font-engraved text-[11px] uppercase tracking-[0.30em] text-[#dfc17b] font-bold">Cabinet de Lecture · Chroniques, Mode de Vie &amp; Puzzle</p>
-        <h2 id="uiMsSectionTitle" class="font-engraved text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-wide text-[#fbf4e4] leading-tight drop-shadow-lg">Feuilleter le Grand Manuscrit</h2>
-        <p id="uiMsSectionDesc" class="font-editorial italic text-lg sm:text-xl text-[#e6d8be]">Parcourez le Sommaire des 120 escales, lisez les récits d’époque ou tournez les rouleaux de l’année.</p>
+      <div class="hidden" aria-hidden="true">
+        <span id="uiMsSectionKicker"></span>
+        <span id="uiMsSectionTitle"></span>
+        <span id="uiMsSectionDesc"></span>
+        <span id="uiMsSurpriseBtnText"></span>
       </div>
       <!-- PE_MS_SECTION_HEADER_END -->
       <div id="bookNavRibbon" class="hidden">
@@ -163,8 +200,24 @@
           <div class="real-book-stage relative mx-auto">
         <div class="pe-desk-blend-vignette" aria-hidden="true"></div>
         <div id="chronoSection" class="pe-bare-mech-anchor">
-          <div id="pascalinePlateWrap" class="pascaline-wrap pe-bare-pascaline select-none" title="Faites tourner les rouleaux pour explorer une année">
-            <img src="assets/pascaline-plate.webp" alt="Mécanisme chronologique" class="w-full h-auto block pointer-events-none" />
+          <div class="pe-pascaline-assembly">
+            <div id="pascalinePlateWrap" class="pascaline-wrap pe-bare-pascaline select-none" title="Faites tourner les rouleaux pour explorer une année">
+              <img src="assets/pascaline-plate.webp" alt="Mécanisme chronologique" class="w-full h-auto block pointer-events-none" />
+            </div>
+            <button type="button" id="pePascalineSurpriseCrown" onclick="peSurpriseChronicle()" class="pe-brass-compass-crown" aria-label="Escale au hasard" title="Escale Surprise — Tirer une époque et un lieu au hasard (9500 av. J.-C. – 1986)">
+              <span class="pe-crown-stem" aria-hidden="true"></span>
+              <span class="pe-crown-dial">
+                <svg class="pe-compass-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="16" cy="16" r="13.2" stroke="currentColor" stroke-opacity="0.45" stroke-width="1"/>
+                  <circle cx="16" cy="16" r="10.4" stroke="currentColor" stroke-opacity="0.25" stroke-width="0.7" stroke-dasharray="1.6 1.8"/>
+                  <!-- Pointes secondaires (NE, SE, SO, NO) -->
+                  <path d="M16 16L22.2 9.8L17.9 16L22.2 22.2L16 17.9L9.8 22.2L14.1 16L9.8 9.8L16 14.1Z" fill="currentColor" fill-opacity="0.42"/>
+                  <!-- Pointes cardinales (N, E, S, O) -->
+                  <path d="M16 3.2L18.3 13.7L28.8 16L18.3 18.3L16 28.8L13.7 18.3L3.2 16L13.7 13.7L16 3.2Z" fill="currentColor"/>
+                  <circle cx="16" cy="16" r="2.1" fill="#1b1107" stroke="currentColor" stroke-width="1"/>
+                </svg>
+              </span>
+            </button>
           </div>
           <input id="chronoYearInput" type="hidden" />
         </div>
@@ -181,7 +234,7 @@
           <button id="tabBtnGames" onclick="switchDossierTab('games')" role="tab" class="brass-tab" title="Assembler le puzzle d'observation">
             <span class="pe-tab-notch">❖</span><span id="uiTabGames">Puzzle</span>
           </button>
-          <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab" class="brass-tab" title="Quiz de l'escale">
+          <button id="tabBtnQuiz" onclick="switchDossierTab('quiz')" role="tab" class="brass-tab hidden" title="Quiz de l'escale">
             <span class="pe-tab-notch">★</span><span id="uiTabQuiz">Quiz</span>
           </button>
         </div>
@@ -372,43 +425,14 @@
           </div>
         </div>
 
-        <div id="panelQuiz" class="hidden">
-          <div class="book-five-col-grid">
-            <div class="book-spacer-col"></div>
-
-            <div class="book-page-column space-y-4">
-              <div class="border-b border-[#6e4e22]/35 pb-2">
-                <p id="uiQuizKicker" class="text-[10px] uppercase tracking-[0.2em] text-[#8b261d] font-bold">Validation des Découvertes</p>
-                <h3 id="uiQuizHeading" class="font-engraved text-2xl font-bold text-[#1c1108]">Défi d'Exploration</h3>
-              </div>
-              <figure class="space-y-2">
-                <div class="mounted-archival-plate">
-                  <div onclick="openQuizLightbox()" class="relative aspect-[16/10] w-full overflow-hidden bg-[#1a120b] cursor-pointer group">
-                    <img id="quizSceneImg" alt="Scene" class="w-full h-full object-cover block group-hover:scale-[1.02] transition-transform duration-300" />
-                    <span class="absolute bottom-2 right-2 px-2 py-0.5 bg-[#140d08]/85 text-[#fbf4e4] border border-[#dfc17b]/50 text-[9.5px] font-engraved tracking-wider">⤢ Plein écran</span>
-                  </div>
-                </div>
-                <figcaption id="quizSceneCaption" class="font-editorial italic text-sm text-[#4a3725]"></figcaption>
-              </figure>
-              <div class="flex items-center justify-between pt-2 border-t border-[#6e4e22]/25">
-                <span id="quizScoreBadge" class="px-3.5 py-1.5 bg-[#23170e] text-[#dfc17b] rounded-xs text-xs font-bold">Score : 0 / 3</span>
-                <button onclick="resetCurrentQuiz()" id="uiQuizResetBtn" class="px-3 py-1.5 border border-[#6e4e22]/45 rounded-xs text-xs font-bold text-[#23170e] hover:bg-[#23170e] hover:text-[#f7efe0]">Recommencer</button>
-              </div>
-            </div>
-
-            <div class="book-spacer-col"></div>
-
-            <div class="book-page-column book-right-page">
-              <div id="quizQuestionsContainer" class="space-y-3"></div>
-            </div>
-
-            <div class="book-spacer-col"></div>
-          </div>
+        <div id="panelQuiz" class="hidden" aria-hidden="true">
+          <span id="uiQuizHeading"></span>
+          <img id="quizSceneImg" alt="" />
+          <span id="quizSceneCaption"></span>
+          <span id="quizScoreBadge"></span>
+          <button type="button" id="uiQuizResetBtn"></button>
+          <div id="quizQuestionsContainer"></div>
         </div>
-
-        
-
-      </div>
 
       <div id="bookPhotoLightbox" onclick="closePhotoLightbox()" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-xs flex flex-col items-center justify-center p-4 sm:p-8">
         <div class="w-full max-w-5xl flex justify-end mb-3">
@@ -421,32 +445,40 @@
       </div>
     </main>
 
-    <section id="interactiveQuizSection" class="pe-quiz-section py-16 sm:py-24 px-3 sm:px-8 text-[#f7efe0]">
-      <div class="max-w-5xl mx-auto pt-6">
-        <!-- Vraie chemise d'archives ancienne teintée avec onglet découpé, feuillets décalés et attache laiton -->
-        <div class="pe-archive-folder-wrap">
-          <div class="pe-archive-folder-tab">
-            <span class="pe-folder-eyelet" aria-hidden="true"></span>
-            <span id="uiQuizFolderTab">DOSSIER N° IV · CABINET D’ARCHIVES &amp; OBSERVATION</span>
-          </div>
-          <div class="pe-archive-folder-body">
-            <div class="pe-folder-stamp" aria-hidden="true">ARCHIVES VÉRIFIÉES<br/>PLACE &amp; ERA</div>
-            <div class="max-w-3xl mx-auto text-center space-y-2 pb-6 sm:pb-7 relative z-10">
-              <p id="uiQuizKicker" class="font-engraved text-[11px] uppercase tracking-[0.26em] text-[#7a241b] font-extrabold">Fiches d’Époque Interactives · Mémoire &amp; Observation</p>
-              <h2 id="uiQuizTitle" class="font-engraved text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-wide text-[#1f140a] leading-tight">Défiez Vos Repères Historiques</h2>
-              <p id="uiQuizDesc" class="font-editorial italic text-lg sm:text-xl text-[#3e2b18] font-medium">Choisissez un palier d’observation, une région ou une époque.</p>
+    <!-- Pont d'obsidienne multi-ecrans (Shadow Bridge) entre le Bureau Gauche (Manuscrit) et le Bureau Droit (Quiz) -->
+    <div class="pe-desk-shadow-bridge" aria-hidden="true">
+      <span class="pe-bridge-line pe-bridge-line-l"></span>
+      <span class="pe-bridge-diamond">❖</span>
+      <span class="pe-bridge-line pe-bridge-line-r"></span>
+    </div>
+
+    <section id="interactiveQuizSection" class="pe-quiz-section pe-desk-right-quiz-section py-16 sm:py-22 px-3 sm:px-8 text-[#f7efe0]">
+      <div class="pe-quiz-desk-layout max-w-7xl mx-auto">
+        <div class="pe-quiz-folder-column">
+          <!-- Vraie chemise d'archives ancienne teintée avec onglet découpé, feuillets décalés et attache laiton -->
+          <div class="pe-archive-folder-wrap">
+            <div class="pe-archive-folder-tab">
+              <span class="pe-folder-eyelet" aria-hidden="true"></span>
+              <span id="uiQuizFolderTab">DOSSIER N° IV · CABINET D’ARCHIVES &amp; OBSERVATION</span>
             </div>
-            <!-- Attache parisienne en laiton vieilli retenant la fiche cartonnée manille -->
-            <div class="pe-folder-brass-clip" aria-hidden="true">
-              <span class="pe-brass-prong"></span>
+            <div class="pe-archive-folder-body">
+              <div class="pe-folder-stamp" aria-hidden="true">ARCHIVES VÉRIFIÉES<br/>PLACE &amp; ERA</div>
+              <div class="max-w-3xl mx-auto text-center space-y-2 pb-6 sm:pb-7 relative z-10">
+                <p id="uiQuizKicker" class="font-engraved text-[11px] uppercase tracking-[0.26em] text-[#7a241b] font-extrabold">Fiches d’Époque Interactives · Mémoire &amp; Observation</p>
+                <h2 id="uiQuizTitle" class="font-engraved text-2xl sm:text-4xl lg:text-[40px] font-extrabold tracking-wide text-[#1f140a] leading-tight">Défiez Vos Repères Historiques</h2>
+                <p id="uiQuizDesc" class="font-editorial italic text-lg sm:text-xl text-[#3e2b18] font-medium">Choisissez un palier d’observation, une région ou une époque.</p>
+              </div>
+              <div class="pe-folder-brass-clip" aria-hidden="true">
+                <span class="pe-brass-prong"></span>
+              </div>
+              <div id="peQuizAppMount" class="relative z-10"></div>
             </div>
-            <div id="peQuizAppMount" class="relative z-10"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="gazetteSection" class="bg-[#090604] py-14 sm:py-16 px-4 sm:px-8 text-[#f7efe0]"><div class="max-w-5xl mx-auto">
+<section id="gazetteSection" class="bg-[#090604] py-14 sm:py-16 px-4 sm:px-8 text-[#f7efe0]"><div class="max-w-5xl mx-auto">
   <div class="pe-dispatch-sheet rounded-md px-6 py-8 sm:px-11 sm:py-10"><div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
     <div class="lg:col-span-7 space-y-2 text-center lg:text-left">
       <p id="uiGazetteKicker" class="font-engraved text-[10.5px] uppercase tracking-[0.28em] text-[#dfc17b] font-bold">
@@ -467,26 +499,202 @@
     </form>
   </div></div></div></section>
 
-    <section id="directoryCatalogSection" class="bg-[#090604] border-t border-[#dfc17b]/22 py-16 sm:py-24 px-4 sm:px-8 text-[#f7efe0]">
-      <div class="max-w-7xl mx-auto space-y-12">
-        <div id="directorySection" class="space-y-9">
-          <div class="max-w-3xl mx-auto text-center space-y-3 pt-2">
-            <p id="uiDirKicker" class="font-engraved text-[11px] uppercase tracking-[0.3em] text-[#dfc17b] font-bold">L’Atlas Complet · 120 Chroniques Vérifiées</p>
-            <h2 id="uiDirTitle" class="font-engraved text-3xl sm:text-5xl font-bold tracking-wide text-[#fbf4e4] leading-tight">Explorer Toutes les Escales</h2>
-            <p id="uiDirDesc" class="font-editorial italic text-lg sm:text-xl text-[#dfd0b5]">Choisissez un grand thème ci-dessous ou recherchez un lieu, un métier ou une civilisation.</p>
+    <footer id="directoryCatalogSection" class="bg-[#070503] border-t border-[#dfc17b]/20 py-12 sm:py-16 px-4 sm:px-8 text-[#f7efe0]">
+      <div class="max-w-7xl mx-auto space-y-8">
+        <!-- Navigation rapide par Epoques & Collections -->
+        <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-7 border-b border-[#dfc17b]/15">
+          <div class="text-center md:text-left space-y-1">
+            <p class="pe-hero-roman-title text-xl tracking-[0.24em] text-[#fbf4e4] m-0">PLACE &amp; ERA</p>
+            <p id="uiFooterTag" class="font-editorial italic text-base text-[#cbbca4] m-0">Un lieu · Une époque · Une trace vérifiée</p>
           </div>
-          <div id="collectionsSection" class="py-2"></div>
-          <div class="max-w-2xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-3.5">
-            <input id="directorySearchInput" type="text" oninput="handleDirectoryFilterSearch(this.value)" placeholder="Rechercher parmi les 120 escales (lieu, époque, peuple, métier…)" class="w-full flex-1 px-5 py-3 rounded-full bg-[#130d08] border border-[#dfc17b]/40 text-[17px] font-editorial text-[#fbf4e4] placeholder:text-[#9f8b6c] focus:outline-none focus:border-[#dfc17b]" />
-            <span id="banqueVisibleCount" class="font-engraved text-[11px] uppercase tracking-[0.16em] text-[#dfc17b] font-bold shrink-0">120 escales</span>
+          <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 font-engraved text-[11px] uppercase tracking-[0.16em]">
+            <a href="epoques/prehistoire-age-du-bronze/" class="text-[#dfd0b5] hover:text-[#dfc17b] no-underline">Préhistoire &amp; Bronze</a>
+            <a href="epoques/antiquite-classique/" class="text-[#dfd0b5] hover:text-[#dfc17b] no-underline">Antiquité</a>
+            <a href="epoques/mondes-medievaux/" class="text-[#dfd0b5] hover:text-[#dfc17b] no-underline">Moyen Âge</a>
+            <a href="epoques/temps-modernes/" class="text-[#dfd0b5] hover:text-[#dfc17b] no-underline">Temps Modernes</a>
+            <a href="epoques/ere-industrielle-xxe/" class="text-[#dfd0b5] hover:text-[#dfc17b] no-underline">Ère Industrielle &amp; XXe</a>
           </div>
-          <div class="hidden"><button type="button" id="scopeBtnAll87"></button><button type="button" id="scopeBtnGlobe"></button><div id="banqueCollectionBar"></div></div>
-          <div id="editorialDirectoryGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7"></div>
         </div>
-        <footer class="pt-10 border-t border-[#dfc17b]/18 text-center space-y-1.5">
-          <p class="font-engraved font-bold text-base text-[#dfc17b]">PLACE &amp; ERA · Atlas &amp; Manuscrits</p>
-          <p class="text-xs text-[#cbbca4]">Cahier I · <span id="secretYearTrigger" onclick="handleSecretYearTap()" class="cursor-default select-none">1581</span> · placeandera.com</p>
-        </footer>
+
+        <!-- Colophon Editorial Pro : replié par défaut, classé chronologiquement en 5 colonnes par Époque avec filtre rapide -->
+        <details id="peFooterAtlasDrawer" class="group rounded-lg bg-[#0b0806]/90 border border-[#dfc17b]/18 px-5 py-3.5 transition-colors">
+          <summary class="flex items-center justify-between gap-4 cursor-pointer select-none list-none">
+            <span class="flex items-center gap-2.5">
+              <span class="text-[#dfc17b]/80 text-[11px]">✦</span>
+              <span id="uiFooterIndexTitle" class="font-engraved text-[11.5px] font-semibold uppercase tracking-[0.22em] text-[#e5d7be] group-hover:text-[#fbf4e4]">Répertoire Chronologique de l’Atlas (120 Escales)</span>
+            </span>
+            <span class="font-engraved text-[10px] uppercase tracking-[0.18em] text-[#dfc17b]/85 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <div class="pt-5 mt-3.5 border-t border-[#dfc17b]/15 space-y-5">
+            <div class="max-w-md">
+              <input type="search" id="peColophonFilterInput" oninput="peFilterColophon(this.value)" placeholder="Filtrer une escale ou une année (ex. Craco, 1755, Gutenberg)…" class="w-full px-3.5 py-1.5 rounded bg-[#140e09] border border-[#dfc17b]/30 text-sm text-[#f5ecdc] placeholder-[#9c8b72] focus:outline-none focus:border-[#dfc17b]" />
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-7">
+              <div class="pe-colophon-col space-y-2">
+                <a href="epoques/prehistoire-age-du-bronze/" class="pe-colophon-head block pb-1.5 border-b border-[#dfc17b]/25 font-engraved text-[11px] font-bold uppercase tracking-[0.16em] text-[#dfc17b] hover:text-[#fff6dc] no-underline">
+                  Préhistoire & Bronze <span class="text-[#b8a58a] font-normal">(12)</span>
+                </a>
+                <div class="space-y-0.5">
+                <a href="escales/s-79-gobekli-tepe/" class="pe-colophon-item" data-search="göbekli tepe -9500"><span class="pe-colophon-name">Göbekli Tepe</span><span class="pe-colophon-yr">9500 av.</span></a>
+                <a href="escales/skara-brae/" class="pe-colophon-item" data-search="skara brae -3100"><span class="pe-colophon-name">Skara Brae</span><span class="pe-colophon-yr">3100 av.</span></a>
+                <a href="escales/s-56-pyramides-d-egypte/" class="pe-colophon-item" data-search="pyramides d’égypte -2560"><span class="pe-colophon-name">Pyramides d’Égypte</span><span class="pe-colophon-yr">2560 av.</span></a>
+                <a href="escales/s-77-civilisation-de-l-indus/" class="pe-colophon-item" data-search="civilisation de l’indus -2500"><span class="pe-colophon-name">Civilisation de l’Indus</span><span class="pe-colophon-yr">2500 av.</span></a>
+                <a href="escales/s-42-irrigation-en-mesopotamie/" class="pe-colophon-item" data-search="irrigation en mésopotamie -2100"><span class="pe-colophon-name">Irrigation en Mésopotamie</span><span class="pe-colophon-yr">2100 av.</span></a>
+                <a href="escales/s-110-ur-et-babylone-le-calame-l-argile-et-les-p/" class="pe-colophon-item" data-search="ur et babylone -1750"><span class="pe-colophon-name">Ur et Babylone</span><span class="pe-colophon-yr">1750 av.</span></a>
+                <a href="escales/s-46-minotaure-et-palais-de-cnossos/" class="pe-colophon-item" data-search="minotaure et palais de cnossos -1550"><span class="pe-colophon-name">Minotaure et palais de Cnossos</span><span class="pe-colophon-yr">1550 av.</span></a>
+                <a href="escales/s-68-agriculture/" class="pe-colophon-item" data-search="agriculture -1400"><span class="pe-colophon-name">Agriculture</span><span class="pe-colophon-yr">1400 av.</span></a>
+                <a href="escales/s-35-cuivre-etain-et-age-du-bronze/" class="pe-colophon-item" data-search="cuivre, étain et âge du bronze -1320"><span class="pe-colophon-name">Cuivre, étain et âge du bronze</span><span class="pe-colophon-yr">1320 av.</span></a>
+                <a href="escales/s-45-guerre-de-troie/" class="pe-colophon-item" data-search="guerre de troie -1220"><span class="pe-colophon-name">Guerre de Troie</span><span class="pe-colophon-yr">1220 av.</span></a>
+                <a href="escales/s-73-effondrement-de-l-age-du-bronze/" class="pe-colophon-item" data-search="effondrement de l’âge du bronze -1180"><span class="pe-colophon-name">Effondrement de l’âge du bronze</span><span class="pe-colophon-yr">1180 av.</span></a>
+                <a href="escales/s-36-le-fer-et-les-societes/" class="pe-colophon-item" data-search="le fer et les sociétés -1000"><span class="pe-colophon-name">Le fer et les sociétés</span><span class="pe-colophon-yr">1000 av.</span></a>
+                </div>
+              </div>
+              <div class="pe-colophon-col space-y-2">
+                <a href="epoques/antiquite-classique/" class="pe-colophon-head block pb-1.5 border-b border-[#dfc17b]/25 font-engraved text-[11px] font-bold uppercase tracking-[0.16em] text-[#dfc17b] hover:text-[#fff6dc] no-underline">
+                  Antiquité <span class="text-[#b8a58a] font-normal">(23)</span>
+                </a>
+                <div class="space-y-0.5">
+                <a href="escales/s-44-odyssee-et-voyage-d-ulysse/" class="pe-colophon-item" data-search="odyssée et voyage d’ulysse -800"><span class="pe-colophon-name">Odyssée et voyage d’Ulysse</span><span class="pe-colophon-yr">800 av.</span></a>
+                <a href="escales/s-17-la-bibliotheque-d-ashurbanipal/" class="pe-colophon-item" data-search="la bibliothèque d'ashurbanipal -650"><span class="pe-colophon-name">La bibliothèque d'Ashurbanipal</span><span class="pe-colophon-yr">650 av.</span></a>
+                <a href="escales/s-55-jason-et-toison-d-or/" class="pe-colophon-item" data-search="jason et toison d’or -600"><span class="pe-colophon-name">Jason et Toison d’or</span><span class="pe-colophon-yr">600 av.</span></a>
+                <a href="escales/s-48-douze-travaux-d-heracles/" class="pe-colophon-item" data-search="douze travaux d’héraclès -550"><span class="pe-colophon-name">Douze travaux d’Héraclès</span><span class="pe-colophon-yr">550 av.</span></a>
+                <a href="escales/s-63-qanats-persans/" class="pe-colophon-item" data-search="qanats persans -525"><span class="pe-colophon-name">Qanats persans</span><span class="pe-colophon-yr">525 av.</span></a>
+                <a href="escales/oracle-delphes/" class="pe-colophon-item" data-search="oracle de delphes -480"><span class="pe-colophon-name">Oracle de Delphes</span><span class="pe-colophon-yr">480 av.</span></a>
+                <a href="escales/s-54-persephone-et-les-saisons/" class="pe-colophon-item" data-search="perséphone et les saisons -460"><span class="pe-colophon-name">Perséphone et les saisons</span><span class="pe-colophon-yr">460 av.</span></a>
+                <a href="escales/s-53-dedale-et-icare/" class="pe-colophon-item" data-search="dédale et icare -450"><span class="pe-colophon-name">Dédale et Icare</span><span class="pe-colophon-yr">450 av.</span></a>
+                <a href="escales/s-52-promethee-et-le-feu/" class="pe-colophon-item" data-search="prométhée et le feu -440"><span class="pe-colophon-name">Prométhée et le feu</span><span class="pe-colophon-yr">440 av.</span></a>
+                <a href="escales/s-49-mont-olympe-et-dieux-grecs/" class="pe-colophon-item" data-search="mont olympe et dieux grecs -420"><span class="pe-colophon-name">Mont Olympe et dieux grecs</span><span class="pe-colophon-yr">420 av.</span></a>
+                <a href="escales/s-50-hades-et-monde-souterrain/" class="pe-colophon-item" data-search="hadès et monde souterrain -400"><span class="pe-colophon-name">Hadès et monde souterrain</span><span class="pe-colophon-yr">400 av.</span></a>
+                <a href="escales/s-111-athenes-le-kleroterion-la-machine-en-marbr/" class="pe-colophon-item" data-search="athènes -390"><span class="pe-colophon-name">Athènes</span><span class="pe-colophon-yr">390 av.</span></a>
+                <a href="escales/s-47-atlantide/" class="pe-colophon-item" data-search="atlantide -360"><span class="pe-colophon-name">Atlantide</span><span class="pe-colophon-yr">360 av.</span></a>
+                <a href="escales/s-61-routes-romaines/" class="pe-colophon-item" data-search="routes romaines -312"><span class="pe-colophon-name">Routes romaines</span><span class="pe-colophon-yr">312 av.</span></a>
+                <a href="escales/s-18-le-mecanisme-d-anticythere/" class="pe-colophon-item" data-search="le mécanisme d'anticythère -120"><span class="pe-colophon-name">Le mécanisme d'Anticythère</span><span class="pe-colophon-yr">120 av.</span></a>
+                <a href="escales/s-78-nabateens/" class="pe-colophon-item" data-search="nabatéens -50"><span class="pe-colophon-name">Nabatéens</span><span class="pe-colophon-yr">50 av.</span></a>
+                <a href="escales/s-57-aqueducs-romains/" class="pe-colophon-item" data-search="aqueducs romains 50"><span class="pe-colophon-name">Aqueducs romains</span><span class="pe-colophon-yr">50</span></a>
+                <a href="escales/s-64-alimentation/" class="pe-colophon-item" data-search="alimentation 75"><span class="pe-colophon-name">Alimentation</span><span class="pe-colophon-yr">75</span></a>
+                <a href="escales/s-11-pompei/" class="pe-colophon-item" data-search="pompéi 79"><span class="pe-colophon-name">Pompéi</span><span class="pe-colophon-yr">79</span></a>
+                <a href="escales/s-31-mines-d-or-de-las-medulas/" class="pe-colophon-item" data-search="mines d’or de las médulas 80"><span class="pe-colophon-name">Mines d’or de Las Médulas</span><span class="pe-colophon-yr">80</span></a>
+                <a href="escales/s-67-hygiene/" class="pe-colophon-item" data-search="hygiène 120"><span class="pe-colophon-name">Hygiène</span><span class="pe-colophon-yr">120</span></a>
+                <a href="escales/s-70-voyages-et-deplacements/" class="pe-colophon-item" data-search="voyages et déplacements 150"><span class="pe-colophon-name">Voyages et déplacements</span><span class="pe-colophon-yr">150</span></a>
+                <a href="escales/s-12-les-lignes-de-nazca/" class="pe-colophon-item" data-search="les lignes de nazca 200"><span class="pe-colophon-name">Les lignes de Nazca</span><span class="pe-colophon-yr">200</span></a>
+                </div>
+              </div>
+              <div class="pe-colophon-col space-y-2">
+                <a href="epoques/mondes-medievaux/" class="pe-colophon-head block pb-1.5 border-b border-[#dfc17b]/25 font-engraved text-[11px] font-bold uppercase tracking-[0.16em] text-[#dfc17b] hover:text-[#fff6dc] no-underline">
+                  Mondes Médiévaux <span class="text-[#b8a58a] font-normal">(20)</span>
+                </a>
+                <div class="space-y-0.5">
+                <a href="escales/s-74-mayas/" class="pe-colophon-item" data-search="mayas 680"><span class="pe-colophon-name">Mayas</span><span class="pe-colophon-yr">680</span></a>
+                <a href="escales/s-13-derinkuyu/" class="pe-colophon-item" data-search="derinkuyu 780"><span class="pe-colophon-name">Derinkuyu</span><span class="pe-colophon-yr">780</span></a>
+                <a href="escales/ani/" class="pe-colophon-item" data-search="ani 1001"><span class="pe-colophon-name">Ani</span><span class="pe-colophon-yr">1001</span></a>
+                <a href="escales/s-89-l-anse-aux-meadows-la-forge-de-tourbe/" class="pe-colophon-item" data-search="l'anse aux meadows 1021"><span class="pe-colophon-name">L'Anse aux Meadows</span><span class="pe-colophon-yr">1021</span></a>
+                <a href="escales/s-81-pueblo-bonito/" class="pe-colophon-item" data-search="pueblo bonito 1050"><span class="pe-colophon-name">Pueblo Bonito</span><span class="pe-colophon-yr">1050</span></a>
+                <a href="escales/rani-ki-vav/" class="pe-colophon-item" data-search="rani-ki-vav 1063"><span class="pe-colophon-name">Rani-ki-Vav</span><span class="pe-colophon-yr">1063</span></a>
+                <a href="escales/s-75-angkor/" class="pe-colophon-item" data-search="angkor 1130"><span class="pe-colophon-name">Angkor</span><span class="pe-colophon-yr">1130</span></a>
+                <a href="escales/cahokia/" class="pe-colophon-item" data-search="cahokia 1150"><span class="pe-colophon-name">Cahokia</span><span class="pe-colophon-yr">1150</span></a>
+                <a href="escales/s-76-vikings-du-groenland/" class="pe-colophon-item" data-search="vikings du groenland 1160"><span class="pe-colophon-name">Vikings du Groenland</span><span class="pe-colophon-yr">1160</span></a>
+                <a href="escales/s-19-bagan/" class="pe-colophon-item" data-search="bagan 1170"><span class="pe-colophon-name">Bagan</span><span class="pe-colophon-yr">1170</span></a>
+                <a href="escales/al-jazari/" class="pe-colophon-item" data-search="l’horloge à éléphant d’al-jazari 1206"><span class="pe-colophon-name">L’horloge à éléphant d’Al-Jazari</span><span class="pe-colophon-yr">1206</span></a>
+                <a href="escales/s-59-cathedrales-medievales/" class="pe-colophon-item" data-search="cathédrales médiévales 1220"><span class="pe-colophon-name">Cathédrales médiévales</span><span class="pe-colophon-yr">1220</span></a>
+                <a href="escales/s-95-aisinai-pi-les-falaises-gravees-niitsitapi/" class="pe-colophon-item" data-search="áísínai'pi 1250"><span class="pe-colophon-name">Áísínai'pi</span><span class="pe-colophon-yr">1250</span></a>
+                <a href="escales/nan-madol/" class="pe-colophon-item" data-search="nan madol 1280"><span class="pe-colophon-name">Nan Madol</span><span class="pe-colophon-yr">1280</span></a>
+                <a href="escales/s-65-chauffage/" class="pe-colophon-item" data-search="chauffage 1320"><span class="pe-colophon-name">Chauffage</span><span class="pe-colophon-yr">1320</span></a>
+                <a href="escales/s-60-statues-de-rapa-nui/" class="pe-colophon-item" data-search="statues de rapa nui 1350"><span class="pe-colophon-name">Statues de Rapa Nui</span><span class="pe-colophon-yr">1350</span></a>
+                <a href="escales/grand-zimbabwe/" class="pe-colophon-item" data-search="grand zimbabwe 1380"><span class="pe-colophon-name">Grand Zimbabwe</span><span class="pe-colophon-yr">1380</span></a>
+                <a href="escales/s-94-head-smashed-in-buffalo-jump/" class="pe-colophon-item" data-search="head-smashed-in buffalo jump 1400"><span class="pe-colophon-name">Head-Smashed-In Buffalo Jump</span><span class="pe-colophon-yr">1400</span></a>
+                <a href="escales/s-71-mesure-du-temps/" class="pe-colophon-item" data-search="mesure du temps 1410"><span class="pe-colophon-name">Mesure du temps</span><span class="pe-colophon-yr">1410</span></a>
+                <a href="escales/s-43-ressources-sur-rapa-nui/" class="pe-colophon-item" data-search="ressources sur rapa nui 1430"><span class="pe-colophon-name">Ressources sur Rapa Nui</span><span class="pe-colophon-yr">1430</span></a>
+                </div>
+              </div>
+              <div class="pe-colophon-col space-y-2">
+                <a href="epoques/temps-modernes/" class="pe-colophon-head block pb-1.5 border-b border-[#dfc17b]/25 font-engraved text-[11px] font-bold uppercase tracking-[0.16em] text-[#dfc17b] hover:text-[#fff6dc] no-underline">
+                  Temps Modernes <span class="text-[#b8a58a] font-normal">(33)</span>
+                </a>
+                <div class="space-y-0.5">
+                <a href="escales/s-58-terrasses-agricoles-incas/" class="pe-colophon-item" data-search="terrasses agricoles incas 1450"><span class="pe-colophon-name">Terrasses agricoles incas</span><span class="pe-colophon-yr">1450</span></a>
+                <a href="escales/constantinople-1453/" class="pe-colophon-item" data-search="chute de constantinople 1453"><span class="pe-colophon-name">Chute de Constantinople</span><span class="pe-colophon-yr">1453</span></a>
+                <a href="escales/s-102-l-atelier-de-gutenberg-a-mayence-et-les-ca/" class="pe-colophon-item" data-search="l’atelier de gutenberg à mayence 1455"><span class="pe-colophon-name">L’atelier de Gutenberg à Mayence</span><span class="pe-colophon-yr">1455</span></a>
+                <a href="escales/s-104-le-pont-inca-en-corde-tressee-de-q-eswacha/" class="pe-colophon-item" data-search="q’eswachaka 1480"><span class="pe-colophon-name">Q’eswachaka</span><span class="pe-colophon-yr">1480</span></a>
+                <a href="escales/s-112-tenochtitlan-les-jardins-flottants-chinamp/" class="pe-colophon-item" data-search="tenochtitlan 1485"><span class="pe-colophon-name">Tenochtitlan</span><span class="pe-colophon-yr">1485</span></a>
+                <a href="escales/s-87-metepenagiag-et-les-barrages-a-saumon-mi-k/" class="pe-colophon-item" data-search="metepenagiag et les barrages à saumon mi'kmaq 1500"><span class="pe-colophon-name">Metepenagiag et les barrages à saumon mi'kmaq</span><span class="pe-colophon-yr">1500</span></a>
+                <a href="escales/s-40-commerce-des-epices/" class="pe-colophon-item" data-search="commerce des épices 1502"><span class="pe-colophon-name">Commerce des épices</span><span class="pe-colophon-yr">1502</span></a>
+                <a href="escales/s-90-maisons-longues-wendat-et-agronomie-des-tr/" class="pe-colophon-item" data-search="maisons-longues wendat et agronomie des trois sœurs 1515"><span class="pe-colophon-name">Maisons-longues wendat et agronomie des Trois Sœurs</span><span class="pe-colophon-yr">1515</span></a>
+                <a href="escales/s-103-tombouctou-les-bibliotheques-de-sankore-et/" class="pe-colophon-item" data-search="les manuscrits et bibliothèques du désert de tombouctou 1520"><span class="pe-colophon-name">Les manuscrits et bibliothèques du désert de Tombouctou</span><span class="pe-colophon-yr">1520</span></a>
+                <a href="escales/shibam/" class="pe-colophon-item" data-search="shibam 1532"><span class="pe-colophon-name">Shibam</span><span class="pe-colophon-yr">1532</span></a>
+                <a href="escales/s-114-gaspe-baie-des-chaleurs-1534-la-rencontre/" class="pe-colophon-item" data-search="gaspé &amp; baie des chaleurs 1534 1534"><span class="pe-colophon-name">Gaspé &amp; Baie des Chaleurs 1534</span><span class="pe-colophon-yr">1534</span></a>
+                <a href="escales/villa-deste/" class="pe-colophon-item" data-search="villa d'este 1550"><span class="pe-colophon-name">Villa d'Este</span><span class="pe-colophon-yr">1550</span></a>
+                <a href="escales/red-bay/" class="pe-colophon-item" data-search="red bay 1565"><span class="pe-colophon-name">Red Bay</span><span class="pe-colophon-yr">1565</span></a>
+                <a href="escales/s-98-igloolik-qarmaq-iglou-et-flamme-du-qulliq/" class="pe-colophon-item" data-search="igloolik 1580"><span class="pe-colophon-name">Igloolik</span><span class="pe-colophon-yr">1580</span></a>
+                <a href="escales/s-32-mines-d-argent-de-potosi/" class="pe-colophon-item" data-search="mines d’argent de potosí 1600"><span class="pe-colophon-name">Mines d’argent de Potosí</span><span class="pe-colophon-yr">1600</span></a>
+                <a href="escales/s-88-les-portages-d-ecorce-du-wolastoq/" class="pe-colophon-item" data-search="les portages d'écorce du wolastoq 1602"><span class="pe-colophon-name">Les portages d'écorce du Wolastoq</span><span class="pe-colophon-yr">1602</span></a>
+                <a href="escales/s-99-ile-sainte-croix-et-l-habitation-de-port-r/" class="pe-colophon-item" data-search="île sainte-croix et l’habitation de port-royal 1604"><span class="pe-colophon-name">Île Sainte-Croix et l’Habitation de Port-Royal</span><span class="pe-colophon-yr">1604</span></a>
+                <a href="escales/s-91-l-habitation-de-quebec-face-au-premier-hiv/" class="pe-colophon-item" data-search="l'habitation de québec face au premier hiver 1608"><span class="pe-colophon-name">L'Habitation de Québec face au premier hiver</span><span class="pe-colophon-yr">1608</span></a>
+                <a href="escales/s-62-polders-neerlandais/" class="pe-colophon-item" data-search="polders néerlandais 1612"><span class="pe-colophon-name">Polders néerlandais</span><span class="pe-colophon-yr">1612</span></a>
+                <a href="escales/s-101-la-grande-paix-de-montreal-1701-et-le-chef/" class="pe-colophon-item" data-search="la grande paix de montréal et le chef kondiaronk 1701"><span class="pe-colophon-name">La Grande Paix de Montréal et le chef Kondiaronk</span><span class="pe-colophon-yr">1701</span></a>
+                <a href="escales/grand-pre/" class="pe-colophon-item" data-search="les aboiteaux acadiens de grand-pré 1710"><span class="pe-colophon-name">Les aboiteaux acadiens de Grand-Pré</span><span class="pe-colophon-yr">1710</span></a>
+                <a href="escales/s-115-traites-de-paix-et-d-amitie-1725-1779-dipl/" class="pe-colophon-item" data-search="traités de paix et d’amitié 1725"><span class="pe-colophon-name">Traités de paix et d’amitié</span><span class="pe-colophon-yr">1725</span></a>
+                <a href="escales/s-92-les-forges-du-saint-maurice/" class="pe-colophon-item" data-search="les forges du saint-maurice 1738"><span class="pe-colophon-name">Les Forges du Saint-Maurice</span><span class="pe-colophon-yr">1738</span></a>
+                <a href="escales/louisbourg/" class="pe-colophon-item" data-search="la forteresse de louisbourg en hiver 1740"><span class="pe-colophon-name">La forteresse de Louisbourg en hiver</span><span class="pe-colophon-yr">1740</span></a>
+                <a href="escales/s-33-le-sel-comme-ressource-strategique/" class="pe-colophon-item" data-search="le sel comme ressource stratégique 1750"><span class="pe-colophon-name">Le sel comme ressource stratégique</span><span class="pe-colophon-yr">1750</span></a>
+                <a href="escales/s-100-l-isthme-de-chignectou-fort-beausejour-et/" class="pe-colophon-item" data-search="fort beauséjour et le grand dérangement 1755"><span class="pe-colophon-name">Fort Beauséjour et le Grand Dérangement</span><span class="pe-colophon-yr">1755</span></a>
+                <a href="escales/s-72-conservation-des-aliments/" class="pe-colophon-item" data-search="conservation des aliments 1760"><span class="pe-colophon-name">Conservation des aliments</span><span class="pe-colophon-yr">1760</span></a>
+                <a href="escales/s-34-le-bois-des-grandes-flottes/" class="pe-colophon-item" data-search="le bois des grandes flottes 1765"><span class="pe-colophon-name">Le bois des grandes flottes</span><span class="pe-colophon-yr">1765</span></a>
+                <a href="escales/s-66-eclairage/" class="pe-colophon-item" data-search="éclairage 1765"><span class="pe-colophon-name">Éclairage</span><span class="pe-colophon-yr">1765</span></a>
+                <a href="escales/s-37-charbon-et-industrialisation/" class="pe-colophon-item" data-search="charbon et industrialisation 1785"><span class="pe-colophon-name">Charbon et industrialisation</span><span class="pe-colophon-yr">1785</span></a>
+                <a href="escales/s-26-revolution-francaise/" class="pe-colophon-item" data-search="révolution française 1789"><span class="pe-colophon-name">Révolution française</span><span class="pe-colophon-yr">1789</span></a>
+                <a href="escales/s-97-sgang-gwaay-grandes-maisons-de-cedre-haida/" class="pe-colophon-item" data-search="sgang gwaay 1790"><span class="pe-colophon-name">SGang Gwaay</span><span class="pe-colophon-yr">1790</span></a>
+                <a href="escales/s-93-grand-portage-et-les-canots-de-maitre/" class="pe-colophon-item" data-search="grand portage et les canots de maître 1795"><span class="pe-colophon-name">Grand Portage et les canots de maître</span><span class="pe-colophon-yr">1795</span></a>
+                </div>
+              </div>
+              <div class="pe-colophon-col space-y-2">
+                <a href="epoques/ere-industrielle-xxe/" class="pe-colophon-head block pb-1.5 border-b border-[#dfc17b]/25 font-engraved text-[11px] font-bold uppercase tracking-[0.16em] text-[#dfc17b] hover:text-[#fff6dc] no-underline">
+                  Ère Industrielle & XXe <span class="text-[#b8a58a] font-normal">(32)</span>
+                </a>
+                <div class="space-y-0.5">
+                <a href="escales/s-29-revolution-haitienne/" class="pe-colophon-item" data-search="révolution haïtienne 1804"><span class="pe-colophon-name">Révolution haïtienne</span><span class="pe-colophon-yr">1804</span></a>
+                <a href="escales/s-27-revolution-industrielle/" class="pe-colophon-item" data-search="révolution industrielle 1820"><span class="pe-colophon-name">Révolution industrielle</span><span class="pe-colophon-yr">1820</span></a>
+                <a href="escales/s-69-enfance-et-education/" class="pe-colophon-item" data-search="enfance et éducation 1825"><span class="pe-colophon-name">Enfance et éducation</span><span class="pe-colophon-yr">1825</span></a>
+                <a href="escales/s-106-les-ecluses-taillees-a-la-main-du-canal-ri/" class="pe-colophon-item" data-search="les écluses taillées à la main du canal rideau 1828"><span class="pe-colophon-name">Les écluses taillées à la main du Canal Rideau</span><span class="pe-colophon-yr">1828</span></a>
+                <a href="escales/s-41-glace-naturelle/" class="pe-colophon-item" data-search="glace naturelle 1833"><span class="pe-colophon-name">Glace naturelle</span><span class="pe-colophon-yr">1833</span></a>
+                <a href="escales/zigong/" class="pe-colophon-item" data-search="puits de sel et pipelines en bambou de zigong 1835"><span class="pe-colophon-name">Puits de sel et pipelines en bambou de Zigong</span><span class="pe-colophon-yr">1835</span></a>
+                <a href="escales/s-107-buxton-et-le-terminus-nord-du-chemin-de-fe/" class="pe-colophon-item" data-search="buxton et le terminus nord du chemin de fer clandestin 1854"><span class="pe-colophon-name">Buxton et le terminus nord du Chemin de fer clandestin</span><span class="pe-colophon-yr">1854</span></a>
+                <a href="escales/s-113-londres-1858-la-grande-puanteur-et-les-vou/" class="pe-colophon-item" data-search="londres 1858 1858"><span class="pe-colophon-name">Londres 1858</span><span class="pe-colophon-yr">1858</span></a>
+                <a href="escales/s-39-guano-du-perou/" class="pe-colophon-item" data-search="guano du pérou 1860"><span class="pe-colophon-name">Guano du Pérou</span><span class="pe-colophon-yr">1860</span></a>
+                <a href="escales/s-116-confederation-canadienne-1864-1867-de-char/" class="pe-colophon-item" data-search="confédération canadienne 1864"><span class="pe-colophon-name">Confédération canadienne</span><span class="pe-colophon-yr">1864</span></a>
+                <a href="escales/s-105-les-grands-chantiers-navals-en-bois-du-nou/" class="pe-colophon-item" data-search="les grands chantiers navals en bois du nouveau-brunswick 1865"><span class="pe-colophon-name">Les grands chantiers navals en bois du Nouveau-Brunswick</span><span class="pe-colophon-yr">1865</span></a>
+                <a href="escales/s-38-petrole-et-monde-moderne/" class="pe-colophon-item" data-search="pétrole et monde moderne 1865"><span class="pe-colophon-name">Pétrole et monde moderne</span><span class="pe-colophon-yr">1865</span></a>
+                <a href="escales/s-28-restauration-de-meiji/" class="pe-colophon-item" data-search="restauration de meiji 1872"><span class="pe-colophon-name">Restauration de Meiji</span><span class="pe-colophon-yr">1872</span></a>
+                <a href="escales/phare-tevennec/" class="pe-colophon-item" data-search="le phare de tévennec 1875"><span class="pe-colophon-name">Le phare de Tévennec</span><span class="pe-colophon-yr">1875</span></a>
+                <a href="escales/s-117-memramcook-1881-la-premiere-convention-nat/" class="pe-colophon-item" data-search="memramcook 1881 1881"><span class="pe-colophon-name">Memramcook 1881</span><span class="pe-colophon-yr">1881</span></a>
+                <a href="escales/s-108-les-ponts-chevalets-geants-du-col-rogers-e/" class="pe-colophon-item" data-search="les ponts-chevalets géants du col rogers et des rocheuses 1884"><span class="pe-colophon-name">Les ponts-chevalets géants du col Rogers et des Rocheuses</span><span class="pe-colophon-yr">1884</span></a>
+                <a href="escales/s-96-batoche-et-les-charrettes-de-la-riviere-ro/" class="pe-colophon-item" data-search="batoche et les charrettes de la rivière rouge 1885"><span class="pe-colophon-name">Batoche et les charrettes de la rivière Rouge</span><span class="pe-colophon-yr">1885</span></a>
+                <a href="escales/s-109-grosse-ile-et-le-quai-21-d-halifax-les-por/" class="pe-colophon-item" data-search="grosse-île et le quai 21 d’halifax 1905"><span class="pe-colophon-name">Grosse-Île et le Quai 21 d’Halifax</span><span class="pe-colophon-yr">1905</span></a>
+                <a href="escales/s-16-le-naufrage-de-l-endurance/" class="pe-colophon-item" data-search="le naufrage de l'endurance 1915"><span class="pe-colophon-name">Le naufrage de l'Endurance</span><span class="pe-colophon-yr">1915</span></a>
+                <a href="escales/s-21-revolution-bolchevique/" class="pe-colophon-item" data-search="révolution bolchevique 1917"><span class="pe-colophon-name">Révolution bolchevique</span><span class="pe-colophon-yr">1917</span></a>
+                <a href="escales/s-10-kolmanskop/" class="pe-colophon-item" data-search="kolmanskop 1925"><span class="pe-colophon-name">Kolmanskop</span><span class="pe-colophon-yr">1925</span></a>
+                <a href="escales/s-22-eglises-sous-le-regime-sovietique/" class="pe-colophon-item" data-search="églises sous le régime soviétique 1932"><span class="pe-colophon-name">Églises sous le régime soviétique</span><span class="pe-colophon-yr">1932</span></a>
+                <a href="escales/s-09-humberstone/" class="pe-colophon-item" data-search="humberstone 1935"><span class="pe-colophon-name">Humberstone</span><span class="pe-colophon-yr">1935</span></a>
+                <a href="escales/s-08-oradour-sur-glane/" class="pe-colophon-item" data-search="oradour-sur-glane 1938"><span class="pe-colophon-name">Oradour-sur-Glane</span><span class="pe-colophon-yr">1938</span></a>
+                <a href="escales/s-20-le-village-de-tyneham/" class="pe-colophon-item" data-search="le village de tyneham 1943"><span class="pe-colophon-name">Le village de Tyneham</span><span class="pe-colophon-yr">1943</span></a>
+                <a href="escales/s-24-grand-bond-en-avant/" class="pe-colophon-item" data-search="grand bond en avant 1959"><span class="pe-colophon-name">Grand Bond en avant</span><span class="pe-colophon-yr">1959</span></a>
+                <a href="escales/s-01-craco/" class="pe-colophon-item" data-search="craco 1960"><span class="pe-colophon-name">Craco</span><span class="pe-colophon-yr">1960</span></a>
+                <a href="escales/s-07-centralia/" class="pe-colophon-item" data-search="centralia 1962"><span class="pe-colophon-name">Centralia</span><span class="pe-colophon-yr">1962</span></a>
+                <a href="escales/s-02-hashima/" class="pe-colophon-item" data-search="hashima 1962"><span class="pe-colophon-name">Hashima</span><span class="pe-colophon-yr">1962</span></a>
+                <a href="escales/s-23-mao-et-le-petit-livre-rouge/" class="pe-colophon-item" data-search="mao et le petit livre rouge 1966"><span class="pe-colophon-name">Mao et le Petit Livre rouge</span><span class="pe-colophon-yr">1966</span></a>
+                <a href="escales/s-25-revolution-culturelle-chinoise/" class="pe-colophon-item" data-search="révolution culturelle chinoise 1968"><span class="pe-colophon-name">Révolution culturelle chinoise</span><span class="pe-colophon-yr">1968</span></a>
+                <a href="escales/s-15-pripyat/" class="pe-colophon-item" data-search="pripyat 1986"><span class="pe-colophon-name">Pripyat</span><span class="pe-colophon-yr">1986</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <div class="pt-2 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#b9a88e]">
+          <p class="m-0 font-engraved tracking-[0.14em] uppercase text-[10.5px] text-[#dfc17b]/85">PLACE &amp; ERA · Atlas Historique &amp; Cinémathèque Documentaire</p>
+          <p class="m-0">Cahier I · <span id="secretYearTrigger" onclick="handleSecretYearTap()" class="cursor-default select-none">1581</span></p>
+        </div>
+      </div>
+    </footer>
       </div>
     </section>
   
@@ -563,21 +771,21 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261221165739"></script>
-  <script src="js/app.js?v=20261221165739"></script>
-  <script src="js/banque-bridge.js?v=20261221165739"></script>
-  <script src="js/affiliate-cabinet.js?v=20261221165739"></script>
-  <script src="js/book-strata.js?v=20261221165739"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261221165739"></script>
-<script src="js/pascaline-chrono.js?v=20261221165739"></script>
+  <script src="js/data.js?v=20261221173238"></script>
+  <script src="js/app.js?v=20261221204043"></script>
+  <script src="js/banque-bridge.js?v=20261221173238"></script>
+  <script src="js/affiliate-cabinet.js?v=20261221173238"></script>
+  <script src="js/book-strata.js?v=20261221173238"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261221173238"></script>
+<script src="js/pascaline-chrono.js?v=20261221173238"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=20261221165739"></script>
-  <script src="js/quiz-bank.js?v=20261221165739"></script>
-  <script src="js/quiz-engine.js?v=20261221165739"></script>
-  <script src="js/latest-episodes.js?v=20261221165739"></script>
+  <script src="js/eras-ambiance.js?v=20261221224040"></script>
+  <script src="js/quiz-bank.js?v=20261221173238"></script>
+  <script src="js/quiz-engine.js?v=20261221224551"></script>
+  <script src="js/latest-episodes.js?v=20261221211216"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261221165739"></script>
-  <script src="js/escale-links.js?v=20261221165739"></script>
-<script src="js/pe-ux-controls.js?v=20261221165739"></script>
+  <script src="js/escale-slugs.js?v=20261221173238"></script>
+  <script src="js/escale-links.js?v=20261221173238"></script>
+<script src="js/pe-ux-controls.js?v=20261221224551"></script>
 </body>
 </html>

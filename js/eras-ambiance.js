@@ -87,12 +87,13 @@ function countStopsAndFilms(er){
 
 function renderErasPortals(){
   var en = isEn();
+  var topK = document.getElementById("uiKicker"), topT = document.getElementById("uiTagline");
+  if (topK) topK.textContent = en ? "From 9500 BCE to the 20th Century · 120 Chronicles & Films" : "De 9500 av. J.-C. au XXe siècle · 120 Chroniques & Films";
+  if (topT) topT.textContent = en ? "Explore the places where human ingenuity and daily life shaped the world." : "Explorez les lieux où le génie humain et la vie quotidienne ont façonné le monde.";
   var kEl = document.getElementById("uiErasKicker"), tEl = document.getElementById("uiErasLabel"), dEl = document.getElementById("uiErasDesc");
-  if (kEl) kEl.textContent = en ? "Historical Worlds · 5 Era Dossiers" : "Mondes Historiques · 5 Grands Dossiers d’Époque";
-  if (tEl) tEl.textContent = en ? "Browse the Eras" : "Traverser les Époques";
-  if (dEl) dEl.textContent = en
-    ? "Open an era to explore its documentary films, daily-life thematic galleries, inventions, and key turning points."
-    : "Ouvrez une époque pour explorer ses capsules vidéo, ses galeries thématiques du quotidien, ses inventions et ses grands tournants.";
+  if (kEl) kEl.textContent = en ? "5 Historical Era Dossiers · Time Written Across the Ages" : "5 Grands Dossiers d’Époque · Le temps s’écrit à travers les âges";
+  if (tEl) tEl.textContent = en ? "Journey Through the Eras" : "Traverser les Époques";
+  if (dEl) dEl.textContent = en ? "From 9500 BCE to the 20th century — documentary films, daily life & inventions." : "De 9500 av. J.-C. au XXe siècle — capsules vidéo, vie quotidienne & inventions.";
 
   var oldD = document.getElementById("codexTraverserSpread") || document.getElementById("eraDetailDrawer") || document.getElementById("peEraDetailMount");
   if (oldD) oldD.remove();

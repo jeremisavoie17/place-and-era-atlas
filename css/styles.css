@@ -1734,3 +1734,835 @@ header.hero-desk-stage .hero-center-halo {
   border: 1.5px solid rgba(196, 158, 88, 0.55) !important;
   box-shadow: 0 10px 24px rgba(24, 16, 8, 0.35) !important;
 }
+
+/* === PE_HERO_OVERLAP_TRANSITION_V28 === */
+/* Fondu naturel de la table d'explorateur vers l'obsidienne (#080604) sans barre dorée coupante + Hero Overlap des 5 Époques */
+header.hero-desk-stage {
+  min-height: clamp(430px, 54vh, 575px) !important;
+  padding-bottom: clamp(4.2rem, 6.8vw, 6rem) !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+  background-position: center 36% !important;
+}
+
+header.hero-desk-stage .hero-desk-vignette {
+  background:
+    radial-gradient(ellipse 76% 68% at 50% 42%, rgba(12, 8, 5, 0.22) 0%, rgba(7, 5, 3, 0.74) 100%),
+    linear-gradient(180deg, rgba(6, 4, 3, 0.74) 0%, rgba(12, 8, 5, 0.14) 44%, rgba(9, 6, 4, 0.68) 78%, #080604 100%) !important;
+}
+
+header.hero-desk-stage .hero-center-halo {
+  padding-top: 2.1rem !important;
+  padding-bottom: 1.6rem !important;
+}
+
+@media (min-width: 640px) {
+  header.hero-desk-stage .hero-center-halo {
+    padding-top: 2.7rem !important;
+    padding-bottom: 2.1rem !important;
+  }
+}
+
+#erasSection.eras-video-stage {
+  position: relative;
+  min-height: 0 !important;
+  overflow: visible !important;
+  background: linear-gradient(180deg, #080604 0%, #0a0705 70%, #0c0806 100%) !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: clamp(2.75rem, 5vw, 4rem) !important;
+}
+
+.pe-eras-overlap-shell {
+  position: relative;
+  z-index: 26;
+  margin-top: clamp(-3.4rem, -5.2vw, -4.8rem);
+}
+
+#eraPillsBar .pe-vcard {
+  border: 1px solid rgba(223, 193, 123, 0.30) !important;
+  box-shadow:
+    0 26px 54px rgba(0, 0, 0, 0.92),
+    0 6px 16px rgba(0, 0, 0, 0.80),
+    inset 0 1px 0 rgba(255, 236, 190, 0.18) !important;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease, box-shadow 0.38s ease !important;
+}
+
+#eraPillsBar .pe-vcard:hover {
+  transform: translateY(-6px) !important;
+  border-color: rgba(223, 193, 123, 0.82) !important;
+  box-shadow:
+    0 32px 64px rgba(0, 0, 0, 0.95),
+    0 0 24px rgba(223, 193, 123, 0.16),
+    inset 0 1px 0 rgba(255, 240, 200, 0.32) !important;
+}
+
+/* === PE_HOMEPAGE_HARMONY_V33_START === */
+/* 1. Typographie architecturale Marcellus pour PLACE & ERA (distincte de l'or biseaute du Manuscrit) */
+.pe-hero-roman-title {
+  font-family: "Marcellus", "Cinzel", Georgia, serif !important;
+  font-weight: 400 !important;
+  color: #fbf6ec !important;
+  background: none !important;
+  -webkit-text-fill-color: #fbf6ec !important;
+  text-shadow:
+    0 4px 28px rgba(0, 0, 0, 0.92),
+    0 1px 4px rgba(0, 0, 0, 0.85),
+    0 0 42px rgba(223, 193, 123, 0.14) !important;
+}
+
+/* Header Principal : PLACE & ERA descendu plus bas dans le ciel + fenetre sur le pont + Hero Overlap sans fuite */
+header#erasSection.pe-eras-hero-header {
+  position: relative !important;
+  min-height: 0 !important;
+  padding: 0 0 clamp(2.6rem, 4.2vw, 3.4rem) 0 !important;
+  margin: 0 !important;
+  background-image: none !important;
+  background-color: #080604 !important;
+  border-bottom: 0 !important;
+  box-shadow: none !important;
+}
+
+header#erasSection .pe-eras-sky-canvas {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 180px !important;
+  z-index: 1 !important;
+  background-color: #080604 !important;
+  background-image: url("../assets/header-traverser-epoques.webp?v=20261221210834") !important;
+  background-size: cover !important;
+  background-position: center 46% !important;
+  background-repeat: no-repeat !important;
+}
+
+header#erasSection .pe-eras-hero-vignette {
+  background:
+    linear-gradient(180deg,
+      rgba(6, 9, 13, 0.90) 0%,
+      rgba(8, 12, 17, 0.56) 28%,
+      rgba(10, 12, 14, 0.06) 52%,
+      rgba(9, 7, 5, 0.60) 80%,
+      #080604 100%) !important;
+}
+
+header#erasSection .hero-top-bar {
+  background: linear-gradient(180deg, rgba(5, 8, 12, 0.90) 0%, rgba(5, 8, 12, 0.34) 82%, transparent 100%) !important;
+}
+
+/* Bloc PLACE & ERA descendu plus bas pour respirer franchement sous la navigation */
+.pe-eras-hero-brand-wrap {
+  padding-top: clamp(5rem, 10.5vh, 7.6rem) !important;
+  padding-bottom: clamp(6.6rem, 13.5vh, 10.6rem) !important;
+  text-shadow: 0 4px 28px rgba(0, 0, 0, 0.90);
+}
+
+.pe-eras-lower-bar {
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.96);
+}
+
+/* Tuiles d'epoques 4:5 a fort contraste de lecture */
+header#erasSection #eraPillsBar .pe-vcard {
+  aspect-ratio: 4 / 5 !important;
+  max-height: 350px !important;
+  border: 1px solid rgba(223, 193, 123, 0.44) !important;
+  box-shadow:
+    0 26px 54px rgba(0, 0, 0, 0.94),
+    0 6px 16px rgba(0, 0, 0, 0.82),
+    inset 0 1px 0 rgba(255, 238, 196, 0.22) !important;
+  transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.36s ease !important;
+}
+
+header#erasSection #eraPillsBar .pe-vcard .pe-vshade {
+  background: linear-gradient(
+    180deg,
+    rgba(8, 5, 3, 0.50) 0%,
+    rgba(8, 5, 3, 0.08) 25%,
+    rgba(10, 7, 4, 0.78) 45%,
+    rgba(9, 6, 4, 0.94) 63%,
+    rgba(6, 4, 2, 0.98) 100%
+  ) !important;
+}
+
+header#erasSection #eraPillsBar .pe-vcard h3 {
+  color: #fffaf0 !important;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.98), 0 1px 3px rgba(0, 0, 0, 0.95) !important;
+}
+
+header#erasSection #eraPillsBar .pe-vcard p {
+  color: #f2e7d3 !important;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.98) !important;
+}
+
+header#erasSection #eraPillsBar .pe-vcard:hover {
+  transform: translateY(-6px) !important;
+  border-color: rgba(223, 193, 123, 0.92) !important;
+}
+
+/* 2. Les 3 Rails Thematiques (Acadie, Inventions, Lieux Oublies) alignes sur Traverser les Epoques */
+.pe-rail-header-bar h2,
+.pe-rail-header-bar p {
+  text-shadow: 0 3px 16px rgba(0, 0, 0, 0.92);
+}
+
+.pe-rail-inline-nav .pe-ep-arrow {
+  width: 36px !important;
+  height: 36px !important;
+  font-size: 19px !important;
+}
+
+.pe-rail-inline-nav .pe-ep-page-ind {
+  min-width: 92px !important;
+  font-size: 10.5px !important;
+}
+
+/* Rail 1 : Acadie, Nouveau-Brunswick & Canada */
+#canadaEpisodesSection.pe-rail-acadie {
+  position: relative !important;
+  background-color: #080604 !important;
+  background-image:
+    linear-gradient(180deg,
+      #080604 0%,
+      rgba(8, 11, 14, 0.68) 16%,
+      rgba(10, 13, 15, 0.26) 50%,
+      rgba(9, 7, 5, 0.76) 86%,
+      #080604 100%),
+    url("../assets/bg-acadie-canada.webp?v=20261221210834") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: center top, center 48% !important;
+  background-repeat: no-repeat !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+/* Rail 2 : Inventions & Genie Humain (clair-obscur bronze / engrenages d'Anticythere) */
+#inventionsEpisodesSection.pe-rail-inventions {
+  position: relative !important;
+  background-color: #080604 !important;
+  background-image:
+    linear-gradient(180deg,
+      #080604 0%,
+      rgba(12, 9, 6, 0.84) 18%,
+      rgba(14, 10, 6, 0.76) 50%,
+      rgba(11, 8, 5, 0.86) 84%,
+      #080604 100%),
+    url("../media/sujets/S-18/S18-10-detail-engrenages-bronze-mecanisme-antic.jpg") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: center top, center center !important;
+  background-repeat: no-repeat !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+/* Rail 3 : Lieux Oublies & Cites Abandonnees (clair-obscur brumeux sur ruines perchees) */
+#forgottenEpisodesSection.pe-rail-forgotten {
+  position: relative !important;
+  background-color: #080604 !important;
+  background-image:
+    linear-gradient(180deg,
+      #080604 0%,
+      rgba(9, 10, 11, 0.82) 18%,
+      rgba(12, 11, 10, 0.74) 50%,
+      rgba(10, 7, 5, 0.88) 84%,
+      #090604 100%),
+    url("../media/sujets/S-19/S19-09-brume-matinale-plaine-bagan-revelant-amp.jpg") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: center top, center 42% !important;
+  background-repeat: no-repeat !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+/* 3. DIPTYQUE DU BUREAU + SHADOW BRIDGE MULTI-ECRANS (zéro coupure d'encrier ou de planches entre Manuscrit et Quiz) */
+#manuscriptSection.desk-wood-section {
+  position: relative !important;
+  padding: clamp(2.8rem, 4.6vw, 3.8rem) 1rem clamp(4.8rem, 7vw, 6.2rem) !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+  background-color: #090604 !important;
+  background-image:
+    linear-gradient(180deg,
+      #090604 0%,
+      rgba(9, 6, 4, 0.72) 6%,
+      rgba(14, 9, 5, 0.08) 16%,
+      rgba(14, 9, 5, 0.04) 74%,
+      rgba(9, 6, 4, 0.78) 89%,
+      #090604 100%),
+    url("../assets/desk-manuscript-left.webp?v=20261221210834") !important;
+  background-repeat: no-repeat, no-repeat !important;
+  background-size: 100% 100%, cover !important;
+  background-position: center center, left center !important;
+  box-shadow: none !important;
+}
+
+#manuscriptSection > .pe-ms-compact-intro {
+  max-width: 740px !important;
+  margin: 0 auto 0.6rem !important;
+  background: radial-gradient(ellipse 72% 72% at 50% 50%, rgba(10, 6, 4, 0.48) 0%, rgba(10, 6, 4, 0) 80%) !important;
+  text-shadow: 0 3px 16px rgba(0, 0, 0, 0.94);
+}
+
+@media (min-width: 1280px) {
+  #manuscriptSection > .pe-ms-compact-intro,
+  #manuscriptSection .real-book-stage {
+    transform: translateX(6vw);
+  }
+}
+
+#manuscriptSection #tabBtnQuiz {
+  display: none !important;
+}
+
+/* Pont d'obsidienne pur (#090604) avec fleuron en laiton vieilli */
+.pe-desk-shadow-bridge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background-color: #090604;
+  padding: 0.35rem 1.5rem;
+  position: relative;
+  z-index: 25;
+}
+
+.pe-desk-shadow-bridge .pe-bridge-line {
+  display: block;
+  width: clamp(70px, 14vw, 180px);
+  height: 1px;
+}
+
+.pe-desk-shadow-bridge .pe-bridge-line-l {
+  background: linear-gradient(90deg, transparent 0%, rgba(223, 193, 123, 0.45) 100%);
+}
+
+.pe-desk-shadow-bridge .pe-bridge-line-r {
+  background: linear-gradient(90deg, rgba(223, 193, 123, 0.45) 0%, transparent 100%);
+}
+
+.pe-desk-shadow-bridge .pe-bridge-diamond {
+  color: rgba(223, 193, 123, 0.72);
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  text-shadow: 0 0 12px rgba(223, 193, 123, 0.28);
+}
+
+/* Bureau Droit (Quiz) : les 14% du haut restent en #090604 pur pour fondre l'encrier/rouleau sans aucune coupe franche */
+#interactiveQuizSection.pe-desk-right-quiz-section {
+  position: relative !important;
+  padding-top: clamp(3.6rem, 5.8vw, 5rem) !important;
+  padding-bottom: clamp(4rem, 6vw, 5.2rem) !important;
+  border-top: 0 !important;
+  border-bottom: 1px solid rgba(223, 193, 123, 0.20) !important;
+  background-color: #090604 !important;
+  background-image:
+    linear-gradient(180deg,
+      #090604 0%,
+      #090604 9%,
+      rgba(9, 6, 4, 0.72) 20%,
+      rgba(14, 9, 5, 0.08) 33%,
+      rgba(14, 9, 5, 0.08) 84%,
+      #090604 100%),
+    url("../assets/desk-quiz-right.webp?v=20261221210834") !important;
+  background-repeat: no-repeat, no-repeat !important;
+  background-size: 100% 100%, cover !important;
+  background-position: center center, right center !important;
+  box-shadow: none !important;
+}
+
+#interactiveQuizSection .pe-quiz-folder-column {
+  max-width: 880px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 1280px) {
+  #interactiveQuizSection .pe-quiz-folder-column {
+    margin-left: clamp(1rem, 3vw, 3.5rem);
+    margin-right: auto;
+    max-width: 850px;
+  }
+}
+
+/* 4. Liens de l'Index SEO 120 escales dans le Footer */
+#peFooterAtlasDrawer summary::-webkit-details-marker {
+  display: none;
+}
+
+.pe-footer-escale-link {
+  color: #d7c7ad;
+  text-decoration: none;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 15.5px;
+  line-height: 1.38;
+  padding: 2px 0;
+  transition: color 0.18s ease, transform 0.18s ease;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.pe-footer-escale-link:hover {
+  color: #f3d894;
+  transform: translateX(3px);
+}
+
+#peCanadaEpisodesMount,
+#peInventionsEpisodesMount,
+#peForgottenEpisodesMount {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  min-height: 320px;
+}
+/* === PE_HOMEPAGE_HARMONY_V33_END === */
+
+/* === PE_PASCALINE_CROWN_V35_START === */
+/* 1. Haut du bureau Manuscrit epure (sans texte au-dessus du livre -> le bois et la chandelle respirent) */
+#manuscriptSection.desk-wood-section {
+  padding-top: clamp(2.6rem, 4.4vw, 3.8rem) !important;
+}
+
+/* 2. Mecanisme d'annee Pascaline agrandi (+35%) et centre sur la reliure, avec couronne Rose des vents sertie a droite */
+.pe-pascaline-assembly {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mobile & Tablette (< 1024px) */
+@media (max-width: 1023px) {
+  .pe-bare-mech-anchor {
+    margin: 0 auto 14px auto !important;
+  }
+  #pascalinePlateWrap.pe-bare-pascaline {
+    width: 262px !important;
+  }
+  #pascalinePlateWrap.pe-bare-pascaline .pasc-cell {
+    font-size: 15px !important;
+  }
+  #pascalinePlateWrap.pe-bare-pascaline .pasc-cell-era {
+    font-size: 10.6px !important;
+  }
+}
+
+/* Bureau (>= 1024px) : rouleaux nettement plus grands et lisibles en haut de la reliure du Manuscrit */
+@media (min-width: 1024px) {
+  .pe-bare-mech-anchor {
+    position: absolute !important;
+    left: 50% !important;
+    top: 0.45% !important;
+    transform: translateX(-50%) !important;
+    z-index: 36 !important;
+  }
+  #pascalinePlateWrap.pe-bare-pascaline {
+    width: clamp(220px, 16.5vw, 252px) !important;
+  }
+  #pascalinePlateWrap.pe-bare-pascaline .pasc-cell {
+    font-size: clamp(13.8px, 1.14vw, 16.4px) !important;
+  }
+  #pascalinePlateWrap.pe-bare-pascaline .pasc-cell-era {
+    font-size: clamp(9.8px, 0.82vw, 11.6px) !important;
+  }
+}
+
+/* 3. Bouton-couronne d'horloger en laiton vieilli (Rose des vents) rivete sur le flanc droit des rouleaux
+      Positionne en absolu a droite pour que les 5 rouleaux restent parfaitement centres sur la reliure du livre */
+.pe-brass-compass-crown {
+  position: absolute;
+  left: calc(100% + 5px);
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  z-index: 38;
+  outline: none;
+  filter:
+    drop-shadow(0 8px 12px rgba(4, 2, 0, 0.90))
+    drop-shadow(0 2px 3px rgba(0, 0, 0, 0.95));
+}
+
+/* Petite tige d'axe en laiton cannele reliant le boitier des rouleaux a la couronne */
+.pe-brass-compass-crown .pe-crown-stem {
+  display: block;
+  width: 7px;
+  height: 12px;
+  margin-right: -2px;
+  border-radius: 1px;
+  background: linear-gradient(180deg, #5a401c 0%, #dfc17b 38%, #8f6b32 68%, #2e1e0b 100%);
+  border-top: 1px solid rgba(255, 236, 185, 0.45);
+  border-bottom: 1px solid rgba(18, 10, 4, 0.9);
+}
+
+/* Medaillon moleté en laiton patine */
+.pe-brass-compass-crown .pe-crown-dial {
+  width: clamp(36px, 2.65vw, 42px);
+  height: clamp(36px, 2.65vw, 42px);
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f3d892;
+  background:
+    radial-gradient(circle at 32% 28%, rgba(246, 221, 158, 0.28) 0%, rgba(120, 86, 36, 0.18) 42%, rgba(24, 15, 7, 0.96) 100%),
+    linear-gradient(145deg, #3c2a14 0%, #1a1108 100%);
+  border: 1.5px solid #c8a258;
+  box-shadow:
+    inset 0 1px 2px rgba(255, 241, 204, 0.42),
+    inset 0 -2px 4px rgba(0, 0, 0, 0.85),
+    0 0 0 1px rgba(20, 12, 5, 0.92);
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.22s ease, color 0.22s ease, box-shadow 0.26s ease;
+}
+
+.pe-brass-compass-crown .pe-compass-svg {
+  width: 74%;
+  height: 74%;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pe-brass-compass-crown:hover .pe-crown-dial {
+  border-color: #f7dfa0;
+  color: #fff6dc;
+  transform: scale(1.09);
+  box-shadow:
+    inset 0 1px 3px rgba(255, 245, 214, 0.6),
+    0 0 16px rgba(223, 193, 123, 0.42);
+}
+
+.pe-brass-compass-crown:hover .pe-compass-svg {
+  transform: rotate(45deg);
+}
+
+.pe-brass-compass-crown:active .pe-crown-dial {
+  transform: scale(0.96);
+}
+
+@keyframes peCompassSpin360 {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.pe-brass-compass-crown.is-spinning .pe-compass-svg {
+  animation: peCompassSpin360 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+}
+/* === PE_PASCALINE_CROWN_V35_END === */
+
+/* === PE_SCHOLAR_DESK_AND_CANDLE_GAZETTE_V36_START === */
+/* 1. Section Manuscrit : nouveau bureau d'archiviste sans flamme (tablette cuneiforme & boussole a gauche, portulan enroule & plume a droite) */
+#manuscriptSection.desk-wood-section {
+  background-color: #090604 !important;
+  background-image:
+    linear-gradient(180deg,
+      #090604 0%,
+      rgba(9, 6, 4, 0.72) 7%,
+      rgba(14, 9, 5, 0.08) 18%,
+      rgba(14, 9, 5, 0.06) 80%,
+      rgba(9, 6, 4, 0.80) 92%,
+      #090604 100%),
+    url("../assets/desk-manuscript-scholar.webp?v=20261221223112") !important;
+  background-repeat: no-repeat, no-repeat !important;
+  background-size: 100% 100%, cover !important;
+  background-position: center center, center center !important;
+}
+
+/* Recentrer le Manuscrit pile au milieu de la zone de noyer degagee (entre les reliques a gauche et le rouleau portulan a droite) */
+@media (min-width: 1280px) {
+  #manuscriptSection > .pe-ms-compact-intro,
+  #manuscriptSection .real-book-stage {
+    transform: none !important;
+  }
+}
+
+/* 2. Section Gazette / Newsletter : reutilisation de la chandelle (desk-manuscript-left.webp) pour "eclairer la curiosite" */
+#gazetteSection {
+  position: relative !important;
+  padding-top: clamp(4.2rem, 6.8vw, 5.8rem) !important;
+  padding-bottom: clamp(4.4rem, 7vw, 6rem) !important;
+  border-top: 0 !important;
+  background-color: #080503 !important;
+  background-image:
+    linear-gradient(180deg,
+      #090604 0%,
+      rgba(9, 6, 4, 0.68) 14%,
+      rgba(14, 9, 5, 0.14) 48%,
+      rgba(9, 6, 4, 0.74) 86%,
+      #070503 100%),
+    radial-gradient(ellipse 55% 70% at 18% 50%, rgba(255, 184, 88, 0.10) 0%, rgba(0, 0, 0, 0) 72%),
+    url("../assets/desk-manuscript-left.webp?v=20261221223112") !important;
+  background-repeat: no-repeat, no-repeat, no-repeat !important;
+  background-size: 100% 100%, 100% 100%, cover !important;
+  background-position: center center, left center, left center !important;
+}
+
+#gazetteSection .pe-dispatch-sheet {
+  background: linear-gradient(160deg, rgba(22, 15, 10, 0.90) 0%, rgba(13, 9, 6, 0.94) 100%) !important;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(223, 193, 123, 0.42) !important;
+  box-shadow:
+    0 26px 58px rgba(0, 0, 0, 0.92),
+    inset 0 1px 0 rgba(255, 236, 190, 0.18) !important;
+}
+
+/* Sur grand ecran, decaler doucement la fiche Gazette vers la droite pour laisser rayonner la chandelle et la boussole a gauche */
+@media (min-width: 1280px) {
+  #gazetteSection > div {
+    transform: translateX(6.5vw);
+  }
+}
+/* === PE_SCHOLAR_DESK_AND_CANDLE_GAZETTE_V36_END === */
+
+/* === PE_WALL_AND_CANDLE_V37_START === */
+/* 1. Apaiser la transition avant Lieux Oublies (Inventions fond plus tot dans #080604) */
+#inventionsEpisodesSection.pe-rail-inventions {
+  background-color: #080604 !important;
+  background-image:
+    linear-gradient(180deg,
+      #080604 0%,
+      rgba(10, 8, 5, 0.88) 18%,
+      rgba(13, 9, 6, 0.82) 50%,
+      rgba(9, 7, 5, 0.93) 80%,
+      #080604 100%),
+    url("../media/sujets/S-18/S18-10-detail-engrenages-bronze-mecanisme-antic.jpg") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: center top, center center !important;
+  border-bottom: 0 !important;
+}
+
+/* 2. Rail Lieux Oublies & Cites Abandonnees : mur ancien au platre et peinture ecaillee + transition fondue longue haut & bas */
+#forgottenEpisodesSection.pe-rail-forgotten {
+  position: relative !important;
+  padding-top: clamp(3.4rem, 5.2vw, 4.6rem) !important;
+  padding-bottom: clamp(4rem, 6vw, 5.2rem) !important;
+  background-color: #080604 !important;
+  background-image:
+    linear-gradient(180deg,
+      #080604 0%,
+      rgba(8, 6, 4, 0.88) 11%,
+      rgba(12, 10, 8, 0.56) 28%,
+      rgba(12, 10, 8, 0.52) 70%,
+      rgba(9, 6, 4, 0.90) 88%,
+      #090604 100%),
+    radial-gradient(ellipse 90% 75% at 50% 50%, rgba(14, 11, 9, 0.15) 0%, rgba(8, 6, 4, 0.78) 100%),
+    url("../assets/bg-forgotten-wall.webp?v=20261221223526") !important;
+  background-repeat: no-repeat, no-repeat, no-repeat !important;
+  background-size: 100% 100%, 100% 100%, cover !important;
+  background-position: center center, center center, center center !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+/* 3. Section Gazette / Newsletter : vraie chandelle allumee (desk-gazette-candle.webp 21:9) bien visible a gauche de la carte ! */
+#gazetteSection {
+  position: relative !important;
+  padding-top: clamp(4.6rem, 7.2vw, 6.2rem) !important;
+  padding-bottom: clamp(4.8rem, 7.4vw, 6.4rem) !important;
+  border-top: 0 !important;
+  background-color: #080503 !important;
+  background-image:
+    linear-gradient(180deg,
+      #090604 0%,
+      rgba(9, 6, 4, 0.62) 13%,
+      rgba(14, 9, 5, 0.08) 48%,
+      rgba(9, 6, 4, 0.68) 87%,
+      #070503 100%),
+    radial-gradient(circle at 17% 44%, rgba(255, 190, 92, 0.14) 0%, rgba(0, 0, 0, 0) 46%),
+    url("../assets/desk-gazette-candle.webp?v=20261221223526") !important;
+  background-repeat: no-repeat, no-repeat, no-repeat !important;
+  background-size: 100% 100%, 100% 100%, cover !important;
+  background-position: center center, left center, left 44% !important;
+}
+
+/* Decaler la carte Newsletter vers la zone de bois libre a droite (les 72% droits du panorama) pour ne jamais couvrir le bougeoir */
+@media (min-width: 1024px) {
+  #gazetteSection > div {
+    max-width: 860px !important;
+    margin-left: clamp(24%, 27vw, 33%) !important;
+    margin-right: clamp(1.5rem, 4vw, 4.5rem) !important;
+    transform: none !important;
+  }
+}
+/* === PE_WALL_AND_CANDLE_V37_END === */
+
+/* === PE_EPOQUES_GEARS_COLOPHON_V38_START === */
+/* 1. Tuiles des 5 Epoques : retrait de tout compteur Chroniques/Films et ouverture de la lumiere sur les 70% superieurs de l'image */
+header#erasSection #eraPillsBar .pe-vcard .pe-era-count,
+header#erasSection #eraPillsBar .pe-vcard [data-era-count] {
+  display: none !important;
+}
+
+/* Si le compteur est le premier petit élément .font-engraved juste au-dessus du h3 dans le bloc bas de la carte d'epoque, on le masque proprement */
+header#erasSection #eraPillsBar .pe-vcard h3:not(:first-child) {
+  margin-top: 0 !important;
+}
+header#erasSection #eraPillsBar .pe-vcard > div:last-child > .font-engraved:first-child {
+  display: none !important;
+}
+
+header#erasSection #eraPillsBar .pe-vcard .pe-vshade {
+  background: linear-gradient(
+    180deg,
+    rgba(8, 5, 3, 0.14) 0%,
+    rgba(8, 5, 3, 0.02) 48%,
+    rgba(9, 6, 4, 0.62) 72%,
+    rgba(6, 4, 2, 0.94) 100%
+  ) !important;
+}
+
+/* 2. Rail Inventions & Genie Humain : mur de pierre et engrenages imbriques (bois de moulin, fonte, laiton) avec fondu #080604 haut & bas */
+#inventionsEpisodesSection.pe-rail-inventions {
+  position: relative !important;
+  padding-top: clamp(3.4rem, 5.2vw, 4.6rem) !important;
+  padding-bottom: clamp(3.6rem, 5.4vw, 4.8rem) !important;
+  background-color: #080604 !important;
+  background-image:
+    linear-gradient(180deg,
+      #080604 0%,
+      rgba(8, 6, 4, 0.86) 12%,
+      rgba(12, 9, 6, 0.50) 30%,
+      rgba(12, 9, 6, 0.48) 70%,
+      rgba(8, 6, 4, 0.88) 88%,
+      #080604 100%),
+    radial-gradient(ellipse 90% 75% at 50% 50%, rgba(14, 10, 6, 0.12) 0%, rgba(8, 6, 4, 0.76) 100%),
+    url("../assets/bg-inventions-gears.webp?v=20261221224040") !important;
+  background-repeat: no-repeat, no-repeat, no-repeat !important;
+  background-size: 100% 100%, 100% 100%, cover !important;
+  background-position: center center, center center, center center !important;
+  border-top: 0 !important;
+  border-bottom: 0 !important;
+}
+
+/* 3. Index Colophon Pro en 5 colonnes par Epoque (Nom court a gauche + Annee alignee a droite) */
+.pe-colophon-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2.5px 0;
+  text-decoration: none;
+  border-bottom: 1px dotted rgba(223, 193, 123, 0.08);
+  transition: color 0.16s ease, transform 0.16s ease;
+}
+
+.pe-colophon-name {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 15px;
+  color: #dfd1b8;
+  line-height: 1.32;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pe-colophon-yr {
+  font-family: "Cinzel", Georgia, serif;
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: rgba(223, 193, 123, 0.68);
+  flex-shrink: 0;
+}
+
+.pe-colophon-item:hover {
+  transform: translateX(2px);
+}
+
+.pe-colophon-item:hover .pe-colophon-name {
+  color: #fff6df;
+}
+
+.pe-colophon-item:hover .pe-colophon-yr {
+  color: #f3d894;
+}
+/* === PE_EPOQUES_GEARS_COLOPHON_V38_END === */
+
+/* === PE_QUIZ_AND_GEARS_FINAL_V39_START === */
+/* 1. Mur d'engrenages plein cadre sur Inventions & Genie Humain */
+#inventionsEpisodesSection.pe-rail-inventions {
+  background-image:
+    linear-gradient(180deg,
+      #080604 0%,
+      rgba(8, 6, 4, 0.84) 11%,
+      rgba(12, 9, 6, 0.44) 30%,
+      rgba(12, 9, 6, 0.42) 70%,
+      rgba(8, 6, 4, 0.86) 89%,
+      #080604 100%),
+    radial-gradient(ellipse 92% 76% at 50% 50%, rgba(14, 10, 6, 0.10) 0%, rgba(8, 6, 4, 0.72) 100%),
+    url("../assets/bg-inventions-gears.webp?v=20261221224551") !important;
+  background-repeat: no-repeat, no-repeat, no-repeat !important;
+  background-size: 100% 100%, 100% 100%, cover !important;
+  background-position: center center, center center, center center !important;
+}
+
+/* 2. Dossier Quiz : affichage 100% complet (zero coupure haut/bas, barre de regions sans texte tronque "ING", photo bien cadree sans marge blanche parasite) */
+#interactiveQuizSection,
+#interactiveQuizSection .pe-quiz-desk-layout,
+#interactiveQuizSection .pe-quiz-folder-column,
+#interactiveQuizSection .pe-archive-folder-wrap,
+#interactiveQuizSection .pe-archive-folder-body,
+#interactiveQuizSection #peQuizAppMount,
+#interactiveQuizSection .pe-qcard {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+#interactiveQuizSection .pe-qcard {
+  overflow: hidden !important;
+}
+
+/* Eviter que la barre des regions ("INGENIERIE") ne soit coupee a droite avant le menu deroulant */
+#interactiveQuizSection .pe-qsub {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+}
+
+#interactiveQuizSection .pe-qregs {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 4px 10px !important;
+  overflow: visible !important;
+  max-width: 100% !important;
+}
+
+/* Cadre photo 16:9 du Quiz : supprimer tout padding/decalage interne et cadrer l'image proprement sans couper les visages ni le bas */
+#interactiveQuizSection .pe-qvis {
+  position: relative !important;
+  width: 100% !important;
+  aspect-ratio: 16 / 9 !important;
+  max-height: 360px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #0d0906 !important;
+  border-radius: 6px !important;
+}
+
+#interactiveQuizSection .pe-qvis img {
+  position: static !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  object-fit: cover !important;
+  object-position: center 42% !important;
+  transform: none !important;
+}
+
+/* Grille des 4 choix A / B / C / D bien espacée et jamais rognee */
+#interactiveQuizSection .pe-qch {
+  min-height: 50px !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+/* === PE_QUIZ_AND_GEARS_FINAL_V39_END === */

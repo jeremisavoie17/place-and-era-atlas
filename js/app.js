@@ -950,6 +950,8 @@ window.addEventListener('keydown', (e) => {
 
 function switchDossierTab(tab) {
   activeDossierTab = tab;
+  const stageEl = document.querySelector('#manuscriptSection .real-book-stage');
+  if (stageEl) stageEl.setAttribute('data-active-tab', tab);
   ['index', 'story', 'strata', 'games', 'quiz'].forEach(t => {
     const panel = document.getElementById('panel' + t.charAt(0).toUpperCase() + t.slice(1));
     const btn = document.getElementById('tabBtn' + t.charAt(0).toUpperCase() + t.slice(1));

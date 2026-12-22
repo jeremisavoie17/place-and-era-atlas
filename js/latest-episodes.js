@@ -2529,7 +2529,7 @@ window.peOpenEpisode=function(i){
     +(qTxt?'<blockquote class="border-l-2 border-[#dfc17b] pl-3.5 italic font-editorial text-base text-[#f0dfb8]">'+qTxt+'</blockquote>':'')
     +'<p class="font-editorial text-base sm:text-lg text-[#e4d5bc] leading-relaxed max-h-44 overflow-y-auto atlas-scroll pr-1">'+bodyTxt+'</p>'
     +'</div>'
-    +'<div class="pt-3 border-t border-[#dfc17b]/20 flex flex-wrap items-center justify-between gap-2.5">'
+    +'<div class="pt-3 border-t border-[#dfc17b]/20 flex flex-wrap items-center justify-between gap-2">'+'<button type="button" onclick="peOpenInManuscript('+i+')" class="px-3.5 py-2 rounded bg-[#dfc17b] hover:bg-[#f3d996] text-[#140d08] font-engraved font-bold text-[11px] uppercase tracking-wider cursor-pointer transition-colors">'+(en?'Open in Manuscript':'Feuilleter dans le Manuscrit')+'</button>'
     +'<a href="'+escHref+'" class="px-4 py-2 rounded bg-[#8b261d] border border-[#dfc17b]/60 font-engraved text-xs uppercase tracking-wider text-[#fbf4e4] hover:bg-[#a63025] transition-colors no-underline">'+(en?'Open Full Escale \u2192':'Explorer l\u2019escale compl\u00e8te \u2192')+'</a>'
     +'<button type="button" onclick="pePlayEpisodeFilm('+i+')" class="px-3.5 py-2 rounded bg-[#22160d] border border-[#dfc17b]/45 font-engraved text-[11px] uppercase tracking-wider text-[#f6e0b3] hover:border-[#dfc17b] cursor-pointer">'+(en?'\u25b6 Watch Film ('+ep.dur+')':'\u25b6 Voir le film ('+ep.dur+')')+'</button>'
     +'</div></div></div>';

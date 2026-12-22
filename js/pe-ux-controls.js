@@ -1,45 +1,26 @@
-/* PLACE & ERA - CONTROLES UX (PASCALINE CHRONO + CARROUSELS + EARTH 3D) */
-(function () { var epPage = 0, PAGE_SIZE = 4, chronoYr = null, EARTH_BASE = 'https://earth.google.com/web/@';
-function isEn(){return typeof lang!=='undefined'&&lang==='en';} function fmtYr(y,e){return y<0?(Math.abs(y)+(e?' BCE':' av. J.-C.')):String(y);}
-function byId(i){return document.getElementById(i);} function getEps(){return Array.isArray(window.PE_LATEST_EPISODES)?window.PE_LATEST_EPISODES:[];}
-function getYrs(){var s={};getEps().forEach(function(e){if(e.year!=null)s[e.year]=1;});return Object.keys(s).map(Number).sort(function(a,b){return a-b;});}
-function injectUxStyles(){if(byId('pe-ux-v2-styles'))return;var st=document.createElement('style');st.id='pe-ux-v2-styles';
-  st.textContent='.pe-ep-nav-bar{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 18px}.pe-ep-arrow{width:40px;'
-  +'height:40px;border-radius:9999px;border:1px solid rgba(223,193,123,.5);background:rgba(20,14,10,.92);color:#f7efe0;font-size:21px;line-height:1;'
-  +'display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:all .18s}.pe-ep-arrow:hover{background:#8b261d;'
-  +'border-color:#f3d999;transform:scale(1.05)}.pe-ep-page-ind{font-family:Cinzel,Georgia,serif;font-size:11px;letter-spacing:.18em;color:#dfc17b;'
-  +'text-transform:uppercase;min-width:116px;text-align:center}.pe-yr-hit{box-shadow:0 0 0 2px #f0d28a,0 14px 28px rgba(0,0,0,.75)!important}'
-  +'#quizSection img,#interactiveQuizSection img{object-fit:cover;object-position:center 28%}';document.head.appendChild(st);}
-function findEpisodesGrid(){var m=byId('peEpisodesMount');return(m&&m.querySelector('div.grid'))||byId('peLatestGrid');}
-window.peSyncChrono=function(){if(document.getElementById('pascalinePlateWrap'))return;var el=byId('chronoEraLabel');if(!el)return;var e=isEn(),E=getEps();
-  if(chronoYr===null){el.textContent=e?'Timeline \u00b7 All Chronicles ('+E.length+')':'Chronologie \u00b7 Tous les r\u00e9cits ('+E.length+')';return;}
-  var yT=chronoYr<0?fmtYr(chronoYr,e):(e?'Year ':'An ')+chronoYr,ex=E.some(function(x){return x.year===chronoYr;});
-  el.textContent=ex?(yT+' \u00b7 '+(e?'Contemporary Chronicles':'R\u00e9cits de l\u2019\u00e9poque')):((e?'Around ':'Autour de ')+yT);};
-function applyPage(){var g=findEpisodesGrid(),ind=byId('peLatestPageInd'),E=getEps();if(!g||!ind)return;var cs=Array.from(g.children);
-  var ord=cs.map(function(_,i){return i;});if(chronoYr!==null&&E.length===cs.length)ord.sort(function(a,b){
-    var d=Math.abs(E[a].year-chronoYr)-Math.abs(E[b].year-chronoYr);return d!==0?d:(E[a].year-E[b].year);});
-  var tp=Math.max(1,Math.ceil(ord.length/PAGE_SIZE));if(epPage>=tp)epPage=0;if(epPage<0)epPage=tp-1;var st=epPage*PAGE_SIZE;
-  var vis=ord.slice(st,st+PAGE_SIZE);cs.forEach(function(c){c.style.display='none';c.style.order='';c.classList.remove('pe-yr-hit');});
-  vis.forEach(function(idx,k){var c=cs[idx];c.style.display='';c.style.order=String(k);if(chronoYr!==null&&E[idx]&&E[idx].year===chronoYr)
-    c.classList.add('pe-yr-hit');});ind.textContent=(st+1)+'\u2013'+Math.min(ord.length,st+PAGE_SIZE)+' / '+ord.length;window.peSyncChrono();}
-function wireChrono(){if(window.__peChW)return;window.__peChW=true;var oA=window.applyTypedYear;window.applyTypedYear=function(y){
-  var n=parseInt(y,10);if(!isNaN(n)){chronoYr=n;epPage=0;}var r=oA?oA.apply(this,arguments):null;applyPage();return r;};
-  var oC=window.clearYearFilter;window.clearYearFilter=function(){chronoYr=null;epPage=0;var r=oC?oC.apply(this,arguments):null;
-  applyPage();setTimeout(window.peSyncChrono,40);return r;};window.peStepChronoYear=function(d){var ys=getYrs();if(!ys.length)return;
-  var nx=d<0?ys[ys.length-1]:ys[0];if(chronoYr!==null){var f=ys.filter(function(y){return d>0?y>chronoYr:y<chronoYr;});
-    if(f.length)nx=d>0?f[0]:f[f.length-1];}var inp=byId('chronoYearInput');if(inp)inp.value=nx;window.applyTypedYear(nx);};
-  window.peSpinRandomEpisodeYear=function(){var ys=getYrs();if(!ys.length)return;var pl=ys.filter(function(y){return y!==chronoYr;});
-    var a=pl.length?pl:ys,nx=a[Math.floor(Math.random()*a.length)],inp=byId('chronoYearInput');if(inp)inp.value=nx;window.applyTypedYear(nx);};}
-function setupEpisodesCarousel(){var E=getEps(),g=findEpisodesGrid(),m=byId('peEpisodesMount');if(!g||!m)return;
-  var tb=m.querySelector('button[onclick*="peToggleAllEpisodes"]');if(tb&&g.children.length<E.length&&!window.__peExp){
-  window.__peExp=true;tb.click();window.__peExp=false;g=findEpisodesGrid();tb=m.querySelector('button[onclick*="peToggleAllEpisodes"]');}
-  if(tb&&tb.parentElement)tb.parentElement.style.display='none';if(!g)return;if(!byId('peLatestCarouselPrev')){var b=document.createElement('div');
-  b.className='pe-ep-nav-bar';b.innerHTML='<button type="button" id="peLatestCarouselPrev" class="pe-ep-arrow">\u2039</button><span id="peLatestPageInd"'
-  +' class="pe-ep-page-ind"></span><button type="button" id="peLatestCarouselNext" class="pe-ep-arrow">\u203a</button>';g.parentNode.insertBefore(b,g);
-  byId('peLatestCarouselPrev').onclick=function(){epPage--;applyPage();};byId('peLatestCarouselNext').onclick=function(){epPage++;applyPage();};}
-  applyPage();} function hookEpisodeRenderer(){var oR=window.peRenderEpisodes;if(typeof oR==='function'&&!oR.__peH){
-  var wR=function(){var r=oR.apply(this,arguments);if(!window.__peExp)setupEpisodesCarousel();return r;};wR.__peH=true;window.peRenderEpisodes=wR;}}
-function getPlaceCoords(pid) {
+/* PLACE & ERA - CONTROLES UX V34 (3 RAILS THEMATIQUES + ESCALE SURPRISE + EARTH 3D) */
+;(function () {
+  var EARTH_BASE = 'https://earth.google.com/web/@';
+
+  function byId(i) { return document.getElementById(i); }
+  function isEn() { return typeof lang !== 'undefined' && lang === 'en'; }
+  function fmtYr(y, e) { return y < 0 ? (Math.abs(y) + (e ? ' BCE' : ' av. J.-C.')) : String(y); }
+  function esc(s) { return String(s || '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); }
+
+  function injectUxStyles() {
+    if (byId('pe-ux-v34-styles')) return;
+    var st = document.createElement('style');
+    st.id = 'pe-ux-v34-styles';
+    st.textContent =
+      '.pe-ep-nav-bar{display:flex;align-items:center;justify-content:center;gap:12px}' +
+      '.pe-ep-arrow{width:36px;height:36px;border-radius:9999px;border:1px solid rgba(223,193,123,.52);background:rgba(18,12,8,.92);color:#f7efe0;font-size:20px;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:all .18s}' +
+      '.pe-ep-arrow:hover{background:#8b261d;border-color:#f3d999;transform:scale(1.06)}' +
+      '.pe-ep-page-ind{font-family:Cinzel,Georgia,serif;font-size:10.5px;letter-spacing:.16em;color:#dfc17b;text-transform:uppercase;min-width:94px;text-align:center}' +
+      '#quizSection img,#interactiveQuizSection .pe-qvis img{object-fit:cover;object-position:center 46%}';
+    document.head.appendChild(st);
+  }
+
+  function getPlaceCoords(pid) {
     var list = (typeof PLACES !== 'undefined' && Array.isArray(PLACES)) ? PLACES : (window.PLACES || []);
     var pl = list.find(function (x) { return x.id === pid; });
     if (!pl) return { lat: 41.9639, lon: 12.7962, title: pid || 'Villa d\u2019Este' };
@@ -50,23 +31,13 @@ function getPlaceCoords(pid) {
   }
 
   function wireGoogleEarthButtons() {
-    var anchor = document.getElementById('backToGlobeBtn');
-    if (anchor && anchor.parentNode && !document.getElementById('peGoogleEarthBtn')) {
-      var btn = document.createElement('a');
-      btn.id = 'peGoogleEarthBtn';
-      btn.className = 'pe-earth-direct-btn';
-      btn.target = '_blank';
-      btn.rel = 'noopener noreferrer';
-      btn.textContent = '\ud83c\udf0d Google Earth 3D';
-      anchor.parentNode.insertBefore(btn, anchor.nextSibling);
-    }
-    var watchBtn = document.getElementById('watchEpisodeBtn');
-    if (watchBtn && watchBtn.parentNode && !document.getElementById('manuscriptEarthBtn')) {
+    var watchBtn = byId('watchEpisodeBtn');
+    if (watchBtn && watchBtn.parentNode && !byId('manuscriptEarthBtn')) {
       var eBtn = document.createElement('a');
       eBtn.id = 'manuscriptEarthBtn';
       eBtn.target = '_blank';
       eBtn.rel = 'noopener noreferrer';
-      eBtn.className = 'shrink-0 px-2.5 py-1 rounded-xs border border-[#8b6b3e]/50 bg-[#23170e] text-[#f3d999] hover:bg-[#8b261d] hover:text-white font-engraved text-[10px] uppercase tracking-wider transition-colors no-underline';
+      eBtn.className = 'shrink-0 px-2.5 py-1 rounded-xs border border-[#8b6b3e]/50 bg-[#23170e] text-[#f3d999] hover:bg-[#8b261d] hover:text-white font-engraved text-[10px] font-bold uppercase tracking-wider transition-colors';
       eBtn.textContent = 'Vue Earth 3D';
       watchBtn.parentNode.appendChild(eBtn);
     }
@@ -74,15 +45,10 @@ function getPlaceCoords(pid) {
     function syncAllEarthLinks(forcedId) {
       var curId = forcedId || (typeof selectedPlaceId !== 'undefined' ? selectedPlaceId : (window.selectedPlaceId || 'villa-deste'));
       var c = getPlaceCoords(curId);
-      var gBtn = document.getElementById('peGoogleEarthBtn');
-      if (gBtn) {
-        gBtn.href = EARTH_BASE + c.lat + ',' + c.lon + ',140a,1100d,35y,0h,45t,0r';
-        gBtn.title = c.title + ' \u2014 Ouvrir dans Google Earth 3D';
-      }
-      var mBtn = document.getElementById('manuscriptEarthBtn');
+      var mBtn = byId('manuscriptEarthBtn');
       if (mBtn) {
         mBtn.href = EARTH_BASE + c.lat + ',' + c.lon + ',120a,950d,35y,0h,45t,0r';
-        mBtn.title = c.title + ' \u2014 Ouvrir la vraie vue satellite 3D Google Earth';
+        mBtn.title = c.title + ' \u2014 Ouvrir la vue satellite 3D Google Earth';
       }
     }
 
@@ -99,57 +65,256 @@ function getPlaceCoords(pid) {
     syncAllEarthLinks();
   }
 
-  function boot() {
-    injectUxStyles();
-    hookEpisodeRenderer();
-    setupEpisodesCarousel();
-    wireGoogleEarthButtons();
+  // --- MOTEUR DES 3 RAILS VIDEO 9:16 (ACADIE & CANADA / INVENTIONS / LIEUX OUBLIES) ---
+  var pages = { canada: 0, inventions: 0, forgotten: 0 };
+  var PS = 4, MS = 'media/sujets/', lastSurpriseId = null;
+
+  var rCan1 = /acadie|nouveau-brunswick|miramichi|wolastoq|chignectou|grand-pr|sainte-croix|port-royal/i;
+  var rCan2 = /louisbourg|halifax|labrador|red-bay|terre-neuve|meadows/i;
+  var rCan3 = /qu[\u00e9e]bec|montr[\u00e9e]al|saint-maurice|wendake|canada|ontario|rideau|grand portage|alberta|saskatchewan|batoche|colombie-britannique|haida|nunavut|igloolik/i;
+
+  var INV_CODES  = ['S-102','S-18','S-85','S-111','EP-01','EP-02','S-104','S-113','S-112','S-110','S-57','S-63','S-62','S-71','S-67','S-65','S-66','S-42','S-27','S-37','S-38','S-17','S-34','S-84'];
+  var LOST_CODES = ['S-01','S-02','S-15','S-10','S-03','S-04','S-05','S-13','S-14','S-11','S-07','S-20','S-06','S-09','S-08','S-83','S-78','S-75','S-79','S-81','S-76','S-74','S-77','S-73'];
+
+  var invFallbackRe  = /invent|m[\u00e9e]can|horlog|automate|imprim|gutenberg|aqueduc|qanat|moulin|pont|[\u00e9e]gout|bazalgette|kl[\u00e9e]rot|cun[\u00e9e]iforme|irrigation|chinampa|chauffage|[\u00e9e]clairage|hypocauste/i;
+  var lostFallbackRe = /abandon|fant[\u00f4o]me|oubli|englouti|ruine|souterrain|craco|hashima|pripiat|kolmanskop|centralia|tyneham|t[\u00e9e]vennec|\bani\b|nan madol|cahokia|derinkuyu|skara brae|pomp[\u00e9e]i/i;
+
+  window.peBuildEpisodeCardHtml = function (ep, idx, e) {
+    var t = (e && ep.titleEn) ? ep.titleEn : ep.titleFr;
+    var b = (e && ep.badgeEn) ? ep.badgeEn : ep.badgeFr;
+    var p = (e && ep.placeEn) ? ep.placeEn : ep.placeFr;
+    var d = (e && ep.descEn)  ? ep.descEn  : ep.descFr;
+    var c1 = 'px-2.5 py-1 rounded bg-[#140d08]/92 border border-[#dfc17b]/45 font-engraved text-[10px] uppercase tracking-widest text-[#f6e0b3] truncate max-w-[74%]';
+    var c2 = 'px-2 py-0.5 rounded bg-[#140d08]/88 border border-[#dfc17b]/40 font-engraved text-[10px] font-bold text-[#dfc17b]';
+    var c3 = 'w-14 h-14 rounded-full bg-[#140d08]/82 border-2 border-[#dfc17b] flex items-center justify-center text-[#fbf4e4] text-xl shadow-xl group-hover:scale-110 group-hover:bg-[#8b261d] transition-all';
+
+    return '<article onclick="peOpenEpisode(' + idx + ')" class="pe-vcard group cursor-pointer">'
+      + '<img src="' + MS + ep.poster + '" alt="' + esc(t) + '" class="pe-vmedia" loading="lazy" />'
+      + '<div class="pe-vshade"></div>'
+      + '<div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2 z-10">'
+        + '<span class="' + c1 + '">' + esc(b) + '</span>'
+        + '<span class="' + c2 + '">' + esc(ep.dur || '01:20') + '</span>'
+      + '</div>'
+      + '<div class="absolute inset-0 flex items-center justify-center z-10 pointer-events-none"><div class="' + c3 + '">\u25b6</div></div>'
+      + '<div class="absolute bottom-0 left-0 right-0 p-4 sm:p-5 space-y-1.5 z-10">'
+        + '<div class="font-engraved text-[10.5px] uppercase tracking-[0.16em] text-[#dfc17b] font-bold truncate">' + esc(p) + ' \u00b7 ' + fmtYr(ep.year || 1550, e) + '</div>'
+        + '<h3 class="font-editorial text-lg sm:text-xl font-bold text-[#fffaf0] leading-snug line-clamp-2">' + esc(t) + '</h3>'
+        + '<p class="text-xs text-[#e8dac2] line-clamp-2">' + esc(d) + '</p>'
+      + '</div></article>';
+  };
+
+  function buildAllRailsData() {
+    var E = Array.isArray(window.PE_LATEST_EPISODES) ? window.PE_LATEST_EPISODES : [];
+    var used = {};
+    var can = [], inv = [], lost = [];
+
+    E.forEach(function (ep, i) {
+      var h = [ep.slug, ep.badgeFr, ep.placeFr, ep.titleFr].join(' ');
+      var tr = rCan1.test(h) ? 1 : (rCan2.test(h) ? 2 : (rCan3.test(h) ? 3 : 0));
+      if (tr) { can.push({ ep: ep, idx: i, tr: tr }); used[i] = 1; }
+    });
+    can.sort(function (a, b) { return a.tr - b.tr || a.idx - b.idx; });
+
+    var byCode = {};
+    E.forEach(function (ep, i) { byCode[String(ep.id || ep.code || '').toUpperCase()] = i; });
+
+    INV_CODES.forEach(function (code) {
+      var i = byCode[code];
+      if (i !== undefined && !used[i]) { inv.push({ ep: E[i], idx: i }); used[i] = 1; }
+    });
+    E.forEach(function (ep, i) {
+      if (!used[i] && inv.length < 24 && invFallbackRe.test([ep.titleFr, ep.descFr, ep.badgeFr].join(' '))) {
+        inv.push({ ep: ep, idx: i }); used[i] = 1;
+      }
+    });
+
+    LOST_CODES.forEach(function (code) {
+      var i = byCode[code];
+      if (i !== undefined && !used[i]) { lost.push({ ep: E[i], idx: i }); used[i] = 1; }
+    });
+    E.forEach(function (ep, i) {
+      if (!used[i] && lost.length < 24 && lostFallbackRe.test([ep.titleFr, ep.descFr, ep.badgeFr].join(' '))) {
+        lost.push({ ep: ep, idx: i }); used[i] = 1;
+      }
+    });
+
+    return { canada: can, inventions: inv, forgotten: lost, totalEps: E.length };
   }
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
-  else boot();
-  setTimeout(boot, 500);
+  function renderSingleRail(key, list, mountId, navSlotId) {
+    var m = byId(mountId), nav = byId(navSlotId);
+    if (!m || !list.length) return;
+    var e = isEn();
+    var tp = Math.max(1, Math.ceil(list.length / PS));
+    if (pages[key] >= tp) pages[key] = 0;
+    if (pages[key] < 0) pages[key] = tp - 1;
+    var st = pages[key] * PS, sl = list.slice(st, st + PS);
+    var ind = (st + 1) + '\u2013' + Math.min(list.length, st + PS) + ' / ' + list.length;
+
+    var navHtml = '<div class="pe-rail-inline-nav flex items-center gap-2.5">'
+      + '<button type="button" onclick="peStepRail(\'' + key + '\',-1)" class="pe-ep-arrow" aria-label="Precedent">\u2039</button>'
+      + '<span class="pe-ep-page-ind">' + ind + '</span>'
+      + '<button type="button" onclick="peStepRail(\'' + key + '\',1)" class="pe-ep-arrow" aria-label="Suivant">\u203a</button>'
+      + '</div>';
+
+    var gridHtml = '<div class="pe-rail-cards-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">'
+      + sl.map(function (x) { return window.peBuildEpisodeCardHtml(x.ep, x.idx, e); }).join('')
+      + '</div>';
+
+    if (nav) {
+      nav.innerHTML = navHtml;
+      m.innerHTML = gridHtml;
+    } else {
+      m.innerHTML = '<div class="pe-ep-nav-bar mb-4">' + navHtml + '</div>' + gridHtml;
+    }
+  }
+
+  window.peStepRail = function (key, d) {
+    pages[key] = (pages[key] || 0) + d;
+    window.peRenderAllThematicRails();
+  };
+  window.peStepCanadaPage = function (d) { window.peStepRail('canada', d); };
+
+  window.peRenderAllThematicRails = function () {
+    injectUxStyles();
+    var e = isEn();
+    var labels = {
+      uiNavCollectionsText: e ? 'Collections' : 'Collections',
+      uiNavSurpriseText:    e ? 'Surprise Stop' : 'Escale Surprise',
+      uiMsSurpriseBtnText:  e ? 'Draw a Random Chronicle (9500 BCE \u2013 1986)' : 'Tirer une escale au hasard (9500 av. J.-C. \u2013 1986)',
+      uiCanTitle:           e ? 'Acadia, New Brunswick & Canada' : 'Acadie, Nouveau-Brunswick & Canada',
+      uiCanDesc:            e ? 'From Fundy aboiteaux and N.B. rivers to northern shipyards, forges, and camps.' : 'Des aboiteaux de Fundy et rivi\u00e8res du N.-B. aux chantiers, forges et campements du Nord.',
+      uiInvTitle:           e ? 'Inventions & Human Ingenuity' : 'Inventions & G\u00e9nie Humain',
+      uiInvDesc:            e ? 'Ancient mechanisms, printing press, hydraulics, automata, and technical breakthroughs.' : 'M\u00e9canismes antiques, imprimerie, hydraulique, automates et grandes perc\u00e9es techniques.',
+      uiLostTitle:          e ? 'Forgotten Places & Abandoned Cities' : 'Lieux Oubli\u00e9s & Cit\u00e9s Abandonn\u00e9es',
+      uiLostDesc:           e ? 'Ghost towns, sunken cities, underground refuges, and vanished worlds.' : 'Villages fant\u00f4mes, cit\u00e9s englouties, refuges souterrains et mondes effac\u00e9s.',
+      uiFooterTag:          e ? 'One place \u00b7 One era \u00b7 One verified trace' : 'Un lieu \u00b7 Une \u00e9poque \u00b7 Une trace v\u00e9rifi\u00e9e'
+    };
+    Object.keys(labels).forEach(function (k) { var el = byId(k); if (el) el.textContent = labels[k]; });
+
+    var data = buildAllRailsData();
+    if (!data.totalEps) return false;
+    renderSingleRail('canada', data.canada, 'peCanadaEpisodesMount', 'peCanadaNavSlot');
+    renderSingleRail('inventions', data.inventions, 'peInventionsEpisodesMount', 'peInventionsNavSlot');
+    renderSingleRail('forgotten', data.forgotten, 'peForgottenEpisodesMount', 'peForgottenNavSlot');
+    return true;
+  };
+  window.peRenderCanadaEpisodes = window.peRenderAllThematicRails;
+
+  window.peOpenInManuscript = function (epIdx) {
+    var E = Array.isArray(window.PE_LATEST_EPISODES) ? window.PE_LATEST_EPISODES : [];
+    var ep = E[epIdx];
+    if (!ep) return;
+    if (typeof window.peCloseEpisode === 'function') window.peCloseEpisode();
+    var cu = String(ep.code || ep.id || '').toUpperCase();
+    var B = (typeof BANQUE_SUJETS !== 'undefined' && Array.isArray(BANQUE_SUJETS)) ? BANQUE_SUJETS : [];
+    var bq = B.find(function (s) { return String(s.code || '').toUpperCase() === cu; });
+    var P = (typeof PLACES !== 'undefined' && Array.isArray(PLACES)) ? PLACES : (window.PLACES || []);
+    var pl = P.find(function (p) {
+      return p.id === ep.placeId
+        || String(p.subjectCode || p.code || '').toUpperCase() === cu
+        || p.id === ep.slug
+        || (bq && p.id === bq.linkedPlaceId);
+    });
+    if (pl && typeof window.selectPlace === 'function') {
+      window.selectPlace(pl.id, true);
+      if (typeof window.switchDossierTab === 'function') window.switchDossierTab('story');
+    }
+    var ms = byId('manuscriptSection');
+    if (ms) ms.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  window.peSurpriseChronicle = function () {
+    var P = (typeof PLACES !== 'undefined' && Array.isArray(PLACES)) ? PLACES : (window.PLACES || []);
+    if (!P.length) return;
+    var cur = (typeof selectedPlaceId !== 'undefined') ? selectedPlaceId : window.selectedPlaceId;
+    var pool = P.filter(function (p) { return p.id !== cur && p.id !== lastSurpriseId; });
+    if (!pool.length) pool = P;
+    var pick = pool[Math.floor(Math.random() * pool.length)];
+    lastSurpriseId = pick.id;
+
+    var crown = byId('pePascalineSurpriseCrown');
+    if (crown) {
+      crown.classList.remove('is-spinning');
+      void crown.offsetWidth;
+      crown.classList.add('is-spinning');
+      setTimeout(function () { crown.classList.remove('is-spinning'); }, 680);
+    }
+    try {
+      var AC = window.AudioContext || window.webkitAudioContext;
+      if (AC) {
+        var ctx = window.__peCrownAc || (window.__peCrownAc = new AC());
+        if (ctx.state === 'suspended') ctx.resume().catch(function(){});
+        [0, 55, 115, 185].forEach(function (ms, k) {
+          setTimeout(function () {
+            try {
+              var t0 = ctx.currentTime, osc = ctx.createOscillator(), gn = ctx.createGain();
+              osc.type = 'triangle';
+              osc.frequency.setValueAtTime(175 + k * 28, t0);
+              osc.frequency.exponentialRampToValueAtTime(58, t0 + 0.045);
+              gn.gain.setValueAtTime(0.14, t0);
+              gn.gain.exponentialRampToValueAtTime(0.001, t0 + 0.05);
+              osc.connect(gn); gn.connect(ctx.destination);
+              osc.start(t0); osc.stop(t0 + 0.055);
+            } catch (e) {}
+          }, ms);
+        });
+      }
+    } catch (e) {}
+    var pasc = byId('pascalinePlateWrap');
+    if (pasc) {
+      pasc.style.transition = 'transform 0.42s cubic-bezier(0.22,1,0.36,1), filter 0.42s ease';
+      pasc.style.transform = 'scale(1.035)';
+      pasc.style.filter = 'brightness(1.22) drop-shadow(0 0 14px rgba(223,193,123,0.48))';
+      setTimeout(function () { pasc.style.transform = ''; pasc.style.filter = ''; }, 480);
+    }
+
+    if (typeof window.selectPlace === 'function') window.selectPlace(pick.id, true);
+    if (typeof window.switchDossierTab === 'function') window.switchDossierTab('story');
+
+    var ms = byId('manuscriptSection');
+    if (ms) ms.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+    var e = isEn();
+    var pData = (e && pick.en) ? pick.en : (pick.fr || {});
+    var yrTxt = (typeof pick.year === 'number') ? fmtYr(pick.year, e) : '';
+    var toast = byId('globalToast'), toastTxt = byId('globalToastText');
+    if (toast && toastTxt) {
+      toastTxt.textContent = '\u2726 ' + (e ? 'Surprise Stop: ' : 'Escale Surprise : ') + (pData.title || pick.id) + (yrTxt ? ' (' + yrTxt + ')' : '');
+      toast.classList.remove('hidden');
+      clearTimeout(window.__peToastT);
+      window.__peToastT = setTimeout(function () { toast.classList.add('hidden'); }, 3600);
+    }
+  };
+
+  function bootAll() {
+    injectUxStyles();
+    wireGoogleEarthButtons();
+    var ok = window.peRenderAllThematicRails();
+    if (!ok) {
+      var tries = 0;
+      var iv = setInterval(function () {
+        tries++;
+        if (window.peRenderAllThematicRails() || tries > 25) clearInterval(iv);
+      }, 150);
+    }
+  }
+
+  document.addEventListener('click', function (ev) {
+    if (ev.target && ev.target.closest && ev.target.closest('#langBtnFr,#langBtnEn,[onclick*="setLanguage"]')) {
+      setTimeout(window.peRenderAllThematicRails, 65);
+    }
+  });
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bootAll);
+  else bootAll();
+  window.addEventListener('load', bootAll);
 })();
 
-/*PE_CANADA_RAIL*/ ;(function(){ var cPage=0,PS=4,MS='media/sujets/';
-var r1=/acadie|nouveau-brunswick|miramichi|wolastoq|chignectou|grand-pr|sainte-croix|port-royal/i;
-var r2=/louisbourg|halifax|labrador|red-bay|terre-neuve|meadows/i;
-var r3=new RegExp('qu[\u00e9e]bec|montr[\u00e9e]al|saint-maurice|wendake|canada|ontario|rideau|'
-  +'grand portage|alberta|saskatchewan|batoche|colombie-britannique|haida|nunavut|igloolik','i');
-function isE(){return typeof lang!=='undefined'&&lang==='en';}
-function fYr(y,e){return y<0?(Math.abs(y)+(e?' BCE':' av. J.-C.')):String(y);}
-function esc(s){return String(s||"").replace(/\x26/g,"\x26"+"amp;").replace(/"/g,"\x26"+"quot;").replace(/</g,"\x26"+"lt;");}
-window.peBuildEpisodeCardHtml=function(ep,idx,e){
-  var t=e?ep.titleEn:ep.titleFr,b=e?ep.badgeEn:ep.badgeFr,p=e?ep.placeEn:ep.placeFr,d=e?ep.descEn:ep.descFr;
-  var c1='px-2.5 py-1 rounded bg-[#140d08]/90 border border-[#dfc17b]/45 font-engraved text-[10px] '
-    +'uppercase tracking-widest text-[#f6e0b3] truncate max-w-[74%]';
-  var c2='px-2 py-0.5 rounded bg-[#140d08]/85 border border-[#dfc17b]/40 font-engraved text-[10px] font-bold text-[#dfc17b]';
-  var c3='w-14 h-14 rounded-full bg-[#140d08]/80 border-2 border-[#dfc17b] flex items-center justify-center '
-    +'text-[#fbf4e4] text-xl shadow-xl group-hover:scale-110 group-hover:bg-[#8b261d] transition-all';
-  return '<article onclick="peOpenEpisode('+idx+')" class="pe-vcard group"><img src="'+MS+ep.poster+'" alt="'+esc(t)+'" '
-  +'class="pe-vmedia" loading="lazy" /><div class="pe-vshade"></div><div class="absolute top-3.5 left-3.5 right-3.5 flex '
-  +'items-center justify-between gap-2 z-10"><span class="'+c1+'">'+esc(b)+'</span><span class="'+c2+'">'+ep.dur+'</span></div>'
-  +'<div class="absolute inset-0 flex items-center justify-center z-10 pointer-events-none"><div class="'+c3+'">\u25b6</div></div>'
-  +'<div class="absolute bottom-0 left-0 right-0 p-4 sm:p-5 space-y-2 z-10"><div class="font-engraved text-[11px] uppercase '
-  +'tracking-[0.18em] text-[#dfc17b]">'+esc(p)+' \u00b7 '+fYr(ep.year,e)+'</div><h3 class="font-editorial text-lg sm:text-xl '
-  +'font-bold text-[#fbf4e4] leading-snug">'+esc(t)+'</h3><p class="text-xs text-[#d6c5a9] line-clamp-2">'+esc(d)+'</p></div></article>';};
-function listCan(){var E=Array.isArray(window.PE_LATEST_EPISODES)?window.PE_LATEST_EPISODES:[],out=[];
-  E.forEach(function(ep,i){var h=[ep.slug,ep.badgeFr,ep.placeFr,ep.titleFr].join(' ');
-    var tr=r1.test(h)?1:(r2.test(h)?2:(r3.test(h)?3:0));if(tr)out.push({ep:ep,idx:i,tr:tr});});
-  return out.sort(function(a,b){return a.tr-b.tr||a.idx-b.idx;});}
-window.peStepCanadaPage=function(d){cPage+=d;window.peRenderCanadaEpisodes();};
-window.peRenderCanadaEpisodes=function(){var m=document.getElementById('peCanadaEpisodesMount');if(!m)return;
-  var e=isE(),g=function(i){return document.getElementById(i);};
-  if(g('uiCanKicker'))g('uiCanKicker').textContent=e?'Regional Collection \u00b7 North America':'Collection R\u00e9gionale \u00b7 Am\u00e9rique du Nord';
-  if(g('uiCanTitle'))g('uiCanTitle').textContent=e?'Acadia, New Brunswick & Canada':'Acadie, Nouveau-Brunswick & Canada';
-  if(g('uiCanDesc'))g('uiCanDesc').textContent=e?'From Bay of Fundy aboiteaux and New Brunswick rivers to northern shipyards, ironworks, and camps.'
-    :'Des aboiteaux de Fundy et des rivi\u00e8res du Nouveau-Brunswick aux chantiers, forges et campements du Nord.';
-  var L=listCan();if(!L.length)return;var tp=Math.max(1,Math.ceil(L.length/PS));if(cPage>=tp)cPage=0;if(cPage<0)cPage=tp-1;
-  var st=cPage*PS,sl=L.slice(st,st+PS),ind=(st+1)+'\u2013'+Math.min(L.length,st+PS)+' / '+L.length;
-  m.innerHTML='<div class="pe-ep-nav-bar"><button type="button" onclick="peStepCanadaPage(-1)" class="pe-ep-arrow">\u2039</button>'
-    +'<span class="pe-ep-page-ind">'+ind+'</span><button type="button" onclick="peStepCanadaPage(1)" class="pe-ep-arrow">\u203a</button></div>'
-    +'<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">'
-    +sl.map(function(x){return window.peBuildEpisodeCardHtml(x.ep,x.idx,e);}).join('')+'</div>';};
-document.addEventListener('click',function(ev){if(ev.target&&ev.target.closest&&ev.target.closest('#langBtnFr,#langBtnEn,[onclick*="setLanguage"]'))
-  setTimeout(window.peRenderCanadaEpisodes,65);});if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
-  window.peRenderCanadaEpisodes);else window.peRenderCanadaEpisodes();setTimeout(window.peRenderCanadaEpisodes,450);})();
+window.peFilterColophon = function (q) {
+  var term = String(q || '').toLowerCase().trim();
+  document.querySelectorAll('#peFooterAtlasDrawer .pe-colophon-item').forEach(function (el) {
+    var hay = (el.getAttribute('data-search') || el.textContent || '').toLowerCase();
+    el.style.display = (!term || hay.indexOf(term) !== -1) ? '' : 'none';
+  });
+};
