@@ -1044,7 +1044,7 @@ window.PLACE_ERA_BANK_CODEX = {
       "tools": "Herminettes en basalte ou en coquillage bénitier géant, leviers en bois dur, cordages en sennit.",
       "transport": "Pirogues à balancier et radeaux de transport pour les blocs de basalte.",
       "discoveries": "Technique d'empilement cyclopéen de prismes basaltiques sans mortier en milieu marin.",
-      "notables": "Prêtres, chefs de clan Saudeleur et navigateurs polynésiens.",
+      "notables": "Prêtres, chefs de clan Saudeleur et navigateurs micronésiens.",
       "economy": "Pêche hauturière, culture du fruit à pain et tributs centralisés par la noblesse.",
       "pleasures": "Cérémonies rituelles, navigation en pirogue et partage de boissons à base de kava."
     },
@@ -1419,7 +1419,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "subject": "Skara Brae",
     "eraBadgeFr": "Écosse · v. 3000 av. J.-C.",
     "eraBadgeEn": "Écosse · v. 3000 av. J.-C.",
-    "eraTitleFr": "Skara Brae : L'ingénierie néolithique des bâtisseurs de dalles en terreur climatique des Orcades",
+    "eraTitleFr": "Skara Brae : L'ingénierie néolithique des bâtisseurs de dalles face au climat subarctique des Orcades",
     "strata": [
       {
         "role": "Bâtisseurs et artisans",
@@ -1764,7 +1764,7 @@ window.PLACE_ERA_BANK_CODEX = {
       "tools": "Outils agricoles collectifs (kolkhoze), scies mécaniques rudimentaires et échafaudages en bois.",
       "transport": "Camions soviétiques GAZ, tracteurs à chenilles et trains de banlieue.",
       "discoveries": "Ingénierie de la reconversion architecturale rapide pour un usage laïc ou industriel.",
-      "notables": "Militants de la Ligue des athlètes militants et cadres locaux du Parti communiste.",
+      "notables": "Militants de la Ligue des athées militants et cadres locaux du Parti communiste.",
       "economy": "Agriculture collectivisée et planification étatique centralisée.",
       "pleasures": "Chants choraux traditionnels, rassemblements familiaux discrets et fêtes de village sécularisées."
     },
@@ -2484,7 +2484,7 @@ window.PLACE_ERA_BANK_CODEX = {
       "tools": "Balances en cuivre, couteaux en fer forgé, nattes de fibres.",
       "transport": "Boutres (dhows) cousus, bœufs sous joug pour le transport terrestre.",
       "discoveries": "Navigation astronomique et gestion des vents de mousson.",
-      "notables": "Marchands arabes et navigateurs vénitiens.",
+      "notables": "Marchands arabes et navigateurs portugais.",
       "economy": "Commerce international basé sur la valeur des épices rares.",
       "pleasures": "Festivals religieux et échanges dans les bazars animés."
     },
@@ -2650,7 +2650,7 @@ window.PLACE_ERA_BANK_CODEX = {
     },
     "strataText": "Bâtisseurs et artisans (Charpentiers naviguant le cèdre et tailleurs de pierre calcaire dressant les murs cyclopéens du mégaron.) ; Figures et dirigeants (Basileis locaux et capitaines de navires exerçant leur autorité sur les communautés insulaires.) ; Femmes et familles (Épouses et parentes gérant les domaines, tissant la laine sur des métiers verticaux à pesons.) ; Jeunes et apprentis (Gabariers et jeunes aides initiés au maniement de la rame et à la transmission orale des chants.)",
     "tools": "Lames et ciseaux en bronze coulé, percuteurs en dolérite, poinçons en os et tablettes d'argile crue.",
-    "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.",
+    "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans casque corinthien classique ni armure de fer à l'âge du Bronze, sans béton moderne.",
     "sources": "Corpus documentaire (Mycenaean Greece)"
   },
   "S-45": {
@@ -2690,7 +2690,7 @@ window.PLACE_ERA_BANK_CODEX = {
     },
     "strataText": "Bâtisseurs et artisans (Maçons dressant les grands murs en calcaire à fruit incliné et potiers façonnant de grands pithoi de stockage.) ; Figures et dirigeants (Wanax troyens et chefs militaires protégeant les portes fortifiées de la citadelle haute.) ; Femmes et familles (Femmes de la haute société supervisant l'artisanat textile et la conservation des denrées en réserve.) ; Jeunes et apprentis (Guerriers en formation s'exerçant au combat au javelot et au port du casque en défenses de sanglier.)",
     "tools": "Couteaux et haches en bronze coulé, meules en grès, poinçons en bronze et en os.",
-    "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.",
+    "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans casque corinthien classique ni armure de fer à l'âge du Bronze, sans béton moderne.",
     "sources": "Corpus documentaire (Troy)"
   },
   "S-46": {
@@ -2730,7 +2730,7 @@ window.PLACE_ERA_BANK_CODEX = {
     },
     "strataText": "Bâtisseurs et artisans (Architectes et fresquistes appliquant les enduits colorés et dressant les colonnes rouges évasées en bois.) ; Figures et dirigeants (Prêtres-rois et élites palatiales administrant le stockage centralisé des denrées.) ; Femmes et familles (Prêtresses et nobles dames participant aux rituels publics et encadrant les cérémonies du taureau.) ; Jeunes et apprentis (Acrobates s'entraînant au saut périlleux par-dessus les taureaux et jeunes scribes en formation.)",
     "tools": "Lames en bronze, doubles haches (labrys) rituelles, stylets pour tablettes d'argile en linéaire A.",
-    "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.",
+    "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans casque corinthien classique ni armure de fer à l'âge du Bronze, sans béton moderne.",
     "sources": "Corpus documentaire (Minoan civilization)"
   },
   "S-47": {
@@ -2761,7 +2761,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "daily": {
       "housing": "Maison à cour centrale en briques crues et pierre du Pirée, ou demeures en pierre d'Akrotiri ensevelies sous la ponce.",
       "food": "Galettes d'orge, olives, lentilles, fromages de chèvre, poisson salé et vin coupé d'eau.",
-      "tools": "CCalames en roseau, rouleaux de papyrus, ciseaux de fer forgé ancien, scies et marteaux.",
+      "tools": "Calames en roseau, rouleaux de papyrus, ciseaux de fer forgé ancien, scies et marteaux.",
       "transport": "Trières de guerre à trois rangs de rames, chevaux de selle, ânes bâtés et barques côtières.",
       "discoveries": "Philosophie spéculative écrite, architecture navale à trières et vulcanologie empirique.",
       "notables": "Philosophes grecs, marins égéens, scribes de l'Académie.",
@@ -2769,8 +2769,8 @@ window.PLACE_ERA_BANK_CODEX = {
       "pleasures": "Discussions philosophiques dans les gymnases, représentations théâtrales et fêtes civiques."
     },
     "strataText": "Bâtisseurs et artisans (Charpentiers navals du Pirée construisant les trières et maçons réparant les murs en pierre.) ; Figures et dirigeants (Philosophes de l'Académie (dont Platon) et magistrats de la cité d'Athènes.) ; Femmes et familles (Citoyennes athéniennes gérant l'œkos et familles égéennes ancrées dans les traditions insulaires.) ; Jeunes et apprentis (Éphèbes athéniens et jeunes disciples étudiant la géométrie et la rhétorique sous les oliviers.)",
-    "tools": "CCalames en roseau, rouleaux de papyrus, ciseaux de fer forgé ancien, scies et marteaux.",
-    "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.",
+    "tools": "Calames en roseau, rouleaux de papyrus, ciseaux de fer forgé ancien, scies et marteaux.",
+    "forbidden": "Sans outil ou arme en fer/acier moderne, sans étrier, sans casque corinthien classique ni armure de fer à l'âge du Bronze, sans béton moderne.",
     "sources": "Corpus documentaire (Akrotiri (prehistoric city))"
   },
   "S-48": {
@@ -2841,7 +2841,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "daily": {
       "housing": "Maisons à cour péristyle en briques crues sur soubassement de pierre, dotées de toits de tuiles plates en terre cuite.",
       "food": "Galettes d'orge, olives marinées, fromages de chèvre, viandes sacrificielles partagées et vin coupé d'eau.",
-      "tools": "Ciseaux de fer, pointerolles, grues en bois à poufles et maillets de bois dur.",
+      "tools": "Ciseaux de fer, pointerolles, grues en bois à moufles et maillets de bois dur.",
       "transport": "Marche à pied sur les sentiers muletiers, chariots à deux roues pleines et navigation côtière en cabotage.",
       "discoveries": "Maîtrise de l'architecture monumentale en calcaire local et techniques avancées de fonderie du bronze.",
       "notables": "Prêtres de Zeus, rois de Macédoine et sculpteurs venus de toute la Hellade.",
@@ -2849,7 +2849,7 @@ window.PLACE_ERA_BANK_CODEX = {
       "pleasures": "Concours de théâtre, joutes poétiques, banquets rituels et processions nocturnes aux flambeaux."
     },
     "strataText": "Bronziers et tailleurs de pierre (Artisans façonnant les offrandes votives et dressant les blocs monumentaux des temples.) ; Prêtres et magistrats (Dignitaires administrant le sanctuaire de Zeus Olympien et réglant les sacrifices rituels.) ; Familles de pèlerins (Groupes familiaux venus des cités grecques pour déposer leurs requêtes et participer aux festivités.) ; Jeunes éphèbes (Novices et assistants participant aux concours athlétiques et religieux lors des Olympiades macédoniennes.)",
-    "tools": "Ciseaux de fer, pointerolles, grues en bois à poufles et maillets de bois dur.",
+    "tools": "Ciseaux de fer, pointerolles, grues en bois à moufles et maillets de bois dur.",
     "forbidden": "Sans dieux lumineux de type super-héros sortis de fictions modernes. Sans randonneurs contemporains équipés de vestes en gore-tex ou de chaussures de marche modernes. Sans câbles de téléphérique ni infrastructures métalliques actuelles sur les sommets.",
     "sources": "Corpus documentaire (Dion),_Pieria · Rapports de fouilles archéologiques de l'Université de Thessalonique sur le site de Dion."
   },
@@ -3245,7 +3245,7 @@ window.PLACE_ERA_BANK_CODEX = {
       "transport": "Chariots à bœufs sur les chemins de terre et batellerie fluviale le long de l'Eure.",
       "discoveries": "La croisée d'ogives et les arcs-boutants extérieurs permettant d'élever des murs de lumière.",
       "notables": "Maîtres d'œuvre anonymes, évêque de Chartres, corporations de métiers.",
-      "economy": "Agriculture céréalière de la Beauce, commerce drappier et flux des pèlerinages.",
+      "economy": "Agriculture céréalière de la Beauce, commerce drapier et flux des pèlerinages.",
       "pleasures": "Fêtes patronales, foires franches, chants liturgiques et marchés animés sur le parvis."
     },
     "strataText": "Maîtres d'œuvre et tailleurs (Des hommes façonnent les blocs de calcaire au cordeau et à l'équerre au pied du chantier.) ; Charpentiers et manœuvres (Dans les combles, les ouvriers marchent dans de grandes roues d'écureuil pour hisser les matériaux.) ; Maîtres verriers (Les artisans sertissent au plomb les fragments de verre teinté au bleu de cobalt.) ; Bourgeois et donateurs (Les corporations de métiers et les paysans financent l'élévation grâce aux foires aux blés.)",
@@ -3299,7 +3299,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "subject": "Routes romaines",
     "eraBadgeFr": "Italie romaine · République et Empire",
     "eraBadgeEn": "Italie romaine · République et Empire",
-    "eraTitleFr": "La maîtrise géométrique et technique du réseau viare romain",
+    "eraTitleFr": "La maîtrise géométrique et technique du réseau viaire romain",
     "strata": [
       {
         "role": "Arpenteurs (agrimensores)",
@@ -3406,7 +3406,7 @@ window.PLACE_ERA_BANK_CODEX = {
       "discoveries": "Le réseau de galeries souterraines en pente douce captant les nappes sans épuisement par évaporation.",
       "notables": "Maîtres de l'eau (mirab), ingénieurs hydrauliques persans, propriétaires terriens.",
       "economy": "Agriculture d'oasis irriguée, culture de fruits de valeur et élevage ovin transhumant.",
-      "pleasures": "Repter à l'ombre des cours intérieures rafraîchies par l'eau courante, poésie et contes du soir."
+      "pleasures": "Se reposer à l'ombre des cours intérieures rafraîchies par l'eau courante, poésie et contes du soir."
     },
     "strataText": "Maîtres puisatiers (muqannis) (Les experts creusent et étayent les galeries profondes au péril de leur vie.) ; Arpenteurs des pentes (Ils calculent les déclivités infimes pour guider l'eau sur des kilomètres sans pompe.) ; Agriculteurs des oasis (Les familles partagent l'eau selon des tours de rôle précis pour irriguer les vergers.) ; Jeunes apprentis (Ils descendent les matériaux et remontent la terre extraite des puits à l'aide de treuils.)",
     "tools": "Pioches courtes, paniers tressés, treuils en bois charkh, lampes à huile de ricin et anneaux en terre cuite.",
@@ -3563,7 +3563,7 @@ window.PLACE_ERA_BANK_CODEX = {
       "food": "Bouillon clair, pain bis, figues, poissons de mer et vin léger.",
       "tools": "Strigiles en bronze pour racler la peau, bassines en cuivre, cuviers en bois pour la cendre et battoirs à linge.",
       "transport": "Portage d'eau à l'épaule dans des hydries en terre cuite ou des seaux en bois cerclés de fer.",
-      "discoveries": "Architecture de l'hypocauste à circulation de air chaud sous le sol et gestion des grands bassins étanches.",
+      "discoveries": "Architecture de l'hypocauste à circulation d'air chaud sous le sol et gestion des grands bassins étanches.",
       "notables": "Architectes thermaux romains et corporations de blanchisseurs et foulons.",
       "economy": "Entretien des aqueducs, gestion des taxes sur l'eau et commerce de la cendre de bois pour la lessive.",
       "pleasures": "Détente corporelle aux bains, discussions publiques, chants collectifs au lavoir et jeux de balle."
@@ -4561,7 +4561,7 @@ window.PLACE_ERA_BANK_CODEX = {
     ],
     "daily": {
       "housing": "Maisons de pierre ou de colombage hourdé de torchis pour les maîtres, cabanes de rondins pour les charbonniers.",
-      "food": "Pain de ménage, soupe aux pois, lard salé, légumesracines des potagers et gibier des forêts du Saint-Maurice.",
+      "food": "Pain de ménage, soupe aux pois, lard salé, légumes-racines des potagers et gibier des forêts du Saint-Maurice.",
       "tools": "Haches d'abattage, pelles et pics en fer forgé, soufflets en cuir renforcé, moules en sable fin argileux.",
       "transport": "Chariots à traction bovine, chalands fluviaux sur le Saint-Maurice et canots pour le transport du charbon.",
       "discoveries": "Mise en service industriel d'un haut fourneau alimenté par l'énergie hydraulique et le minerai des grèves.",
@@ -4803,7 +4803,7 @@ window.PLACE_ERA_BANK_CODEX = {
       "housing": "Iglous en dôme de neige pour l'hiver nomade et qarmaqs semi-souterrains à ossature de fanons de baleine.",
       "food": "Viande de phoque, de narval, de caribou et poissons de mer consommés crus, séchés ou bouillis.",
       "tools": "Couteaux à neige en os de baleine, lampes en stéatite (qulliq), arcs composites et harpons à tête détachable.",
-      "transport": "Kajaks, grands curraghs (umiaks), traîneaux en os et bois tirés par des attelages de chiens inuits.",
+      "transport": "Kajaks, grands grands bateaux en peau de phoque (umiaq), traîneaux en os et bois tirés par des attelages de chiens inuits.",
       "discoveries": "Ingénierie thermique du dôme d'iglou et système de sas en tunnel pour piéger le froid.",
       "notables": "Culture thuléenne et ancêtres des Inuits de l'Arctique central.",
       "economy": "Chasse aux mammifères marins et terrestres sur la banquise dans des conditions climatiques extrêmes.",
@@ -5042,7 +5042,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "daily": {
       "housing": "Maisons rondes ou rectangulaires en pierre sèche liées à la boue, coiffées de toits de chaume de ichu.",
       "food": "Pommes de terre lyophilisées (chuño), maïs séché, quinoa en potage et viande de lama séchée (ch'arki).",
-      "tools": "Galets en pierre, maillets en bois, fibres végétales de q'oya et sacs en tissage de laine d'alpagua.",
+      "tools": "Galets en pierre, maillets en bois, fibres végétales de q'oya et sacs en tissage de laine d'alpaga.",
       "transport": "Marche à pied sur les sentiers de montagne en escaliers et caravanes de lamas de pack.",
       "discoveries": "Technique ancestrale de pont suspendu entièrement végétal renouvelé chaque année par la communauté.",
       "notables": "Le maître-pontonnier chakaruwak et les anciens dépositaires des savoirs rituels quechuas.",
@@ -5050,7 +5050,7 @@ window.PLACE_ERA_BANK_CODEX = {
       "pleasures": "Offrandes rituelles à la Terre-Mère (Pachamama), chants collectifs et mastication partagée de feuilles de coca."
     },
     "strataText": "Maîtres-pontonniers chakaruwak (Anciens dirigeant les rituels et coordonnant la pose et la tension des grands câbles de fibres.) ; Femmes quechuas (Artisanes récoltant, battant au galet et filant les brins d'herbe sauvage q’oya pour les transformer en cordes.) ; Hommes tisseurs (Villageois assemblant et tressant les câbles porteurs et les garde-corps suspendus au-dessus du vide.) ; Caravaniers de lamas (Voyageurs transportant les charges le long du réseau routier impérial du Qhapaq Ñan.)",
-    "tools": "Galets en pierre, maillets en bois, fibres végétales de q'oya et sacs en tissage de laine d'alpagua.",
+    "tools": "Galets en pierre, maillets en bois, fibres végétales de q'oya et sacs en tissage de laine d'alpaga.",
     "forbidden": "Sans câble en acier, sans boulon métallique, sans pilier en béton, sans cheval ni charrette à roues à l'époque inca.",
     "sources": "Patrimoine culturel immatériel UNESCO"
   },
@@ -5144,7 +5144,7 @@ window.PLACE_ERA_BANK_CODEX = {
     "strata": [
       {
         "role": "Bâtisseurs et artisans",
-        "detail": "Charpentiers et menuisiers locaux élevant les fermes carrées en bois équri de l'établissement Elgin."
+        "detail": "Charpentiers et menuisiers locaux élevant les fermes carrées en bois équarri de l'établissement Elgin."
       },
       {
         "role": "Figures et dirigeants",
@@ -5160,7 +5160,7 @@ window.PLACE_ERA_BANK_CODEX = {
       }
     ],
     "daily": {
-      "housing": "Maisons pionnières en bois équri, chauffées par des poêles en fonte au bois.",
+      "housing": "Maisons pionnières en bois équarri, chauffées par des poêles en fonte au bois.",
       "food": "Cultures locales de blé et maïs, potagers familiaux, gibier et porc fumé.",
       "tools": "Scies à main, haches en acier forgé, lanternes à huile et barques en bois.",
       "transport": "Marche nocturne, barques à avirons sur la rivière Détroit et chariots tirés par des chevaux.",
@@ -5169,7 +5169,7 @@ window.PLACE_ERA_BANK_CODEX = {
       "economy": "Agriculture de subsistance et commerce de bois d'œuvre vers les marchés voisins.",
       "pleasures": "Chants communautaires, offices religieux dominicaux et célébrations autour de la cloche de liberté."
     },
-    "strataText": "Bâtisseurs et artisans (Charpentiers et menuisiers locaux élevant les fermes carrées en bois équri de l'établissement Elgin.) ; Figures et dirigeants (Harriet Tubman guidant les fugitifs et Mary Ann Shadd Cary maniant la presse d'imprimerie pour l'émancipation.) ; Femmes et familles (Mères cultivant les parcelles modèles et veillant à l'instruction des enfants autour de la cloche de liberté.) ; Jeunes et apprentis (Écoliers assidus sur les bancs de l'école renommée de Buxton, formés aux métiers de la terre et de l'artisanat.)",
+    "strataText": "Bâtisseurs et artisans (Charpentiers et menuisiers locaux élevant les fermes carrées en bois équarri de l'établissement Elgin.) ; Figures et dirigeants (Harriet Tubman guidant les fugitifs et Mary Ann Shadd Cary maniant la presse d'imprimerie pour l'émancipation.) ; Femmes et familles (Mères cultivant les parcelles modèles et veillant à l'instruction des enfants autour de la cloche de liberté.) ; Jeunes et apprentis (Écoliers assidus sur les bancs de l'école renommée de Buxton, formés aux métiers de la terre et de l'artisanat.)",
     "tools": "Scies à main, haches en acier forgé, lanternes à huile et barques en bois.",
     "forbidden": "Sans smartphone, sans LED, sans plastique moderne, sans vêtement fluo contemporain et sans véhicule postérieur à 1865.",
     "sources": "Archives historiques · Parcs Canada"

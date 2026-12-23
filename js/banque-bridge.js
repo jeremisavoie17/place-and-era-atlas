@@ -4762,8 +4762,8 @@ const BANQUE_SUJETS = [
     "site": "Ancoats (Manchester) & canaux",
     "mapPlan": "Bassin houiller anglais → vallée de la Derwent → filatures hydrauliques de Manchester",
     "howTo": "Filatures en brique, machine a vapeur de Watt, metiers a courroies, canal | ZERO modern trucks, ZERO LED lights",
-    "lat": 53.111,
-    "lon": -1.556,
+    "lat": 53.4842,
+    "lon": -2.2269,
     "linkedPlaceId": "banque-s-27",
     "baseHearts": 24,
     "titleEn": "Industrial Revolution",
@@ -4906,8 +4906,8 @@ const BANQUE_SUJETS = [
     "site": "Gare de Shimbashi & Tomioka",
     "mapPlan": "Situer le Japon et le lieu si un exemple local est documenté.",
     "howTo": "Gare en pierre de Shimbashi 1872, filature bois-brique de Tomioka, kimonos et redingotes | ZERO skyscrapers, ZERO cars",
-    "lat": 35.676,
-    "lon": 139.65,
+    "lat": 36.2556,
+    "lon": 138.8878,
     "linkedPlaceId": "banque-s-28",
     "baseHearts": 24,
     "titleEn": "Meiji Restoration",
@@ -5049,8 +5049,8 @@ const BANQUE_SUJETS = [
     "site": "Citadelle Laferrière (900 m)",
     "mapPlan": "Île d'Hispaniola → plaine sucrière du Nord de Saint-Domingue → forteresse de la Crête-à-Pierrot",
     "howTo": "Moulins a canne en pierre, chantier de la Citadelle Laferriere a 900 m, canons bronze | ZERO graphic violence, ZERO modern vehicles",
-    "lat": 19.759,
-    "lon": -72.204,
+    "lat": 19.5736,
+    "lon": -72.2439,
     "linkedPlaceId": "banque-s-29",
     "baseHearts": 24,
     "titleEn": "Haitian Revolution",
@@ -5659,8 +5659,8 @@ const BANQUE_SUJETS = [
     "site": "Marais de Guérande",
     "mapPlan": "Frontières fiscales de la France d'Ancien Régime (pays de grande gabelle vs pays rédimés)",
     "howTo": "Oeillets d'argile, las en bois, gabelle | ZERO tractors, ZERO plastic",
-    "lat": 47.033,
-    "lon": 5.778,
+    "lat": 47.3039,
+    "lon": -2.4519,
     "linkedPlaceId": "banque-s-33",
     "baseHearts": 24,
     "titleEn": "Salt as a Strategic Resource",
@@ -5799,8 +5799,8 @@ const BANQUE_SUJETS = [
     "site": "Arsenal de Rochefort",
     "mapPlan": "Massif central (chênes de Tronçais) → rivières flottables → arsenaux atlantiques de Brest et Rochefort",
     "howTo": "Chenes royaux, sciage de long, cale seche | ZERO chainsaws, ZERO steel",
-    "lat": 46.65,
-    "lon": 2.7,
+    "lat": 45.9389,
+    "lon": -0.9558,
     "linkedPlaceId": "banque-s-34",
     "baseHearts": 24,
     "titleEn": "The Timber of the Great Fleets",
@@ -5939,8 +5939,8 @@ const BANQUE_SUJETS = [
     "site": "Enkomi, Chypre",
     "mapPlan": "Méditerranée orientale → Chypre (lingots de cuivre) et Taurus / Afghanistan (étain) → fonderies",
     "howTo": "Lingots peau de boeuf, soufflets d'argile, steatite | ZERO iron, ZERO steel",
-    "lat": 36.132,
-    "lon": 29.688,
+    "lat": 35.1661,
+    "lon": 33.87,
     "linkedPlaceId": "banque-s-35",
     "baseHearts": 24,
     "titleEn": "Copper, Tin, and the Bronze Age",
@@ -6083,8 +6083,8 @@ const BANQUE_SUJETS = [
     "site": "Hattusa, Anatolie",
     "mapPlan": "Caucase méridional et Anatolie → diffusion vers l'Égée et l'Europe centrale",
     "howTo": "Bas-fourneau en argile, loupe de fer, soufflets de cuir | ZERO modern factory, ZERO coal",
-    "lat": 40.8,
-    "lon": 38.4,
+    "lat": 40.0197,
+    "lon": 34.6153,
     "linkedPlaceId": "banque-s-36",
     "baseHearts": 24,
     "titleEn": "Iron and Societies",
@@ -6652,8 +6652,8 @@ const BANQUE_SUJETS = [
     "site": "Calicut (Kozhikode) & Ternate",
     "mapPlan": "Océan Indien → détroit de Malacca → îles Moluques de la muscade → côte de Malabar",
     "howTo": "Poivre, girofle et muscade seches sur nattes, boutres cousus dhows | ZERO modern ships, ZERO plastic",
-    "lat": -4.525,
-    "lon": 129.898,
+    "lat": 11.2488,
+    "lon": 75.7804,
     "linkedPlaceId": "banque-s-40",
     "baseHearts": 24,
     "titleEn": "The Spice Trade",
@@ -7647,8 +7647,8 @@ const BANQUE_SUJETS = [
     "site": "Académie & caldeira de Théra",
     "mapPlan": "Bassin méditerranéen → colonnes d'Héraclès → océan Atlantique mythique",
     "howTo": "Rouleaux du Timée, loges à trières du Pirée, maisons d'Akrotiri sous ponce | ZERO sci-fi crystals, ZERO underwater domes, ZERO modern boats",
-    "lat": 35.95,
-    "lon": -5.6,
+    "lat": 36.3517,
+    "lon": 25.4034,
     "linkedPlaceId": "banque-s-47",
     "baseHearts": 24,
     "titleEn": "Atlantis",
@@ -8462,8 +8462,8 @@ const BANQUE_SUJETS = [
     "site": "Fours et fonderies d'Athènes",
     "mapPlan": "Monde grec antique → limites sauvages du Caucase où le Titan est enchaîné",
     "howTo": "Tige creuse de férule narthex, four de bronzier, soufflets en cuir, four à céramique | ZERO sci-fi magic fire, ZERO modern welding or tools",
-    "lat": 43.35,
-    "lon": 42.439,
+    "lat": 37.9783,
+    "lon": 23.7186,
     "linkedPlaceId": "banque-s-52",
     "baseHearts": 24,
     "titleEn": "Prometheus and Fire",
@@ -10362,8 +10362,8 @@ const BANQUE_SUJETS = [
     "site": "Maisons à colombages d'Allemagne et d'Angleterre, Moyen Âge et XIXe siècle",
     "mapPlan": "Bassins forestiers d'Europe du Nord → villes médiévales et faubourgs",
     "howTo": "Bilan thermique d'un foyer : rendement de 10 % d'une cheminée ouverte médiévale exigeant 15 à 20 stères de bois par an vs introduction des poêles en faïence fermés",
-    "lat": 51.507,
-    "lon": -0.127,
+    "lat": 49.3772,
+    "lon": 10.1789,
     "linkedPlaceId": "banque-s-65",
     "baseHearts": 24,
     "titleEn": "Heating",
@@ -10633,8 +10633,8 @@ const BANQUE_SUJETS = [
     "site": "Thermes d'Ostie & lavoirs",
     "mapPlan": "Réseau des aqueducs de Rome antique vs réseau de fontaines publiques du Paris de 1850",
     "howTo": "Hypocauste en briques, strigiles de bronze, cuvier de lessive a la cendre | ZERO chrome faucets, ZERO plastic",
-    "lat": 41.879,
-    "lon": 12.492,
+    "lat": 41.7558,
+    "lon": 12.2917,
     "linkedPlaceId": "banque-s-67",
     "baseHearts": 24,
     "titleEn": "Hygiene",
@@ -24162,7 +24162,7 @@ const EXTRA_PLACES = [
       "atmosphere": "Suivre le parcours d’un bâtiment sur trois plans datés et comparer les usages.",
       "quote": {
         "text": "La laïcisation forcée et la reconversion des édifices religieux orthodoxes en régime soviétique.",
-        "author": "Militants de la Ligue des athlètes militants et cadres locaux du…",
+        "author": "Militants de la Ligue des athées militants et cadres locaux du…",
         "source": "Corpus documentaire (Russian Orthodox architecture)",
         "year": "URSS, Moscou & villages russes · 1925-1988"
       },
@@ -24208,7 +24208,7 @@ const EXTRA_PLACES = [
       "atmosphere": "Traditional wooden peasant huts for the rural population, standardized communal apartments in the city.",
       "quote": {
         "text": "Forced secularization and the repurposing of Orthodox religious buildings under the Soviet regime.",
-        "author": "Militants de la Ligue des athlètes militants et cadres locaux du…",
+        "author": "Militants de la Ligue des athées militants et cadres locaux du…",
         "source": "Corpus documentaire (Russian Orthodox architecture)",
         "year": "USSR, 1925-1988"
       },
@@ -27893,7 +27893,7 @@ const EXTRA_PLACES = [
       "atmosphere": "Suivre le poivre à travers ports, intermédiaires et cartes saisonnières.",
       "quote": {
         "text": "Le carrefour des épices : l'apogée du commerce maritime entre Orient et Occident.",
-        "author": "Marchands arabes et navigateurs vénitiens",
+        "author": "Marchands arabes et navigateurs portugais",
         "source": "Corpus documentaire (Spice trade)",
         "year": "Calicut, Inde · v. 1500"
       },
@@ -27939,7 +27939,7 @@ const EXTRA_PLACES = [
       "atmosphere": "Squared timber houses, dressed stone, and tiled roofs.",
       "quote": {
         "text": "The Crossroads of Spices: The Peak of Maritime Trade Between East and West.",
-        "author": "Marchands arabes et navigateurs vénitiens",
+        "author": "Marchands arabes et navigateurs portugais",
         "source": "Corpus documentaire (Spice trade)",
         "year": "Kerala, Moluccas & Venice, c. 1500"
       },
@@ -28800,7 +28800,7 @@ const EXTRA_PLACES = [
             "Des instruments laser de nivellement topographique"
           ],
           "answer": 1,
-          "explanation": "Savoir-faire matériel vérifié (S-44) : Lames et ciseaux en bronze coulé, percuteurs en dolérite, poinçons en os et tablettes d'argile crue. (Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.)."
+          "explanation": "Savoir-faire matériel vérifié (S-44) : Lames et ciseaux en bronze coulé, percuteurs en dolérite, poinçons en os et tablettes d'argile crue. (Sans outil ou arme en fer/acier moderne, sans étrier, sans casque corinthien classique ni armure de fer à l'âge du Bronze, sans béton moderne.)."
         }
       ]
     },
@@ -29018,7 +29018,7 @@ const EXTRA_PLACES = [
             "Des instruments laser de nivellement topographique"
           ],
           "answer": 1,
-          "explanation": "Savoir-faire matériel vérifié (S-45) : Couteaux et haches en bronze coulé, meules en grès, poinçons en bronze et en os. (Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.)."
+          "explanation": "Savoir-faire matériel vérifié (S-45) : Couteaux et haches en bronze coulé, meules en grès, poinçons en bronze et en os. (Sans outil ou arme en fer/acier moderne, sans étrier, sans casque corinthien classique ni armure de fer à l'âge du Bronze, sans béton moderne.)."
         }
       ]
     },
@@ -29239,7 +29239,7 @@ const EXTRA_PLACES = [
             "Des instruments laser de nivellement topographique"
           ],
           "answer": 1,
-          "explanation": "Savoir-faire matériel vérifié (S-46) : Lames en bronze, doubles haches (labrys) rituelles, stylets pour tablettes d'argile en linéaire A. (Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.)."
+          "explanation": "Savoir-faire matériel vérifié (S-46) : Lames en bronze, doubles haches (labrys) rituelles, stylets pour tablettes d'argile en linéaire A. (Sans outil ou arme en fer/acier moderne, sans étrier, sans casque corinthien classique ni armure de fer à l'âge du Bronze, sans béton moderne.)."
         }
       ]
     },
@@ -29455,12 +29455,12 @@ const EXTRA_PLACES = [
           "q": "Quels outils et matériaux authentiques étaient réellement mobilisés sur place à cette époque ?",
           "options": [
             "Des excavatrices hydrauliques et polymères industriels",
-            "CCalames en roseau, rouleaux de papyrus, ciseaux de fer forgé ancien, scies et marteaux.",
+            "Calames en roseau, rouleaux de papyrus, ciseaux de fer forgé ancien, scies et marteaux.",
             "Des grues motorisées à diesel et câbles synthétiques",
             "Des instruments laser de nivellement topographique"
           ],
           "answer": 1,
-          "explanation": "Savoir-faire matériel vérifié (S-47) : CCalames en roseau, rouleaux de papyrus, ciseaux de fer forgé ancien, scies et marteaux. (Sans outil ou arme en fer/acier moderne, sans étrier, sans esclave fouetté caricatural à Gizeh, sans béton moderne.)."
+          "explanation": "Savoir-faire matériel vérifié (S-47) : Calames en roseau, rouleaux de papyrus, ciseaux de fer forgé ancien, scies et marteaux. (Sans outil ou arme en fer/acier moderne, sans étrier, sans casque corinthien classique ni armure de fer à l'âge du Bronze, sans béton moderne.)."
         }
       ]
     },
@@ -29893,12 +29893,12 @@ const EXTRA_PLACES = [
           "q": "Quels outils et matériaux authentiques étaient réellement mobilisés sur place à cette époque ?",
           "options": [
             "Des excavatrices hydrauliques et polymères industriels",
-            "Ciseaux de fer, pointerolles, grues en bois à poufles et maillets de bois dur.",
+            "Ciseaux de fer, pointerolles, grues en bois à moufles et maillets de bois dur.",
             "Des grues motorisées à diesel et câbles synthétiques",
             "Des instruments laser de nivellement topographique"
           ],
           "answer": 1,
-          "explanation": "Savoir-faire matériel vérifié (S-49) : Ciseaux de fer, pointerolles, grues en bois à poufles et maillets de bois dur. (Sans dieux lumineux de type super-héros sortis de fictions modernes. Sans randonneurs contemporains équipés de vestes en gore-tex ou de chaussures de marche modernes. Sans câbles de téléphérique ni infrastructures métalliques actuelles sur les sommets.)."
+          "explanation": "Savoir-faire matériel vérifié (S-49) : Ciseaux de fer, pointerolles, grues en bois à moufles et maillets de bois dur. (Sans dieux lumineux de type super-héros sortis de fictions modernes. Sans randonneurs contemporains équipés de vestes en gore-tex ou de chaussures de marche modernes. Sans câbles de téléphérique ni infrastructures métalliques actuelles sur les sommets.)."
         }
       ]
     },
@@ -32396,7 +32396,7 @@ const EXTRA_PLACES = [
       "context": "Visant droit à la groma, les légions creusent une tranchée drainante remplie de quatre couches compactées de pierres plates, de graviers liés à la chaux et de dalles bombées qui chassent la pluie vers les fossés.",
       "atmosphere": "Dès le quatrième siècle avant notre ère avec la Via Appia, Rome tisse un réseau de quatre-vingt mille kilomètres de grandes voies pavées reliant provinces, ports et garnisons.",
       "quote": {
-        "text": "La maîtrise géométrique et technique du réseau viare romain",
+        "text": "La maîtrise géométrique et technique du réseau viaire romain",
         "author": "Appius Claudius Caecus, magistrats bâtisseurs, ingénieurs militaires",
         "source": "Corpus documentaire (Voie romaine)",
         "year": "Italie romaine · République et Empire"
@@ -33768,13 +33768,13 @@ const EXTRA_PLACES = [
         {
           "q": "Quelle prouesse ou innovation caractérise particulièrement Hygiène (Ostie romaine & Europe · v. 120 et v. 1650) ?",
           "options": [
-            "Architecture de l'hypocauste à circulation de air chaud sous le sol et gestion des grands bassins étanches.",
+            "Architecture de l'hypocauste à circulation d'air chaud sous le sol et gestion des grands bassins étanches.",
             "L’usage précoce de turbines hydroélectriques en acier soudé",
             "L’importation massive de béton armé préfabriqué par voie ferrée",
             "Une automatisation électronique pilotée à distance"
           ],
           "answer": 0,
-          "explanation": "À Thermes d'Ostie & lavoirs, les archives attestent : Architecture de l'hypocauste à circulation de air chaud sous le sol et gestion des grands bassins étanches."
+          "explanation": "À Thermes d'Ostie & lavoirs, les archives attestent : Architecture de l'hypocauste à circulation d'air chaud sous le sol et gestion des grands bassins étanches."
         },
         {
           "q": "Quels outils et matériaux authentiques étaient réellement mobilisés sur place à cette époque ?",
@@ -40859,12 +40859,12 @@ const EXTRA_PLACES = [
           "q": "Quels outils et matériaux authentiques étaient réellement mobilisés sur place à cette époque ?",
           "options": [
             "Des excavatrices hydrauliques et polymères industriels",
-            "Galets en pierre, maillets en bois, fibres végétales de q'oya et sacs en tissage de laine d'alpagua.",
+            "Galets en pierre, maillets en bois, fibres végétales de q'oya et sacs en tissage de laine d'alpaga.",
             "Des grues motorisées à diesel et câbles synthétiques",
             "Des instruments laser de nivellement topographique"
           ],
           "answer": 1,
-          "explanation": "Savoir-faire matériel vérifié (S-104) : Galets en pierre, maillets en bois, fibres végétales de q'oya et sacs en tissage de laine d'alpagua. (Sans câble en acier, sans boulon métallique, sans pilier en béton, sans cheval ni charrette à roues à l'époque inca.)."
+          "explanation": "Savoir-faire matériel vérifié (S-104) : Galets en pierre, maillets en bois, fibres végétales de q'oya et sacs en tissage de laine d'alpaga. (Sans câble en acier, sans boulon métallique, sans pilier en béton, sans cheval ni charrette à roues à l'époque inca.)."
         }
       ]
     },
@@ -42910,8 +42910,8 @@ const EXTRA_PLACES = [
     "eraKey": "renaissance",
     "themeKey": "turning",
     "year": 1534,
-    "lat": 25.0,
-    "lon": 15.0,
+    "lat": 48.8315,
+    "lon": -64.4819,
     "unesco": "Archive Vérifiée",
     "baseHearts": 28,
     "keywords": "s-114 gaspé & baie des chaleurs 1534 · la rencontre de donnacona et cartier gaspé (honguedo) & baie des chaleurs baie des chaleurs & pointe de penouille (gaspé) · été 1534 gaspé & chaleur bay 1534 · the encounter between donnacona and cartier",
@@ -43020,8 +43020,8 @@ const EXTRA_PLACES = [
     "eraKey": "renaissance",
     "themeKey": "turning",
     "year": 1752,
-    "lat": 25.0,
-    "lon": 15.0,
+    "lat": 45.9636,
+    "lon": -66.6431,
     "unesco": "Archive Vérifiée",
     "baseHearts": 29,
     "keywords": "s-115 traités de paix et d’amitié (1725–1779) · diplomatie wampum en wolastokuk et mi’kma’ki fleuve wolastoq (saint-jean), annapolis royal & halifax wolastokuk, peskotomuhkatik & mi’kma’ki (maritimes) · 1725–1779 peace and friendship treaties (1725–1779) · wampum diplomacy in wolastokuk and mi’kma’ki",
@@ -43130,8 +43130,8 @@ const EXTRA_PLACES = [
     "eraKey": "renaissance",
     "themeKey": "turning",
     "year": 1864,
-    "lat": 25.0,
-    "lon": 15.0,
+    "lat": 46.235,
+    "lon": -63.1261,
     "unesco": "Archive Canadienne",
     "baseHearts": 30,
     "keywords": "s-116 confédération canadienne (1864–1867) · de charlottetown à l’union fédérale province house (charlottetown), québec & colline du parlement (ottawa) charlottetown, québec & ottawa · 1864–1867 canadian confederation (1864–1867) · from charlottetown to federal union",
@@ -43239,8 +43239,8 @@ const EXTRA_PLACES = [
     "eraKey": "renaissance",
     "themeKey": "turning",
     "year": 1881,
-    "lat": 25.0,
-    "lon": 15.0,
+    "lat": 45.9984,
+    "lon": -64.5539,
     "unesco": "Archive Canadienne",
     "baseHearts": 16,
     "keywords": "s-117 memramcook 1881 · la première convention nationale et la renaissance acadienne collège saint-joseph, memramcook, nouveau-brunswick vallée de memramcook, nouveau-brunswick · 20–21 juillet 1881 memramcook 1881: the first national convention and the acadian renaissance",
