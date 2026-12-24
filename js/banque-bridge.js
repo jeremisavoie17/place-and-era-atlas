@@ -44539,7 +44539,7 @@ renderFilterPills = window.renderFilterPills = function renderFilterPillsBanque(
     renaissance: { roman: lang === 'fr' ? 'ÈRE III' : 'ERA III', spanFr: 'XVIe – XIXe siècle', spanEn: '16th – 19th Century' }
   };
   const eraBar = document.getElementById('eraPillsBar');
-  if (eraBar) {
+  if (eraBar && !window.PE_CUSTOM_ERAS_AMBIANCE) {
     const eras = UI_STRINGS[lang].eras;
     eraBar.innerHTML = ['all', 'neolithic', 'medieval', 'renaissance'].map(k => {
       const active = activeEra === k;

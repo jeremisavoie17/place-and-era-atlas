@@ -2566,3 +2566,10 @@ header#erasSection #eraPillsBar .pe-vcard .pe-vshade {
   gap: 10px !important;
 }
 /* === PE_QUIZ_AND_GEARS_FINAL_V39_END === */
+
+/*PE_ERA_COMPACT_V20*/ header#erasSection .pe-eras-sky-canvas { bottom: 115px !important; }
+header#erasSection #eraPillsBar .pe-vcard.pe-era-compact { aspect-ratio: 4 / 4.5 !important; min-height: 255px !important; max-height: 305px !important; }
+header#erasSection #eraPillsBar .pe-vcard.pe-era-compact .pe-vshade {
+  background: linear-gradient(180deg, rgba(8,5,3,.04) 0%, rgba(8,5,3,.05) 46%, rgba(9,6,4,.74) 76%, rgba(6,4,2,.95) 100%) !important; }
+header#erasSection #eraPillsBar .pe-vcard.pe-era-compact .pe-era-dates {
+  display:block!important; font:700 10px/1.2 Cinzel,Georgia,serif; letter-spacing:.14em; text-transform:uppercase; color:#dfc17b; margin-bottom:4px; }

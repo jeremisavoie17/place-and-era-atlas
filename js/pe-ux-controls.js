@@ -79,30 +79,28 @@
   var invFallbackRe  = /invent|m[\u00e9e]can|horlog|automate|imprim|gutenberg|aqueduc|qanat|moulin|pont|[\u00e9e]gout|bazalgette|kl[\u00e9e]rot|cun[\u00e9e]iforme|irrigation|chinampa|chauffage|[\u00e9e]clairage|hypocauste/i;
   var lostFallbackRe = /abandon|fant[\u00f4o]me|oubli|englouti|ruine|souterrain|craco|hashima|pripiat|kolmanskop|centralia|tyneham|t[\u00e9e]vennec|\bani\b|nan madol|cahokia|derinkuyu|skara brae|pomp[\u00e9e]i/i;
 
+  function peEpHref(ep, e) {
+    var m = window.PE_ESCALE_SLUGS || {}, cu = String((ep && (ep.code || ep.id)) || '').toUpperCase();
+    var s = (ep && m[ep.placeId]) || m[cu] || (ep && m[ep.slug]) || (ep && ep.slug) || '';
+    return s ? ('escales/' + s + '/' + (e ? '?lang=en' : '')) : '#manuscriptSection';
+  }
+  function peGoEp(idx) { var E = window.PE_LATEST_EPISODES || []; if (E[idx]) location.href = peEpHref(E[idx], isEn()); }
+  window.peOpenEpisode = peGoEp;
   window.peBuildEpisodeCardHtml = function (ep, idx, e) {
-    var t = (e && ep.titleEn) ? ep.titleEn : ep.titleFr;
-    var b = (e && ep.badgeEn) ? ep.badgeEn : ep.badgeFr;
-    var p = (e && ep.placeEn) ? ep.placeEn : ep.placeFr;
-    var d = (e && ep.descEn)  ? ep.descEn  : ep.descFr;
-    var c1 = 'px-2.5 py-1 rounded bg-[#140d08]/92 border border-[#dfc17b]/45 font-engraved text-[10px] uppercase tracking-widest text-[#f6e0b3] truncate max-w-[74%]';
-    var c2 = 'px-2 py-0.5 rounded bg-[#140d08]/88 border border-[#dfc17b]/40 font-engraved text-[10px] font-bold text-[#dfc17b]';
-    var c3 = 'w-14 h-14 rounded-full bg-[#140d08]/82 border-2 border-[#dfc17b] flex items-center justify-center text-[#fbf4e4] text-xl shadow-xl group-hover:scale-110 group-hover:bg-[#8b261d] transition-all';
-
-    return '<article onclick="peOpenEpisode(' + idx + ')" class="pe-vcard group cursor-pointer">'
-      + '<img src="' + MS + ep.poster + '" alt="' + esc(t) + '" class="pe-vmedia" loading="lazy" />'
-      + '<div class="pe-vshade"></div>'
-      + '<div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2 z-10">'
-        + '<span class="' + c1 + '">' + esc(b) + '</span>'
-        + '<span class="' + c2 + '">' + esc(ep.dur || '01:20') + '</span>'
-      + '</div>'
-      + '<div class="absolute inset-0 flex items-center justify-center z-10 pointer-events-none"><div class="' + c3 + '">\u25b6</div></div>'
+    var t = (e && ep.titleEn) ? ep.titleEn : ep.titleFr, b = (e && ep.badgeEn) ? ep.badgeEn : ep.badgeFr;
+    var p = (e && ep.placeEn) ? ep.placeEn : ep.placeFr, d = (e && ep.descEn) ? ep.descEn : ep.descFr;
+    var c1 = 'px-2.5 py-1 rounded bg-[#140d08]/90 border border-[#dfc17b]/45 font-engraved ' +
+      'text-[10px] uppercase tracking-widest text-[#f6e0b3] truncate max-w-[88%]';
+    return '<a href="' + esc(peEpHref(ep, e)) + '" class="pe-vcard group block no-underline cursor-pointer">'
+      + '<img src="' + MS + ep.poster + '" alt="' + esc(t) + '" class="pe-vmedia group-hover:scale-[1.04] transition-transform duration-500" loading="lazy" />'
+      + '<div class="pe-vshade"></div><div class="absolute top-3.5 left-3.5 right-3.5 flex items-center z-10">'
+      + '<span class="' + c1 + '">' + esc(b) + '</span></div>'
       + '<div class="absolute bottom-0 left-0 right-0 p-4 sm:p-5 space-y-1.5 z-10">'
-        + '<div class="font-engraved text-[10.5px] uppercase tracking-[0.16em] text-[#dfc17b] font-bold truncate">' + esc(p) + ' \u00b7 ' + fmtYr(ep.year || 1550, e) + '</div>'
-        + '<h3 class="font-editorial text-lg sm:text-xl font-bold text-[#fffaf0] leading-snug line-clamp-2">' + esc(t) + '</h3>'
-        + '<p class="text-xs text-[#e8dac2] line-clamp-2">' + esc(d) + '</p>'
-      + '</div></article>';
+      + '<div class="font-engraved text-[10.5px] uppercase tracking-[0.16em] text-[#dfc17b] font-bold truncate">'
+      + esc(p) + ' \u00b7 ' + fmtYr(ep.year || 1550, e) + '</div>'
+      + '<h3 class="font-editorial text-lg sm:text-xl font-bold text-[#fffaf0] group-hover:text-[#f5da93] leading-snug line-clamp-2">'
+      + esc(t) + '</h3><p class="text-xs text-[#e8dac2] line-clamp-2">' + esc(d) + '</p></div></a>';
   };
-
   function buildAllRailsData() {
     var E = Array.isArray(window.PE_LATEST_EPISODES) ? window.PE_LATEST_EPISODES : [];
     var used = {};
@@ -224,7 +222,16 @@
     if (ms) ms.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
 
-  window.peSurpriseChronicle = function () {
+  window.peSurpriseChronicle = function (inBook) {
+    if (!inBook) {
+      var m = window.PE_ESCALE_SLUGS || {}, slugs = [];
+      Object.keys(m).forEach(function (k) { if (m[k] && slugs.indexOf(m[k]) < 0) slugs.push(m[k]); });
+      if (slugs.length) {
+        var poolS = slugs.filter(function (s) { return s !== lastSurpriseId; }), arr = poolS.length ? poolS : slugs;
+        var pickS = arr[Math.floor(Math.random() * arr.length)]; lastSurpriseId = pickS;
+        window.location.href = 'escales/' + pickS + '/' + (isEn() ? '?lang=en' : ''); return;
+      }
+    }
     var P = (typeof PLACES !== 'undefined' && Array.isArray(PLACES)) ? PLACES : (window.PLACES || []);
     if (!P.length) return;
     var cur = (typeof selectedPlaceId !== 'undefined') ? selectedPlaceId : window.selectedPlaceId;
@@ -287,7 +294,7 @@
     }
   };
 
-  function bootAll() {
+  function bootAll() { window.peOpenEpisode = peGoEp;
     injectUxStyles();
     wireGoogleEarthButtons();
     var ok = window.peRenderAllThematicRails();

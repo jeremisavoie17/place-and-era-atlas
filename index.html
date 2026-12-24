@@ -35,8 +35,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cinzel:wght@600;700;800;900&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=block" rel="stylesheet" />
 
   <!-- Feuille de style séparée -->
-  <link rel="stylesheet" href="css/styles.css?v=20261221224551" />
-<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261221194815" /><!--PE_CSS_END-->
+  <link rel="stylesheet" href="css/styles.css?v=20261223221122" />
+<!--PE_CSS_START--><link rel="stylesheet" href="css/quiz-episodes.css?v=20261223221122" /><!--PE_CSS_END-->
 
 <style id="pe-ux-carousel-earth">
 .pe-latest-wrap{position:relative;display:flex;align-items:center;gap:8px}
@@ -90,11 +90,8 @@
         <span id="uiHeaderSubtitle" class="hidden sm:block text-sm text-[#dfc17b] italic font-editorial tracking-wide">Un lieu · Une époque · Une trace</span>
       </div>
       <div class="flex items-center gap-4 sm:gap-6">
-            <a href="#erasSection" class="hidden md:inline-block font-engraved text-[11px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavErasText">Époques</span></a>
-            <a href="#canadaEpisodesSection" class="hidden md:inline-block font-engraved text-[11px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavCollectionsText">Collections</span></a>
-            <a href="#manuscriptSection" class="hidden md:inline-block font-engraved text-[11px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavManuscriptText">Le Manuscrit</span></a>
             <a href="#interactiveQuizSection" class="hidden md:inline-block font-engraved text-[11px] uppercase tracking-[0.2em] text-[#f5ecdc] hover:text-[#dfc17b] transition-colors"><span id="uiNavQuizText">Quiz</span></a>
-            <button type="button" onclick="peSurpriseChronicle()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#17110b]/85 hover:bg-[#8b261d] border border-[#dfc17b]/55 font-engraved text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#f6e0b3] hover:text-[#fffaf0] transition-all cursor-pointer shadow-md" title="Ouvrir une escale vérifiée au hasard dans le Grand Manuscrit">
+            <button type="button" onclick="peSurpriseChronicle()" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#17110b]/85 hover:bg-[#8b261d] border border-[#dfc17b]/55 font-engraved text-[10.5px] font-bold uppercase tracking-[0.16em] text-[#f6e0b3] hover:text-[#fffaf0] transition-all cursor-pointer shadow-md" title="Explorer une escale au hasard">
               <span>✦</span><span id="uiNavSurpriseText">Escale Surprise</span>
             </button>
             <div class="inline-flex rounded bg-[#0c0806]/90 p-0.5 border border-[#dfc17b]/50 shadow-md" role="group">
@@ -112,7 +109,7 @@
           <span class="ornament-line"></span>
         </div>
         <h1 class="pe-hero-roman-title text-5xl sm:text-7xl lg:text-[80px] tracking-[0.24em] leading-none m-0">PLACE &amp; ERA</h1>
-        <p id="uiTagline" class="font-editorial italic text-xl sm:text-[24px] text-[#f6efe2] leading-[1.45] max-w-2xl mx-auto m-0">Explorez les lieux où le génie humain et la vie quotidienne ont façonné le monde.</p>
+        <p id="uiTagline" class="font-editorial italic text-xl sm:text-[24px] text-[#f6efe2] leading-[1.45] max-w-2xl mx-auto m-0">Voyagez dans les lieux et les instants qui ont façonné notre monde.</p>
       </div>
 
       <div class="pe-eras-cards-stage relative z-20 max-w-7xl mx-auto w-full px-4 sm:px-8 space-y-3.5">
@@ -204,7 +201,7 @@
             <div id="pascalinePlateWrap" class="pascaline-wrap pe-bare-pascaline select-none" title="Faites tourner les rouleaux pour explorer une année">
               <img src="assets/pascaline-plate.webp" alt="Mécanisme chronologique" class="w-full h-auto block pointer-events-none" />
             </div>
-            <button type="button" id="pePascalineSurpriseCrown" onclick="peSurpriseChronicle()" class="pe-brass-compass-crown" aria-label="Escale au hasard" title="Escale Surprise — Tirer une époque et un lieu au hasard (9500 av. J.-C. – 1986)">
+            <button type="button" id="pePascalineSurpriseCrown" onclick="peSurpriseChronicle(true)" class="pe-brass-compass-crown" aria-label="Escale au hasard" title="Escale Surprise — Tirer une époque et un lieu au hasard (9500 av. J.-C. – 1986)">
               <span class="pe-crown-stem" aria-hidden="true"></span>
               <span class="pe-crown-dial">
                 <svg class="pe-compass-svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -771,21 +768,21 @@
     </div>
   </div>
 
-  <script src="js/data.js?v=20261223010835"></script>
-  <script src="js/app.js?v=20261223010835"></script>
-  <script src="js/banque-bridge.js?v=20261223010835"></script>
-  <script src="js/affiliate-cabinet.js?v=20261223010835"></script>
-  <script src="js/book-strata.js?v=20261223010835"></script>
-  <script src="js/codex-traverser-quiz.js?v=20261223010835"></script>
-<script src="js/pascaline-chrono.js?v=20261223010835"></script>
+  <script src="js/data.js?v=20261223221122"></script>
+  <script src="js/app.js?v=20261223221122"></script>
+  <script src="js/banque-bridge.js?v=20261223221122"></script>
+  <script src="js/affiliate-cabinet.js?v=20261223221122"></script>
+  <script src="js/book-strata.js?v=20261223221122"></script>
+  <script src="js/codex-traverser-quiz.js?v=20261223221122"></script>
+<script src="js/pascaline-chrono.js?v=20261223221122"></script>
   <!--PE_JS_START-->
-  <script src="js/eras-ambiance.js?v=20261223010835"></script>
-  <script src="js/quiz-bank.js?v=20261223010835"></script>
-  <script src="js/quiz-engine.js?v=20261223010835"></script>
-  <script src="js/latest-episodes.js?v=20261223010835"></script>
+  <script src="js/eras-ambiance.js?v=20261223221122"></script>
+  <script src="js/quiz-bank.js?v=20261223221122"></script>
+  <script src="js/quiz-engine.js?v=20261223221122"></script>
+  <script src="js/latest-episodes.js?v=20261223221122"></script>
   <!--PE_JS_END-->
-  <script src="js/escale-slugs.js?v=20261223010835"></script>
-  <script src="js/escale-links.js?v=20261223010835"></script>
-<script src="js/pe-ux-controls.js?v=20261223010835"></script>
+  <script src="js/escale-slugs.js?v=20261223221122"></script>
+  <script src="js/escale-links.js?v=20261223221122"></script>
+<script src="js/pe-ux-controls.js?v=20261223221122"></script>
 </body>
 </html>

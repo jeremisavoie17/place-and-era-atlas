@@ -71,8 +71,8 @@ const n=document.getElementById("clearBookSearchBtn");n&&n.classList.add("hidden
 a&&!e&&(a.value=""),e||"function"!=typeof switchDossierTab||switchDossierTab("story")},"loading"===document.readyState?
 document.addEventListener("DOMContentLoaded",(()=>setTimeout(d,100))):setTimeout(d,100)}();
 /*MIN_SEO*/ ;(function(){
-var F="Feuilletez les traces laissées par le temps et explorez les lieux où le génie humain a façonné le monde.";
-var E="Turn the pages of time and explore the places where human ingenuity shaped the world.";
+var F="Voyagez dans les lieux et les instants qui ont façonné notre monde.";
+var E="Journey through the places and moments that shaped our world.";
 function ui(){
 var e=(typeof lang!=='undefined'&&lang==='en'),g=function(i){return document.getElementById(i);};
 if(g('uiTagline'))g('uiTagline').textContent=e?E:F;
