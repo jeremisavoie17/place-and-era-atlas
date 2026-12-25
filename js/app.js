@@ -1552,6 +1552,14 @@ function executeBestMatchSearch() {
 }
 
 function setLanguage(newLang) {
+  const _isEnAb = (newLang === 'en');
+  const _abHref = _isEnAb ? 'about/?lang=en' : 'about/';
+  const _nAb = document.getElementById('uiNavAboutText'), _nAbL = document.getElementById('uiNavAboutLink');
+  if (_nAb) _nAb.textContent = _isEnAb ? 'About' : '\u00c0 propos';
+  if (_nAbL) _nAbL.setAttribute('href', _abHref);
+  const _fAb = document.getElementById('uiFooterAboutText'), _fAbL = document.getElementById('uiFooterAboutLink');
+  if (_fAb) _fAb.textContent = _isEnAb ? 'About & Contact' : '\u00c0 propos & Contact';
+  if (_fAbL) _fAbL.setAttribute('href', _abHref);
   lang = (newLang === 'en') ? 'en' : 'fr';
   try { localStorage.setItem('place_era_lang', lang); } catch (e) {}
   document.documentElement.lang = lang;
