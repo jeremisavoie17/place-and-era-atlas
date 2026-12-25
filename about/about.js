@@ -1,53 +1,19 @@
-(function () {
-  var cur = 'fr';
-  try {
-    var q = new URLSearchParams(location.search).get('lang');
-    var s = localStorage.getItem('place_era_lang');
-    if (q === 'en' || (!q && s === 'en')) cur = 'en';
-  } catch (e) {}
-  var yr = document.getElementById('peYear');
-  if (yr) yr.textContent = String(new Date().getFullYear());
-  window.setAboutLang = function (lang) {
-    cur = (lang === 'en') ? 'en' : 'fr';
-    try { localStorage.setItem('place_era_lang', cur); } catch (e) {}
-    document.documentElement.lang = cur;
-    var m = (window.ABOUT_META && window.ABOUT_META[cur]) || {};
-    if (m.metaTitle) document.title = m.metaTitle;
-    document.querySelectorAll('[data-fr]').forEach(function (el) {
-      var v = el.getAttribute(cur === 'en' ? 'data-en' : 'data-fr');
-      if (v !== null) el.textContent = v;
-    });
-    var bf = document.getElementById('bFr'), be = document.getElementById('bEn');
-    var on = 'px-2.5 py-1 rounded text-xs font-engraved font-bold bg-[#dfc17b] text-[#140d08] cursor-pointer';
-    var off = 'px-2.5 py-1 rounded text-xs font-engraved font-bold text-[#f5ecdc] hover:text-[#dfc17b] cursor-pointer';
-    if (bf) bf.className = (cur === 'fr') ? on : off;
-    if (be) be.className = (cur === 'en') ? on : off;
-    var h = (cur === 'en') ? '../?lang=en' : '../';
-    ['bkLnk', 'brandLnk', 'ftLnk'].forEach(function (id) {
-      var a = document.getElementById(id); if (a) a.setAttribute('href', h);
-    });
-  };
+(function(){
+  var cur='fr', em=['placeandera','gmail.com'].join('@'), G=function(i){return document.getElementById(i);};
+  var M={fr:{t:'\u00c0 propos & Contact \u2014 PLACE & ERA',s:'Message Place & Era',c:'Adresse copi\u00e9e : '},
+         en:{t:'About & Contact \u2014 PLACE & ERA',s:'Message for Place & Era',c:'Email copied: '}};
+  try{var q=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('place_era_lang')||localStorage.getItem('pe_lang');if(q==='en'||(!q&&s==='en'))cur='en';}catch(e){}
+  if(G('peYear'))G('peYear').textContent=String(new Date().getFullYear()); if(G('studioEmailDisplay'))G('studioEmailDisplay').textContent=em;
+  window.copyStudioEmail=function(){var st=G('copyStatus'),m=M[cur].c+em;
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(em).then(function(){if(st)st.textContent=m;});}
+    else if(st){st.textContent=em;}};
+  window.setAboutLang=function(l){cur=(l==='en')?'en':'fr';try{localStorage.setItem('place_era_lang',cur);}catch(e){}
+    document.documentElement.lang=cur;document.title=M[cur].t;
+    document.querySelectorAll('[data-fr]').forEach(function(el){var v=el.getAttribute(cur==='en'?'data-en':'data-fr');if(v!==null)el.textContent=v;});
+    var on='px-2.5 py-1 rounded text-xs font-engraved font-bold bg-[#dfc17b] text-[#140d08] cursor-pointer';
+    var off='px-2.5 py-1 rounded text-xs font-engraved font-bold text-[#f5ecdc] hover:text-[#dfc17b] cursor-pointer';
+    if(G('bFr'))G('bFr').className=(cur==='fr')?on:off; if(G('bEn'))G('bEn').className=(cur==='en')?on:off;
+    var h=(cur==='en')?'../?lang=en':'../'; document.querySelectorAll('a[href="../"],a[href="../?lang=en"]').forEach(function(a){a.setAttribute('href',h);});
+    if(G('mailtoStudioBtn'))G('mailtoStudioBtn').setAttribute('href','mailto:'+em+'?subject='+encodeURIComponent(M[cur].s));};
   window.setAboutLang(cur);
-  var fm = document.getElementById('aboutContactForm');
-  if (fm) fm.addEventListener('submit', async function (ev) {
-    ev.preventDefault();
-    var m = (window.ABOUT_META && window.ABOUT_META[cur]) || {};
-    var st = document.getElementById('formStatus'), bt = document.getElementById('btnSend');
-    if (st) { st.className = 'text-sm text-[#dfc17b]'; st.textContent = m.sending || '...'; }
-    if (bt) bt.disabled = true;
-    var fd = new FormData(fm), payload = {};
-    fd.forEach(function (v, k) { payload[k] = v; });
-    try {
-      var r = await fetch('/api/contact', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload)
-      });
-      var j = await r.json().catch(function () { return {}; });
-      if (r.ok && j.ok) {
-        fm.reset();
-        if (st) { st.className = 'text-sm text-emerald-400'; st.textContent = m.sentOk || 'OK'; }
-      } else throw new Error(j.error || 'err');
-    } catch (e) {
-      if (st) { st.className = 'text-sm text-amber-300'; st.textContent = m.sentErr || 'Error'; }
-    } finally { if (bt) bt.disabled = false; }
-  });
 })();
