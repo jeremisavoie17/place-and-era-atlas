@@ -16288,50 +16288,6 @@ const BANQUE_SUJETS = [
         "labelEn": "Un grand paquebot transatlantique accoste au Quai 21 d’Halifax en 1929 : familles rassemblées sur le pont face à leur nouvelle terre."
       },
       {
-        "driveId": "media/sujets/S-109/S109-03-estuaire-saint-laurent-1847-grands-voili.jpg",
-        "r2Url": "media/sujets/S-109/S109-03-estuaire-saint-laurent-1847-grands-voili.jpg",
-        "code": "03 · Grands voiliers tr.",
-        "fileName": "S109-03-estuaire-saint-laurent-1847-grands-voili.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Estuaire du Saint-Laurent en 1847 : grands voiliers trois-mâts au mouillage devant les pavillons blancs de quarantaine de Grosse-Île.",
-        "labelEn": "Estuaire du Saint-Laurent en 1847 : grands voiliers trois-mâts au mouillage devant les pavillons blancs de quarantaine de Grosse-Île."
-      },
-      {
-        "driveId": "media/sujets/S-109/S109-04-medecin-surintendant-frederick-montizamb.jpg",
-        "r2Url": "media/sujets/S-109/S109-04-medecin-surintendant-frederick-montizamb.jpg",
-        "code": "04 · Médecin surintenda.",
-        "fileName": "S109-04-medecin-surintendant-frederick-montizamb.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Le médecin surintendant Frederick Montizambert au microscope en laiton dans le laboratoire sanitaire de Grosse-Île vers 1895.",
-        "labelEn": "Le médecin surintendant Frederick Montizambert au microscope en laiton dans le laboratoire sanitaire de Grosse-Île vers 1895."
-      },
-      {
-        "driveId": "media/sujets/S-109/S109-05-familles-venues-deurope-debarquant-chalo.jpg",
-        "r2Url": "media/sujets/S-109/S109-05-familles-venues-deurope-debarquant-chalo.jpg",
-        "code": "05 · Familles venues d’.",
-        "fileName": "S109-05-familles-venues-deurope-debarquant-chalo.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Familles venues d’Europe débarquant en chaloupe avec leurs coffres de bois et ballots de toile sur le quai de Grosse-Île (v. 1890).",
-        "labelEn": "Familles venues d’Europe débarquant en chaloupe avec leurs coffres de bois et ballots de toile sur le quai de Grosse-Île (v. 1890)."
-      },
-      {
-        "driveId": "media/sujets/S-109/S109-06-salle-desinfection-grosse-ile-1898-charg.jpg",
-        "r2Url": "media/sujets/S-109/S109-06-salle-desinfection-grosse-ile-1898-charg.jpg",
-        "code": "06 · Chargement des bag.",
-        "fileName": "S109-06-salle-desinfection-grosse-ile-1898-charg.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "Salle de désinfection de Grosse-Île vers 1898 : chargement des bagages dans les grandes étuves cylindriques à vapeur en fer rivé.",
-        "labelEn": "Salle de désinfection de Grosse-Île vers 1898 : chargement des bagages dans les grandes étuves cylindriques à vapeur en fer rivé."
-      },
-      {
         "driveId": "media/sujets/S-109/S109-07-grande-salle-daccueil-plancher-bois-quai.jpg",
         "r2Url": "media/sujets/S-109/S109-07-grande-salle-daccueil-plancher-bois-quai.jpg",
         "code": "07 · Familles toutes gé.",
@@ -16363,19 +16319,7 @@ const BANQUE_SUJETS = [
         "pixelType": "Reconstitution HD",
         "labelFr": "Correspondance directe du paquebot au rail à Halifax (1931) : familles embarquant leurs malles de bois dans les wagons du train transcontinental.",
         "labelEn": "Correspondance directe du paquebot au rail à Halifax (1931) : familles embarquant leurs malles de bois dans les wagons du train transcontinental."
-      },
-      {
-        "driveId": "media/sujets/S-109/S109-10-haute-croix-celtique-granit-gris-grosse.jpg",
-        "r2Url": "media/sujets/S-109/S109-10-haute-croix-celtique-granit-gris-grosse.jpg",
-        "code": "10 · Haute croix celtiq.",
-        "fileName": "S109-10-haute-croix-celtique-granit-gris-grosse.jpg",
-        "featured": false,
-        "stage": "5 - Vie quotidienne sur place",
-        "pixelType": "Reconstitution HD",
-        "labelFr": "La haute croix celtique en granit gris de Grosse-Île (1909) dominant au lever du jour le fleuve Saint-Laurent en mémoire des traversées.",
-        "labelEn": "La haute croix celtique en granit gris de Grosse-Île (1909) dominant au lever du jour le fleuve Saint-Laurent en mémoire des traversées."
-      }
-    ],
+      }],
     "code": "S-109",
     "title": "Le Quai 21 d'Halifax · Porte transatlantique",
     "collection": "Grands tournants & Révolutions",
