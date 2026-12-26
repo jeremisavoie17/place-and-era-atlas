@@ -1564,7 +1564,7 @@ function setLanguage(newLang) {
   const _sb=document.getElementById('uiFooterSubBrand'); if(_sb)_sb.textContent=_isEnAb?'Historical Atlas & Documentary Cinematheque':'Atlas Historique & Cin\u00e9math\u00e8que Documentaire';
   const _lg=document.getElementById('uiFooterLegalText'),_lgL=document.getElementById('uiFooterLegalLink');
   if(_lg)_lg.textContent=_isEnAb?'Terms & Privacy':'Conditions & Confidentialit\u00e9'; if(_lgL)_lgL.setAttribute('href',_abHref+'#legal');
-  const _ix=document.getElementById('uiFooterIndexTitle'); if(_ix)_ix.textContent=_isEnAb?'Chronological Atlas Directory (124 Stops)':'R\u00e9pertoire Chronologique de l\u2019Atlas (124 Escales)';
+  const _ix=document.getElementById('uiFooterIndexTitle'); if(_ix)_ix.textContent=_isEnAb?'Chronological Atlas Directory (145 Stops)':'R\u00e9pertoire Chronologique de l\u2019Atlas (145 Escales)';
   lang = (newLang === 'en') ? 'en' : 'fr';
   try { localStorage.setItem('place_era_lang', lang); } catch (e) {}
   document.documentElement.lang = lang;
