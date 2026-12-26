@@ -69,9 +69,9 @@
   var pages = { canada: 0, inventions: 0, forgotten: 0 };
   var PS = 4, MS = 'media/sujets/', lastSurpriseId = null;
 
-  var rCan1 = /acadie|nouveau-brunswick|miramichi|wolastoq|chignectou|grand-pr|sainte-croix|port-royal/i;
-  var rCan2 = /louisbourg|halifax|labrador|red-bay|terre-neuve|meadows/i;
-  var rCan3 = /qu[\u00e9e]bec|montr[\u00e9e]al|saint-maurice|wendake|canada|ontario|rideau|grand portage|alberta|saskatchewan|batoche|colombie-britannique|haida|nunavut|igloolik/i;
+  var rCan1 = /acadie|acadien|nouveau-brunswick|miramichi|wolastoq|chignectou|beaus[\u00e9e]jour|esp[\u00e9e]rance|grand-pr|sainte-croix|port-royal|memramcook|caraquet|shippagan|kouchibouguac|saint-jean|miscouche|port-la-joye|malp[\u00e8e]que/i;
+  var rCan2 = /louisbourg|halifax|chibouktou|nouvelle-[\u00e9e]cosse|charlottetown|prince-[\u00e9e]douard|northumberland|labrador|red-bay|terre-neuve|plaisance|meadows/i;
+  var rCan3 = /qu[\u00e9e]bec|montr[\u00e9e]al|gasp[\u00e9e]|grosse-[\u00eei]le|saint-maurice|sept-[\u00eei]les|schefferville|manic-5|bas-canada|haut-canada|wendake|canada|ontario|ottawa|niagara|rideau|buxton|grand portage|alberta|saskatchewan|prairies|poussi[\u00e8e]re noire|[\u00e9e]l[\u00e9e]vateurs [\u00e0a] grain|batoche|plaine du nord|colombie-britannique|kicking horse|cathedral grove|chemainus|haida|sgang gwaay|yukon|chilkoot|dawson|port radium|d[\u00e9e]line|territoires du nord|nunavut|igloolik|baie de la terreur|franklin/i;
 
   var INV_CODES  = ['S-102','S-18','S-85','S-111','EP-01','EP-02','S-104','S-113','S-112','S-110','S-57','S-63','S-62','S-71','S-67','S-65','S-66','S-42','S-27','S-37','S-38','S-17','S-34','S-84'];
   var LOST_CODES = ['S-01','S-02','S-15','S-10','S-03','S-04','S-05','S-13','S-14','S-11','S-07','S-20','S-06','S-09','S-08','S-83','S-78','S-75','S-79','S-81','S-76','S-74','S-77','S-73'];
