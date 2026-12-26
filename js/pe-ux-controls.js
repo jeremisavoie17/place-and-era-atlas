@@ -92,7 +92,7 @@
     var c1 = 'px-2.5 py-1 rounded bg-[#140d08]/90 border border-[#dfc17b]/45 font-engraved ' +
       'text-[10px] uppercase tracking-widest text-[#f6e0b3] truncate max-w-[88%]';
     return '<a href="' + esc(peEpHref(ep, e)) + '" class="pe-vcard group block no-underline cursor-pointer">'
-      + '<img src="' + MS + ep.poster + '" alt="' + esc(t) + '" class="pe-vmedia group-hover:scale-[1.04] transition-transform duration-500" loading="lazy" />'
+      + '<img src="' + MS + ep.poster + '" alt="' + esc(t) + '" loading="lazy" decoding="async" class="pe-vmedia group-hover:scale-[1.04] transition-transform duration-500" loading="lazy" />'
       + '<div class="pe-vshade"></div><div class="absolute top-3.5 left-3.5 right-3.5 flex items-center z-10">'
       + '<span class="' + c1 + '">' + esc(b) + '</span></div>'
       + '<div class="absolute bottom-0 left-0 right-0 p-4 sm:p-5 space-y-1.5 z-10">'

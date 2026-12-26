@@ -1,15 +1,15 @@
 /*PE_ERAS_EDITORIAL_PORTALS_V21*/ window.PE_CUSTOM_ERAS_AMBIANCE = true; ;(function(){
 var MS = "media/sujets/", ERA_PORTALS = [
   { slug:"prehistoire-age-du-bronze", rangeFr:"9500 \u2013 1000 av. J.-C.", rangeEn:"9500 \u2013 1000 BCE",
-    titleFr:"Pr\u00e9histoire & \u00c2ge du Bronze", titleEn:"Prehistory & Bronze Age", img:MS+"S-14/S14-09-interieur-habitation-neolithique-revele.jpg" },
+    titleFr:"Pr\u00e9histoire & \u00c2ge du Bronze", titleEn:"Prehistory & Bronze Age", img:MS+"S-14/S14-04-transport-dalles-pierre-construction-hab.jpg" },
   { slug:"antiquite-classique", rangeFr:"1000 av. J.-C. \u2013 499", rangeEn:"1000 BCE \u2013 499 CE",
     titleFr:"Antiquit\u00e9 Classique", titleEn:"Classical Antiquity", img:MS+"S-51/S51-03-pythie-inspiree-vapeurs-sacrees-rendant.jpg" },
   { slug:"mondes-medievaux", rangeFr:"500 \u2013 1449", rangeEn:"500 \u2013 1449 CE",
     titleFr:"Mondes M\u00e9di\u00e9vaux", titleEn:"Medieval Worlds", img:MS+"S-03/S03-06-cite-ani-s-etale-son-plateau.jpg" },
   { slug:"temps-modernes", rangeFr:"1450 \u2013 1799", rangeEn:"1450 \u2013 1799 CE",
-    titleFr:"Temps Modernes", titleEn:"Early Modern Era", img:MS+"EP-01/EP01-12-allee-cent-fontaines-renaissance.jpg" },
+    titleFr:"Temps Modernes", titleEn:"Early Modern Era", img:MS+"EP-01/EP01-09-architecte-pirro-ligorio-examine-topogra.jpg" },
   { slug:"ere-industrielle-xxe", rangeFr:"1800 \u2013 pr\u00e9sent", rangeEn:"1800 \u2013 present",
-    titleFr:"\u00c8re Industrielle & XXe", titleEn:"Industrial Era & 20th c.", img:MS+"S-105/S105-08-grand-trois-mats-carre-bois-nouveau.jpg" }];
+    titleFr:"\u00c8re Industrielle & XXe", titleEn:"Industrial Era & 20th c.", img:MS+"S-92/S92-04-coulee-fer-fusion-fondeurs-moules-sable.jpg" }];
 function byId(i){ return document.getElementById(i); } function isEn(){ return typeof lang !== "undefined" && lang === "en"; }
 function esc(s){ return String(s||"").replace(/&/g,"\x26amp;").replace(/\x22/g,"\x26quot;").replace(/</g,"\x26lt;"); }
 function renderErasPortals(){ var en=isEn(), topK=byId("uiKicker"), topT=byId("uiTagline"), tEl=byId("uiErasLabel"), grid=byId("eraPillsBar");

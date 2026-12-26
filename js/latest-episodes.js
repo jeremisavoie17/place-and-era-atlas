@@ -9,374 +9,35 @@ var EPS=[
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Renaissance · XVIᵉ s.",
-    "badgeEn": "Renaissance · 16th c.",
-    "placeFr": "Tivoli",
-    "placeEn": "Tivoli, near Rome",
+    "badgeEn": "Renaissance · c. 1550–1572",
+    "placeFr": "Tivoli, Latium · Italie",
+    "placeEn": "Tivoli, Latium · Italy",
     "titleFr": "Villa d'Este",
-    "titleEn": "Villa d’Este: A Hundred Fountains Without a Single Pump",
-    "descFr": "À Tivoli en 1550, Pirro Ligorio capte l'Aniene en amont pour nourrir cinq cents fontaines par la seule gravité.",
-    "descEn": "In 1550s Tivoli, Pirro Ligorio channeled the Aniene River underground to power five hundred fountains and a water organ by gravity alone.",
-    "poster": "EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
+    "titleEn": "Villa d'Este",
+    "descFr": "En 1550, à Tivoli, comment faire jaillir 500 fontaines sans une seule pompe électrique ni moteur ? À la tombée du jour sur les hauteurs de Tivoli, l'air brûlant de la campagne romaine cède soudain place à une f",
+    "descEn": "In 1550 in Tivoli, how could five hundred fountains be made to play without a single electric pump or motor? At dusk on the heights of Tivoli, the scorching air of the Roman countryside suddenly gives way to a ",
+    "poster": "EP-01/EP01-06-allee-cent-fontaines-illustre-ingeniosit.jpg",
     "slides": [
-      "EP-01/EP01-11-allee-cent-fontaines-illustre-ingeniosit.jpg",
-      "EP-01/EP01-04-cardinal-commanditaire-contemple-relief.jpg",
-      "EP-01/EP01-01-cette-medaille-bronze-commemore-cardinal.jpg"
+      "EP-01/EP01-16-artisans-epoque-utilisaient-cuves-bois-t.jpg"
     ]
   },
   {
-    "id": "S-105",
-    "slug": "grands-chantiers-navals",
-    "year": 1865,
-    "dur": "01:17",
-    "hasEn": 0,
-    "badgeFr": "Nouveau-Brunswick · v. 1850–1880",
-    "badgeEn": "New Brunswick Coasts and Estuaries, c. 1850–1880",
-    "placeFr": "Miramichi",
-    "placeEn": "Miramichi, Chaleur Bay & Saint John, New Brunswick",
-    "titleFr": "Les grands chantiers navals en bois du Nouveau-Brunswick",
-    "titleEn": "The Grand Wooden Shipyards of New Brunswick",
-    "descFr": "Au XIXe siècle, des grèves de la baie des Chaleurs et de la Miramichi jusqu’à Saint-Jean, charpentiers, scieurs de long et calfats transforment le pin blanc, l’épinette et les courbes de mélèze en grands trois-mâts…",
-    "descEn": "In the 19th century, from the shores of Chaleur Bay and the Miramichi down to Saint John, carpenters, pit sawyers, and caulkers transformed white pine, spruce, and natural larch knees into magnificent three-masted…",
-    "poster": "S-105/S105-08-grand-trois-mats-carre-bois-nouveau.jpg",
-    "slides": [
-      "S-105/S105-08-grand-trois-mats-carre-bois-nouveau.jpg",
-      "S-105/S105-03-estuaire-forestier-nouveau-brunswick-185.jpg",
-      "S-105/S105-04-maitre-architecte-naval-saint-jean-verif.jpg"
-    ]
-  },
-  {
-    "id": "S-99",
-    "slug": "ile-sainte-croix",
-    "year": 1604,
+    "id": "S-98",
+    "slug": "igloolik-qarmaq-iglou",
+    "year": 1300,
     "dur": "01:19",
     "hasEn": 0,
-    "badgeFr": "Acadie · 1604–1607",
-    "badgeEn": "French Bay (Fundy) and Annapolis Basin, 1604–1607",
-    "placeFr": "Port-Royal / Île Sainte-Croix",
-    "placeEn": "Port-Royal / Saint Croix Island, Acadia",
-    "titleFr": "Île Sainte-Croix et l’Habitation de Port-Royal",
-    "titleEn": "Saint Croix Island and the Port-Royal Habitation",
-    "descFr": "Après l’hiver de 1604 sur l’île Sainte-Croix, les charpentiers réassemblent l’Habitation de Port-Royal autour d’une cour abritée, du moulin à eau de Poutrincourt, de l’Ordre de Bon Temps et de l’alliance vitale…",
-    "descEn": "Following the winter of 1604 on Saint Croix Island, carpenters reassembled the Port-Royal Habitation around a sheltered courtyard, featuring Poutrincourt's watermill, the Order of Good Cheer, and a vital alliance…",
-    "poster": "S-99/S99-07-instruments-navigation-cartographie-xvii.jpg",
+    "badgeFr": "Bassin de Foxe, Nunavut · v. 1300–1800",
+    "badgeEn": "Igloolik Island, Foxe Basin, Nunavut, c. 1300–18",
+    "placeFr": "Igloolik, bassin de Foxe, Nunavut, Canada",
+    "placeEn": "Igloolik, Foxe Basin, Nunavut, Canada",
+    "titleFr": "Igloolik · Qarmaq, iglou et flamme du qulliq",
+    "titleEn": "Igloolik · Qarmaq, Igloo, and the Flame of the Qulliq",
+    "descFr": "Passer de la nuit polaire balayée par le blizzard à la lueur dorée du qulliq à l'intérieur d'un qarmaq à charpente de baleine et d'un iglou de chasse, en suivant le flux de chaleur.",
+    "descEn": "Moving from the blizzard-swept polar night to the golden glow of the qulliq inside a whalebone-framed qarmaq and a hunting igloo, following the flow of heat.",
+    "poster": "S-98/S98-06-habitations-traditionnelles-pierre-os-ba.jpg",
     "slides": [
-      "S-99/S99-07-instruments-navigation-cartographie-xvii.jpg",
-      "S-99/S99-01-rencontre-entre-colons-europeens-chefs-a.jpg"
-    ]
-  },
-  {
-    "id": "S-100",
-    "slug": "isthme-chignectou-fort",
-    "year": 1755,
-    "dur": "01:18",
-    "hasEn": 0,
-    "badgeFr": "Acadie & Chignectou · 1755",
-    "badgeEn": "Acadia & Chignecto · 1755",
-    "placeFr": "Fort Beauséjour, Isthme de Chignectou",
-    "placeEn": "Fort Beausejour, Chignecto Isthmus",
-    "titleFr": "Fort Beauséjour et le Grand Dérangement (1755)",
-    "titleEn": "Fort Beausejour & the Great Upheaval (1755)",
-    "descFr": "En juin 1755, sur l’isthme stratégique de Chignectou reliant le Nouveau-Brunswick actuel à la Nouvelle-Écosse, la chute du fort de Beauséjour précipite la déportation des familles acadiennes.",
-    "descEn": "In June 1755, along the marshy Chignecto Isthmus linking present-day New Brunswick and Nova Scotia, the fall of Fort Beausejour triggered the Acadian Deportation.",
-    "poster": "S-100/S100-01-construction-structure-bois-colons-acadi.jpg",
-    "slides": [
-      "S-100/S100-01-construction-structure-bois-colons-acadi.jpg",
-      "S-100/S100-04-vue-aerienne-vastes-marais-tantramar-mon.jpg",
-      "S-100/S100-02-chantier-fortification-militaire-pose-ma.jpg"
-    ]
-  },
-  {
-    "id": "S-101",
-    "slug": "grande-paix-montreal",
-    "year": 1701,
-    "dur": "01:28",
-    "hasEn": 0,
-    "badgeFr": "Montréal · 4 août 1701",
-    "badgeEn": "Montreal · August 4, 1701",
-    "placeFr": "Pointe-à-Callière, Montréal",
-    "placeEn": "Pointe-a-Calliere, Montreal",
-    "titleFr": "La Grande Paix de Montréal (1701) et le chef Kondiaronk",
-    "titleEn": "The Great Peace of Montreal (1701) & Chief Kondiaronk",
-    "descFr": "À l’été 1701, mille trois cents délégués de trente-neuf nations autochtones convergent en canot d’écorce vers Montréal pour sceller, par colliers de wampum et totems peints, une paix continentale historique.",
-    "descEn": "In summer 1701, 1,300 envoys from 39 Indigenous nations converged by birchbark canoe on Montreal to seal a landmark diplomatic peace with wampum belts and clan totems.",
-    "poster": "S-101/S101-05-colliers-wampum-coquillage-blanc-violet.jpg",
-    "slides": [
-      "S-101/S101-05-colliers-wampum-coquillage-blanc-violet.jpg",
-      "S-101/S101-01-construction-grande-enceinte-diplomatiqu.jpg",
-      "S-101/S101-02-4-aout-1701-montreal-presentation-collie.jpg"
-    ]
-  },
-  {
-    "id": "S-106",
-    "slug": "ecluses-taillees-main",
-    "year": 1828,
-    "dur": "01:19",
-    "hasEn": 0,
-    "badgeFr": "Haut-Canada · 1826–1832",
-    "badgeEn": "Upper Canada · 1826–1832",
-    "placeFr": "Jones Falls & Ottawa, Canal Rideau",
-    "placeEn": "Jones Falls & Ottawa, Rideau Canal",
-    "titleFr": "Les écluses taillées à la main du Canal Rideau",
-    "titleEn": "Hand-Cut Stone Locks of the Rideau Canal",
-    "descFr": "Entre 1826 et 1832, des milliers d’artisans canadiens-français, écossais et irlandais dressent quarante-sept écluses en pierre de taille et des portes en chêne actionnées à la manivelle sur deux cent deux kilomètres.",
-    "descEn": "Between 1826 and 1832, thousands of French-Canadian, Scottish, and Irish builders carved forty-seven stone locks and hand-cranked oak gates across 202 kilometers.",
-    "poster": "S-106/S106-04-echelle-decluses-pierre-taillee-achevee.jpg",
-    "slides": [
-      "S-106/S106-04-echelle-decluses-pierre-taillee-achevee.jpg",
-      "S-106/S106-06-rapides-rocheux-foret-boreale-marecageus.jpg",
-      "S-106/S106-07-lieutenant-colonel-john-by-ses-arpenteur.jpg"
-    ]
-  },
-  {
-    "id": "S-107",
-    "slug": "buxton-terminus-nord",
-    "year": 1854,
-    "dur": "01:19",
-    "hasEn": 0,
-    "badgeFr": "Canada-Ouest · 1849–1865",
-    "badgeEn": "Canada West · 1849–1865",
-    "placeFr": "North Buxton, Ontario",
-    "placeEn": "North Buxton & Detroit River, Ontario",
-    "titleFr": "Buxton et le terminus nord du Chemin de fer clandestin",
-    "titleEn": "Buxton & the Northern Terminus of the Underground Railroad",
-    "descFr": "Après la traversée nocturne en barque vers la rive libre du Canada, les familles affranchies bâtissent à Buxton leurs propres fermes de cinquante acres et une école réputée au son de la cloche de la Liberté.",
-    "descEn": "Crossing the river border by night into Canada, freedom-seeking families built thriving 50-acre homesteads, a sawmill, and a renowned school around the Buxton Liberty Bell.",
-    "poster": "S-107/S107-07-cloche-liberte-bronze-buxton-1850-sonnan.jpg",
-    "slides": [
-      "S-107/S107-07-cloche-liberte-bronze-buxton-1850-sonnan.jpg",
-      "S-107/S107-03-rive-canadienne-riviere-detroit-brume-la.jpg",
-      "S-107/S107-04-traversee-clandestine-nuit-barque-bois-l.jpg"
-    ]
-  },
-  {
-    "id": "S-108",
-    "slug": "ponts-chevalets-geants",
-    "year": 1884,
-    "dur": "01:21",
-    "hasEn": 0,
-    "badgeFr": "Rocheuses & Selkirk · 1881–1885",
-    "badgeEn": "Selkirk Mountains · 1881–1885",
-    "placeFr": "Col Rogers, Colombie-Britannique",
-    "placeEn": "Rogers Pass, British Columbia",
-    "titleFr": "Les ponts-chevalets géants du col Rogers et des Rocheuses",
-    "titleEn": "Giant Timber Trestles of Rogers Pass & the Rockies",
-    "descFr": "Pour franchir les gorges alpines de Colombie-Britannique, des milliers de mineurs du Guangdong et de charpentiers canadiens assemblent des ponts-chevalets en sapin Douglas hauts de vingt-cinq étages et des abris paravalanches.",
-    "descEn": "To span deep British Columbia gorges, Chinese miners from Guangdong and Canadian bridgewrights framed towering 25-story Douglas-fir trestles and heavy timber snowsheds.",
-    "poster": "S-108/S108-08-novembre-1885-locomotive-vapeur-4-4.jpg",
-    "slides": [
-      "S-108/S108-08-novembre-1885-locomotive-vapeur-4-4.jpg",
-      "S-108/S108-04-gorge-alpine-sauvage-forets-geantes-sapi.jpg",
-      "S-108/S108-05-larpenteur-albert-bowman-rogers-ses-guid.jpg"
-    ]
-  },
-  {
-    "id": "S-109",
-    "slug": "grosse-ile-quai",
-    "year": 1905,
-    "dur": "01:23",
-    "hasEn": 0,
-    "badgeFr": "Portes Atlantiques · 1847–1935",
-    "badgeEn": "Atlantic Gateways · 1847–1935",
-    "placeFr": "Grosse-Île & Quai 21 d’Halifax",
-    "placeEn": "Grosse-Ile & Pier 21, Halifax",
-    "titleFr": "Grosse-Île et le Quai 21 d’Halifax · Les portes de l’Atlantique",
-    "titleEn": "Grosse-Ile & Pier 21 Halifax: Gateways of the Atlantic",
-    "descFr": "Des voiliers en quarantaine devant Grosse-Île sur le Saint-Laurent jusqu’aux paquebots accostant directement face aux trains du Quai 21 d’Halifax, des millions de familles entament ici leur vie nord-américaine.",
-    "descEn": "From St. Lawrence sailing-ship quarantine at Grosse-Ile to ocean liners docking beside colonist trains at Halifax's Pier 21, millions stepped ashore here.",
-    "poster": "S-109/S109-02-grand-paquebot-transatlantique-accoste-q.jpg",
-    "slides": [
-      "S-109/S109-02-grand-paquebot-transatlantique-accoste-q.jpg",
-      "S-109/S109-03-estuaire-saint-laurent-1847-grands-voili.jpg",
-      "S-109/S109-04-medecin-surintendant-frederick-montizamb.jpg"
-    ]
-  },
-  {
-    "id": "S-102",
-    "slug": "atelier-gutenberg-mayence",
-    "year": 1455,
-    "dur": "01:23",
-    "hasEn": 0,
-    "badgeFr": "Rhénanie · v. 1450–1455",
-    "badgeEn": "Mainz, Rhineland · c. 1455",
-    "placeFr": "Mayence",
-    "placeEn": "Mainz, Germany",
-    "titleFr": "L’atelier de Gutenberg à Mayence",
-    "titleEn": "Gutenberg’s Printing Workshop in Mainz",
-    "descFr": "Vers 1450 à Mayence, Johannes Gutenberg combine le moule à main en alliage de plomb-étain-antimoine, l’encre grasse à l’huile de lin et la presse à vis en chêne pour multiplier les livres en Europe.",
-    "descEn": "Around 1450 in Mainz, Johannes Gutenberg united his adjustable hand type-mold, linseed-oil ink, and an oak screw press to print the 42-line Bible.",
-    "poster": "S-102/S102-01-maitre-imprimeur-son-apprenti-inspectent.jpg",
-    "slides": [
-      "S-102/S102-01-maitre-imprimeur-son-apprenti-inspectent.jpg",
-      "S-102/S102-02-typographe-assemble-minutieusement-carac.jpg",
-      "S-102/S102-03-imprimeur-actionne-levier-presse-bois-ma.jpg"
-    ]
-  },
-  {
-    "id": "S-103",
-    "slug": "tombouctou-bibliotheques-sankore",
-    "year": 1520,
-    "dur": "01:25",
-    "hasEn": 0,
-    "badgeFr": "Boucle du Niger · XVe–XVIe s.",
-    "badgeEn": "Niger Bend · 15th–16th c.",
-    "placeFr": "Sankoré & Djingareyber, Tombouctou",
-    "placeEn": "Sankore & Djingareyber, Timbuktu",
-    "titleFr": "Les manuscrits et bibliothèques du désert de Tombouctou",
-    "titleEn": "Desert Manuscripts & Libraries of Timbuktu",
-    "descFr": "Au carrefour des caravanes transsahariennes et du fleuve Niger, copistes, astronomes et juristes de Tombouctou composent et relient en cuir des centaines de milliers de manuscrits scientifiques et littéraires.",
-    "descEn": "At the crossroads of Saharan caravans and the Niger River, Timbuktu's scholars, calligraphers, and astronomers copied and bound hundreds of thousands of manuscripts.",
-    "poster": "S-103/S103-04-scribe-applique-redige-textes-precieux-f.jpg",
-    "slides": [
-      "S-103/S103-04-scribe-applique-redige-textes-precieux-f.jpg",
-      "S-103/S103-05-animation-marchande-autour-monuments-ter.jpg",
-      "S-103/S103-01-preparation-arrimage-marchandises-blocs.jpg"
-    ]
-  },
-  {
-    "id": "S-104",
-    "slug": "pont-inca-corde",
-    "year": 1480,
-    "dur": "01:22",
-    "hasEn": 0,
-    "badgeFr": "Andes incas · XVe s.–présent",
-    "badgeEn": "Inca Andes · 15th c.–present",
-    "placeFr": "Gorge de l’Apurímac, Cusco",
-    "placeEn": "Apurimac Canyon, Cusco",
-    "titleFr": "Q’eswachaka · Le dernier pont de corde inca",
-    "titleEn": "Q’eswachaka: The Last Woven Inca Rope Bridge",
-    "descFr": "Au-dessus du vertigineux canyon de l’Apurímac, quatre communautés quechuas tressent à la main des kilomètres d’herbe sauvage q’oya pour renouveler en trois jours un pont suspendu inca sans un seul clou de métal.",
-    "descEn": "High above the Apurimac Canyon, four Quechua communities hand-twist wild grass fibers to rebuild a 28-meter Inca suspension bridge in three days without a single nail.",
-    "poster": "S-104/S104-03-pont-suspendu-inca-grosses-cordes-herbe.jpg",
-    "slides": [
-      "S-104/S104-03-pont-suspendu-inca-grosses-cordes-herbe.jpg",
-      "S-104/S104-01-maitres-batisseurs-nouent-tendent-cables.jpg",
-      "S-104/S104-04-artisans-battent-preparent-longues-fibre.jpg"
-    ]
-  },
-  {
-    "id": "S-112",
-    "slug": "tenochtitlan-jardins-flottants",
-    "year": 1485,
-    "dur": "01:19",
-    "hasEn": 0,
-    "badgeFr": "Monde mexica · XVe s.–1519",
-    "badgeEn": "Mexica World · 15th c.–1519",
-    "placeFr": "Tenochtitlan & Xochimilco",
-    "placeEn": "Tenochtitlan & Xochimilco, Mexico",
-    "titleFr": "Tenochtitlan · Les jardins chinampas et la grande digue",
-    "titleEn": "Tenochtitlan: Chinampa Gardens & the Great Dike",
-    "descFr": "Au cœur du lac Texcoco protégé par la digue de seize kilomètres de Nezahualcóyotl, les agronomes mexicas ancrent par des saules vivants des milliers d’îlots fertiles nourrissant deux cent mille habitants sans roue ni bête de trait.",
-    "descEn": "Protected by Nezahualcoyotl's 16-kilometer dike, Mexica farmers rooted fertile chinampa garden plots to the shallow lakebed with living willow trees.",
-    "poster": "S-112/S112-03-damier-luxuriant-jardins-chinampas-borde.jpg",
-    "slides": [
-      "S-112/S112-03-damier-luxuriant-jardins-chinampas-borde.jpg",
-      "S-112/S112-04-eaux-peu-profondes-roselieres-lac-texcoc.jpg",
-      "S-112/S112-05-lingenieur-poete-nezahualcoyotl-maitres.jpg"
-    ]
-  },
-  {
-    "id": "S-113",
-    "slug": "londres-1858-grande",
-    "year": 1858,
-    "dur": "01:24",
-    "hasEn": 0,
-    "badgeFr": "Londres victorien · 1858–1865",
-    "badgeEn": "Victorian London · 1858–1865",
-    "placeFr": "Quais de la Tamise & Crossness, Londres",
-    "placeEn": "Thames Embankment & Crossness, London",
-    "titleFr": "Londres 1858 · La Grande Puanteur et les voûtes de Bazalgette",
-    "titleEn": "London 1858: The Great Stink & Bazalgette’s Brick Vaults",
-    "descFr": "Après l’été irrespirable de 1858, l’ingénieur Joseph Bazalgette fait maçonner trois cent dix-huit millions de briques en galeries ovoïdes au ciment Portland sous les nouveaux quais de la Tamise jusqu’aux pompes à vapeur de Crossness.",
-    "descEn": "Following the Great Stink of 1858, engineer Joseph Bazalgette laid 318 million bricks in self-scouring ovoid tunnels leading to Crossness's giant steam beam engines.",
-    "poster": "S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg",
-    "slides": [
-      "S-113/S113-07-inauguration-crossness-avril-1865-cathed.jpg",
-      "S-113/S113-04-ete-caniculaire-1858-londres-berges-vase.jpg",
-      "S-113/S113-01-lingenieur-chef-joseph-bazalgette-presen.jpg"
-    ]
-  },
-  {
-    "id": "S-56",
-    "slug": "pyramides-egypte",
-    "year": -2560,
-    "dur": "01:18",
-    "hasEn": 0,
-    "badgeFr": "Ancien Empire · v. 2560 av. J.-C.",
-    "badgeEn": "Old Kingdom Egypt · c. 2560 BCE",
-    "placeFr": "Plateau et port de crue de Gizeh",
-    "placeEn": "Giza Plateau & Nile Harbor, Egypt",
-    "titleFr": "Pyramides d’Égypte · Le port de crue et le chantier de Gizeh",
-    "titleEn": "Pyramids of Giza: The Nile Harbor & Builders’ City",
-    "descFr": "Pendant la crue annuelle du Nil, les barques décrites dans le journal du scribe Merer livrent au pied de Gizeh le calcaire blanc de Tourah que des équipes salariées halent sur traîneaux de bois mouillés sans roue ni poulie.",
-    "descEn": "During the annual Nile flood, cedar barges documented in Inspector Merer's papyrus delivered white Tura limestone hauled on wet wooden sledges by skilled work crews.",
-    "poster": "S-56/S56-06-grande-pyramide-gizeh-achevee-2550-av.jpg",
-    "slides": [
-      "S-56/S56-06-grande-pyramide-gizeh-achevee-2550-av.jpg",
-      "S-56/S56-01-administrateurs-scribes-supervisent-logi.jpg",
-      "S-56/S56-02-scribes-ouvriers-organisent-dechargement.jpg"
-    ]
-  },
-  {
-    "id": "S-110",
-    "slug": "ur-babylone-calame",
-    "year": -1750,
-    "dur": "01:18",
-    "hasEn": 0,
-    "badgeFr": "Mésopotamie · v. 1750 av. J.-C.",
-    "badgeEn": "Mesopotamia · c. 1750 BCE",
-    "placeFr": "Ur & Babylone",
-    "placeEn": "Ur & Babylon, Euphrates Plain",
-    "titleFr": "Ur et Babylone · Le calame, l’argile et les premières lois",
-    "titleEn": "Ur & Babylon: Reed Stylus, Clay & Early Law",
-    "descFr": "Entre le Tigre et l’Euphrate, les scribes impriment les coins du cunéiforme au calame de roseau dans l’argile humide avant que les 282 lois d’Hammurabi ne soient gravées dans le basalte noir.",
-    "descEn": "Across Mesopotamia's alluvial plains, scribes pressed bevel-cut reeds into wet clay tablets and carved Hammurabi's 282 laws onto a black basalt stele.",
-    "poster": "S-110/S110-07-stele-basalte-noir-code-dhammurabi-dress.jpg",
-    "slides": [
-      "S-110/S110-07-stele-basalte-noir-code-dhammurabi-dress.jpg",
-      "S-110/S110-02-plaine-alluviale-leuphrate-2050-av-j.jpg",
-      "S-110/S110-03-roi-hammurabi-babylone-v-1750-av.jpg"
-    ]
-  },
-  {
-    "id": "S-111",
-    "slug": "athenes-kleroterion-machine",
-    "year": -390,
-    "dur": "01:17",
-    "hasEn": 0,
-    "badgeFr": "Athènes classique · IVe s. av. J.-C.",
-    "badgeEn": "Classical Athens · 4th c. BCE",
-    "placeFr": "Agora d’Athènes",
-    "placeEn": "Agora of Athens, Greece",
-    "titleFr": "Athènes · Le Kleroterion, la machine en marbre de la démocratie",
-    "titleEn": "Athens: The Kleroterion Marble Democracy Machine",
-    "descFr": "Chaque matin sur l’Agora d’Athènes, les citoyens glissent leur plaquette dans les fentes en marbre du kleroterion, où la chute aléatoire de billes blanches et noires désigne les jurés sans corruption possible.",
-    "descEn": "Each morning on the Athenian Agora, citizens inserted bronze tickets into the slotted marble kleroterion, where falling white and black balls selected jurors incorruptibly.",
-    "poster": "S-111/S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
-    "slides": [
-      "S-111/S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
-      "S-111/S111-01-lagora-dathenes-laube-ive-siecle-av.jpg",
-      "S-111/S111-02-citoyens-atheniens-toutes-conditions-pre.jpg"
-    ]
-  },
-  {
-    "id": "S-82",
-    "slug": "grand-pre",
-    "year": 1710,
-    "dur": "01:18",
-    "hasEn": 0,
-    "badgeFr": "Acadie · XVIIᵉ–XVIIIᵉ s.",
-    "badgeEn": "Acadia · 17th–18th c.",
-    "placeFr": "Grand-Pré",
-    "placeEn": "Grand-Pré, Nova Scotia",
-    "titleFr": "Les aboiteaux acadiens de Grand-Pré",
-    "titleEn": "Acadian Aboiteaux of Grand-Pré",
-    "descFr": "Dans la baie de Fundy, les marées montent de plus de douze mètres deux fois par jour. Pour gagner des terres fertiles sur l’océan, les Acadiens dressent des digues d’argile percées d’un conduit en bois à clapet battant : l’aboiteau.",
-    "descEn": "In the Bay of Fundy, Acadian settlers engineered earthen dykes and wooden clapper valves that drained salt marshes at low tide while holding back giant ocean tides.",
-    "poster": "S-82/S82-04-ecoulement-controle-eau-douce-aboiteau-b.jpg",
-    "slides": [
-      "S-82/S82-04-ecoulement-controle-eau-douce-aboiteau-b.jpg",
-      "S-82/S82-01-acheminement-materiaux-charrettes-barque.jpg",
-      "S-82/S82-05-installation-minutieuse-ponceau-bois-mot.jpg"
+      "S-98/S98-06-habitations-traditionnelles-pierre-os-ba.jpg"
     ]
   },
   {
@@ -385,19 +46,17 @@ var EPS=[
     "year": 1063,
     "dur": "01:20",
     "hasEn": 1,
-    "badgeFr": "Inde · XIe siècle",
-    "badgeEn": "India · 11th Century",
-    "placeFr": "Patan, Gujarat",
+    "badgeFr": "Inde Solanki · XIᵉ s.",
+    "badgeEn": "Solanki Dynasty · 11th Century",
+    "placeFr": "Patan, Gujarat · Inde",
     "placeEn": "Patan, Gujarat · India",
-    "titleFr": "Rani-ki-Vav : le palais d’eau à sept étages sous terre",
-    "titleEn": "Rani-ki-Vav: The Seven-Story Underground Water Palace",
-    "descFr": "Au Gujarat au XIe siècle, la reine Udayamati fait creuser un puits à degrés monumental de 27 mètres de profondeur dont les galeries sculptées offrent ombre et fraîcheur toute l’année.",
-    "descEn": "In 11th-century Gujarat, Queen Udayamati commissioned a 27-meter subterranean stepwell whose carved galleries sheltered cool water year-round.",
-    "poster": "EP-02/EP02-10-puits-degres-rani-ki-vav-toute.jpg",
+    "titleFr": "Rani-ki-Vav (Le Puits de la Reine)",
+    "titleEn": "Rani-ki-Vav (The Queen's Stepwell)",
+    "descFr": "Sous le soleil éclatant des plaines du Gujarat, la chaleur semble faire trembler l'horizon. Mais dès que l'on franchit les premières marches de Rani-ki-Vav, la lumière se fait douce, bleutée, et l'air baisse de",
+    "descEn": "Beneath the blazing sun of the Gujarat plains, the heat seems to make the horizon shimmer. But the moment one crosses the first steps of Rani-ki-Vav, the light becomes soft and bluish, and the air drops by seve",
+    "poster": "EP-02/EP02-11-galeries-souterraines-ornees-sculptures.jpg",
     "slides": [
-      "EP-02/EP02-10-puits-degres-rani-ki-vav-toute.jpg",
-      "EP-02/EP02-11-commanditaires-architectes-discutant-pla.jpg",
-      "EP-02/EP02-12-reine-commanditaire-inspectant-avancemen.jpg"
+      "EP-02/EP02-12-vie-quotidienne-autour-puits-degres-ou.jpg"
     ]
   },
   {
@@ -407,60 +66,54 @@ var EPS=[
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Labrador basque · XVIᵉ s.",
-    "badgeEn": "Labrador · 16th Century",
-    "placeFr": "Red Bay et Saddle Island",
-    "placeEn": "Red Bay & Saddle Island",
+    "badgeEn": "Basque Whaling Seasons · c. 1550–1600",
+    "placeFr": "Détroit de Belle-Isle, Labrador · Canada",
+    "placeEn": "Strait of Belle Isle, Labrador · Canada",
     "titleFr": "Red Bay · La lumière en baril",
-    "titleEn": "Red Bay: Whale Oil Across the Atlantic",
-    "descFr": "Chaque été vers quinze cent soixante-cinq, des centaines de marins basques traversent l'Atlantique Nord sur leurs galions pour chasser la baleine boréale dans le détroit de Belle-Isle.",
-    "descEn": "Every summer around 1565, Basque mariners crossed the North Atlantic to render whale oil in stone ovens along the icy Strait of Belle Isle.",
-    "poster": "PE-RB-001/PERB001-07-station-baleiniere-basque-red-bay-ou.jpg",
+    "titleEn": "Red Bay: Light in a Barrel",
+    "descFr": "Chaque été dès 1550, une quinzaine de galions basques traversent l'Atlantique Nord pour jeter l'ancre dans le havre abrité de Red Bay. Sur l'île Saddle, près de mille marins, charpentiers et tonneliers transfor",
+    "descEn": "Every summer starting in 1550, some fifteen Basque galleons crossed the North Atlantic to drop anchor in the sheltered harbor of Red Bay. On Saddle Island, nearly a thousand sailors, carpenters, and coopers ren",
+    "poster": "PE-RB-001/PERB001-06-embarquement-barils-huile-baleine-fin-pr.jpg",
     "slides": [
-      "PE-RB-001/PERB001-07-station-baleiniere-basque-red-bay-ou.jpg",
-      "PE-RB-001/PERB001-01-armateur-basque-son-scribe-comptabilisen.jpg",
-      "PE-RB-001/PERB001-08-tonnelier-basque-ajuste-cercles-baril-ch.jpg"
+      "PE-RB-001/PERB001-01-armateur-basque-son-scribe-comptabilisen.jpg"
     ]
   },
   {
     "id": "S-86",
     "slug": "louisbourg",
     "year": 1740,
-    "dur": "01:19",
+    "dur": "09:00",
     "hasEn": 0,
     "badgeFr": "Île Royale · Hiver 1740",
-    "badgeEn": "Cape Breton · Winter 1740",
-    "placeFr": "Louisbourg",
-    "placeEn": "Fortress of Louisbourg",
+    "badgeEn": "Fortified Atlantic Port · c. 1740",
+    "placeFr": "Île Royale (Cap-Breton) · Nouvelle-Écosse",
+    "placeEn": "Île Royale (Cape Breton) · Nova Scotia",
     "titleFr": "La forteresse de Louisbourg en hiver",
-    "titleEn": "Fortress of Louisbourg in Winter",
-    "descFr": "Vers dix-sept cent quarante, sur l'Île Royale au Cap-Breton, la banquise referme le port de Louisbourg pendant des mois, isolant pêcheurs, marchands et soldats des Compagnies franches.",
-    "descEn": "Facing Atlantic blizzards and sea ice, the fortified port of Louisbourg sustained garrison soldiers, shipwrights, and families behind monumental stone ramparts.",
-    "poster": "S-86/S86-05-sentinelle-francaise-faction-remparts-lo.jpg",
+    "titleEn": "The Fortress of Louisbourg in Winter",
+    "descFr": "Lorsque les derniers navires marchands regagnent La Rochelle ou les Antilles à l'automne 1740, Louisbourg se referme face aux tempêtes de l'Atlantique Nord. Quatrième port le plus actif d'Amérique l'été, la vil",
+    "descEn": "When the last merchant ships set sail for La Rochelle or the West Indies in the autumn of 1740, Louisbourg closed its doors against North Atlantic storms. As America's fourth busiest port in the summer, the for",
+    "poster": "S-86/S86-06-boulangers-roi-enfournant-pain-quotidien.jpg",
     "slides": [
-      "S-86/S86-05-sentinelle-francaise-faction-remparts-lo.jpg",
-      "S-86/S86-01-charpentiers-marine-travaillant-bois-ext.jpg",
       "S-86/S86-06-boulangers-roi-enfournant-pain-quotidien.jpg"
     ]
   },
   {
     "id": "S-03",
     "slug": "ani",
-    "year": 1001,
+    "year": 1000,
     "dur": "01:26",
     "hasEn": 0,
     "badgeFr": "Arménie Bagratide · Xᵉ–XIᵉ s.",
-    "badgeEn": "Armenia · 10th–11th c.",
-    "placeFr": "Ani",
-    "placeEn": "Ani, Akhurian Gorge",
-    "titleFr": "Ani",
-    "titleEn": "Ani: City of a Thousand Churches on the Silk Road",
-    "descFr": "Au tournant de l'an mil, sur un plateau volcanique défendu par les gorges de l'Akhourian, les rois bagratides d'Arménie font d'Ani un carrefour caravanier rivalisant avec Constantinople et Bagdad.",
-    "descEn": "At the turn of the year 1000, Bagratid rulers and architect Trdat raised seismic-resistant volcanic tuff vaults and double ramparts above a deep frontier canyon.",
+    "badgeEn": "Bagratid Golden Age · 10th–11th centuries",
+    "placeFr": "Province de Kars · Turquie",
+    "placeEn": "Kars Province · Turkey",
+    "titleFr": "Les Ruines d'Ani",
+    "titleEn": "The Ruins of Ani",
+    "descFr": "Sur ce vaste plateau balayé par le vent des hautes terres, seules les hautes herbes dorées ondulent désormais entre les coupoles de pierre rose et ocre. Pourtant, autour de l'an mil, les rues d'Ani résonnaient ",
+    "descEn": "On this vast, wind-swept plateau of the high tablelands, only tall golden grasses now sway between pink and ocher stone domes. Yet around the year 1000, the streets of Ani echoed with the languages of merchants",
     "poster": "S-03/S03-06-cite-ani-s-etale-son-plateau.jpg",
     "slides": [
-      "S-03/S03-06-cite-ani-s-etale-son-plateau.jpg",
-      "S-03/S03-08-artisans-travaillent-echafaudage-bois-or.jpg",
-      "S-03/S03-01-extraction-tuf-volcanique-carrieres-proc.jpg"
+      "S-03/S03-06-cite-ani-s-etale-son-plateau.jpg"
     ]
   },
   {
@@ -470,207 +123,146 @@ var EPS=[
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Ère mississippienne · XIᵉ–XIIᵉ s.",
-    "badgeEn": "Mississippian Era · 11th–12th c.",
-    "placeFr": "Cahokia Mounds",
-    "placeEn": "Cahokia Mounds, Illinois",
-    "titleFr": "Cahokia",
-    "titleEn": "Cahokia: Earth Pyramids Larger Than Giza’s Base",
-    "descFr": "Au douzième siècle, face à la confluence du Mississippi et du Missouri, Cahokia rassemble jusqu'à vingt mille habitants autour d'immenses esplanades et de cent vingt tertres monumentaux.",
-    "descEn": "Without wheels or draft animals, Mississippian builders carried 600,000 cubic meters of engineered clay and sand in woven baskets to raise Monks Mound.",
-    "poster": "S-05/S05-05-cite-cahokia-son-grand-tertre-central.jpg",
+    "badgeEn": "Mississippian Culture · c. 1050–1350",
+    "placeFr": "Illinois · États-Unis",
+    "placeEn": "Illinois · USA",
+    "titleFr": "Les Tertres de Cahokia",
+    "titleEn": "Cahokia Mounds",
+    "descFr": "Au lever du soleil sur la grande plaine du Mississippi, les premiers rayons frappent le sommet d'une colline monumentale à quatre terrasses d'où s'élève la fumée des feux cérémoniels. Au XIIe siècle, Cahokia ra",
+    "descEn": "At sunrise on the great Mississippi floodplain, the first rays strike the summit of a monumental four-terraced hill from which the smoke of ceremonial fires rises. In the 12th century, Cahokia brought together ",
+    "poster": "S-05/S05-07-partie-chunkey-cur-cite-cahokia-dominee.jpg",
     "slides": [
-      "S-05/S05-05-cite-cahokia-son-grand-tertre-central.jpg",
       "S-05/S05-01-extraction-manuelle-terre-edification-te.jpg",
-      "S-05/S05-02-ouvriers-batissant-tertre-ceremoniel-cah.jpg"
+      "S-05/S05-10-conseil-dignitaires-deliberant-structure.jpg"
     ]
   },
   {
     "id": "S-04",
     "slug": "nan-madol",
-    "year": 1280,
+    "year": 1450,
     "dur": "01:21",
     "hasEn": 0,
     "badgeFr": "Dynastie Saudeleur · XIIIᵉ s.",
-    "badgeEn": "Micronesia · 13th c.",
-    "placeFr": "Nan Madol",
-    "placeEn": "Pohnpei Reef, Pacific",
+    "badgeEn": "Saudeleur Dynasty · c. 1200–1500",
+    "placeFr": "Île de Pohnpei · Micronésie",
+    "placeEn": "Pohnpei Island · Micronesia",
     "titleFr": "Nan Madol",
-    "titleEn": "Nan Madol: A Hundred Basalt Islets Upon a Coral Reef",
-    "descFr": "Au large de Pohnpei, entre le douzième et le quinzième siècle, la dynastie Saudeleur érige Nan Madol directement sur un récif corallien parcouru par les marées.",
-    "descEn": "Along Pohnpei’s coral reef, Saudeleur builders stacked monumental prismatic basalt columns to raise a lagoon city linked by tidal canals.",
-    "poster": "S-04/S04-13-vue-generale-restituant-venise-pacifique.jpg",
+    "titleEn": "Nan Madol",
+    "descFr": "À marée haute, les pirogues glissent silencieusement entre d'immenses murailles de pierre sombre qui semblent surgir directement des eaux turquoise du lagon. Le clapotis régulier des vagues contre le récif cora",
+    "descEn": "At high tide, canoes glide silently between immense walls of dark stone that appear to rise directly from the turquoise waters of the lagoon. The steadylapping of waves against the coral reef and the rustling o",
+    "poster": "S-04/S04-06-transport-vivres-pirogues-balancier-long.jpg",
     "slides": [
-      "S-04/S04-13-vue-generale-restituant-venise-pacifique.jpg",
-      "S-04/S04-02-representation-schematique-profil-bathym.jpg",
-      "S-04/S04-07-scene-chantier-montrant-transport-materi.jpg"
+      "S-04/S04-02-representation-schematique-profil-bathym.jpg"
     ]
   },
   {
     "id": "S-14",
     "slug": "skara-brae",
-    "year": -3100,
+    "year": -3000,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Néolithique · v. 3180 av. J.-C.",
-    "badgeEn": "Scotland · Neolithic",
-    "placeFr": "Skara Brae",
-    "placeEn": "Bay of Skaill, Orkney",
+    "badgeEn": "Neolithic · c. 3180–2500 BCE",
+    "placeFr": "Archipel des Orcades · Écosse",
+    "placeEn": "Orkney Archipelago · Scotland",
     "titleFr": "Skara Brae",
-    "titleEn": "Skara Brae: Five Thousand Years Sheltered From Northern Gales",
-    "descFr": "Aux Orcades, vers trois mille avant notre ère, les familles néolithiques de Skara Brae encastrent leurs maisons de dalles sèches sous un tertre isolant de tourbe et de cendres.",
-    "descEn": "Older than the Great Pyramids, this Orkney Neolithic village linked sunken stone homes via roofed passages complete with stone beds and hearths.",
-    "poster": "S-14/S14-09-interieur-habitation-neolithique-revele.jpg",
+    "titleEn": "Skara Brae",
+    "descFr": "Au-dehors, les vagues glacées de l'Atlantique Nord frappent la baie de Skaill et le vent siffle sans relâche sur la lande rase. Mais dès que l'on franchit le couloir bas et couvert menant au cœur de la maison, ",
+    "descEn": "Outside, the icy waves of the North Atlantic crash against the Bay of Skaill, and the wind whistles relentlessly across the low moorland. But the moment you step through the low, covered passageway leading to t",
+    "poster": "S-14/S14-06-interieur-habitation-neolithique-revele.jpg",
     "slides": [
-      "S-14/S14-09-interieur-habitation-neolithique-revele.jpg",
-      "S-14/S14-01-vue-schematique-implantation-generale-vi.jpg",
-      "S-14/S14-11-sentier-dalles-pierre-serpente-long-habi.jpg"
+      "S-14/S14-06-interieur-habitation-neolithique-revele.jpg"
     ]
   },
   {
-    "id": "S-80",
-    "slug": "shibam",
-    "year": 1532,
-    "dur": "01:17",
-    "hasEn": 0,
-    "badgeFr": "Hadramaout · XVIᵉ s.",
-    "badgeEn": "Hadramawt · 16th Century",
-    "placeFr": "Shibam",
-    "placeEn": "Shibam, Yemen",
-    "titleFr": "Shibam",
-    "titleEn": "Shibam: Mudbrick Skyscrapers of the Desert",
-    "descFr": "Au seizième siècle, dans la vallée de l'Hadramaout au Yémen, la cité fortifiée de Shibam élève près de cinq cents maisons-tours pour protéger ses habitants des crues et des raids.",
-    "descEn": "In the Hadramawt Valley, master masons raised five hundred seven-story sun-dried mudbrick tower houses sealed with gleaming white lime plaster.",
-    "poster": "S-80/S80-04-scene-vie-familiale-quotidienne-interieu.jpg",
-    "slides": [
-      "S-80/S80-04-scene-vie-familiale-quotidienne-interieu.jpg",
-      "S-80/S80-05-fabrication-artisanale-traditionnelle-br.jpg",
-      "S-80/S80-06-application-minutieuse-enduit-protecteur.jpg"
-    ]
-  },
-  {
-    "id": "S-83",
-    "slug": "grand-zimbabwe",
-    "year": 1380,
-    "dur": "01:18",
-    "hasEn": 0,
-    "badgeFr": "Royaume shona · XIIIᵉ–XVᵉ s.",
-    "badgeEn": "Shona Kingdom · 13th–15th c.",
-    "placeFr": "Grand Zimbabwe",
-    "placeEn": "Great Zimbabwe",
-    "titleFr": "Grand Zimbabwe",
-    "titleEn": "Great Zimbabwe: Monumental Granite Without Mortar",
-    "descFr": "Entre le onzième et le quinzième siècle, Grand Zimbabwe rayonne comme capitale royale et marchande des communautés Shona, reliée aux comptoirs de l'océan Indien.",
-    "descEn": "Across southern Africa’s high plateau, Shona stonecutters split and stacked nearly a million granite blocks without a drop of mortar.",
-    "poster": "S-83/S83-05-vie-quotidienne-cur-enceinte-royale-entr.jpg",
-    "slides": [
-      "S-83/S83-05-vie-quotidienne-cur-enceinte-royale-entr.jpg",
-      "S-83/S83-01-technique-ancestrale-fissuration-thermiq.jpg",
-      "S-83/S83-06-elevation-enceintes-monumentales-pierre.jpg"
-    ]
-  },
-  {
-    "id": "S-84",
-    "slug": "zigong",
-    "year": 1835,
-    "dur": "01:24",
-    "hasEn": 0,
-    "badgeFr": "Chine des Qing · 1835",
-    "badgeEn": "Qing China · 1835",
-    "placeFr": "Zigong",
-    "placeEn": "Zigong, Sichuan",
-    "titleFr": "Puits de sel et pipelines en bambou de Zigong",
-    "titleEn": "Zigong: Thousand-Meter Wells & Bamboo Pipelines",
-    "descFr": "En dix-huit cent trente-cinq, à Zigong dans le Sichuan, le puits Shenhai franchit pour la première fois au monde le cap des mille mètres de profondeur sous un derrick de sapin ligaturé.",
-    "descEn": "In 1835, Sichuan drillers reached brine and natural gas a kilometer underground using bamboo derricks and sealed bamboo pipelines.",
-    "poster": "S-84/S84-06-famille-artisans-participe-taches-evapor.jpg",
-    "slides": [
-      "S-84/S84-06-famille-artisans-participe-taches-evapor.jpg",
-      "S-84/S84-07-marchands-inspectent-production-sel-il-c.jpg",
-      "S-84/S84-08-artisans-sichuan-fabriquent-canalisation.jpg"
-    ]
-  },
-  {
-    "id": "S-85",
-    "slug": "al-jazari",
-    "year": 1206,
+    "id": "S-99",
+    "slug": "ile-sainte-croix",
+    "year": 1604,
     "dur": "01:19",
     "hasEn": 0,
-    "badgeFr": "Anatolie artuqide · 1206",
-    "badgeEn": "Artuqid Anatolia · 1206",
-    "placeFr": "Diyarbakir (ancienne Amid)",
-    "placeEn": "Diyarbakir",
-    "titleFr": "L’horloge à éléphant d’Al-Jazari",
-    "titleEn": "Al-Jazari’s Elephant Water Clock",
-    "descFr": "À Amid, en Haute-Mésopotamie, l'ingénieur Badi al-Zaman al-Jazari conçoit pour la cour artuqide un automate monumental réunissant éléphant indien, dragons chinois et phénix.",
-    "descEn": "In 1206, engineer Al-Jazari united Indian, Greek, Egyptian, and Chinese traditions in a self-resetting hydraulic automaton clock.",
-    "poster": "S-85/S85-02-horloge-elephant-al-jazari-chef-uvre.jpg",
+    "badgeFr": "Port-Royal, Acadie · Hiver 1606-1607",
+    "badgeEn": "Port-Royal 1606",
+    "placeFr": "Habitation de Port-Royal, Acadie",
+    "placeEn": "Habitation de Port-Royal, Acadie",
+    "titleFr": "L'Habitation de Port-Royal et l'Ordre de Bon Temps",
+    "titleEn": "Saint Croix Island and the Port-Royal Habitation",
+    "descFr": "Analyse historique des pratiques alimentaires et sociales comme rempart contre le scorbut et la dépression hivernale.",
+    "descEn": "Analyse historique des pratiques alimentaires et sociales comme rempart contre le scorbut et la dépression hivernale.",
+    "poster": "S-99/S99-03-etablissement-fortifie-port-royal-neige.jpg",
     "slides": [
-      "S-85/S85-02-horloge-elephant-al-jazari-chef-uvre.jpg",
-      "S-85/S85-03-imposantes-murailles-fortifiees-diyarbak.jpg",
-      "S-85/S85-04-savant-al-jazari-trace-plans-detailles.jpg"
+      "S-99/S99-06-moulin-eau-bois-equarri-moud-grain.jpg"
     ]
   },
   {
-    "id": "S-06",
-    "slug": "phare-tevennec",
-    "year": 1875,
-    "dur": "01:20",
-    "hasEn": 0,
-    "badgeFr": "Bretagne · 1875–1910",
-    "badgeEn": "Brittany · 1875–1910",
-    "placeFr": "Îlot de Tévennec",
-    "placeEn": "Tévennec Islet, Raz de Sein",
-    "titleFr": "Le phare de Tévennec",
-    "titleEn": "Tévennec Lighthouse Amid Atlantic Gales",
-    "descFr": "Allumé en dix-huit cent soixante-quinze au nord du redoutable raz de Sein, Tévennec se dresse sur un écueil sans arbre ni port où les tempêtes déferlent parfois par-dessus le toit.",
-    "descEn": "Perched on a wave-battered reef off Brittany, keepers endured isolation and towering equinox storms to guard one of Europe’s fiercest straits.",
-    "poster": "S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
-    "slides": [
-      "S-06/S06-03-gardien-entretient-minutieusement-prisme.jpg",
-      "S-06/S06-04-emplacement-isole-hostile-choisi-eriger.jpg",
-      "S-06/S06-01-construction-acharnee-fondations-phare-s.jpg"
-    ]
+    "id": "S-119",
+    "slug": "s-119",
+    "year": 1604,
+    "dur": "Codex",
+    "hasEn": 1,
+    "badgeFr": "Île Sainte-Croix · Hiver 1604-1605",
+    "badgeEn": "Sainte-Croix Winter 1604",
+    "placeFr": "Île Sainte-Croix, Passamaquoddy",
+    "placeEn": "Île Sainte-Croix, Passamaquoddy",
+    "descFr": "Analyse historique des conditions climatiques et sanitaires.",
+    "descEn": "Analyse historique des conditions climatiques et sanitaires.",
+    "slides": [],
+    "titleFr": "L'hivernage de l'île Sainte-Croix",
+    "titleEn": "L'hivernage de l'île Sainte-Croix",
+    "poster": "../codex_16x9/S-119/S-119_codex_02_foyer_16x9.jpg"
   },
   {
-    "id": "S-51",
-    "slug": "oracle-delphes",
-    "year": -480,
-    "dur": "01:20",
-    "hasEn": 0,
-    "badgeFr": "Grèce classique · VIᵉ–IVᵉ s. av. J.-C.",
-    "badgeEn": "Classical Greece · 6th–4th c. BCE",
-    "placeFr": "Sanctuaire d'Apollon à Delphes",
-    "placeEn": "Sanctuary of Delphi",
-    "titleFr": "Oracle de Delphes",
-    "titleEn": "Sanctuary and Oracle of Delphi",
-    "descFr": "Du sixième au quatrième siècle avant notre ère, cités rivales, marins et souverains gravissent la Voie Sacrée en lacets de Delphes, considérée comme l'Omphalos, le centre du monde.",
-    "descEn": "Clinging to the slopes of Mount Parnassus, Greek architects terraced limestone retaining walls up to Apollo’s temple where the Pythia delivered her prophecies.",
-    "poster": "S-51/S51-03-pythie-inspiree-vapeurs-sacrees-rendant.jpg",
-    "slides": [
-      "S-51/S51-03-pythie-inspiree-vapeurs-sacrees-rendant.jpg",
-      "S-51/S51-01-tailleurs-pierre-antiques-assemblant-blo.jpg",
-      "S-51/S51-04-artisans-grecs-martelant-offrandes-votiv.jpg"
-    ]
-  },
-  {
-    "id": "S-30",
-    "slug": "constantinople-1453",
-    "year": 1453,
+    "id": "S-100",
+    "slug": "isthme-chignectou-fort",
+    "year": 1752,
     "dur": "01:18",
     "hasEn": 0,
-    "badgeFr": "Basculement · Printemps 1453",
-    "badgeEn": "Spring 1453",
-    "placeFr": "Murailles théodosiennes et Corne d’Or",
-    "placeEn": "Theodosian Walls, Constantinople",
-    "titleFr": "Chute de Constantinople",
-    "titleEn": "1453: The Walls of Constantinople",
-    "descFr": "Bâties au cinquième siècle, les murailles théodosiennes alternent calcaire blanc et lits de briques rouges parasismiques sur trois lignes de défense, tandis qu'une lourde chaîne de fer verrouille la Corne d'Or.",
-    "descEn": "For a thousand years, triple concentric land walls and harbour chains defended Constantinople until giant bronze siege bombards reshaped warfare in 1453.",
-    "poster": "S-30/S30-07-puissantes-murailles-theodosiennes-leurs.jpg",
+    "badgeFr": "Chignectou, Acadie · Juin 1755",
+    "badgeEn": "Fort Beauséjour, 1755",
+    "placeFr": "Fort Beauséjour, Aulac, NB",
+    "placeEn": "Fort Beauséjour, Aulac, NB",
+    "titleFr": "Fort Beauséjour et l'isthme de Chignectou",
+    "titleEn": "The Chignecto Isthmus, Fort Beauséjour, and the Great Upheaval",
+    "descFr": "Analyse croisée des sources militaires et des témoignages des colons acadiens.",
+    "descEn": "Analyse croisée des sources militaires et des témoignages des colons acadiens.",
+    "poster": "S-100/S100-02-chantier-fortification-militaire-pose-ma.jpg",
     "slides": [
-      "S-30/S30-07-puissantes-murailles-theodosiennes-leurs.jpg",
-      "S-30/S30-01-fabrication-terrain-boulets-pierre-spher.jpg",
-      "S-30/S30-02-mise-position-colossale-bombarde-bronze.jpg"
+      "S-100/S100-06-vestiges-casemate-pierre-terre-fort-beau.jpg"
+    ]
+  },
+  {
+    "id": "S-118",
+    "slug": "s-118",
+    "year": 1756,
+    "dur": "Codex",
+    "hasEn": 1,
+    "badgeFr": "Miramichi · Hiver 1756-1757",
+    "badgeEn": "Camp d'Espérance, 1756",
+    "placeFr": "Camp d'Espérance, Miramichi, NB",
+    "placeEn": "Camp d'Espérance, Miramichi, NB",
+    "descFr": "Analyse de la transition entre une société agraire stable et une société de réfugiés en survie extrême.",
+    "descEn": "Analyse de la transition entre une société agraire stable et une société de réfugiés en survie extrême.",
+    "slides": [],
+    "titleFr": "Le Grand Dérangement et le camp d'Espérance",
+    "titleEn": "Le Grand Dérangement et le camp d'Espérance",
+    "poster": "../codex_16x9/S-118/S-118_codex_02_foyer_16x9.jpg"
+  },
+  {
+    "id": "S-105",
+    "slug": "grands-chantiers-navals",
+    "year": 1850,
+    "dur": "01:17",
+    "hasEn": 0,
+    "badgeFr": "Nouveau-Brunswick · v. 1850–1880",
+    "badgeEn": "New Brunswick Coasts and Estuaries, c. 1850–1880",
+    "placeFr": "Miramichi, Baie des Chaleurs & Saint-Jean, Nouveau-Bru",
+    "placeEn": "Miramichi, Chaleur Bay & Saint John, New Brunswick",
+    "titleFr": "Les grands chantiers navals en bois du Nouveau-Brunswick",
+    "titleEn": "The Grand Wooden Shipyards of New Brunswick",
+    "descFr": "Au XIXe siècle, des grèves de la baie des Chaleurs et de la Miramichi jusqu’à Saint-Jean, charpentiers, scieurs de long et calfats transforment le pin blanc, l’épinette et les courbes de mélèze en grands trois-",
+    "descEn": "In the 19th century, from the shores of Chaleur Bay and the Miramichi down to Saint John, carpenters, pit sawyers, and caulkers transformed white pine, spruce, and natural larch knees into magnificent three-mas",
+    "poster": "S-105/S105-06-sortie-dun-long-bordage-coffre-etuver.jpg",
+    "slides": [
+      "S-105/S105-06-sortie-dun-long-bordage-coffre-etuver.jpg"
     ]
   },
   {
@@ -681,17 +273,15 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Craco, Basilicate · v. 1960",
     "badgeEn": "Italy",
-    "placeFr": "Craco",
+    "placeFr": "Craco, province de Matera, Basilicate, Italie",
     "placeEn": "Craco, Province of Matera, Basilicata, Italy",
     "titleFr": "Craco",
     "titleEn": "Craco",
     "descFr": "Érigé autour d'une tour normande du onzième siècle en Basilicate, Craco domine des collines de blé et d'oliviers mais repose sur des ravines d'argile friable appelées calanchi.",
     "descEn": "Built around an 11th-century Norman tower in Basilicata, Craco overlooks hills of wheat and olive groves, yet rests upon ravines of friable clay known as calanchi.",
-    "poster": "S-01/S01-02-intervention-carabiniers-ouvriers-lors-g.jpg",
+    "poster": "S-01/S01-06-interieur-delabre-eglise-craco-basilicat.jpg",
     "slides": [
-      "S-01/S01-02-intervention-carabiniers-ouvriers-lors-g.jpg",
-      "S-01/S01-03-geologues-etudiant-terrains-instables-en.jpg",
-      "S-01/S01-04-travaux-consolidation-manuelle-structure.jpg"
+      "S-01/S01-08-preparation-artisanale-pates-traditionne.jpg"
     ]
   },
   {
@@ -702,17 +292,34 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Hashima, Nagasaki · v. 1962",
     "badgeEn": "Hashima Island (Nagasaki), Japan, c. 1962",
-    "placeFr": "Hashima (Gunkanjima)",
+    "placeFr": "Hashima (Gunkanjima), Nagasaki",
     "placeEn": "Hashima (Gunkanjima), Nagasaki",
     "titleFr": "Hashima",
     "titleEn": "Hashima",
     "descFr": "Suivre un trajet du logement aux lieux de travail et de vie collective à Hashima.",
     "descEn": "Follow a journey from housing to workplaces and communal living spaces on Hashima.",
-    "poster": "S-02/S02-02-forteresse-beton-hashima-symbole-expansi.jpg",
+    "poster": "S-02/S02-07-coursives-etroites-residents-vaquent-leu.jpg",
     "slides": [
-      "S-02/S02-02-forteresse-beton-hashima-symbole-expansi.jpg",
-      "S-02/S02-01-mineurs-fond-se-deplacent-installations.jpg",
-      "S-02/S02-03-ouvriers-consolident-infrastructures-ile.jpg"
+      "S-02/S02-08-cour-recreation-amenagee-toit-securise-o.jpg"
+    ]
+  },
+  {
+    "id": "S-06",
+    "slug": "phare-tevennec",
+    "year": 1875,
+    "dur": "01:20",
+    "hasEn": 0,
+    "badgeFr": "Bretagne · 1875–1910",
+    "badgeEn": "Isolated shore-based lighthouse · 1875–1910",
+    "placeFr": "Raz de Sein, Finistère · Bretagne",
+    "placeEn": "Raz de Sein, Finistère · Brittany",
+    "titleFr": "Le phare de Tévennec",
+    "titleEn": "The Tévennec Lighthouse",
+    "descFr": "Allumé en mars 1875 au nord du redoutable raz de Sein, le phare de Tévennec se dresse sur un écueil sans arbre ni terre où les lames déferlent parfois par-dessus le toit. 23 gardiens s'y succèdent en 35 ans ava",
+    "descEn": "Lit in March 1875 north of the formidable Raz de Sein, the Tévennec lighthouse stands on a reef without a tree or patch of earth, where waves sometimes crash right over the roof. Twenty-three keepers succeeded ",
+    "poster": "S-06/S06-07-vie-quotidienne-gardiens-s-organise-espa.jpg",
+    "slides": [
+      "S-06/S06-08-vie-quotidienne-famille-gardiens-terrass.jpg"
     ]
   },
   {
@@ -723,17 +330,16 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Pennsylvanie · 1962",
     "badgeEn": "Pennsylvania",
-    "placeFr": "Centralia",
-    "placeEn": "Centralia, Columbia County, Pennsylvania, United States",
+    "placeFr": "Centralia, comté de Columbia, Pennsylvanie, États-Unis",
+    "placeEn": "Centralia, Columbia County, Pennsylvania, United State",
     "titleFr": "Centralia",
     "titleEn": "Centralia",
-    "descFr": "Fondée au dix-neuvième siècle en Pennsylvanie sur un immense gisement d'anthracite, Centralia prospère avec deux mille habitants au-dessus d'un labyrinthe de galeries minières abandonnées.",
+    "descFr": "Fondée au dix-neuvième siècle en Pennsylvanie sur un immense gisement d'anthracite, Centralia prospère avec 2000 habitants au-dessus d'un labyrinthe de galeries minières abandonnées.",
     "descEn": "Founded in the nineteenth century in Pennsylvania atop a massive anthracite deposit, Centralia once thrived with two thousand residents above a labyrinth of abandoned mining tunnels.",
-    "poster": "S-07/S07-01-section-route-61-detruite-chaleur-intens.jpg",
+    "poster": "S-07/S07-06-surveillance-emanations-gazeuses-chaleur.jpg",
     "slides": [
-      "S-07/S07-01-section-route-61-detruite-chaleur-intens.jpg",
-      "S-07/S07-02-travail-soutenement-bois-galeries-etroit.jpg",
-      "S-07/S07-03-events-ventilation-installes-evacuer-gaz.jpg"
+      "S-07/S07-03-events-ventilation-installes-evacuer-gaz.jpg",
+      "S-07/S07-08-famille-centralia-partage-repas-pendant.jpg"
     ]
   },
   {
@@ -744,17 +350,15 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Limousin, France · v. 1938",
     "badgeEn": "Haute-Vienne, Limousin, France, c. 1938",
-    "placeFr": "Haute-Vienne",
+    "placeFr": "Haute-Vienne, Limousin",
     "placeEn": "Haute-Vienne, Limousin",
     "titleFr": "Oradour-sur-Glane",
     "titleEn": "Oradour-sur-Glane",
     "descFr": "Suivre le parcours commémoratif d’Oradour à partir d’archives et de témoignages documentés.",
     "descEn": "Follow the commemorative path of Oradour through archives and documented testimonies.",
-    "poster": "S-08/S08-03-vue-oradour-glane-1938-montrant-ses.jpg",
+    "poster": "S-08/S08-06-artisane-travaillant-textile-plein-air-d.jpg",
     "slides": [
-      "S-08/S08-03-vue-oradour-glane-1938-montrant-ses.jpg",
-      "S-08/S08-04-forgeron-faconne-outils-fer-forge-main.jpg",
-      "S-08/S08-05-vie-quotidienne-animee-rue-principale-vi.jpg"
+      "S-08/S08-06-artisane-travaillant-textile-plein-air-d.jpg"
     ]
   },
   {
@@ -771,54 +375,345 @@ var EPS=[
     "titleEn": "Humberstone",
     "descFr": "Suivre un trajet à Humberstone entre logement, lieu de travail et services du village.",
     "descEn": "Follow a journey through Humberstone between housing, workplace, and village services.",
-    "poster": "S-09/S09-02-ville-humberstone-centre-nevralgique-ind.jpg",
+    "poster": "S-09/S09-07-interieur-magasin-approvisionnement-humb.jpg",
     "slides": [
-      "S-09/S09-02-ville-humberstone-centre-nevralgique-ind.jpg",
-      "S-09/S09-03-infrastructures-hydrauliques-reservoirs.jpg",
-      "S-09/S09-01-reseau-wagonnets-rails-servant-transport.jpg"
+      "S-09/S09-08-theatre-cite-ouvriere-centre-vie-culture.jpg"
     ]
   },
   {
     "id": "S-10",
     "slug": "kolmanskop",
-    "year": 1925,
+    "year": 1910,
     "dur": "01:24",
     "hasEn": 0,
     "badgeFr": "Namibie · v. 1910-1950",
     "badgeEn": "Namibia",
-    "placeFr": "Kolmanskop",
+    "placeFr": "Kolmanskop, désert du Namib, près de Lüderitz, Namibie",
     "placeEn": "Kolmanskop, Namib Desert, near Lüderitz, Namibia",
     "titleFr": "Kolmanskop",
     "titleEn": "Kolmanskop",
-    "descFr": "En dix-neuf cent huit, lorsqu'un cheminot ramasse un diamant brut dans le sable près de Lüderitz, des centaines de prospecteurs bâtissent Kolmanskop au cœur du Namib balayé par les vents.",
+    "descFr": "En 1908, lorsqu'un cheminot ramasse un diamant brut dans le sable près de Lüderitz, des centaines de prospecteurs bâtissent Kolmanskop au cœur du Namib balayé par les vents.",
     "descEn": "In nineteen hundred and eight, when a railway worker picks up a rough diamond in the sand near Lüderitz, hundreds of prospectors build Kolmanskop in the heart of the wind-swept Namib.",
-    "poster": "S-10/S10-02-interieurs-rudimentaires-kolmanskop-colo.jpg",
+    "poster": "S-10/S10-07-exode-habitants-quittant-kolmanskop-marq.jpg",
     "slides": [
-      "S-10/S10-02-interieurs-rudimentaires-kolmanskop-colo.jpg",
-      "S-10/S10-03-dunes-balayees-vent-reg-caillouteux-dese.jpg",
-      "S-10/S10-04-avril-1908-luderitz-cheminot-zacharias-l.jpg"
+      "S-10/S10-08-hopital-kolmanskop-1915-examen-dun-clich.jpg"
+    ]
+  },
+  {
+    "id": "S-101",
+    "slug": "grande-paix-montreal",
+    "year": 1701,
+    "dur": "01:28",
+    "hasEn": 0,
+    "badgeFr": "Montréal, Québec · 1701",
+    "badgeEn": "Pointe-à-Callière, Montreal, Summer 1701",
+    "placeFr": "Pointe-à-Callière, Montréal, Québec",
+    "placeEn": "Pointe-à-Callière, Montreal, Quebec",
+    "titleFr": "La Grande Paix de Montréal (1701) et le chef Kondiaronk",
+    "titleEn": "The Great Peace of Montreal (1701) and Chief Kondiaronk",
+    "descFr": "À la confluence du Saint-Laurent, des flottes de canots d’écorce venues des Grands Lacs, de l’Acadie et de la vallée du Mississippi convergent vers une grande enceinte diplomatique où l’éloquence du chef wendat",
+    "descEn": "At the confluence of the St. Lawrence, fleets of bark canoes arriving from the Great Lakes, Acadia, and the Mississippi Valley converged on a large diplomatic enclosure where the eloquence of the Wendat chief K",
+    "poster": "S-101/S101-06-arrivee-monumentale-saint-laurent-centai.jpg",
+    "slides": [
+      "S-101/S101-06-arrivee-monumentale-saint-laurent-centai.jpg"
+    ]
+  },
+  {
+    "id": "S-102",
+    "slug": "atelier-gutenberg-mayence",
+    "year": 1450,
+    "dur": "01:23",
+    "hasEn": 0,
+    "badgeFr": "Mayence · v. 1450–1455",
+    "badgeEn": "Mainz (Rhine Valley, c. 1450–1455) & Korean Prec",
+    "placeFr": "Mayence, vallée du Rhin, Allemagne",
+    "placeEn": "Mainz, Rhine Valley, Germany",
+    "titleFr": "L’atelier de Gutenberg à Mayence et les caractères mobiles",
+    "titleEn": "Gutenberg’s Workshop in Mainz and Movable Type",
+    "descFr": "Vers 1450 à Mayence, après les premiers caractères de bronze coréens du Jikji (1377), l’orfèvre Johannes Gutenberg combine moule à main réglable, alliage plomb-étain-antimoine, encre grasse à l’huile de lin et ",
+    "descEn": "Around 1450 in Mainz, following the early Korean bronze type of the Jikji (1377), the goldsmith Johannes Gutenberg combined an adjustable hand mould, a lead-tin-antimony alloy, oil-based linseed ink, and an oak",
+    "poster": "S-102/S102-06-compagnon-encreur-applique-encre-noire-a.jpg",
+    "slides": [
+      "S-102/S102-06-compagnon-encreur-applique-encre-noire-a.jpg"
+    ]
+  },
+  {
+    "id": "S-103",
+    "slug": "tombouctou-bibliotheques-sankore",
+    "year": 1520,
+    "dur": "01:25",
+    "hasEn": 0,
+    "badgeFr": "Tombouctou · v. 1520",
+    "badgeEn": "Niger River Loop (Songhai Empire), c. 1520",
+    "placeFr": "Tombouctou, boucle du Niger",
+    "placeEn": "Timbuktu, Niger Bend",
+    "titleFr": "Tombouctou · Les bibliothèques de Sankoré et les caravanes de sel",
+    "titleEn": "Timbuktu: The Libraries of Sankoré and the Salt Caravans",
+    "descFr": "À la rencontre des pirogues du Niger et des caravanes chargées des dalles de sel du Sahara, copistes, relieurs de cuir et savants comme Ahmed Baba font rayonner 25 000 étudiants autour des mosquées-universités ",
+    "descEn": "Where the canoes of the Niger meet the caravans laden with slabs of Saharan salt, copyists, leather bookbinders, and scholars such as Ahmed Baba draw twenty-five thousand students to the mud-brick mosque-univer",
+    "poster": "S-103/S103-06-groupes-copistes-studieux-travaillant-om.jpg",
+    "slides": [
+      "S-103/S103-06-groupes-copistes-studieux-travaillant-om.jpg"
+    ]
+  },
+  {
+    "id": "S-104",
+    "slug": "pont-inca-corde",
+    "year": 1450,
+    "dur": "01:22",
+    "hasEn": 0,
+    "badgeFr": "Andes péruviennes · XVe s.",
+    "badgeEn": "Apurímac River Gorge (Cusco Region, Andes), 15th",
+    "placeFr": "Quehue, canyon de l’Apurímac, Pérou",
+    "placeEn": "Quehue, Apurímac Canyon, Peru",
+    "titleFr": "Le pont inca en corde tressée de Q’eswachaka",
+    "titleEn": "The Q’eswachaka Hand-Woven Inca Grass Bridge",
+    "descFr": "Sur le réseau routier du Qhapaq Ñan, les familles quechuas récoltent l’herbe haute q’oya, la battent au galet, roulent des milliers de mètres de cordelettes puis tressent six gros câbles porteurs tendus entre d",
+    "descEn": "Along the Qhapaq Ñan road network, Quechua families harvest tall q’oya grass, pound it with stones, roll thousands of meters of thin cords, and then braid six thick load-bearing cables stretched between stone a",
+    "poster": "S-104/S104-07-pont-suspendu-inca-herbe-tressee-permet.jpg",
+    "slides": [
+      "S-104/S104-01-maitres-batisseurs-nouent-tendent-cables.jpg",
+      "S-104/S104-10-vie-quotidienne-andine-villageois-prepar.jpg"
+    ]
+  },
+  {
+    "id": "S-106",
+    "slug": "ecluses-taillees-main",
+    "year": 1826,
+    "dur": "01:19",
+    "hasEn": 0,
+    "badgeFr": "Ontario · 1826–1832",
+    "badgeEn": "Rideau and Cataraqui Rivers (Ottawa – Kingston),",
+    "placeFr": "Jones Falls & Ottawa, Canal Rideau",
+    "placeEn": "Jones Falls & Ottawa, Rideau Canal",
+    "titleFr": "Les écluses taillées à la main du Canal Rideau",
+    "titleEn": "Hand-Cut Locks of the Rideau Canal",
+    "descFr": "Entre 1826 et 1832, artisans canadiens-français, maçons écossais et terrassiers irlandais érigent en pleine forêt le grand barrage-voûte en pierre de Jones Falls et 47 écluses actionnées à la manivelle.",
+    "descEn": "Between 1826 and 1832, French-Canadian artisans, Scottish masons, and Irish laborers erected the grand stone-arch dam at Jones Falls and forty-seven hand-cranked locks deep in the forest.",
+    "poster": "S-106/S106-06-rapides-rocheux-foret-boreale-marecageus.jpg",
+    "slides": [
+      "S-106/S106-06-rapides-rocheux-foret-boreale-marecageus.jpg"
+    ]
+  },
+  {
+    "id": "S-107",
+    "slug": "buxton-terminus-nord",
+    "year": 1849,
+    "dur": "01:19",
+    "hasEn": 0,
+    "badgeFr": "Rivière Détroit et Buxton, Ontario · v. 1849–186",
+    "badgeEn": "Detroit River and the Elgin Settlement (Buxton),",
+    "placeFr": "North Buxton & Rivière Détroit, Ontario",
+    "placeEn": "North Buxton & Detroit River, Ontario",
+    "titleFr": "Buxton et le terminus nord du Chemin de fer clandestin",
+    "titleEn": "Buxton and the Northern Terminus of the Underground Railroad",
+    "descFr": "Guidés par des passeurs clandestins comme Harriet Tubman, hommes, femmes et enfants franchissent la rivière Détroit ou le Niagara et bâtissent à Buxton des fermes modèles autour d’une cloche de liberté et d’une",
+    "descEn": "Guided by clandestine conductors like Harriet Tubman, men, women, and children crossed the Detroit River or the Niagara River to build model farms in Buxton centered around a freedom bell and a renowned school.",
+    "poster": "S-107/S107-06-pionniers-noirs-libres-defrichant-hache.jpg",
+    "slides": [
+      "S-107/S107-08-lecole-renommee-rondins-buxton-1856-enfa.jpg"
+    ]
+  },
+  {
+    "id": "S-108",
+    "slug": "ponts-chevalets-geants",
+    "year": 1881,
+    "dur": "01:21",
+    "hasEn": 0,
+    "badgeFr": "Col Rogers, Colombie-Britannique · 1881–1885",
+    "badgeEn": "Selkirk Mountains and Canadian Rockies, 1881–188",
+    "placeFr": "Col Rogers & Col Kicking Horse, Colombie-Britannique",
+    "placeEn": "Rogers Pass & Kicking Horse Pass, British Columbia",
+    "titleFr": "Les ponts-chevalets géants du col Rogers et des Rocheuses",
+    "titleEn": "The Giant Timber Trestles of Rogers Pass and the Rockies",
+    "descFr": "Pour relier les deux océans, charpentiers et mineurs érigent d’immenses ponts-chevalets en sapin Douglas hauts de 25 étages et des galeries paravalanches en madriers.",
+    "descEn": "To connect the two oceans, carpenters and miners erected immense Douglas fir timber trestles twenty-five stories high and heavy timber snowsheds.",
+    "poster": "S-108/S108-06-travailleurs-mineurs-chinois-venus-guang.jpg",
+    "slides": [
+      "S-108/S108-06-travailleurs-mineurs-chinois-venus-guang.jpg"
+    ]
+  },
+  {
+    "id": "S-109",
+    "slug": "grosse-ile-quai",
+    "year": 1847,
+    "dur": "01:23",
+    "hasEn": 0,
+    "badgeFr": "Halifax · Automne 1929",
+    "badgeEn": "Pier 21: The Gateway",
+    "placeFr": "Quai 21, port d'Halifax, N.-É.",
+    "placeEn": "Quai 21, port d'Halifax, N.-É.",
+    "titleFr": "Le Quai 21 d'Halifax · Porte transatlantique",
+    "titleEn": "Grosse-Île and Pier 21, Halifax · Gateways to the Atlantic",
+    "descFr": "Analyse historique centrée sur la logistique administrative et l'expérience humaine.",
+    "descEn": "Analyse historique centrée sur la logistique administrative et l'expérience humaine.",
+    "poster": "S-109/S109-02-grand-paquebot-transatlantique-accoste-q.jpg",
+    "slides": [
+      "S-109/S109-08-premiers-soins-reconfort-pouponniere-qua.jpg"
     ]
   },
   {
     "id": "S-11",
     "slug": "pompei",
-    "year": 79,
+    "year": 60,
     "dur": "01:23",
     "hasEn": 0,
     "badgeFr": "Campagne romaine, Pompéi · Ier siècle de n. è.",
     "badgeEn": "Roman Campania, 1st century CE",
-    "placeFr": "Pompéi",
+    "placeFr": "Pompéi, Campanie, Italie",
     "placeEn": "Pompeii, Campania, Italy",
     "titleFr": "Pompéi",
     "titleEn": "Pompeii",
     "descFr": "Au premier siècle en Campanie, Pompéi bouillonne d'ateliers, de boulangeries et de comptoirs de rue le long de voies pavées de basalte traversées par de hauts blocs-passages pour piétons.",
     "descEn": "In the first century in Campania, Pompeii bustled with workshops, bakeries, and street-side counters along basalt-paved streets crossed by high pedestrian stepping stones.",
-    "poster": "S-11/S11-02-rue-commercante-animee-pompei-ses-passag.jpg",
+    "poster": "S-11/S11-07-boulanger-pompeien-utilise-meule-lave-ac.jpg",
     "slides": [
-      "S-11/S11-02-rue-commercante-animee-pompei-ses-passag.jpg",
-      "S-11/S11-04-entretien-canalisations-plomb-sein-caste.jpg",
-      "S-11/S11-05-peintres-romains-appliquent-pigments-col.jpg"
+      "S-11/S11-08-marchand-utilise-balance-romaine-bronze.jpg"
     ]
+  },
+  {
+    "id": "S-110",
+    "slug": "ur-babylone-calame",
+    "year": -2100,
+    "dur": "01:18",
+    "hasEn": 0,
+    "badgeFr": "Babylone · v. 1750 av. J.-C.",
+    "badgeEn": "Scribe of Babylon",
+    "placeFr": "Quartier des scribes, Babylone",
+    "placeEn": "Quartier des scribes, Babylone",
+    "titleFr": "Les scribes et le Code d'Hammurabi à Babylone",
+    "titleEn": "Ur and Babylon · The reed pen, clay, and the first laws",
+    "descFr": "Analyse de la matérialité de l'écriture et de la rigueur juridique dans le quartier des scribes.",
+    "descEn": "Analyse de la matérialité de l'écriture et de la rigueur juridique dans le quartier des scribes.",
+    "poster": "S-110/S110-06-inviolabilite-contrats-babyloniens-march.jpg",
+    "slides": [
+      "S-110/S110-09-comptabilite-quotidienne-quais-leuphrate.jpg"
+    ]
+  },
+  {
+    "id": "S-111",
+    "slug": "athenes-kleroterion-machine",
+    "year": -450,
+    "dur": "01:17",
+    "hasEn": 0,
+    "badgeFr": "Athènes · Ve–IVe s. av. J.-C.",
+    "badgeEn": "Agora of Athens, Classical Greece (5th–4th centu",
+    "placeFr": "Agora antique d’Athènes, Grèce",
+    "placeEn": "Ancient Agora of Athens, Greece",
+    "titleFr": "Athènes · Le Kleroterion, la machine en marbre de la démocratie",
+    "titleEn": "Athens · The Kleroterion, the Marble Machine of Democracy",
+    "descFr": "Sur l’Agora d’Athènes, chaque citoyen glisse sa plaquette nominative (pinakion) dans les rainures en marbre du kleroterion, un tube vertical libère au hasard des billes blanches ou noires, et la clepsydre à eau",
+    "descEn": "In the Athenian Agora, each citizen would slip his nameplate (pinakion) into the marble grooves of the kleroterion. A vertical tube would then randomly release white or black balls, while a water clock (clepsyd",
+    "poster": "S-111/S111-06-tirage-sort-public-devant-kleroterion-ma.jpg",
+    "slides": [
+      "S-111/S111-02-citoyens-atheniens-toutes-conditions-pre.jpg"
+    ]
+  },
+  {
+    "id": "S-112",
+    "slug": "tenochtitlan-jardins-flottants",
+    "year": 1550,
+    "dur": "01:19",
+    "hasEn": 0,
+    "badgeFr": "Tenochtitlan · XVe–début XVIe s.",
+    "badgeEn": "Lake basin of Mexico-Texcoco, 15th to early 16th",
+    "placeFr": "Tenochtitlan & Xochimilco, Vallée de Mexico",
+    "placeEn": "Tenochtitlan & Xochimilco, Valley of Mexico",
+    "titleFr": "Tenochtitlan · Les jardins flottants chinampas et la grande digue",
+    "titleEn": "Tenochtitlan · The floating chinampa gardens and the great dike",
+    "descFr": "Au milieu du lac Texcoco, Tenochtitlan sépare eaux salées et eaux douces par la digue de seize kilomètres de Nezahualcóyotl et cultive maïs, amarante et fleurs sur des milliers de chinampas ancrées par des saul",
+    "descEn": "In the middle of Lake Texcoco, Tenochtitlan separated saline and fresh waters through Nezahualcóyotl's sixteen-kilometer dike and cultivated corn, amaranth, and flowers on thousands of chinampas anchored by wil",
+    "poster": "S-112/S112-06-fertilite-perpetuelle-agronomes-chinampe.jpg",
+    "slides": [
+      "S-112/S112-09-quais-vivants-grand-marche-tlatelolco-v.jpg"
+    ]
+  },
+  {
+    "id": "S-113",
+    "slug": "londres-1858-grande",
+    "year": 1858,
+    "dur": "01:24",
+    "hasEn": 0,
+    "badgeFr": "Londres · 1858–1865",
+    "badgeEn": "Banks of the Thames, London, 1858–1865",
+    "placeFr": "Quais de la Tamise & Crossness, Londres",
+    "placeEn": "Thames Embankment & Crossness, London",
+    "titleFr": "Londres 1858 · La Grande Puanteur et les voûtes souterraines de Bazalgette",
+    "titleEn": "London 1858 · The Great Stink and Bazalgette's Underground Vaults",
+    "descFr": "Après l’été 1858 et les cartes du Dr John Snow sur le choléra, Joseph Bazalgette bâtit 130 kilomètres de collecteurs ovoïdes en brique scellée au ciment Portland sous les nouveaux quais de la Tamise jusqu’aux p",
+    "descEn": "Following the summer of 1858 and Dr. John Snow's maps on cholera, Joseph Bazalgette built eighty miles of egg-shaped brick intercepting sewers sealed with Portland cement beneath the new Thames embankments down",
+    "poster": "S-113/S113-06-station-crossness-1864-mecaniciens-assem.jpg",
+    "slides": [
+      "S-113/S113-09-sante-publique-retrouvee-1868-familles-l.jpg"
+    ]
+  },
+  {
+    "id": "S-114",
+    "slug": "s-114-gaspe-baie-des-chaleurs-1534-la-rencontre",
+    "year": 1534,
+    "dur": "Codex",
+    "hasEn": 1,
+    "slides": [],
+    "badgeFr": "Gaspé · Été 1534",
+    "badgeEn": "Chaleur Bay & Pointe de Penouille (Gaspé) · Summ",
+    "placeFr": "Gaspé (Honguedo) & Baie des Chaleurs",
+    "placeEn": "Gaspé (Honguedo) & Chaleur Bay",
+    "titleFr": "Gaspé & Baie des Chaleurs 1534 · La rencontre de Donnacona et Cartier",
+    "titleEn": "Gaspé & Chaleur Bay 1534 · The encounter between Donnacona and Cartier",
+    "descFr": "À l’été 1534, deux petits navires malouins commandés par Jacques Cartier entrent dans la baie des Chaleurs où ils troquent des pelleteries avec les Mi’kmaq en canots d’écorce, avant de rencontrer à Honguedo (Ga",
+    "descEn": "In the summer of 1534, two small ships from Saint-Malo commanded by Jacques Cartier entered Chaleur Bay, where they traded furs with the Mi'kmaq in birchbark canoes, before meeting more than two hundred St. Law",
+    "poster": "../codex_16x9/S-114/S-114_codex_02_foyer_16x9.jpg"
+  },
+  {
+    "id": "S-115",
+    "slug": "s-115-la-hache-enterree-a-chibouktou",
+    "year": 1761,
+    "dur": "Codex",
+    "hasEn": 1,
+    "slides": [],
+    "badgeFr": "Chibouktou (Halifax) · Juin 1761",
+    "badgeEn": "Chibouktou 1761",
+    "placeFr": "Rivage d'Halifax, N.-É.",
+    "placeEn": "Rivage d'Halifax, N.-É.",
+    "titleFr": "La Hache enterrée à Chibouktou",
+    "titleEn": "Peace and Friendship Treaties (1725–1779) · Wampum Diplomacy in Wolastokuk and Mi’kma’ki",
+    "descFr": "Analyse des interactions entre les autorités coloniales et les nations Wabanaki.",
+    "descEn": "Analyse des interactions entre les autorités coloniales et les nations Wabanaki.",
+    "poster": "../codex_16x9/S-115/S-115_codex_02_foyer_16x9.jpg"
+  },
+  {
+    "id": "S-116",
+    "slug": "s-116-la-conference-de-charlottetown",
+    "year": 1864,
+    "dur": "Codex",
+    "hasEn": 1,
+    "slides": [],
+    "badgeFr": "Charlottetown, Î.-P.-É. · Septembre 1864",
+    "badgeEn": "Charlottetown Conference 1864",
+    "placeFr": "Province House, Charlottetown",
+    "placeEn": "Province House, Charlottetown",
+    "titleFr": "La conférence de Charlottetown",
+    "titleEn": "Canadian Confederation (1864–1867) · From Charlottetown to Federal Union",
+    "descFr": "Analyse historique centrée sur les interactions diplomatiques et le contexte matériel de la conférence.",
+    "descEn": "Analyse historique centrée sur les interactions diplomatiques et le contexte matériel de la conférence.",
+    "poster": "../codex_16x9/S-116/S-116_codex_02_foyer_16x9.jpg"
+  },
+  {
+    "id": "S-117",
+    "slug": "s-117-memramcook-1881-la-premiere-convention-nat",
+    "year": 1881,
+    "dur": "Codex",
+    "hasEn": 1,
+    "slides": [],
+    "badgeFr": "Memramcook · Juillet 1881",
+    "badgeEn": "Memramcook Valley, New Brunswick · July 20–21, 1",
+    "placeFr": "Collège Saint-Joseph, Memramcook, Nouveau-Brunswick",
+    "placeEn": "Saint-Joseph's College, Memramcook, New Brunswick",
+    "titleFr": "Memramcook 1881 · La première Convention nationale et la renaissance acadienne",
+    "titleEn": "Memramcook 1881: The First National Convention and the Acadian Renaissance",
+    "descFr": "Les 20 et 21 juillet 1881, 5000 délégués venus de toutes les Maritimes convergent en train et en charrettes vers le Collège Saint-Joseph de Memramcook pour tenir la première Convention nationale acadienne, déba",
+    "descEn": "On July 20 and 21, 1881, five thousand delegates from across the Maritimes converged by train and wagon on Saint-Joseph's College in Memramcook to hold the first National Acadian Convention, debate education, t",
+    "poster": "../codex_16x9/S-117/S-117_codex_02_foyer_16x9.jpg"
   },
   {
     "id": "S-12",
@@ -834,32 +729,62 @@ var EPS=[
     "titleEn": "The Nazca Lines",
     "descFr": "Passer d’un détail au sol à la vue aérienne, puis montrer un tracé à l’échelle.",
     "descEn": "Moving from a ground-level detail to an aerial view, then demonstrating scale-based mapping.",
-    "poster": "S-12/S12-05-creation-minutieuse-immenses-geoglyphes.jpg",
+    "poster": "S-12/S12-06-travail-collectif-degagement-pierres-som.jpg",
     "slides": [
-      "S-12/S12-05-creation-minutieuse-immenses-geoglyphes.jpg",
-      "S-12/S12-06-travail-collectif-degagement-pierres-som.jpg",
-      "S-12/S12-07-utilisation-piquets-bois-cordes-assurer.jpg"
+      "S-12/S12-06-travail-collectif-degagement-pierres-som.jpg"
     ]
+  },
+  {
+    "id": "S-120",
+    "slug": "s-120-grosse-ile-quarantaine-de-1847",
+    "year": 1847,
+    "dur": "Codex",
+    "hasEn": 1,
+    "slides": [],
+    "badgeFr": "Grosse-Île · Été 1847",
+    "badgeEn": "Grosse-Île 1847: The Typhus Quarantine",
+    "placeFr": "Grosse-Île, fleuve Saint-Laurent",
+    "placeEn": "Grosse-Île, fleuve Saint-Laurent",
+    "titleFr": "Grosse-Île · Quarantaine de 1847",
+    "titleEn": "Grosse-Île · Quarantaine de 1847",
+    "descFr": "Analyse historique centrée sur la crise sanitaire et l'échec des infrastructures face à l'ampleur de la famine.",
+    "descEn": "Analyse historique centrée sur la crise sanitaire et l'échec des infrastructures face à l'ampleur de la famine.",
+    "poster": "../codex_16x9/S-120/S-120_codex_02_foyer_16x9.jpg"
+  },
+  {
+    "id": "S-121",
+    "slug": "s-121-l-insurrection-de-la-plaine-du-nord",
+    "year": 1791,
+    "dur": "Codex",
+    "hasEn": 1,
+    "slides": [],
+    "badgeFr": "Plaine du Nord, Saint-Domingue · Août 1791",
+    "badgeEn": "Bois-Caïman 1791",
+    "placeFr": "Bois-Caïman, Plaine du Nord",
+    "placeEn": "Bois-Caïman, Plaine du Nord",
+    "titleFr": "L'insurrection de la Plaine du Nord",
+    "titleEn": "L'insurrection de la Plaine du Nord",
+    "descFr": "Analyse des structures sociales et des rituels de cohésion des esclaves.",
+    "descEn": "Analyse des structures sociales et des rituels de cohésion des esclaves.",
+    "poster": "../codex_16x9/S-121/S-121_codex_02_foyer_16x9.jpg"
   },
   {
     "id": "S-13",
     "slug": "derinkuyu",
-    "year": 780,
+    "year": 1200,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Cappadoce · Époque byzantine",
     "badgeEn": "Turkey",
-    "placeFr": "Derinkuyu",
+    "placeFr": "Derinkuyu, Cappadoce, province de Nevşehir, Türkiye",
     "placeEn": "Derinkuyu, Cappadocia, Nevşehir Province, Turkey",
     "titleFr": "Derinkuyu",
     "titleEn": "Derinkuyu",
-    "descFr": "En Cappadoce, sous un plateau de tuf volcanique tendre, les communautés d'époque byzantine agrandissent un labyrinthe de dix-huit niveaux reliés aux maisons du village pour se mettre à l'abri lors des incursions.",
+    "descFr": "En Cappadoce, sous un plateau de tuf volcanique tendre, les communautés d'époque byzantine agrandissent un labyrinthe de dix-huit niveaux reliés aux maisons du village pour se mettre à l'abri lors des incursion",
     "descEn": "In Cappadocia, beneath a plateau of soft volcanic tuff, Byzantine-era communities expanded an eighteen-level labyrinth connected to village houses to take shelter during raids.",
-    "poster": "S-13/S13-02-habitants-leurs-troupeaux-animent-abords.jpg",
+    "poster": "S-13/S13-06-habitant-communique-etage-superieur-trav.jpg",
     "slides": [
-      "S-13/S13-02-habitants-leurs-troupeaux-animent-abords.jpg",
-      "S-13/S13-03-plateau-cappadoce-surface-parseme-ouvert.jpg",
-      "S-13/S13-04-mineurs-creusent-tuf-volcanique-aide-pic.jpg"
+      "S-13/S13-08-preparation-quotidienne-repas-autour-fou.jpg"
     ]
   },
   {
@@ -870,37 +795,33 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Ukraine · 1986",
     "badgeEn": "Ukraine",
-    "placeFr": "Pripyat",
+    "placeFr": "Pripyat, oblast de Kiev / Polésie, Ukraine",
     "placeEn": "Pripyat, Kyiv Oblast / Polesia, Ukraine",
     "titleFr": "Pripyat",
     "titleEn": "Pripyat",
-    "descFr": "Fondée en dix-neuf cent soixante-dix en Ukraine au bord de la rivière Pripiat, la jeune cité atomique offre avenues arborées, palais de la culture, piscine et parc d'attractions aux familles d'ingénieurs.",
-    "descEn": "Founded in nineteen seventy in Ukraine along the banks of the Prypyat River, the young atomic city offered tree-lined avenues, a palace of culture, a swimming pool, and an amusement park for the families of…",
-    "poster": "S-15/S15-01-promenade-paisible-habitants-avenues-arb.jpg",
+    "descFr": "Fondée en 1970 en Ukraine au bord de la rivière Pripiat, la jeune cité atomique offre avenues arborées, palais de la culture, piscine et parc d'attractions aux familles d'ingénieurs.",
+    "descEn": "Founded in nineteen seventy in Ukraine along the banks of the Prypyat River, the young atomic city offered tree-lined avenues, a palace of culture, a swimming pool, and an amusement park for the families of eng",
+    "poster": "S-15/S15-06-vue-pripiat-abandonnee-ukraine-montrant.jpg",
     "slides": [
-      "S-15/S15-01-promenade-paisible-habitants-avenues-arb.jpg",
-      "S-15/S15-02-entraineur-donnant-consignes-jeunes-nage.jpg",
       "S-15/S15-03-famille-ukrainienne-partage-repas-tradit.jpg"
     ]
   },
   {
     "id": "S-16",
     "slug": "naufrage-endurance",
-    "year": 1915,
+    "year": 1914,
     "dur": "01:40",
     "hasEn": 0,
     "badgeFr": "Antarctique · 1914–1916",
     "badgeEn": "Antarctica and South Atlantic, 1914–1916",
     "placeFr": "Mer de Weddell et île de l'Éléphant, Antarctique",
-    "placeEn": "Mer de Weddell et île de l'Éléphan",
+    "placeEn": "Weddell Sea and Elephant Island, Antarctica",
     "titleFr": "Le naufrage de l'Endurance",
     "titleEn": "The Wreck of the Endurance",
-    "descFr": "En janvier dix-neuf cent quinze, le trois-mâts en chêne et pin Endurance est pris au piège des glaces dérivantes de la mer de Weddell, avant d'être broyé par la pression de la banquise dix mois plus tard.",
-    "descEn": "In January nineteen hundred and fifteen, the oak and pine three-masted ship Endurance became trapped in the drifting ice of the Weddell Sea, before being crushed by the pressure of the pack ice ten months later.",
-    "poster": "S-16/S16-01-janvier-1915-trois-mats-bois-endurance.jpg",
+    "descFr": "En janvier 1915, le trois-mâts en chêne et pin Endurance est pris au piège des glaces dérivantes de la mer de Weddell, avant d'être broyé par la pression de la banquise dix mois plus tard.",
+    "descEn": "In January nineteen hundred and fifteen, the oak and pine three-masted ship Endurance became trapped in the drifting ice of the Weddell Sea, before being crushed by the pressure of the pack ice ten months later",
+    "poster": "S-16/S16-06-photographe-frank-hurley-prepare-son-mat.jpg",
     "slides": [
-      "S-16/S16-01-janvier-1915-trois-mats-bois-endurance.jpg",
-      "S-16/S16-02-ernest-shackleton-capitaine-frank-worsle.jpg",
       "S-16/S16-03-equipage-endurance-tente-liberer-navire.jpg"
     ]
   },
@@ -912,38 +833,34 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Mésopotamie · v. 650 av. n. è.",
     "badgeEn": "Nineveh (Iraq), c. 650 BCE",
-    "placeFr": "Palais Nord",
+    "placeFr": "Palais Nord, Kuyunjik",
     "placeEn": "North Palace, Kuyunjik",
     "titleFr": "La bibliothèque d'Ashurbanipal",
     "titleEn": "The Library of Ashurbanipal",
     "descFr": "Suivre une tablette de sa fabrication à sa lecture moderne, en montrant ce que révèlent ses traces.",
     "descEn": "Follow a tablet from its creation to its modern reading, revealing what its traces tell us.",
-    "poster": "S-17/S17-03-bibliotheque-royale-ashurbanipal-ninive.jpg",
+    "poster": "S-17/S17-08-scribes-assyriens-organisant-meticuleuse.jpg",
     "slides": [
-      "S-17/S17-03-bibliotheque-royale-ashurbanipal-ninive.jpg",
-      "S-17/S17-04-souverain-assyrien-consulte-archives-imp.jpg",
-      "S-17/S17-01-classement-rigoureux-textes-administrati.jpg"
+      "S-17/S17-08-scribes-assyriens-organisant-meticuleuse.jpg"
     ]
   },
   {
     "id": "S-18",
     "slug": "mecanisme-anticythere",
-    "year": -120,
+    "year": -150,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Grèce · IIe–Ier siècle av. n. è.",
     "badgeEn": "Aegean Sea / Rhodes, 2nd–1st century BCE",
-    "placeFr": "Épave d'Anticythère",
+    "placeFr": "Épave d'Anticythère, sud du Péloponnèse, Grèce",
     "placeEn": "Antikythera Shipwreck, southern Peloponnese, Greece",
     "titleFr": "Le mécanisme d'Anticythère",
     "titleEn": "The Antikythera Mechanism",
-    "descFr": "Vers cent avant notre ère, dans les ateliers astronomiques de Rhodes ou Syracuse héritiers d'Archimède, des horlogers grecs assemblent un calculateur analogique avant que son navire ne sombre près d'Anticythère.",
+    "descFr": "Vers cent avant notre ère, dans les ateliers astronomiques de Rhodes ou Syracuse héritiers d'Archimède, des horlogers grecs assemblent un calculateur analogique avant que son navire ne sombre près d'Anticythère",
     "descEn": "Around one hundred BCE, in the astronomical workshops of Rhodes or Syracuse carrying on the legacy of Archimedes, Greek horologists assembled an analog computer before its ship sank near Antikythera.",
-    "poster": "S-18/S18-02-mecanisme-anticythere-assemble-revele-se.jpg",
+    "poster": "S-18/S18-07-plongeurs-eponges-grecs-port-1901-equipe.jpg",
     "slides": [
-      "S-18/S18-02-mecanisme-anticythere-assemble-revele-se.jpg",
-      "S-18/S18-03-artisan-grec-grave-minutieusement-cadran.jpg",
-      "S-18/S18-04-mecanicien-rhodes-taille-roues-dentees-t.jpg"
+      "S-18/S18-08-preparation-plongee-1901-recuperer-vesti.jpg"
     ]
   },
   {
@@ -952,18 +869,16 @@ var EPS=[
     "year": 1170,
     "dur": "01:23",
     "hasEn": 0,
-    "badgeFr": "Plaine de Bagan, Myanmar · XIe-XIIIe s. (v. 1170)",
-    "badgeEn": "Bagan Plain, Myanmar, 11th–13th centuries (c. 1170)",
-    "placeFr": "Boucle de l'Irrawaddy",
+    "badgeFr": "Plaine de Bagan, Myanmar · XIe-XIIIe s. (v. 1170",
+    "badgeEn": "Bagan Plain, Myanmar, 11th–13th centuries (c. 11",
+    "placeFr": "Boucle de l'Irrawaddy, Bagan",
     "placeEn": "Irrawaddy Loop, Bagan",
     "titleFr": "Bagan",
     "titleEn": "Bagan",
     "descFr": "Passer d’une vue d’ensemble à deux édifices, puis relier leur plan aux pratiques documentées.",
     "descEn": "Moving from a panoramic overview to two specific buildings, then connecting their floor plans to documented practices.",
-    "poster": "S-19/S19-09-brume-matinale-plaine-bagan-revelant-amp.jpg",
+    "poster": "S-19/S19-06-travailleurs-creusant-canal-irrigation-t.jpg",
     "slides": [
-      "S-19/S19-09-brume-matinale-plaine-bagan-revelant-amp.jpg",
-      "S-19/S19-01-moines-architectes-etudient-plans-constr.jpg",
       "S-19/S19-02-ouvriers-moines-installant-ornements-ter.jpg"
     ]
   },
@@ -975,17 +890,15 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Tyneham, Dorset, Angleterre · 1943",
     "badgeEn": "England",
-    "placeFr": "Tyneham",
-    "placeEn": "Tyneham, Isle of Purbeck, Dorset, England, United Kingdom",
+    "placeFr": "Tyneham, île de Purbeck, Dorset, Angleterre, Royaume-U",
+    "placeEn": "Tyneham, Isle of Purbeck, Dorset, England, United King",
     "titleFr": "Le village de Tyneham",
     "titleEn": "The Village of Tyneham",
     "descFr": "Niché dans un vallon verdoyant du Dorset face à la Manche, Tyneham vit paisiblement depuis des siècles de pêche, d'élevage de moutons et de chaumières en pierre de Purbeck.",
     "descEn": "Nestled in a verdant Dorset valley facing the English Channel, Tyneham lived peacefully for centuries on fishing, sheep farming, and Purbeck stone cottages.",
-    "poster": "S-20/S20-02-hauteur-yeux-habitant-decouvrant-village.jpg",
+    "poster": "S-20/S20-06-salle-classe-ecole-tyneham-restee-intact.jpg",
     "slides": [
-      "S-20/S20-02-hauteur-yeux-habitant-decouvrant-village.jpg",
-      "S-20/S20-10-vallon-c-tier-tyneham-dorset-lete.jpg",
-      "S-20/S20-03-vallon-paisible-tyneham-dorset-avant-gue.jpg"
+      "S-20/S20-06-salle-classe-ecole-tyneham-restee-intact.jpg"
     ]
   },
   {
@@ -997,43 +910,40 @@ var EPS=[
     "badgeFr": "Petrograd, Russie · 1917-1920",
     "badgeEn": "Petrograd, Russia, 1917–1920",
     "placeFr": "Petrograd (Usine Poutilov & Smolny)",
-    "placeEn": "Petrograd (Usine Poutilov & Smolny",
+    "placeEn": "Petrograd (Putilov Plant & Smolny)",
     "titleFr": "Révolution bolchevique",
     "titleEn": "Bolshevik Revolution",
     "descFr": "Suivre un ouvrier entre usine, soviet et rue sur une carte de Petrograd, puis comparer février et octobre.",
     "descEn": "Follow a worker between the factory, the soviet, and the street on a map of Petrograd, then compare February and October.",
-    "poster": "S-21/S21-02-circulation-tramway-electrique-ancien-ru.jpg",
+    "poster": "S-21/S21-07-activite-quotidienne-travailleurs-travai.jpg",
     "slides": [
-      "S-21/S21-02-circulation-tramway-electrique-ancien-ru.jpg",
-      "S-21/S21-01-transport-marchandises-traineau-hippomob.jpg",
-      "S-21/S21-03-atelier-dimprimerie-petrograd-1917-ouvri.jpg"
+      "S-21/S21-03-atelier-dimprimerie-petrograd-1917-ouvri.jpg",
+      "S-21/S21-08-tramway-epoque-circule-rues-enneigees-pe.jpg"
     ]
   },
   {
     "id": "S-22",
     "slug": "eglises-sous-regime",
-    "year": 1932,
+    "year": 1925,
     "dur": "01:26",
     "hasEn": 0,
-    "badgeFr": "URSS, Moscou & villages russes · 1925-1988",
-    "badgeEn": "USSR, 1925-1988",
-    "placeFr": "Moscou & villages russes",
-    "placeEn": "Moscow & Russian villages",
-    "titleFr": "Églises sous le régime soviétique",
+    "badgeFr": "Moscou · Décembre 1931",
+    "badgeEn": "Moscow 1931: The Secularization of Zamoskvoretch",
+    "placeFr": "Quartier Zamoskvoretchie, Moscou",
+    "placeEn": "Quartier Zamoskvoretchie, Moscou",
+    "titleFr": "Reconversion des églises de Moscou",
     "titleEn": "Churches Under the Soviet Regime",
-    "descFr": "Suivre le parcours d’un bâtiment sur trois plans datés et comparer les usages.",
-    "descEn": "Trace the history of a building across three dated floor plans and compare its various uses.",
-    "poster": "S-22/S22-01-espace-devotion-clandestine-amenage-fide.jpg",
+    "descFr": "Analyse historique centrée sur la reconversion architecturale et la répression religieuse.",
+    "descEn": "Analyse historique centrée sur la reconversion architecturale et la répression religieuse.",
+    "poster": "S-22/S22-06-artisans-reparent-toiture-bois-eglise-or.jpg",
     "slides": [
-      "S-22/S22-01-espace-devotion-clandestine-amenage-fide.jpg",
-      "S-22/S22-02-collecte-cereales-eglise-orthodoxe-requi.jpg",
-      "S-22/S22-03-demontage-cloches-eglise-rurale-russe-re.jpg"
+      "S-22/S22-08-fidele-allume-bougie-milieu-fresques-deg.jpg"
     ]
   },
   {
     "id": "S-23",
     "slug": "mao-petit-livre",
-    "year": 1966,
+    "year": 1964,
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Pékin & provinces, Chine · 1964-1972",
@@ -1044,17 +954,15 @@ var EPS=[
     "titleEn": "Mao and the Little Red Book",
     "descFr": "Suivre un exemplaire de l’impression à la lecture collective, avec comparaison des éditions.",
     "descEn": "Trace a single copy from printing to collective reading, alongside an edition comparison.",
-    "poster": "S-23/S23-02-deplacement-quotidien-citoyens-bicyclett.jpg",
+    "poster": "S-23/S23-06-ouvrier-peignant-mur-rouge-ruelle-tradit.jpg",
     "slides": [
-      "S-23/S23-02-deplacement-quotidien-citoyens-bicyclett.jpg",
-      "S-23/S23-03-conditionnement-empilement-editions-peti.jpg",
-      "S-23/S23-04-composition-manuelle-caracteres-mobiles.jpg"
+      "S-23/S23-08-rassemblement-paysans-rizieres-terrasses.jpg"
     ]
   },
   {
     "id": "S-24",
     "slug": "grand-bond-avant",
-    "year": 1959,
+    "year": 1958,
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Henan & Shanxi, Chine · 1958-1961",
@@ -1065,17 +973,15 @@ var EPS=[
     "titleEn": "Great Leap Forward",
     "descFr": "Suivre le grain du champ aux registres et rendre visibles les écarts entre déclarations et récoltes.",
     "descEn": "Track grain from the fields to the ledgers and reveal the disparities between official reports and actual harvests.",
-    "poster": "S-24/S24-04-organisation-collective-travaux-agricole.jpg",
+    "poster": "S-24/S24-06-fabrication-artisanale-briques-assemblag.jpg",
     "slides": [
-      "S-24/S24-04-organisation-collective-travaux-agricole.jpg",
-      "S-24/S24-05-travaux-communautaires-ruraux-eriger-bar.jpg",
-      "S-24/S24-01-mobilisation-paysanne-massive-transporta.jpg"
+      "S-24/S24-06-fabrication-artisanale-briques-assemblag.jpg"
     ]
   },
   {
     "id": "S-25",
     "slug": "revolution-culturelle-chinoise",
-    "year": 1968,
+    "year": 1966,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Pékin & Campagnes, Chine · 1966-1976",
@@ -1086,11 +992,9 @@ var EPS=[
     "titleEn": "Chinese Cultural Revolution",
     "descFr": "Suivre une école et un objet culturel à travers témoignages et archives datées.",
     "descEn": "Tracing a school and a cultural artifact through personal testimonies and dated archives.",
-    "poster": "S-25/S25-03-jeunes-gens-attente-quai-gare-rurale.jpg",
+    "poster": "S-25/S25-07-voyageurs-attendant-train-leurs-effets-p.jpg",
     "slides": [
-      "S-25/S25-03-jeunes-gens-attente-quai-gare-rurale.jpg",
-      "S-25/S25-04-arrivee-massive-jeunes-instruits-gare-ru.jpg",
-      "S-25/S25-01-scene-quai-animee-locomotive-vapeur-tran.jpg"
+      "S-25/S25-08-jeunes-gens-se-deplacant-village-rural.jpg"
     ]
   },
   {
@@ -1107,32 +1011,28 @@ var EPS=[
     "titleEn": "French Revolution",
     "descFr": "Partir d’un panier et d’un cahier de doléances puis comparer prix et salaire journalier.",
     "descEn": "Start from a market basket and a list of grievances, then compare prices and daily wages.",
-    "poster": "S-26/S26-01-citoyens-delegues-se-rassemblent-1789-de.jpg",
+    "poster": "S-26/S26-06-reunion-politique-revolutionnaire-edific.jpg",
     "slides": [
-      "S-26/S26-01-citoyens-delegues-se-rassemblent-1789-de.jpg",
-      "S-26/S26-02-1789-paris-patriotes-activent-presse-boi.jpg",
-      "S-26/S26-03-revolutionnaires-preparent-proclamations.jpg"
+      "S-26/S26-08-artisan-confectionne-cocardes-laine-tiss.jpg"
     ]
   },
   {
     "id": "S-27",
     "slug": "revolution-industrielle",
-    "year": 1820,
+    "year": 1800,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Manchester, Grande-Bretagne · v. 1800-1840",
-    "badgeEn": "Manchester & Midlands, Great Britain, c. 1800-1840",
+    "badgeEn": "Manchester & Midlands, Great Britain, c. 1800-18",
     "placeFr": "Ancoats (Manchester) & canaux",
     "placeEn": "Ancoats (Manchester) & canals",
     "titleFr": "Révolution industrielle",
     "titleEn": "Industrial Revolution",
     "descFr": "Juxtaposer atelier domestique et filature, avec une horloge et une carte des approvisionnements.",
     "descEn": "Contrast the domestic workshop with the spinning mill, featuring a clock and a supply route map.",
-    "poster": "S-27/S27-05-paysage-urbain-britannique-dix-neuvieme.jpg",
+    "poster": "S-27/S27-06-dechargement-matieres-premieres-quais-s.jpg",
     "slides": [
-      "S-27/S27-05-paysage-urbain-britannique-dix-neuvieme.jpg",
-      "S-27/S27-01-canaux-industriels-manchester-assurent-t.jpg",
-      "S-27/S27-06-dechargement-matieres-premieres-quais-s.jpg"
+      "S-27/S27-01-canaux-industriels-manchester-assurent-t.jpg"
     ]
   },
   {
@@ -1141,46 +1041,61 @@ var EPS=[
     "year": 1872,
     "dur": "01:20",
     "hasEn": 0,
-    "badgeFr": "Tokyo & Tomioka, Japon · v. 1872-1885",
-    "badgeEn": "Tokyo, Yokohama & Tomioka, Japan, c. 1872-1885",
-    "placeFr": "Gare de Shimbashi & Tomioka",
-    "placeEn": "Shimbashi Station & Tomioka",
-    "titleFr": "Restauration de Meiji",
+    "badgeFr": "Tomioka, Gunma · 1873",
+    "badgeEn": "Tomioka Silk Mill, 1873",
+    "placeFr": "Filature de soie de Tomioka, Japon",
+    "placeEn": "Filature de soie de Tomioka, Japon",
+    "titleFr": "La filature de soie modèle de Tomioka",
     "titleEn": "Meiji Restoration",
-    "descFr": "L’école dans le temple. Partir d’une ardoise et du trajet d’une enfant pour montrer comment des locaux existants ont servi aux écoles au début des réformes de Meiji.",
-    "descEn": "School in the temple. Starting from a slate and a child's commute to show how existing local facilities were used for schools at the dawn of the Meiji reforms.",
-    "poster": "S-28/S28-05-port-yokohama-durant-ere-meiji-temoignan.jpg",
+    "descFr": "Analyse technique et sociologique de la rencontre entre savoir-faire séricicole japonais et ingénierie industrielle française.",
+    "descEn": "Analyse technique et sociologique de la rencontre entre savoir-faire séricicole japonais et ingénierie industrielle française.",
+    "poster": "S-28/S28-06-filature-soie-tomioka-utilisant-technolo.jpg",
     "slides": [
-      "S-28/S28-05-port-yokohama-durant-ere-meiji-temoignan.jpg",
-      "S-28/S28-06-filature-soie-tomioka-utilisant-technolo.jpg",
-      "S-28/S28-01-chantier-construction-urbaine-utilisant.jpg"
+      "S-28/S28-06-filature-soie-tomioka-utilisant-technolo.jpg"
     ]
   },
   {
     "id": "S-29",
     "slug": "revolution-haitienne",
-    "year": 1804,
+    "year": 1791,
     "dur": "01:22",
     "hasEn": 0,
-    "badgeFr": "Plaine du Nord, Haïti · 1791-1810",
-    "badgeEn": "Northern Plain & Milot, Haiti, 1791-1810",
-    "placeFr": "Citadelle Laferrière (900 m)",
-    "placeEn": "Citadelle Laferrière (900 m)",
-    "titleFr": "Révolution haïtienne",
+    "badgeFr": "Milot, Haïti · v. 1810",
+    "badgeEn": "Citadelle Laferrière Construction",
+    "placeFr": "Citadelle Laferrière (900 m), Milot",
+    "placeEn": "Citadelle Laferrière (900 m), Milot",
+    "titleFr": "Le chantier de la Citadelle Laferrière",
     "titleEn": "Haitian Revolution",
-    "descFr": "Suivre plusieurs acteurs sur une carte des plantations, des ports et des alliances changeantes.",
-    "descEn": "Follow multiple actors across a map of plantations, ports, and shifting alliances.",
-    "poster": "S-29/S29-04-artillerie-lourde-fer-forge-positionnee.jpg",
+    "descFr": "Analyse technique et humaine du chantier de construction.",
+    "descEn": "Analyse technique et humaine du chantier de construction.",
+    "poster": "S-29/S29-06-exploitation-sucrerie-traditionnelle-pie.jpg",
     "slides": [
-      "S-29/S29-04-artillerie-lourde-fer-forge-positionnee.jpg",
-      "S-29/S29-05-rassemblement-population-troupes-proclam.jpg",
       "S-29/S29-06-exploitation-sucrerie-traditionnelle-pie.jpg"
+    ]
+  },
+  {
+    "id": "S-30",
+    "slug": "constantinople-1453",
+    "year": 1453,
+    "dur": "01:18",
+    "hasEn": 0,
+    "badgeFr": "Basculement · Printemps 1453",
+    "badgeEn": "The Great Turning Point · Spring 1453",
+    "placeFr": "Corne d'Or & Bosphore · Istanbul",
+    "placeEn": "Golden Horn & Bosphorus · Istanbul",
+    "titleFr": "Les Murailles de Constantinople",
+    "titleEn": "The Walls of Constantinople",
+    "descFr": "Érigées au Ve siècle, les murailles terrestres de Théodose alternent pierre calcaire et chaînages de brique rouge sur trois lignes successives. Pendant dix siècles, vingt sièges s'y brisent — jusqu'au printemps",
+    "descEn": "Erected in the 5th century, the Theodosian land walls alternate limestone and red brick banding across three successive lines. For ten centuries, twenty sieges shattered against them—until the spring of 1453, w",
+    "poster": "S-30/S30-06-mineurs-creusant-sape-remparts-constanti.jpg",
+    "slides": [
+      "S-30/S30-01-fabrication-terrain-boulets-pierre-spher.jpg"
     ]
   },
   {
     "id": "S-31",
     "slug": "mines-or-las",
-    "year": 80,
+    "year": 1200,
     "dur": "01:24",
     "hasEn": 0,
     "badgeFr": "Hispanie romaine · v. 80 de n. è.",
@@ -1191,11 +1106,9 @@ var EPS=[
     "titleEn": "Las Médulas Gold Mines",
     "descFr": "Remonter l’eau sur une carte puis utiliser une coupe du relief pour expliquer son rôle.",
     "descEn": "Trace the water on a map, then use a relief cross-section to explain its role.",
-    "poster": "S-31/S31-03-village-exploitation-s-organise-autour-a.jpg",
+    "poster": "S-31/S31-06-excavation-galeries-souterraines-uvre-sa.jpg",
     "slides": [
-      "S-31/S31-03-village-exploitation-s-organise-autour-a.jpg",
-      "S-31/S31-04-controle-topographique-pentes-hydrauliqu.jpg",
-      "S-31/S31-05-separation-aurifere-courants-eau-canalis.jpg"
+      "S-31/S31-06-excavation-galeries-souterraines-uvre-sa.jpg"
     ]
   },
   {
@@ -1212,11 +1125,9 @@ var EPS=[
     "titleEn": "Silver Mines of Potosí",
     "descFr": "Suivre le minerai, les travailleurs et la monnaie sur une coupe puis une carte commerciale.",
     "descEn": "Follow the ore, the workers, and the currency across a cross-section followed by a trade map.",
-    "poster": "S-32/S32-05-paysage-urbain-potosi-marque-ses-infrast.jpg",
+    "poster": "S-32/S32-06-mineur-extrait-minerai-argent-main-galer.jpg",
     "slides": [
-      "S-32/S32-05-paysage-urbain-potosi-marque-ses-infrast.jpg",
-      "S-32/S32-01-extraction-artisanale-transport-minerai.jpg",
-      "S-32/S32-06-mineur-extrait-minerai-argent-main-galer.jpg"
+      "S-32/S32-01-extraction-artisanale-transport-minerai.jpg"
     ]
   },
   {
@@ -1233,10 +1144,9 @@ var EPS=[
     "titleEn": "Salt as a Strategic Resource",
     "descFr": "Mettre un sac de sel à l’échelle d’un ménage puis montrer les frontières fiscales.",
     "descEn": "Scale a bag of salt down to a household level, then reveal the fiscal borders.",
-    "poster": "S-33/S33-03-paysage-marais-salants-domine-grenier-se.jpg",
+    "poster": "S-33/S33-06-travail-sel-exige-precision-constante-ma.jpg",
     "slides": [
-      "S-33/S33-03-paysage-marais-salants-domine-grenier-se.jpg",
-      "S-33/S33-04-recolte-traditionnelle-sel-marais-gueran.jpg"
+      "S-33/S33-06-travail-sel-exige-precision-constante-ma.jpg"
     ]
   },
   {
@@ -1253,11 +1163,9 @@ var EPS=[
     "titleEn": "The Timber of the Great Fleets",
     "descFr": "Suivre un chêne de la forêt au chantier et comparer des volumes de bois utilisable.",
     "descEn": "Follow an oak from the forest to the shipyard and compare the volumes of usable timber.",
-    "poster": "S-34/S34-05-ouvriers-charpentiers-s-activant-autour.jpg",
+    "poster": "S-34/S34-06-inspection-rigoureuse-grumes-chene-offic.jpg",
     "slides": [
-      "S-34/S34-05-ouvriers-charpentiers-s-activant-autour.jpg",
-      "S-34/S34-06-inspection-rigoureuse-grumes-chene-offic.jpg",
-      "S-34/S34-03-debitage-manuel-madriers-chene-grand-pas.jpg"
+      "S-34/S34-06-inspection-rigoureuse-grumes-chene-offic.jpg"
     ]
   },
   {
@@ -1268,17 +1176,15 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Chypre · v. 1320 av. n. è.",
     "badgeEn": "Cyprus & Uluburun, c. 1320 BCE",
-    "placeFr": "Enkomi",
+    "placeFr": "Enkomi, Chypre",
     "placeEn": "Enkomi, Cyprus",
     "titleFr": "Cuivre, étain et âge du bronze",
     "titleEn": "Copper, Tin, and the Bronze Age",
     "descFr": "Décomposer un objet en matières premières et cartographier les origines possibles.",
     "descEn": "Deconstruct an artifact into its raw materials and map their potential origins.",
-    "poster": "S-35/S35-02-artisan-faconnant-lame-bronze-aide-pierr.jpg",
+    "poster": "S-35/S35-06-faconnage-finition-recipient-bronze-aide.jpg",
     "slides": [
-      "S-35/S35-02-artisan-faconnant-lame-bronze-aide-pierr.jpg",
-      "S-35/S35-01-preparation-logistique-transport-lingots.jpg",
-      "S-35/S35-09-chargement-lingots-cuivre-forme-peau-buf.jpg"
+      "S-35/S35-03-preparation-concassage-minerai-cuivre-av.jpg"
     ]
   },
   {
@@ -1289,17 +1195,15 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Anatolie · v. 1000 av. n. è.",
     "badgeEn": "Anatolia & Levant, c. 1000 BCE",
-    "placeFr": "Hattusa",
+    "placeFr": "Hattusa, Anatolie",
     "placeEn": "Hattusa, Anatolia",
     "titleFr": "Le fer et les sociétés",
     "titleEn": "Iron and Societies",
     "descFr": "Comparer deux outils, leurs matières premières et leurs chaînes de fabrication.",
     "descEn": "Compare two tools, their raw materials, and their production processes.",
-    "poster": "S-36/S36-03-agriculture-metallurgie-fer-se-developpe.jpg",
+    "poster": "S-36/S36-06-concassage-tri-prealable-minerai-garanti.jpg",
     "slides": [
-      "S-36/S36-03-agriculture-metallurgie-fer-se-developpe.jpg",
-      "S-36/S36-04-reduction-minerai-fer-bas-fourneau-requi.jpg",
-      "S-36/S36-05-maintien-temperature-fourneau-s-effectue.jpg"
+      "S-36/S36-06-concassage-tri-prealable-minerai-garanti.jpg"
     ]
   },
   {
@@ -1316,11 +1220,9 @@ var EPS=[
     "titleEn": "Coal and Industrialization",
     "descFr": "Relier mine, canal et usine sur une carte, puis comparer l’énergie du charbon et du bois.",
     "descEn": "Connect mine, canal, and factory on a map, then compare the energy of coal versus wood.",
-    "poster": "S-37/S37-04-ateliers-finition-grues-levage-permetten.jpg",
+    "poster": "S-37/S37-06-transformation-bois-charbon-preparation.jpg",
     "slides": [
-      "S-37/S37-04-ateliers-finition-grues-levage-permetten.jpg",
-      "S-37/S37-01-ouvriers-coalbrookdale-transportent-char.jpg",
-      "S-37/S37-05-activite-intense-autour-fourneaux-mobili.jpg"
+      "S-37/S37-06-transformation-bois-charbon-preparation.jpg"
     ]
   },
   {
@@ -1331,17 +1233,15 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Titusville, Pennsylvanie · v. 1865",
     "badgeEn": "Titusville, Pennsylvania, c. 1865",
-    "placeFr": "Oil Creek",
+    "placeFr": "Oil Creek, Titusville",
     "placeEn": "Oil Creek, Titusville",
     "titleFr": "Pétrole et monde moderne",
     "titleEn": "Oil and the Modern World",
     "descFr": "Suivre les fractions d’un baril par un schéma et situer leurs usages dans le temps.",
     "descEn": "Trace the fractions of a barrel through a diagram and situate their uses over time.",
-    "poster": "S-38/S38-08-travailleurs-petrole-pennsylvanie-entour.jpg",
+    "poster": "S-38/S38-06-transport-fluvial-barils-brut-barges-boi.jpg",
     "slides": [
-      "S-38/S38-08-travailleurs-petrole-pennsylvanie-entour.jpg",
-      "S-38/S38-01-chantier-extraction-petroliere-titusvill.jpg",
-      "S-38/S38-02-assemblage-manuel-derrick-bois-equipe-ou.jpg"
+      "S-38/S38-03-activites-extraction-conditionnement-pet.jpg"
     ]
   },
   {
@@ -1352,23 +1252,21 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Îles Chincha, Pérou · v. 1860",
     "badgeEn": "Chincha Islands & Callao, Peru, c. 1860",
-    "placeFr": "Îles Chincha",
+    "placeFr": "Îles Chincha, Pérou",
     "placeEn": "Chincha Islands, Peru",
     "titleFr": "Guano du Pérou",
     "titleEn": "Peruvian Guano",
     "descFr": "Suivre un chargement du littoral au champ et comparer son apport fertilisant.",
     "descEn": "Trace a cargo from the coastline to the fields and compare its fertilizing impact.",
-    "poster": "S-39/S39-05-goulottes-bois-descendaient-guano-falais.jpg",
+    "poster": "S-39/S39-06-ouvriers-extrayaient-pioche-guano-pentes.jpg",
     "slides": [
-      "S-39/S39-05-goulottes-bois-descendaient-guano-falais.jpg",
-      "S-39/S39-01-extraction-chargement-guano-falaises-ile.jpg",
       "S-39/S39-06-ouvriers-extrayaient-pioche-guano-pentes.jpg"
     ]
   },
   {
     "id": "S-40",
     "slug": "commerce-epices",
-    "year": 1502,
+    "year": 1500,
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Calicut, Inde · v. 1500",
@@ -1379,32 +1277,28 @@ var EPS=[
     "titleEn": "The Spice Trade",
     "descFr": "Suivre le poivre à travers ports, intermédiaires et cartes saisonnières.",
     "descEn": "Follow black pepper across ports, intermediaries, and seasonal navigation routes.",
-    "poster": "S-40/S40-03-negoce-epices-attire-marchands-etrangers.jpg",
+    "poster": "S-40/S40-06-activites-chargement-epices-cote-kerala.jpg",
     "slides": [
-      "S-40/S40-03-negoce-epices-attire-marchands-etrangers.jpg",
-      "S-40/S40-04-marchands-locaux-etalent-trient-precieus.jpg",
-      "S-40/S40-05-cueillette-minutieuse-poivre-noir-se-fai.jpg"
+      "S-40/S40-08-utilisation-balances-traditionnelles-bro.jpg"
     ]
   },
   {
     "id": "S-41",
     "slug": "glace-naturelle",
-    "year": 1833,
+    "year": 1850,
     "dur": "01:23",
     "hasEn": 0,
     "badgeFr": "Boston, États-Unis · XIXe siècle",
     "badgeEn": "New England and export markets, 19th century",
-    "placeFr": "Boston et étang de Walden",
+    "placeFr": "Boston et étang de Walden, Massachusetts, États-Unis",
     "placeEn": "Boston and Walden Pond, Massachusetts, United States",
     "titleFr": "Glace naturelle",
     "titleEn": "Natural Ice",
     "descFr": "Coupe d’une glacière et suivi d’un chargement depuis le lac jusqu’au client.",
     "descEn": "Cross-section of an icehouse followed by tracking a shipment from the lake to the customer.",
-    "poster": "S-41/S41-03-glace-importee-est-debarquee-ports-tropi.jpg",
+    "poster": "S-41/S41-06-sciure-bois-sert-isolant-thermique-natur.jpg",
     "slides": [
-      "S-41/S41-03-glace-importee-est-debarquee-ports-tropi.jpg",
-      "S-41/S41-04-marquage-glace-chevaux-permet-decouper-b.jpg",
-      "S-41/S41-05-ouvriers-decoupent-glace-blocs-uniformes.jpg"
+      "S-41/S41-10-familles-ouvriers-travaillent-vivent-ryt.jpg"
     ]
   },
   {
@@ -1421,38 +1315,34 @@ var EPS=[
     "titleEn": "Irrigation in Mesopotamia",
     "descFr": "Maquette de canaux et carte du calendrier agricole, avec comparaison des surfaces irriguées.",
     "descEn": "Model of canals and an agricultural calendar map, with a comparison of irrigated areas.",
-    "poster": "S-42/S42-03-systeme-irrigation-sumerien-acheve-assur.jpg",
+    "poster": "S-42/S42-06-ouvriers-extrayant-vase-canal-maintenir.jpg",
     "slides": [
-      "S-42/S42-03-systeme-irrigation-sumerien-acheve-assur.jpg",
-      "S-42/S42-04-scribe-sumerien-supervise-travaux-irriga.jpg",
-      "S-42/S42-05-ouvriers-sumeriens-consolidant-berges-ca.jpg"
+      "S-42/S42-06-ouvriers-extrayant-vase-canal-maintenir.jpg"
     ]
   },
   {
     "id": "S-43",
     "slug": "ressources-sur-rapa",
-    "year": 1430,
+    "year": 1450,
     "dur": "01:17",
     "hasEn": 0,
-    "badgeFr": "Rapa Nui · v. 1450",
-    "badgeEn": "Rapa Nui (Easter Island), c. 1450",
-    "placeFr": "Rano Raraku & littoral",
-    "placeEn": "Rano Raraku & coastline",
-    "titleFr": "Ressources sur Rapa Nui",
+    "badgeFr": "Orongo, Rapa Nui · v. 1680",
+    "badgeEn": "Orongo Stone Gardens",
+    "placeFr": "Falaises d'Orongo, Rano Kau, Rapa Nui",
+    "placeEn": "Falaises d'Orongo, Rano Kau, Rapa Nui",
+    "titleFr": "Les jardins de pierre manavai d'Orongo",
     "titleEn": "Resources on Rapa Nui",
-    "descFr": "Montrer un jardin de pierres, cartographier les sols et rapprocher plusieurs indices environnementaux.",
-    "descEn": "Showcase a stone garden, map the soils, and bring together multiple environmental clues.",
-    "poster": "S-43/S43-04-habitants-cultivent-leurs-terres-protege.jpg",
+    "descFr": "Analyse de l'ingénierie lithique (manavai) comme réponse à l'érosion.",
+    "descEn": "Analyse de l'ingénierie lithique (manavai) comme réponse à l'érosion.",
+    "poster": "S-43/S43-07-habitants-cultivent-vegetaux-proteges-ve.jpg",
     "slides": [
-      "S-43/S43-04-habitants-cultivent-leurs-terres-protege.jpg",
-      "S-43/S43-01-sculpteur-artisan-rapa-nui-presente-ses.jpg",
-      "S-43/S43-05-communaute-s-affaire-preparation-repas-c.jpg"
+      "S-43/S43-08-population-locale-exploite-ressources-co.jpg"
     ]
   },
   {
     "id": "S-44",
     "slug": "odyssee-voyage-ulysse",
-    "year": -800,
+    "year": -1200,
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Mer Ionienne & Ithaque · v. 1200-750 av. J.-C.",
@@ -1463,20 +1353,18 @@ var EPS=[
     "titleEn": "Odyssey and Voyage of Ulysses",
     "descFr": "Faire alterner épisodes racontés, carte à repères attestés et exercice de navigation par les vents.",
     "descEn": "Alternating narrated episodes, map with verified landmarks, and wind-based navigation exercises.",
-    "poster": "S-44/S44-01-navire-mycenien-bois-cedre-naviguant-cot.jpg",
+    "poster": "S-44/S44-06-vue-depuis-grande-salle-palais-mycenien.jpg",
     "slides": [
-      "S-44/S44-01-navire-mycenien-bois-cedre-naviguant-cot.jpg",
-      "S-44/S44-02-amarrage-galere-mycenienne-cote-rocheuse.jpg",
-      "S-44/S44-03-galere-antique-manuvree-rameurs-long-fal.jpg"
+      "S-44/S44-09-artisane-tissant-etoffes-metier-poids-tr.jpg"
     ]
   },
   {
     "id": "S-45",
     "slug": "guerre-troie",
-    "year": -1220,
+    "year": -1250,
     "dur": "01:18",
     "hasEn": 0,
-    "badgeFr": "Citadelle de Troie (Hisarlik) · v. 1250-1180 av. J.-C.",
+    "badgeFr": "Citadelle de Troie (Hisarlik) · v. 1250-1180 av.",
     "badgeEn": "Hisarlik (Troy VI-VIIa), c. 1250-1180 BCE",
     "placeFr": "Citadelle de Troie (Hisarlik)",
     "placeEn": "Citadel of Troy (Hisarlik)",
@@ -1484,17 +1372,15 @@ var EPS=[
     "titleEn": "Trojan War",
     "descFr": "Superposer les couches du site et faire lire un passage de l’épopée.",
     "descEn": "Superimpose the strata of the site and present a reading of an epic passage.",
-    "poster": "S-45/S45-01-vue-generale-imposantes-fortifications-p.jpg",
+    "poster": "S-45/S45-06-bateaux-bois-sont-echoues-plage-pied.jpg",
     "slides": [
-      "S-45/S45-01-vue-generale-imposantes-fortifications-p.jpg",
-      "S-45/S45-05-ane-bat-chemine-chemin-pave-menant.jpg",
       "S-45/S45-06-bateaux-bois-sont-echoues-plage-pied.jpg"
     ]
   },
   {
     "id": "S-46",
     "slug": "minotaure-palais-cnossos",
-    "year": -1550,
+    "year": -1600,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Cnossos, Crète minoenne · v. 1600-1450 av. J.-C.",
@@ -1505,11 +1391,10 @@ var EPS=[
     "titleEn": "Minotaur and the Palace of Knossos",
     "descFr": "Comparer le plan de Cnossos, un objet figurant un taureau et un plan imaginaire étiqueté.",
     "descEn": "Compare the plan of Knossos, an artifact depicting a bull, and an annotated imaginary floor plan.",
-    "poster": "S-46/S46-01-majestueux-palais-cnossos-crete-minoenne.jpg",
+    "poster": "S-46/S46-06-grands-vases-stockage-terre-cuite-aligne.jpg",
     "slides": [
-      "S-46/S46-01-majestueux-palais-cnossos-crete-minoenne.jpg",
-      "S-46/S46-02-superbes-escaliers-interieurs-palais-cno.jpg",
-      "S-46/S46-03-detail-architecture-minoenne-cnossos-mon.jpg"
+      "S-46/S46-03-detail-architecture-minoenne-cnossos-mon.jpg",
+      "S-46/S46-10-artisan-minoen-peignant-fresque-murale-p.jpg"
     ]
   },
   {
@@ -1518,46 +1403,43 @@ var EPS=[
     "year": -360,
     "dur": "01:22",
     "hasEn": 0,
-    "badgeFr": "Athènes & Théra · 360 av. J.-C. & Âge du Bronze",
-    "badgeEn": "Athens (360 BCE) & Thera",
-    "placeFr": "Académie & caldeira de Théra",
-    "placeEn": "Academy & Caldera of Thera",
-    "titleFr": "Atlantide",
+    "badgeFr": "Théra, Cyclades · v. 1620 av. J.-C.",
+    "badgeEn": "Akrotiri: The Prehistoric Aegean Hub",
+    "placeFr": "Port d'Akrotiri, Santorin",
+    "placeEn": "Port d'Akrotiri, Santorin",
+    "titleFr": "Akrotiri à Théra avant l'éruption",
     "titleEn": "Atlantis",
-    "descFr": "Distinguer le monde du dialogue et une carte de contexte grecque, puis lire un court passage.",
-    "descEn": "Distinguish the world of the dialogue from a Greek context map, then read a short passage.",
-    "poster": "S-47/S47-03-galeres-antiques-naviguant-baie-santorin.jpg",
+    "descFr": "Analyse de la couche de téphra volcanique ayant scellé la ville au XVIIe siècle av. J.-C.",
+    "descEn": "Analyse de la couche de téphra volcanique ayant scellé la ville au XVIIe siècle av. J.-C.",
+    "poster": "S-47/S47-07-scribes-erudits-travail-cite-cotiere-uti.jpg",
     "slides": [
-      "S-47/S47-03-galeres-antiques-naviguant-baie-santorin.jpg",
-      "S-47/S47-04-architecte-antique-consultant-plans-geom.jpg",
-      "S-47/S47-01-chantier-naval-antique-ou-ouvriers-assem.jpg"
+      "S-47/S47-07-scribes-erudits-travail-cite-cotiere-uti.jpg"
     ]
   },
   {
     "id": "S-48",
     "slug": "douze-travaux-heracles",
-    "year": -550,
+    "year": -1250,
     "dur": "01:21",
     "hasEn": 0,
-    "badgeFr": "Argolide & Olympie · v. 1250-450 av. J.-C.",
-    "badgeEn": "Argolis & Olympia, Greece, c. 1250-450 BCE",
-    "placeFr": "Tirynthe",
-    "placeEn": "Tiryns, Nemea & Olympia",
-    "titleFr": "Douze travaux d’Héraclès",
+    "badgeFr": "Olympie, Élide · 456 av. J.-C.",
+    "badgeEn": "Olympia 456 BC",
+    "placeFr": "Temple de Zeus, Olympie",
+    "placeEn": "Temple de Zeus, Olympie",
+    "titleFr": "Les métopes d'Héraclès au temple d'Olympie",
     "titleEn": "The Twelve Labors of Heracles",
-    "descFr": "Associer une sélection de travaux à des objets figurés, puis comparer les variantes.",
-    "descEn": "Pairing a selection of labors with figurative objects, then comparing the variations.",
-    "poster": "S-48/S48-08-potier-decore-habilement-amphore-figures.jpg",
+    "descFr": "Analyse du style sévère et de la fonction politique du sanctuaire.",
+    "descEn": "Analyse du style sévère et de la fonction politique du sanctuaire.",
+    "poster": "S-48/S48-06-chantier-construction-temple-grec-utilis.jpg",
     "slides": [
-      "S-48/S48-08-potier-decore-habilement-amphore-figures.jpg",
-      "S-48/S48-01-tailleurs-pierre-s-activent-couloir-murs.jpg",
-      "S-48/S48-02-chantier-antique-anime-montre-taille-blo.jpg"
+      "S-48/S48-03-sculpteurs-faconnent-reliefs-classiques.jpg",
+      "S-48/S48-09-preparation-athletes-jeux-sportifs-cadre.jpg"
     ]
   },
   {
     "id": "S-49",
     "slug": "mont-olympe-dieux",
-    "year": -420,
+    "year": -700,
     "dur": "01:24",
     "hasEn": 0,
     "badgeFr": "Massif de l'Olympe & Dion · v. 700-350 av. J.-C.",
@@ -1568,17 +1450,15 @@ var EPS=[
     "titleEn": "Mount Olympus and the Greek Gods",
     "descFr": "Passer d’un relief réel à une scène mythique puis situer un sanctuaire attesté.",
     "descEn": "Transitioning from a real geographical landscape to a mythical scene, and subsequently locating a documented sanctuary.",
-    "poster": "S-49/S49-06-stands-offrandes-poteries-disposes-dalle.jpg",
+    "poster": "S-49/S49-04-voie-pavee-permet-acheminement-materiaux.jpg",
     "slides": [
-      "S-49/S49-06-stands-offrandes-poteries-disposes-dalle.jpg",
-      "S-49/S49-01-sculpteurs-faconnent-statue-divine-abri.jpg",
-      "S-49/S49-02-transport-pose-blocs-calcaire-animent-ch.jpg"
+      "S-49/S49-01-sculpteurs-faconnent-statue-divine-abri.jpg"
     ]
   },
   {
     "id": "S-50",
     "slug": "hades-monde-souterrain",
-    "year": -400,
+    "year": -500,
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Achéron (Épire) & Athènes · v. 500-300 av. J.-C.",
@@ -1589,38 +1469,55 @@ var EPS=[
     "titleEn": "Hades and the Underworld",
     "descFr": "Comparer une scène textuelle, un vase et un rite documenté.",
     "descEn": "Compare a textual scene, a vase painting, and a documented ritual.",
-    "poster": "S-50/S50-10-crypte-souterraine-nekromanteion-lieu-ri.jpg",
+    "poster": "S-50/S50-06-vue-generale-chantier-long-riviere-sacre.jpg",
     "slides": [
-      "S-50/S50-10-crypte-souterraine-nekromanteion-lieu-ri.jpg",
       "S-50/S50-01-construction-nekromanteion-rives-acheron.jpg",
-      "S-50/S50-02-transport-fluvial-materiaux-site-sanctua.jpg"
+      "S-50/S50-16-preparation-offrandes-rituelles-ceramiqu.jpg"
+    ]
+  },
+  {
+    "id": "S-51",
+    "slug": "oracle-delphes",
+    "year": -600,
+    "dur": "01:20",
+    "hasEn": 0,
+    "badgeFr": "Grèce classique · VIᵉ–IVᵉ s. av. J.-C.",
+    "badgeEn": "Classical Greece · 6th–4th century BCE",
+    "placeFr": "Mont Parnasse, Phocide · Grèce",
+    "placeEn": "Mount Parnassus, Phocis · Greece",
+    "titleFr": "Sanctuaire et Oracle de Delphes",
+    "titleEn": "Sanctuary and Oracle of Delphi",
+    "descFr": "Suspendu à 600 mètres au-dessus d'une vallée d'oliviers descendant vers le golfe de Corinthe, Delphes était pour les Grecs l'Omphalos — le nombril du monde. Cités rivales, colons en partance et souverains étran",
+    "descEn": "Suspended six hundred meters above a valley of olive trees descending toward the Gulf of Corinth, Delphi was for the Greeks the Omphalos—the navel of the world. Rival city-states, departing colonists, and forei",
+    "poster": "S-51/S51-07-pelerins-se-reposant-partageant-repas-tr.jpg",
+    "slides": [
+      "S-51/S51-01-tailleurs-pierre-antiques-assemblant-blo.jpg",
+      "S-51/S51-08-jeunes-athletes-grecs-se-preparant-epreu.jpg"
     ]
   },
   {
     "id": "S-52",
     "slug": "promethee-feu",
-    "year": -440,
+    "year": -600,
     "dur": "01:20",
     "hasEn": 0,
-    "badgeFr": "Athènes (Céramique) & Caucase · v. 600-400 av. J.-C.",
-    "badgeEn": "Caucasus & Athens (Ceramics), c. 600-400 BCE",
-    "placeFr": "Fours et fonderies d'Athènes",
-    "placeEn": "Furnaces and Foundries of Athens",
-    "titleFr": "Prométhée et le feu",
+    "badgeFr": "Athènes · v. 480 av. J.-C.",
+    "badgeEn": "Bronze Casting in the Kerameikos",
+    "placeFr": "Quartier du Céramique, Athènes",
+    "placeEn": "Quartier du Céramique, Athènes",
+    "titleFr": "Les fours de bronziers du Céramique",
     "titleEn": "Prometheus and Fire",
-    "descFr": "Comparer des versions et montrer les usages matériels du feu par trois objets.",
-    "descEn": "Compare accounts and demonstrate the material uses of fire through three objects.",
-    "poster": "S-52/S52-03-potiers-grecs-rangent-amphores-terre-cui.jpg",
+    "descFr": "Analyse archéologique des vestiges de fours et des représentations iconographiques sur céramique.",
+    "descEn": "Analyse archéologique des vestiges de fours et des représentations iconographiques sur céramique.",
+    "poster": "S-52/S52-06-coulee-metal-fusion-moule-terre-cuite.jpg",
     "slides": [
-      "S-52/S52-03-potiers-grecs-rangent-amphores-terre-cui.jpg",
-      "S-52/S52-01-artisan-grec-utilisant-tige-ferule-trans.jpg",
-      "S-52/S52-04-ouvriers-antiques-activant-soufflets-cui.jpg"
+      "S-52/S52-06-coulee-metal-fusion-moule-terre-cuite.jpg"
     ]
   },
   {
     "id": "S-53",
     "slug": "dedale-icare",
-    "year": -450,
+    "year": -1500,
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Cnossos & mer Icarienne · v. 1500-450 av. J.-C.",
@@ -1631,242 +1528,240 @@ var EPS=[
     "titleEn": "Daedalus and Icarus",
     "descFr": "Illustrer le vol comme scène mythique, puis relier l’itinéraire au relief et aux vents réels.",
     "descEn": "Illustrate flight as a mythical scene, then connect the itinerary to real terrain and winds.",
-    "poster": "S-53/S53-03-assemblage-final-prend-forme-alors-que.jpg",
+    "poster": "S-53/S53-06-cire-abeille-est-chauffee-brasero-tradit.jpg",
     "slides": [
-      "S-53/S53-03-assemblage-final-prend-forme-alors-que.jpg",
-      "S-53/S53-04-maitre-artisan-mesure-assemble-premiers.jpg",
-      "S-53/S53-01-artisan-prepare-elements-bois-roseau-nec.jpg"
+      "S-53/S53-06-cire-abeille-est-chauffee-brasero-tradit.jpg"
     ]
   },
   {
     "id": "S-54",
     "slug": "persephone-saisons",
-    "year": -460,
+    "year": -600,
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Éleusis, Attique · v. 600-350 av. J.-C.",
     "badgeEn": "Eleusis & Attica, Greece, c. 600–350 BCE",
     "placeFr": "Sanctuaire d'Éleusis & plaine Rarienne",
-    "placeEn": "Sanctuaire d'Éleusis & plaine Rari",
+    "placeEn": "Sanctuary of Eleusis & Rarian Plain",
     "titleFr": "Perséphone et les saisons",
     "titleEn": "Persephone and the Seasons",
     "descFr": "Le tiers de Perséphone. Partir d’une grenade, comparer le tiers de l’année dans l’Hymne à Déméter à la moitié chez Ovide, puis revenir aux vestiges d’Éleusis.",
     "descEn": "Persephone's third. Starting from a pomegranate, compare the third of the year in the Homeric Hymn to Demeter with the half in Ovid, then return to the ruins of Eleusis.",
-    "poster": "S-54/S54-01-kernos-cultuel-terre-cuite-silos-grains.jpg",
+    "poster": "S-54/S54-06-offrandes-rituelles-ble-grenades-fraiche.jpg",
     "slides": [
-      "S-54/S54-01-kernos-cultuel-terre-cuite-silos-grains.jpg",
-      "S-54/S54-02-moisson-ble-pied-ploutonion-sanctuaire-e.jpg",
-      "S-54/S54-03-taille-blocs-marbre-levage-colonnes-edif.jpg"
+      "S-54/S54-08-tri-conservation-cereales-grands-pithoi.jpg"
     ]
   },
   {
     "id": "S-55",
     "slug": "jason-toison-or",
-    "year": -600,
+    "year": -1300,
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Thessalie & Colchide · v. 1300-500 av. J.-C.",
-    "badgeEn": "Thessaly, Bosporus & Colchis (Georgia), c. 1300-500 BCE",
+    "badgeEn": "Thessaly, Bosporus & Colchis (Georgia), c. 1300-",
     "placeFr": "Golfe de Pagases & rivières de Colchide",
-    "placeEn": "Golfe de Pagases & rivières de Col",
+    "placeEn": "Gulf of Pagasae & Rivers of Colchis",
     "titleFr": "Jason et Toison d’or",
     "titleEn": "Jason and the Golden Fleece",
     "descFr": "Comparer carte des routes maritimes et trajet raconté, avec légendes distinctes.",
     "descEn": "Compare the map of maritime routes with the narrated journey, featuring distinct legends.",
-    "poster": "S-55/S55-05-orpailleurs-utilisent-toisons-mouton-cap.jpg",
+    "poster": "S-55/S55-04-extraction-aurifere-toisons-rivieres-cau.jpg",
     "slides": [
-      "S-55/S55-05-orpailleurs-utilisent-toisons-mouton-cap.jpg",
-      "S-55/S55-06-technique-ancestrale-recuperation-or-imm.jpg",
-      "S-55/S55-01-construction-navale-artisanale-littoral.jpg"
+      "S-55/S55-04-extraction-aurifere-toisons-rivieres-cau.jpg"
+    ]
+  },
+  {
+    "id": "S-56",
+    "slug": "pyramides-egypte",
+    "year": 1200,
+    "dur": "01:18",
+    "hasEn": 0,
+    "badgeFr": "Gizeh, Égypte · Ancien Empire",
+    "badgeEn": "Giza, Old Kingdom",
+    "placeFr": "Nécropole de Gizeh, plateau du Caire, Égypte",
+    "placeEn": "Giza Necropolis, Cairo Plateau, Egypt",
+    "titleFr": "Pyramides d’Égypte",
+    "titleEn": "Pyramids of Egypt",
+    "descFr": "Vers 2560 avant notre ère, comme le révèle le journal sur papyrus de l'inspecteur Merer, la crue annuelle du Nil transforme la plaine en autoroute fluviale jusqu'aux bassins creusés au pied du plateau de Gizeh.",
+    "descEn": "Around 2560 BCE, as revealed in the papyrus logbook of Inspector Merer, the annual flooding of the Nile turned the plain into a river highway leading right up to the basins excavated at the foot of the Giza pla",
+    "poster": "S-56/S56-06-grande-pyramide-gizeh-achevee-2550-av.jpg",
+    "slides": [
+      "S-56/S56-02-scribes-ouvriers-organisent-dechargement.jpg"
     ]
   },
   {
     "id": "S-57",
     "slug": "aqueducs-romains",
-    "year": 50,
+    "year": 60,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Nîmes, Gaule · Ier siècle apr. J.-C.",
     "badgeEn": "Nîmes, Roman Imperial Era",
-    "placeFr": "Aqueduc de Nîmes et Pont du Gard",
+    "placeFr": "Aqueduc de Nîmes et Pont du Gard, Occitanie, France",
     "placeEn": "Nîmes Aqueduct and Pont du Gard, Occitanie, France",
     "titleFr": "Aqueducs romains",
     "titleEn": "Roman Aqueducts",
-    "descFr": "Au premier siècle de notre ère, l'aqueduc de Nîmes achemine chaque jour trente-cinq mille mètres cubes d'eau de source avec seulement douze mètres de dénivelé total d'un bout à l'autre du parcours.",
+    "descFr": "Au premier siècle de notre ère, l'aqueduc de Nîmes achemine chaque jour 35 000 mètres cubes d'eau de source avec seulement douze mètres de dénivelé total d'un bout à l'autre du parcours.",
     "descEn": "In the first century AD, the Nîmes aqueduct transported thirty-five thousand cubic meters of spring water daily with a total elevation drop of only twelve meters from one end of the route to the other.",
     "poster": "S-57/S57-06-bassin-distribution-repartit-eau-aqueduc.jpg",
     "slides": [
-      "S-57/S57-06-bassin-distribution-repartit-eau-aqueduc.jpg",
       "S-57/S57-01-ingenieurs-romains-ou-libratores-utilise.jpg",
-      "S-57/S57-07-technicien-romain-ajuste-son-niveau-eau.jpg"
+      "S-57/S57-09-ouvriers-specialises-descendent-canal-ob.jpg"
     ]
   },
   {
     "id": "S-58",
     "slug": "terrasses-agricoles-incas",
-    "year": 1450,
+    "year": 1200,
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Andes, Pérou · Époque Inca",
-    "badgeEn": "Peruvian Andes, Incan era with earlier developments depending on the site",
-    "placeFr": "Pisac et Moray",
-    "placeEn": "Pisac and Moray, Sacred Valley of the Incas, Cusco Region, Peru",
+    "badgeEn": "Peruvian Andes, Incan era with earlier developme",
+    "placeFr": "Pisac et Moray, Vallée sacrée des Incas, région de Cus",
+    "placeEn": "Pisac and Moray, Sacred Valley of the Incas, Cusco Reg",
     "titleFr": "Terrasses agricoles incas",
     "titleEn": "Incan Agricultural Terraces",
-    "descFr": "Au quinzième siècle dans la Vallée Sacrée des Andes, à plus de trois mille mètres d'altitude, les pentes abruptes et les gelées nocturnes menacent chaque récolte.",
+    "descFr": "Au quinzième siècle dans la Vallée Sacrée des Andes, à plus de 3000 mètres d'altitude, les pentes abruptes et les gelées nocturnes menacent chaque récolte.",
     "descEn": "In the 15th century in the Sacred Valley of the Andes, at over three thousand meters of altitude, steep slopes and nocturnal frosts threatened every harvest.",
-    "poster": "S-58/S58-05-devant-greniers-ventiles-etat-qullqas-co.jpg",
+    "poster": "S-58/S58-06-terrasses-salines-maras-vallee-sacree-re.jpg",
     "slides": [
-      "S-58/S58-05-devant-greniers-ventiles-etat-qullqas-co.jpg",
-      "S-58/S58-01-chantier-terrasse-inca-anden-vallee-sacr.jpg",
       "S-58/S58-06-terrasses-salines-maras-vallee-sacree-re.jpg"
     ]
   },
   {
     "id": "S-59",
     "slug": "cathedrales-medievales",
-    "year": 1220,
+    "year": 1200,
     "dur": "01:27",
     "hasEn": 0,
     "badgeFr": "Chartres · Moyen Âge central",
     "badgeEn": "Chartres, High Middle Ages",
-    "placeFr": "Cathédrale Notre-Dame de Chartres, Eure-et-Loir, France",
-    "placeEn": "Cathédrale Notre-Dame de Chartres",
+    "placeFr": "Cathédrale Notre-Dame de Chartres, Eure-et-Loir, Franc",
+    "placeEn": "Chartres Cathedral, Eure-et-Loir, France",
     "titleFr": "Cathédrales médiévales",
     "titleEn": "Medieval Cathedrals",
-    "descFr": "Après l'incendie de onze cent quatre-vingt-quatorze, maîtres d'œuvre, charpentiers et bourgeois de Chartres rebâtissent en trente ans une nef monumentale financée par les foires aux blés de Beauce et les métiers.",
+    "descFr": "Après l'incendie de 1194, maîtres d'œuvre, charpentiers et bourgeois de Chartres rebâtissent en trente ans une nef monumentale financée par les foires aux blés de Beauce et les métiers.",
     "descEn": "Following the fire of eleven hundred and ninety-four, master builders, carpenters, and burghers of Chartres rebuilt a monumental nave in thirty years, funded by the grain fairs of Beauce and the trade guilds.",
-    "poster": "S-59/S59-07-fideles-traversent-labyrinthe-cathedrale.jpg",
+    "poster": "S-59/S59-06-artisans-chantier-cathedrale-partagent-r.jpg",
     "slides": [
-      "S-59/S59-07-fideles-traversent-labyrinthe-cathedrale.jpg",
-      "S-59/S59-08-maitre-uvre-presente-avancees-vitraux-co.jpg",
-      "S-59/S59-09-maitre-uvre-prepare-traces-geometriques.jpg"
+      "S-59/S59-06-artisans-chantier-cathedrale-partagent-r.jpg"
     ]
   },
   {
     "id": "S-60",
     "slug": "statues-rapa-nui",
-    "year": 1350,
+    "year": 1200,
     "dur": "01:20",
     "hasEn": 0,
-    "badgeFr": "Rapa Nui · Période précoloniale",
-    "badgeEn": "Rapa Nui, pre-contact period",
-    "placeFr": "Rano Raraku et ahu d'Anakena",
-    "placeEn": "Rano Raraku and Anakena ahu, Easter Island (Rapa Nui), Chile",
-    "titleFr": "Statues de Rapa Nui",
+    "badgeFr": "Rano Raraku, Rapa Nui · v. 1350",
+    "badgeEn": "Rano Raraku Stone Carvers",
+    "placeFr": "Carrière du Rano Raraku, Rapa Nui",
+    "placeEn": "Carrière du Rano Raraku, Rapa Nui",
+    "titleFr": "Les sculpteurs de moai du Rano Raraku",
     "titleEn": "Statues of Rapa Nui",
-    "descFr": "Entre le treizième et le seizième siècle sur l'île volcanique la plus isolée du Pacifique, les clans sculptent dans le tuf du cratère Rano Raraku les visages protecteurs de leurs ancêtres, les moai.",
-    "descEn": "Between the thirteenth and sixteenth centuries on the most isolated volcanic island in the Pacific, clans carved the protective faces of their ancestors, the moai, from the tuff of the Rano Raraku crater.",
+    "descFr": "Analyse technique et sociologique de la production lithique au XIVe siècle.",
+    "descEn": "Analyse technique et sociologique de la production lithique au XIVe siècle.",
     "poster": "S-60/S60-06-chefs-clans-communaute-se-rassemblent-de.jpg",
     "slides": [
-      "S-60/S60-06-chefs-clans-communaute-se-rassemblent-de.jpg",
-      "S-60/S60-01-sculpteur-faconne-outil-pierre-taillee-i.jpg",
       "S-60/S60-02-maitres-sculpteurs-extraient-moai-flancs.jpg"
     ]
   },
   {
     "id": "S-61",
     "slug": "routes-romaines",
-    "year": -312,
+    "year": 1200,
     "dur": "01:21",
     "hasEn": 0,
     "badgeFr": "Italie romaine · République et Empire",
     "badgeEn": "Italy and the Roman World, Republic and Empire",
-    "placeFr": "Via Appia",
+    "placeFr": "Via Appia, de Rome à Brindisi, Italie",
     "placeEn": "Via Appia, from Rome to Brindisi, Italy",
     "titleFr": "Routes romaines",
     "titleEn": "Roman Roads",
-    "descFr": "Dès le quatrième siècle avant notre ère avec la Via Appia, Rome tisse un réseau de quatre-vingt mille kilomètres de grandes voies pavées reliant provinces, ports et garnisons.",
+    "descFr": "Dès le quatrième siècle avant notre ère avec la Via Appia, Rome tisse un réseau de 80 000 kilomètres de grandes voies pavées reliant provinces, ports et garnisons.",
     "descEn": "Beginning in the fourth century BCE with the Via Appia, Rome wove a network of eighty thousand kilometers of grand paved highways connecting provinces, ports, and garrisons.",
-    "poster": "S-61/S61-04-vue-voie-romaine-achevee-artere-vitale.jpg",
+    "poster": "S-61/S61-06-paveurs-romains-ajustant-precision-dalle.jpg",
     "slides": [
-      "S-61/S61-04-vue-voie-romaine-achevee-artere-vitale.jpg",
-      "S-61/S61-05-arpenteurs-militaires-romains-utilisant.jpg",
-      "S-61/S61-01-chantier-construction-voie-romaine-montr.jpg"
+      "S-61/S61-08-halte-mansio-romaine-ou-voyageurs-animau.jpg"
     ]
   },
   {
     "id": "S-62",
     "slug": "polders-neerlandais",
-    "year": 1612,
+    "year": 1200,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Pays-Bas · Époque moderne",
     "badgeEn": "Netherlands, Early Modern to Contemporary Era",
-    "placeFr": "Beemster et polders du Zuiderzee",
-    "placeEn": "Beemster and Zuiderzee Polders, North Holland, Netherlands",
+    "placeFr": "Beemster et polders du Zuiderzee, Hollande-Septentrion",
+    "placeEn": "Beemster and Zuiderzee Polders, North Holland, Netherl",
     "titleFr": "Polders néerlandais",
     "titleEn": "Dutch Polders",
     "descFr": "Au Siècle d'or, dans le Beemster et le Schermer en Hollande-Septentrionale, ingénieurs comme Jan Adriaanszoon Leeghwater transforment des mers intérieures menaçantes en damiers agricoles fertiles.",
     "descEn": "During the Golden Age, in the Beemster and Schermer regions of North Holland, engineers such as Jan Adriaanszoon Leeghwater transformed menacing inland seas into fertile agricultural checkerboards.",
-    "poster": "S-62/S62-04-reseau-geometrique-canaux-parcelles-asse.jpg",
+    "poster": "S-62/S62-06-batterie-moulins-vent-exhaure-releve-eau.jpg",
     "slides": [
-      "S-62/S62-04-reseau-geometrique-canaux-parcelles-asse.jpg",
-      "S-62/S62-05-ingenieurs-commanditaires-neerlandais-pl.jpg",
       "S-62/S62-06-batterie-moulins-vent-exhaure-releve-eau.jpg"
     ]
   },
   {
     "id": "S-63",
     "slug": "qanats-persans",
-    "year": -525,
+    "year": 1200,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Plateau iranien · Longue durée historique",
     "badgeEn": "Iranian Plateau, long historical duration",
-    "placeFr": "Qanat de Gonabad et région de Yazd, plateau iranien, Iran",
-    "placeEn": "Qanat de Gonabad et région de Yazd",
+    "placeFr": "Qanat de Gonabad et région de Yazd, plateau iranien, I",
+    "placeEn": "Gonabad Qanat and Yazd region, Iranian Plateau, Iran",
     "titleFr": "Qanats persans",
     "titleEn": "Persian Qanats",
-    "descFr": "Depuis trois mille ans sur le plateau aride d'Iran, la chaleur évapore aussitôt l'eau en surface tandis que les nappes phréatiques dorment au pied des montagnes lointaines.",
+    "descFr": "Depuis 3000 ans sur le plateau aride d'Iran, la chaleur évapore aussitôt l'eau en surface tandis que les nappes phréatiques dorment au pied des montagnes lointaines.",
     "descEn": "For three thousand years on the arid plateau of Iran, surface heat instantly evaporates water while groundwater tables lie dormant at the foot of distant mountains.",
-    "poster": "S-63/S63-03-meunerie-souterraine-actionnee-puissance.jpg",
+    "poster": "S-63/S63-06-oasis-fortifiee-prospere-grace-systeme-h.jpg",
     "slides": [
-      "S-63/S63-03-meunerie-souterraine-actionnee-puissance.jpg",
       "S-63/S63-01-extraction-deblais-puisatiers-persans-ai.jpg",
-      "S-63/S63-04-pose-minutieuse-anneaux-ovales-terre-cui.jpg"
+      "S-63/S63-08-partage-eaux-sortie-qanat-supervise-repa.jpg"
     ]
   },
   {
     "id": "S-64",
     "slug": "alimentation",
-    "year": 75,
+    "year": 1740,
     "dur": "01:19",
     "hasEn": 0,
-    "badgeFr": "Rome impériale & Europe occidentale · Ier s. et XVIIIe s.",
-    "badgeEn": "Imperial Rome (1st c.) & Western European Towns (18th c.)",
-    "placeFr": "Boulangeries de Pompéi & cuisines médiévales",
-    "placeEn": "Boulangeries de Pompéi & cuisines ",
-    "titleFr": "Alimentation",
+    "badgeFr": "Paris · Hiver 1200",
+    "badgeEn": "Medieval Paris: The Halles",
+    "placeFr": "Quartier des Halles, Paris",
+    "placeEn": "Quartier des Halles, Paris",
+    "titleFr": "Les fours banaux et les Halles de Paris",
     "titleEn": "Diet & Sustenance",
-    "descFr": "Comparer le panier alimentaire quotidien d'un foyer populaire de la Rome antique et d'un artisan européen du XVIIIe siècle en part réelle du revenu journalier.",
-    "descEn": "Comparing the daily food basket of an ancient Roman working-class family and an 18th-century European artisan as a real share of daily income.",
-    "poster": "S-64/S64-01-boulangerie-medievale-artisans-faconnent.jpg",
+    "descFr": "Analyse de la contrainte seigneuriale/royale sur la production alimentaire de base.",
+    "descEn": "Analyse de la contrainte seigneuriale/royale sur la production alimentaire de base.",
+    "poster": "S-64/S64-07-artisans-boulangers-cuisiniers-medievaux.jpg",
     "slides": [
-      "S-64/S64-01-boulangerie-medievale-artisans-faconnent.jpg",
-      "S-64/S64-02-cuisines-seigneuriales-s-activent-autour.jpg",
-      "S-64/S64-03-rome-antique-boulangeries-quartier-prepa.jpg"
+      "S-64/S64-03-rome-antique-boulangeries-quartier-prepa.jpg",
+      "S-64/S64-08-cuisson-traditionnelle-pain-four-voute-p.jpg"
     ]
   },
   {
     "id": "S-65",
     "slug": "chauffage",
-    "year": 1320,
+    "year": 1850,
     "dur": "01:19",
     "hasEn": 0,
-    "badgeFr": "Europe du Nord · Moyen Âge et XIXe siècle",
-    "badgeEn": "Northern Europe, Middle Ages and 19th Century",
-    "placeFr": "Maisons à colombages d'Allemagne et d'Angleterre, Moyen Âge et XIXe siècle",
-    "placeEn": "Maisons à colombages d'Allemagne e",
-    "titleFr": "Chauffage",
+    "badgeFr": "Nuremberg, Bavière · Hiver 1565",
+    "badgeEn": "Nuremberg 1565",
+    "placeFr": "Vieille ville de Nuremberg",
+    "placeEn": "Vieille ville de Nuremberg",
+    "titleFr": "Le poêle en faïence de Nuremberg",
     "titleEn": "Heating",
-    "descFr": "Suivre bois, foyer et fumée en coupe puis comparer chaleur utile et ventilation.",
-    "descEn": "Trace wood, hearth, and smoke in cross-section, then compare useful heat and ventilation.",
-    "poster": "S-65/S65-02-poele-ceramique-ou-kachelofen-permet-dif.jpg",
+    "descFr": "Analyse technique et sociologique de l'habitat urbain de la Renaissance.",
+    "descEn": "Analyse technique et sociologique de l'habitat urbain de la Renaissance.",
+    "poster": "S-65/S65-06-ouvriers-preparent-coupent-bois-chauffag.jpg",
     "slides": [
-      "S-65/S65-02-poele-ceramique-ou-kachelofen-permet-dif.jpg",
-      "S-65/S65-03-corvee-bois-hivernale-foret-alimenter-fo.jpg",
-      "S-65/S65-04-comparaison-technique-entre-foyer-ouvert.jpg"
+      "S-65/S65-09-scene-urbaine-xixe-siecle-ou-ramoneur.jpg"
     ]
   },
   {
@@ -1875,19 +1770,17 @@ var EPS=[
     "year": 1765,
     "dur": "01:24",
     "hasEn": 0,
-    "badgeFr": "Méditerranée antique & Paris · v. 1765",
-    "badgeEn": "Ancient Mediterranean & Paris (c. 1765)",
-    "placeFr": "Ateliers antiques & rues de Paris 1765",
-    "placeEn": "Ateliers antiques & rues de Paris ",
-    "titleFr": "Éclairage",
+    "badgeFr": "Paris · Hiver 1766",
+    "badgeEn": "Oil-lit Paris",
+    "placeFr": "Rue Saint-Honoré, Paris",
+    "placeEn": "Rue Saint-Honoré, Paris",
+    "titleFr": "Les premiers réverbères à huile de Paris",
     "titleEn": "Lighting",
-    "descFr": "Comparer la zone éclairée par lampe à huile et éclairage au gaz pour un même usage.",
-    "descEn": "Compare the area illuminated by an oil lamp versus gas lighting for the same usage.",
-    "poster": "S-66/S66-02-lanterne-rue-fer-forge-vitrage-installee.jpg",
+    "descFr": "Analyse technique et sociale de l'introduction des réverbères à réflecteurs.",
+    "descEn": "Analyse technique et sociale de l'introduction des réverbères à réflecteurs.",
+    "poster": "S-66/S66-06-ouvrier-manipulant-lanterne-rue-aide-sys.jpg",
     "slides": [
-      "S-66/S66-02-lanterne-rue-fer-forge-vitrage-installee.jpg",
-      "S-66/S66-03-potier-antique-faconne-lampes-huile-terr.jpg",
-      "S-66/S66-04-coulage-cire-fondue-moules-bois-producti.jpg"
+      "S-66/S66-06-ouvrier-manipulant-lanterne-rue-aide-sys.jpg"
     ]
   },
   {
@@ -1896,19 +1789,17 @@ var EPS=[
     "year": 120,
     "dur": "01:18",
     "hasEn": 0,
-    "badgeFr": "Ostie romaine & Europe · v. 120 et v. 1650",
-    "badgeEn": "Roman Ostia (c. 120) & Europe (c. 1650)",
-    "placeFr": "Thermes d'Ostie & lavoirs",
-    "placeEn": "Baths of Ostia & washhouses",
-    "titleFr": "Hygiène",
+    "badgeFr": "Ostie, Italie · v. 130",
+    "badgeEn": "Ostia Antica - Neptune Baths",
+    "placeFr": "Ostia Antica, port de Rome",
+    "placeEn": "Ostia Antica, port de Rome",
+    "titleFr": "Les grands thermes de Neptune à Ostie",
     "titleEn": "Hygiene",
-    "descFr": "Suivre le même geste en deux lieux, comparer accès et distance de portage.",
-    "descEn": "Observe the same action in two different locations, and compare water access and carrying distance.",
-    "poster": "S-67/S67-02-sol-hypocauste-romain-pilettes-briques-c.jpg",
+    "descFr": "Analyse technique et sociologique du bâtiment.",
+    "descEn": "Analyse technique et sociologique du bâtiment.",
+    "poster": "S-67/S67-06-cuisson-savon-huile-olive-soude-vegetale.jpg",
     "slides": [
-      "S-67/S67-02-sol-hypocauste-romain-pilettes-briques-c.jpg",
-      "S-67/S67-10-fonctionnement-dun-hypocauste-romain-ier.jpg",
-      "S-67/S67-03-salle-tiede-tepidarium-voutes-enduites-b.jpg"
+      "S-67/S67-06-cuisson-savon-huile-olive-soude-vegetale.jpg"
     ]
   },
   {
@@ -1917,40 +1808,36 @@ var EPS=[
     "year": -1400,
     "dur": "01:17",
     "hasEn": 0,
-    "badgeFr": "Nil & Beauce · v. 1400 av. n. è. et v. 1350",
-    "badgeEn": "Nile (c. 1400 BCE) & Beauce (c. 1350)",
-    "placeFr": "Vallée du Nil & plaines d'Europe",
-    "placeEn": "Nile Valley & European Plains",
-    "titleFr": "Agriculture",
+    "badgeFr": "Thèbes, Égypte · v. 1250 av. J.-C.",
+    "badgeEn": "Thebes, 1250 BCE",
+    "placeFr": "Rive ouest du Nil, Thèbes",
+    "placeEn": "Rive ouest du Nil, Thèbes",
+    "titleFr": "Crue, chadouf et moisson à Thèbes",
     "titleEn": "Agriculture",
-    "descFr": "Mettre deux parcelles à l’échelle et comparer le calendrier des travaux.",
-    "descEn": "Scale two plots and compare the labor calendar.",
-    "poster": "S-68/S68-01-paysage-dassolement-triennal-europe-1750.jpg",
+    "descFr": "Une immersion sensorielle dans le travail agricole, entre labeur physique et dévotion religieuse.",
+    "descEn": "Une immersion sensorielle dans le travail agricole, entre labeur physique et dévotion religieuse.",
+    "poster": "S-68/S68-06-semailles-dautomne-volee-depuis-tablier.jpg",
     "slides": [
-      "S-68/S68-01-paysage-dassolement-triennal-europe-1750.jpg",
-      "S-68/S68-02-crue-fertile-nil-deposant-limon-noir.jpg",
-      "S-68/S68-03-laboureur-legypte-antique-guidant-araire.jpg"
+      "S-68/S68-08-moisson-lorge-egypte-antique-laide-fauci.jpg"
     ]
   },
   {
     "id": "S-69",
     "slug": "enfance-education",
-    "year": 1825,
+    "year": 1800,
     "dur": "01:19",
     "hasEn": 0,
-    "badgeFr": "France rurale et urbaine · v. 1800-1850",
-    "badgeEn": "Rural and urban France, c. 1800-1850",
-    "placeFr": "Petites écoles & ateliers",
-    "placeEn": "Small schools & workshops",
-    "titleFr": "Enfance et éducation",
+    "badgeFr": "Puy-de-Dôme, France · Automne 1883",
+    "badgeEn": "Auvergne 1883: The Rural Schoolhouse",
+    "placeFr": "Saint-Amant-Tallende, Auvergne",
+    "placeEn": "Saint-Amant-Tallende, Auvergne",
+    "titleFr": "Une école communale rurale d'Auvergne",
     "titleEn": "Childhood and Education",
-    "descFr": "Comparer deux emplois du temps à partir de registres et de cahiers.",
-    "descEn": "Compare two daily schedules based on registers and notebooks.",
-    "poster": "S-69/S69-01-jeune-apprenti-menuisier-apprenant-rabot.jpg",
+    "descFr": "Analyse micro-historique centrée sur l'instituteur et ses élèves à Saint-Amant-Tallende.",
+    "descEn": "Analyse micro-historique centrée sur l'instituteur et ses élèves à Saint-Amant-Tallende.",
+    "poster": "S-69/S69-06-tableau-noir-chevalet-boulier-bois-calcu.jpg",
     "slides": [
-      "S-69/S69-01-jeune-apprenti-menuisier-apprenant-rabot.jpg",
-      "S-69/S69-02-matin-dautomne-1820-enfants-sabots-bois.jpg",
-      "S-69/S69-03-maitre-ecole-taillant-plume-oie-canif.jpg"
+      "S-69/S69-06-tableau-noir-chevalet-boulier-bois-calcu.jpg"
     ]
   },
   {
@@ -1959,186 +1846,169 @@ var EPS=[
     "year": 150,
     "dur": "01:25",
     "hasEn": 0,
-    "badgeFr": "Voies romaines & France · v. 150 - 1780",
-    "badgeEn": "Roman roads (c. 150) & France (c. 1780)",
-    "placeFr": "Relais mansio & relais de poste",
-    "placeEn": "Roman mansio & post-chaise relay",
-    "titleFr": "Voyages et déplacements",
+    "badgeFr": "Saulieu, Bourgogne · v. 1760",
+    "badgeEn": "Royal Post Relay",
+    "placeFr": "Relais de poste de Saulieu",
+    "placeEn": "Relais de poste de Saulieu",
+    "titleFr": "Un relais de poste royal sur la route de Lyon",
     "titleEn": "Travel and Journeys",
-    "descFr": "Comparer deux trajets, arrêts compris, sur une carte assortie d’une frise.",
-    "descEn": "Compare two journeys, including stops, using a map paired with a timeline.",
-    "poster": "S-70/S70-02-route-royale-empierree-bordee-dormes-bor.jpg",
+    "descFr": "Analyse technique et sociale d'un relais de poste bourguignon sous Louis XV.",
+    "descEn": "Analyse technique et sociale d'un relais de poste bourguignon sous Louis XV.",
+    "poster": "S-70/S70-06-charron-verifiant-soupentes-cuir-epais-d.jpg",
     "slides": [
-      "S-70/S70-02-route-royale-empierree-bordee-dormes-bor.jpg",
-      "S-70/S70-03-borne-milliaire-romaine-pierre-bord-voie.jpg"
+      "S-70/S70-06-charron-verifiant-soupentes-cuir-epais-d.jpg"
     ]
   },
   {
     "id": "S-71",
     "slug": "mesure-temps",
-    "year": 1410,
+    "year": 1630,
     "dur": "01:17",
     "hasEn": 0,
-    "badgeFr": "Europe · XIVe-XVIIe siècle",
-    "badgeEn": "Europe, 14th–17th Century",
-    "placeFr": "Monastères",
-    "placeEn": "Monasteries, belfries & workshops",
-    "titleFr": "Mesure du temps",
+    "badgeFr": "Salisbury, Angleterre · 1386",
+    "badgeEn": "Salisbury 1386: The Iron Heart",
+    "placeFr": "Cathédrale de Salisbury",
+    "placeEn": "Cathédrale de Salisbury",
+    "titleFr": "La grande horloge en fer forgé de Salisbury",
     "titleEn": "Measurement of Time",
-    "descFr": "Faire comparer cadran solaire, heure locale et horaire ferroviaire.",
-    "descEn": "Compare the sundial, local time, and railway timetables.",
-    "poster": "S-71/S71-02-moine-consulte-cadran-solaire-monastere.jpg",
+    "descFr": "Analyse technique du mécanisme de 1386 et de son usage liturgique exclusif.",
+    "descEn": "Analyse technique du mécanisme de 1386 et de son usage liturgique exclusif.",
+    "poster": "S-71/S71-06-detail-outils-rouages-metalliques-forges.jpg",
     "slides": [
-      "S-71/S71-02-moine-consulte-cadran-solaire-monastere.jpg",
-      "S-71/S71-03-travail-minutieux-moines-horlogers-utili.jpg",
-      "S-71/S71-01-moine-faconne-manuellement-engrenages-fe.jpg"
+      "S-71/S71-09-horloger-fabrique-mecanismes-precision-s.jpg"
     ]
   },
   {
     "id": "S-72",
     "slug": "conservation-aliments",
-    "year": 1760,
+    "year": 1200,
     "dur": "01:18",
     "hasEn": 0,
-    "badgeFr": "Atlantique Nord · Époque moderne",
-    "badgeEn": "North Atlantic, Modern Era and 20th Century",
-    "placeFr": "Bancs de Terre-Neuve et ports de Bretagne / Normandie, Canada / France",
-    "placeEn": "Bancs de Terre-Neuve et ports de B",
-    "titleFr": "Conservation des aliments",
+    "badgeFr": "Plaisance, Terre-Neuve · Été 1685",
+    "badgeEn": "The Cod Drying Beaches of Placentia",
+    "placeFr": "Graves de Plaisance",
+    "placeEn": "Graves de Plaisance",
+    "titleFr": "Les graves de morue séchée de Plaisance",
     "titleEn": "Food Preservation",
-    "descFr": "Suivre le poisson du débarquement à la table dans deux filières, salage et froid.",
-    "descEn": "Following the fish from landing to table through two methods: salting and refrigeration.",
-    "poster": "S-72/S72-02-debarquement-controle-cargaison-morue-sa.jpg",
+    "descFr": "Analyse du processus de transformation sur les graves de galets, entre sel et vent de l'Atlantique.",
+    "descEn": "Analyse du processus de transformation sur les graves de galets, entre sel et vent de l'Atlantique.",
+    "poster": "S-72/S72-06-artisans-dockers-organisant-stockage-poi.jpg",
     "slides": [
-      "S-72/S72-02-debarquement-controle-cargaison-morue-sa.jpg",
-      "S-72/S72-03-nettoyage-habillage-immediat-morue-pont.jpg",
-      "S-72/S72-04-technique-traditionnelle-salage-vert-poi.jpg"
+      "S-72/S72-09-organisation-collective-travail-sechage.jpg"
     ]
   },
   {
     "id": "S-73",
     "slug": "effondrement-age-bronze",
-    "year": -1180,
+    "year": -1200,
     "dur": "01:28",
     "hasEn": 0,
-    "badgeFr": "Méditerranée orientale · v. 1200 av. J.-C.",
-    "badgeEn": "Eastern Mediterranean, around 1200 BCE",
-    "placeFr": "Ougarit",
-    "placeEn": "Ugarit, Mycenae and Hattusa, Eastern Mediterranean",
-    "titleFr": "Effondrement de l’âge du bronze",
+    "badgeFr": "Ougarit · 1185 av. J.-C.",
+    "badgeEn": "Ugarit 1185 BCE",
+    "placeFr": "Palais et port d'Ougarit (Ras Shamra)",
+    "placeEn": "Palais et port d'Ougarit (Ras Shamra)",
+    "titleFr": "Les derniers jours du port d'Ougarit",
     "titleEn": "Late Bronze Age Collapse",
-    "descFr": "Avant la crise, palais mycéniens, cités levantines comme Ougarit, empire hittite et Égypte dépendent d'un réseau maritime fragile mariant le cuivre de Chypre à l'étain venu d'Asie centrale.",
-    "descEn": "Before the crisis, Mycenaean palaces, Levantine cities such as Ugarit, the Hittite Empire, and Egypt depended on a fragile maritime network combining Cypriot copper with tin from Central Asia.",
-    "poster": "S-73/S73-01-port-ougarit-dockers-scribes-gerent-comm.jpg",
+    "descFr": "Une immersion historique basée sur les archives épigraphiques retrouvées in situ.",
+    "descEn": "Une immersion historique basée sur les archives épigraphiques retrouvées in situ.",
+    "poster": "S-73/S73-07-familles-migrantes-fuient-cites-effondre.jpg",
     "slides": [
-      "S-73/S73-01-port-ougarit-dockers-scribes-gerent-comm.jpg",
-      "S-73/S73-03-atelier-fonderie-artisans-pesent-metaux.jpg",
-      "S-73/S73-04-effondrement-mur-cyclopeen-lors-seismes.jpg"
+      "S-73/S73-08-artisans-travaillant-bronze-faconnant-la.jpg"
     ]
   },
   {
     "id": "S-74",
     "slug": "mayas",
-    "year": 680,
+    "year": 850,
     "dur": "01:24",
     "hasEn": 0,
-    "badgeFr": "Basses terres mayas · v. IIIe–IXe siècle",
-    "badgeEn": "Lowland Maya, Classic–Postclassic transition",
-    "placeFr": "Tikal et Calakmul",
-    "placeEn": "Tikal and Calakmul, Petén Basin, Guatemala / Mexico",
-    "titleFr": "Mayas",
+    "badgeFr": "Tikal, Petén · v. 750",
+    "badgeEn": "Tikal Hydraulic Engineering",
+    "placeFr": "Acropole centrale de Tikal",
+    "placeEn": "Acropole centrale de Tikal",
+    "titleFr": "Les réservoirs stuqués de Tikal",
     "titleEn": "Maya",
-    "descFr": "À l'époque classique, entre le troisième et le neuvième siècle dans le Petén, le sol calcaire poreux absorbe aussitôt la pluie, laissant des dizaines de milliers d'habitants sans cours d'eau pendant cinq mois.",
-    "descEn": "During the Classic period, between the third and ninth centuries in Petén, the porous limestone soil immediately absorbed rainfall, leaving tens of thousands of inhabitants without running water for five months.",
-    "poster": "S-74/S74-04-esplanade-monumentale-stuc-rouge-tikal-c.jpg",
+    "descFr": "Analyse technique des réservoirs et des places inclinées comme systèmes de captage et de filtration.",
+    "descEn": "Analyse technique des réservoirs et des places inclinées comme systèmes de captage et de filtration.",
+    "poster": "S-74/S74-06-ingenieurs-mayas-entretenant-systeme-fil.jpg",
     "slides": [
-      "S-74/S74-04-esplanade-monumentale-stuc-rouge-tikal-c.jpg",
-      "S-74/S74-01-ouvriers-mayas-extrayant-blocs-calcaire.jpg",
-      "S-74/S74-05-production-artisanale-chaux-calcination.jpg"
+      "S-74/S74-01-ouvriers-mayas-extrayant-blocs-calcaire.jpg"
     ]
   },
   {
     "id": "S-75",
     "slug": "angkor",
-    "year": 1130,
+    "year": 1250,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Angkor · v. IXe–XIIIe siècle",
-    "badgeEn": "Cambodia, Angkorian period and subsequent transformations",
-    "placeFr": "Angkor",
+    "badgeEn": "Cambodia, Angkorian period and subsequent transf",
+    "placeFr": "Angkor, province de Siem Reap, Cambodge",
     "placeEn": "Angkor, Siem Reap Province, Cambodia",
     "titleFr": "Angkor",
     "titleEn": "Angkor",
     "descFr": "Entre le neuvième et le treizième siècle au nord du lac Tonlé Sap, les ingénieurs khmers transforment toute la plaine forestière en une immense machine hydraulique de canaux et de digues.",
     "descEn": "Between the ninth and thirteenth centuries, north of the Tonle Sap Lake, Khmer engineers transformed the entire forested plain into a vast hydraulic machine of canals and dikes.",
-    "poster": "S-75/S75-07-temple-angkor-wat-xiie-siecle-entoure.jpg",
+    "poster": "S-75/S75-06-vie-quotidienne-long-canaux-angkor-trans.jpg",
     "slides": [
-      "S-75/S75-07-temple-angkor-wat-xiie-siecle-entoure.jpg",
-      "S-75/S75-01-extraction-taille-gres-carrieres-monts-k.jpg",
-      "S-75/S75-08-artisans-khmers-pratiquant-fonte-bronze.jpg"
+      "S-75/S75-01-extraction-taille-gres-carrieres-monts-k.jpg"
     ]
   },
   {
     "id": "S-76",
     "slug": "vikings-groenland",
-    "year": 1160,
+    "year": 1350,
     "dur": "01:22",
     "hasEn": 0,
     "badgeFr": "Groenland médiéval · v. Xe–XIVe siècle",
-    "badgeEn": "Southern Greenland, from the Middle Ages to the end of the Norse settlements",
+    "badgeEn": "Southern Greenland, from the Middle Ages to the ",
     "placeFr": "Eystribyggð (Brattahlíð et Garðar), sud du Groenland",
-    "placeEn": "Eystribyggð (Brattahlíð et Garðar)",
+    "placeEn": "Eystribyggð (Brattahlíð and Garðar), southern Greenlan",
     "titleFr": "Vikings du Groenland",
     "titleEn": "Greenlandic Vikings",
-    "descFr": "Fondés vers neuf cent quatre-vingt-cinq au fond des fjords abrités du sud du Groenland, les établissements nordiques prospèrent grâce aux pâturages d'été et au commerce très lucratif de l'ivoire de morse vers…",
+    "descFr": "Fondés vers 985 au fond des fjords abrités du sud du Groenland, les établissements nordiques prospèrent grâce aux pâturages d'été et au commerce très lucratif de l'ivoire de morse vers l'Europe.",
     "descEn": "Founded around 985 at the head of the sheltered fjords of southern Greenland, the Norse settlements flourished thanks to summer pastures and the highly lucrative trade of walrus ivory with Europe.",
-    "poster": "S-76/S76-05-fermiere-nordique-s-occupe-betail-etable.jpg",
+    "poster": "S-76/S76-06-artisans-nordiques-travaillant-steatite.jpg",
     "slides": [
-      "S-76/S76-05-fermiere-nordique-s-occupe-betail-etable.jpg",
-      "S-76/S76-01-construction-habitation-traditionnelle-m.jpg",
-      "S-76/S76-02-commerce-ivoire-morse-ressource-precieus.jpg"
+      "S-76/S76-06-artisans-nordiques-travaillant-steatite.jpg"
     ]
   },
   {
     "id": "S-77",
     "slug": "civilisation-indus",
-    "year": -2500,
+    "year": -250,
     "dur": "01:21",
     "hasEn": 0,
-    "badgeFr": "Vallée de l'Indus · IIIe–IIe millénaire av. n. è.",
-    "badgeEn": "Pakistan and Northwestern India, 3rd–2nd Millennia BCE",
-    "placeFr": "Mohenjo-daro et Harappa",
-    "placeEn": "Mohenjo-daro and Harappa, Indus River Basin, Pakistan",
-    "titleFr": "Civilisation de l’Indus",
+    "badgeFr": "Mohenjo-daro, Indus · v. 2400 av. J.-C.",
+    "badgeEn": "Indus Valley Urbanism",
+    "placeFr": "Citadelle de Mohenjo-daro, Sindh",
+    "placeEn": "Citadelle de Mohenjo-daro, Sindh",
+    "titleFr": "Le Grand Bain et les canalisations de Mohenjo-daro",
     "titleEn": "Indus Valley Civilization",
-    "descFr": "Vers deux mille cinq cents avant notre ère, dans la vallée de l'Indus, les cités harappéennes s'organisent sur un plan quadrillé bâti en briques cuites de proportions strictement standardisées.",
-    "descEn": "Around 2500 BCE, in the Indus Valley, Harappan cities were organized on a grid plan built with fired bricks of strictly standardized proportions.",
-    "poster": "S-77/S77-03-vue-aerienne-mohenjo-daro-illustrant-urb.jpg",
+    "descFr": "Analyse technique des infrastructures de drainage et de leur rôle social.",
+    "descEn": "Analyse technique des infrastructures de drainage et de leur rôle social.",
+    "poster": "S-77/S77-09-vue-generale-urbanisme-planifie-grande-c.jpg",
     "slides": [
-      "S-77/S77-03-vue-aerienne-mohenjo-daro-illustrant-urb.jpg",
-      "S-77/S77-05-bassin-portuaire-lothal-centre-nevralgiq.jpg",
-      "S-77/S77-06-gestion-stocks-cereales-grenier-mohenjo.jpg"
+      "S-77/S77-11-atelier-poterie-harappeen-ou-on-faconne.jpg"
     ]
   },
   {
     "id": "S-78",
     "slug": "nabateens",
-    "year": -50,
+    "year": 1200,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Pétra et pays nabatéen · Antiquité",
     "badgeEn": "Petra and Caravan Routes, Antiquity",
-    "placeFr": "Pétra",
+    "placeFr": "Pétra, monts de Shara, Jordanie",
     "placeEn": "Petra, Shara Mountains, Jordan",
     "titleFr": "Nabatéens",
     "titleEn": "Nabataeans",
     "descFr": "Entre le premier siècle avant notre ère et le premier siècle après, Pétra contrôle les caravanes d'encens et de myrrhe d'Arabie au milieu de gorges arides menacées par de brutales crues éclair.",
     "descEn": "Between the first century BCE and the first century CE, Petra controlled the incense and myrrh caravans from Arabia amidst arid gorges threatened by sudden flash floods.",
-    "poster": "S-78/S78-03-vue-generale-petra-epoque-nabateenne-mon.jpg",
+    "poster": "S-78/S78-06-pose-minutieuse-canalisations-terre-cuit.jpg",
     "slides": [
-      "S-78/S78-03-vue-generale-petra-epoque-nabateenne-mon.jpg",
-      "S-78/S78-04-hydrauliciens-nabateens-posant-canalisat.jpg",
-      "S-78/S78-05-ingenieurs-nabateens-inspectant-barrage.jpg"
+      "S-78/S78-06-pose-minutieuse-canalisations-terre-cuit.jpg"
     ]
   },
   {
@@ -2149,17 +2019,35 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Anatolie · v. 9500 av. J.-C.",
     "badgeEn": "Southeastern Anatolia, Pre-Pottery Neolithic",
-    "placeFr": "Göbekli Tepe",
+    "placeFr": "Göbekli Tepe, près de Şanlıurfa, sud-est de la Türkiye",
     "placeEn": "Göbekli Tepe, near Şanlıurfa, southeastern Turkey",
     "titleFr": "Göbekli Tepe",
     "titleEn": "Göbekli Tepe",
     "descFr": "Au dixième millénaire avant notre ère, sur une crête calcaire de Haute-Mésopotamie dominant la plaine d'Harran, des groupes nomades se réunissent pour bâtir les enceintes circulaires de Göbekli Tepe.",
     "descEn": "In the tenth millennium BCE, on a limestone ridge in Upper Mesopotamia overlooking the Harran plain, nomadic groups gathered to build the circular enclosures of Göbekli Tepe.",
-    "poster": "S-79/S79-05-reunion-rituelle-sein-sanctuaire-neolith.jpg",
+    "poster": "S-79/S79-06-sculpture-minutieuse-bas-reliefs-animali.jpg",
     "slides": [
-      "S-79/S79-05-reunion-rituelle-sein-sanctuaire-neolith.jpg",
-      "S-79/S79-01-extraction-piliers-monolithiques-calcair.jpg",
-      "S-79/S79-02-transport-manuel-pilier-monolithique-enc.jpg"
+      "S-79/S79-02-transport-manuel-pilier-monolithique-enc.jpg",
+      "S-79/S79-08-preparation-collective-bouillie-engrain.jpg"
+    ]
+  },
+  {
+    "id": "S-80",
+    "slug": "shibam",
+    "year": 1550,
+    "dur": "01:17",
+    "hasEn": 0,
+    "badgeFr": "Hadramaout · XVIᵉ s.",
+    "badgeEn": "Fortified Reconstruction · c. 1532",
+    "placeFr": "Vallée de l'Hadramaout · Yémen",
+    "placeEn": "Hadramaut Valley · Yemen",
+    "titleFr": "Shibam",
+    "titleEn": "Shibam",
+    "descFr": "Après la grande crue de 1532, les habitants de Shibam reconstruisent leur cité sur un éperon surélevé au cœur du wadi Hadramaout. Faute de pierre de taille ou de charpentes géantes, ils empilent des briques de ",
+    "descEn": "Following the great flood of 1532, the inhabitants of Shibam rebuilt their city on an elevated spur in the heart of the Wadi Hadramaut. Lacking cut stone or giant timber frames, they stacked sun-dried bricks ma",
+    "poster": "S-80/S80-06-application-minutieuse-enduit-protecteur.jpg",
+    "slides": [
+      "S-80/S80-06-application-minutieuse-enduit-protecteur.jpg"
     ]
   },
   {
@@ -2169,18 +2057,93 @@ var EPS=[
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Nouveau-Mexique · v. 1050",
-    "badgeEn": "Chaco Canyon, New Mexico, c. 850–1250 for the cultural center",
-    "placeFr": "Pueblo Bonito",
-    "placeEn": "Pueblo Bonito",
+    "badgeEn": "Chaco Canyon, New Mexico, c. 850–1250 for the cu",
+    "placeFr": "Nouveau-Mexique · v. 1050",
+    "placeEn": "Chaco Canyon, New Mexico, c. 850–1250 for the cultural",
     "titleFr": "Pueblo Bonito",
     "titleEn": "Pueblo Bonito",
-    "descFr": "Entre huit cent cinquante et onze cent cinquante, dans un canyon aride du Nouveau-Mexique, les Ancêtres des Pueblos construisent Pueblo Bonito en demi-cercle orienté avec précision sur la course du soleil.",
+    "descFr": "Entre 850 et 1150, dans un canyon aride du Nouveau-Mexique, les Ancêtres des Pueblos construisent Pueblo Bonito en demi-cercle orienté avec précision sur la course du soleil.",
     "descEn": "Between eight hundred and fifty and eleven fifty, in an arid canyon in New Mexico, the Ancestral Puebloans built Pueblo Bonito in a semicircle precisely oriented to the path of the sun.",
-    "poster": "S-81/S81-03-grand-complexe-hemicycle-pueblo-bonito-s.jpg",
+    "poster": "S-81/S81-07-observation-astronomique-poignard-soleil.jpg",
     "slides": [
-      "S-81/S81-03-grand-complexe-hemicycle-pueblo-bonito-s.jpg",
       "S-81/S81-01-macons-ancestraux-erigeant-murs-gres-pue.jpg",
-      "S-81/S81-02-transport-manuel-poutres-pin-ponderosa-e.jpg"
+      "S-81/S81-08-gestion-ingenieuse-eau-agriculteurs-ance.jpg"
+    ]
+  },
+  {
+    "id": "S-82",
+    "slug": "grand-pre",
+    "year": 1730,
+    "dur": "01:18",
+    "hasEn": 0,
+    "badgeFr": "Acadie · XVIIᵉ–XVIIIᵉ s.",
+    "badgeEn": "Acadian Hydraulic Engineering · c. 1680–1750",
+    "placeFr": "Bassin des Mines, Acadie · Nouvelle-Écosse",
+    "placeEn": "Minas Basin, Acadia · Nova Scotia",
+    "titleFr": "Les aboiteaux acadiens de Grand-Pré",
+    "titleEn": "The Acadian Aboiteaux of Grand-Pré",
+    "descFr": "Autour de 1680 sur les rives du bassin des Mines, les familles acadiennes choisissent de ne pas défricher la forêt rocheuse mais d'apprivoiser les marais salés. Armés de bêches ferrées à lame étroite, ils décou",
+    "descEn": "Around 1680 along the shores of the Minas Basin, Acadian families chose not to clear the rocky forest, but rather to tame the salt marshes. Armed with narrow-bladed iron spades, they cut sods of clay intertwine",
+    "poster": "S-82/S82-06-edification-collective-levees-mottes-tou.jpg",
+    "slides": [
+      "S-82/S82-09-transmission-vie-quotidienne-familles-ac.jpg"
+    ]
+  },
+  {
+    "id": "S-83",
+    "slug": "grand-zimbabwe",
+    "year": 1400,
+    "dur": "01:18",
+    "hasEn": 0,
+    "badgeFr": "Royaume shona · XIIIᵉ–XVᵉ s.",
+    "badgeEn": "Height of the Kingdom · 13th–15th Century",
+    "placeFr": "Plateau de Masvingo · Zimbabwe",
+    "placeEn": "Masvingo Plateau · Zimbabwe",
+    "titleFr": "Grand Zimbabwe",
+    "titleEn": "Great Zimbabwe",
+    "descFr": "Entre le XIIe et le XVe siècle sur les hauts plateaux d'Afrique australe, une capitale prospère relie les mines d'or de l'intérieur aux ports swahilis de l'océan Indien. Ses maîtres maçons fendent les dômes nat",
+    "descEn": "Between the 12th and 15th centuries on the high plateaus of southern Africa, a prosperous capital connected the interior gold mines to the Swahili ports of the Indian Ocean. Its master masons split natural gran",
+    "poster": "S-83/S83-06-elevation-enceintes-monumentales-pierre.jpg",
+    "slides": [
+      "S-83/S83-08-commerce-perles-ceramiques-issues-reseau.jpg"
+    ]
+  },
+  {
+    "id": "S-84",
+    "slug": "zigong",
+    "year": 1835,
+    "dur": "01:24",
+    "hasEn": 0,
+    "badgeFr": "Chine des Qing · 1835",
+    "badgeEn": "First 1,000m Drill · 1835",
+    "placeFr": "Zigong, Sichuan · Chine",
+    "placeEn": "Zigong, Sichuan · China",
+    "titleFr": "Puits de sel et bambou de Zigong",
+    "titleEn": "Zigong Salt and Bamboo Wells",
+    "descFr": "Loin de tout océan dans la cuvette brumeuse du Sichuan, le sel vital gît sous près d'un kilomètre de roche dure. En 1835, le puits Shenhai atteint pour la première fois au monde 1 001 mètres de profondeur grâce",
+    "descEn": "Far from any ocean in the misty Sichuan Basin, vital salt lies beneath nearly a kilometer of hard rock. In 1835, the Shenhai Well reached a depth of 1,001 meters for the first time in the world, thanks to a per",
+    "poster": "S-84/S84-06-marchands-inspectent-production-sel-il-c.jpg",
+    "slides": [
+      "S-84/S84-06-marchands-inspectent-production-sel-il-c.jpg"
+    ]
+  },
+  {
+    "id": "S-85",
+    "slug": "al-jazari",
+    "year": 1206,
+    "dur": "01:19",
+    "hasEn": 0,
+    "badgeFr": "Anatolie artuqide · 1206",
+    "badgeEn": "The Book of Knowledge of Ingenious Mechanical De",
+    "placeFr": "Diyarbakır (ancienne Amid) · Anatolie",
+    "placeEn": "Diyarbakır (historical Amid), Anatolia",
+    "titleFr": "L’horloge à éléphant d’Al-Jazari",
+    "titleEn": "Al-Jazari's Elephant Clock",
+    "descFr": "En 1206 au palais artukide d'Amid, l'ingénieur Ismail al-Jazari achève son grand traité illustré de cinquante machines. Son chef-d'œuvre réunit l'éléphant indien, les dragons chinois, le phénix égyptien et le t",
+    "descEn": "In 1206, at the Artuqid palace in Amid, the engineer Ismail al-Jazari completed his grand illustrated treatise featuring fifty machines. His masterpiece brought together an Indian elephant, Chinese dragons, an ",
+    "poster": "S-85/S85-08-presentation-publique-horloge-elephant-c.jpg",
+    "slides": [
+      "S-85/S85-10-artisans-ouvriers-medievaux-se-reposent.jpg"
     ]
   },
   {
@@ -2190,38 +2153,35 @@ var EPS=[
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Miramichi, Canada · v. 1500",
-    "badgeEn": "Miramichi Valley (Mi'kma'ki), New Brunswick, c. 500 BCE–16th century",
-    "placeFr": "Metepenagiag (Red Bank)",
-    "placeEn": "Metepenagiag (Red Bank), Miramichi River, New Brunswick, Canada",
+    "badgeEn": "Miramichi Valley (Mi'kma'ki), New Brunswick, c. ",
+    "placeFr": "Metepenagiag (Red Bank), rivière Miramichi, Nouveau-Br",
+    "placeEn": "Metepenagiag (Red Bank), Miramichi River, New Brunswic",
     "titleFr": "Metepenagiag et les barrages à saumon mi'kmaq",
     "titleEn": "Metepenagiag and Mi'kmaq Salmon Weirs",
     "descFr": "Ouvrir au ras de l'eau à la jonction des deux bras de la Miramichi, suivre l'entonnoir du barrage en pieux jusqu'aux claies de fumage et à l'intérieur du wigwam d'écorce.",
     "descEn": "Open at the water's edge at the junction of the two branches of the Miramichi, follow the funnel of the stake weir to the smoking racks and inside the bark wigwam.",
     "poster": "S-87/S87-06-fabrication-artisanale-outils-peche-trad.jpg",
     "slides": [
-      "S-87/S87-06-fabrication-artisanale-outils-peche-trad.jpg",
-      "S-87/S87-01-territoire-ancestral-metepenagiag-vallee.jpg",
-      "S-87/S87-07-paysage-automnal-vallee-miramichi-revela.jpg"
+      "S-87/S87-06-fabrication-artisanale-outils-peche-trad.jpg"
     ]
   },
   {
     "id": "S-88",
     "slug": "portages-ecorce-wolastoq",
-    "year": 1602,
+    "year": 1600,
     "dur": "01:20",
     "hasEn": 0,
     "badgeFr": "Wolastoq, Canada · v. 1600",
-    "badgeEn": "Wolastoq (Saint John) River Basin, New Brunswick, c. 1500–1650",
-    "placeFr": "Grand-Sault (Malabeam) et vallée du Wolastoq, Nouveau-Brunswick, Canada",
-    "placeEn": "Grand-Sault (Malabeam) et vallée d",
+    "badgeEn": "Wolastoq (Saint John) River Basin, New Brunswick",
+    "placeFr": "Grand-Sault (Malabeam) et vallée du Wolastoq, Nouveau-",
+    "placeEn": "Grand Falls (Malabeam) and Wolastoq River Valley, New ",
     "titleFr": "Les portages d'écorce du Wolastoq",
     "titleEn": "The Birch Bark Portage Routes of the Wolastoq",
     "descFr": "Partir de la récolte printanière de l'écorce de bouleau blanc, suivre la couture aux racines d'épinette, puis accompagner une famille franchissant le grand portage de Grand-Sault.",
     "descEn": "Begin with the spring harvesting of white birch bark, follow the spruce root stitching, and then accompany a family crossing the grand portage at Grand Falls.",
-    "poster": "S-88/S88-01-construction-collective-canot-ecorce-bou.jpg",
+    "poster": "S-88/S88-06-navigation-traditionnelle-canot-ecorce-b.jpg",
     "slides": [
-      "S-88/S88-01-construction-collective-canot-ecorce-bou.jpg",
-      "S-88/S88-02-outillage-traditionnel-comprend-poincons.jpg"
+      "S-88/S88-06-navigation-traditionnelle-canot-ecorce-b.jpg"
     ]
   },
   {
@@ -2231,39 +2191,36 @@ var EPS=[
     "dur": "01:16",
     "hasEn": 0,
     "badgeFr": "Terre-Neuve · v. 1021",
-    "badgeEn": "Northern tip of Newfoundland, Strait of Belle Isle, circa 1021",
-    "placeFr": "L'Anse aux Meadows",
-    "placeEn": "L'Anse aux Meadows, Great Northern Peninsula, Newfoundland and Labrador, Canada",
+    "badgeEn": "Northern tip of Newfoundland, Strait of Belle Is",
+    "placeFr": "L'Anse aux Meadows, péninsule Great Northern, Terre-Ne",
+    "placeEn": "L'Anse aux Meadows, Great Northern Peninsula, Newfound",
     "titleFr": "L'Anse aux Meadows · La forge de tourbe",
     "titleEn": "L'Anse aux Meadows · The Peat Forge",
     "descFr": "Partir d'un rivet de fer rouillé et d'une noix de caryer retrouvés dans la tourbe, reconstruire les maisons de mottes herbeuses, puis montrer la coulée du fer des marais.",
     "descEn": "Starting from a rusted iron rivet and a butternut found in the peat, reconstruct the sod houses, and then demonstrate the smelting of bog iron.",
-    "poster": "S-89/S89-09-village-tourbe-reconstitue-anse-meadows.jpg",
+    "poster": "S-89/S89-06-activites-quotidiennes-transformation-bo.jpg",
     "slides": [
-      "S-89/S89-09-village-tourbe-reconstitue-anse-meadows.jpg",
-      "S-89/S89-10-artisans-faconnant-main-embarcation-bois.jpg",
-      "S-89/S89-01-construction-entretien-bateaux-bois-riva.jpg"
+      "S-89/S89-06-activites-quotidiennes-transformation-bo.jpg"
     ]
   },
   {
     "id": "S-90",
     "slug": "maisons-longues-wendat",
-    "year": 1515,
+    "year": 1450,
     "dur": "01:24",
     "hasEn": 0,
     "badgeFr": "Wendake (Ontario/Québec) · v. 1450–1600",
-    "badgeEn": "Wendake (Huronia) and St. Lawrence Valley, Ontario / Quebec, c. 1450–1600",
-    "placeFr": "Wendake (entre le lac Simcoe et la baie Georgienne), Ontario, Canada",
-    "placeEn": "Wendake (entre le lac Simcoe et la",
+    "badgeEn": "Wendake (Huronia) and St. Lawrence Valley, Ontar",
+    "placeFr": "Wendake (entre le lac Simcoe et la baie Georgienne), O",
+    "placeEn": "Wendake (between Lake Simcoe and Georgian Bay), Ontari",
     "titleFr": "Maisons-longues wendat et agronomie des Trois Sœurs",
     "titleEn": "Wendat Longhouses and Three Sisters Agronomy",
-    "descFr": "Franchir la triple palissade de pieux, traverser l'allée centrale enfumée d'une maison-longue de trente-cinq mètres, puis sortir dans les champs de buttes des Trois Sœurs.",
+    "descFr": "Franchir la triple palissade de pieux, traverser l'allée centrale enfumée d'une maison-longue de 35 mètres, puis sortir dans les champs de buttes des Trois Sœurs.",
     "descEn": "Pass through the triple wooden stake palisade, walk down the smoky central aisle of a thirty-five-meter longhouse, and emerge into the mound fields of the Three Sisters.",
-    "poster": "S-90/S90-03-village-fortifie-wendat-bord-cours-eau.jpg",
+    "poster": "S-90/S90-07-vie-sein-village-fortifie-s-organise.jpg",
     "slides": [
-      "S-90/S90-03-village-fortifie-wendat-bord-cours-eau.jpg",
       "S-90/S90-01-construction-collective-maison-longue-re.jpg",
-      "S-90/S90-04-vue-ensemble-village-wendat-ceinture-pal.jpg"
+      "S-90/S90-08-agronomie-trois-surs-associe-harmonieuse.jpg"
     ]
   },
   {
@@ -2274,7 +2231,7 @@ var EPS=[
     "hasEn": 0,
     "badgeFr": "Québec · 1608–1635",
     "badgeEn": "Quebec, St. Lawrence River Valley, 1608–1635",
-    "placeFr": "Place-Royale",
+    "placeFr": "Place-Royale, Basse-Ville de Québec, Québec, Canada",
     "placeEn": "Place-Royale, Lower Town of Quebec, Quebec, Canada",
     "titleFr": "L'Habitation de Québec face au premier hiver",
     "titleEn": "The Habitation of Quebec Facing Its First Winter",
@@ -2282,9 +2239,7 @@ var EPS=[
     "descEn": "Open on the engraved plate by Champlain in 1613, enter the enclosed courtyard under the January storm, then follow the preparation of the life-saving decoction of annedda.",
     "poster": "S-91/S91-06-habitation-quebec-affrontant-son-premier.jpg",
     "slides": [
-      "S-91/S91-06-habitation-quebec-affrontant-son-premier.jpg",
-      "S-91/S91-01-fondateurs-etudient-plans-habitation-que.jpg",
-      "S-91/S91-02-habitation-quebec-construction-illustran.jpg"
+      "S-91/S91-03-ouvriers-erigeant-charpente-habitation-q.jpg"
     ]
   },
   {
@@ -2294,150 +2249,118 @@ var EPS=[
     "dur": "01:24",
     "hasEn": 0,
     "badgeFr": "Vallée du Saint-Maurice · v. 1738–1760",
-    "badgeEn": "Saint-Maurice River Valley, near Trois-Rivières, New France, c. 1738–1760",
-    "placeFr": "Forges du Saint-Maurice",
-    "placeEn": "Saint-Maurice Ironworks, Trois-Rivières, Quebec, Canada",
+    "badgeEn": "Saint-Maurice River Valley, near Trois-Rivières,",
+    "placeFr": "Forges du Saint-Maurice, Trois-Rivières, Québec, Canad",
+    "placeEn": "Saint-Maurice Ironworks, Trois-Rivières, Quebec, Canad",
     "titleFr": "Les Forges du Saint-Maurice",
     "titleEn": "Saint-Maurice Ironworks",
     "descFr": "Suivre le minerai ramassé dans les marécages et le bois coupé en forêt jusqu'à la roue hydraulique abritée, puis assister à la coulée nocturne d'un poêle en fonte dans le sable.",
     "descEn": "Follow the ore gathered from the swamps and the wood cut in the forest to the sheltered waterwheel, then witness the nighttime casting of a cast-iron stove in the sand.",
-    "poster": "S-92/S92-04-coulee-fer-fusion-fondeurs-moules-sable.jpg",
+    "poster": "S-92/S92-06-activite-intense-autour-haut-fourneau-pi.jpg",
     "slides": [
-      "S-92/S92-04-coulee-fer-fusion-fondeurs-moules-sable.jpg",
-      "S-92/S92-05-inspection-minutieuse-minerai-marais-mai.jpg",
-      "S-92/S92-06-activite-intense-autour-haut-fourneau-pi.jpg"
+      "S-92/S92-10-travail-fer-interieur-atelier-forges-sai.jpg"
     ]
   },
   {
     "id": "S-93",
     "slug": "grand-portage-canots",
-    "year": 1795,
+    "year": 1785,
     "dur": "01:35",
     "hasEn": 0,
     "badgeFr": "Lac Supérieur · v. 1785–1820",
-    "badgeEn": "Northwest shore of Lake Superior and Canadian Shield, c. 1785–1820",
-    "placeFr": "Grand Portage / rivière Pigeon",
-    "placeEn": "Grand Portage / Pigeon River, northwest coast of Lake Superior, Ontario border",
+    "badgeEn": "Northwest shore of Lake Superior and Canadian Sh",
+    "placeFr": "Grand Portage / rivière Pigeon, côte nord-ouest du lac",
+    "placeEn": "Grand Portage / Pigeon River, northwest coast of Lake ",
     "titleFr": "Grand Portage et les canots de maître",
     "titleEn": "Grand Portage and the Montreal Canoes",
-    "descFr": "Peser un ballot standard de quatre-vingt-dix livres, le charger dans un canot de maître de trente-six pieds, puis gravir à pied les quatorze kilomètres escarpés du Grand Portage.",
+    "descFr": "Peser un ballot standard de 90 livres, le charger dans un canot de maître de 36 pieds, puis gravir à pied les quatorze kilomètres escarpés du Grand Portage.",
     "descEn": "Weigh a standard ninety-pound bale, load it into a thirty-six-foot Montreal canoe, and then hike the fourteen steep kilometers of the Grand Portage.",
-    "poster": "S-93/S93-03-poste-traite-s-anime-echange-fourrures.jpg",
+    "poster": "S-93/S93-06-homme-gravit-sentier-escarpe-grand-porta.jpg",
     "slides": [
-      "S-93/S93-03-poste-traite-s-anime-echange-fourrures.jpg",
-      "S-93/S93-01-voyageurs-transportent-canot-maitre-char.jpg",
-      "S-93/S93-04-artisans-appliquent-resine-coutures-cano.jpg"
+      "S-93/S93-09-va-vient-canots-hommes-anime-greve.jpg"
     ]
   },
   {
     "id": "S-94",
     "slug": "head-smashed-in",
-    "year": 1400,
+    "year": 1200,
     "dur": "01:17",
     "hasEn": 0,
     "badgeFr": "Piémont des Rocheuses, Alberta · v. 1200–1700",
-    "badgeEn": "Rocky Mountain Foothills (Porcupine Hills), Alberta, c. 1200–1700 (pre-contact/pre-horse period)",
-    "placeFr": "Head-Smashed-In Buffalo Jump",
-    "placeEn": "Head-Smashed-In Buffalo Jump, near Fort Macleod, Alberta, Canada",
+    "badgeEn": "Rocky Mountain Foothills (Porcupine Hills), Albe",
+    "placeFr": "Head-Smashed-In Buffalo Jump, près de Fort Macleod, Al",
+    "placeEn": "Head-Smashed-In Buffalo Jump, near Fort Macleod, Alber",
     "titleFr": "Head-Smashed-In Buffalo Jump",
     "titleEn": "Head-Smashed-In Buffalo Jump",
     "descFr": "Partir du bassin de pâturage à l'aube, suivre les coureurs à pied le long des couloirs de cairns jusqu'à la rupture invisible de la falaise, puis descendre au camp de fabrication du pemmican.",
     "descEn": "Departing from the grazing basin at dawn, following runners on foot along the cairn corridors to the invisible break of the cliff, and then descending to the pemmican-making camp.",
-    "poster": "S-94/S94-04-moment-crucial-chasse-ou-troupeau-est.jpg",
+    "poster": "S-94/S94-06-halte-chasseurs-leurs-travois-canins-pie.jpg",
     "slides": [
-      "S-94/S94-04-moment-crucial-chasse-ou-troupeau-est.jpg",
-      "S-94/S94-05-eclaireurs-autochtones-scrutent-horizon.jpg",
-      "S-94/S94-01-familles-autochtones-transportent-leurs.jpg"
+      "S-94/S94-08-traitement-viande-peaux-bison-sein-campe.jpg"
     ]
   },
   {
     "id": "S-95",
     "slug": "aisinai-pi-falaises",
-    "year": 1250,
+    "year": 1000,
     "dur": "01:18",
     "hasEn": 0,
     "badgeFr": "Rivière Milk, Alberta · v. 1000–1750",
-    "badgeEn": "Milk River Valley (Writing-on-Stone), Southern Alberta, c. 1000–1750",
-    "placeFr": "Áísínai'pi (Writing-on-Stone)",
-    "placeEn": "Áísínai'pi (Writing-on-Stone), Milk River Valley, Alberta, Canada",
+    "badgeEn": "Milk River Valley (Writing-on-Stone), Southern A",
+    "placeFr": "Áísínai'pi (Writing-on-Stone), vallée de la rivière Mi",
+    "placeEn": "Áísínai'pi (Writing-on-Stone), Milk River Valley, Albe",
     "titleFr": "Áísínai'pi · Les falaises gravées Niitsitapi",
     "titleEn": "Áísínai'pi · The Engraved Cliffs of the Niitsitapi",
     "descFr": "Suivre le méandre encaissé bordé de cheminées de fée face aux collines Sweetgrass, puis approcher à quelques centimètres du grès tendre où la pointe d'os trace un grand bouclier sacré.",
     "descEn": "Follow the deeply entrenched meander bordered by hoodoos facing the Sweetgrass Hills, then approach within centimeters of the soft sandstone where a bone point traces a large sacred shield.",
-    "poster": "S-95/S95-03-site-sacre-aisinai-pi-abritant-campement.jpg",
+    "poster": "S-95/S95-06-artiste-niitsitapi-incise-profondement-p.jpg",
     "slides": [
-      "S-95/S95-03-site-sacre-aisinai-pi-abritant-campement.jpg",
-      "S-95/S95-04-campement-chasseurs-niitsitapi-s-install.jpg",
-      "S-95/S95-05-anciens-guerriers-niitsitapi-se-rassembl.jpg"
+      "S-95/S95-06-artiste-niitsitapi-incise-profondement-p.jpg"
     ]
   },
   {
     "id": "S-96",
     "slug": "batoche-charrettes-riviere",
-    "year": 1885,
+    "year": 1875,
     "dur": "01:21",
     "hasEn": 0,
-    "badgeFr": "Rivière Saskatchewan Sud, Saskatchewan · v. 1875–1885",
-    "badgeEn": "South Saskatchewan River Valley, Saskatchewan, c. 1875–1885",
-    "placeFr": "Batoche",
-    "placeEn": "Batoche, South Saskatchewan River, Saskatchewan, Canada",
+    "badgeFr": "Rivière Saskatchewan Sud, Saskatchewan · v. 1875",
+    "badgeEn": "South Saskatchewan River Valley, Saskatchewan, c",
+    "placeFr": "Batoche, rivière Saskatchewan Sud, Saskatchewan, Canad",
+    "placeEn": "Batoche, South Saskatchewan River, Saskatchewan, Canad",
     "titleFr": "Batoche et les charrettes de la rivière Rouge",
     "titleEn": "Batoche and the Red River Carts",
     "descFr": "Partir de la rive de la Saskatchewan Sud pour lire l'alignement des lots riverains, entrer dans une maison en rondins blanchis à la chaux, puis démonter une roue en bois et cuir cru.",
     "descEn": "Set out from the banks of the South Saskatchewan to read the alignment of the river lots, enter a whitewashed log home, then dismantle a wood and rawhide wheel.",
-    "poster": "S-96/S96-05-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
+    "poster": "S-96/S96-06-guides-familles-metis-capot-laine-ceintu.jpg",
     "slides": [
-      "S-96/S96-05-riviere-saskatchewan-sud-batoche-1880-lo.jpg",
-      "S-96/S96-01-convoi-charrettes-riviere-rouge-tirees-b.jpg"
+      "S-96/S96-06-guides-familles-metis-capot-laine-ceintu.jpg"
     ]
   },
   {
     "id": "S-97",
     "slug": "sgang-gwaay-grandes",
-    "year": 1790,
+    "year": 1750,
     "dur": "01:19",
     "hasEn": 0,
     "badgeFr": "Haida Gwaii, Colombie-Britannique · v. 1750–1850",
-    "badgeEn": "Anthony Island (SGang Gwaay), Haida Gwaii archipelago, British Columbia, c. 1750–1850",
-    "placeFr": "SGang Gwaay (Ninstints)",
-    "placeEn": "SGang Gwaay (Ninstints), southern Haida Gwaii, British Columbia, Canada",
+    "badgeEn": "Anthony Island (SGang Gwaay), Haida Gwaii archip",
+    "placeFr": "SGang Gwaay (Ninstints), sud de Haida Gwaii, Colombie-",
+    "placeEn": "SGang Gwaay (Ninstints), southern Haida Gwaii, British",
     "titleFr": "SGang Gwaay · Grandes maisons de cèdre haïdas",
     "titleEn": "SGang Gwaay · Haida Monumental Cedar Houses",
     "descFr": "Arriver en pirogue de cèdre monoxyle dans l'anse abritée, longer la rangée monumentale de mâts et de pignons face à la mer, puis entrer autour du foyer encaissé un soir d'hiver.",
     "descEn": "Arriving by dugout cedar canoe in the sheltered cove, walking past the monumental row of poles and gable fronts facing the sea, and gathering around the sunken hearth on a winter evening.",
-    "poster": "S-97/S97-02-village-haida-traditionnel-sgang-gwaay-s.jpg",
+    "poster": "S-97/S97-07-village-sgang-gwaay-ile-anthony-montre.jpg",
     "slides": [
-      "S-97/S97-02-village-haida-traditionnel-sgang-gwaay-s.jpg",
-      "S-97/S97-03-artisan-haida-faconnant-mat-totemique-ce.jpg",
-      "S-97/S97-04-travail-bois-cedre-artisans-haidas-creat.jpg"
-    ]
-  },
-  {
-    "id": "S-98",
-    "slug": "igloolik-qarmaq-iglou",
-    "year": 1580,
-    "dur": "01:19",
-    "hasEn": 0,
-    "badgeFr": "Bassin de Foxe, Nunavut · v. 1300–1800",
-    "badgeEn": "Igloolik Island, Foxe Basin, Nunavut, c. 1300–1800",
-    "placeFr": "Igloolik",
-    "placeEn": "Igloolik, Foxe Basin, Nunavut, Canada",
-    "titleFr": "Igloolik · Qarmaq, iglou et flamme du qulliq",
-    "titleEn": "Igloolik · Qarmaq, Igloo, and the Flame of the Qulliq",
-    "descFr": "Passer de la nuit polaire balayée par le blizzard à la lueur dorée du qulliq à l'intérieur d'un qarmaq à charpente de baleine et d'un iglou de chasse, en suivant le flux de chaleur.",
-    "descEn": "Moving from the blizzard-swept polar night to the golden glow of the qulliq inside a whalebone-framed qarmaq and a hunting igloo, following the flow of heat.",
-    "poster": "S-98/S98-05-durant-mois-plus-froids-communautes-inui.jpg",
-    "slides": [
-      "S-98/S98-05-durant-mois-plus-froids-communautes-inui.jpg",
-      "S-98/S98-02-construction-abri-neige-compacte-exige-s.jpg",
-      "S-98/S98-03-preparation-traineau-bois-ligature-artis.jpg"
+      "S-97/S97-09-femmes-haidas-faisant-secher-poisson-tis.jpg"
     ]
   }
 ];
 window.PE_LATEST_EPISODES=EPS;
 function isEn(){return typeof lang!=='undefined'&&lang==='en';}
 function fmtYr(y,en){return y<0?(Math.abs(y)+(en?' BCE':' av. J.-C.')):String(y);}
-function epFile(ep,en){return ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261219192142';}
+function epFile(ep,en){return ep.dur==='09:00'?ep.slug+'/film-9min-fr.mp4?v=20261226':ep.slug+'/film-'+(en&&ep.hasEn?'en':'fr')+'.mp4?v=20261213c';}
 function byId(id){return document.getElementById(id);}
 function syncHeaders(){
   var epS=byId('latestEpisodesSection'),qzS=byId('interactiveQuizSection');
@@ -2465,7 +2388,7 @@ window.peRenderEpisodes=function(){
   var vis=showAll?EPS:EPS.slice(0,4);
   var cards=vis.map(function(ep,i){
     var idx=EPS.indexOf(ep),t=en?ep.titleEn:ep.titleFr,b=en?ep.badgeEn:ep.badgeFr,p=en?ep.placeEn:ep.placeFr,d=en?ep.descEn:ep.descFr;
-    return '<article onclick="peOpenEpisode('+idx+')" class="pe-vcard group"><img src="'+MS+ep.poster+'" alt="'+t.replace(/"/g,'&quot;')+'" class="pe-vmedia" loading="lazy" /><div class="pe-vshade"></div><div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2 z-10"><span class="px-2.5 py-1 rounded bg-[#140d08]/90 border border-[#dfc17b]/45 font-engraved text-[10px] uppercase tracking-widest text-[#f6e0b3] truncate max-w-[74%]">'+b+'</span><span class="px-2 py-0.5 rounded bg-[#140d08]/85 border border-[#dfc17b]/40 font-engraved text-[10px] font-bold text-[#dfc17b]">'+ep.dur+'</span></div><div class="absolute inset-0 flex items-center justify-center z-10 pointer-events-none"><div class="w-14 h-14 rounded-full bg-[#140d08]/80 border-2 border-[#dfc17b] flex items-center justify-center text-[#fbf4e4] text-xl shadow-xl group-hover:scale-110 group-hover:bg-[#8b261d] transition-all">\u25b6</div></div><div class="absolute bottom-0 left-0 right-0 p-4 sm:p-5 space-y-2 z-10"><div class="font-engraved text-[11px] uppercase tracking-[0.18em] text-[#dfc17b]">'+p+' \u00b7 '+fmtYr(ep.year,en)+'</div><h3 class="font-editorial text-lg sm:text-xl font-bold text-[#fbf4e4] leading-snug">'+t+'</h3><p class="text-xs text-[#d6c5a9] line-clamp-2">'+d+'</p></div></article>';
+    return '<article onclick="peOpenEpisode('+idx+')" class="pe-vcard group"><img width="640" height="360" loading="lazy" decoding="async" src="'+MS+ep.poster+'" alt="'+t.replace(/"/g,'&quot;')+'" class="pe-vmedia" loading="lazy" /><div class="pe-vshade"></div><div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2 z-10"><span class="px-2.5 py-1 rounded bg-[#140d08]/90 border border-[#dfc17b]/45 font-engraved text-[10px] uppercase tracking-widest text-[#f6e0b3] truncate max-w-[74%]">'+b+'</span><span class="px-2 py-0.5 rounded bg-[#140d08]/85 border border-[#dfc17b]/40 font-engraved text-[10px] font-bold text-[#dfc17b]">'+ep.dur+'</span></div><div class="absolute inset-0 flex items-center justify-center z-10 pointer-events-none"><div class="w-14 h-14 rounded-full bg-[#140d08]/80 border-2 border-[#dfc17b] flex items-center justify-center text-[#fbf4e4] text-xl shadow-xl group-hover:scale-110 group-hover:bg-[#8b261d] transition-all">\u25b6</div></div><div class="absolute bottom-0 left-0 right-0 p-4 sm:p-5 space-y-2 z-10"><div class="font-engraved text-[11px] uppercase tracking-[0.18em] text-[#dfc17b]">'+p+' \u00b7 '+fmtYr(ep.year,en)+'</div><h3 class="font-editorial text-lg sm:text-xl font-bold text-[#fbf4e4] leading-snug">'+t+'</h3><p class="text-xs text-[#d6c5a9] line-clamp-2">'+d+'</p></div></article>';
   }).join('');
   var btn='';
   if(EPS.length>4){
@@ -2496,53 +2419,14 @@ window.peStartFallbackReel=function(i){
   draw();kbTimer=setInterval(draw,4600);
 };
 window.peOpenEpisode=function(i){
-  peCloseEpisode();var ep=EPS[i];if(!ep)return;
-  var en=isEn(),src=(location.protocol==='file:'?'../r2-upload/episodes/':R2)+epFile(ep,en);
-  var cu=String(ep.code||ep.id||'').toUpperCase(),slugMap=window.PE_ESCALE_SLUGS||{};
-  var slug=slugMap[ep.placeId]||slugMap[cu]||slugMap[ep.slug]||ep.slug||'';
-  var escHref=slug?('escales/'+slug+'/'+(en?'?lang=en':'')):'#manuscriptSection';
-  var bq=(typeof BANQUE_SUJETS!=='undefined'&&Array.isArray(BANQUE_SUJETS))?BANQUE_SUJETS.find(function(s){return String(s.code||'').toUpperCase()===cu||(ep.placeId&&s.linkedPlaceId===ep.placeId);}):null;
-  var pl=(typeof PLACES!=='undefined'&&Array.isArray(PLACES))?PLACES.find(function(p){return p.id===ep.placeId||(bq&&p.id===bq.linkedPlaceId);}):null;
-  var lat=(bq&&typeof bq.lat==='number')?bq.lat:(pl&&typeof pl.lat==='number'?pl.lat:41.9639);
-  var lon=(bq&&typeof bq.lon==='number')?bq.lon:(pl&&typeof pl.lon==='number'?pl.lon:12.7962);
-  var earthUrl='https://earth.google.com/web/@'+lat+','+lon+',140a,1100d,35y,0h,45t,0r';
-  var qTxt=(en?(bq&&(bq.questionEn||bq.question)):(bq&&bq.question))||(pl&&((en&&pl.en&&pl.en.centralQuestion)||(pl.fr&&pl.fr.centralQuestion)))||'';
-  var bodyTxt=(en?(bq&&(bq.approachEn||bq.approach)):(bq&&bq.approach))||(pl&&((en&&pl.en&&pl.en.narrative)||(pl.fr&&pl.fr.narrative)))||(en?ep.descEn:ep.descFr)||'';
-  var locTxt=(en?(bq&&(bq.siteEn||bq.site)):(bq&&bq.site))||(en?ep.placeEn:ep.placeFr)||'';
-  var wrap=document.createElement('div');
+  peCloseEpisode();var ep=EPS[i];if(!ep)return;if(ep.dur==='Codex'){location.href='escales/'+ep.slug+'/'+(isEn()?'?lang=en':'');return;}
+  var en=isEn(),src=(location.protocol==='file:'?'../r2-upload/episodes/':R2)+epFile(ep,en),wrap=document.createElement('div');
   wrap.id='peEpModal';wrap.className='pe-vmod';wrap.onclick=function(ev){if(ev.target===wrap)peCloseEpisode();};
-  wrap.innerHTML='<div class="pe-vstage grid grid-cols-1 md:grid-cols-12">'
-    +'<div id="peVpLeftCol" class="md:col-span-6 bg-[#070403] flex flex-col justify-center p-4 sm:p-6 border-b md:border-b-0 md:border-r border-[#dfc17b]/25 gap-3">'
-    +'<div id="peVpStageBox" class="relative rounded-xl overflow-hidden border border-[#dfc17b]/45 aspect-[16/10] w-full bg-[#120c08]">'
-    +'<img src="'+MS+ep.poster+'" alt="'+((en?ep.titleEn:ep.titleFr)||'').replace(/"/g,'"')+'" class="w-full h-full object-cover" />'
-    +'</div>'
-    +'<div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-engraved uppercase tracking-wider text-[#dfc17b]">'
-    +'<span>'+lat.toFixed(4)+'\u00b0, '+lon.toFixed(4)+'\u00b0</span>'
-    +'<a href="'+earthUrl+'" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-[#1d140d] border border-[#dfc17b]/55 text-[#f6e0b3] hover:bg-[#8b261d] hover:text-white transition-colors no-underline">'+(en?'Google Earth 3D Flyover \u2197':'Survol Google Earth 3D \u2197')+'</a>'
-    +'</div></div>'
-    +'<div id="peVpRightCol" class="md:col-span-6 p-6 sm:p-8 flex flex-col justify-between gap-5 text-[#f7efe0]">'
-    +'<div class="space-y-3.5">'
-    +'<div class="flex items-center justify-between gap-2"><span class="px-2.5 py-1 rounded bg-[#26190f] border border-[#dfc17b]/45 font-engraved text-[10.5px] uppercase tracking-widest text-[#dfc17b]">'+(en?ep.badgeEn:ep.badgeFr)+'</span>'
-    +'<button type="button" onclick="peCloseEpisode()" aria-label="Fermer" class="w-8 h-8 rounded-full bg-[#22160d] border border-[#dfc17b]/40 text-[#f5ecdc] hover:border-[#dfc17b] cursor-pointer">\u2715</button></div>'
-    +'<p class="font-engraved text-xs uppercase tracking-[0.22em] text-[#cbbca4]">'+locTxt+' \u00b7 '+fmtYr(ep.year,en)+'</p>'
-    +'<h3 class="font-engraved text-2xl sm:text-3xl font-bold text-[#fbf4e4] leading-snug">'+(en?ep.titleEn:ep.titleFr)+'</h3>'
-    +(qTxt?'<blockquote class="border-l-2 border-[#dfc17b] pl-3.5 italic font-editorial text-base text-[#f0dfb8]">'+qTxt+'</blockquote>':'')
-    +'<p class="font-editorial text-base sm:text-lg text-[#e4d5bc] leading-relaxed max-h-44 overflow-y-auto atlas-scroll pr-1">'+bodyTxt+'</p>'
-    +'</div>'
-    +'<div class="pt-3 border-t border-[#dfc17b]/20 flex flex-wrap items-center justify-between gap-2">'+'<button type="button" onclick="peOpenInManuscript('+i+')" class="px-3.5 py-2 rounded bg-[#dfc17b] hover:bg-[#f3d996] text-[#140d08] font-engraved font-bold text-[11px] uppercase tracking-wider cursor-pointer transition-colors">'+(en?'Open in Manuscript':'Feuilleter dans le Manuscrit')+'</button>'
-    +'<a href="'+escHref+'" class="px-4 py-2 rounded bg-[#8b261d] border border-[#dfc17b]/60 font-engraved text-xs uppercase tracking-wider text-[#fbf4e4] hover:bg-[#a63025] transition-colors no-underline">'+(en?'Open Full Escale \u2192':'Explorer l\u2019escale compl\u00e8te \u2192')+'</a>'
-    +'<button type="button" onclick="pePlayEpisodeFilm('+i+')" class="px-3.5 py-2 rounded bg-[#22160d] border border-[#dfc17b]/45 font-engraved text-[11px] uppercase tracking-wider text-[#f6e0b3] hover:border-[#dfc17b] cursor-pointer">'+(en?'\u25b6 Watch Film ('+ep.dur+')':'\u25b6 Voir le film ('+ep.dur+')')+'</button>'
-    +'</div></div></div>';
+  wrap.innerHTML='<div class="pe-vstage grid grid-cols-1 md:grid-cols-12"><div id="peVpLeftCol" class="md:col-span-6 bg-[#070403] flex items-center justify-center p-3 sm:p-5 border-b md:border-b-0 md:border-r border-[#dfc17b]/25"><div id="peVpStageBox" class="pe-vp916 rounded-xl border border-[#dfc17b]/40 w-full max-w-[340px]"><video src="'+src+'" poster="'+MS+ep.poster+'" controls autoplay playsinline onloadedmetadata="peFitEpVideo(this)" onerror="peHandleVideoErr(this,'+i+')" class="w-full h-full object-cover"></video></div></div><div id="peVpRightCol" class="md:col-span-6 p-6 sm:p-9 flex flex-col justify-between gap-6 text-[#f7efe0]"><div class="space-y-4"><div class="flex items-center justify-between gap-2"><span class="px-2.5 py-1 rounded bg-[#26190f] border border-[#dfc17b]/45 font-engraved text-[10.5px] uppercase tracking-widest text-[#dfc17b]">'+(en?ep.badgeEn:ep.badgeFr)+'</span><button type="button" onclick="peCloseEpisode()" aria-label="Fermer" class="w-8 h-8 rounded-full bg-[#22160d] border border-[#dfc17b]/40 text-[#f5ecdc] hover:border-[#dfc17b] cursor-pointer">\u2715</button></div><p class="font-engraved text-xs uppercase tracking-[0.22em] text-[#cbbca4]">'+(en?ep.placeEn:ep.placeFr)+' \u00b7 '+fmtYr(ep.year,en)+'</p><h3 class="font-engraved text-2xl sm:text-3xl font-bold text-[#fbf4e4] leading-snug">'+(en?ep.titleEn:ep.titleFr)+'</h3><p class="font-editorial text-lg sm:text-xl text-[#e4d5bc] leading-relaxed">'+(en?ep.descEn:ep.descFr)+'</p></div><div class="pt-3 border-t border-[#dfc17b]/20 flex items-center justify-between text-[11px] font-engraved uppercase tracking-widest text-[#a89576]"><span>PLACE &amp; ERA \u00b7 '+ep.dur+'</span><button type="button" onclick="peCloseEpisode()" class="px-4 py-2 rounded bg-[#22160d] border border-[#dfc17b]/40 text-[#f6e0b3] hover:border-[#dfc17b] cursor-pointer">'+(en?'Close':'Fermer')+'</button></div></div></div>';
   document.body.appendChild(wrap);
 };
-window.pePlayEpisodeFilm=function(i){
-  var ep=EPS[i];if(!ep)return;var box=byId('peVpStageBox');if(!box)return;
-  var src=(location.protocol==='file:'?'../r2-upload/episodes/':R2)+epFile(ep,isEn());
-  box.className='relative rounded-xl overflow-hidden border border-[#dfc17b]/45 bg-[#070403] flex items-center justify-center aspect-[16/10] w-full';
-  box.innerHTML='<video src="'+src+'" poster="'+MS+ep.poster+'" controls autoplay playsinline onloadedmetadata="peFitEpVideo(this)" onerror="peHandleVideoErr(this,'+i+')" class="w-full h-full object-contain bg-black"></video>';
-};
 var origQG=window.peQuizGlobe;
-if(typeof origQG==='function'){window.peQuizGlobe=function(id){origQG(id);var g=byId('manuscriptSection');[220,420,680].forEach(function(ms){setTimeout(function(){if(g)g.scrollIntoView({behavior:'smooth',block:'start'});},ms);});};}
+if(typeof origQG==='function'){window.peQuizGlobe=function(id){origQG(id);var g=byId('globeSection');[220,420,680].forEach(function(ms){setTimeout(function(){if(g)g.scrollIntoView({behavior:'smooth',block:'start'});},ms);});};}
 document.addEventListener('click',function(e){if(e.target&&e.target.closest&&e.target.closest('#langBtnFr,#langBtnEn,#langBtn,[onclick*="setLanguage"],[onclick*="toggleLang"]'))setTimeout(window.peRenderEpisodes,60);});
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',window.peRenderEpisodes);else window.peRenderEpisodes();
 })();
