@@ -17264,7 +17264,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Grandes prouesses & Ingénierie",
-      "eraBadge": "XVIe siècle",
+      "eraBadge": "Yémen · v. 1550",
       "title": "Shibam",
       "location": "Vallée de l'Hadramaout · Yémen",
       "era": "Reconstruction fortifiée · v. 1532",
@@ -17339,7 +17339,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Engineering Feats",
-      "eraBadge": "16th Century",
+      "eraBadge": "Hadhramaut · 16th c.",
       "title": "Shibam",
       "location": "Wadi Hadramawt · Yemen",
       "era": "Fortified Reconstruction · c. 1532",
@@ -17593,7 +17593,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Ressources & Routes du monde",
-      "eraBadge": "XVIe siècle",
+      "eraBadge": "Red Bay, Labrador · v. 1565",
       "title": "Red Bay · La lumière en baril",
       "location": "Détroit de Belle-Isle, Labrador · Canada",
       "era": "Saisons baleinières basques · v. 1550–1600",
@@ -17668,7 +17668,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Resources & World Routes",
-      "eraBadge": "16th Century",
+      "eraBadge": "Basque Labrador · 16th c.",
       "title": "Red Bay · Light in a Barrel",
       "location": "Strait of Belle Isle, Labrador · Canada",
       "era": "Basque Whaling Seasons · c. 1550–1600",
@@ -17867,7 +17867,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Grandes prouesses & Ingénierie",
-      "eraBadge": "XVIIe siècle",
+      "eraBadge": "Nouvelle-Écosse · v. 1730",
       "title": "Les aboiteaux acadiens de Grand-Pré",
       "location": "Bassin des Mines, Acadie · Nouvelle-Écosse",
       "era": "Génie hydraulique acadien · v. 1680–1750",
@@ -17942,7 +17942,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Engineering Feats",
-      "eraBadge": "17th Century",
+      "eraBadge": "Acadia · 17th–18th c.",
       "title": "Acadian Aboiteaux of Grand-Pré",
       "location": "Minas Basin, Acadia · Nova Scotia",
       "era": "Acadian Hydraulic Engineering · c. 1680–1750",
@@ -18141,7 +18141,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Cités & Civilisations anciennes",
-      "eraBadge": "XIIe – XVe s.",
+      "eraBadge": "Zimbabwe · v. 1400",
       "title": "Grand Zimbabwe",
       "location": "Plateau de Masvingo · Zimbabwe",
       "era": "Apogée du royaume · XIIIe–XVe siècle",
@@ -18217,7 +18217,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Ancient Cities",
-      "eraBadge": "12th – 15th C.",
+      "eraBadge": "Shona Kingdom · 13th–15th c.",
       "title": "Great Zimbabwe",
       "location": "Masvingo Plateau · Zimbabwe",
       "era": "Kingdom Flourishing · 13th–15th Century",
@@ -18406,7 +18406,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Grandes prouesses & Ingénierie",
-      "eraBadge": "XVIIIe – XIXe s.",
+      "eraBadge": "Sichuan, Chine · 1835",
       "title": "Puits de sel et bambou de Zigong",
       "location": "Zigong, Sichuan · Chine",
       "era": "Premier forage à 1 000 m · 1835",
@@ -18481,7 +18481,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Engineering Feats",
-      "eraBadge": "18th – 19th C.",
+      "eraBadge": "Qing China · 1835",
       "title": "Salt Wells & Bamboo Pipelines of Zigong",
       "location": "Zigong, Sichuan · China",
       "era": "First 1,000 m Borehole · 1835",
@@ -18680,7 +18680,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Grandes prouesses & Ingénierie",
-      "eraBadge": "Moyen Âge · 1206",
+      "eraBadge": "Diyarbakir, Türkiye · 1206",
       "title": "L’horloge à éléphant d’Al-Jazari",
       "location": "Diyarbakır (ancienne Amid) · Anatolie",
       "era": "Traité des procédés mécaniques · 1206",
@@ -18755,7 +18755,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Engineering Feats",
-      "eraBadge": "Middle Ages · 1206",
+      "eraBadge": "Artuqid Anatolia · 1206",
       "title": "Al-Jazari's Elephant Clock",
       "location": "Diyarbakır (Ancient Amid) · Anatolia",
       "era": "Book of Ingenious Mechanical Devices · 1206",
@@ -18954,7 +18954,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Vie quotidienne & Métiers",
-      "eraBadge": "XVIIIe s. · v. 1740",
+      "eraBadge": "Nouvelle-France · v. 1740",
       "title": "La forteresse de Louisbourg en hiver",
       "location": "Île Royale (Cap-Breton) · Nouvelle-Écosse",
       "era": "Port fortifié de l'Atlantique · v. 1740",
@@ -19030,7 +19030,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Daily Life & Crafts",
-      "eraBadge": "18th C. · c. 1740",
+      "eraBadge": "Île Royale · Winter 1740",
       "title": "Fortress of Louisbourg in Winter",
       "location": "Île Royale (Cape Breton) · Nova Scotia",
       "era": "Atlantic Walled Port · c. 1740",
@@ -19230,7 +19230,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Lieux oubliés & Villages abandonnés",
-      "eraBadge": "XIXe s. · 1875",
+      "eraBadge": "France · 1875",
       "title": "Le phare de Tévennec",
       "location": "Raz de Sein, Finistère · Bretagne",
       "era": "Maison-phare isolée · 1875–1910",
@@ -19305,7 +19305,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Forgotten Places",
-      "eraBadge": "19th C. · 1875",
+      "eraBadge": "Brittany · 1875–1910",
       "title": "Tévennec Lighthouse",
       "location": "Raz de Sein, Brittany · France",
       "era": "Offshore Keeper's Rock · 1875–1910",
@@ -19504,7 +19504,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Mythologies, Légendes & Sanctuaires",
-      "eraBadge": "Antiquité · VIe–IVe s. av. n. è.",
+      "eraBadge": "Delphes, Phocide · v. 600-300 av. J.-C.",
       "title": "Sanctuaire et Oracle de Delphes",
       "location": "Mont Parnasse, Phocide · Grèce",
       "era": "Grèce classique · VIe–IVe s. av. J.-C.",
@@ -19579,7 +19579,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Myths & Sanctuaries",
-      "eraBadge": "Antiquity · 6th–4th C. BCE",
+      "eraBadge": "Classical Greece · 6th–4th c. BCE",
       "title": "Sanctuary & Oracle of Delphi",
       "location": "Mount Parnassus, Phocis · Greece",
       "era": "Classical Greece · 6th–4th C. BCE",
@@ -19822,7 +19822,7 @@ const EXTRA_PLACES = [
     ],
     "fr": {
       "collection": "Grands tournants & Révolutions",
-      "eraBadge": "Tournant · 1453",
+      "eraBadge": "Constantinople · 1453",
       "title": "Les Murailles de Constantinople",
       "location": "Corne d'Or & Bosphore · Istanbul",
       "era": "Le grand basculement · Printemps 1453",
@@ -19898,7 +19898,7 @@ const EXTRA_PLACES = [
     },
     "en": {
       "collection": "Turning Points",
-      "eraBadge": "Turning Point · 1453",
+      "eraBadge": "Turning Point · Spring 1453",
       "title": "Walls of Constantinople",
       "location": "Golden Horn & Bosphorus · Istanbul",
       "era": "The Great Pivot · Spring 1453",

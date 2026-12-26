@@ -27,7 +27,7 @@ const PLACES = [
     ],
     fr: {
       collection: 'Grandes prouesses humaines',
-      eraBadge: 'Renaissance · XVIᵉ s.',
+      eraBadge: 'Tivoli, Latium · v. 1550–1572',
       title: "Villa d'Este",
       location: 'Tivoli, Latium · Italie',
       era: 'Renaissance · v. 1550–1572',
@@ -136,7 +136,7 @@ const PLACES = [
     ],
     fr: {
       collection: 'Vie quotidienne à travers les siècles',
-      eraBadge: 'Néolithique · v. 3180 av. J.-C.',
+      eraBadge: 'Écosse · v. 3000 av. J.-C.',
       title: 'Skara Brae',
       location: 'Archipel des Orcades · Écosse',
       era: 'Néolithique · v. 3180–2500 av. J.-C.',
@@ -243,7 +243,7 @@ const PLACES = [
     shots: [],
     fr: {
       collection: 'Grandes prouesses humaines',
-      eraBadge: 'Inde Solanki · XIᵉ s.',
+      eraBadge: 'Patan, Gujarat · v. 1063',
       title: 'Rani-ki-Vav (Le Puits de la Reine)',
       location: 'Patan, Gujarat · Inde',
       era: 'Dynastie Solanki · XIe siècle',
@@ -350,7 +350,7 @@ const PLACES = [
     shots: [],
     fr: {
       collection: 'Grandes prouesses humaines',
-      eraBadge: 'Dynastie Saudeleur · XIIIᵉ s.',
+      eraBadge: 'Micronésie · XIIe-XVe siècle',
       title: 'Nan Madol',
       location: 'Île de Pohnpei · Micronésie',
       era: 'Dynastie Saudeleur · v. 1200–1500',
@@ -457,7 +457,7 @@ const PLACES = [
     shots: [],
     fr: {
       collection: 'Civilisations',
-      eraBadge: 'Arménie Bagratide · Xᵉ–XIᵉ s.',
+      eraBadge: 'Frontière Turquie/Arménie · v. 1000',
       title: "Les Ruines d'Ani",
       location: 'Province de Kars · Turquie',
       era: 'Apogée Bagratide · Xe–XIe siècles',
@@ -564,7 +564,7 @@ const PLACES = [
     shots: [],
     fr: {
       collection: 'Civilisations',
-      eraBadge: 'Ère mississippienne · XIᵉ–XIIᵉ s.',
+      eraBadge: 'États-Unis · XIIe siècle',
       title: 'Les Tertres de Cahokia',
       location: 'Illinois · États-Unis',
       era: 'Civilisation du Mississippi · v. 1050–1350',
