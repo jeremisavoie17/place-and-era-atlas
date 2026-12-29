@@ -13,8 +13,8 @@ var MS = "media/sujets/", ERA_PORTALS = [
 function byId(i){ return document.getElementById(i); } function isEn(){ return typeof lang !== "undefined" && lang === "en"; }
 function esc(s){ return String(s||"").replace(/&/g,"\x26amp;").replace(/\x22/g,"\x26quot;").replace(/</g,"\x26lt;"); }
 function renderErasPortals(){ var en=isEn(), topK=byId("uiKicker"), topT=byId("uiTagline"), tEl=byId("uiErasLabel"), grid=byId("eraPillsBar");
-  if (topK) topK.textContent = en ? "From 9500 BCE to the 20th Century \u00b7 120 Chronicles & Films"
-    : "De 9500 av. J.-C. au XXe si\u00e8cle \u00b7 120 Chroniques & Films";
+  if (topK) topK.textContent = en ? "From 9500 BCE to the 20th Century \u00b7 145 Chronicles & Films"
+    : "De 9500 av. J.-C. au XXe si\u00e8cle \u00b7 145 Chroniques & Films";
   if (topT) topT.textContent = en ? "Journey through the places and moments that shaped our world."
     : "Voyagez dans les lieux et les instants qui ont fa\u00e7onn\u00e9 notre monde.";
   if (tEl) tEl.textContent = en ? "Journey Through the Eras" : "Traverser les \u00c9poques";

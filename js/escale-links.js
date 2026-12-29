@@ -57,10 +57,10 @@ function renderOptionADirectory(){
   if (!grid) return;
   var en = isEn();
   var kEl = document.getElementById("uiDirKicker"), tEl = document.getElementById("uiDirTitle"), dEl = document.getElementById("uiDirDesc"), sIn = document.getElementById("directorySearchInput");
-  if (kEl) kEl.textContent = en ? "Complete Atlas · 120 Verified Chronicles" : "L’Atlas Complet · 120 Chroniques Vérifiées";
+  if (kEl) kEl.textContent = en ? "Complete Atlas · 145 Verified Chronicles" : "L’Atlas Complet · 145 Chroniques Vérifiées";
   if (tEl) tEl.textContent = en ? "Explore All Chronicles" : "Explorer Toutes les Escales";
   if (dEl) dEl.textContent = en ? "Select a theme below or search for a place, craft, or civilization." : "Choisissez un grand thème ci-dessous ou recherchez un lieu, un métier ou une civilisation.";
-  if (sIn) sIn.placeholder = en ? "Search all 120 chronicles (place, era, people, craft…)" : "Rechercher parmi les 120 escales (lieu, époque, peuple, métier…)";
+  if (sIn) sIn.placeholder = en ? "Search all 145 chronicles (place, era, people, craft…)" : "Rechercher parmi les 145 escales (lieu, époque, peuple, métier…)";
 
   var epMap = {};
   (window.PE_LATEST_EPISODES || []).forEach(function(ep){ var c = String(ep.id || ep.code || "").toUpperCase(); if (c) epMap[c] = ep; });
